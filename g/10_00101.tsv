@@ -1,0 +1,1355 @@
+BE	1000	Bruxelles	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8504	4.3488	4
+BE	1020	Laeken	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8759	4.3484	4
+BE	1030	Schaerbeek	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8694	4.3774	4
+BE	1040	Etterbeek	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8327	4.3884	4
+BE	1050	Ixelles	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8333	4.3667	4
+BE	1060	Saint-Gilles	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8276	4.3439	4
+BE	1070	Anderlecht	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8362	4.3145	4
+BE	1080	Molenbeek-Saint-Jean	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8499	4.3125	4
+BE	1081	Koekelberg	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8612	4.3314	4
+BE	1082	Berchem-Sainte-Agathe	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8657	4.2956	4
+BE	1083	Ganshoren	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8707	4.3153	4
+BE	1090	Jette	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8731	4.3342	4
+BE	1120	Neder-Over-Heembeek	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.9057	4.3922	4
+BE	1130	Haren	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8956	4.417	4
+BE	1140	Evere	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8744	4.399	4
+BE	1150	Woluwe-Saint-Pierre	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8551	4.3707	4
+BE	1160	Auderghem	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8167	4.4333	4
+BE	1170	Watermael-Boitsfort	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8015	4.4144	4
+BE	1180	Uccle	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8022	4.3394	4
+BE	1190	Forest	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8168	4.3278	4
+BE	1200	Woluwe-Saint-Lambert	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8439	4.4291	4
+BE	1210	Saint-Josse-Ten-Noode	Bruxelles-Capitale	BRU	Bruxelles-Capitale	50.8538	4.3728	4
+BE	2000	Antwerpen	Flanders	VLG	Antwerp	51.2199	4.4035	4
+BE	2018	Antwerpen	Flanders	VLG	Antwerp	51.2199	4.4035	4
+BE	2020	Antwerpen	Flanders	VLG	Antwerp	51.2199	4.4035	4
+BE	2030	Antwerpen	Flanders	VLG	Antwerp	51.2199	4.4035	4
+BE	2040	Antwerpen	Flanders	VLG	Antwerp	51.2199	4.4035	4
+BE	2050	Antwerpen	Flanders	VLG	Antwerp	51.2199	4.4035	4
+BE	2060	Antwerpen	Flanders	VLG	Antwerp	51.2199	4.4035	4
+BE	2100	Deurne	Flanders	VLG	Antwerp	51.2213	4.4659	4
+BE	2110	Wijnegem	Flanders	VLG	Antwerp	51.2279	4.5189	4
+BE	2140	Borgerhout	Flanders	VLG	Antwerp	51.2096	4.4354	4
+BE	2150	Borsbeek	Flanders	VLG	Antwerp	51.1966	4.4854	4
+BE	2160	Wommelgem	Flanders	VLG	Antwerp	51.2045	4.5225	4
+BE	2170	Merksem	Flanders	VLG	Antwerp	51.2462	4.449	4
+BE	2200	Noorderwijk	Flanders	VLG	Antwerp	51.1412	4.8406	4
+BE	2200	Herentals	Flanders	VLG	Antwerp	51.1766	4.8325	4
+BE	2200	Morkhoven	Flanders	VLG	Antwerp	51.1189	4.8188	4
+BE	2220	Hallaar	Flanders	VLG	Antwerp	51.0842	4.7292	4
+BE	2220	Heist-op-den-Berg	Flanders	VLG	Antwerp	51.0754	4.7283	4
+BE	2221	Booischot	Flanders	VLG	Antwerp	51.0522	4.7751	4
+BE	2222	Wiekevorst	Flanders	VLG	Antwerp	51.108	4.7924	4
+BE	2222	Itegem	Flanders	VLG	Antwerp	51.1033	4.7286	4
+BE	2223	Schriek	Flanders	VLG	Antwerp	51.0284	4.6936	4
+BE	2230	Herselt	Flanders	VLG	Antwerp	51.0516	4.8823	4
+BE	2230	Ramsel	Flanders	VLG	Antwerp	51.0324	4.8324	4
+BE	2235	Houtvenne	Flanders	VLG	Antwerp	51.0418	4.8086	4
+BE	2235	Hulshout	Flanders	VLG	Antwerp	51.0745	4.7908	4
+BE	2235	Westmeerbeek	Flanders	VLG	Antwerp	51.0613	4.8383	4
+BE	2240	Viersel	Flanders	VLG	Antwerp	51.1877	4.6492	4
+BE	2240	Zandhoven	Flanders	VLG	Antwerp	51.2149	4.6616	4
+BE	2240	Massenhoven	Flanders	VLG	Antwerp	51.2002	4.6357	4
+BE	2242	Pulderbos	Flanders	VLG	Antwerp	51.2171	4.6936	4
+BE	2243	Pulle	Flanders	VLG	Antwerp	51.2032	4.7143	4
+BE	2250	Olen	Flanders	VLG	Antwerp	51.1439	4.8598	4
+BE	2260	Tongerlo	Flanders	VLG	Antwerp	51.1062	4.9164	4
+BE	2260	Oevel	Flanders	VLG	Antwerp	51.1379	4.9047	4
+BE	2260	Zoerle-Parwijs	Flanders	VLG	Antwerp	51.0897	4.8711	4
+BE	2260	Westerlo	Flanders	VLG	Antwerp	51.0905	4.9154	4
+BE	2270	Herenthout	Flanders	VLG	Antwerp	51.1401	4.7557	4
+BE	2275	Poederlee	Flanders	VLG	Antwerp	51.2277	4.8403	4
+BE	2275	Lille	Flanders	VLG	Antwerp	51.242	4.8231	4
+BE	2280	Grobbendonk	Flanders	VLG	Antwerp	51.1904	4.7356	4
+BE	2288	Bouwel	Flanders	VLG	Antwerp	51.1729	4.7418	4
+BE	2290	Vorselaar	Flanders	VLG	Antwerp	51.2024	4.7726	4
+BE	2430	Eindhout	Flanders	VLG	Antwerp	51.1038	4.9999	4
+BE	2431	Varendonk	Flanders	VLG	Antwerp	51.0841	4.9514	4
+BE	2431	Veerle	Flanders	VLG	Antwerp	51.0699	4.9876	4
+BE	2440	Geel	Flanders	VLG	Antwerp	51.1656	4.9892	4
+BE	2460	Lichtaart	Flanders	VLG	Antwerp	51.2249	4.9168	4
+BE	2460	Kasterlee	Flanders	VLG	Antwerp	51.2412	4.9665	4
+BE	2460	Tielen	Flanders	VLG	Antwerp	51.243	4.8996	4
+BE	2500	Lier	Flanders	VLG	Antwerp	51.1313	4.5704	4
+BE	2500	Koningshooikt	Flanders	VLG	Antwerp	51.0961	4.6099	4
+BE	2520	Broechem	Flanders	VLG	Antwerp	51.1813	4.6018	4
+BE	2520	Oelegem	Flanders	VLG	Antwerp	51.2131	4.5983	4
+BE	2520	Ranst	Flanders	VLG	Antwerp	51.1898	4.5653	4
+BE	2520	Emblem	Flanders	VLG	Antwerp	51.1624	4.6049	4
+BE	2530	Boechout	Flanders	VLG	Antwerp	51.1596	4.4919	4
+BE	2531	Vremde	Flanders	VLG	Antwerp	51.1753	4.5232	4
+BE	2540	Hove	Flanders	VLG	Antwerp	51.1545	4.4707	4
+BE	2547	Lint	Flanders	VLG	Antwerp	51.1271	4.4967	4
+BE	2550	Waarloos	Flanders	VLG	Antwerp	51.106	4.4548	4
+BE	2550	Kontich	Flanders	VLG	Antwerp	51.1321	4.4471	4
+BE	2560	Kessel	Flanders	VLG	Antwerp	51.1389	4.6296	4
+BE	2560	Nijlen	Flanders	VLG	Antwerp	51.161	4.6701	4
+BE	2560	Bevel	Flanders	VLG	Antwerp	51.1378	4.6803	4
+BE	2570	Duffel	Flanders	VLG	Antwerp	51.0955	4.509	4
+BE	2580	Beerzel	Flanders	VLG	Antwerp	51.0575	4.6713	4
+BE	2580	Putte	Flanders	VLG	Antwerp	51.0534	4.6326	4
+BE	2590	Berlaar	Flanders	VLG	Antwerp	51.1176	4.6584	4
+BE	2590	Gestel	Flanders	VLG	Antwerp	51.1287	4.673	4
+BE	2600	Berchem	Flanders	VLG	Antwerp	51.1902	4.4326	4
+BE	2610	Wilrijk	Flanders	VLG	Antwerp	51.1673	4.3951	4
+BE	2620	Hemiksem	Flanders	VLG	Antwerp	51.1448	4.3387	4
+BE	2627	Schelle	Flanders	VLG	Antwerp	51.1262	4.3411	4
+BE	2630	Aartselaar	Flanders	VLG	Antwerp	51.1341	4.3868	4
+BE	2640	Mortsel	Flanders	VLG	Antwerp	51.167	4.4513	4
+BE	2650	Edegem	Flanders	VLG	Antwerp	51.1566	4.445	4
+BE	2660	Hoboken	Flanders	VLG	Antwerp	51.1761	4.3484	4
+BE	2800	Mechelen	Flanders	VLG	Antwerp	51.0257	4.4776	4
+BE	2800	Walem	Flanders	VLG	Antwerp	51.0671	4.4584	4
+BE	2801	Heffen	Flanders	VLG	Antwerp	51.0472	4.416	4
+BE	2811	Leest	Flanders	VLG	Antwerp	51.0332	4.4153	4
+BE	2811	Hombeek	Flanders	VLG	Antwerp	51.0175	4.4389	4
+BE	2812	Muizen	Flanders	VLG	Antwerp	51.0111	4.5143	4
+BE	2820	Rijmenam	Flanders	VLG	Antwerp	51.0016	4.584	4
+BE	2820	Bonheiden	Flanders	VLG	Antwerp	51.0226	4.5471	4
+BE	2830	Blaasveld	Flanders	VLG	Antwerp	51.0559	4.3767	4
+BE	2830	Willebroek	Flanders	VLG	Antwerp	51.0604	4.3602	4
+BE	2830	Tisselt	Flanders	VLG	Antwerp	51.034	4.3595	4
+BE	2830	Heindonk	Flanders	VLG	Antwerp	51.067	4.4081	4
+BE	2840	Rumst	Flanders	VLG	Antwerp	51.0815	4.4222	4
+BE	2840	Terhagen	Flanders	VLG	Antwerp	51.0797	4.3991	4
+BE	2840	Reet	Flanders	VLG	Antwerp	51.102	4.4126	4
+BE	2845	Niel	Flanders	VLG	Antwerp	51.111	4.3343	4
+BE	2850	Boom	Flanders	VLG	Antwerp	51.0924	4.3717	4
+BE	2860	Sint-Katelijne-Waver	Flanders	VLG	Antwerp	51.0669	4.5347	4
+BE	2861	Onze-Lieve-Vrouw-Waver	Flanders	VLG	Antwerp	51.0627	4.5794	4
+BE	2870	Breendonk	Flanders	VLG	Antwerp	51.043	4.3236	4
+BE	2870	Puurs	Flanders	VLG	Antwerp	51.0741	4.2884	4
+BE	2870	Ruisbroek	Flanders	VLG	Antwerp	51.0883	4.3313	4
+BE	2870	Liezele	Flanders	VLG	Antwerp	51.06	4.2804	4
+BE	2870	Puurs-Sint-Amands	Vlaanderen	VLG	Antwerp	51.0663	4.3059	3
+BE	2880	Hingene	Flanders	VLG	Antwerp	51.1035	4.269	4
+BE	2880	Weert	Flanders	VLG	Antwerp	51.1032	4.1908	4
+BE	2880	Bornem	Flanders	VLG	Antwerp	51.0972	4.2436	4
+BE	2880	Mariekerke	Flanders	VLG	Antwerp	51.065	4.1925	4
+BE	2890	Lippelo	Flanders	VLG	Antwerp	51.0426	4.259	4
+BE	2890	Oppuurs	Flanders	VLG	Antwerp	51.0663	4.2422	4
+BE	2890	Sint-Amands	Flanders	VLG	Antwerp	51.0564	4.2096	4
+BE	2970	Schilde	Flanders	VLG	Antwerp	51.2411	4.5834	4
+BE	2980	Halle	Flanders	VLG	Antwerp	51.2407	4.6433	4
+BE	1500	Halle	Flanders	VLG	Provincie Vlaams-Brabant	50.7338	4.2345	4
+BE	1501	Buizingen	Flanders	VLG	Provincie Vlaams-Brabant	50.7354	4.2477	4
+BE	1502	Lembeek	Flanders	VLG	Provincie Vlaams-Brabant	50.7157	4.2183	4
+BE	1540	Herne	Flanders	VLG	Provincie Vlaams-Brabant	50.7242	4.0348	4
+BE	1540	Herfelingen	Flanders	VLG	Provincie Vlaams-Brabant	50.7482	4.0975	4
+BE	1541	Sint-Pieters-Kapelle	Flanders	VLG	Provincie Vlaams-Brabant	50.7076	3.99	4
+BE	1547	Biévène	Flanders	VLG	Provincie Vlaams-Brabant	50.7164	3.9412	4
+BE	1560	Hoeilaart	Flanders	VLG	Provincie Vlaams-Brabant	50.7673	4.4683	4
+BE	1570	Vollezele	Flanders	VLG	Provincie Vlaams-Brabant	50.7612	4.0243	4
+BE	1570	Tollembeek	Flanders	VLG	Provincie Vlaams-Brabant	50.741	4.0067	4
+BE	1570	Galmaarden	Flanders	VLG	Provincie Vlaams-Brabant	50.7539	3.9712	4
+BE	1600	Oudenaken	Flanders	VLG	Provincie Vlaams-Brabant	50.7798	4.1978	4
+BE	1600	Sint-Laureins-Berchem	Flanders	VLG	Provincie Vlaams-Brabant	50.7872	4.2001	4
+BE	1600	Sint-Pieters-Leeuw	Flanders	VLG	Provincie Vlaams-Brabant	50.7793	4.2435	4
+BE	1601	Ruisbroek	Flanders	VLG	Provincie Vlaams-Brabant	50.7901	4.2977	4
+BE	1602	Vlezenbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8078	4.232	4
+BE	1620	Drogenbos	Flanders	VLG	Provincie Vlaams-Brabant	50.7873	4.3147	4
+BE	1630	Linkebeek	Flanders	VLG	Provincie Vlaams-Brabant	50.7678	4.3369	4
+BE	1640	Rhode-Saint-Genèse	Flanders	VLG	Provincie Vlaams-Brabant	50.7464	4.3575	4
+BE	1650	Beersel	Flanders	VLG	Provincie Vlaams-Brabant	50.7659	4.3002	4
+BE	1651	Lot	Flanders	VLG	Provincie Vlaams-Brabant	50.7679	4.2771	4
+BE	1652	Alsemberg	Flanders	VLG	Provincie Vlaams-Brabant	50.7413	4.3375	4
+BE	1653	Dworp	Flanders	VLG	Provincie Vlaams-Brabant	50.7298	4.3011	4
+BE	1654	Huizingen	Flanders	VLG	Provincie Vlaams-Brabant	50.7465	4.2738	4
+BE	1670	Pepingen	Flanders	VLG	Provincie Vlaams-Brabant	50.7592	4.1598	4
+BE	1670	Heikruis	Flanders	VLG	Provincie Vlaams-Brabant	50.7351	4.1116	4
+BE	1670	Bogaarden	Flanders	VLG	Provincie Vlaams-Brabant	50.7399	4.1359	4
+BE	1671	Elingen	Flanders	VLG	Provincie Vlaams-Brabant	50.7789	4.1709	4
+BE	1673	Beert	Flanders	VLG	Provincie Vlaams-Brabant	50.741	4.181	4
+BE	1674	Bellingen	Flanders	VLG	Provincie Vlaams-Brabant	50.7409	4.1537	4
+BE	1700	Sint-Martens-Bodegem	Flanders	VLG	Provincie Vlaams-Brabant	50.8618	4.2132	4
+BE	1700	Sint-Ulriks-Kapelle	Flanders	VLG	Provincie Vlaams-Brabant	50.879	4.2188	4
+BE	1700	Dilbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.848	4.2597	4
+BE	1701	Itterbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.838	4.2495	4
+BE	1702	Groot-Bijgaarden	Flanders	VLG	Provincie Vlaams-Brabant	50.8717	4.2497	4
+BE	1703	Schepdaal	Flanders	VLG	Provincie Vlaams-Brabant	50.8384	4.1961	4
+BE	1730	Bekkerzeel	Flanders	VLG	Provincie Vlaams-Brabant	50.8854	4.2378	4
+BE	1730	Mollem	Flanders	VLG	Provincie Vlaams-Brabant	50.9312	4.2263	4
+BE	1730	Kobbegem	Flanders	VLG	Provincie Vlaams-Brabant	50.9082	4.2525	4
+BE	1730	Asse	Flanders	VLG	Provincie Vlaams-Brabant	50.9101	4.1984	4
+BE	1731	Zellik	Flanders	VLG	Provincie Vlaams-Brabant	50.8841	4.2733	4
+BE	1731	Relegem	Flanders	VLG	Provincie Vlaams-Brabant	50.8991	4.2769	4
+BE	1740	Ternat	Flanders	VLG	Provincie Vlaams-Brabant	50.8665	4.1668	4
+BE	1741	Wambeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8528	4.1617	4
+BE	1742	Sint-Katherina-Lombeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8731	4.1536	4
+BE	1745	Mazenzele	Flanders	VLG	Provincie Vlaams-Brabant	50.9425	4.1722	4
+BE	1745	Opwijk	Flanders	VLG	Provincie Vlaams-Brabant	50.9672	4.1844	4
+BE	1750	Gaasbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.7995	4.1893	4
+BE	1750	Sint-Kwintens-Lennik	Flanders	VLG	Provincie Vlaams-Brabant	50.8038	4.1549	4
+BE	1750	Sint-Martens-Lennik	Flanders	VLG	Provincie Vlaams-Brabant	50.8116	4.1697	4
+BE	1750	Lennik	Vlaanderen	VLG	Provincie Vlaams-Brabant	50.809	4.1622	4
+BE	1755	Gooik	Flanders	VLG	Provincie Vlaams-Brabant	50.7944	4.1138	4
+BE	1755	Kester	Flanders	VLG	Provincie Vlaams-Brabant	50.764	4.1206	4
+BE	1755	Oetingen	Flanders	VLG	Provincie Vlaams-Brabant	50.7732	4.0635	4
+BE	1755	Leerbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.7779	4.1194	4
+BE	1760	Pamel	Flanders	VLG	Provincie Vlaams-Brabant	50.8453	4.0713	4
+BE	1760	Onze-Lieve-Vrouw-Lombeek	Flanders	VLG	Provincie Vlaams-Brabant	50.82	4.1103	4
+BE	1760	Strijtem	Flanders	VLG	Provincie Vlaams-Brabant	50.8416	4.117	4
+BE	1760	Roosdaal	Flanders	VLG	Provincie Vlaams-Brabant	50.8333	4.0833	4
+BE	1761	Borchtlombeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8479	4.1388	4
+BE	1770	Liedekerke	Flanders	VLG	Provincie Vlaams-Brabant	50.8689	4.0874	4
+BE	1780	Wemmel	Flanders	VLG	Provincie Vlaams-Brabant	50.9081	4.3061	4
+BE	1785	Brussegem	Flanders	VLG	Provincie Vlaams-Brabant	50.9256	4.2668	4
+BE	1785	Merchtem	Flanders	VLG	Provincie Vlaams-Brabant	50.9513	4.232	4
+BE	1785	Hamme	Flanders	VLG	Provincie Vlaams-Brabant	50.9209	4.283	4
+BE	1790	Teralfene	Flanders	VLG	Provincie Vlaams-Brabant	50.8919	4.099	4
+BE	1790	Hekelgem	Flanders	VLG	Provincie Vlaams-Brabant	50.9057	4.1077	4
+BE	1790	Affligem	Flanders	VLG	Provincie Vlaams-Brabant	50.9094	4.1116	4
+BE	1790	Essene	Flanders	VLG	Provincie Vlaams-Brabant	50.9016	4.1374	4
+BE	1800	Peutie	Flanders	VLG	Provincie Vlaams-Brabant	50.93	4.4519	4
+BE	1800	Vilvoorde	Flanders	VLG	Provincie Vlaams-Brabant	50.9281	4.4294	4
+BE	1820	Steenokkerzeel	Flanders	VLG	Provincie Vlaams-Brabant	50.9185	4.5099	4
+BE	1820	Melsbroek	Flanders	VLG	Provincie Vlaams-Brabant	50.9156	4.4798	4
+BE	1820	Perk	Flanders	VLG	Provincie Vlaams-Brabant	50.9357	4.4962	4
+BE	1830	Machelen	Flanders	VLG	Provincie Vlaams-Brabant	50.9106	4.4417	4
+BE	1831	Diegem	Flanders	VLG	Provincie Vlaams-Brabant	50.8973	4.4335	4
+BE	1840	Malderen	Flanders	VLG	Provincie Vlaams-Brabant	51.0208	4.2464	4
+BE	1840	Steenhuffel	Flanders	VLG	Provincie Vlaams-Brabant	50.9954	4.2679	4
+BE	1840	Londerzeel	Flanders	VLG	Provincie Vlaams-Brabant	51.0047	4.303	4
+BE	1850	Grimbergen	Flanders	VLG	Provincie Vlaams-Brabant	50.9341	4.3721	4
+BE	1851	Humbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.968	4.3796	4
+BE	1852	Beigem	Flanders	VLG	Provincie Vlaams-Brabant	50.9491	4.3691	4
+BE	1853	Strombeek-Bever	Flanders	VLG	Provincie Vlaams-Brabant	50.9104	4.3558	4
+BE	1860	Meise	Flanders	VLG	Provincie Vlaams-Brabant	50.9393	4.3266	4
+BE	1861	Wolvertem	Flanders	VLG	Provincie Vlaams-Brabant	50.9517	4.3096	4
+BE	1880	Kapelle-op-den-Bos	Flanders	VLG	Provincie Vlaams-Brabant	51.0097	4.363	4
+BE	1880	Nieuwenrode	Flanders	VLG	Provincie Vlaams-Brabant	50.9796	4.3528	4
+BE	1880	Ramsdonk	Flanders	VLG	Provincie Vlaams-Brabant	51.015	4.3352	4
+BE	1910	Nederokkerzeel	Flanders	VLG	Provincie Vlaams-Brabant	50.9194	4.5639	4
+BE	1910	Kampenhout	Flanders	VLG	Provincie Vlaams-Brabant	50.9421	4.551	4
+BE	1910	Buken	Flanders	VLG	Provincie Vlaams-Brabant	50.9397	4.6169	4
+BE	1910	Berg	Flanders	VLG	Provincie Vlaams-Brabant	51.0079	4.3198	4
+BE	1930	Nossegem	Flanders	VLG	Provincie Vlaams-Brabant	50.8818	4.5082	4
+BE	1930	Zaventem	Flanders	VLG	Provincie Vlaams-Brabant	50.8837	4.473	4
+BE	1932	Sint-Stevens-Woluwe	Flanders	VLG	Provincie Vlaams-Brabant	50.8684	4.452	4
+BE	1933	Sterrebeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8617	4.4938	4
+BE	1950	Kraainem	Flanders	VLG	Provincie Vlaams-Brabant	50.8616	4.4695	4
+BE	1970	Wezembeek-Oppem	Flanders	VLG	Provincie Vlaams-Brabant	50.8395	4.4943	4
+BE	1980	Eppegem	Flanders	VLG	Provincie Vlaams-Brabant	50.9624	4.4551	4
+BE	1980	Zemst	Flanders	VLG	Provincie Vlaams-Brabant	50.9832	4.4608	4
+BE	1981	Hofstade	Flanders	VLG	Provincie Vlaams-Brabant	50.9913	4.4923	4
+BE	1982	Elewijt	Flanders	VLG	Provincie Vlaams-Brabant	50.9604	4.4968	4
+BE	1982	Weerde	Flanders	VLG	Provincie Vlaams-Brabant	50.9735	4.4749	4
+BE	3000	Leuven	Flanders	VLG	Provincie Vlaams-Brabant	50.8796	4.7009	4
+BE	3001	Heverlee	Flanders	VLG	Provincie Vlaams-Brabant	50.8643	4.696	4
+BE	3010	Kessel Lo	Flanders	VLG	Provincie Vlaams-Brabant	50.8855	4.7372	4
+BE	3012	Wilsele	Flanders	VLG	Provincie Vlaams-Brabant	50.8919	4.6977	4
+BE	3018	Wijgmaal	Flanders	VLG	Provincie Vlaams-Brabant	50.9267	4.7021	4
+BE	3020	Herent	Flanders	VLG	Provincie Vlaams-Brabant	50.9086	4.6706	4
+BE	3020	Veltem-Beisem	Flanders	VLG	Provincie Vlaams-Brabant	50.9081	4.6191	4
+BE	3020	Winksele	Flanders	VLG	Provincie Vlaams-Brabant	50.8986	4.6461	4
+BE	3040	Sint-Agatha-Rode	Flanders	VLG	Provincie Vlaams-Brabant	50.786	4.631	4
+BE	3040	Ottenburg	Flanders	VLG	Provincie Vlaams-Brabant	50.7516	4.6164	4
+BE	3040	Loonbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8094	4.6097	4
+BE	3040	Huldenberg	Flanders	VLG	Provincie Vlaams-Brabant	50.7894	4.5831	4
+BE	3040	Neerijse	Flanders	VLG	Provincie Vlaams-Brabant	50.8172	4.6236	4
+BE	3050	Oud-Heverlee	Flanders	VLG	Provincie Vlaams-Brabant	50.8352	4.6642	4
+BE	3051	Sint-Joris-Weert	Flanders	VLG	Provincie Vlaams-Brabant	50.8023	4.6526	4
+BE	3052	Blanden	Flanders	VLG	Provincie Vlaams-Brabant	50.8262	4.7102	4
+BE	3053	Haasrode	Flanders	VLG	Provincie Vlaams-Brabant	50.8317	4.7295	4
+BE	3054	Vaalbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8262	4.6898	4
+BE	3060	Bertem	Flanders	VLG	Provincie Vlaams-Brabant	50.864	4.6292	4
+BE	3060	Korbeek-Dijle	Flanders	VLG	Provincie Vlaams-Brabant	50.8381	4.6379	4
+BE	3061	Leefdaal	Flanders	VLG	Provincie Vlaams-Brabant	50.8476	4.5894	4
+BE	3070	Kortenberg	Flanders	VLG	Provincie Vlaams-Brabant	50.8898	4.5435	4
+BE	3071	Erps-Kwerps	Flanders	VLG	Provincie Vlaams-Brabant	50.9012	4.5598	4
+BE	3078	Everberg	Flanders	VLG	Provincie Vlaams-Brabant	50.8768	4.5698	4
+BE	3078	Meerbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8821	4.5897	4
+BE	3080	Tervuren	Flanders	VLG	Provincie Vlaams-Brabant	50.8237	4.5142	4
+BE	3080	Duisburg	Flanders	VLG	Provincie Vlaams-Brabant	50.8158	4.5553	4
+BE	3080	Vossem	Flanders	VLG	Provincie Vlaams-Brabant	50.8363	4.5604	4
+BE	3090	Overijse	Flanders	VLG	Provincie Vlaams-Brabant	50.7744	4.5346	4
+BE	3110	Rotselaar	Flanders	VLG	Provincie Vlaams-Brabant	50.953	4.7167	4
+BE	3111	Wezemaal	Flanders	VLG	Provincie Vlaams-Brabant	50.9485	4.7554	4
+BE	3118	Werchter	Flanders	VLG	Provincie Vlaams-Brabant	50.9731	4.7012	4
+BE	3120	Tremelo	Flanders	VLG	Provincie Vlaams-Brabant	50.9923	4.7081	4
+BE	3128	Baal	Flanders	VLG	Provincie Vlaams-Brabant	50.9955	4.7532	4
+BE	3130	Betekom	Flanders	VLG	Provincie Vlaams-Brabant	50.9868	4.7819	4
+BE	3130	Begijnendijk	Flanders	VLG	Provincie Vlaams-Brabant	51.0194	4.7838	4
+BE	3140	Keerbergen	Flanders	VLG	Provincie Vlaams-Brabant	51.003	4.6343	4
+BE	3150	Wespelaar	Flanders	VLG	Provincie Vlaams-Brabant	50.9608	4.6398	4
+BE	3150	Haacht	Flanders	VLG	Provincie Vlaams-Brabant	50.9774	4.6378	4
+BE	3150	Tildonk	Flanders	VLG	Provincie Vlaams-Brabant	50.9438	4.6448	4
+BE	3190	Boortmeerbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.9793	4.5744	4
+BE	3191	Hever	Flanders	VLG	Provincie Vlaams-Brabant	50.9954	4.5513	4
+BE	3200	Aarschot	Flanders	VLG	Provincie Vlaams-Brabant	50.9871	4.8369	4
+BE	3200	Gelrode	Flanders	VLG	Provincie Vlaams-Brabant	50.9663	4.8041	4
+BE	3201	Langdorp	Flanders	VLG	Provincie Vlaams-Brabant	50.9956	4.8717	4
+BE	3202	Rillaar	Flanders	VLG	Provincie Vlaams-Brabant	50.9738	4.8918	4
+BE	3210	Linden	Flanders	VLG	Provincie Vlaams-Brabant	50.8949	4.7703	4
+BE	3210	Lubbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8828	4.839	4
+BE	3211	Binkom	Flanders	VLG	Provincie Vlaams-Brabant	50.8716	4.8841	4
+BE	3212	Pellenberg	Flanders	VLG	Provincie Vlaams-Brabant	50.8724	4.7939	4
+BE	3220	Sint-Pieters-Rode	Flanders	VLG	Provincie Vlaams-Brabant	50.9325	4.8225	4
+BE	3220	Kortrijk-Dutsel	Flanders	VLG	Provincie Vlaams-Brabant	50.9268	4.808	4
+BE	3220	Holsbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.921	4.7575	4
+BE	3221	Nieuwrode	Flanders	VLG	Provincie Vlaams-Brabant	50.95	4.8333	4
+BE	3270	Scherpenheuvel	Flanders	VLG	Provincie Vlaams-Brabant	50.9807	4.9755	4
+BE	3270	Scherpenheuvel-Zichem	Vlaanderen	VLG	Provincie Vlaams-Brabant	51.0104	4.9749	4
+BE	3271	Averbode	Flanders	VLG	Provincie Vlaams-Brabant	51.0289	4.9807	4
+BE	3271	Zichem	Flanders	VLG	Provincie Vlaams-Brabant	51.0019	4.9832	4
+BE	3272	Messelbroek	Flanders	VLG	Provincie Vlaams-Brabant	50.9955	4.9366	4
+BE	3272	Testelt	Flanders	VLG	Provincie Vlaams-Brabant	51.0108	4.9531	4
+BE	3300	Hakendover	Flanders	VLG	Provincie Vlaams-Brabant	50.7959	4.9823	4
+BE	3300	Kumtich	Flanders	VLG	Provincie Vlaams-Brabant	50.821	4.8872	4
+BE	3300	Bost	Flanders	VLG	Provincie Vlaams-Brabant	50.8449	4.8131	4
+BE	3300	Vissenaken	Flanders	VLG	Provincie Vlaams-Brabant	50.8385	4.9049	4
+BE	3300	Oplinter	Flanders	VLG	Provincie Vlaams-Brabant	50.8302	4.99	4
+BE	3300	Oorbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.7991	4.8923	4
+BE	3300	Sint-Margriete-Houtem	Flanders	VLG	Provincie Vlaams-Brabant	50.8288	4.958	4
+BE	3300	Tienen	Flanders	VLG	Provincie Vlaams-Brabant	50.8074	4.9378	4
+BE	3300	Goetsenhoven	Flanders	VLG	Provincie Vlaams-Brabant	50.7688	4.9516	4
+BE	3320	Hoegaarden	Flanders	VLG	Provincie Vlaams-Brabant	50.7756	4.8895	4
+BE	3320	Meldert	Flanders	VLG	Provincie Vlaams-Brabant	50.7881	4.8378	4
+BE	3321	Outgaarden	Flanders	VLG	Provincie Vlaams-Brabant	50.7667	4.9193	4
+BE	3360	Bierbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8288	4.7595	4
+BE	3360	Opvelp	Flanders	VLG	Provincie Vlaams-Brabant	50.8102	4.7935	4
+BE	3360	Korbeek-Lo	Flanders	VLG	Provincie Vlaams-Brabant	50.8603	4.7627	4
+BE	3360	Lovenjoel	Flanders	VLG	Provincie Vlaams-Brabant	50.8585	4.7809	4
+BE	3370	Willebringen	Flanders	VLG	Provincie Vlaams-Brabant	50.8124	4.8439	4
+BE	3370	Neervelp	Flanders	VLG	Provincie Vlaams-Brabant	50.8216	4.8094	4
+BE	3370	Kerkom	Flanders	VLG	Provincie Vlaams-Brabant	50.8557	4.8742	4
+BE	3370	Roosbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8361	4.8628	4
+BE	3370	Boutersem	Flanders	VLG	Provincie Vlaams-Brabant	50.8351	4.8345	4
+BE	3370	Vertrijk	Flanders	VLG	Provincie Vlaams-Brabant	50.8293	4.8345	4
+BE	3380	Glabbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8727	4.9562	4
+BE	3380	Bunsbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.8417	4.9452	4
+BE	3381	Kapellen	Flanders	VLG	Provincie Vlaams-Brabant	50.8859	4.9517	4
+BE	3384	Attenrode	Flanders	VLG	Provincie Vlaams-Brabant	50.8778	4.9244	4
+BE	3390	Tielt	Flanders	VLG	Provincie Vlaams-Brabant	50.9421	4.9051	4
+BE	3390	Houwaart	Flanders	VLG	Provincie Vlaams-Brabant	50.9337	4.8599	4
+BE	3390	Sint-Joris-Winge	Flanders	VLG	Provincie Vlaams-Brabant	50.9045	4.8749	4
+BE	3390	Tielt-Winge	Vlaanderen	VLG	Provincie Vlaams-Brabant	50.9174	4.8837	4
+BE	3391	Meensel-Kiezegem	Flanders	VLG	Provincie Vlaams-Brabant	50.8962	4.925	4
+BE	3404	Attenhoven	Flanders	VLG	Provincie Vlaams-Brabant	50.9132	4.7294	4
+BE	3460	Bekkevoort	Flanders	VLG	Provincie Vlaams-Brabant	50.9407	4.969	4
+BE	3461	Molenbeek-Wersbeek	Flanders	VLG	Provincie Vlaams-Brabant	50.9195	4.9476	4
+BE	3470	Sint-Margriete-Houtem	Flanders	VLG	Provincie Vlaams-Brabant	50.8288	4.958	4
+BE	3471	Hoeleden	Flanders	VLG	Provincie Vlaams-Brabant	50.8666	4.9854	4
+BE	3472	Kersbeek-Miskom	Flanders	VLG	Provincie Vlaams-Brabant	50.8854	4.9958	4
+BE	2070	Burcht	Flanders	VLG	East Flanders	51.2039	4.3429	4
+BE	2070	Zwijndrecht	Flanders	VLG	East Flanders	51.2198	4.3266	4
+BE	9041	Oostakker	Flanders	VLG	East Flanders	51.1012	3.7695	4
+BE	9042	Desteldonk	Flanders	VLG	East Flanders	51.1219	3.787	4
+BE	9042	Sint-Kruis-Winkel	Flanders	VLG	East Flanders	51.1558	3.8163	4
+BE	9042	Mendonk	Flanders	VLG	East Flanders	51.147	3.8212	4
+BE	9050	Gentbrugge	Flanders	VLG	East Flanders	51.0369	3.7651	4
+BE	9060	Zelzate	Flanders	VLG	East Flanders	51.1896	3.8078	4
+BE	9070	Heusden	Flanders	VLG	East Flanders	51.0281	3.8043	4
+BE	9070	Destelbergen	Flanders	VLG	East Flanders	51.0595	3.799	4
+BE	9080	Beervelde	Flanders	VLG	East Flanders	51.083	3.8864	4
+BE	9080	Zaffelare	Flanders	VLG	East Flanders	51.1338	3.8636	4
+BE	9080	Zeveneken	Flanders	VLG	East Flanders	51.1078	3.8905	4
+BE	9080	Lochristi	Flanders	VLG	East Flanders	51.0964	3.8319	4
+BE	9090	Gontrode	Flanders	VLG	East Flanders	50.9838	3.7976	4
+BE	9090	Melle	Flanders	VLG	East Flanders	51.0023	3.8053	4
+BE	9100	Sint-Niklaas	Flanders	VLG	East Flanders	51.1651	4.1437	4
+BE	9100	Nieuwkerken-Waas	Flanders	VLG	East Flanders	51.1936	4.1778	4
+BE	9111	Belsele	Flanders	VLG	East Flanders	51.146	4.0886	4
+BE	9112	Sinaai-Waas	Flanders	VLG	East Flanders	51.1579	4.0409	4
+BE	9120	Melsele	Flanders	VLG	East Flanders	51.2229	4.282	4
+BE	9120	Beveren-Waas	Flanders	VLG	East Flanders	51.2119	4.2563	4
+BE	9120	Haasdonk	Flanders	VLG	East Flanders	51.1815	4.2414	4
+BE	9120	Vrasene	Flanders	VLG	East Flanders	51.221	4.1909	4
+BE	9140	Temse	Flanders	VLG	East Flanders	51.1279	4.2137	4
+BE	9140	Steendorp	Flanders	VLG	East Flanders	51.1268	4.2703	4
+BE	9140	Tielrode	Flanders	VLG	East Flanders	51.113	4.1771	4
+BE	9140	Elversele	Flanders	VLG	East Flanders	51.1181	4.149	4
+BE	9150	Rupelmonde	Flanders	VLG	East Flanders	51.1293	4.2943	4
+BE	9150	Bazel	Flanders	VLG	East Flanders	51.1474	4.3013	4
+BE	9150	Kruibeke	Flanders	VLG	East Flanders	51.1705	4.3144	4
+BE	9160	Eksaarde	Flanders	VLG	East Flanders	51.1488	3.9681	4
+BE	9160	Daknam	Flanders	VLG	East Flanders	51.1258	3.9824	4
+BE	9160	Lokeren	Flanders	VLG	East Flanders	51.1036	3.9934	4
+BE	9170	Sint-Pauwels	Flanders	VLG	East Flanders	51.1939	4.0965	4
+BE	9170	Sint-Gillis-Waas	Flanders	VLG	East Flanders	51.2191	4.1237	4
+BE	9180	Moerbeke-Waas	Flanders	VLG	East Flanders	51.1741	3.93	4
+BE	9185	Wachtebeke	Flanders	VLG	East Flanders	51.1685	3.8718	4
+BE	9190	Kemzeke	Flanders	VLG	East Flanders	51.2098	4.0743	4
+BE	9190	Stekene	Flanders	VLG	East Flanders	51.2099	4.0365	4
+BE	9200	Grembergen	Flanders	VLG	East Flanders	51.0541	4.1046	4
+BE	9200	Baasrode	Flanders	VLG	East Flanders	51.0381	4.1546	4
+BE	9200	Dendermonde	Flanders	VLG	East Flanders	51.0287	4.1011	4
+BE	9200	Appels	Flanders	VLG	East Flanders	51.0322	4.0614	4
+BE	9200	Sint-Gillis-Dendermonde	Flanders	VLG	East Flanders	51.019	4.1115	4
+BE	9200	Mespelare	Flanders	VLG	East Flanders	50.9961	4.0688	4
+BE	9200	Oudegem	Flanders	VLG	East Flanders	51.0102	4.0619	4
+BE	9200	Schoonaarde	Flanders	VLG	East Flanders	51.0039	4.0152	4
+BE	9220	Hamme	Flanders	VLG	East Flanders	51.0982	4.137	4
+BE	9220	Moerzeke	Flanders	VLG	East Flanders	51.0691	4.1614	4
+BE	9230	Massemen	Flanders	VLG	East Flanders	50.9809	3.8739	4
+BE	9230	Westrem	Flanders	VLG	East Flanders	50.9691	3.862	4
+BE	9230	Wetteren	Flanders	VLG	East Flanders	51.0053	3.8834	4
+BE	9240	Zele	Flanders	VLG	East Flanders	51.0657	4.0403	4
+BE	9250	Waasmunster	Flanders	VLG	East Flanders	51.1057	4.0857	4
+BE	9255	Opdorp	Flanders	VLG	East Flanders	51.0281	4.218	4
+BE	9255	Buggenhout	Flanders	VLG	East Flanders	51.0159	4.2017	4
+BE	9260	Schellebelle	Flanders	VLG	East Flanders	51.0109	3.9085	4
+BE	9260	Wichelen	Flanders	VLG	East Flanders	51.0053	3.9768	4
+BE	9260	Serskamp	Flanders	VLG	East Flanders	50.9885	3.9266	4
+BE	9270	Laarne	Flanders	VLG	East Flanders	51.0308	3.8508	4
+BE	9270	Kalken	Flanders	VLG	East Flanders	51.0384	3.9186	4
+BE	9280	Denderbelle	Flanders	VLG	East Flanders	51.0014	4.0907	4
+BE	9280	Lebbeke	Flanders	VLG	East Flanders	51.0046	4.1346	4
+BE	9280	Wieze	Flanders	VLG	East Flanders	50.9769	4.0788	4
+BE	9290	Uitbergen	Flanders	VLG	East Flanders	51.0215	3.9551	4
+BE	9290	Overmere	Flanders	VLG	East Flanders	51.0469	3.9466	4
+BE	9290	Berlare	Flanders	VLG	East Flanders	51.0333	4	4
+BE	9300	Aalst	Flanders	VLG	East Flanders	50.936	4.0355	4
+BE	9308	Hofstade	Flanders	VLG	East Flanders	50.9613	4.0266	4
+BE	9308	Gijzegem	Flanders	VLG	East Flanders	50.986	4.0494	4
+BE	9310	Baardegem	Flanders	VLG	East Flanders	50.9548	4.142	4
+BE	9310	Meldert	Flanders	VLG	East Flanders	50.9345	4.135	4
+BE	9310	Moorsel	Flanders	VLG	East Flanders	50.9474	4.0983	4
+BE	9310	Herdersem	Flanders	VLG	East Flanders	50.9719	4.0667	4
+BE	9320	Nieuwerkerken	Flanders	VLG	East Flanders	50.9239	4.0043	4
+BE	9320	Erembodegem	Flanders	VLG	East Flanders	50.919	4.0504	4
+BE	9340	Wanzele	Flanders	VLG	East Flanders	50.9742	3.9564	4
+BE	9340	Lede	Flanders	VLG	East Flanders	50.9663	3.9859	4
+BE	9340	Smetlede	Flanders	VLG	East Flanders	50.9662	3.928	4
+BE	9340	Oordegem	Flanders	VLG	East Flanders	50.9573	3.902	4
+BE	9340	Impe	Flanders	VLG	East Flanders	50.9605	3.9501	4
+BE	9400	Okegem	Flanders	VLG	East Flanders	50.8556	4.0552	4
+BE	9400	Voorde	Flanders	VLG	East Flanders	50.8231	3.9493	4
+BE	9400	Lieferinge	Flanders	VLG	East Flanders	50.7925	4.0519	4
+BE	9400	Denderwindeke	Flanders	VLG	East Flanders	50.7973	4.0251	4
+BE	9400	Ninove	Flanders	VLG	East Flanders	50.8278	4.0266	4
+BE	9400	Nederhasselt	Flanders	VLG	East Flanders	50.8465	3.975	4
+BE	9400	Appelterre-Eichem	Flanders	VLG	East Flanders	50.816	3.9781	4
+BE	9401	Pollare	Flanders	VLG	East Flanders	50.8171	4.006	4
+BE	9402	Meerbeke	Flanders	VLG	East Flanders	50.8244	4.0367	4
+BE	9403	Neigem	Flanders	VLG	East Flanders	50.8027	4.0599	4
+BE	9404	Aspelare	Flanders	VLG	East Flanders	50.8419	3.9574	4
+BE	9406	Outer	Flanders	VLG	East Flanders	50.8419	3.9987	4
+BE	9420	Mere	Flanders	VLG	East Flanders	50.9	3.8667	4
+BE	9420	Erpe-Mere	Vlaanderen	VLG	East Flanders	50.9215	3.932	3
+BE	9420	Ottergem	Flanders	VLG	East Flanders	50.9342	3.9471	4
+BE	9420	Erondegem	Flanders	VLG	East Flanders	50.9412	3.9561	4
+BE	9420	Aaigem	Flanders	VLG	East Flanders	50.8892	3.9367	4
+BE	9420	Burst	Flanders	VLG	East Flanders	50.915	3.9164	4
+BE	9420	Vlekkem	Flanders	VLG	East Flanders	50.9359	3.9306	4
+BE	9420	Erpe	Flanders	VLG	East Flanders	50.9357	3.9722	4
+BE	9420	Bambrugge	Flanders	VLG	East Flanders	50.9212	3.9299	4
+BE	9450	Haaltert	Flanders	VLG	East Flanders	50.9063	4.0009	4
+BE	9450	Denderhoutem	Flanders	VLG	East Flanders	50.8723	4.0182	4
+BE	9450	Heldergem	Flanders	VLG	East Flanders	50.878	3.9579	4
+BE	9451	Kerksken	Flanders	VLG	East Flanders	50.8907	3.9948	4
+BE	9470	Denderleeuw	Flanders	VLG	East Flanders	50.8851	4.076	4
+BE	9472	Iddergem	Flanders	VLG	East Flanders	50.8763	4.0443	4
+BE	9473	Welle	Flanders	VLG	East Flanders	50.8988	4.056	4
+BE	9500	Nederboelare	Flanders	VLG	East Flanders	50.776	3.8715	4
+BE	9500	Zarlardinge	Flanders	VLG	East Flanders	50.7621	3.8285	4
+BE	9500	Overboelare	Flanders	VLG	East Flanders	50.7638	3.8637	4
+BE	9500	Goeferdinge	Flanders	VLG	East Flanders	50.7661	3.8398	4
+BE	9500	Geraardsbergen	Flanders	VLG	East Flanders	50.7734	3.8822	4
+BE	9500	Ophasselt	Flanders	VLG	East Flanders	50.8173	3.8929	4
+BE	9500	Moerbeke	Flanders	VLG	East Flanders	50.7525	3.9172	4
+BE	9500	Viane	Flanders	VLG	East Flanders	50.7423	3.9248	4
+BE	9500	Onkerzele	Flanders	VLG	East Flanders	50.7821	3.9114	4
+BE	9506	Schendelbeke	Flanders	VLG	East Flanders	50.7987	3.8988	4
+BE	9506	Idegem	Flanders	VLG	East Flanders	50.8018	3.926	4
+BE	9506	Waarbeke	Flanders	VLG	East Flanders	50.7776	3.968	4
+BE	9506	Zandbergen	Flanders	VLG	East Flanders	50.8028	3.9664	4
+BE	9506	Smeerebbe-Vloerzegem	Flanders	VLG	East Flanders	50.817	3.9277	4
+BE	9506	Nieuwenhove	Flanders	VLG	East Flanders	50.7889	3.993	4
+BE	9506	Grimminge	Flanders	VLG	East Flanders	50.7943	3.952	4
+BE	9520	Bavegem	Flanders	VLG	East Flanders	50.9444	3.865	4
+BE	9520	Vlierzele	Flanders	VLG	East Flanders	50.9317	3.8959	4
+BE	9520	Oombergen	Flanders	VLG	East Flanders	50.8986	3.8334	4
+BE	9520	Zonnegem	Flanders	VLG	East Flanders	50.9268	3.9087	4
+BE	9520	Sint-Lievens-Houtem	Flanders	VLG	East Flanders	50.9197	3.8623	4
+BE	9521	Letterhoutem	Flanders	VLG	East Flanders	50.9277	3.8797	4
+BE	9550	Hillegem	Flanders	VLG	East Flanders	50.8957	3.8531	4
+BE	9550	Steenhuize-Wijnhuize	Flanders	VLG	East Flanders	50.8397	3.8881	4
+BE	9550	Herzele	Flanders	VLG	East Flanders	50.8868	3.8901	4
+BE	9550	Sint-Lievens-Esse	Flanders	VLG	East Flanders	50.8566	3.8879	4
+BE	9550	Woubrechtegem	Flanders	VLG	East Flanders	50.8736	3.9158	4
+BE	9550	Sint-Antelinks	Flanders	VLG	East Flanders	50.8498	3.9265	4
+BE	9551	Ressegem	Flanders	VLG	East Flanders	50.8911	3.9113	4
+BE	9552	Borsbeke	Flanders	VLG	East Flanders	50.9063	3.89	4
+BE	9570	Deftinge	Flanders	VLG	East Flanders	50.7866	3.8398	4
+BE	9570	Lierde	Vlaanderen	VLG	East Flanders	50.8041	3.844	3
+BE	9570	Sint-Maria-Lierde	Flanders	VLG	East Flanders	50.8217	3.8481	4
+BE	9571	Hemelveerdegem	Flanders	VLG	East Flanders	50.8073	3.8576	4
+BE	9572	Sint-Martens-Lierde	Flanders	VLG	East Flanders	50.8037	3.8254	4
+BE	9620	Leeuwergem	Flanders	VLG	East Flanders	50.8872	3.8116	4
+BE	9620	Sint-Maria-Oudenhove	Flanders	VLG	East Flanders	50.8336	3.7956	4
+BE	9620	Strijpen	Flanders	VLG	East Flanders	50.868	3.788	4
+BE	9620	Grotenberge	Flanders	VLG	East Flanders	50.8733	3.8228	4
+BE	9620	Oombergen	Flanders	VLG	East Flanders	50.8986	3.8334	4
+BE	9620	Erwetegem	Flanders	VLG	East Flanders	50.8555	3.8144	4
+BE	9620	Sint-Goriks-Oudenhove	Flanders	VLG	East Flanders	50.8528	3.7861	4
+BE	9620	Godveerdegem	Flanders	VLG	East Flanders	50.8593	3.8209	4
+BE	9620	Elene	Flanders	VLG	East Flanders	50.89	3.81	4
+BE	9620	Velzeke-Ruddershove	Flanders	VLG	East Flanders	50.8829	3.7829	4
+BE	9620	Zottegem	Flanders	VLG	East Flanders	50.8696	3.8105	4
+BE	9630	Roborst	Flanders	VLG	East Flanders	50.8666	3.753	4
+BE	9630	Hundelgem	Flanders	VLG	East Flanders	50.8889	3.7512	4
+BE	9630	Rozebeke	Flanders	VLG	East Flanders	50.8495	3.7522	4
+BE	9660	Brakel	Flanders	VLG	East Flanders	50.801	3.7626	4
+BE	9660	Nederbrakel	Flanders	VLG	East Flanders	50.801	3.7626	4
+BE	9660	Michelbeke	Flanders	VLG	East Flanders	50.8355	3.7625	4
+BE	9660	Everbeek	Flanders	VLG	East Flanders	50.7626	3.8085	4
+BE	9661	Parike	Flanders	VLG	East Flanders	50.7849	3.7975	4
+BE	9820	Lemberge	Flanders	VLG	East Flanders	50.9763	3.7705	4
+BE	9820	Bottelare	Flanders	VLG	East Flanders	50.9641	3.7549	4
+BE	9860	Moortsele	Flanders	VLG	East Flanders	50.9586	3.7775	4
+BE	9860	Gijzenzele	Flanders	VLG	East Flanders	50.971	3.817	4
+BE	9860	Scheldewindeke	Flanders	VLG	East Flanders	50.9344	3.7866	4
+BE	9860	Landskouter	Flanders	VLG	East Flanders	50.9695	3.7934	4
+BE	9860	Balegem	Flanders	VLG	East Flanders	50.9257	3.7908	4
+BE	9860	Oosterzele	Flanders	VLG	East Flanders	50.9526	3.7983	4
+BE	9960	Assenede	Flanders	VLG	East Flanders	51.226	3.7509	4
+BE	1300	Wavre	Wallonia	WAL	Province du Brabant Wallon	50.7172	4.6014	4
+BE	1300	Limal	Wallonia	WAL	Province du Brabant Wallon	50.6948	4.5754	4
+BE	1301	Bierges	Wallonia	WAL	Province du Brabant Wallon	50.7114	4.5866	4
+BE	1310	La Hulpe	Wallonia	WAL	Province du Brabant Wallon	50.7309	4.4858	4
+BE	1315	Piétrebais	Wallonia	WAL	Province du Brabant Wallon	50.7278	4.7645	4
+BE	1315	Opprebais	Wallonia	WAL	Province du Brabant Wallon	50.68	4.7978	4
+BE	1315	Incourt	Wallonia	WAL	Province du Brabant Wallon	50.6915	4.7982	4
+BE	1315	Roux-Miroir	Wallonia	WAL	Province du Brabant Wallon	50.7086	4.7827	4
+BE	1315	Glimes	Wallonia	WAL	Province du Brabant Wallon	50.68	4.8371	4
+BE	1320	Hamme-Mille	Wallonia	WAL	Province du Brabant Wallon	50.7802	4.7173	4
+BE	1320	Beauvechain	Wallonia	WAL	Province du Brabant Wallon	50.782	4.7718	4
+BE	1320	L'Ecluse	Wallonia	WAL	Province du Brabant Wallon	50.773	4.8314	4
+BE	1320	Nodebais	Wallonia	WAL	Province du Brabant Wallon	50.7728	4.7369	4
+BE	1320	Tourinnes-la-Grosse	Wallonia	WAL	Province du Brabant Wallon	50.783	4.7444	4
+BE	1325	Chaumont-Gistoux	Wallonia	WAL	Province du Brabant Wallon	50.6775	4.7212	4
+BE	1325	Bonlez	Wallonia	WAL	Province du Brabant Wallon	50.7021	4.6886	4
+BE	1325	Dion-Valmont	Wallonia	WAL	Province du Brabant Wallon	50.7082	4.6677	4
+BE	1325	Corroy-le-Grand	Wallonia	WAL	Province du Brabant Wallon	50.6631	4.674	4
+BE	1325	Longueville	Wallonia	WAL	Province du Brabant Wallon	50.7024	4.7401	4
+BE	1330	Rixensart	Wallonia	WAL	Province du Brabant Wallon	50.7123	4.5253	4
+BE	1331	Rosières	Wallonia	WAL	Province du Brabant Wallon	50.731	4.5447	4
+BE	1332	Genval	Wallonia	WAL	Province du Brabant Wallon	50.7216	4.4938	4
+BE	1340	Ottignies	Wallonia	WAL	Province du Brabant Wallon	50.6653	4.5668	4
+BE	1340	Ottignies-Louvain-La-Neuve	Wallonie	WAL	Province du Brabant Wallon	50.6671	4.5502	4
+BE	1341	Céroux-Mousty	Wallonia	WAL	Province du Brabant Wallon	50.6609	4.5207	4
+BE	1342	Limelette	Wallonia	WAL	Province du Brabant Wallon	50.6843	4.5719	4
+BE	1348	Louvain-la-Neuve	Wallonia	WAL	Province du Brabant Wallon	50.6683	4.6144	4
+BE	1350	Marilles	Wallonia	WAL	Province du Brabant Wallon	50.7072	4.9527	4
+BE	1350	Jandrain-Jandrenouille	Wallonia	WAL	Province du Brabant Wallon	50.6718	4.978	4
+BE	1350	Jauche	Wallonia	WAL	Province du Brabant Wallon	50.6814	4.9556	4
+BE	1350	Folx-les-Caves	Wallonia	WAL	Province du Brabant Wallon	50.6612	4.9378	4
+BE	1350	Noduwez	Wallonia	WAL	Province du Brabant Wallon	50.7286	4.9678	4
+BE	1350	Orp-Jauche	Wallonie	WAL	Province du Brabant Wallon	50.6839	4.9493	4
+BE	1350	Enines	Wallonia	WAL	Province du Brabant Wallon	50.6943	4.9269	4
+BE	1350	Orp-le-Grand	Wallonia	WAL	Province du Brabant Wallon	50.7033	4.9891	4
+BE	1357	Hélécine	Wallonie	WAL	Province du Brabant Wallon	50.739	4.6983	4
+BE	1357	Linsmeau	Wallonia	WAL	Province du Brabant Wallon	50.7356	4.9998	4
+BE	1357	Neerheylissem	Wallonia	WAL	Province du Brabant Wallon	50.7584	4.9883	4
+BE	1357	Opheylissem	Wallonia	WAL	Province du Brabant Wallon	50.7471	4.9769	4
+BE	1360	Malèves-Sainte-Marie-Wastinnes	Wallonia	WAL	Province du Brabant Wallon	50.6388	4.7947	3
+BE	1360	Perwez	Wallonia	WAL	Province du Brabant Wallon	50.6243	4.8135	4
+BE	1360	Orbais	Wallonia	WAL	Province du Brabant Wallon	50.638	4.7635	4
+BE	1360	Thorembais-les-Béguines	Wallonia	WAL	Province du Brabant Wallon	50.6582	4.8175	4
+BE	1360	Thorembais-Saint-Trond	Wallonia	WAL	Province du Brabant Wallon	50.6349	4.7841	4
+BE	1367	Grand-Rosière-Hottomont	Wallonia	WAL	Province du Brabant Wallon	50.6319	4.8656	4
+BE	1367	Geest-Gérompont-Petit-Rosière	Wallonia	WAL	Province du Brabant Wallon	50.6404	4.8587	4
+BE	1367	Gérompont	Wallonia	WAL	Province du Brabant Wallon	50.6481	4.8814	4
+BE	1367	Mont-Saint-André	Wallonia	WAL	Province du Brabant Wallon	50.6563	4.8661	4
+BE	1367	Autre-Eglise	Wallonia	WAL	Province du Brabant Wallon	50.6692	4.9038	4
+BE	1367	Ramillies	Wallonia	WAL	Province du Brabant Wallon	50.6339	4.9012	4
+BE	1367	Huppaye	Wallonia	WAL	Province du Brabant Wallon	50.6936	4.8942	4
+BE	1367	Bomal	Wallonia	WAL	Province du Brabant Wallon	50.6701	4.8732	4
+BE	1370	Saint-Remy-Geest	Wallonia	WAL	Province du Brabant Wallon	50.7469	4.8585	4
+BE	1370	Zétrud-Lumay	Wallonia	WAL	Province du Brabant Wallon	50.7571	4.8871	4
+BE	1370	Mélin	Wallonia	WAL	Province du Brabant Wallon	50.74	4.8288	4
+BE	1370	Lathuy	Wallonia	WAL	Province du Brabant Wallon	50.7246	4.8262	4
+BE	1370	Piétrain	Wallonia	WAL	Province du Brabant Wallon	50.7253	4.9203	4
+BE	1370	Jauchelette	Wallonia	WAL	Province du Brabant Wallon	50.6867	4.8436	4
+BE	1370	Jodoigne	Wallonia	WAL	Province du Brabant Wallon	50.7236	4.8691	4
+BE	1370	Jodoigne-Souveraine	Wallonia	WAL	Province du Brabant Wallon	50.7094	4.8376	4
+BE	1370	Dongelberg	Wallonia	WAL	Province du Brabant Wallon	50.7034	4.82	4
+BE	1370	Saint-Jean-Geest	Wallonia	WAL	Province du Brabant Wallon	50.7401	4.8965	4
+BE	1380	Maransart	Wallonia	WAL	Province du Brabant Wallon	50.6597	4.4669	4
+BE	1380	Lasne-Chapelle-Saint-Lambert	Wallonia	WAL	Province du Brabant Wallon	50.693	4.501	4
+BE	1380	Lasne	Wallonie	WAL	Province du Brabant Wallon	50.6875	4.4816	4
+BE	1380	Ohain	Wallonia	WAL	Province du Brabant Wallon	50.6988	4.4698	4
+BE	1380	Couture-Saint-Germain	Wallonia	WAL	Province du Brabant Wallon	50.6748	4.4726	4
+BE	1380	Plancenoit	Wallonia	WAL	Province du Brabant Wallon	50.6623	4.4283	4
+BE	1390	Biez	Wallonia	WAL	Province du Brabant Wallon	50.7237	4.7136	4
+BE	1390	Bossut-Gottechain	Wallonia	WAL	Province du Brabant Wallon	50.7582	4.6951	4
+BE	1390	Archennes	Wallonia	WAL	Province du Brabant Wallon	50.7526	4.6696	4
+BE	1390	Nethen	Wallonia	WAL	Province du Brabant Wallon	50.7832	4.675	4
+BE	1390	Grez-Doiceau	Wallonia	WAL	Province du Brabant Wallon	50.739	4.6983	4
+BE	1400	Nivelles	Wallonia	WAL	Province du Brabant Wallon	50.5983	4.3285	4
+BE	1400	Monstreux	Wallonia	WAL	Province du Brabant Wallon	50.5982	4.2894	4
+BE	1401	Baulers	Wallonia	WAL	Province du Brabant Wallon	50.6133	4.3528	4
+BE	1402	Thines	Wallonia	WAL	Province du Brabant Wallon	50.5968	4.369	4
+BE	1404	Bornival	Wallonia	WAL	Province du Brabant Wallon	50.6019	4.2765	4
+BE	1410	Waterloo	Wallonia	WAL	Province du Brabant Wallon	50.7147	4.3991	4
+BE	1420	Braine-l'Alleud	Wallonia	WAL	Province du Brabant Wallon	50.6836	4.3678	4
+BE	1421	Ophain-Bois-Seigneur-Isaac	Wallonia	WAL	Province du Brabant Wallon	50.6665	4.3487	4
+BE	1428	Lillois-Witterzée	Wallonia	WAL	Province du Brabant Wallon	50.6455	4.3668	4
+BE	1430	Rebecq	Wallonie	WAL	Province du Brabant Wallon	50.666	4.132	4
+BE	1430	Bierghes	Wallonia	WAL	Province du Brabant Wallon	50.6958	4.1192	4
+BE	1430	Quenast	Wallonia	WAL	Province du Brabant Wallon	50.6696	4.1566	4
+BE	1430	Rebecq-Rognon	Wallonia	WAL	Province du Brabant Wallon	50.6515	4.1068	4
+BE	1435	Mont-Saint-Guibert	Wallonia	WAL	Province du Brabant Wallon	50.6343	4.6106	4
+BE	1435	Corbais	Wallonia	WAL	Province du Brabant Wallon	50.6461	4.6559	4
+BE	1435	Hévillers	Wallonia	WAL	Province du Brabant Wallon	50.6233	4.6173	4
+BE	1440	Wauthier-Braine	Wallonia	WAL	Province du Brabant Wallon	50.6818	4.2985	4
+BE	1440	Braine-le-Château	Wallonia	WAL	Province du Brabant Wallon	50.6799	4.2739	4
+BE	1450	Gentinnes	Wallonia	WAL	Province du Brabant Wallon	50.5784	4.607	4
+BE	1450	Saint-Géry	Wallonia	WAL	Province du Brabant Wallon	50.5813	4.6136	4
+BE	1450	Cortil-Noirmont	Wallonia	WAL	Province du Brabant Wallon	50.5811	4.6434	4
+BE	1450	Chastre	Wallonie	WAL	Province du Brabant Wallon	50.6007	4.634	4
+BE	1450	Chastre-Villeroux-Blanmont	Wallonia	WAL	Province du Brabant Wallon	50.6086	4.642	4
+BE	1457	Walhain-Saint-Paul	Wallonia	WAL	Province du Brabant Wallon	50.6263	4.6984	4
+BE	1457	Walhain	Wallonie	WAL	Province du Brabant Wallon	50.6168	4.6948	4
+BE	1457	Nil-Saint-Vincent-Saint-Martin	Wallonia	WAL	Province du Brabant Wallon	50.6433	4.6817	4
+BE	1457	Tourinnes-Saint-Lambert	Wallonia	WAL	Province du Brabant Wallon	50.6402	4.7236	4
+BE	1460	Virginal-Samme	Wallonia	WAL	Province du Brabant Wallon	50.6404	4.2058	4
+BE	1460	Ittre	Wallonia	WAL	Province du Brabant Wallon	50.644	4.2648	4
+BE	1461	Haut-Ittre	Wallonia	WAL	Province du Brabant Wallon	50.6531	4.2978	4
+BE	1470	Bousval	Wallonia	WAL	Province du Brabant Wallon	50.6166	4.508	4
+BE	1470	Baisy-Thy	Wallonia	WAL	Province du Brabant Wallon	50.5971	4.476	4
+BE	1470	Genappe	Wallonia	WAL	Province du Brabant Wallon	50.6117	4.4515	4
+BE	1471	Loupoigne	Wallonia	WAL	Province du Brabant Wallon	50.5981	4.4445	4
+BE	1472	Vieux-Genappe	Wallonia	WAL	Province du Brabant Wallon	50.6085	4.441	4
+BE	1473	Glabais	Wallonia	WAL	Province du Brabant Wallon	50.6307	4.4533	4
+BE	1474	Ways	Wallonia	WAL	Province du Brabant Wallon	50.6111	4.4645	4
+BE	1476	Houtain-le-Val	Wallonia	WAL	Province du Brabant Wallon	50.5824	4.4126	4
+BE	1480	Saintes	Wallonia	WAL	Province du Brabant Wallon	50.705	4.1601	4
+BE	1480	Clabecq	Wallonia	WAL	Province du Brabant Wallon	50.6925	4.2215	4
+BE	1480	Tubize	Wallonia	WAL	Province du Brabant Wallon	50.6906	4.2009	4
+BE	1480	Oisquercq	Wallonia	WAL	Province du Brabant Wallon	50.6701	4.2198	4
+BE	1490	Court-Saint-Etienne	Wallonia	WAL	Province du Brabant Wallon	50.6338	4.5685	4
+BE	1495	Mellery	Wallonia	WAL	Province du Brabant Wallon	50.5819	4.569	4
+BE	1495	Tilly	Wallonia	WAL	Province du Brabant Wallon	50.5608	4.5549	4
+BE	1495	Villers-la-Ville	Wallonia	WAL	Province du Brabant Wallon	50.5667	4.5167	4
+BE	1495	Marbais	Wallonia	WAL	Province du Brabant Wallon	50.5465	4.535	4
+BE	1495	Sart-Dames-Avelines	Wallonia	WAL	Province du Brabant Wallon	50.5686	4.4922	4
+BE	6000	Charleroi	Wallonia	WAL	Province du Hainaut	50.4114	4.4445	4
+BE	6001	Marcinelle	Wallonia	WAL	Province du Hainaut	50.3922	4.4439	4
+BE	6010	Couillet	Wallonia	WAL	Province du Hainaut	50.3914	4.4591	4
+BE	6020	Dampremy	Wallonia	WAL	Province du Hainaut	50.4171	4.4309	4
+BE	6030	Goutroux	Wallonia	WAL	Province du Hainaut	50.4133	4.3623	4
+BE	6030	Marchienne-au-Pont	Wallonia	WAL	Province du Hainaut	50.4057	4.3953	4
+BE	6031	Monceau-sur-Sambre	Wallonia	WAL	Province du Hainaut	50.4169	4.3767	4
+BE	6032	Mont-sur-Marchienne	Wallonia	WAL	Province du Hainaut	50.39	4.4073	4
+BE	6040	Jumet	Wallonia	WAL	Province du Hainaut	50.4422	4.4374	4
+BE	6041	Gosselies	Wallonia	WAL	Province du Hainaut	50.4694	4.4332	4
+BE	6042	Lodelinsart	Wallonia	WAL	Province du Hainaut	50.4314	4.4489	4
+BE	6043	Ransart	Wallonia	WAL	Province du Hainaut	50.4617	4.4762	4
+BE	6044	Roux	Wallonia	WAL	Province du Hainaut	50.4411	4.3917	4
+BE	6060	Gilly	Wallonia	WAL	Province du Hainaut	50.4245	4.4789	4
+BE	6061	Montignies-sur-Sambre	Wallonia	WAL	Province du Hainaut	50.4108	4.4911	4
+BE	6110	Montigny-le-Tilleul	Wallonia	WAL	Province du Hainaut	50.3806	4.3758	4
+BE	6111	Landelies	Wallonia	WAL	Province du Hainaut	50.38	4.3508	4
+BE	6120	Marbaix	Wallonia	WAL	Province du Hainaut	50.3262	4.3709	4
+BE	6120	Jamioulx	Wallonia	WAL	Province du Hainaut	50.353	4.4128	4
+BE	6120	Nalinnes	Wallonia	WAL	Province du Hainaut	50.3243	4.4457	4
+BE	6120	Cour-sur-Heure	Wallonia	WAL	Province du Hainaut	50.3012	4.3892	4
+BE	6120	Ham-sur-Heure	Wallonia	WAL	Province du Hainaut	50.323	4.3884	4
+BE	6140	Fontaine-L'Evêque	Wallonia	WAL	Province du Hainaut	50.4091	4.3243	4
+BE	6141	Forchies-La-Marche	Wallonia	WAL	Province du Hainaut	50.4369	4.3211	4
+BE	6142	Leernes	Wallonia	WAL	Province du Hainaut	50.3981	4.3324	4
+BE	6150	Anderlues	Wallonia	WAL	Province du Hainaut	50.407	4.2714	4
+BE	6180	Courcelles	Wallonia	WAL	Province du Hainaut	50.4638	4.3747	4
+BE	6181	Gouy-lez-Piéton	Wallonia	WAL	Province du Hainaut	50.4907	4.3289	4
+BE	6182	Souvret	Wallonia	WAL	Province du Hainaut	50.4486	4.3457	4
+BE	6183	Trazegnies	Wallonia	WAL	Province du Hainaut	50.4638	4.3329	4
+BE	6200	Bouffioulx	Wallonia	WAL	Province du Hainaut	50.3912	4.5155	4
+BE	6200	Châtelineau	Wallonia	WAL	Province du Hainaut	50.415	4.5202	4
+BE	6200	Châtelet	Wallonia	WAL	Province du Hainaut	50.4034	4.5283	4
+BE	6210	Frasnes-lez-Gosselies	Wallonia	WAL	Province du Hainaut	50.5384	4.4523	4
+BE	6210	Wayaux	Wallonia	WAL	Province du Hainaut	50.4896	4.4732	4
+BE	6210	Rèves	Wallonia	WAL	Province du Hainaut	50.5381	4.4108	4
+BE	6210	Les Bons Villers	Wallonie	WAL	Province du Hainaut	50.5321	4.435	4
+BE	6210	Villers-Perwin	Wallonia	WAL	Province du Hainaut	50.5278	4.4797	4
+BE	6211	Mellet	Wallonia	WAL	Province du Hainaut	50.5057	4.4786	4
+BE	6220	Lambusart	Wallonia	WAL	Province du Hainaut	50.4543	4.5526	4
+BE	6220	Fleurus	Wallonia	WAL	Province du Hainaut	50.4835	4.5501	4
+BE	6220	Heppignies	Wallonia	WAL	Province du Hainaut	50.4846	4.4953	4
+BE	6220	Wangenies	Wallonia	WAL	Province du Hainaut	50.4802	4.5202	4
+BE	6221	Saint-Amand	Wallonia	WAL	Province du Hainaut	50.5061	4.5499	4
+BE	6222	Brye	Wallonia	WAL	Province du Hainaut	50.5244	4.5567	4
+BE	6223	Wagnelée	Wallonia	WAL	Province du Hainaut	50.5233	4.5333	4
+BE	6224	Wanfercée-Baulet	Wallonia	WAL	Province du Hainaut	50.4729	4.5875	4
+BE	6230	Obaix	Wallonia	WAL	Province du Hainaut	50.53	4.3609	4
+BE	6230	Viesville	Wallonia	WAL	Province du Hainaut	50.4909	4.4085	4
+BE	6230	Buzet	Wallonia	WAL	Province du Hainaut	50.5404	4.37	4
+BE	6230	Pont-à-Celles	Wallonia	WAL	Province du Hainaut	50.5052	4.3689	4
+BE	6230	Thiméon	Wallonia	WAL	Province du Hainaut	50.4895	4.4288	4
+BE	6238	Liberchies	Wallonia	WAL	Province du Hainaut	50.5142	4.4212	4
+BE	6238	Luttre	Wallonia	WAL	Province du Hainaut	50.5101	4.3971	4
+BE	6240	Pironchamps	Wallonia	WAL	Province du Hainaut	50.4318	4.5202	4
+BE	6240	Farciennes	Wallonia	WAL	Province du Hainaut	50.4301	4.5415	4
+BE	6250	Aiseau	Wallonia	WAL	Province du Hainaut	50.4116	4.5867	4
+BE	6250	Pont-de-Loup	Wallonia	WAL	Province du Hainaut	50.4166	4.5459	4
+BE	6250	Presles	Wallonia	WAL	Province du Hainaut	50.3842	4.5784	4
+BE	6250	Aiseau-Presles	Wallonie	WAL	Province du Hainaut	50.4082	4.5822	4
+BE	6250	Roselies	Wallonia	WAL	Province du Hainaut	50.4303	4.572	4
+BE	6280	Joncret	Wallonia	WAL	Province du Hainaut	50.3537	4.5135	4
+BE	6280	Gougnies	Wallonia	WAL	Province du Hainaut	50.3554	4.5761	4
+BE	6280	Villers-Poterie	Wallonia	WAL	Province du Hainaut	50.3538	4.5489	4
+BE	6280	Acoz	Wallonia	WAL	Province du Hainaut	50.359	4.5326	4
+BE	6280	Loverval	Wallonia	WAL	Province du Hainaut	50.3752	4.4733	4
+BE	6280	Gerpinnes	Wallonia	WAL	Province du Hainaut	50.3379	4.5273	4
+BE	6440	Froidchapelle	Wallonia	WAL	Province du Hainaut	50.1511	4.3274	4
+BE	6440	Boussu-lez-Walcourt	Wallonia	WAL	Province du Hainaut	50.2285	4.3775	4
+BE	6440	Fourbechies	Wallonia	WAL	Province du Hainaut	50.1643	4.3132	4
+BE	6440	Vergnies	Wallonia	WAL	Province du Hainaut	50.1992	4.3033	4
+BE	6441	Erpion	Wallonia	WAL	Province du Hainaut	50.2119	4.3556	4
+BE	6460	Chimay	Wallonia	WAL	Province du Hainaut	50.0486	4.3171	4
+BE	6460	Villers-la-Tour	Wallonia	WAL	Province du Hainaut	50.0364	4.2613	4
+BE	6460	Bailièvre	Wallonia	WAL	Province du Hainaut	50.0694	4.2387	4
+BE	6460	Salles	Wallonia	WAL	Province du Hainaut	50.0553	4.245	4
+BE	6460	Robechies	Wallonia	WAL	Province du Hainaut	50.0729	4.2776	4
+BE	6460	Saint-Remy	Wallonia	WAL	Province du Hainaut	50.0456	4.2923	4
+BE	6461	Virelles	Wallonia	WAL	Province du Hainaut	50.0639	4.3351	4
+BE	6462	Vaulx-lez-Chimay	Wallonia	WAL	Province du Hainaut	50.0617	4.3651	4
+BE	6463	Lompret	Wallonia	WAL	Province du Hainaut	50.0644	4.379	4
+BE	6464	Bourlers	Wallonia	WAL	Province du Hainaut	50.0275	4.3412	4
+BE	6464	Baileux	Wallonia	WAL	Province du Hainaut	50.0288	4.3753	4
+BE	6464	Forges	Wallonia	WAL	Province du Hainaut	50.0257	4.3276	4
+BE	6470	Rance	Wallonia	WAL	Province du Hainaut	50.1425	4.2792	4
+BE	6470	Grandrieu	Wallonia	WAL	Province du Hainaut	50.2001	4.1742	4
+BE	6470	Sivry	Wallonia	WAL	Province du Hainaut	50.1664	4.1842	4
+BE	6470	Sivry-Rance	Wallonie	WAL	Province du Hainaut	50.1668	4.1665	4
+BE	6470	Montbliart	Wallonia	WAL	Province du Hainaut	50.1345	4.2237	4
+BE	6470	Sautin	Wallonia	WAL	Province du Hainaut	50.1634	4.2265	4
+BE	6500	Barbençon	Wallonia	WAL	Province du Hainaut	50.2232	4.2834	4
+BE	6500	Leugnies	Wallonia	WAL	Province du Hainaut	50.2196	4.1972	4
+BE	6500	Beaumont	Wallonia	WAL	Province du Hainaut	50.237	4.2393	4
+BE	6500	Solre-Saint-Géry	Wallonia	WAL	Province du Hainaut	50.2164	4.2483	4
+BE	6500	Leval-Chaudeville	Wallonia	WAL	Province du Hainaut	50.2357	4.21	4
+BE	6500	Renlies	Wallonia	WAL	Province du Hainaut	50.1908	4.2668	4
+BE	6500	Thirimont	Wallonia	WAL	Province du Hainaut	50.2596	4.2361	4
+BE	6511	Strée	Wallonia	WAL	Province du Hainaut	50.2808	4.2939	4
+BE	6530	Thuin	Wallonia	WAL	Province du Hainaut	50.3393	4.286	4
+BE	6530	Leers-et-Fosteau	Wallonia	WAL	Province du Hainaut	50.304	4.2458	4
+BE	6531	Biesme-sous-Thuin	Wallonia	WAL	Province du Hainaut	50.3221	4.309	4
+BE	6532	Ragnies	Wallonia	WAL	Province du Hainaut	50.308	4.2845	4
+BE	6533	Biercée	Wallonia	WAL	Province du Hainaut	50.3242	4.2594	4
+BE	6534	Gozée	Wallonia	WAL	Province du Hainaut	50.3346	4.3527	4
+BE	6536	Thuillies	Wallonia	WAL	Province du Hainaut	50.299	4.3327	4
+BE	6536	Donstiennes	Wallonia	WAL	Province du Hainaut	50.2856	4.3117	4
+BE	6540	Mont-Sainte-Geneviève	Wallonia	WAL	Province du Hainaut	50.3746	4.2366	4
+BE	6540	Lobbes	Wallonia	WAL	Province du Hainaut	50.3526	4.2672	4
+BE	6542	Sars-la-Buissière	Wallonia	WAL	Province du Hainaut	50.3398	4.2094	4
+BE	6543	Bienne-lez-Happart	Wallonia	WAL	Province du Hainaut	50.3521	4.2162	4
+BE	6560	Grand-Reng	Wallonia	WAL	Province du Hainaut	50.3308	4.0755	4
+BE	6560	Solre-sur-Sambre	Wallonia	WAL	Province du Hainaut	50.3081	4.1543	4
+BE	6560	Hantes-Wihéries	Wallonia	WAL	Province du Hainaut	50.3065	4.177	4
+BE	6560	Bersillies-l'Abbaye	Wallonia	WAL	Province du Hainaut	50.2619	4.1485	4
+BE	6560	Erquelinnes	Wallonia	WAL	Province du Hainaut	50.3069	4.1113	4
+BE	6560	Montignies-Saint-Christophe	Wallonia	WAL	Province du Hainaut	50.2816	4.1901	4
+BE	6567	Fontaine-Valmont	Wallonia	WAL	Province du Hainaut	50.3199	4.2147	4
+BE	6567	Merbes-Sainte-Marie	Wallonia	WAL	Province du Hainaut	50.3528	4.1778	4
+BE	6567	Merbes-le-Château	Wallonia	WAL	Province du Hainaut	50.3245	4.1649	4
+BE	6567	Labuissière	Wallonia	WAL	Province du Hainaut	50.3194	4.1809	4
+BE	6590	Momignies	Wallonia	WAL	Province du Hainaut	50.0271	4.1652	4
+BE	6591	Macon	Wallonia	WAL	Province du Hainaut	50.0507	4.2092	4
+BE	6592	Monceau-Imbrechies	Wallonia	WAL	Province du Hainaut	50.0379	4.2251	4
+BE	6594	Beauwelz	Wallonia	WAL	Province du Hainaut	50.0143	4.1568	4
+BE	6596	Seloignes	Wallonia	WAL	Province du Hainaut	50.0151	4.2552	4
+BE	7000	Mons	Wallonia	WAL	Province du Hainaut	50.4541	3.9523	4
+BE	7011	Ghlin	Wallonia	WAL	Province du Hainaut	50.4731	3.9029	4
+BE	7012	Jemappes	Wallonia	WAL	Province du Hainaut	50.4491	3.891	4
+BE	7012	Flénu	Wallonia	WAL	Province du Hainaut	50.4367	3.8857	4
+BE	7020	Maisières	Wallonia	WAL	Province du Hainaut	50.4882	3.9656	4
+BE	7020	Nimy	Wallonia	WAL	Province du Hainaut	50.4767	3.9552	4
+BE	7021	Havré	Wallonia	WAL	Province du Hainaut	50.464	4.0467	4
+BE	7022	Hyon	Wallonia	WAL	Province du Hainaut	50.438	3.9603	4
+BE	7022	Harmignies	Wallonia	WAL	Province du Hainaut	50.4061	4.0173	4
+BE	7022	Nouvelles	Wallonia	WAL	Province du Hainaut	50.4098	3.9675	4
+BE	7022	Mesvin	Wallonia	WAL	Province du Hainaut	50.4258	3.9593	4
+BE	7022	Harveng	Wallonia	WAL	Province du Hainaut	50.3939	3.9878	4
+BE	7024	Ciply	Wallonia	WAL	Province du Hainaut	50.4187	3.9442	4
+BE	7030	Saint-Symphorien	Wallonia	WAL	Province du Hainaut	50.439	4.0073	4
+BE	7031	Villers-Saint-Ghislain	Wallonia	WAL	Province du Hainaut	50.4303	4.0399	4
+BE	7032	Spiennes	Wallonia	WAL	Province du Hainaut	50.425	3.9874	4
+BE	7033	Cuesmes	Wallonia	WAL	Province du Hainaut	50.4362	3.9232	4
+BE	7034	Saint-Denis	Wallonia	WAL	Province du Hainaut	50.4905	4.0205	4
+BE	7034	Obourg	Wallonia	WAL	Province du Hainaut	50.4738	4.0088	4
+BE	7040	Bougnies	Wallonia	WAL	Province du Hainaut	50.3871	3.9413	4
+BE	7040	Asquillies	Wallonia	WAL	Province du Hainaut	50.4019	3.9581	4
+BE	7040	Aulnois	Wallonia	WAL	Province du Hainaut	50.3401	3.9041	4
+BE	7040	Quévy-le-Grand	Wallonia	WAL	Province du Hainaut	50.3607	3.9489	4
+BE	7040	Genly	Wallonia	WAL	Province du Hainaut	50.3895	3.9124	4
+BE	7040	Blaregnies	Wallonia	WAL	Province du Hainaut	50.3578	3.8916	4
+BE	7040	Quévy-le-Petit	Wallonia	WAL	Province du Hainaut	50.3688	3.936	4
+BE	7040	Quévy	Wallonie	WAL	Province du Hainaut	50.3684	3.9293	3
+BE	7040	Goegnies-Chaussée	Wallonia	WAL	Province du Hainaut	50.3412	3.9417	4
+BE	7041	Givry	Wallonia	WAL	Province du Hainaut	50.3783	4.0293	4
+BE	7041	Havay	Wallonia	WAL	Province du Hainaut	50.3612	3.9837	4
+BE	7050	Erbaut	Wallonia	WAL	Province du Hainaut	50.5326	3.8838	4
+BE	7050	Herchies	Wallonia	WAL	Province du Hainaut	50.5279	3.8569	4
+BE	7050	Masnuy-Saint-Jean	Wallonia	WAL	Province du Hainaut	50.5321	3.9403	4
+BE	7050	Jurbise	Wallonia	WAL	Province du Hainaut	50.531	3.9094	4
+BE	7050	Erbisoeul	Wallonia	WAL	Province du Hainaut	50.5152	3.8957	4
+BE	7050	Masnuy-Saint-Pierre	Wallonia	WAL	Province du Hainaut	50.537	3.9607	4
+BE	7060	Soignies	Wallonia	WAL	Province du Hainaut	50.579	4.0713	4
+BE	7060	Horrues	Wallonia	WAL	Province du Hainaut	50.6084	4.0428	4
+BE	7061	Thieusies	Wallonia	WAL	Province du Hainaut	50.5153	4.0493	4
+BE	7061	Casteau	Wallonia	WAL	Province du Hainaut	50.5123	4.0112	4
+BE	7062	Naast	Wallonia	WAL	Province du Hainaut	50.5541	4.1008	4
+BE	7063	Chaussée-Notre-Dame-Louvignies	Wallonia	WAL	Province du Hainaut	50.5918	3.998	4
+BE	7063	Neufvilles	Wallonia	WAL	Province du Hainaut	50.5711	4.0004	4
+BE	7070	Le Roeulx	Wallonia	WAL	Province du Hainaut	50.4941	4.0936	3
+BE	7070	Gottignies	Wallonia	WAL	Province du Hainaut	50.4953	4.06	4
+BE	7070	Ville-sur-Haine	Wallonia	WAL	Province du Hainaut	50.4766	4.0643	4
+BE	7070	Mignault	Wallonia	WAL	Province du Hainaut	50.5302	4.1576	4
+BE	7070	Thieu	Wallonia	WAL	Province du Hainaut	50.4743	4.0926	4
+BE	7080	La Bouverie	Wallonia	WAL	Province du Hainaut	50.4052	3.8744	4
+BE	7080	Sars-la-Bruyère	Wallonia	WAL	Province du Hainaut	50.3716	3.8744	4
+BE	7080	Frameries	Wallonia	WAL	Province du Hainaut	50.4058	3.896	4
+BE	7080	Eugies	Wallonia	WAL	Province du Hainaut	50.3889	3.8851	4
+BE	7080	Noirchain	Wallonia	WAL	Province du Hainaut	50.4028	3.9259	4
+BE	7090	Petit-Roeulx-Lez-Braine	Wallonia	WAL	Province du Hainaut	50.6257	4.0939	4
+BE	7090	Hennuyères	Wallonia	WAL	Province du Hainaut	50.6386	4.1694	4
+BE	7090	Henripont	Wallonia	WAL	Province du Hainaut	50.5969	4.1848	4
+BE	7090	Steenkerque	Wallonia	WAL	Province du Hainaut	50.6438	4.0691	4
+BE	7090	Braine-le-Comte	Wallonia	WAL	Province du Hainaut	50.6098	4.1466	4
+BE	7090	Ronquières	Wallonia	WAL	Province du Hainaut	50.6085	4.2208	4
+BE	7100	La Louvière	Wallonia	WAL	Province du Hainaut	50.4866	4.1879	4
+BE	7100	Trivières	Wallonia	WAL	Province du Hainaut	50.4483	4.1451	4
+BE	7100	Saint-Vaast	Wallonia	WAL	Province du Hainaut	50.4543	4.1604	4
+BE	7100	Haine-Saint-Paul	Wallonia	WAL	Province du Hainaut	50.4619	4.1767	4
+BE	7100	Haine-Saint-Pierre	Wallonia	WAL	Province du Hainaut	50.4603	4.2032	4
+BE	7110	Strépy-Bracquegnies	Wallonia	WAL	Province du Hainaut	50.4728	4.1202	4
+BE	7110	Maurage	Wallonia	WAL	Province du Hainaut	50.4565	4.097	4
+BE	7110	Houdeng-Aimeries	Wallonia	WAL	Province du Hainaut	50.4813	4.1455	4
+BE	7110	Boussoit	Wallonia	WAL	Province du Hainaut	50.4595	4.0825	4
+BE	7110	Houdeng-Goegnies	Wallonia	WAL	Province du Hainaut	50.4903	4.1751	4
+BE	7120	Vellereille-le-Sec	Wallonia	WAL	Province du Hainaut	50.4009	4.0579	4
+BE	7120	Croix-lez-Rouveroy	Wallonia	WAL	Province du Hainaut	50.3607	4.0782	4
+BE	7120	Estinnes-au-Val	Wallonia	WAL	Province du Hainaut	50.4102	4.1048	4
+BE	7120	Haulchin	Wallonia	WAL	Province du Hainaut	50.3841	4.083	4
+BE	7120	Peissant	Wallonia	WAL	Province du Hainaut	50.3514	4.1196	4
+BE	7120	Rouveroy	Wallonia	WAL	Province du Hainaut	50.3607	4.0782	4
+BE	7120	Estinnes	Wallonie	WAL	Province du Hainaut	50.3794	4.0972	3
+BE	7120	Vellereille-les-Brayeux	Wallonia	WAL	Province du Hainaut	50.3795	4.1511	4
+BE	7120	Estinnes-au-Mont	Wallonia	WAL	Province du Hainaut	50.3969	4.0965	4
+BE	7120	Fauroeulx	Wallonia	WAL	Province du Hainaut	50.3704	4.1052	4
+BE	7130	Bray	Wallonia	WAL	Province du Hainaut	50.4324	4.1059	4
+BE	7130	Battignies	Wallonia	WAL	Province du Hainaut	50.422	4.1353	3
+BE	7130	Binche	Wallonia	WAL	Province du Hainaut	50.4116	4.1647	4
+BE	7131	Waudrez	Wallonia	WAL	Province du Hainaut	50.4135	4.1505	4
+BE	7133	Buvrinnes	Wallonia	WAL	Province du Hainaut	50.3887	4.2054	4
+BE	7134	Epinois	Wallonia	WAL	Province du Hainaut	50.406	4.2067	4
+BE	7134	Ressaix	Wallonia	WAL	Province du Hainaut	50.4123	4.166	4
+BE	7134	Péronnes-lez-Binche	Wallonia	WAL	Province du Hainaut	50.4378	4.1491	4
+BE	7134	Leval-Trahegnies	Wallonia	WAL	Province du Hainaut	50.4213	4.2256	4
+BE	7140	Morlanwelz-Mariemont	Wallonia	WAL	Province du Hainaut	50.455	4.2452	4
+BE	7140	Morlanwelz	Wallonie	WAL	Province du Hainaut	50.455	4.2452	4
+BE	7141	Carnières	Wallonia	WAL	Province du Hainaut	50.4443	4.2551	4
+BE	7141	Mont-Sainte-Aldegonde	Wallonia	WAL	Province du Hainaut	50.4301	4.2326	4
+BE	7160	Godarville	Wallonia	WAL	Province du Hainaut	50.495	4.287	4
+BE	7160	Piéton	Wallonia	WAL	Province du Hainaut	50.4397	4.2975	4
+BE	7160	Chapelle-lez-Herlaimont	Wallonia	WAL	Province du Hainaut	50.4713	4.2823	4
+BE	7170	Bellecourt	Wallonia	WAL	Province du Hainaut	50.4807	4.2679	4
+BE	7170	Manage	Wallonia	WAL	Province du Hainaut	50.5031	4.2359	4
+BE	7170	Bois-d'Haine	Wallonia	WAL	Province du Hainaut	50.5018	4.2156	4
+BE	7170	Fayt-lez-Manage	Wallonia	WAL	Province du Hainaut	50.487	4.2296	4
+BE	7170	La Hestre	Wallonia	WAL	Province du Hainaut	50.4756	4.2474	4
+BE	7180	Seneffe	Wallonia	WAL	Province du Hainaut	50.5313	4.263	4
+BE	7181	Petit-Roeulx-Lez-Nivelles	Wallonia	WAL	Province du Hainaut	50.5542	4.3135	4
+BE	7181	Familleureux	Wallonia	WAL	Province du Hainaut	50.5239	4.2103	4
+BE	7181	Feluy	Wallonia	WAL	Province du Hainaut	50.5626	4.251	4
+BE	7181	Arquennes	Wallonia	WAL	Province du Hainaut	50.5676	4.2734	4
+BE	7190	Ecaussinnes-D'Enghien	Wallonia	WAL	Province du Hainaut	50.5682	4.1658	4
+BE	7190	Ecaussinnes	Wallonie	WAL	Province du Hainaut	50.5571	4.1738	3
+BE	7190	Marche-Lez-Ecaussinnes	Wallonia	WAL	Province du Hainaut	50.546	4.1818	4
+BE	7191	Ecaussinnes-Lalaing	Wallonia	WAL	Province du Hainaut	50.5687	4.184	4
+BE	7300	Boussu	Wallonia	WAL	Province du Hainaut	50.4342	3.7944	4
+BE	7301	Hornu	Wallonia	WAL	Province du Hainaut	50.4328	3.8274	4
+BE	7330	Saint-Ghislain	Wallonia	WAL	Province du Hainaut	50.4482	3.8189	4
+BE	7331	Baudour	Wallonia	WAL	Province du Hainaut	50.483	3.8332	4
+BE	7332	Sirault	Wallonia	WAL	Province du Hainaut	50.5055	3.7891	4
+BE	7332	Neufmaison	Wallonia	WAL	Province du Hainaut	50.5291	3.7941	4
+BE	7333	Tertre	Wallonia	WAL	Province du Hainaut	50.4692	3.8124	4
+BE	7334	Hautrage	Wallonia	WAL	Province du Hainaut	50.4819	3.7652	4
+BE	7334	Villerot	Wallonia	WAL	Province du Hainaut	50.4863	3.7905	4
+BE	7340	Warquignies	Wallonia	WAL	Province du Hainaut	50.4015	3.8224	4
+BE	7340	Wasmes	Wallonia	WAL	Province du Hainaut	50.4146	3.8471	4
+BE	7340	Pâturages	Wallonia	WAL	Province du Hainaut	50.4072	3.855	4
+BE	7340	Colfontaine	Wallonia	WAL	Province du Hainaut	50.4141	3.8557	4
+BE	7350	Hainin	Wallonia	WAL	Province du Hainaut	50.4295	3.7666	4
+BE	7370	Elouges	Wallonia	WAL	Province du Hainaut	50.4024	3.7517	4
+BE	7370	Blaugies	Wallonia	WAL	Province du Hainaut	50.3722	3.8058	4
+BE	7370	Dour	Wallonia	WAL	Province du Hainaut	50.3958	3.7779	4
+BE	7370	Wihéries	Wallonia	WAL	Province du Hainaut	50.3854	3.7537	4
+BE	7387	Erquennes	Wallonia	WAL	Province du Hainaut	50.3594	3.7911	4
+BE	7387	Athis	Wallonia	WAL	Province du Hainaut	50.3635	3.7745	4
+BE	7387	Fayt-le-Franc	Wallonia	WAL	Province du Hainaut	50.3565	3.775	4
+BE	7390	Wasmuel	Wallonia	WAL	Province du Hainaut	50.4449	3.8481	4
+BE	7390	Quaregnon	Wallonia	WAL	Province du Hainaut	50.4407	3.8653	4
+BE	7800	Ath	Wallonia	WAL	Province du Hainaut	50.6294	3.778	4
+BE	7800	Lanquesaint	Wallonia	WAL	Province du Hainaut	50.6539	3.8043	4
+BE	7801	Irchonwelz	Wallonia	WAL	Province du Hainaut	50.6207	3.7508	4
+BE	7802	Ormeignies	Wallonia	WAL	Province du Hainaut	50.595	3.7518	4
+BE	7803	Bouvignies	Wallonia	WAL	Province du Hainaut	50.6463	3.7657	4
+BE	7804	Ostiches	Wallonia	WAL	Province du Hainaut	50.6786	3.759	4
+BE	7804	Rebaix	Wallonia	WAL	Province du Hainaut	50.66	3.7831	4
+BE	7810	Maffle	Wallonia	WAL	Province du Hainaut	50.6179	3.8032	4
+BE	7811	Arbre	Wallonia	WAL	Province du Hainaut	50.6104	3.8152	4
+BE	7822	Isières	Wallonia	WAL	Province du Hainaut	50.6632	3.8193	4
+BE	7822	Ghislenghien	Wallonia	WAL	Province du Hainaut	50.6565	3.8783	4
+BE	7822	Meslin-L'Evêque	Wallonia	WAL	Province du Hainaut	50.6486	3.8474	4
+BE	7823	Gibecq	Wallonia	WAL	Province du Hainaut	50.6379	3.8878	4
+BE	7830	Fouleng	Wallonia	WAL	Province du Hainaut	50.6189	3.9269	4
+BE	7830	Hellebecq	Wallonia	WAL	Province du Hainaut	50.6643	3.8884	4
+BE	7830	Gondregnies	Wallonia	WAL	Province du Hainaut	50.6264	3.9104	4
+BE	7830	Hoves	Wallonia	WAL	Province du Hainaut	50.6712	4.0365	4
+BE	7830	Thoricourt	Wallonia	WAL	Province du Hainaut	50.611	3.9504	4
+BE	7830	Bassilly	Wallonia	WAL	Province du Hainaut	50.6763	3.9339	4
+BE	7830	Silly	Wallonia	WAL	Province du Hainaut	50.6488	3.9236	4
+BE	7830	Graty	Wallonia	WAL	Province du Hainaut	50.6317	3.9962	4
+BE	7850	Petit-Enghien	Wallonia	WAL	Province du Hainaut	50.6833	4.0833	4
+BE	7850	Enghien	Wallonia	WAL	Province du Hainaut	50.6837	4.0328	4
+BE	7850	Marcq	Wallonia	WAL	Province du Hainaut	50.6914	4.0156	4
+BE	7860	Lessines	Wallonia	WAL	Province du Hainaut	50.711	3.8358	4
+BE	7861	Wannebecq	Wallonia	WAL	Province du Hainaut	50.6935	3.7993	4
+BE	7861	Papignies	Wallonia	WAL	Province du Hainaut	50.615	3.9282	4
+BE	7862	Ogy	Wallonia	WAL	Province du Hainaut	50.7207	3.7805	4
+BE	7863	Ghoy	Wallonia	WAL	Province du Hainaut	50.7283	3.8098	4
+BE	7864	Deux-Acren	Wallonia	WAL	Province du Hainaut	50.7303	3.8531	4
+BE	7866	Ollignies	Wallonia	WAL	Province du Hainaut	50.6879	3.8623	4
+BE	7866	Bois-de-Lessines	Wallonia	WAL	Province du Hainaut	50.6966	3.8961	4
+BE	7870	Bauffe	Wallonia	WAL	Province du Hainaut	50.5698	3.8535	4
+BE	7870	Montignies-lez-Lens	Wallonia	WAL	Province du Hainaut	50.5642	3.9427	4
+BE	7870	Lombise	Wallonia	WAL	Province du Hainaut	50.5997	3.9389	4
+BE	7870	Cambron-Saint-Vincent	Wallonia	WAL	Province du Hainaut	50.5849	3.9219	4
+BE	7870	Lens	Wallonia	WAL	Province du Hainaut	50.5797	3.9142	3
+BE	7940	Brugelette	Wallonia	WAL	Province du Hainaut	50.5958	3.8536	4
+BE	7940	Cambron-Casteau	Wallonia	WAL	Province du Hainaut	50.5911	3.8823	4
+BE	7941	Attre	Wallonia	WAL	Province du Hainaut	50.6073	3.8392	4
+BE	7942	Mévergnies-lez-Lens	Wallonia	WAL	Province du Hainaut	50.6049	3.8485	4
+BE	7943	Gages	Wallonia	WAL	Province du Hainaut	50.6069	3.8914	4
+BE	7950	Chièvres	Wallonia	WAL	Province du Hainaut	50.5879	3.8071	4
+BE	7950	Tongre-Saint-Martin	Wallonia	WAL	Province du Hainaut	50.5864	3.7903	4
+BE	7950	Huissignies	Wallonia	WAL	Province du Hainaut	50.5658	3.7556	4
+BE	7950	Grosage	Wallonia	WAL	Province du Hainaut	50.5456	3.7575	4
+BE	7950	Ladeuze	Wallonia	WAL	Province du Hainaut	50.5714	3.7776	3
+BE	7951	Tongre-Notre-Dame	Wallonia	WAL	Province du Hainaut	50.582	3.7762	4
+BE	4280	Merdorp	Wallonia	WAL	Province de Liège	50.6488	4.9996	4
+BE	5000	Beez	Wallonia	WAL	Province de Namur	50.4686	4.9117	4
+BE	5000	Namur	Wallonia	WAL	Province de Namur	50.4669	4.8675	4
+BE	5001	Belgrade	Wallonia	WAL	Province de Namur	50.4714	4.8293	4
+BE	5002	Saint-Servais	Wallonia	WAL	Province de Namur	50.4763	4.8366	4
+BE	5003	Saint-Marc	Wallonia	WAL	Province de Namur	50.4922	4.8475	4
+BE	5004	Bouge	Wallonia	WAL	Province de Namur	50.4719	4.8922	4
+BE	5020	Temploux	Wallonia	WAL	Province de Namur	50.4856	4.7547	4
+BE	5020	Vedrin	Wallonia	WAL	Province de Namur	50.5027	4.876	4
+BE	5020	Malonne	Wallonia	WAL	Province de Namur	50.4397	4.7956	4
+BE	5020	Suarlée	Wallonia	WAL	Province de Namur	50.4814	4.7792	4
+BE	5020	Champion	Wallonia	WAL	Province de Namur	50.4953	4.9039	4
+BE	5020	Flawinne	Wallonia	WAL	Province de Namur	50.4579	4.8105	4
+BE	5020	Daussoulx	Wallonia	WAL	Province de Namur	50.5183	4.888	4
+BE	5021	Boninne	Wallonia	WAL	Province de Namur	50.4944	4.9323	4
+BE	5022	Cognelée	Wallonia	WAL	Province de Namur	50.5145	4.9075	4
+BE	5024	Gelbressée	Wallonia	WAL	Province de Namur	50.5061	4.9555	4
+BE	5024	Marche-les-Dames	Wallonia	WAL	Province de Namur	50.4858	4.9597	4
+BE	5030	Gembloux	Wallonia	WAL	Province de Namur	50.5615	4.6989	4
+BE	5030	Sauvenière	Wallonia	WAL	Province de Namur	50.4743	4.7126	4
+BE	5030	Ernage	Wallonia	WAL	Province de Namur	50.5948	4.6759	4
+BE	5030	Grand-Manil	Wallonia	WAL	Province de Namur	50.557	4.6753	4
+BE	5030	Lonzée	Wallonia	WAL	Province de Namur	50.5537	4.7272	4
+BE	5030	Beuzet	Wallonia	WAL	Province de Namur	50.5336	4.7452	4
+BE	5031	Grand-Leez	Wallonia	WAL	Province de Namur	50.5839	4.7751	4
+BE	5032	Bothey	Wallonia	WAL	Province de Namur	50.5208	4.6501	4
+BE	5032	Corroy-le-Château	Wallonia	WAL	Province de Namur	50.539	4.6628	4
+BE	5032	Isnes	Wallonia	WAL	Province de Namur	50.5061	4.7283	4
+BE	5032	Mazy	Wallonia	WAL	Province de Namur	50.511	4.6737	4
+BE	5032	Bossière	Wallonia	WAL	Province de Namur	50.5185	4.6961	4
+BE	5060	Moignelée	Wallonia	WAL	Province de Namur	50.4458	4.5837	4
+BE	5060	Auvelais	Wallonia	WAL	Province de Namur	50.4504	4.6323	4
+BE	5060	Arsimont	Wallonia	WAL	Province de Namur	50.4286	4.6387	4
+BE	5060	Falisolle	Wallonia	WAL	Province de Namur	50.4181	4.621	4
+BE	5060	Velaine-sur-Sambre	Wallonia	WAL	Province de Namur	50.478	4.6103	4
+BE	5060	Tamines	Wallonia	WAL	Province de Namur	50.4338	4.6071	4
+BE	5060	Sambreville	Wallonie	WAL	Province de Namur	50.4344	4.6326	4
+BE	5060	Keumiée	Wallonia	WAL	Province de Namur	50.4618	4.5823	4
+BE	5070	Fosses-la-Ville	Wallonia	WAL	Province de Namur	50.3952	4.6962	4
+BE	5070	Sart-Saint-Laurent	Wallonia	WAL	Province de Namur	50.4024	4.7422	4
+BE	5070	Le Roux	Wallonia	WAL	Province de Namur	50.3888	4.624	4
+BE	5070	Vitrival	Wallonia	WAL	Province de Namur	50.3928	4.6577	4
+BE	5070	Aisemont	Wallonia	WAL	Province de Namur	50.4049	4.6519	4
+BE	5070	Sart-Eustache	Wallonia	WAL	Province de Namur	50.3755	4.6048	4
+BE	5080	Emines	Wallonia	WAL	Province de Namur	50.513	4.8441	4
+BE	5080	Rhisnes	Wallonia	WAL	Province de Namur	50.5068	4.8059	4
+BE	5080	Warisoulx	Wallonia	WAL	Province de Namur	50.5369	4.867	4
+BE	5080	Villers-lez-Heest	Wallonia	WAL	Province de Namur	50.5302	4.8456	4
+BE	5080	La Bruyère	Wallonie	WAL	Province de Namur	50.5501	4.7983	4
+BE	5081	Saint-Denis-Bovesse	Wallonia	WAL	Province de Namur	50.5357	4.7828	4
+BE	5081	Bovesse	Wallonia	WAL	Province de Namur	50.5194	4.7809	4
+BE	5081	Meux	Wallonia	WAL	Province de Namur	50.5522	4.801	4
+BE	5100	Wépion	Wallonia	WAL	Province de Namur	50.4215	4.864	4
+BE	5100	Jambes	Wallonia	WAL	Province de Namur	50.4564	4.8717	4
+BE	5100	Naninne	Wallonia	WAL	Province de Namur	50.4189	4.9263	4
+BE	5100	Dave	Wallonia	WAL	Province de Namur	50.4147	4.8879	4
+BE	5100	Wierde	Wallonia	WAL	Province de Namur	50.4261	4.951	4
+BE	5101	Lives-sur-Meuse	Wallonia	WAL	Province de Namur	50.4656	4.9242	4
+BE	5101	Erpent	Wallonia	WAL	Province de Namur	50.4512	4.9056	4
+BE	5101	Loyers	Wallonia	WAL	Province de Namur	50.4632	4.9514	4
+BE	5140	Tongrinne	Wallonia	WAL	Province de Namur	50.5156	4.6243	4
+BE	5140	Boignée	Wallonia	WAL	Province de Namur	50.5008	4.609	4
+BE	5140	Sombreffe	Wallonia	WAL	Province de Namur	50.5287	4.6009	4
+BE	5140	Ligny	Wallonia	WAL	Province de Namur	50.5124	4.5774	4
+BE	5150	Franière	Wallonia	WAL	Province de Namur	50.4366	4.7322	4
+BE	5150	Floriffoux	Wallonia	WAL	Province de Namur	50.4524	4.77	4
+BE	5150	Soye	Wallonia	WAL	Province de Namur	50.4496	4.7303	4
+BE	5150	Floreffe	Wallonia	WAL	Province de Namur	50.4345	4.7596	4
+BE	5170	Lustin	Wallonia	WAL	Province de Namur	50.3788	4.8987	4
+BE	5170	Rivière	Wallonia	WAL	Province de Namur	50.357	4.8739	4
+BE	5170	Profondeville	Wallonia	WAL	Province de Namur	50.3758	4.8651	4
+BE	5170	Lesve	Wallonia	WAL	Province de Namur	50.3771	4.7779	4
+BE	5170	Arbre	Wallonia	WAL	Province de Namur	50.3661	4.8214	4
+BE	5170	Bois-de-Villers	Wallonia	WAL	Province de Namur	50.3903	4.8241	4
+BE	5190	Ham-sur-Sambre	Wallonia	WAL	Province de Namur	50.4437	4.6743	4
+BE	5190	Mornimont	Wallonia	WAL	Province de Namur	50.459	4.7045	4
+BE	5190	Balâtre	Wallonia	WAL	Province de Namur	50.4997	4.6435	4
+BE	5190	Spy	Wallonia	WAL	Province de Namur	50.4814	4.7094	4
+BE	5190	Jemeppe-sur-Sambre	Wallonia	WAL	Province de Namur	50.4654	4.6655	4
+BE	5190	Onoz	Wallonia	WAL	Province de Namur	50.4922	4.6699	4
+BE	5190	Moustier-sur-Sambre	Wallonia	WAL	Province de Namur	50.4667	4.6961	4
+BE	5190	Saint-Martin	Wallonia	WAL	Province de Namur	50.5012	4.6478	4
+BE	5300	Namêche	Wallonia	WAL	Province de Namur	50.4724	4.9976	4
+BE	5300	Maizeret	Wallonia	WAL	Province de Namur	50.4597	4.9787	4
+BE	5310	Dhuy	Wallonia	WAL	Province de Namur	50.5594	4.8592	4
+BE	5310	Hanret	Wallonia	WAL	Province de Namur	50.5815	4.9484	4
+BE	5310	Longchamps	Wallonia	WAL	Province de Namur	50.5771	4.8954	4
+BE	5310	Waret-la-Chaussée	Wallonia	WAL	Province de Namur	50.5429	4.9244	4
+BE	5310	Mehaigne	Wallonia	WAL	Province de Namur	50.5948	4.8759	4
+BE	5310	Eghezée	Wallonia	WAL	Province de Namur	50.5908	4.9117	4
+BE	5310	Aische-en-Refail	Wallonia	WAL	Province de Namur	50.6001	4.8377	4
+BE	5310	Liernu	Wallonia	WAL	Province de Namur	50.5832	4.831	4
+BE	5310	Bolinne	Wallonia	WAL	Province de Namur	50.6007	4.9289	4
+BE	5310	Branchon	Wallonia	WAL	Province de Namur	50.629	4.9734	4
+BE	5310	Taviers	Wallonia	WAL	Province de Namur	50.6173	4.9307	4
+BE	5310	Noville-sur-Mehaigne	Wallonia	WAL	Province de Namur	50.6087	4.8921	4
+BE	5310	Saint-Germain	Wallonia	WAL	Province de Namur	50.5731	4.8421	4
+BE	5310	Boneffe	Wallonia	WAL	Province de Namur	50.6251	4.9561	4
+BE	5310	Leuze	Wallonia	WAL	Province de Namur	50.5464	4.9063	4
+BE	5310	Upigny	Wallonia	WAL	Province de Namur	50.5717	4.8724	4
+BE	5330	Maillen	Wallonia	WAL	Province de Namur	50.3778	4.971	4
+BE	5330	Sart-Bernard	Wallonia	WAL	Province de Namur	50.4021	4.9593	4
+BE	5332	Crupet	Wallonia	WAL	Province de Namur	50.3496	4.9613	4
+BE	5336	Courrière	Wallonia	WAL	Province de Namur	50.3802	4.9861	4
+BE	5340	Mozet	Wallonia	WAL	Province de Namur	50.4446	4.9854	4
+BE	5380	Hemptinne	Wallonia	WAL	Province de Namur	50.6029	4.9885	4
+BE	5380	Fernelmont	Wallonie	WAL	Province de Namur	50.5534	4.9861	4
+BE	5380	Marchovelette	Wallonia	WAL	Province de Namur	50.523	4.9406	4
+BE	5380	Franc-Waret	Wallonia	WAL	Province de Namur	50.521	4.9814	4
+BE	5380	Forville	Wallonia	WAL	Province de Namur	50.5742	4.9986	4
+BE	5380	Noville-les-Bois	Wallonia	WAL	Province de Namur	50.557	4.9847	4
+BE	5380	Cortil-Wodon	Wallonia	WAL	Province de Namur	50.568	4.9571	4
+BE	5380	Tillier	Wallonia	WAL	Province de Namur	50.5448	4.9457	4
+BE	5500	Furfooz	Wallonia	WAL	Province de Namur	50.2242	4.9593	4
+BE	5500	Dréhance	Wallonia	WAL	Province de Namur	50.2371	4.9439	4
+BE	5500	Falmagne	Wallonia	WAL	Province de Namur	50.1995	4.8968	4
+BE	5500	Falmignoul	Wallonia	WAL	Province de Namur	50.2058	4.893	4
+BE	5500	Dinant	Wallonia	WAL	Province de Namur	50.2581	4.9117	4
+BE	5500	Anseremme	Wallonia	WAL	Province de Namur	50.24	4.899	4
+BE	5500	Bouvignes-sur-Meuse	Wallonia	WAL	Province de Namur	50.2738	4.8979	4
+BE	5501	Lisogne	Wallonia	WAL	Province de Namur	50.2809	4.9708	4
+BE	5502	Thynes	Wallonia	WAL	Province de Namur	50.2799	4.9912	4
+BE	5503	Sorinnes	Wallonia	WAL	Province de Namur	50.2592	4.9813	4
+BE	5504	Foy-Notre-Dame	Wallonia	WAL	Province de Namur	50.2472	4.9899	4
+BE	5520	Anthée	Wallonia	WAL	Province de Namur	50.2402	4.762	4
+BE	5520	Onhaye	Wallonia	WAL	Province de Namur	50.2415	4.8407	4
+BE	5521	Serville	Wallonia	WAL	Province de Namur	50.2503	4.7802	4
+BE	5522	Falaën	Wallonia	WAL	Province de Namur	50.2788	4.7938	4
+BE	5523	Weillen	Wallonia	WAL	Province de Namur	50.2608	4.8266	4
+BE	5523	Sommière	Wallonia	WAL	Province de Namur	50.2754	4.8493	4
+BE	5524	Gérin	Wallonia	WAL	Province de Namur	50.2465	4.8155	4
+BE	5530	Dorinne	Wallonia	WAL	Province de Namur	50.3153	4.976	4
+BE	5530	Yvoir	Wallonia	WAL	Province de Namur	50.3279	4.8806	4
+BE	5530	Mont	Wallonia	WAL	Province de Namur	50.3532	4.9032	4
+BE	5530	Purnode	Wallonia	WAL	Province de Namur	50.312	4.9441	4
+BE	5530	Evrehailles	Wallonia	WAL	Province de Namur	50.3204	4.9126	4
+BE	5530	Houx	Wallonia	WAL	Province de Namur	50.3022	4.8985	4
+BE	5530	Godinne	Wallonia	WAL	Province de Namur	50.3481	4.8736	4
+BE	5530	Durnal	Wallonia	WAL	Province de Namur	50.3365	4.9862	4
+BE	5537	Bioul	Wallonia	WAL	Province de Namur	50.3315	4.7962	4
+BE	5537	Denée	Wallonia	WAL	Province de Namur	50.3189	4.752	4
+BE	5537	Annevoie-Rouillon	Wallonia	WAL	Province de Namur	50.3478	4.8496	4
+BE	5537	Sosoye	Wallonia	WAL	Province de Namur	50.2955	4.7821	4
+BE	5537	Haut-le-Wastia	Wallonia	WAL	Province de Namur	50.3051	4.8417	4
+BE	5537	Anhée	Wallonia	WAL	Province de Namur	50.3104	4.8783	4
+BE	5537	Warnant	Wallonia	WAL	Province de Namur	50.3233	4.8427	4
+BE	5540	Waulsort	Wallonia	WAL	Province de Namur	50.2037	4.8663	4
+BE	5540	Hermeton-sur-Meuse	Wallonia	WAL	Province de Namur	50.1975	4.8169	4
+BE	5540	Hastière	Wallonie	WAL	Province de Namur	50.2166	4.8164	4
+BE	5540	Hastière-Lavaux	Wallonia	WAL	Province de Namur	50.2185	4.8245	4
+BE	5541	Hastière-par-Delà	Wallonia	WAL	Province de Namur	50.2149	4.8295	4
+BE	5542	Blaimont	Wallonia	WAL	Province de Namur	50.1923	4.8423	4
+BE	5543	Heer	Wallonia	WAL	Province de Namur	50.1637	4.8321	4
+BE	5544	Agimont	Wallonia	WAL	Province de Namur	50.1659	4.7958	4
+BE	5560	Hulsonniaux	Wallonia	WAL	Province de Namur	50.2015	4.9467	4
+BE	5560	Finnevaux	Wallonia	WAL	Province de Namur	50.1577	4.9429	4
+BE	5560	Mesnil-Saint-Blaise	Wallonia	WAL	Province de Namur	50.1676	4.8849	4
+BE	5560	Mesnil-Eglise	Wallonia	WAL	Province de Namur	50.1636	4.9628	4
+BE	5570	Javingue	Wallonia	WAL	Province de Namur	50.1025	4.9193	4
+BE	5570	Baronville	Wallonia	WAL	Province de Namur	50.1271	4.9431	4
+BE	5570	Dion	Wallonia	WAL	Province de Namur	50.1178	4.889	4
+BE	5570	Feschaux	Wallonia	WAL	Province de Namur	50.1516	4.9148	4
+BE	5570	Winenne	Wallonia	WAL	Province de Namur	50.0975	4.8949	4
+BE	5570	Felenne	Wallonia	WAL	Province de Namur	50.0685	4.8474	4
+BE	5570	Wancennes	Wallonia	WAL	Province de Namur	50.0914	4.9613	4
+BE	5570	Beauraing	Wallonia	WAL	Province de Namur	50.1104	4.9555	4
+BE	5570	Vonêche	Wallonia	WAL	Province de Namur	50.0614	4.9796	4
+BE	5571	Wiesme	Wallonia	WAL	Province de Namur	50.1484	4.9772	4
+BE	5575	Vencimont	Wallonia	WAL	Province de Namur	50.0323	4.9201	4
+BE	5575	Bourseigne-Vieille	Wallonia	WAL	Province de Namur	50.0226	4.8703	4
+BE	5575	Bourseigne-Neuve	Wallonia	WAL	Province de Namur	50.0253	4.8544	4
+BE	5575	Malvoisin	Wallonia	WAL	Province de Namur	50.0115	4.9623	4
+BE	5575	Sart-Custinne	Wallonia	WAL	Province de Namur	50.0016	4.9168	4
+BE	5575	Patignies	Wallonia	WAL	Province de Namur	50.0001	4.9515	4
+BE	5600	Jamiolle	Wallonia	WAL	Province de Namur	50.2104	4.5067	4
+BE	5600	Neuville	Wallonia	WAL	Province de Namur	50.1733	4.516	4
+BE	5600	Jamagne	Wallonia	WAL	Province de Namur	50.2177	4.5304	4
+BE	5600	Romedenne	Wallonia	WAL	Province de Namur	50.1713	4.6969	4
+BE	5600	Philippeville	Wallonia	WAL	Province de Namur	50.1961	4.5437	4
+BE	5600	Surice	Wallonia	WAL	Province de Namur	50.1816	4.6965	4
+BE	5600	Samart	Wallonia	WAL	Province de Namur	50.1779	4.5338	4
+BE	5600	Sautour	Wallonia	WAL	Province de Namur	50.1698	4.5588	4
+BE	5600	Sart-en-Fagne	Wallonia	WAL	Province de Namur	50.1576	4.6199	4
+BE	5600	Roly	Wallonia	WAL	Province de Namur	50.1355	4.5373	4
+BE	5600	Franchimont	Wallonia	WAL	Province de Namur	50.1891	4.6381	4
+BE	5600	Omezée	Wallonia	WAL	Province de Namur	50.1932	4.6985	4
+BE	5600	Villers-en-Fagne	Wallonia	WAL	Province de Namur	50.146	4.5841	4
+BE	5600	Vodecée	Wallonia	WAL	Province de Namur	50.1972	4.591	4
+BE	5600	Merlemont	Wallonia	WAL	Province de Namur	50.1746	4.6094	4
+BE	5600	Fagnolle	Wallonia	WAL	Province de Namur	50.1053	4.566	4
+BE	5600	Villers-le-Gambon	Wallonia	WAL	Province de Namur	50.1905	4.607	4
+BE	5620	Flavion	Wallonia	WAL	Province de Namur	50.2494	4.7168	4
+BE	5620	Morville	Wallonia	WAL	Province de Namur	50.2342	4.7413	4
+BE	5620	Hemptinne-lez-Florennes	Wallonia	WAL	Province de Namur	50.2289	4.5625	4
+BE	5620	Corenne	Wallonia	WAL	Province de Namur	50.2521	4.6782	4
+BE	5620	Rosée	Wallonia	WAL	Province de Namur	50.2329	4.6869	4
+BE	5620	Saint-Aubin	Wallonia	WAL	Province de Namur	50.2477	4.5774	4
+BE	5620	Florennes	Wallonia	WAL	Province de Namur	50.2513	4.6064	4
+BE	5621	Hanzinne	Wallonia	WAL	Province de Namur	50.311	4.5444	4
+BE	5621	Thy-le-Bauduin	Wallonia	WAL	Province de Namur	50.2958	4.5231	4
+BE	5621	Morialmé	Wallonia	WAL	Province de Namur	50.2756	4.5658	4
+BE	5621	Hanzinelle	Wallonia	WAL	Province de Namur	50.2961	4.5563	4
+BE	5621	Thy-Le-Baudouin	Wallonie	WAL	Province de Namur	50.2942	4.5555	3
+BE	5630	Villers-Deux-Eglises	Wallonia	WAL	Province de Namur	50.1899	4.4811	4
+BE	5630	Silenrieux	Wallonia	WAL	Province de Namur	50.2258	4.4165	4
+BE	5630	Soumoy	Wallonia	WAL	Province de Namur	50.1902	4.4378	4
+BE	5630	Daussois	Wallonia	WAL	Province de Namur	50.2192	4.4568	4
+BE	5630	Senzeilles	Wallonia	WAL	Province de Namur	50.1991	4.4405	3
+BE	5630	Cerfontaine	Wallonia	WAL	Province de Namur	50.1705	4.4103	4
+BE	5640	Oret	Wallonia	WAL	Province de Namur	50.3002	4.6172	4
+BE	5640	Saint-Gérard	Wallonia	WAL	Province de Namur	50.3465	4.741	4
+BE	5640	Mettet	Wallonia	WAL	Province de Namur	50.3212	4.6623	4
+BE	5640	Graux	Wallonia	WAL	Province de Namur	50.3249	4.7181	4
+BE	5640	Biesmerée	Wallonia	WAL	Province de Namur	50.2978	4.6804	4
+BE	5640	Biesme	Wallonia	WAL	Province de Namur	50.3401	4.6105	4
+BE	5641	Furnaux	Wallonia	WAL	Province de Namur	50.3081	4.7051	4
+BE	5644	Ermeton-sur-Biert	Wallonia	WAL	Province de Namur	50.2976	4.7194	4
+BE	5646	Stave	Wallonia	WAL	Province de Namur	50.2801	4.6591	4
+BE	5650	Walcourt	Wallonia	WAL	Province de Namur	50.254	4.438	4
+BE	5650	Vogenée	Wallonia	WAL	Province de Namur	50.2399	4.4492	4
+BE	5650	Yves-Gomezée	Wallonia	WAL	Province de Namur	50.2393	4.4934	4
+BE	5650	Fraire	Wallonia	WAL	Province de Namur	50.2613	4.5076	4
+BE	5650	Castillon	Wallonia	WAL	Province de Namur	50.2472	4.3536	4
+BE	5650	Fontenelle	Wallonia	WAL	Province de Namur	50.248	4.3833	4
+BE	5650	Pry	Wallonia	WAL	Province de Namur	50.2721	4.4391	4
+BE	5650	Clermont	Wallonia	WAL	Province de Namur	50.2608	4.3172	4
+BE	5650	Chastrès	Wallonia	WAL	Province de Namur	50.267	4.4548	4
+BE	5651	Tarcienne	Wallonia	WAL	Province de Namur	50.312	4.4968	4
+BE	5651	Gourdinne	Wallonia	WAL	Province de Namur	50.2915	4.4543	4
+BE	5651	Rognée	Wallonia	WAL	Province de Namur	50.2691	4.3892	4
+BE	5651	Somzée	Wallonia	WAL	Province de Namur	50.2951	4.4821	4
+BE	5651	Berzée	Wallonia	WAL	Province de Namur	50.2892	4.401	4
+BE	5651	Thy-le-Château	Wallonia	WAL	Province de Namur	50.282	4.4296	4
+BE	5651	Laneffe	Wallonia	WAL	Province de Namur	50.2794	4.4934	4
+BE	5660	Pesche	Wallonia	WAL	Province de Namur	50.0427	4.459	4
+BE	5660	Gonrieux	Wallonia	WAL	Province de Namur	50.0366	4.4264	4
+BE	5660	Mariembourg	Wallonia	WAL	Province de Namur	50.0949	4.5216	4
+BE	5660	Couvin	Wallonia	WAL	Province de Namur	50.0528	4.495	4
+BE	5660	Pétigny	Wallonia	WAL	Province de Namur	50.0574	4.5331	4
+BE	5660	Presgaux	Wallonia	WAL	Province de Namur	50.0252	4.42	4
+BE	5660	Aublain	Wallonia	WAL	Province de Namur	50.0664	4.4096	4
+BE	5660	Brûly-de-Pesche	Wallonia	WAL	Province de Namur	50.0021	4.4647	4
+BE	5660	Dailly	Wallonia	WAL	Province de Namur	50.0577	4.4359	4
+BE	5660	Frasnes	Wallonia	WAL	Province de Namur	50.0802	4.5138	4
+BE	5660	Boussu-en-Fagne	Wallonia	WAL	Province de Namur	50.0766	4.472	4
+BE	5670	Viroinval	Wallonie	WAL	Province de Namur	50.0073	4.6677	4
+BE	5670	Mazée	Wallonia	WAL	Province de Namur	50.1009	4.6965	4
+BE	5670	Oignies-en-Thiérache	Wallonia	WAL	Province de Namur	50.0229	4.6394	4
+BE	5670	Dourbes	Wallonia	WAL	Province de Namur	50.0904	4.5912	4
+BE	5670	Le Mesnil	Wallonia	WAL	Province de Namur	50.0315	4.672	4
+BE	5670	Olloy-Sur-Viroin	Wallonia	WAL	Province de Namur	50.0729	4.6081	4
+BE	5670	Vierves-sur-Viroin	Wallonia	WAL	Province de Namur	50.0811	4.6344	4
+BE	5670	Nismes	Wallonia	WAL	Province de Namur	50.0752	4.5477	4
+BE	5670	Treignes	Wallonia	WAL	Province de Namur	50.0924	4.6703	4
+BE	5680	Matagne-la-Grande	Wallonia	WAL	Province de Namur	50.1183	4.6223	4
+BE	5680	Soulme	Wallonia	WAL	Province de Namur	50.1883	4.7362	4
+BE	5680	Gimnée	Wallonia	WAL	Province de Namur	50.1313	4.7119	4
+BE	5680	Doische	Wallonia	WAL	Province de Namur	50.1336	4.7355	4
+BE	5680	Vaucelles	Wallonia	WAL	Province de Namur	50.1135	4.7433	4
+BE	5680	Romerée	Wallonia	WAL	Province de Namur	50.1353	4.6748	4
+BE	5680	Vodelée	Wallonia	WAL	Province de Namur	50.1702	4.7327	4
+BE	5680	Niverlée	Wallonia	WAL	Province de Namur	50.118	4.7023	4
+BE	5680	Matagne-la-Petite	Wallonia	WAL	Province de Namur	50.1187	4.6467	4
+BE	5680	Gochenée	Wallonia	WAL	Province de Namur	50.1843	4.7563	4
+FR	02170	Fontenelle	Hauts-de-France	32	Aisne	50.0299	3.8658	5
+FR	02170	Le Nouvion-en-Thiérache	Hauts-de-France	32	Aisne	50.0162	3.7851	5
+FR	02260	Papleux	Hauts-de-France	32	Aisne	50.0207	3.8862	5
+FR	02260	La Flamengrie	Hauts-de-France	32	Aisne	50.0018	3.9208	5
+FR	02260	Rocquigny	Hauts-de-France	32	Aisne	50.0233	3.9819	5
+FR	59131	Rousies	Hauts-de-France	32	Nord	50.2735	4.0038	5
+FR	59132	Trélon	Hauts-de-France	32	Nord	50.0581	4.102	5
+FR	59132	Eppe-Sauvage	Hauts-de-France	32	Nord	50.1189	4.1781	5
+FR	59132	Moustier-en-Fagne	Hauts-de-France	32	Nord	50.0954	4.1952	5
+FR	59132	Baives	Hauts-de-France	32	Nord	50.0633	4.2014	5
+FR	59132	Glageon	Hauts-de-France	32	Nord	50.0566	4.0745	5
+FR	59132	Wallers-en-Fagne	Hauts-de-France	32	Nord	50.0667	4.1667	5
+FR	59132	Ohain	Hauts-de-France	32	Nord	50.0403	4.1184	5
+FR	59138	Vieux-Mesnil	Hauts-de-France	32	Nord	50.253	3.8613	5
+FR	59138	Bachant	Hauts-de-France	32	Nord	50.2154	3.8683	5
+FR	59138	Pont-sur-Sambre	Hauts-de-France	32	Nord	50.222	3.8469	5
+FR	59138	Hargnies	Hauts-de-France	32	Nord	50.2564	3.8492	5
+FR	59145	Sassegnies	Hauts-de-France	32	Nord	50.1777	3.8021	5
+FR	59145	Berlaimont	Hauts-de-France	32	Nord	50.2016	3.8134	5
+FR	59149	Bousignies-sur-Roc	Hauts-de-France	32	Nord	50.2632	4.1821	5
+FR	59149	Cousolre	Hauts-de-France	32	Nord	50.2461	4.1494	5
+FR	59149	Aibes	Hauts-de-France	32	Nord	50.2357	4.0956	5
+FR	59164	Marpent	Hauts-de-France	32	Nord	50.2925	4.0794	5
+FR	59168	Boussois	Hauts-de-France	32	Nord	50.2891	4.0412	5
+FR	59177	Rainsars	Hauts-de-France	32	Nord	50.0707	3.9907	5
+FR	59177	Ramousies	Hauts-de-France	32	Nord	50.1173	4.0404	5
+FR	59177	Sains-du-Nord	Hauts-de-France	32	Nord	50.0938	4.009	5
+FR	59212	Wignehies	Hauts-de-France	32	Nord	50.0155	4.0091	5
+FR	59216	Beugnies	Hauts-de-France	32	Nord	50.1621	4.0159	5
+FR	59216	Dimont	Hauts-de-France	32	Nord	50.1824	4.0204	5
+FR	59216	Sars-Poteries	Hauts-de-France	32	Nord	50.1693	4.0268	5
+FR	59219	Floyon	Hauts-de-France	32	Nord	50.0422	3.8867	5
+FR	59219	Étrœungt	Hauts-de-France	32	Nord	50.05	3.9333	5
+FR	59219	Larouillies	Hauts-de-France	32	Nord	50.0372	3.9243	5
+FR	59244	Petit-Fayt	Hauts-de-France	32	Nord	50.1077	3.8143	5
+FR	59244	Cartignies	Hauts-de-France	32	Nord	50.0929	3.8447	5
+FR	59244	Grand-Fayt	Hauts-de-France	32	Nord	50.1129	3.8047	5
+FR	59245	Recquignies	Hauts-de-France	32	Nord	50.284	4.0372	5
+FR	59330	Neuf-Mesnil	Hauts-de-France	32	Nord	50.2664	3.9066	5
+FR	59330	Saint-Remy-du-Nord	Hauts-de-France	32	Nord	50.2333	3.9167	5
+FR	59330	Éclaibes	Hauts-de-France	32	Nord	50.2028	3.9323	5
+FR	59330	Limont-Fontaine	Hauts-de-France	32	Nord	50.2084	3.9245	5
+FR	59330	Beaufort	Hauts-de-France	32	Nord	50.2159	3.9633	5
+FR	59330	Boussières-sur-Sambre	Hauts-de-France	32	Nord	50.2378	3.8817	5
+FR	59330	Hautmont	Hauts-de-France	32	Nord	50.2508	3.9214	5
+FR	59361 CEDEX	Avesnes-sur-Helpe	Hauts-de-France	32	Nord	50.1237	3.9257	5
+FR	59362 CEDEX	Avesnes-sur-Helpe	Hauts-de-France	32	Nord	50.1237	3.9257	5
+FR	59363 CEDEX	Avesnes-sur-Helpe	Hauts-de-France	32	Nord	50.1237	3.9257	5
+FR	59364 CEDEX	Avesnes-sur-Helpe	Hauts-de-France	32	Nord	50.1237	3.9257	5
+FR	59365 CEDEX	Avesnes-sur-Helpe	Hauts-de-France	32	Nord	50.1237	3.9257	5
+FR	59440	Boulogne-sur-Helpe	Hauts-de-France	32	Nord	50.0787	3.8937	5
+FR	59440	Bas-Lieu	Hauts-de-France	32	Nord	50.133	3.9411	5
+FR	59440	Haut-Lieu	Hauts-de-France	32	Nord	50.1012	3.9118	5
+FR	59440	Dompierre-sur-Helpe	Hauts-de-France	32	Nord	50.1424	3.8636	5
+FR	59440	Avesnes-sur-Helpe	Hauts-de-France	32	Nord	50.1237	3.9257	5
+FR	59440	Avesnelles	Hauts-de-France	32	Nord	50.1178	3.9467	5
+FR	59440	Dourlers	Hauts-de-France	32	Nord	50.1755	3.9364	5
+FR	59440	Saint-Hilaire-sur-Helpe	Hauts-de-France	32	Nord	50.1318	3.9027	5
+FR	59440	Floursies	Hauts-de-France	32	Nord	50.1817	3.9674	5
+FR	59440	Saint-Aubin	Hauts-de-France	32	Nord	50.1724	3.9198	5
+FR	59440	Semousies	Hauts-de-France	32	Nord	50.1603	3.9633	5
+FR	59440	Marbaix	Hauts-de-France	32	Nord	50.1288	3.8423	5
+FR	59440	Sémeries	Hauts-de-France	32	Nord	50.1198	3.9985	5
+FR	59440	Flaumont-Waudrechies	Hauts-de-France	32	Nord	50.1265	3.9675	5
+FR	59460	Jeumont	Hauts-de-France	32	Nord	50.2966	4.1011	5
+FR	59550	Taisnières-en-Thiérache	Hauts-de-France	32	Nord	50.1479	3.8147	5
+FR	59550	Beaurepaire-sur-Sambre	Hauts-de-France	32	Nord	50.0613	3.7964	5
+FR	59550	Noyelles-sur-Sambre	Hauts-de-France	32	Nord	50.1572	3.7989	5
+FR	59550	Prisches	Hauts-de-France	32	Nord	50.079	3.7684	5
+FR	59550	Maroilles	Hauts-de-France	32	Nord	50.1351	3.7613	5
+FR	59570	Taisnières-sur-Hon	Hauts-de-France	32	Nord	50.3201	3.8348	5
+FR	59570	Hon-Hergies	Hauts-de-France	32	Nord	50.3266	3.8181	5
+FR	59570	La Longueville	Hauts-de-France	32	Nord	50.2894	3.8567	5
+FR	59570	Mecquignies	Hauts-de-France	32	Nord	50.2771	3.7939	5
+FR	59570	Houdain-lez-Bavay	Hauts-de-France	32	Nord	50.3144	3.7845	5
+FR	59570	Obies	Hauts-de-France	32	Nord	50.2678	3.7853	5
+FR	59570	Bavay	Hauts-de-France	32	Nord	50.2983	3.7937	5
+FR	59570	Bellignies	Hauts-de-France	32	Nord	50.3267	3.7688	5
+FR	59570	Audignies	Hauts-de-France	32	Nord	50.2857	3.814	5
+FR	59571 CEDEX	Jeumont	Hauts-de-France	32	Nord	50.2966	4.1011	5
+FR	59572 CEDEX	Jeumont	Hauts-de-France	32	Nord	50.2966	4.1011	5
+FR	59573 CEDEX	Jeumont	Hauts-de-France	32	Nord	50.2966	4.1011	5
+FR	59600	Vieux-Reng	Hauts-de-France	32	Nord	50.3294	4.0468	5
+FR	59600	Assevent	Hauts-de-France	32	Nord	50.2863	4.0128	5
+FR	59600	Mairieux	Hauts-de-France	32	Nord	50.315	3.9913	5
+FR	59600	Villers-Sire-Nicole	Hauts-de-France	32	Nord	50.3391	4.0138	5
+FR	59600	Élesmes	Hauts-de-France	32	Nord	50.3086	4.0105	5
+FR	59600	Gognies-Chaussée	Hauts-de-France	32	Nord	50.3381	3.9443	5
+FR	59600	Bersillies	Hauts-de-France	32	Nord	50.322	4.006	5
+FR	59600	Bettignies	Hauts-de-France	32	Nord	50.334	3.9731	5
+FR	59600	Maubeuge	Hauts-de-France	32	Nord	50.2788	3.9727	5
+FR	59601 CEDEX	Maubeuge	Hauts-de-France	32	Nord	50.2788	3.9727	5
+FR	59602 CEDEX	Maubeuge	Hauts-de-France	32	Nord	50.2788	3.9727	5
+FR	59603 CEDEX	Maubeuge	Hauts-de-France	32	Nord	50.2788	3.9727	5
+FR	59604 CEDEX	Maubeuge	Hauts-de-France	32	Nord	50.2788	3.9727	5
+FR	59605 CEDEX	Maubeuge	Hauts-de-France	32	Nord	50.2788	3.9727	5
+FR	59606 CEDEX	Maubeuge	Hauts-de-France	32	Nord	50.2788	3.9727	5
+FR	59607 CEDEX	Maubeuge	Hauts-de-France	32	Nord	50.2788	3.9727	5
+FR	59608 CEDEX	Maubeuge	Hauts-de-France	32	Nord	50.2788	3.9727	5
+FR	59610	Fourmies	Hauts-de-France	32	Nord	50.0153	4.0478	5
+FR	59610	Féron	Hauts-de-France	32	Nord	50.0457	4.024	5
+FR	59611 CEDEX	Fourmies	Hauts-de-France	32	Nord	50.0153	4.0478	5
+FR	59612 CEDEX	Fourmies	Hauts-de-France	32	Nord	50.0153	4.0478	5
+FR	59613 CEDEX	Fourmies	Hauts-de-France	32	Nord	50.0153	4.0478	5
+FR	59618 CEDEX	Maubeuge	Hauts-de-France	32	Nord	50.2788	3.9727	5
+FR	59620	Monceau-Saint-Waast	Hauts-de-France	32	Nord	50.1704	3.8532	5
+FR	59620	Leval	Hauts-de-France	32	Nord	50.1811	3.8309	5
+FR	59620	Saint-Remy-Chaussée	Hauts-de-France	32	Nord	50.1691	3.8743	5
+FR	59620	Écuélin	Hauts-de-France	32	Nord	50.2	3.9167	5
+FR	59620	Aulnoye-Aymeries	Hauts-de-France	32	Nord	50.2014	3.8384	5
+FR	59680	Wattignies-la-Victoire	Hauts-de-France	32	Nord	50.2015	4.012	5
+FR	59680	Quiévelon	Hauts-de-France	32	Nord	50.2351	4.0737	5
+FR	59680	Colleret	Hauts-de-France	32	Nord	50.2569	4.0808	5
+FR	59680	Ferrière-la-Grande	Hauts-de-France	32	Nord	50.2552	3.9929	5
+FR	59680	Obrechies	Hauts-de-France	32	Nord	50.2199	4.0216	5
+FR	59680	Damousies	Hauts-de-France	32	Nord	50.2196	4.0134	5
+FR	59680	Cerfontaine	Hauts-de-France	32	Nord	50.2601	4.027	5
+FR	59680	Ferrière-la-Petite	Hauts-de-France	32	Nord	50.2398	4.0227	5
+FR	59720	Louvroil	Hauts-de-France	32	Nord	50.2643	3.9627	5
+FR	59740	Felleries	Hauts-de-France	32	Nord	50.1472	4.0332	5
+FR	59740	Dimechaux	Hauts-de-France	32	Nord	50.1952	4.0401	5
+FR	59740	Clairfayts	Hauts-de-France	32	Nord	50.1569	4.123	5
+FR	59740	Choisies	Hauts-de-France	32	Nord	50.214	4.0419	5
+FR	59740	Eccles	Hauts-de-France	32	Nord	50.205	4.1011	5
+FR	59740	Lez-Fontaine	Hauts-de-France	32	Nord	50.1833	4.05	5
+FR	59740	Willies	Hauts-de-France	32	Nord	50.1214	4.0976	5
+FR	59740	Hestrud	Hauts-de-France	32	Nord	50.1993	4.152	5
+FR	59740	Bérelles	Hauts-de-France	32	Nord	50.2167	4.1	5
+FR	59740	Beaurieux	Hauts-de-France	32	Nord	50.1785	4.1264	5
+FR	59740	Liessies	Hauts-de-France	32	Nord	50.1183	4.0826	5
+FR	59740	Solrinnes	Hauts-de-France	32	Nord	50.2066	4.0739	5
+FR	59740	Solre-le-Château	Hauts-de-France	32	Nord	50.1743	4.089	5
+FR	59750	Feignies	Hauts-de-France	32	Nord	50.2981	3.9153	5
+FR	08170	Hargnies	Grand Est	44	Ardennes	50.0195	4.7909	5
+FR	08170	Montigny-sur-Meuse	Grand Est	44	Ardennes	50.049	4.7211	5
+FR	08170	Fépin	Grand Est	44	Ardennes	50.0194	4.7269	5
+FR	08170	Haybes	Grand Est	44	Ardennes	50.0046	4.705	5
+FR	08320	Aubrives	Grand Est	44	Ardennes	50.1025	4.7631	5
+FR	08320	Vireux-Wallerand	Grand Est	44	Ardennes	50.082	4.7302	5
+FR	08320	Vireux-Molhain	Grand Est	44	Ardennes	50.0787	4.7243	5
+FR	08320	Hierges	Grand Est	44	Ardennes	50.1051	4.7404	5
+FR	08600	Rancennes	Grand Est	44	Ardennes	50.1159	4.8191	5
+FR	08600	Foisches	Grand Est	44	Ardennes	50.1283	4.7784	5
+FR	08600	Fromelennes	Grand Est	44	Ardennes	50.1233	4.8595	5
+FR	08600	Ham-sur-Meuse	Grand Est	44	Ardennes	50.1102	4.781	5
+FR	08600	Givet	Grand Est	44	Ardennes	50.138	4.8255	5
+FR	08600	Charnois	Grand Est	44	Ardennes	50.1081	4.8287	5
+FR	08600	Landrichamps	Grand Est	44	Ardennes	50.0894	4.83	5
+FR	08600	Chooz	Grand Est	44	Ardennes	50.1031	4.8079	5
+NL	4566	Heikant	Zeeland	10	Hulst Municipality	51.2497	4.0231	6
+NL	4551	Sas van Gent	Zeeland	10	Gemeente Terneuzen	51.2327	3.7968	6
+NL	4554	Westdorpe	Zeeland	10	Gemeente Terneuzen	51.2337	3.8296	6
+NL	4574	Zuiddorpe	Zeeland	10	Gemeente Terneuzen	51.2322	3.8981	6
+NL	4575	Overslag	Zeeland	10	Gemeente Terneuzen	51.2078	3.8946	6
+NL	4576	Koewacht	Zeeland	10	Gemeente Terneuzen	51.2296	3.9654	6
+US	09705	APO AE				50.5758	3.831	
+US	09708	APO AE				50.5879	3.8071	
+US	09714	APO AE				50.8504	4.3488	
+US	09724	APO AE				50.8504	4.3488	

@@ -1,0 +1,920 @@
+14-405	Karpówek	Warmia-Masuria	85	Powiat braniewski	54.1477	19.7994	6
+14-405	Jankówko	Warmia-Masuria	85	Powiat braniewski	54.1342	19.8804	6
+14-405	Ławki	Warmia-Masuria	85	Powiat braniewski	54.2074	19.8919	6
+14-405	Wilczęta	Warmia-Masuria	85	Powiat braniewski	54.1666	19.8821	6
+14-405	Tatarki	Warmia-Masuria	85	Powiat braniewski	54.1302	19.9033	6
+14-405	Księżno	Warmia-Masuria	85	Powiat braniewski	54.1896	19.8438	6
+14-405	Słobity-Stacja	Warmia-Masuria	85	Powiat braniewski	54.1271	19.7529	6
+14-405	Słobity	Warmia-Masuria	85	Powiat braniewski	54.1391	19.786	6
+14-405	Stare Siedlisko	Warmia-Masuria	85	Powiat braniewski	54.2182	19.8094	6
+14-405	Spędy	Warmia-Masuria	85	Powiat braniewski	54.1384	19.9449	6
+14-405	Sopoty	Warmia-Masuria	85	Powiat braniewski	54.1891	19.9004	6
+14-405	Karwiny	Warmia-Masuria	85	Powiat braniewski	54.1405	19.8296	6
+14-405	Bardyny	Warmia-Masuria	85	Powiat braniewski	54.1794	19.941	6
+14-405	Nowica	Warmia-Masuria	85	Powiat braniewski	54.1893	19.8055	6
+14-405	Bronki	Warmia-Masuria	85	Powiat braniewski	54.1555	19.8162	6
+14-405	Dębiny	Warmia-Masuria	85	Powiat braniewski	54.2375	19.8912	6
+14-405	Gładysze	Warmia-Masuria	85	Powiat braniewski	54.1571	19.9197	6
+14-405	Lipowa	Warmia-Masuria	85	Powiat braniewski	54.1673	19.8338	6
+14-405	Dębień	Warmia-Masuria	85	Powiat braniewski	54.1348	19.8169	6
+14-405	Góry	Warmia-Masuria	85	Powiat braniewski	54.1309	19.7448	6
+14-500	Maciejewo	Warmia-Masuria	85	Powiat braniewski	54.3574	19.9123	6
+14-500	Sarniki	Warmia-Masuria	85	Powiat braniewski	54.4179	20.0172	6
+14-500	Prętki	Warmia-Masuria	85	Powiat braniewski	54.3722	19.7844	6
+14-500	Prątnik	Warmia-Masuria	85	Powiat braniewski	54.3547	19.8058	6
+14-500	Marcinkowo	Warmia-Masuria	85	Powiat braniewski	54.31	19.914	6
+14-500	Józefowo	Warmia-Masuria	85	Powiat braniewski	54.3877	19.7954	6
+14-500	Ujście	Warmia-Masuria	85	Powiat braniewski	54.4268	19.748	6
+14-500	Wielewo	Warmia-Masuria	85	Powiat braniewski	54.3165	19.8332	6
+14-500	Grzędowo	Warmia-Masuria	85	Powiat braniewski	54.3713	20.0757	6
+14-500	Grodzie	Warmia-Masuria	85	Powiat braniewski	54.3437	19.9658	6
+14-500	Glinka	Warmia-Masuria	85	Powiat braniewski	54.3453	19.8003	6
+14-500	Zgoda	Warmia-Masuria	85	Powiat braniewski	54.4305	19.85	6
+14-500	Lipowina	Warmia-Masuria	85	Powiat braniewski	54.3432	19.9811	6
+14-500	Kalina	Warmia-Masuria	85	Powiat braniewski	54.4108	19.8783	6
+14-500	Brzeszczyny	Warmia-Masuria	85	Powiat braniewski	54.3214	19.8895	6
+14-500	Szyleny-Osada	Warmia-Masuria	85	Powiat braniewski	54.3402	19.8953	6
+14-500	Rodowo	Warmia-Masuria	85	Powiat braniewski	54.4152	19.861	6
+14-500	Dąbrowa	Warmia-Masuria	85	Powiat braniewski	54.3805	19.9509	6
+14-500	Szyleny-Kolonia	Warmia-Masuria	85	Powiat braniewski	54.354	19.859	6
+14-500	Siedlisko	Warmia-Masuria	85	Powiat braniewski	54.3989	19.8441	6
+14-500	Jarocin	Warmia-Masuria	85	Powiat braniewski	54.4058	20.0853	6
+14-500	Grzechotki	Warmia-Masuria	85	Powiat braniewski	54.4204	20.0324	6
+14-500	Gronówko	Warmia-Masuria	85	Powiat braniewski	54.3666	19.9738	6
+14-500	Gronowo	Warmia-Masuria	85	Powiat braniewski	54.4271	19.8932	6
+14-500	Goleszewo	Warmia-Masuria	85	Powiat braniewski	54.342	20.0213	6
+14-500	Garbina	Warmia-Masuria	85	Powiat braniewski	54.3495	19.7528	6
+14-500	Cielętnik	Warmia-Masuria	85	Powiat braniewski	54.3721	19.7552	6
+14-500	Braniewo	Warmia-Masuria	85	Powiat braniewski	54.3817	19.8211	6
+14-500	Wola Lipowska	Warmia-Masuria	85	Powiat braniewski	54.3378	20.0086	6
+14-500	Bemowizna	Warmia-Masuria	85	Powiat braniewski	54.3374	19.8491	6
+14-500	Krasnolipie	Warmia-Masuria	85	Powiat braniewski	54.3584	20.0645	6
+14-500	Klejnówko	Warmia-Masuria	85	Powiat braniewski	54.4128	19.7714	6
+14-500	Bobrowiec	Warmia-Masuria	85	Powiat braniewski	54.3727	19.8657	6
+14-500	Wilki	Warmia-Masuria	85	Powiat braniewski	54.3991	19.9667	6
+14-500	Wikielec	Warmia-Masuria	85	Powiat braniewski	54.3746	19.795	6
+14-500	Ułowo	Warmia-Masuria	85	Powiat braniewski	54.3997	19.7841	6
+14-500	Szyleny	Warmia-Masuria	85	Powiat braniewski	54.3466	19.8628	6
+14-500	Stępień	Warmia-Masuria	85	Powiat braniewski	54.3624	19.7692	6
+14-500	Strubiny	Warmia-Masuria	85	Powiat braniewski	54.3202	19.9564	6
+14-500	Stara Pasłęka	Warmia-Masuria	85	Powiat braniewski	54.4317	19.7734	6
+14-500	Różaniec	Warmia-Masuria	85	Powiat braniewski	54.4011	19.7236	6
+14-500	Rusy	Warmia-Masuria	85	Powiat braniewski	54.4302	19.8349	6
+14-500	Rudłowo	Warmia-Masuria	85	Powiat braniewski	54.3708	19.8327	6
+14-500	Rogity	Warmia-Masuria	85	Powiat braniewski	54.3861	19.8698	6
+14-500	Pęciszewo	Warmia-Masuria	85	Powiat braniewski	54.4139	19.9847	6
+14-500	Podleśne	Warmia-Masuria	85	Powiat braniewski	54.4151	19.9367	6
+14-500	Krzewno	Warmia-Masuria	85	Powiat braniewski	54.3705	20.0214	6
+14-500	Mikołajewo	Warmia-Masuria	85	Powiat braniewski	54.3208	19.9986	6
+14-500	Młoteczno	Warmia-Masuria	85	Powiat braniewski	54.4032	19.8566	6
+14-500	Nowa Pasłęka	Warmia-Masuria	85	Powiat braniewski	54.4298	19.7666	6
+14-500	Klejnowo	Warmia-Masuria	85	Powiat braniewski	54.3984	19.7599	6
+14-500	Podgórze	Warmia-Masuria	85	Powiat braniewski	54.3857	19.7785	6
+14-500	Kiersy	Warmia-Masuria	85	Powiat braniewski	54.3295	19.9517	6
+14-500	Zakrzewiec	Warmia-Masuria	85	Powiat braniewski	54.3462	19.9449	6
+14-500	Żelazna Góra	Warmia-Masuria	85	Powiat braniewski	54.3917	20.0373	6
+14-500	Świętochowo	Warmia-Masuria	85	Powiat braniewski	54.3699	19.9058	6
+14-500	Zawierz	Warmia-Masuria	85	Powiat braniewski	54.3448	19.8238	6
+14-505	Gronowo	Warmia-Masuria	85	Powiat braniewski	54.4306	19.8938	6
+14-520	Gaudyny	Warmia-Masuria	85	Powiat braniewski	54.2745	20.0872	6
+14-520	Białczyn	Warmia-Masuria	85	Powiat braniewski	54.3194	20.0486	6
+14-520	Bornity	Warmia-Masuria	85	Powiat braniewski	54.1872	20.0523	6
+14-520	Borowiec	Warmia-Masuria	85	Powiat braniewski	54.2173	20.1669	6
+14-520	Brzostki	Warmia-Masuria	85	Powiat braniewski	54.2276	20.043	6
+14-520	Cieszęta	Warmia-Masuria	85	Powiat braniewski	54.2189	20.1357	6
+14-520	Gajle	Warmia-Masuria	85	Powiat braniewski	54.311	20.0221	6
+14-520	Glądy	Warmia-Masuria	85	Powiat braniewski	54.2365	20.2699	6
+14-520	Jesionowo	Warmia-Masuria	85	Powiat braniewski	54.1858	20.3069	6
+14-520	Jeziorko	Warmia-Masuria	85	Powiat braniewski	54.257	20.3153	6
+14-520	Kajnity	Warmia-Masuria	85	Powiat braniewski	54.2264	20.0678	6
+14-520	Kierpajny Małe	Warmia-Masuria	85	Powiat braniewski	54.1924	20.0264	6
+14-520	Kierpajny Wielkie	Warmia-Masuria	85	Powiat braniewski	54.2044	20.0446	6
+14-520	Kiersiny	Warmia-Masuria	85	Powiat braniewski	54.287	20.0656	6
+14-520	Kowale	Warmia-Masuria	85	Powiat braniewski	54.2344	20.258	6
+14-520	Lechowo	Warmia-Masuria	85	Powiat braniewski	54.2037	20.2697	6
+14-520	Lubianka	Warmia-Masuria	85	Powiat braniewski	54.2335	20.3045	6
+14-520	Niedbałki	Warmia-Masuria	85	Powiat braniewski	54.2085	20.3048	6
+14-520	Pajtuny	Warmia-Masuria	85	Powiat braniewski	54.2644	20.167	6
+14-520	Pakosze	Warmia-Masuria	85	Powiat braniewski	54.2412	20.0253	6
+14-520	Pawły	Warmia-Masuria	85	Powiat braniewski	54.2337	20.3674	6
+14-520	Pełty	Warmia-Masuria	85	Powiat braniewski	54.2578	20.2504	6
+14-520	Pieniężno	Warmia-Masuria	85	Powiat braniewski	54.2364	20.1279	6
+14-520	Pieniężno Pierwsze	Warmia-Masuria	85	Powiat braniewski	54.2275	20.0889	6
+14-520	Piotrowiec	Warmia-Masuria	85	Powiat braniewski	54.3037	20.0985	6
+14-520	Pluty	Warmia-Masuria	85	Powiat braniewski	54.2611	20.28	6
+14-520	Posady	Warmia-Masuria	85	Powiat braniewski	54.2978	20.0695	6
+14-520	Radziejewo	Warmia-Masuria	85	Powiat braniewski	54.2079	20.2106	6
+14-520	Sawity	Warmia-Masuria	85	Powiat braniewski	54.2756	20.1176	6
+14-520	Wojnity	Warmia-Masuria	85	Powiat braniewski	54.2051	20.079	6
+14-520	Wopy	Warmia-Masuria	85	Powiat braniewski	54.2412	20.3327	6
+14-520	Wyrębiska	Warmia-Masuria	85	Powiat braniewski	54.2559	20.0562	6
+14-520	Łajsy	Warmia-Masuria	85	Powiat braniewski	54.2507	20.1552	6
+14-520	Łoźnik	Warmia-Masuria	85	Powiat braniewski	54.2458	20.224	6
+14-520	Żugienie	Warmia-Masuria	85	Powiat braniewski	54.2507	20.0885	6
+14-520	Glebiska	Warmia-Masuria	85	Powiat braniewski	54.1856	20.1039	6
+14-520	Różaniec	Warmia-Masuria	85	Powiat braniewski	54.2315	20.1832	6
+14-521	Słup	Warmia-Masuria	85	Powiat braniewski	54.2958	20.1985	6
+14-521	Wilknicki Młyn	Warmia-Masuria	85	Powiat braniewski	54.2757	20.1766	6
+14-521	Jarzeński Młyn	Warmia-Masuria	85	Powiat braniewski	54.394	20.3007	6
+14-521	Lutkowo	Warmia-Masuria	85	Powiat braniewski	54.3608	20.1154	6
+14-521	Bartki	Warmia-Masuria	85	Powiat braniewski	54.284	20.1782	6
+14-521	Przebędowo	Warmia-Masuria	85	Powiat braniewski	54.3215	20.1809	6
+14-521	Giedawy	Warmia-Masuria	85	Powiat braniewski	54.3087	20.1427	6
+14-521	Młyniec	Warmia-Masuria	85	Powiat braniewski	54.3275	20.2064	6
+14-521	Perwilty	Warmia-Masuria	85	Powiat braniewski	54.2677	20.1518	6
+14-521	Głębock	Warmia-Masuria	85	Powiat braniewski	54.3775	20.2699	6
+14-521	Jachowo	Warmia-Masuria	85	Powiat braniewski	54.3848	20.1233	6
+14-521	Jarzeń	Warmia-Masuria	85	Powiat braniewski	54.3794	20.3062	6
+14-521	Krzekoty	Warmia-Masuria	85	Powiat braniewski	54.3348	20.1613	6
+14-521	Kwiatkowo	Warmia-Masuria	85	Powiat braniewski	54.3204	20.2644	6
+14-521	Lelkowo	Warmia-Masuria	85	Powiat braniewski	54.3256	20.2256	6
+14-521	Miłaki	Warmia-Masuria	85	Powiat braniewski	54.3298	20.1941	6
+14-521	Piele	Warmia-Masuria	85	Powiat braniewski	54.3904	20.1991	6
+14-521	Szarki	Warmia-Masuria	85	Powiat braniewski	54.3538	20.285	6
+14-521	Sówki	Warmia-Masuria	85	Powiat braniewski	54.3493	20.2578	6
+14-521	Wilknity	Warmia-Masuria	85	Powiat braniewski	54.2817	20.1819	6
+14-521	Wola Wilknicka	Warmia-Masuria	85	Powiat braniewski	54.287	20.1503	6
+14-521	Bieńkowo	Warmia-Masuria	85	Powiat braniewski	54.3615	20.1674	6
+14-521	Wołowo	Warmia-Masuria	85	Powiat braniewski	54.2967	20.16	6
+14-521	Dębowiec	Warmia-Masuria	85	Powiat braniewski	54.2951	20.2338	6
+14-521	Zagaje	Warmia-Masuria	85	Powiat braniewski	54.3731	20.1766	6
+14-521	Wyszkowo	Warmia-Masuria	85	Powiat braniewski	54.3399	20.1092	6
+14-521	Grabowiec	Warmia-Masuria	85	Powiat braniewski	54.3659	20.2138	6
+14-526	Czosnowo	Warmia-Masuria	85	Powiat braniewski	54.2884	19.8928	6
+14-526	Łozy	Warmia-Masuria	85	Powiat braniewski	54.2012	19.9655	6
+14-526	Wysoka Braniewska	Warmia-Masuria	85	Powiat braniewski	54.276	20.0316	6
+14-526	Tolkowiec	Warmia-Masuria	85	Powiat braniewski	54.2873	19.9865	6
+14-526	Robuzy	Warmia-Masuria	85	Powiat braniewski	54.2229	19.9404	6
+14-526	Płoskinia	Warmia-Masuria	85	Powiat braniewski	54.2703	19.9354	6
+14-526	Podlechy	Warmia-Masuria	85	Powiat braniewski	54.2429	19.9842	6
+14-526	Pierławki	Warmia-Masuria	85	Powiat braniewski	54.2556	19.7643	6
+14-526	Pierzchały	Warmia-Masuria	85	Powiat braniewski	54.295	19.8389	6
+14-526	Pielgrzymowo	Warmia-Masuria	85	Powiat braniewski	54.2697	19.9666	6
+14-526	Lubnowo	Warmia-Masuria	85	Powiat braniewski	54.2924	19.9317	6
+14-526	Jarzębiec	Warmia-Masuria	85	Powiat braniewski	54.3092	19.9812	6
+14-526	Giedyle	Warmia-Masuria	85	Powiat braniewski	54.2423	19.9461	6
+14-526	Długobór	Warmia-Masuria	85	Powiat braniewski	54.2192	19.9923	6
+14-526	Dąbrowa	Warmia-Masuria	85	Powiat braniewski	54.2768	19.879	6
+14-526	Demity	Warmia-Masuria	85	Powiat braniewski	54.2913	19.968	6
+14-526	Chruściel	Warmia-Masuria	85	Powiat braniewski	54.265	19.8107	6
+14-526	Strubno	Warmia-Masuria	85	Powiat braniewski	54.256	19.9887	6
+14-526	Bliżewo	Warmia-Masuria	85	Powiat braniewski	54.289	19.8698	6
+14-526	Piórkowo	Warmia-Masuria	85	Powiat braniewski	54.239	19.817	6
+14-526	Płoskinia-Kolonia	Warmia-Masuria	85	Powiat braniewski	54.2604	19.9265	6
+14-526	Stygajny	Warmia-Masuria	85	Powiat braniewski	54.1865	19.959	6
+14-526	Szalmia	Warmia-Masuria	85	Powiat braniewski	54.2992	19.8736	6
+14-526	Trąbki	Warmia-Masuria	85	Powiat braniewski	54.2798	19.8444	6
+14-527	Chruściel	Warmia-Masuria	85	Powiat braniewski	54.2594	19.8137	6
+14-530	Narusa	Warmia-Masuria	85	Powiat braniewski	54.3353	19.6556	6
+14-530	Biedkowo-Osada	Warmia-Masuria	85	Powiat braniewski	54.3176	19.7747	6
+14-530	Baranówka	Warmia-Masuria	85	Powiat braniewski	54.3167	19.7139	6
+14-530	Baranówka-Leśniczówka	Warmia-Masuria	85	Powiat braniewski	54.3165	19.7029	6
+14-530	Biedkowo	Warmia-Masuria	85	Powiat braniewski	54.3231	19.7465	6
+14-530	Bogdany	Warmia-Masuria	85	Powiat braniewski	54.3357	19.7217	6
+14-530	Niewiastowo	Warmia-Masuria	85	Powiat braniewski	54.3345	19.6971	6
+14-530	Nowe Sadłuki	Warmia-Masuria	85	Powiat braniewski	54.2717	19.7509	6
+14-530	Nowiny	Warmia-Masuria	85	Powiat braniewski	54.3268	19.6791	6
+14-530	Ronin	Warmia-Masuria	85	Powiat braniewski	54.336	19.6851	6
+14-530	Wielkie Wierzno	Warmia-Masuria	85	Powiat braniewski	54.2738	19.7427	6
+14-530	Wilanowo-Leśniczówka	Warmia-Masuria	85	Powiat braniewski	54.3567	19.7128	6
+14-530	Drewnowo	Warmia-Masuria	85	Powiat braniewski	54.3061	19.7485	6
+14-530	Frombork	Warmia-Masuria	85	Powiat braniewski	54.3556	19.6842	6
+14-530	Jędrychowo	Warmia-Masuria	85	Powiat braniewski	54.2843	19.693	6
+14-530	Krzyżewo	Warmia-Masuria	85	Powiat braniewski	54.3086	19.6489	6
+14-530	Krzywiec	Warmia-Masuria	85	Powiat braniewski	54.2887	19.6644	6
+14-120	Jankowice	Warmia-Masuria	85	Powiat działdowski	53.416	20.1232	6
+14-400	Krosno	Warmia-Masuria	85	Powiat elbląski	54.0637	19.6024	6
+14-400	Marzewo	Warmia-Masuria	85	Powiat elbląski	53.9646	19.693	6
+14-400	Gulbity	Warmia-Masuria	85	Powiat elbląski	54.0958	19.7211	6
+14-400	Zielony Grąd	Warmia-Masuria	85	Powiat elbląski	54.0883	19.6047	6
+14-400	Nowiny	Warmia-Masuria	85	Powiat elbląski	54.0399	19.6371	6
+14-400	Czarna Góra	Warmia-Masuria	85	Powiat elbląski	53.9957	19.6358	6
+14-400	Dargowo	Warmia-Masuria	85	Powiat elbląski	53.9657	19.6694	6
+14-400	Leszczyna	Warmia-Masuria	85	Powiat elbląski	54.1153	19.6255	6
+14-400	Łączna	Warmia-Masuria	85	Powiat elbląski	54.0798	19.5833	6
+14-400	Łukszty	Warmia-Masuria	85	Powiat elbląski	54.1074	19.7398	6
+14-400	Zielonka Pasłęcka	Warmia-Masuria	85	Powiat elbląski	53.9942	19.6973	6
+14-400	Zielno	Warmia-Masuria	85	Powiat elbląski	54.0031	19.7832	6
+14-400	Zakrzewko	Warmia-Masuria	85	Powiat elbląski	54.0687	19.6969	6
+14-400	Wójtowizna	Warmia-Masuria	85	Powiat elbląski	53.9997	19.7252	6
+14-400	Wikrowo	Warmia-Masuria	85	Powiat elbląski	54.0998	19.7003	6
+14-400	Wakarowo	Warmia-Masuria	85	Powiat elbląski	53.9764	19.7285	6
+14-400	Tumpity	Warmia-Masuria	85	Powiat elbląski	53.9841	19.6513	6
+14-400	Tulno	Warmia-Masuria	85	Powiat elbląski	53.9837	19.7794	6
+14-400	Talpity	Warmia-Masuria	85	Powiat elbląski	54.003	19.6596	6
+14-400	Surowe	Warmia-Masuria	85	Powiat elbląski	54.042	19.7715	6
+14-400	Stegny	Warmia-Masuria	85	Powiat elbląski	54.1097	19.6773	6
+14-400	Stare Kusy	Warmia-Masuria	85	Powiat elbląski	54.0431	19.6059	6
+14-400	Sokółka	Warmia-Masuria	85	Powiat elbląski	54.032	19.6034	6
+14-400	Skolimowo	Warmia-Masuria	85	Powiat elbląski	54.0345	19.714	6
+14-400	Sałkowice	Warmia-Masuria	85	Powiat elbląski	54.0598	19.7841	6
+14-400	Sakówko	Warmia-Masuria	85	Powiat elbląski	54.051	19.6268	6
+14-400	Rzędy	Warmia-Masuria	85	Powiat elbląski	54.0496	19.6916	6
+14-400	Rzeczna	Warmia-Masuria	85	Powiat elbląski	54.0751	19.6115	6
+14-400	Rydzówka	Warmia-Masuria	85	Powiat elbląski	54.0107	19.6475	6
+14-400	Rogowo	Warmia-Masuria	85	Powiat elbląski	54.136	19.5779	6
+14-400	Rogajny	Warmia-Masuria	85	Powiat elbląski	54.0458	19.7318	6
+14-400	Robity	Warmia-Masuria	85	Powiat elbląski	54.0835	19.6692	6
+14-400	Pólko	Warmia-Masuria	85	Powiat elbląski	54.0604	19.6318	6
+14-400	Piniewo	Warmia-Masuria	85	Powiat elbląski	53.9551	19.652	6
+14-400	Pasłęk	Warmia-Masuria	85	Powiat elbląski	54.0643	19.6599	6
+14-400	Nowy Cieszyn	Warmia-Masuria	85	Powiat elbląski	54.0531	19.8187	6
+14-400	Nowe Kusy	Warmia-Masuria	85	Powiat elbląski	54.0501	19.5836	6
+14-400	Nowa Wieś	Warmia-Masuria	85	Powiat elbląski	54.032	19.663	6
+14-400	Marianka	Warmia-Masuria	85	Powiat elbląski	54.0913	19.6339	6
+14-400	Majki	Warmia-Masuria	85	Powiat elbląski	54.0241	19.696	6
+14-400	Leżnica	Warmia-Masuria	85	Powiat elbląski	54.0658	19.741	6
+14-400	Kąty (osada)	Warmia-Masuria	85	Powiat elbląski	53.9994	19.6106	6
+14-400	Kąty	Warmia-Masuria	85	Powiat elbląski	53.9924	19.6225	6
+14-400	Kwitajny (osada leśna)	Warmia-Masuria	85	Powiat elbląski	54.0286	19.7814	6
+14-400	Kwitajny	Warmia-Masuria	85	Powiat elbląski	54.0183	19.8028	6
+14-400	Kupin	Warmia-Masuria	85	Powiat elbląski	54.0734	19.6972	6
+14-400	Kudyński Bór	Warmia-Masuria	85	Powiat elbląski	53.9857	19.7447	6
+14-400	Krosienko	Warmia-Masuria	85	Powiat elbląski	54.0627	19.5784	6
+14-400	Kronin	Warmia-Masuria	85	Powiat elbląski	53.9949	19.7605	6
+14-400	Krasin	Warmia-Masuria	85	Powiat elbląski	54.0171	19.6135	6
+14-400	Kopina	Warmia-Masuria	85	Powiat elbląski	54.0835	19.7579	6
+14-400	Kielminek	Warmia-Masuria	85	Powiat elbląski	54.0096	19.7075	6
+14-400	Kawki	Warmia-Masuria	85	Powiat elbląski	54.1119	19.7137	6
+14-400	Kajmy	Warmia-Masuria	85	Powiat elbląski	54.0888	19.7214	6
+14-400	Gryżyna	Warmia-Masuria	85	Powiat elbląski	54.0378	19.6982	6
+14-400	Gołąbki	Warmia-Masuria	85	Powiat elbląski	54.064	19.6964	6
+14-400	Gibity	Warmia-Masuria	85	Powiat elbląski	54.135	19.7063	6
+14-400	Drulity	Warmia-Masuria	85	Powiat elbląski	53.971	19.6376	6
+14-400	Dawidy	Warmia-Masuria	85	Powiat elbląski	54.1326	19.6854	6
+14-400	Bądy	Warmia-Masuria	85	Powiat elbląski	54.1257	19.7166	6
+14-400	Buczyniec	Warmia-Masuria	85	Powiat elbląski	53.9776	19.619	6
+14-400	Brzeziny	Warmia-Masuria	85	Powiat elbląski	54.0285	19.6437	6
+14-400	Borzynowo	Warmia-Masuria	85	Powiat elbląski	54.1339	19.6379	6
+14-400	Awajki	Warmia-Masuria	85	Powiat elbląski	53.949	19.6686	6
+14-400	Anglity	Warmia-Masuria	85	Powiat elbląski	54.0905	19.742	6
+14-400	Aniołowo	Warmia-Masuria	85	Powiat elbląski	54.1185	19.598	6
+14-407	Godkowo	Warmia-Masuria	85	Powiat elbląski	54.0794	19.9056	6
+14-407	Dąbkowo	Warmia-Masuria	85	Powiat elbląski	54.1232	19.9692	6
+14-407	Dobry	Warmia-Masuria	85	Powiat elbląski	54.1182	19.9404	6
+14-407	Burdajny	Warmia-Masuria	85	Powiat elbląski	54.0875	19.855	6
+14-407	Bielica	Warmia-Masuria	85	Powiat elbląski	54.0867	19.8092	6
+14-407	Klekotki	Warmia-Masuria	85	Powiat elbląski	54.0421	19.9037	6
+14-407	Cieszyniec	Warmia-Masuria	85	Powiat elbląski	54.0827	19.7823	6
+14-407	Łępno	Warmia-Masuria	85	Powiat elbląski	54.0976	19.9928	6
+14-407	Ząbrowiec	Warmia-Masuria	85	Powiat elbląski	54.0507	19.9511	6
+14-407	Zimnochy	Warmia-Masuria	85	Powiat elbląski	54.0264	19.9605	6
+14-407	Szymbory	Warmia-Masuria	85	Powiat elbląski	54.0898	19.9113	6
+14-407	Swędkowo	Warmia-Masuria	85	Powiat elbląski	54.0825	19.943	6
+14-407	Stojpy	Warmia-Masuria	85	Powiat elbląski	54.1103	19.7634	6
+14-407	Stary Cieszyn	Warmia-Masuria	85	Powiat elbląski	54.0697	19.8097	6
+14-407	Siedlisko	Warmia-Masuria	85	Powiat elbląski	54.0636	19.8334	6
+14-407	Podągi	Warmia-Masuria	85	Powiat elbląski	54.0818	20.0364	6
+14-407	Plajny	Warmia-Masuria	85	Powiat elbląski	54.0735	19.852	6
+14-407	Piskajny	Warmia-Masuria	85	Powiat elbląski	54.096	19.9427	6
+14-407	Osiek	Warmia-Masuria	85	Powiat elbląski	54.1079	19.8574	6
+14-407	Olkowo	Warmia-Masuria	85	Powiat elbląski	54.1022	20.0265	6
+14-407	Nawty	Warmia-Masuria	85	Powiat elbląski	54.0634	19.8669	6
+14-407	Miłosna	Warmia-Masuria	85	Powiat elbląski	54.1004	19.8222	6
+14-407	Lesiska	Warmia-Masuria	85	Powiat elbląski	54.0514	20.0096	6
+14-407	Kwitajny Wielkie	Warmia-Masuria	85	Powiat elbląski	54.1113	19.8855	6
+14-407	Krykajny	Warmia-Masuria	85	Powiat elbląski	54.0838	19.9731	6
+14-407	Gwiździny	Warmia-Masuria	85	Powiat elbląski	54.0643	19.9931	6
+14-407	Grądki	Warmia-Masuria	85	Powiat elbląski	54.0397	19.8451	6
+14-407	Grużajny	Warmia-Masuria	85	Powiat elbląski	54.0549	19.8378	6
+14-407	Skowrony	Warmia-Masuria	85	Powiat elbląski	54.063	19.894	6
+14-411	Mokajny	Warmia-Masuria	85	Powiat elbląski	53.9416	19.3801	6
+14-411	Wysoka	Warmia-Masuria	85	Powiat elbląski	54.0067	19.4954	6
+14-411	Gołutowo	Warmia-Masuria	85	Powiat elbląski	53.9522	19.5552	6
+14-411	Rejsyty	Warmia-Masuria	85	Powiat elbląski	53.9555	19.4995	6
+14-411	Jelonki	Warmia-Masuria	85	Powiat elbląski	54.0323	19.5607	6
+14-411	Grądowy Młyn	Warmia-Masuria	85	Powiat elbląski	54.0094	19.4759	6
+14-411	Dziśnity	Warmia-Masuria	85	Powiat elbląski	53.949	19.5735	6
+14-411	Dymnik	Warmia-Masuria	85	Powiat elbląski	53.9767	19.4801	6
+14-411	Budki	Warmia-Masuria	85	Powiat elbląski	54.0082	19.5807	6
+14-411	Buczyniec	Warmia-Masuria	85	Powiat elbląski	53.9696	19.5856	6
+14-411	Barzyna	Warmia-Masuria	85	Powiat elbląski	53.9845	19.5709	6
+14-411	Święty Gaj	Warmia-Masuria	85	Powiat elbląski	53.9743	19.4025	6
+14-411	Śliwica	Warmia-Masuria	85	Powiat elbląski	53.9997	19.5921	6
+14-411	Wopity	Warmia-Masuria	85	Powiat elbląski	53.9582	19.4906	6
+14-411	Topolno Wielkie	Warmia-Masuria	85	Powiat elbląski	54.013	19.5244	6
+14-411	Sójki	Warmia-Masuria	85	Powiat elbląski	53.9378	19.4117	6
+14-411	Rychliki	Warmia-Masuria	85	Powiat elbląski	53.9844	19.5296	6
+14-411	Protowo	Warmia-Masuria	85	Powiat elbląski	53.9414	19.4274	6
+14-411	Powodowo	Warmia-Masuria	85	Powiat elbląski	54.002	19.4612	6
+14-411	Marwica	Warmia-Masuria	85	Powiat elbląski	54.0206	19.5414	6
+14-411	Liszki	Warmia-Masuria	85	Powiat elbląski	53.9885	19.5818	6
+14-411	Lepno	Warmia-Masuria	85	Powiat elbląski	53.9576	19.5941	6
+14-411	Kwietniewo	Warmia-Masuria	85	Powiat elbląski	53.9745	19.453	6
+14-411	Krupin	Warmia-Masuria	85	Powiat elbląski	53.9478	19.4436	6
+14-411	Kiersity	Warmia-Masuria	85	Powiat elbląski	53.9561	19.4626	6
+14-411	Jankowo	Warmia-Masuria	85	Powiat elbląski	53.9617	19.3961	6
+14-420	Młynary	Warmia-Masuria	85	Powiat elbląski	54.1868	19.7278	6
+14-420	Mikołajki	Warmia-Masuria	85	Powiat elbląski	54.1548	19.7475	6
+14-420	Kurowo Braniewskie	Warmia-Masuria	85	Powiat elbląski	54.2282	19.7529	6
+14-420	Krasinek	Warmia-Masuria	85	Powiat elbląski	54.1678	19.7624	6
+14-420	Karszewo	Warmia-Masuria	85	Powiat elbląski	54.2359	19.6303	6
+14-420	Janiki Pasłęckie	Warmia-Masuria	85	Powiat elbląski	54.1558	19.7637	6
+14-420	Błudowo	Warmia-Masuria	85	Powiat elbląski	54.2354	19.6895	6
+14-420	Bronikowo	Warmia-Masuria	85	Powiat elbląski	54.1778	19.7401	6
+14-420	Zaścianki	Warmia-Masuria	85	Powiat elbląski	54.1861	19.6802	6
+14-420	Zastawno	Warmia-Masuria	85	Powiat elbląski	54.1746	19.6392	6
+14-420	Włóczyska	Warmia-Masuria	85	Powiat elbląski	54.2653	19.6622	6
+14-420	Warszewo	Warmia-Masuria	85	Powiat elbląski	54.1565	19.6571	6
+14-420	Stare Monasterzysko	Warmia-Masuria	85	Powiat elbląski	54.2171	19.657	6
+14-420	Sokolnik	Warmia-Masuria	85	Powiat elbląski	54.1902	19.6322	6
+14-420	Rucianka	Warmia-Masuria	85	Powiat elbląski	54.2645	19.7281	6
+14-420	Płonne	Warmia-Masuria	85	Powiat elbląski	54.2005	19.7016	6
+14-420	Nowe Monasterzysko	Warmia-Masuria	85	Powiat elbląski	54.2138	19.6258	6
+14-420	Młynarska Wola	Warmia-Masuria	85	Powiat elbląski	54.1856	19.7537	6
+14-420	Podgórze	Warmia-Masuria	85	Powiat elbląski	54.1944	19.672	6
+14-420	Ojcowa Wola	Warmia-Masuria	85	Powiat elbląski	54.1604	19.7195	6
+14-420	Nowe Sadłuki	Warmia-Masuria	85	Powiat elbląski	54.2623	19.713	6
+14-420	Sąpy	Warmia-Masuria	85	Powiat elbląski	54.1508	19.6969	6
+14-420	Gardyny-Leśniczówka	Warmia-Masuria	85	Powiat elbląski	54.2042	19.7354	6
+14-420	Kobyliny	Warmia-Masuria	85	Powiat elbląski	54.1705	19.7125	6
+14-420	Kwietnik	Warmia-Masuria	85	Powiat elbląski	54.1913	19.5975	6
+14-420	Myśliniec	Warmia-Masuria	85	Powiat elbląski	54.2336	19.7245	6
+14-420	Kraskowo	Warmia-Masuria	85	Powiat elbląski	54.218	19.7418	6
+14-420	Olszówka	Warmia-Masuria	85	Powiat elbląski	54.1445	19.7012	6
+14-420	Broniszewo	Warmia-Masuria	85	Powiat elbląski	54.1765	19.7805	6
+14-420	Sucha	Warmia-Masuria	85	Powiat elbląski	54.1406	19.6706	6
+14-200	Segnowy	Warmia-Masuria	85	Powiat iławski	53.6225	19.4534	6
+14-200	Gulb	Warmia-Masuria	85	Powiat iławski	53.5787	19.4201	6
+14-200	Mózgowo	Warmia-Masuria	85	Powiat iławski	53.5904	19.3856	6
+14-200	Karaś	Warmia-Masuria	85	Powiat iławski	53.562	19.5033	6
+14-200	Ławice	Warmia-Masuria	85	Powiat iławski	53.5813	19.6551	6
+14-200	Ząbrowo	Warmia-Masuria	85	Powiat iławski	53.637	19.4479	6
+14-200	Zazdrość	Warmia-Masuria	85	Powiat iławski	53.5684	19.3986	6
+14-200	Wola Kamieńska	Warmia-Masuria	85	Powiat iławski	53.644	19.6079	6
+14-200	Windyki	Warmia-Masuria	85	Powiat iławski	53.6358	19.6223	6
+14-200	Wilczany	Warmia-Masuria	85	Powiat iławski	53.662	19.6677	6
+14-200	Wikielec	Warmia-Masuria	85	Powiat iławski	53.5798	19.5167	6
+14-200	Wiewiórka	Warmia-Masuria	85	Powiat iławski	53.6668	19.7186	6
+14-200	Urwisko	Warmia-Masuria	85	Powiat iławski	53.6329	19.6967	6
+14-200	Tynwałd	Warmia-Masuria	85	Powiat iławski	53.6588	19.641	6
+14-200	Tchórzanka	Warmia-Masuria	85	Powiat iławski	53.5814	19.6778	6
+14-200	Sąpy	Warmia-Masuria	85	Powiat iławski	53.7098	19.6753	6
+14-200	Szymbark	Warmia-Masuria	85	Powiat iławski	53.6464	19.4857	6
+14-200	Szwalewo	Warmia-Masuria	85	Powiat iławski	53.7278	19.5601	6
+14-200	Szeplerzyzna	Warmia-Masuria	85	Powiat iławski	53.5483	19.5054	6
+14-200	Szczepkowo	Warmia-Masuria	85	Powiat iławski	53.625	19.5146	6
+14-200	Stanowo	Warmia-Masuria	85	Powiat iławski	53.6592	19.7684	6
+14-200	Solniki	Warmia-Masuria	85	Powiat iławski	53.7215	19.5161	6
+14-200	Smolniki	Warmia-Masuria	85	Powiat iławski	53.5451	19.6058	6
+14-200	Skarszewo	Warmia-Masuria	85	Powiat iławski	53.5741	19.4593	6
+14-200	Siemiany	Warmia-Masuria	85	Powiat iławski	53.7326	19.5847	6
+14-200	Rudzienice	Warmia-Masuria	85	Powiat iławski	53.6288	19.6623	6
+14-200	Rodzone	Warmia-Masuria	85	Powiat iławski	53.5226	19.6554	6
+14-200	Radomek	Warmia-Masuria	85	Powiat iławski	53.5567	19.5202	6
+14-200	Przejazd	Warmia-Masuria	85	Powiat iławski	53.6474	19.7163	6
+14-200	Praszki	Warmia-Masuria	85	Powiat iławski	53.6793	19.689	6
+14-200	Prasneta	Warmia-Masuria	85	Powiat iławski	53.6687	19.7511	6
+14-200	Pikus	Warmia-Masuria	85	Powiat iławski	53.6595	19.7365	6
+14-200	Papiernia	Warmia-Masuria	85	Powiat iławski	53.5385	19.6714	6
+14-200	Nowy Ostrów	Warmia-Masuria	85	Powiat iławski	53.5208	19.5702	6
+14-200	Nowa Wieś	Warmia-Masuria	85	Powiat iławski	53.6101	19.602	6
+14-200	Nejdyki	Warmia-Masuria	85	Powiat iławski	53.6058	19.4806	6
+14-200	Mątyki	Warmia-Masuria	85	Powiat iławski	53.6255	19.7078	6
+14-200	Mały Bór	Warmia-Masuria	85	Powiat iławski	53.5367	19.6714	6
+14-200	Makowo	Warmia-Masuria	85	Powiat iławski	53.68	19.6508	6
+14-200	Lowizowo	Warmia-Masuria	85	Powiat iławski	53.6159	19.6429	6
+14-200	Starzykowo	Warmia-Masuria	85	Powiat iławski	53.6636	19.505	6
+14-200	Kwiry	Warmia-Masuria	85	Powiat iławski	53.657	19.6122	6
+14-200	Kozianka	Warmia-Masuria	85	Powiat iławski	53.5654	19.6328	6
+14-200	Kałduny	Warmia-Masuria	85	Powiat iławski	53.6087	19.6548	6
+14-200	Katarzynki	Warmia-Masuria	85	Powiat iławski	53.5354	19.5616	6
+14-200	Kamionka	Warmia-Masuria	85	Powiat iławski	53.6122	19.5031	6
+14-200	Kamień Mały	Warmia-Masuria	85	Powiat iławski	53.6304	19.6007	6
+14-200	Kamień Duży	Warmia-Masuria	85	Powiat iławski	53.6258	19.5795	6
+14-200	Kaletka	Warmia-Masuria	85	Powiat iławski	53.6993	19.7073	6
+14-200	Julin	Warmia-Masuria	85	Powiat iławski	53.6012	19.6671	6
+14-200	Jeziorno	Warmia-Masuria	85	Powiat iławski	53.7465	19.5708	6
+14-200	Jezierzyce	Warmia-Masuria	85	Powiat iławski	53.6732	19.6295	6
+14-200	Jażdżówki	Warmia-Masuria	85	Powiat iławski	53.6688	19.6216	6
+14-200	Iława	Warmia-Masuria	85	Powiat iławski	53.5959	19.5692	6
+14-200	Gromoty	Warmia-Masuria	85	Powiat iławski	53.597	19.6918	6
+14-200	Gałdowo	Warmia-Masuria	85	Powiat iławski	53.6263	19.3964	6
+14-200	Gardzień	Warmia-Masuria	85	Powiat iławski	53.6536	19.5363	6
+14-200	Frednowy	Warmia-Masuria	85	Powiat iławski	53.6541	19.6894	6
+14-200	Franciszkowo	Warmia-Masuria	85	Powiat iławski	53.6463	19.7434	6
+14-200	Dąbrowa	Warmia-Masuria	85	Powiat iławski	53.6095	19.7033	6
+14-200	Dół	Warmia-Masuria	85	Powiat iławski	53.5951	19.6206	6
+14-200	Dziarnówko	Warmia-Masuria	85	Powiat iławski	53.5541	19.6309	6
+14-200	Dziarny	Warmia-Masuria	85	Powiat iławski	53.5739	19.6204	6
+14-200	Laseczno Małe	Warmia-Masuria	85	Powiat iławski	53.6018	19.4079	6
+14-200	Laseczno	Warmia-Masuria	85	Powiat iławski	53.5996	19.4373	6
+14-200	Drwęca	Warmia-Masuria	85	Powiat iławski	53.6717	19.8036	6
+14-200	Szałkowo	Warmia-Masuria	85	Powiat iławski	53.6466	19.5863	6
+14-200	Emilianowo	Warmia-Masuria	85	Powiat iławski	53.6719	19.6666	6
+14-200	Stradomno	Warmia-Masuria	85	Powiat iławski	53.5923	19.4969	6
+14-200	Franciszkowo Dolne	Warmia-Masuria	85	Powiat iławski	53.6386	19.7557	6
+14-200	Borek	Warmia-Masuria	85	Powiat iławski	53.6337	19.7426	6
+14-202	Ząbrowo	Warmia-Masuria	85	Powiat iławski	53.6364	19.4576	6
+14-202	Dziarnówko	Warmia-Masuria	85	Powiat iławski	53.5545	19.6296	6
+14-202	Gałdowo	Warmia-Masuria	85	Powiat iławski	53.6228	19.3939	6
+14-202	Mózgowo	Warmia-Masuria	85	Powiat iławski	53.5968	19.3845	6
+14-202	Segnowy	Warmia-Masuria	85	Powiat iławski	53.6227	19.4529	6
+14-202	Starzykowo	Warmia-Masuria	85	Powiat iławski	53.653	19.5005	6
+14-202	Szymbark	Warmia-Masuria	85	Powiat iławski	53.6479	19.4846	6
+14-202	Skarszewo	Warmia-Masuria	85	Powiat iławski	53.5744	19.4587	6
+14-202	Laseczno	Warmia-Masuria	85	Powiat iławski	53.5994	19.4422	6
+14-202	Gardzień	Warmia-Masuria	85	Powiat iławski	53.6559	19.5272	6
+14-202	Gulb	Warmia-Masuria	85	Powiat iławski	53.5801	19.4169	6
+14-202	Laseczno Małe	Warmia-Masuria	85	Powiat iławski	53.6036	19.4072	6
+14-202	Szczepkowo	Warmia-Masuria	85	Powiat iławski	53.6234	19.5276	6
+14-204	Nowa Wieś	Warmia-Masuria	85	Powiat iławski	53.6152	19.595	6
+14-204	Kałduny	Warmia-Masuria	85	Powiat iławski	53.6038	19.6591	6
+14-204	Rudzienice	Warmia-Masuria	85	Powiat iławski	53.6313	19.6617	6
+14-220	Limża	Warmia-Masuria	85	Powiat iławski	53.6056	19.2147	6
+14-220	Łęgowo	Warmia-Masuria	85	Powiat iławski	53.6306	19.291	6
+14-220	Łodygowo	Warmia-Masuria	85	Powiat iławski	53.6139	19.1759	6
+14-220	Wałdowo	Warmia-Masuria	85	Powiat iławski	53.5418	19.2405	6
+14-220	Trupel	Warmia-Masuria	85	Powiat iławski	53.5657	19.3582	6
+14-220	Stary Folwark	Warmia-Masuria	85	Powiat iławski	53.6257	19.3334	6
+14-220	Sobiewola	Warmia-Masuria	85	Powiat iławski	53.5938	19.2496	6
+14-220	Pławty Wielkie	Warmia-Masuria	85	Powiat iławski	53.6425	19.227	6
+14-220	Nowy Folwark	Warmia-Masuria	85	Powiat iławski	53.6495	19.3209	6
+14-220	Klimy	Warmia-Masuria	85	Powiat iławski	53.6553	19.2546	6
+14-220	Kisielice	Warmia-Masuria	85	Powiat iławski	53.6077	19.2612	6
+14-220	Kantowo	Warmia-Masuria	85	Powiat iławski	53.5713	19.2485	6
+14-220	Jędrychowo	Warmia-Masuria	85	Powiat iławski	53.6014	19.3547	6
+14-220	Goryń	Warmia-Masuria	85	Powiat iławski	53.5548	19.2757	6
+14-220	Galinowo	Warmia-Masuria	85	Powiat iławski	53.6318	19.1908	6
+14-220	Butowo	Warmia-Masuria	85	Powiat iławski	53.5988	19.1509	6
+14-220	Biskupiczki	Warmia-Masuria	85	Powiat iławski	53.5824	19.1856	6
+14-220	Ogrodzieniec	Warmia-Masuria	85	Powiat iławski	53.6011	19.3007	6
+14-220	Krzywka	Warmia-Masuria	85	Powiat iławski	53.548	19.2175	6
+14-220	Wola	Warmia-Masuria	85	Powiat iławski	53.5857	19.3198	6
+14-229	Wiśniewo	Warmia-Masuria	85	Powiat iławski	53.551	19.8801	6
+14-229	Gierłoż Polska	Warmia-Masuria	85	Powiat iławski	53.6082	19.7513	6
+14-229	Zielkowo	Warmia-Masuria	85	Powiat iławski	53.5852	19.7324	6
+14-229	Grabowo	Warmia-Masuria	85	Powiat iławski	53.5608	19.8199	6
+14-229	Kazanice	Warmia-Masuria	85	Powiat iławski	53.5536	19.7254	6
+14-229	Losy	Warmia-Masuria	85	Powiat iławski	53.5233	19.771	6
+14-229	Pomierki	Warmia-Masuria	85	Powiat iławski	53.5894	19.7968	6
+14-229	Raczek	Warmia-Masuria	85	Powiat iławski	53.541	19.6942	6
+14-229	Rożental	Warmia-Masuria	85	Powiat iławski	53.5658	19.7686	6
+14-229	Wałdyki	Warmia-Masuria	85	Powiat iławski	53.549	19.833	6
+14-230	Witoszewo	Warmia-Masuria	85	Powiat iławski	53.8301	19.5126	6
+14-230	Bajdy	Warmia-Masuria	85	Powiat iławski	53.872	19.5711	6
+14-230	Barty	Warmia-Masuria	85	Powiat iławski	53.8715	19.6657	6
+14-230	Bednarzówka	Warmia-Masuria	85	Powiat iławski	53.8233	19.5367	6
+14-230	Boreczno	Warmia-Masuria	85	Powiat iławski	53.7819	19.6897	6
+14-230	Bądki	Warmia-Masuria	85	Powiat iławski	53.8744	19.6259	6
+14-230	Dajny	Warmia-Masuria	85	Powiat iławski	53.896	19.5816	6
+14-230	Dobrzyki	Warmia-Masuria	85	Powiat iławski	53.8096	19.5837	6
+14-230	Duba	Warmia-Masuria	85	Powiat iławski	53.7612	19.6894	6
+14-230	Gajdy	Warmia-Masuria	85	Powiat iławski	53.8547	19.5302	6
+14-230	Girgajny	Warmia-Masuria	85	Powiat iławski	53.8565	19.6593	6
+14-230	Gubławki	Warmia-Masuria	85	Powiat iławski	53.7403	19.6451	6
+14-230	Huta Wielka	Warmia-Masuria	85	Powiat iławski	53.763	19.6707	6
+14-230	Janiki Małe	Warmia-Masuria	85	Powiat iławski	53.8108	19.6971	6
+14-230	Janiki Wielkie	Warmia-Masuria	85	Powiat iławski	53.8285	19.7028	6
+14-230	Jaśkowo	Warmia-Masuria	85	Powiat iławski	53.8071	19.7367	6
+14-230	Jerzwałd	Warmia-Masuria	85	Powiat iławski	53.7809	19.5267	6
+14-230	Jezierce	Warmia-Masuria	85	Powiat iławski	53.815	19.5352	6
+14-230	Karpowo	Warmia-Masuria	85	Powiat iławski	53.7659	19.6449	6
+14-230	Koziny	Warmia-Masuria	85	Powiat iławski	53.8236	19.5904	6
+14-230	Kupin	Warmia-Masuria	85	Powiat iławski	53.8413	19.6236	6
+14-230	Likszany	Warmia-Masuria	85	Powiat iławski	53.784	19.5542	6
+14-230	Matyty	Warmia-Masuria	85	Powiat iławski	53.7864	19.5842	6
+14-230	Mazanki	Warmia-Masuria	85	Powiat iławski	53.8409	19.6732	6
+14-230	Międzychód	Warmia-Masuria	85	Powiat iławski	53.8052	19.6524	6
+14-230	Mozgowo	Warmia-Masuria	85	Powiat iławski	53.7563	19.7045	6
+14-230	Murawki	Warmia-Masuria	85	Powiat iławski	53.7276	19.7137	6
+14-230	Nowe Chmielówko	Warmia-Masuria	85	Powiat iławski	53.7307	19.6515	6
+14-230	Polajny	Warmia-Masuria	85	Powiat iławski	53.7967	19.5998	6
+14-230	Pozorty	Warmia-Masuria	85	Powiat iławski	53.8712	19.6946	6
+14-230	Rucewo	Warmia-Masuria	85	Powiat iławski	53.7984	19.5318	6
+14-230	Rudnia	Warmia-Masuria	85	Powiat iławski	53.7952	19.6288	6
+14-230	Rąbity	Warmia-Masuria	85	Powiat iławski	53.8187	19.6285	6
+14-230	Sadławki	Warmia-Masuria	85	Powiat iławski	53.8877	19.5838	6
+14-230	Siemiany	Warmia-Masuria	85	Powiat iławski	53.7311	19.5852	6
+14-230	Skitławki	Warmia-Masuria	85	Powiat iławski	53.7897	19.6431	6
+14-230	Surbajny	Warmia-Masuria	85	Powiat iławski	53.8167	19.6678	6
+14-230	Szwalewo	Warmia-Masuria	85	Powiat iławski	53.6913	19.5217	6
+14-230	Tarpno	Warmia-Masuria	85	Powiat iławski	53.8653	19.6791	6
+14-230	Urowo	Warmia-Masuria	85	Powiat iławski	53.7374	19.6981	6
+14-230	Wielowieś	Warmia-Masuria	85	Powiat iławski	53.7728	19.7224	6
+14-230	Zalewo	Warmia-Masuria	85	Powiat iławski	53.8478	19.6008	6
+14-230	Zatyki	Warmia-Masuria	85	Powiat iławski	53.8264	19.6555	6
+14-230	Śliwa	Warmia-Masuria	85	Powiat iławski	53.7899	19.6702	6
+14-230	Wieprz	Warmia-Masuria	85	Powiat iławski	53.7418	19.6179	6
+14-230	Jeziorno	Warmia-Masuria	85	Powiat iławski	53.7483	19.5751	6
+14-230	Półwieś	Warmia-Masuria	85	Powiat iławski	53.8476	19.5649	6
+14-240	Brusiny	Warmia-Masuria	85	Powiat iławski	53.709	19.4195	6
+14-240	Krzywiec	Warmia-Masuria	85	Powiat iławski	53.6581	19.336	6
+14-240	Olbrachtówko	Warmia-Masuria	85	Powiat iławski	53.7233	19.4187	6
+14-240	Januszewo	Warmia-Masuria	85	Powiat iławski	53.7077	19.4671	6
+14-240	Bałoszyce	Warmia-Masuria	85	Powiat iławski	53.6762	19.2811	6
+14-240	Fabianki	Warmia-Masuria	85	Powiat iławski	53.7551	19.4718	6
+14-240	Falknowo Małe	Warmia-Masuria	85	Powiat iławski	53.6656	19.4299	6
+14-240	Grabowiec	Warmia-Masuria	85	Powiat iławski	53.6779	19.461	6
+14-240	Huta	Warmia-Masuria	85	Powiat iławski	53.6657	19.3433	6
+14-240	Zieleń	Warmia-Masuria	85	Powiat iławski	53.7444	19.4511	6
+14-240	Wądoły	Warmia-Masuria	85	Powiat iławski	53.6602	19.2991	6
+14-240	Wiśniówek	Warmia-Masuria	85	Powiat iławski	53.6822	19.25	6
+14-240	Ulnowo	Warmia-Masuria	85	Powiat iławski	53.6987	19.3851	6
+14-240	Susz	Warmia-Masuria	85	Powiat iławski	53.7187	19.3347	6
+14-240	Stawiec	Warmia-Masuria	85	Powiat iławski	53.726	19.4376	6
+14-240	Różnowo	Warmia-Masuria	85	Powiat iławski	53.7393	19.352	6
+14-240	Różanki	Warmia-Masuria	85	Powiat iławski	53.6823	19.4114	6
+14-240	Rudniki	Warmia-Masuria	85	Powiat iławski	53.7546	19.3899	6
+14-240	Redaki	Warmia-Masuria	85	Powiat iławski	53.6691	19.4037	6
+14-240	Piotrkowo	Warmia-Masuria	85	Powiat iławski	53.6815	19.5003	6
+14-240	Olbrachtowo	Warmia-Masuria	85	Powiat iławski	53.744	19.4169	6
+14-240	Nipkowie	Warmia-Masuria	85	Powiat iławski	53.7112	19.3114	6
+14-240	Michałowo	Warmia-Masuria	85	Powiat iławski	53.7264	19.3737	6
+14-240	Lubnowy Wielkie	Warmia-Masuria	85	Powiat iławski	53.7822	19.3303	6
+14-240	Lubnowy Małe	Warmia-Masuria	85	Powiat iławski	53.7951	19.3282	6
+14-240	Lisiec	Warmia-Masuria	85	Powiat iławski	53.7518	19.3817	6
+14-240	Karolewo	Warmia-Masuria	85	Powiat iławski	53.7234	19.3172	6
+14-240	Kamieniec	Warmia-Masuria	85	Powiat iławski	53.7661	19.3729	6
+14-240	Jawty Wielkie	Warmia-Masuria	85	Powiat iławski	53.6956	19.2534	6
+14-240	Adamowo	Warmia-Masuria	85	Powiat iławski	53.7068	19.3496	6
+14-240	Babięty Wielkie	Warmia-Masuria	85	Powiat iławski	53.6573	19.3994	6
+14-240	Bałoszyce Małe	Warmia-Masuria	85	Powiat iławski	53.6884	19.3071	6
+14-240	Bornice	Warmia-Masuria	85	Powiat iławski	53.7975	19.3653	6
+14-240	Bronowo	Warmia-Masuria	85	Powiat iławski	53.7381	19.3079	6
+14-240	Brusiny Małe	Warmia-Masuria	85	Powiat iławski	53.7067	19.4489	6
+14-240	Chełmżyca	Warmia-Masuria	85	Powiat iławski	53.6648	19.4559	6
+14-240	Czerwona Woda	Warmia-Masuria	85	Powiat iławski	53.6741	19.3556	6
+14-240	Dolina	Warmia-Masuria	85	Powiat iławski	53.7817	19.4482	6
+14-240	Dąbrówka	Warmia-Masuria	85	Powiat iławski	53.756	19.3448	6
+14-240	Emilianowo	Warmia-Masuria	85	Powiat iławski	53.69	19.3394	6
+14-240	Falknowo	Warmia-Masuria	85	Powiat iławski	53.6796	19.4375	6
+14-240	Jakubowo Kisielickie	Warmia-Masuria	85	Powiat iławski	53.6453	19.3613	6
+14-240	Jawty Małe	Warmia-Masuria	85	Powiat iławski	53.7044	19.2844	6
+14-240	Żakowice	Warmia-Masuria	85	Powiat iławski	53.6723	19.233	6
+14-241	Gałdowo	Warmia-Masuria	85	Powiat iławski	53.624	19.4083	6
+14-241	Ząbrowo	Warmia-Masuria	85	Powiat iławski	53.6385	19.4537	6
+14-260	Wiśniewo	Warmia-Masuria	85	Powiat iławski	53.5565	19.8652	6
+14-260	Targowisko Dolne	Warmia-Masuria	85	Powiat iławski	53.4949	19.7069	6
+14-260	Szczepankowo	Warmia-Masuria	85	Powiat iławski	53.4768	19.8758	6
+14-260	Rumienica	Warmia-Masuria	85	Powiat iławski	53.4531	19.9005	6
+14-260	Rożental	Warmia-Masuria	85	Powiat iławski	53.5659	19.7677	6
+14-260	Rodzone	Warmia-Masuria	85	Powiat iławski	53.5185	19.6696	6
+14-260	Rakowice	Warmia-Masuria	85	Powiat iławski	53.4741	19.6624	6
+14-260	Raczek	Warmia-Masuria	85	Powiat iławski	53.5388	19.6936	6
+14-260	Pomierki	Warmia-Masuria	85	Powiat iławski	53.5901	19.7962	6
+14-260	Osowiec	Warmia-Masuria	85	Powiat iławski	53.4719	19.6927	6
+14-260	Napromek	Warmia-Masuria	85	Powiat iławski	53.5074	19.8586	6
+14-260	Mortęgi	Warmia-Masuria	85	Powiat iławski	53.458	19.7234	6
+14-260	Ludwichowo	Warmia-Masuria	85	Powiat iławski	53.4851	19.6734	6
+14-260	Lubstynek	Warmia-Masuria	85	Powiat iławski	53.5215	19.8767	6
+14-260	Lubstyn	Warmia-Masuria	85	Powiat iławski	53.5284	19.8449	6
+14-260	Lubawa	Warmia-Masuria	85	Powiat iławski	53.5045	19.75	6
+14-260	Losy	Warmia-Masuria	85	Powiat iławski	53.5226	19.7704	6
+14-260	Kołodziejki	Warmia-Masuria	85	Powiat iławski	53.5826	19.8109	6
+14-260	Kazanice	Warmia-Masuria	85	Powiat iławski	53.5534	19.732	6
+14-260	Gutowo	Warmia-Masuria	85	Powiat iławski	53.4485	19.9271	6
+14-260	Grabowo	Warmia-Masuria	85	Powiat iławski	53.5605	19.8184	6
+14-260	Gierłoż Polska	Warmia-Masuria	85	Powiat iławski	53.6091	19.7471	6
+14-260	Fijewo	Warmia-Masuria	85	Powiat iławski	53.4964	19.7649	6
+14-260	Czerlin	Warmia-Masuria	85	Powiat iławski	53.4967	19.8797	6
+14-260	Byszwałd	Warmia-Masuria	85	Powiat iławski	53.5322	19.7397	6
+14-260	Wałdyki	Warmia-Masuria	85	Powiat iławski	53.5475	19.8355	6
+14-260	Łążek	Warmia-Masuria	85	Powiat iławski	53.4865	19.6449	6
+14-260	Tuszewo	Warmia-Masuria	85	Powiat iławski	53.4672	19.7676	6
+14-260	Złotowo	Warmia-Masuria	85	Powiat iławski	53.5155	19.8116	6
+14-260	Łążyn	Warmia-Masuria	85	Powiat iławski	53.4583	19.8447	6
+14-260	Omule	Warmia-Masuria	85	Powiat iławski	53.495	19.8382	6
+14-260	Biała Góra	Warmia-Masuria	85	Powiat iławski	53.5026	19.6534	6
+14-260	Prątnica	Warmia-Masuria	85	Powiat iławski	53.4773	19.8084	6
+14-260	Zielkowo	Warmia-Masuria	85	Powiat iławski	53.5877	19.7318	6
+14-260	Sampława	Warmia-Masuria	85	Powiat iławski	53.4992	19.6746	6
+14-260	Rodzone	Warmia-Masuria	85	Powiat iławski	53.5219	19.6537	6
+14-260	Targowisko Górne	Warmia-Masuria	85	Powiat iławski	53.4794	19.723	6
+14-100	Smykówko	Warmia-Masuria	85	Powiat ostródzki	53.6123	19.8845	6
+14-100	Lichtajny	Warmia-Masuria	85	Powiat ostródzki	53.6529	20.0022	6
+14-100	Kajkowo	Warmia-Masuria	85	Powiat ostródzki	53.681	19.9739	6
+14-100	Ornowo	Warmia-Masuria	85	Powiat ostródzki	53.66	19.9396	6
+14-100	Wirwajdy	Warmia-Masuria	85	Powiat ostródzki	53.6537	19.8535	6
+14-100	Turznica	Warmia-Masuria	85	Powiat ostródzki	53.6408	19.8374	6
+14-100	Szyldak	Warmia-Masuria	85	Powiat ostródzki	53.6216	20.0666	6
+14-100	Tyrowo	Warmia-Masuria	85	Powiat ostródzki	53.6738	19.8865	6
+14-100	Warlity Wielkie	Warmia-Masuria	85	Powiat ostródzki	53.7441	20.001	6
+14-100	Wałdowo	Warmia-Masuria	85	Powiat ostródzki	53.7137	19.9393	6
+14-100	Worniny	Warmia-Masuria	85	Powiat ostródzki	53.6717	20.0255	6
+14-100	Wysoka Wieś	Warmia-Masuria	85	Powiat ostródzki	53.5445	19.9377	6
+14-100	Wyżnice	Warmia-Masuria	85	Powiat ostródzki	53.6097	20.0934	6
+14-100	Wólka Klonowska	Warmia-Masuria	85	Powiat ostródzki	53.5311	19.9365	6
+14-100	Zabłocie	Warmia-Masuria	85	Powiat ostródzki	53.666	19.8441	6
+14-100	Zajączki	Warmia-Masuria	85	Powiat ostródzki	53.5619	19.8886	6
+14-100	Zawady Małe	Warmia-Masuria	85	Powiat ostródzki	53.703	20.1057	6
+14-100	Zwierzewo	Warmia-Masuria	85	Powiat ostródzki	53.708	20.0482	6
+14-100	Żurejny	Warmia-Masuria	85	Powiat ostródzki	53.6971	20.0839	6
+14-100	Samborowo	Warmia-Masuria	85	Powiat ostródzki	53.6668	19.8181	6
+14-100	Ryńskie	Warmia-Masuria	85	Powiat ostródzki	53.6453	19.9073	6
+14-100	Ryn	Warmia-Masuria	85	Powiat ostródzki	53.5879	19.9983	6
+14-100	Ruś Mała	Warmia-Masuria	85	Powiat ostródzki	53.7288	19.9695	6
+14-100	Rudno	Warmia-Masuria	85	Powiat ostródzki	53.6087	19.9405	6
+14-100	Reszki	Warmia-Masuria	85	Powiat ostródzki	53.619	19.8369	6
+14-100	Przylądek	Warmia-Masuria	85	Powiat ostródzki	53.694	19.9197	6
+14-100	Prusowo	Warmia-Masuria	85	Powiat ostródzki	53.6451	19.9703	6
+14-100	Pobórze	Warmia-Masuria	85	Powiat ostródzki	53.6025	19.9358	6
+14-100	Pietrzwałd	Warmia-Masuria	85	Powiat ostródzki	53.5715	19.9236	6
+14-100	Ostróda	Warmia-Masuria	85	Powiat ostródzki	53.7048	19.9637	6
+14-100	Pancerzyn	Warmia-Masuria	85	Powiat ostródzki	53.6014	20.0482	6
+14-100	Nowy Folwark	Warmia-Masuria	85	Powiat ostródzki	53.5804	19.8834	6
+14-100	Nowe Siedlisko	Warmia-Masuria	85	Powiat ostródzki	53.7057	20.0291	6
+14-100	Nowa Gierłoż	Warmia-Masuria	85	Powiat ostródzki	53.63	19.787	6
+14-100	Nastajki	Warmia-Masuria	85	Powiat ostródzki	53.6397	19.8815	6
+14-100	Naprom	Warmia-Masuria	85	Powiat ostródzki	53.5957	19.9024	6
+14-100	Morliny	Warmia-Masuria	85	Powiat ostródzki	53.6802	19.9207	6
+14-100	Międzylesie	Warmia-Masuria	85	Powiat ostródzki	53.7226	20.0062	6
+14-100	Miejska Wola	Warmia-Masuria	85	Powiat ostródzki	53.5602	19.9831	6
+14-100	Marynowo	Warmia-Masuria	85	Powiat ostródzki	53.5984	19.8337	6
+14-100	Lubajny	Warmia-Masuria	85	Powiat ostródzki	53.7017	20.0275	6
+14-100	Lipowo	Warmia-Masuria	85	Powiat ostródzki	53.586	19.8335	6
+14-100	Lipowiec	Warmia-Masuria	85	Powiat ostródzki	53.6715	20.0112	6
+14-100	Lesiak Ostródzki	Warmia-Masuria	85	Powiat ostródzki	53.6737	19.9639	6
+14-100	Lesiak Lipowski	Warmia-Masuria	85	Powiat ostródzki	53.5955	19.8327	6
+14-100	Kątno	Warmia-Masuria	85	Powiat ostródzki	53.7033	20.0781	6
+14-100	Kraplewo	Warmia-Masuria	85	Powiat ostródzki	53.6331	19.9916	6
+14-100	Jankowiec	Warmia-Masuria	85	Powiat ostródzki	53.6103	19.9339	6
+14-100	Jabłonka	Warmia-Masuria	85	Powiat ostródzki	53.7024	20.1106	6
+14-100	Idzbarski Młyn	Warmia-Masuria	85	Powiat ostródzki	53.6723	20.0353	6
+14-100	Idzbark	Warmia-Masuria	85	Powiat ostródzki	53.6768	20.0549	6
+14-100	Górka	Warmia-Masuria	85	Powiat ostródzki	53.6787	20.0104	6
+14-100	Gruda	Warmia-Masuria	85	Powiat ostródzki	53.6232	19.8574	6
+14-100	Grabinek	Warmia-Masuria	85	Powiat ostródzki	53.6541	20.0357	6
+14-100	Gierłoż	Warmia-Masuria	85	Powiat ostródzki	53.6133	19.7698	6
+14-100	Dziadyk	Warmia-Masuria	85	Powiat ostródzki	53.6122	19.982	6
+14-100	Czyżówka	Warmia-Masuria	85	Powiat ostródzki	53.6713	19.8402	6
+14-100	Czerwona Karczma	Warmia-Masuria	85	Powiat ostródzki	53.7296	19.9413	6
+14-100	Wólka Lichtajńska	Warmia-Masuria	85	Powiat ostródzki	53.665	20.0229	6
+14-100	Czarny Róg	Warmia-Masuria	85	Powiat ostródzki	53.7002	19.9294	6
+14-100	Ostrowin	Warmia-Masuria	85	Powiat ostródzki	53.6448	20.1062	6
+14-100	Brzydowo	Warmia-Masuria	85	Powiat ostródzki	53.6341	19.9526	6
+14-100	Bednarki	Warmia-Masuria	85	Powiat ostródzki	53.5756	19.9827	6
+14-100	Bałcyny	Warmia-Masuria	85	Powiat ostródzki	53.5961	19.8551	6
+14-100	Cibory	Warmia-Masuria	85	Powiat ostródzki	53.6615	19.9842	6
+14-100	Samborówko	Warmia-Masuria	85	Powiat ostródzki	53.6587	19.8243	6
+14-100	Smykowo	Warmia-Masuria	85	Powiat ostródzki	53.6258	19.9081	6
+14-100	Stare Jabłonki	Warmia-Masuria	85	Powiat ostródzki	53.6903	20.1019	6
+14-100	Szafranki	Warmia-Masuria	85	Powiat ostródzki	53.6878	19.9487	6
+14-100	Szklarnia	Warmia-Masuria	85	Powiat ostródzki	53.7032	20.0982	6
+14-105	Mostkowo	Warmia-Masuria	85	Powiat ostródzki	53.8497	20.1216	6
+14-105	Kozia Góra	Warmia-Masuria	85	Powiat ostródzki	53.8532	20.0716	6
+14-105	Lusajny	Warmia-Masuria	85	Powiat ostródzki	53.8642	20.1518	6
+14-105	Białka	Warmia-Masuria	85	Powiat ostródzki	53.819	19.9775	6
+14-105	Chudy Dwór	Warmia-Masuria	85	Powiat ostródzki	53.8329	20.1037	6
+14-105	Dragolice	Warmia-Masuria	85	Powiat ostródzki	53.8091	20.0491	6
+14-105	Dąg	Warmia-Masuria	85	Powiat ostródzki	53.7656	20.0728	6
+14-105	Florczaki	Warmia-Masuria	85	Powiat ostródzki	53.8362	20.0281	6
+14-105	Ględy	Warmia-Masuria	85	Powiat ostródzki	53.877	20.1047	6
+14-105	Gucin	Warmia-Masuria	85	Powiat ostródzki	53.8629	20.1074	6
+14-105	Markuszewo	Warmia-Masuria	85	Powiat ostródzki	53.7903	20.0297	6
+14-105	Kojdy	Warmia-Masuria	85	Powiat ostródzki	53.8689	20.1599	6
+14-105	Kotkowo	Warmia-Masuria	85	Powiat ostródzki	53.8361	19.9937	6
+14-105	Maronie	Warmia-Masuria	85	Powiat ostródzki	53.8346	20.1059	6
+14-105	Niedźwiady	Warmia-Masuria	85	Powiat ostródzki	53.7945	20.012	6
+14-105	Nowaczyzna	Warmia-Masuria	85	Powiat ostródzki	53.8478	20.0429	6
+14-105	Nowe Ramoty	Warmia-Masuria	85	Powiat ostródzki	53.8289	20.066	6
+14-105	Orlik	Warmia-Masuria	85	Powiat ostródzki	53.7304	20.0433	6
+14-105	Pelnik	Warmia-Masuria	85	Powiat ostródzki	53.7906	20.1437	6
+14-105	Pupki	Warmia-Masuria	85	Powiat ostródzki	53.7648	20.0902	6
+14-105	Ramoty	Warmia-Masuria	85	Powiat ostródzki	53.8218	20.0881	6
+14-105	Skwary	Warmia-Masuria	85	Powiat ostródzki	53.7798	20.1811	6
+14-105	Sobno	Warmia-Masuria	85	Powiat ostródzki	53.8619	20.1287	6
+14-105	Spórka	Warmia-Masuria	85	Powiat ostródzki	53.7898	20.1175	6
+14-105	Strzałkowo	Warmia-Masuria	85	Powiat ostródzki	53.794	20.0477	6
+14-105	Swojki	Warmia-Masuria	85	Powiat ostródzki	53.8559	20.0504	6
+14-105	Szeląg	Warmia-Masuria	85	Powiat ostródzki	53.7693	19.9546	6
+14-105	Trokajny	Warmia-Masuria	85	Powiat ostródzki	53.8763	20.1208	6
+14-105	Worliny	Warmia-Masuria	85	Powiat ostródzki	53.7805	20.1271	6
+14-105	Wynki	Warmia-Masuria	85	Powiat ostródzki	53.7692	20.1025	6
+14-105	Zajączkowo	Warmia-Masuria	85	Powiat ostródzki	53.879	20.164	6
+14-105	Łukta	Warmia-Masuria	85	Powiat ostródzki	53.803	20.0883	6
+14-105	Komorowo	Warmia-Masuria	85	Powiat ostródzki	53.8192	20.1091	6
+14-105	Molza	Warmia-Masuria	85	Powiat ostródzki	53.7826	20.0753	6
+14-105	Plichta	Warmia-Masuria	85	Powiat ostródzki	53.76	20.0518	6
+14-105	Tabórz	Warmia-Masuria	85	Powiat ostródzki	53.7789	20.0322	6
+14-106	Durąg	Warmia-Masuria	85	Powiat ostródzki	53.6147	20.0254	6
+14-106	Ostrowin	Warmia-Masuria	85	Powiat ostródzki	53.6371	20.1174	6
+14-106	Szyldak	Warmia-Masuria	85	Powiat ostródzki	53.6181	20.0671	6
+14-106	Grabin	Warmia-Masuria	85	Powiat ostródzki	53.6467	20.0509	6
+14-107	Pacółtówko	Warmia-Masuria	85	Powiat ostródzki	53.55	20.1638	6
+14-107	Pacółtowo	Warmia-Masuria	85	Powiat ostródzki	53.5341	20.143	6
+14-107	Omin	Warmia-Masuria	85	Powiat ostródzki	53.5282	20.193	6
+14-107	Marcinkowo	Warmia-Masuria	85	Powiat ostródzki	53.5078	20.0361	6
+14-107	Rychnowo	Warmia-Masuria	85	Powiat ostródzki	53.5888	20.0924	6
+14-107	Lubianek	Warmia-Masuria	85	Powiat ostródzki	53.4723	20.2034	6
+14-107	Kitnowo	Warmia-Masuria	85	Powiat ostródzki	53.5523	20.0533	6
+14-107	Kiersztanówko	Warmia-Masuria	85	Powiat ostródzki	53.5779	20.115	6
+14-107	Wróble	Warmia-Masuria	85	Powiat ostródzki	53.5685	20.0943	6
+14-107	Kiersztanowo	Warmia-Masuria	85	Powiat ostródzki	53.5613	20.1337	6
+14-107	Kalwa	Warmia-Masuria	85	Powiat ostródzki	53.5686	20.081	6
+14-107	Jędrychowo	Warmia-Masuria	85	Powiat ostródzki	53.5512	20.0249	6
+14-107	Góry Lubiańskie	Warmia-Masuria	85	Powiat ostródzki	53.4832	20.1719	6
+14-107	Grunwald	Warmia-Masuria	85	Powiat ostródzki	53.4846	20.0916	6
+14-107	Grabiczki	Warmia-Masuria	85	Powiat ostródzki	53.5277	20.0909	6
+14-107	Glądy	Warmia-Masuria	85	Powiat ostródzki	53.5835	20.0182	6
+14-107	Gierzwałd	Warmia-Masuria	85	Powiat ostródzki	53.5414	20.0874	6
+14-107	Frygnowo	Warmia-Masuria	85	Powiat ostródzki	53.5043	20.0739	6
+14-107	Łącko	Warmia-Masuria	85	Powiat ostródzki	53.5086	20.1071	6
+14-107	Lubian	Warmia-Masuria	85	Powiat ostródzki	53.4801	20.1822	6
+14-107	Łodwigowo	Warmia-Masuria	85	Powiat ostródzki	53.4729	20.1306	6
+14-107	Zybułtowo	Warmia-Masuria	85	Powiat ostródzki	53.4975	20.1724	6
+14-107	Dąbrowo	Warmia-Masuria	85	Powiat ostródzki	53.5001	20.049	6
+14-107	Dylewo	Warmia-Masuria	85	Powiat ostródzki	53.5405	20.0189	6
+14-107	Dylewko	Warmia-Masuria	85	Powiat ostródzki	53.5287	20.0356	6
+14-107	Domkowo	Warmia-Masuria	85	Powiat ostródzki	53.5792	20.0527	6
+14-107	Lipowa Góra	Warmia-Masuria	85	Powiat ostródzki	53.5173	20.1611	6
+14-107	Korsztyn	Warmia-Masuria	85	Powiat ostródzki	53.5329	20.0716	6
+14-107	Ulnowo	Warmia-Masuria	85	Powiat ostródzki	53.4652	20.1755	6
+14-107	Tymawa	Warmia-Masuria	85	Powiat ostródzki	53.4926	20.2352	6
+14-107	Szczepankowo	Warmia-Masuria	85	Powiat ostródzki	53.5635	20.0229	6
+14-107	Zapieka	Warmia-Masuria	85	Powiat ostródzki	53.5204	20.105	6
+14-107	Rzepki	Warmia-Masuria	85	Powiat ostródzki	53.5362	20.1071	6
+14-107	Stębark	Warmia-Masuria	85	Powiat ostródzki	53.4963	20.1345	6
+14-107	Rychnowska Wola	Warmia-Masuria	85	Powiat ostródzki	53.6021	20.1249	6
+14-107	Mielno	Warmia-Masuria	85	Powiat ostródzki	53.5098	20.2049	6
+14-120	Glaznoty	Warmia-Masuria	85	Powiat ostródzki	53.5356	19.909	6
+14-120	Jagodziny	Warmia-Masuria	85	Powiat ostródzki	53.4936	19.913	6
+14-120	Łogdowo	Warmia-Masuria	85	Powiat ostródzki	53.4551	20.1443	6
+14-120	Wądzyn	Warmia-Masuria	85	Powiat ostródzki	53.4011	20.035	6
+14-120	Wierzbica	Warmia-Masuria	85	Powiat ostródzki	53.4796	19.9852	6
+14-120	Tułodziad	Warmia-Masuria	85	Powiat ostródzki	53.5039	20.0055	6
+14-120	Stare Miasto	Warmia-Masuria	85	Powiat ostródzki	53.4604	20.0038	6
+14-120	Saminek	Warmia-Masuria	85	Powiat ostródzki	53.4563	20.0639	6
+14-120	Samin	Warmia-Masuria	85	Powiat ostródzki	53.4712	20.0541	6
+14-120	Pląchawy	Warmia-Masuria	85	Powiat ostródzki	53.5317	19.9921	6
+14-120	Ostrowite	Warmia-Masuria	85	Powiat ostródzki	53.446	20.0923	6
+14-120	Osiekowo	Warmia-Masuria	85	Powiat ostródzki	53.4344	20.138	6
+14-120	Okrągłe	Warmia-Masuria	85	Powiat ostródzki	53.424	20.0136	6
+14-120	Odmy	Warmia-Masuria	85	Powiat ostródzki	53.4384	19.9549	6
+14-120	Marwałd	Warmia-Masuria	85	Powiat ostródzki	53.4988	19.9748	6
+14-120	Kalbornia	Warmia-Masuria	85	Powiat ostródzki	53.4138	20.0641	6
+14-120	Jakubowo	Warmia-Masuria	85	Powiat ostródzki	53.4085	20.0462	6
+14-120	Jabłonowo	Warmia-Masuria	85	Powiat ostródzki	53.4472	20.0324	6
+14-120	Giętlewo	Warmia-Masuria	85	Powiat ostródzki	53.5155	19.9792	6
+14-120	Gardyny	Warmia-Masuria	85	Powiat ostródzki	53.4236	20.1833	6
+14-120	Fiugajki	Warmia-Masuria	85	Powiat ostródzki	53.4825	20.0121	6
+14-120	Elgnowo	Warmia-Masuria	85	Powiat ostródzki	53.4631	19.9454	6
+14-120	Dąbrówno	Warmia-Masuria	85	Powiat ostródzki	53.4323	20.0384	6
+14-120	Dąbrowa	Warmia-Masuria	85	Powiat ostródzki	53.4092	20.2084	6
+14-120	Brzeźno Mazurskie	Warmia-Masuria	85	Powiat ostródzki	53.3913	20.0848	6
+14-120	Bartki	Warmia-Masuria	85	Powiat ostródzki	53.5196	20.0106	6
+14-120	Lewałd Wielki	Warmia-Masuria	85	Powiat ostródzki	53.4368	19.9879	6
+14-120	Leszcz	Warmia-Masuria	85	Powiat ostródzki	53.4205	20.0751	6
+14-120	Klonowo	Warmia-Masuria	85	Powiat ostródzki	53.5175	19.9519	6
+14-120	Janowo	Warmia-Masuria	85	Powiat ostródzki	53.5235	19.9641	6
+14-120	Wygoda	Warmia-Masuria	85	Powiat ostródzki	53.5166	19.9113	6
+14-133	Buńki	Warmia-Masuria	85	Powiat ostródzki	53.6784	20.1119	6
+14-133	Gąski	Warmia-Masuria	85	Powiat ostródzki	53.6772	20.1264	6
+14-133	Kątno	Warmia-Masuria	85	Powiat ostródzki	53.7076	20.077	6
+14-140	Boguszewo	Warmia-Masuria	85	Powiat ostródzki	53.7024	19.772	6
+14-140	Bynowo	Warmia-Masuria	85	Powiat ostródzki	53.7695	19.7779	6
+14-140	Faltyjanki	Warmia-Masuria	85	Powiat ostródzki	53.751	19.8978	6
+14-140	Gil Mały	Warmia-Masuria	85	Powiat ostródzki	53.7138	19.7465	6
+14-140	Gil Wielki	Warmia-Masuria	85	Powiat ostródzki	53.7102	19.7239	6
+14-140	Glimy	Warmia-Masuria	85	Powiat ostródzki	53.7232	19.8503	6
+14-140	Kamieńczyk	Warmia-Masuria	85	Powiat ostródzki	53.7573	19.7998	6
+14-140	Karnity	Warmia-Masuria	85	Powiat ostródzki	53.7494	19.7367	6
+14-140	Kukła	Warmia-Masuria	85	Powiat ostródzki	53.7508	19.7911	6
+14-140	Ligi	Warmia-Masuria	85	Powiat ostródzki	53.7629	19.7482	6
+14-140	Liksajny	Warmia-Masuria	85	Powiat ostródzki	53.8155	19.7958	6
+14-140	Liwa	Warmia-Masuria	85	Powiat ostródzki	53.7299	19.827	6
+14-140	Lubień	Warmia-Masuria	85	Powiat ostródzki	53.7341	19.8467	6
+14-140	Majdany Małe	Warmia-Masuria	85	Powiat ostródzki	53.7906	19.8366	6
+14-140	Majdany Wielkie	Warmia-Masuria	85	Powiat ostródzki	53.7946	19.7792	6
+14-140	Malinnik	Warmia-Masuria	85	Powiat ostródzki	53.7824	19.8017	6
+14-140	Miłomłyn	Warmia-Masuria	85	Powiat ostródzki	53.7662	19.8364	6
+14-140	Ostrów Wielki	Warmia-Masuria	85	Powiat ostródzki	53.7191	19.7321	6
+14-140	Piławki	Warmia-Masuria	85	Powiat ostródzki	53.7421	19.8949	6
+14-140	Rogowo	Warmia-Masuria	85	Powiat ostródzki	53.7099	19.8047	6
+14-140	Skarpa	Warmia-Masuria	85	Powiat ostródzki	53.7898	19.7542	6
+14-140	Tarda	Warmia-Masuria	85	Powiat ostródzki	53.7924	19.8864	6
+14-140	Wielimowo	Warmia-Masuria	85	Powiat ostródzki	53.7426	19.804	6
+14-140	Winiec	Warmia-Masuria	85	Powiat ostródzki	53.8107	19.847	6
+14-140	Wólka Majdańska	Warmia-Masuria	85	Powiat ostródzki	53.7937	19.8075	6
+14-140	Zalewo	Warmia-Masuria	85	Powiat ostródzki	53.7232	19.7774	6
+14-140	Zatoka Leśna	Warmia-Masuria	85	Powiat ostródzki	53.802	19.8375	6
+14-140	Ziemaki	Warmia-Masuria	85	Powiat ostródzki	53.773	19.8645	6
+14-140	Dębinka	Warmia-Masuria	85	Powiat ostródzki	53.75	19.7686	6
+14-140	Bagieńsko	Warmia-Masuria	85	Powiat ostródzki	53.76	19.8815	6
+14-300	Bartężek	Warmia-Masuria	85	Powiat ostródzki	53.8163	19.873	6
+14-300	Żabi Róg	Warmia-Masuria	85	Powiat ostródzki	53.8703	20.0153	6
+14-300	Łączno	Warmia-Masuria	85	Powiat ostródzki	53.955	19.9055	6
+14-300	Złotna	Warmia-Masuria	85	Powiat ostródzki	53.9944	19.9027	6
+14-300	Zawroty	Warmia-Masuria	85	Powiat ostródzki	53.8561	19.9839	6
+14-300	Wenecja	Warmia-Masuria	85	Powiat ostródzki	53.8604	19.8453	6
+14-300	Tątławki	Warmia-Masuria	85	Powiat ostródzki	53.9064	20.0877	6
+14-300	Słonecznik	Warmia-Masuria	85	Powiat ostródzki	53.8413	19.8815	6
+14-300	Szymanowo	Warmia-Masuria	85	Powiat ostródzki	53.9305	19.8934	6
+14-300	Strużyna	Warmia-Masuria	85	Powiat ostródzki	54.0042	19.9461	6
+14-300	Silin	Warmia-Masuria	85	Powiat ostródzki	53.8965	19.9443	6
+14-300	Ruś	Warmia-Masuria	85	Powiat ostródzki	53.8354	19.9699	6
+14-300	Rolnowo	Warmia-Masuria	85	Powiat ostródzki	53.9439	19.8477	6
+14-300	Prośno	Warmia-Masuria	85	Powiat ostródzki	53.8174	19.9354	6
+14-300	Nowy Dwór	Warmia-Masuria	85	Powiat ostródzki	53.9342	19.884	6
+14-300	Niebrzydowo Wielkie	Warmia-Masuria	85	Powiat ostródzki	53.9703	19.9862	6
+14-300	Morąg	Warmia-Masuria	85	Powiat ostródzki	53.9133	19.9299	6
+14-300	Markowo	Warmia-Masuria	85	Powiat ostródzki	54.0192	19.9053	6
+14-300	Maliniak	Warmia-Masuria	85	Powiat ostródzki	53.9225	19.9664	6
+14-300	Lubin	Warmia-Masuria	85	Powiat ostródzki	53.8699	19.9193	6
+14-300	Kudypy	Warmia-Masuria	85	Powiat ostródzki	53.8835	19.8805	6
+14-300	Królewo	Warmia-Masuria	85	Powiat ostródzki	53.9651	19.8518	6
+14-300	Kruszewnia	Warmia-Masuria	85	Powiat ostródzki	53.9049	19.9473	6
+14-300	Kretowiny	Warmia-Masuria	85	Powiat ostródzki	53.8962	20.0265	6
+14-300	Jędrychówko	Warmia-Masuria	85	Powiat ostródzki	53.903	19.8944	6
+14-300	Jurki	Warmia-Masuria	85	Powiat ostródzki	53.9519	19.95	6
+14-300	Gulbity	Warmia-Masuria	85	Powiat ostródzki	53.9427	19.9858	6
+14-300	Gubity	Warmia-Masuria	85	Powiat ostródzki	53.8656	20.0637	6
+14-300	Dobrocinek	Warmia-Masuria	85	Powiat ostródzki	53.9335	19.846	6
+14-300	Chojnik	Warmia-Masuria	85	Powiat ostródzki	53.9649	19.7996	6
+14-300	Bramka	Warmia-Masuria	85	Powiat ostródzki	53.8766	19.9597	6
+14-300	Bożęcin	Warmia-Masuria	85	Powiat ostródzki	53.8506	19.9251	6
+14-300	Bogaczewo	Warmia-Masuria	85	Powiat ostródzki	53.9116	19.9954	6
+14-300	Antoniewo	Warmia-Masuria	85	Powiat ostródzki	53.9234	19.9018	6
+14-300	Kalnik	Warmia-Masuria	85	Powiat ostródzki	53.999	19.8343	6
+14-300	Białka	Warmia-Masuria	85	Powiat ostródzki	53.8287	19.9693	6
+14-300	Dury	Warmia-Masuria	85	Powiat ostródzki	53.8974	19.9589	6
+14-300	Jurecki Młyn	Warmia-Masuria	85	Powiat ostródzki	53.9371	19.9343	6
+14-300	Kępa Kalnicka	Warmia-Masuria	85	Powiat ostródzki	53.9831	19.8422	6
+14-300	Obuchowo	Warmia-Masuria	85	Powiat ostródzki	53.9233	19.8784	6
+14-300	Piłąg	Warmia-Masuria	85	Powiat ostródzki	53.8837	19.9884	6
+14-300	Plebania Wólka	Warmia-Masuria	85	Powiat ostródzki	53.9358	19.9368	6
+14-300	Prętki	Warmia-Masuria	85	Powiat ostródzki	53.9937	19.8119	6
+14-300	Wola Kudypska	Warmia-Masuria	85	Powiat ostródzki	53.8819	19.8543	6
+14-300	Zbożne	Warmia-Masuria	85	Powiat ostródzki	53.9719	19.8821	6
+14-300	Raj	Warmia-Masuria	85	Powiat ostródzki	53.8838	19.9224	6
+14-300	Kamionka	Warmia-Masuria	85	Powiat ostródzki	53.9483	19.8316	6
+14-300	Wilnowo	Warmia-Masuria	85	Powiat ostródzki	53.8919	20.0564	6
+14-301	Morąg	Warmia-Masuria	85	Powiat ostródzki	53.9121	19.9334	6
+14-310	Roje	Warmia-Masuria	85	Powiat ostródzki	53.9567	20.013	6
+14-310	Klugajny	Warmia-Masuria	85	Powiat ostródzki	54.027	20.1331	6
+14-310	Warkały	Warmia-Masuria	85	Powiat ostródzki	53.9926	20.0259	6
+14-310	Ponary	Warmia-Masuria	85	Powiat ostródzki	53.9392	20.0329	6
+14-310	Naryjski Młyn	Warmia-Masuria	85	Powiat ostródzki	53.9631	20.0157	6
+14-310	Niegławki	Warmia-Masuria	85	Powiat ostródzki	53.9634	20.1325	6
+14-310	Nowe Mieczysławy	Warmia-Masuria	85	Powiat ostródzki	53.9712	20.1505	6
+14-310	Pawełki	Warmia-Masuria	85	Powiat ostródzki	54.0371	20.0648	6
+14-310	Pojezierce	Warmia-Masuria	85	Powiat ostródzki	53.9185	20.0348	6
+14-310	Polkajny	Warmia-Masuria	85	Powiat ostródzki	54.0209	20.1005	6
+14-310	Raciszewo	Warmia-Masuria	85	Powiat ostródzki	53.9952	20.1399	6
+14-310	Rożnowo	Warmia-Masuria	85	Powiat ostródzki	54.0306	20.0415	6
+14-310	Rycerzewo	Warmia-Masuria	85	Powiat ostródzki	54.0339	20.087	6
+14-310	Stare Bolity	Warmia-Masuria	85	Powiat ostródzki	53.9792	20.0367	6
+14-310	Stolno	Warmia-Masuria	85	Powiat ostródzki	54.0542	20.1064	6
+14-310	Sąglewo	Warmia-Masuria	85	Powiat ostródzki	53.9384	20.1012	6
+14-310	Trokajny	Warmia-Masuria	85	Powiat ostródzki	53.9629	20.1164	6
+14-310	Warkałki	Warmia-Masuria	85	Powiat ostródzki	54.0104	20.0076	6
+14-310	Warny	Warmia-Masuria	85	Powiat ostródzki	53.9894	20.0538	6
+14-310	Wojciechy	Warmia-Masuria	85	Powiat ostródzki	53.9773	20.1776	6
+14-310	Janowo	Warmia-Masuria	85	Powiat ostródzki	53.9423	20.0031	6
+14-310	Książnik	Warmia-Masuria	85	Powiat ostródzki	53.9718	20.0742	6
+14-310	Pityny	Warmia-Masuria	85	Powiat ostródzki	54.0102	20.1238	6
+14-310	Henrykowo	Warmia-Masuria	85	Powiat ostródzki	54.0001	20.0373	6
+14-310	Głodówko	Warmia-Masuria	85	Powiat ostródzki	54.0394	20.0878	6
+14-310	Gudniki	Warmia-Masuria	85	Powiat ostródzki	54.0287	20.0083	6
+14-310	Gilginia	Warmia-Masuria	85	Powiat ostródzki	54.0249	19.9893	6
+14-310	Boguchwały	Warmia-Masuria	85	Powiat ostródzki	53.9192	20.0773	6
+14-310	Bieniasze	Warmia-Masuria	85	Powiat ostródzki	53.9746	20.127	6
+14-310	Kłodzin	Warmia-Masuria	85	Powiat ostródzki	53.9636	20.1935	6
+14-310	Miejski Dwór	Warmia-Masuria	85	Powiat ostródzki	54.0124	20.0452	6
+14-310	Miłakowo	Warmia-Masuria	85	Powiat ostródzki	54.0089	20.07	6
+14-310	Mysłaki	Warmia-Masuria	85	Powiat ostródzki	53.9821	20.109	6
+14-330	Budyty	Warmia-Masuria	85	Powiat ostródzki	53.9256	19.6414	6
+14-330	Dobrocin	Warmia-Masuria	85	Powiat ostródzki	53.9064	19.8371	6
+14-330	Drynki	Warmia-Masuria	85	Powiat ostródzki	53.8798	19.6974	6
+14-330	Dziśnity	Warmia-Masuria	85	Powiat ostródzki	53.8375	19.784	6
+14-330	Gizajny	Warmia-Masuria	85	Powiat ostródzki	53.9362	19.6669	6
+14-330	Ględy	Warmia-Masuria	85	Powiat ostródzki	53.8804	19.8107	6
+14-330	Gumniska Małe	Warmia-Masuria	85	Powiat ostródzki	53.9251	19.6808	6
+14-330	Jarnołtowo	Warmia-Masuria	85	Powiat ostródzki	53.8956	19.6519	6
+14-330	Jarnołtówko	Warmia-Masuria	85	Powiat ostródzki	53.9134	19.6664	6
+14-330	Kadzie	Warmia-Masuria	85	Powiat ostródzki	53.9198	19.6284	6
+14-330	Kanty	Warmia-Masuria	85	Powiat ostródzki	53.8475	19.7318	6
+14-330	Kiełkuty	Warmia-Masuria	85	Powiat ostródzki	53.9227	19.8137	6
+14-330	Karczemka	Warmia-Masuria	85	Powiat ostródzki	53.9432	19.6949	6
+14-330	Klonowy Dwór	Warmia-Masuria	85	Powiat ostródzki	53.8636	19.7278	6
+14-330	Koszajny	Warmia-Masuria	85	Powiat ostródzki	53.919	19.5818	6
+14-330	Kozia Wólka	Warmia-Masuria	85	Powiat ostródzki	53.9218	19.8573	6
+14-330	Leszczynka Mała	Warmia-Masuria	85	Powiat ostródzki	53.8748	19.7334	6
+14-330	Linki	Warmia-Masuria	85	Powiat ostródzki	53.8721	19.7458	6
+14-330	Małdyty	Warmia-Masuria	85	Powiat ostródzki	53.9171	19.743	6
+14-330	Naświty	Warmia-Masuria	85	Powiat ostródzki	53.8854	19.8295	6
+14-330	Pleśno	Warmia-Masuria	85	Powiat ostródzki	53.8764	19.7119	6
+14-330	Plękity	Warmia-Masuria	85	Powiat ostródzki	53.8599	19.7576	6
+14-330	Połowite	Warmia-Masuria	85	Powiat ostródzki	53.9161	19.6087	6
+14-330	Rybaki	Warmia-Masuria	85	Powiat ostródzki	53.9452	19.6942	6
+14-330	Sambród	Warmia-Masuria	85	Powiat ostródzki	53.9511	19.7274	6
+14-330	Sarna	Warmia-Masuria	85	Powiat ostródzki	53.9572	19.7612	6
+14-330	Sasiny	Warmia-Masuria	85	Powiat ostródzki	53.948	19.6179	6
+14-330	Smolno	Warmia-Masuria	85	Powiat ostródzki	53.8402	19.7357	6
+14-330	Sople	Warmia-Masuria	85	Powiat ostródzki	53.8878	19.7487	6
+14-330	Surzyki Małe	Warmia-Masuria	85	Powiat ostródzki	53.8204	19.7536	6
+14-330	Surzyki Wielkie	Warmia-Masuria	85	Powiat ostródzki	53.8297	19.7638	6
+14-330	Szymonowo	Warmia-Masuria	85	Powiat ostródzki	53.8618	19.7807	6
+14-330	Szymonówko	Warmia-Masuria	85	Powiat ostródzki	53.8384	19.8089	6
+14-330	Wielki Dwór	Warmia-Masuria	85	Powiat ostródzki	53.9024	19.6095	6
+14-330	Wilamowo	Warmia-Masuria	85	Powiat ostródzki	53.8982	19.7694	6
+14-330	Wilamówko	Warmia-Masuria	85	Powiat ostródzki	53.9049	19.8005	6
+14-330	Wodziany	Warmia-Masuria	85	Powiat ostródzki	53.8484	19.7581	6
+14-330	Zajezierze	Warmia-Masuria	85	Powiat ostródzki	53.8955	19.7072	6
+14-330	Zalesie	Warmia-Masuria	85	Powiat ostródzki	53.9396	19.761	6
+14-330	Zduny	Warmia-Masuria	85	Powiat ostródzki	53.9652	19.7568	6
+14-330	Budwity	Warmia-Masuria	85	Powiat ostródzki	53.9308	19.6599	6
+14-330	Bagnity	Warmia-Masuria	85	Powiat ostródzki	53.8388	19.751	6
+14-330	Gumniska Wielkie	Warmia-Masuria	85	Powiat ostródzki	53.9327	19.7012	6
+14-330	Kreki	Warmia-Masuria	85	Powiat ostródzki	53.9281	19.5957	6
+14-330	Leśnica	Warmia-Masuria	85	Powiat ostródzki	53.9314	19.74	6

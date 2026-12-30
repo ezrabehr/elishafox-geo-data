@@ -1,0 +1,513 @@
+1106880	Sharifabad		33.4341	73.36276	PPL	PK	04	55027	578	Asia/Karachi	Hajian ki Dhok
+1107099	Inzari		34.66879	71.3888	PPL	PK	03	10000	988	Asia/Karachi	
+1108161	Chuhar Jamali		24.3944	67.99298	PPL	PK	05	18721	9	Asia/Karachi	
+1111737	Batwar Salarzai		34.92564	71.51414	PPL	PK	03	5267	1462	Asia/Karachi	Batwar
+1161983	Rawalakot		33.85782	73.76043	PPLA2	PK	06	50000	1640	Asia/Karachi	RAZ|Ravalakot|la wo la guo de|ravalakota
+1161991	Pir Jo Goth		27.59178	68.61848	PPL	PK	05	54266	63	Asia/Karachi	Kingri|Pir Goth|Pir jo Goth
+1162004	Khairpur Mir’s	Khairpur Mir's	27.52948	68.75915	PPLA2	PK	05	191044	60	Asia/Karachi	Khaipur|Khairpur|Khairpur Mirs|Khajrpura
+1162035	Adilpur		27.93677	69.31941	PPL	PK	05	8247	73	Asia/Karachi	Adalpur|Adulpoor|Us'mar Ruk Malpur
+1162105	Zhob		31.34082	69.4493	PPLA2	PK	02	50537	1409	Asia/Karachi	Apozai|Fort Sandeman|Fort Sanderman|PZH
+1162261	Zaida		34.0595	72.4669	PPL	PK	03	34200	320	Asia/Karachi	
+1162275	Zahir Pir		28.81284	70.52341	PPL	PK	04	76979	93	Asia/Karachi	
+1162285	Zafarwal		32.34464	74.8999	PPL	PK	04	23078	273	Asia/Karachi	Zaffarwal|zapharavala|zfrwal
+1162311	Yougu		35.18434	76.15882	PPL	PK	07	6000	2464	Asia/Karachi	Yugo|Yugu
+1162316	Yazman		29.12122	71.74459	PPL	PK	04	60738	120	Asia/Karachi	yzman|yzman  pakstan
+1162456	Wazirabad		32.44324	74.12	PPL	PK	04	152624	231	Asia/Karachi	Ouazirampant|Vazirabad|Vazirabadas|vacirapat|vazirabada|wajilabadeu|wazuirabado|wo ji la ba de|wzyr abad|wzyrabad|wzyrabad  pakstan
+1162500	Washuk		27.72728	64.80972	PPL	PK	02	41107	704	Asia/Karachi	
+1162572	Chak Five Hundred Seventy-five		31.54514	73.82891	PPL	PK	04	30738	202	Asia/Karachi	Uorberton|Warburton
+1162589	Warah		27.44805	67.79654	PPL	PK	05	18724	51	Asia/Karachi	
+1162813	Vihari		30.0445	72.3556	PPLA2	PK	04	112840	140	Asia/Karachi	Vehari|Vikhari
+1162855	Utmanzai		34.18775	71.76274	PPL	PK	03	34257	304	Asia/Karachi	Uttamanza|Uttmanzai
+1162862	Uthal		25.80722	66.62194	PPLA2	PK	02	16483	43	Asia/Karachi	Utal
+1162868	Usta Muhammad		28.17723	68.04367	PPL	PK	02	64632	57	Asia/Karachi	Ushda|Usta
+1162959	Umarkot		25.36329	69.74184	PPLA2	PK	05	144558	20	Asia/Karachi	Amarkot|Umerkot
+1163021	Ubauro		28.16429	69.73114	PPL	PK	05	50981	74	Asia/Karachi	abawrw|wu ba luo|ywbawrw
+1163054	Turbat		26.00122	63.04849	PPLA2	PK	02	75694	129	Asia/Karachi	TUK|trbt|tu er ba te|turbt
+1163071	Tump		26.10144	62.36587	PPL	PK	02	49269	145	Asia/Karachi	
+1163198	Tordher		33.99047	72.2863	PPL	PK	03	150000	298	Asia/Karachi	Tordkher|twrdhr
+1163224	Topi		34.07034	72.62147	PPL	PK	03	74867	348	Asia/Karachi	
+1163272	Toba Tek Singh		30.97127	72.48275	PPLA2	PK	04	123102	161	Asia/Karachi	Toba-Tek-Singkh
+1163414	Thul		28.2403	68.7755	PPL	PK	05	88554	64	Asia/Karachi	Thul Sind|Tkhul|thwl
+1163582	Thatta		24.74745	67.92353	PPLA2	PK	05	44302	17	Asia/Karachi	Tata|Tatta|tatta|te da shi|thatta
+1163595	Tharu Shah		26.9423	68.11759	PPL	PK	05	17698	49	Asia/Karachi	
+1163634	Thamewali		32.78357	71.7808	PPL	PK	04	7300	468	Asia/Karachi	Thammewali
+1163724	Taunsa		30.70358	70.65054	PPL	PK	04	115704	175	Asia/Karachi	
+1163905	Tank		32.21707	70.38315	PPLA2	PK	03	38488	259	Asia/Karachi	
+1163912	Tangwani		28.27886	68.9976	PPL	PK	05	9255	68	Asia/Karachi	Tangwan
+1163927	Tangi		34.3009	71.65238	PPL	PK	03	35659	358	Asia/Karachi	
+1163952	Tando Muhammad Khan		25.12384	68.53677	PPLA2	PK	05	114406	24	Asia/Karachi	Tando Mohammad Khan|Tando-Mukhammad-Khan
+1163958	Tando Jam		25.42813	68.52923	PPL	PK	05	71760	24	Asia/Karachi	Tando-Dzham|tndw jam
+1163964	Tando Bago		24.78914	68.96535	PPL	PK	05	426535	18	Asia/Karachi	
+1163965	Tando Allahyar		25.4605	68.71745	PPLA2	PK	05	421923	23	Asia/Karachi	Tando Alahyar|Tando-Allakhujar
+1163967	Tando Adam		25.76818	68.66196	PPL	PK	05	174291	29	Asia/Karachi	Tando-Adam
+1163968	Tandlianwala		31.03359	73.13268	PPL	PK	04	38285	184	Asia/Karachi	tandlyanwala|tandlyanwalh
+1164045	Talhar		24.88454	68.81437	PPL	PK	05	200014	15	Asia/Karachi	Talkhar
+1164064	Talamba		30.52693	72.24079	PPL	PK	04	28151	149	Asia/Karachi	Tolamba|Tulamba Town
+1164069	Talagang		32.92766	72.41594	PPL	PK	04	79431	463	Asia/Karachi	
+1164076	Thal		35.47836	72.24383	PPL	PK	03	29331	2056	Asia/Karachi	Tal|Tal'
+1164216	Swabi		34.12018	72.46982	PPLA2	PK	03	97363	341	Asia/Karachi	
+1164245	Surkhpur		32.71816	74.44773	PPL	PK	04	20000	255	Asia/Karachi	Surakhpur
+1164306	Surab		28.49276	66.25999	PPL	PK	02	13104	1762	Asia/Karachi	Soorab|Sorab
+1164408	Sukkur		27.70323	68.85889	PPLA2	PK	05	563851	72	Asia/Karachi	SKZ|Sukur|Sukuras|Szukkur|sakhkhara|sakkaru|skr|skr  pakstan|su ku er|sukuleu
+1164419	Sukheke Mandi		31.86541	73.50875	PPL	PK	04	42626	205	Asia/Karachi	
+1164660	Sohbatpur		28.52038	68.54298	PPL	PK	02	8940	59	Asia/Karachi	shbt pwr|shbtpwr
+1164679	Sodhri		32.46211	74.18207	PPL	PK	04	15977	238	Asia/Karachi	Sodhra|Sodlira|Sohdra Town|swdhra
+1164698	Sobhodero		27.30475	68.39715	PPL	PK	05	14623	55	Asia/Karachi	Sobbodero|Sobhadero|Sobho Dero
+1164709	Skardu		35.29787	75.63372	PPLA2	PK	07	260000	2241	Asia/Karachi	KDU|si ka du|skardu|skrdw
+1164716	Sita Road		27.03333	67.85	PPL	PK	05	27587	44	Asia/Karachi	
+1164776	Sinjhoro		26.03008	68.80867	PPL	PK	05	354709	25	Asia/Karachi	Sinijkhoro|Sinjihoro
+1164825	Sillanwali		31.82539	72.54064	PPL	PK	04	49311	182	Asia/Karachi	Silanvali|slanwaly
+1164896	Sibi		29.54299	67.87726	PPLA2	PK	02	64069	136	Asia/Karachi	Ibis|SBQ|Sibis|sby
+1164909	Sialkot		32.49268	74.53134	PPLA2	PK	04	911817	250	Asia/Karachi	SKT|Sialkotas|Sialkote|Sijalkot|Sijalkoto|ciyalkot|shiarukoto|si'alakota|sialkoteu|siyalakota|syalkwt  pakstan|xi ya er ke te
+1164970	Shujaabad		29.88092	71.29344	PPL	PK	04	151115	123	Asia/Karachi	Shujabad
+1164987	Shorkot		31.91023	70.87757	PPL	PK	03	67439	182	Asia/Karachi	Shorko
+1165108	Shikarpur		27.95558	68.63823	PPLA2	PK	05	204938	71	Asia/Karachi	
+1165221	Shekhupura		31.71287	73.98556	PPLA2	PK	04	591424	210	Asia/Karachi	Qila Sheikhupura|Sekhupura|Sheikhu Pura|Sheikhupura|Sheikkhupura|Shekkhupura|ceykkuppura|sekhupura|shykhwpwra|shykhwpwrh|shykhwpwrh  pakstan|xie hu bu er
+1165260	Sharqpur Sharif		31.46116	74.10091	PPL	PK	04	31855	211	Asia/Karachi	Sharakpur|Shargpur|Sharqpur
+1165322	Goth Shams Pir		24.84414	66.92181	PPL	PK	05	5001	9	Asia/Karachi	Shams Pir
+1165388	Shakargarh		32.26361	75.16008	PPL	PK	04	126742	266	Asia/Karachi	Shakargarkh|Shakargarr
+1165486	Shahr Sultan		29.57517	71.02209	PPL	PK	04	16166	111	Asia/Karachi	
+1165507	Shahpur Chakar		26.15411	68.65013	PPL	PK	05	21446	29	Asia/Karachi	Shahpur Chaka|Shahpur Chaker
+1165518	Shahpur		32.2682	72.46884	PPL	PK	04	14153	184	Asia/Karachi	
+1165569	Shahkot		31.5709	73.48531	PPL	PK	04	244868	190	Asia/Karachi	Shah kot|Shakhkot
+1165635	Shahdadpur		25.92539	68.6228	PPL	PK	05	113342	30	Asia/Karachi	Shakhdadpur|sha he da de bu er|shhdadbwr|shhdadpwr
+1165638	Shahdad Kot		27.84726	67.90679	PPLA2	PK	05	120687	52	Asia/Karachi	Shahdadkot|Shahdadpur|Shakhdadkot
+1165744	Shabqadar		34.21599	71.5548	PPL	PK	03	102340	335	Asia/Karachi	Shabgadar Fort|Shabkadar|Shapqadar
+1165778	Sehnsa		33.51366	73.75479	PPL	PK	06	10568	674	Asia/Karachi	Sensa
+1165789	Sehwan		26.42495	67.86126	PPL	PK	05	41150	40	Asia/Karachi	SYW|Sehwan Sharif|Sevan-Sharif|sai he wan de qu|se:van sarif te:sil|sehavana|sehvan sariph tehsil|syhwn shryf|sywstan
+1166000	Sargodha		32.08586	72.67418	PPLA2	PK	04	975886	187	Asia/Karachi	SGI|Sargoda|Sargodkha|sa ge da|saleugoda|saragodha|sarugoda|srgwdha
+1166062	Sarai Sidhu		30.59476	71.9699	PPL	PK	04	15632	143	Asia/Karachi	
+1166066	Sarai Naurang		32.82581	70.78107	PPL	PK	03	19694	305	Asia/Karachi	Naurang Sarai
+1166073	Sarai Alamgir		32.90495	73.75518	PPL	PK	04	73967	232	Asia/Karachi	
+1166115	Sann		26.0403	68.13763	PPL	PK	05	8834	35	Asia/Karachi	
+1166118	Sanjwal		33.76105	72.43315	PPL	PK	04	10657	357	Asia/Karachi	
+1166146	Sangla Hill		31.71667	73.38333	PPL	PK	04	103709	194	Asia/Karachi	Sangla Khill
+1166164	Sanghar		26.04694	68.94917	PPLA2	PK	05	62033	26	Asia/Karachi	Sangar
+1166231	Samungli		30.24359	66.91823	PPL	PK	02	27702	1594	Asia/Karachi	Smungli
+1166265	Sambrial		32.47835	74.35338	PPL	PK	04	119571	239	Asia/Karachi	sa mu bo li a er|sabari'ala|smbryal
+1166275	Samaro		25.28143	69.39623	PPL	PK	05	8784	18	Asia/Karachi	Samara
+1166381	Sakrand		26.13845	68.27444	PPL	PK	05	72040	36	Asia/Karachi	Sakrano
+1166480	Saidpur		33.74188	73.07046	PPL	PK	08	15000	618	Asia/Karachi	Saiyidpur
+1166547	Sahiwal		31.97386	72.33109	PPL	PK	04	235600	171	Asia/Karachi	Sakhivale|Sohiwal
+1166548	Sahiwal		30.66595	73.10186	PPLA2	PK	04	538344	174	Asia/Karachi	Montgomery|SWN|Sahivalas|Sakhival|sa xi wa er|sahivala|sahywal|sahywal  pakstan
+1166652	Saddiqabad		28.3091	70.12652	PPL	PK	04	274210	78	Asia/Karachi	Sadikabad|Sadiqabad
+1166720	Rustam		27.96705	68.80386	PPL	PK	05	9048	70	Asia/Karachi	Rustam jo Goth|Rustom
+1166735	Chak One Hundred Forty-one Nine Left		30.51562	72.96403	PPL	PK	04	5087	166	Asia/Karachi	Rupnagar
+1166819	Rojhan		28.68735	69.9535	PPL	PK	04	14494	88	Asia/Karachi	
+1166827	Rohri		27.69203	68.89503	PPL	PK	05	92135	71	Asia/Karachi	Lohri|Roree|rohari
+1166933	Renala Khurd		30.87878	73.59857	PPLA3	PK	04	100054	189	Asia/Karachi	Renala|Renala Hurda|Renala Kchurdas|Renala Kournt|Renala-Khurd|Renala-Kkherd|lei na la hu de|leunalla kudeu|re na la kheithd|renala khud|renala khurd|renala khurda|renala kurt|rynala khrd|rynala khwrd|rynalh khwrd
+1166993	Rawalpindi		33.59733	73.0479	PPLA2	PK	04	3357612	501	Asia/Karachi	RWP|Ralalpindi|Ravalpindi|Ravalpindis|Ravalpindo|Ravalpindzi|Ravalpinti|iravalpinti|la wa er pin di|lawalpindi|ra'oyalapindi|ravalapidi|ravalapindi|ravalpyndy|rawa lpin di|rawarupindi|rawlbndy|rawlpndy
+1167031	Ratodero		27.80227	68.28902	PPL	PK	05	81935	60	Asia/Karachi	Dero|Rato|Ratoderas|Ratontero|latudelo|ra tho de ro|rataudero|ratodero|ratotero|ratudero|ri duo de er|rotodoro|rtwdyrw
+1167064	Rasulnagar		32.32794	73.7804	PPL	PK	04	14392	220	Asia/Karachi	Ramnagar|Rasulnager
+1167142	Ranipur		27.2872	68.50623	PPL	PK	05	34337	54	Asia/Karachi	Raripur|la ni bu er|ranipura|ranypwr
+1167342	Rajo Khanani		24.98391	68.8537	PPL	PK	05	7683	18	Asia/Karachi	
+1167380	Rajanpur		29.10408	70.32969	PPLA2	PK	04	50682	95	Asia/Karachi	
+1167386	Raja Jang		31.22078	74.25483	PPL	PK	04	100000	213	Asia/Karachi	Baja Jang|Raja Dzhang|raja jaga|raja jng|rajh jng
+1167398	Raiwind		31.24895	74.21534	PPL	PK	04	31592	209	Asia/Karachi	ra'evida|rayavinda
+1167460	Rahim Yar Khan		28.41987	70.30345	PPLA2	PK	04	517000	85	Asia/Karachi	Bahim Yar Khan|RYK|Ragim Jar Khan|Rahim Jar Han|Rahimjar Khan|Rahimjarhan|Rahimyar Khan|Rakhijar Khan|Rakhimujarkhan|la xi mu ya er han|rahima yara khana|rhym yar khan
+1167501	Goth Radhan		27.19846	67.95348	PPL	PK	05	16786	50	Asia/Karachi	Radhan
+1167507	Rabwah		31.75511	72.91403	PPL	PK	04	70000	183	Asia/Karachi	Chenab Nagar
+1167528	Quetta		30.18414	67.00141	PPLA	PK	02	1565546	1683	Asia/Karachi	Ketta|Kotah|Kueta|Kveta|Kveto|Kvetta|Kwatah|Kweta|Shal|Shalkot|UET|khewt ta|ko'ita|koyeta|kuetta|kui da|kuvetta|kuweta|kverra|kveta|kvetta|kweta|kwyth
+1167534	Qubo Saeed Khan		27.87437	67.70886	PPL	PK	05	99308	41	Asia/Karachi	Qubo Saeed Khan Tehsil
+1167622	Kambar		27.58753	68.00066	PPL	PK	05	77481	53	Asia/Karachi	Qambar|qmbr
+1167648	Qadirpur Ran		30.29184	71.67164	PPL	PK	04	200000	131	Asia/Karachi	Kadirpur Ran
+1167669	Qabula		30.17784	73.0651	PPL	PK	04	52495	155	Asia/Karachi	Qabala
+1167747	Chak One Hundred Eighty-six Nine Left		30.58736	72.95292	PPL	PK	04	7942	168	Asia/Karachi	Premsar
+1167798	Pithoro		25.51122	69.37803	PPL	PK	05	6440	12	Asia/Karachi	
+1167809	Pishukan		25.12364	62.06674	PPL	PK	02	23272	14	Asia/Karachi	Pishkan
+1167821	Pishin		30.58176	66.99406	PPLA2	PK	02	107646	1541	Asia/Karachi	pshy
+1167873	Pir Mahal		30.76663	72.43455	PPL	PK	04	52476	158	Asia/Karachi	
+1168015	Pindi Gheb		33.24095	72.2648	PPL	PK	04	63810	325	Asia/Karachi	
+1168021	Pindi Bhattian		31.89844	73.27339	PPL	PK	04	493222	194	Asia/Karachi	Pindi Battian|Pindi Bhatian|Pindi Bkhattian|pidi bhati'am|pndy bhtyan
+1168036	Pind Dadan Khan		32.58662	73.04456	PPL	PK	04	29935	205	Asia/Karachi	Pindi Dadan Khan
+1168101	Goth Phulji		26.88099	67.68239	PPL	PK	05	7877	45	Asia/Karachi	Phulji
+1168166	Phalia		32.43104	73.579	PPL	PK	04	62453	211	Asia/Karachi	
+1168197	Peshawar		34.008	71.57849	PPLA	PK	03	4758762	340	Asia/Karachi	PEW|Pesabar|Pesavar|Pesavara|Pesavaras|Pesavaro|Pesaver|Peschawar|Peshavar|Peshovar|Pesjawar|Peszawar|Pexauar|bai sha wa|byshawr|pecavar|pes war|pesa'oyara|pesavara|peshawaru|pesyawaleu|pshawr|pyshawr
+1168226	Pattoki		31.02021	73.85333	PPL	PK	04	113735	197	Asia/Karachi	Mandi Pattoki|Patoki|patoki|ptwky
+1168307	Pasrur		32.26286	74.66327	PPL	PK	04	102717	251	Asia/Karachi	Pasur|pasarura|pasururu|psrwr
+1168312	Pasni		25.26302	63.46921	PPL	PK	02	43494	7	Asia/Karachi	PSI|Pansi|bo si ni|pasani|paseuni|pasuni|psny
+1168412	Pano Aqil		27.85619	69.11111	PPL	PK	05	102701	69	Asia/Karachi	Pano Akil
+1168544	Pallandri		33.71527	73.68366	PPLA2	PK	06	23243	1323	Asia/Karachi	Palandri
+1168555	Pakpattan		30.34314	73.38944	PPLA2	PK	04	126706	188	Asia/Karachi	
+1168633	Paharpur		32.10502	70.97055	PPL	PK	03	76027	182	Asia/Karachi	
+1168643	Bhagowal		32.43751	74.66939	PPL	PK	04	12000	260	Asia/Karachi	Pagowal
+1168652	Pad Idan		26.77455	68.30094	PPL	PK	05	20919	49	Asia/Karachi	
+1168680	Pabbi		34.00968	71.79445	PPL	PK	03	52701	299	Asia/Karachi	
+1168700	Ormara		25.21018	64.63626	PPL	PK	02	13026	6	Asia/Karachi	ORW|Ormara Tehsil|Ormara Tesilas|Tahsil|ao er ma la|awrmara|awrmarh|oleumala|omara tesila|oramara tahasila|ormara tehasil|ormara tehcil|ormara tehsil|orumara|xo ma ra thas sil
+1168718	Okara		30.81029	73.45155	PPLA2	PK	04	533693	181	Asia/Karachi	
+1168749	Nushki		29.55218	66.02288	PPL	PK	02	48572	997	Asia/Karachi	NHS
+1168825	Nurar		32.9042	70.53415	PPL	PK	03	24872	377	Asia/Karachi	
+1168889	Nok Kundi		28.82704	62.75039	PPL	PK	02	30621	682	Asia/Karachi	Kondi|Kundi|Nag Kundi|Nok Kondi|Norkundi
+1169027	New Mirpur City		33.14782	73.75187	PPLA2	PK	06	124352	458	Asia/Karachi	Mirpur|mi er bu er|mirapura|myrpwr
+1169035	Chak Eighty-eight -Six Right		30.71727	73.08187	PPL	PK	04	5288	167	Asia/Karachi	Naiki|Neki Ramwala|Nekiwala
+1169116	Nawabshah		26.23939	68.40369	PPLA2	PK	05	363138	32	Asia/Karachi	Navabshakh|WNS
+1169143	Naushahro Firoz		26.8401	68.12265	PPLA2	PK	05	17631	51	Asia/Karachi	Naushahro|Naushahro Feroze|Naushahro Piroz
+1169145	Naushahra Virkan		31.96258	73.97117	PPL	PK	04	40853	216	Asia/Karachi	Naushahra Virkhan|Naushehra Werkan|Naushera Virkhan
+1169182	Nohsar		30.24144	66.89081	PPL	PK	02	25116	1588	Asia/Karachi	
+1169187	Naudero		27.66684	68.3609	PPL	PK	05	33455	57	Asia/Karachi	Naundero
+1169254	Nasirabad		27.38137	67.91644	PPL	PK	05	27809	49	Asia/Karachi	
+1169267	Narwanwala		31.3919	73.57885	PPL	PK	04	5951	191	Asia/Karachi	Chak Five Hundred Sixty-one|Narwan
+1169278	Narowal		32.10197	74.87303	PPLA2	PK	04	130692	241	Asia/Karachi	Naroval
+1169334	Narang Mandi		31.90376	74.51587	PPL	PK	04	34778	221	Asia/Karachi	Narang|narng|narng  pakstan
+1169367	Naukot		24.85822	69.40153	PPL	PK	05	22081	14	Asia/Karachi	Naokot|Nawakot
+1169372	Nankana Sahib		31.4501	73.70653	PPL	PK	04	130041	198	Asia/Karachi	Nan'kana Sachib|Nanakana Sahib|Nankana Municipality|Nankana Sachibas|Nankana Sahiba|Nankana-Sakhib|nalangka syabib|nan ka na sa xi bu|nan ka na sha xi bu|nan kha na sa hib|nanakana sahaba|nanakana sahiba|nanakana sahiba jilla|nankana cakip|nankana sahb|nankana sahib|nnkanh sahb
+1169504	Chak One Hundred Forty-three Nine Left		30.52978	72.93996	PPL	PK	04	5190	166	Asia/Karachi	Naiwala
+1169580	Nabisar		25.06717	69.6434	PPL	PK	05	6256	16	Asia/Karachi	Nabisarpat
+1169605	Muzaffargarh		30.07258	71.19379	PPLA2	PK	04	235541	120	Asia/Karachi	Muzafargarkh|Muzafargaro|Muzaffargar|Muzaffargarkh|Muzaffargharh|mu zha fa er ge er xian|muzaffaragarha|mzfr grh  pakstan
+1169607	Muzaffarābād	Muzaffarabad	34.37002	73.47082	PPLA	PK	06	725000	739	Asia/Karachi	MFG|Musaffarabad|Muzafarabad|Muzaffarobod|mujaphapharabada|mujhaphpharabada|muzafarabada|muzaffarabada|muzaffarabado|mzfr abad|mzfrabad
+1169620	Mustafabad		30.89222	73.49889	PPL	PK	04	45795	178	Asia/Karachi	
+1169684	Murree		33.90836	73.3903	PPL	PK	04	25186	2098	Asia/Karachi	Murri|mry|mu li
+1169692	Muridke		31.80258	74.25772	PPL	PK	04	254291	216	Asia/Karachi	Muridike|mrydky|mu li de gai|muridake|muridouke cun|mwrydk|mwrydky
+1169825	Multan		30.19679	71.47824	PPLA2	PK	04	2169915	126	Asia/Karachi	MUX|Moultan|Multanas|Multano|mu er tan|multan|multana|murutan
+1170013	Moro		26.66317	68.00016	PPL	PK	05	142685	44	Asia/Karachi	
+1170157	Model Town		31.48104	74.32563	PPL	PK	04	100000	215	Asia/Karachi	Model|Walton
+1170219	Mithi		24.73701	69.79707	PPL	PK	05	52376	38	Asia/Karachi	Mitti
+1170222	Mitha Tiwana		32.2454	72.10615	PPL	PK	04	26390	190	Asia/Karachi	
+1170281	Mirwah Gorchani		25.30981	69.05019	PPL	PK	05	12139	18	Asia/Karachi	Mirwah
+1170290	Mirpur Sakro		24.54692	67.62797	PPL	PK	05	8371	8	Asia/Karachi	Mipur Sakro|Mirpur Sukro
+1170294	Mirpur Mathelo		28.02136	69.54914	PPL	PK	05	74651	76	Asia/Karachi	Mirpur
+1170295	Mirpur Khas		25.5276	69.01255	PPLA2	PK	05	267833	21	Asia/Karachi	MPD|Mirpur-Khas|mi er bu er ha si|myr pwr khas|myrpwr khas|myrpwr khas  pakstan
+1170299	Mirpur Bhtoro		24.72852	68.2601	PPL	PK	05	8866	12	Asia/Karachi	Mirpur Bathoro|Mirpur Batoro
+1170312	Miro Khan		27.75985	68.09195	PPL	PK	05	10590	55	Asia/Karachi	Mirokhan
+1170344	Mirdad Muafi		30.67676	72.92855	PPL	PK	04	9933	157	Asia/Karachi	Mirdad Maafi|Mirdad Mafi
+1170395	Mingora		34.7795	72.36265	PPL	PK	03	361112	984	Asia/Karachi	Min'nkaora|Mingaora|Minqora|migora|min ko ra|minangora|ming ge la|ming jiao la|ming-gola|mingora|minkora|mngwra|myngwra|myngwrh|mynjwra
+1170398	Minchinabad		30.16356	73.56858	PPL	PK	04	67164	168	Asia/Karachi	Manchinabad|Minchianabad
+1170425	Mianwali		32.57756	71.52847	PPLA2	PK	04	129500	208	Asia/Karachi	MWD|Mianvali
+1170436	Mian Sahib		28.15341	68.64182	PPL	PK	05	25000	65	Asia/Karachi	
+1170486	Mian Channun		30.44067	72.35679	PPL	PK	04	140112	154	Asia/Karachi	Mian Channu|Mian-Channu
+1170584	Mehar		27.18027	67.82051	PPL	PK	05	30429	48	Asia/Karachi	
+1170667	Matli		25.0429	68.65591	PPL	PK	05	50398	20	Asia/Karachi	matly
+1170677	Matiari		25.59709	68.4467	PPLA2	PK	05	18929	36	Asia/Karachi	Matari
+1170706	Mastung		29.79966	66.84553	PPLA2	PK	02	29082	1682	Asia/Karachi	
+1170880	Mardan		34.19794	72.04965	PPLA2	PK	03	300424	311	Asia/Karachi	Mardanas|ma er dan|mrdan
+1170951	Mansehra		34.33023	73.19679	PPLA2	PK	03	66486	1079	Asia/Karachi	Mansekhra
+1170974	Mankera		31.38771	71.44047	PPL	PK	04	14184	163	Asia/Karachi	Mankora
+1170989	Manjhand		25.90827	68.23683	PPL	PK	05	140766	31	Asia/Karachi	Manijkhand
+1171006	Manhala		31.53333	74.55	PPL	PK	04	29000	219	Asia/Karachi	Manhala Kalan|Manhiala Kalan
+1171050	Mangla		31.89306	72.38167	PPL	PK	04	16264	171	Asia/Karachi	
+1171123	Mandi Bahauddin		32.58704	73.49123	PPLA2	PK	04	129733	223	Asia/Karachi	Bahauddin|Mandi-Bakhauddin
+1171165	Mananwala		31.58803	73.68927	PPL	PK	04	28432	201	Asia/Karachi	
+1171198	Mamu Kanjan		30.83044	72.79943	PPL	PK	04	31914	167	Asia/Karachi	Mamu Kandzan|mamw kanjn
+1171305	Malir Cantonment		24.94343	67.20591	PPLX	PK	05	300000	52	Asia/Karachi	Malir Kantonment
+1171355	Malazai		30.31841	66.92215	PPL	PK	02	8717	1566	Asia/Karachi	Mallazai
+1171376	Malakwal		32.55449	73.21274	PPL	PK	04	34589	209	Asia/Karachi	mlkwal
+1171502	Mailsi		29.80123	72.17398	PPL	PK	04	125431	132	Asia/Karachi	mylsy|tsyl mylsy
+1171677	Madeji		27.75314	68.45166	PPL	PK	05	14802	61	Asia/Karachi	
+1171757	Mach		29.86371	67.33018	PPL	PK	02	44542	977	Asia/Karachi	
+1171868	Loralai		30.37051	68.59795	PPLA2	PK	02	37787	1440	Asia/Karachi	LRG|Loraiar
+1171965	Lodhran		29.5339	71.63244	PPLA2	PK	04	144512	116	Asia/Karachi	Lodkhran
+1171991	Liliani		32.20393	72.9512	PPL	PK	04	12211	194	Asia/Karachi	Laliani|Lalliani
+1172035	Layyah		30.96128	70.93904	PPLA2	PK	04	151274	151	Asia/Karachi	Leiah|Lejakh
+1172059	Lawa		32.69683	71.93266	PPL	PK	04	20619	426	Asia/Karachi	
+1172128	Larkana		27.55898	68.21204	PPLA2	PK	05	364033	52	Asia/Karachi	Larkane
+1172286	Chak One Hundred Eighty-eight Nine A Left		30.62234	72.96035	PPL	PK	04	5163	168	Asia/Karachi	Lal Isam|Lal Isan
+1172295	Lalian		31.82462	72.80116	PPL	PK	04	52542	179	Asia/Karachi	lalyan
+1172318	Lala Musa		32.70138	73.95746	PPL	PK	04	65197	258	Asia/Karachi	Lalamusa|lalh mwsy
+1172339	Lakki		32.60724	70.91234	PPLA2	PK	03	36391	267	Asia/Karachi	Laki-Marwat|Lakki Marwat
+1172389	Lakhi		27.84884	68.69972	PPL	PK	05	13600	72	Asia/Karachi	
+1172451	Lahore		31.558	74.35071	PPLA	PK	04	13004135	216	Asia/Karachi	LHE|Lachori|Lahaur|Lahor|Lahora|Lahoras|Lahorium|Lahoro|Lakhor|Lohur|la h xr|la he er|lahaura|laholeu|lahor|lahora|lahori|lahwr|lakur|rahoru
+1172488	Ladhewala Waraich		32.15692	74.11564	PPLX	PK	04	39757	228	Asia/Karachi	
+1172513	Lachi		33.38291	71.33733	PPL	PK	03	18537	463	Asia/Karachi	
+1172595	Kuri Dulal		33.38437	73.26367	PPL	PK	04	22000	504	Asia/Karachi	Kuri Dolal
+1172657	Kunri		25.17874	69.56572	PPL	PK	05	237063	14	Asia/Karachi	
+1172663	Kunjah		32.52982	73.97486	PPL	PK	04	90905	234	Asia/Karachi	Kundzha|knjah|kujaha
+1172682	Kundian		32.45775	71.47892	PPL	PK	04	42903	203	Asia/Karachi	Kundian Pacca|kndyan  pakstan|kundiyana|kwndyan
+1172779	Kulachi		31.93058	70.45959	PPL	PK	03	24481	218	Asia/Karachi	
+1172826	Kuchlagh		30.35218	66.94017	PPL	PK	02	110378	1563	Asia/Karachi	Kuchlak
+1172866	Kot Sultan		30.7737	70.93125	PPL	PK	04	10000	145	Asia/Karachi	
+1172888	Kot Samaba		28.55207	70.46837	PPL	PK	04	22953	83	Asia/Karachi	
+1172904	Kotri		25.36566	68.30831	PPL	PK	05	106615	25	Asia/Karachi	Koti
+1172915	Kot Radha Kishan		31.17068	74.10126	PPL	PK	04	102057	208	Asia/Karachi	Kot Radkha Kishan|kwt radha kshn
+1172964	Kot Mumin		32.18843	73.02987	PPL	PK	04	51021	197	Asia/Karachi	Kot Mamin|Kot-Moman
+1172993	Kot Malik Barkhurdar		30.20379	66.98723	PPLX	PK	02	69359	1651	Asia/Karachi	Kot Malik
+1173025	Kotli Loharan		32.58893	74.49466	PPL	PK	04	21463	243	Asia/Karachi	
+1173055	Kotli		33.51836	73.9022	PPLA2	PK	06	46907	609	Asia/Karachi	kotali
+1173176	Kot Khaira		31.18764	72.24796	PPL	PK	04	16327	154	Asia/Karachi	Kot Khera
+1173272	Kot Ghulam Muhammad		32.33311	74.54694	PPL	PK	04	20897	238	Asia/Karachi	
+1173302	Kot Diji		27.34156	68.70821	PPL	PK	05	25616	57	Asia/Karachi	Diji
+1173378	Kot Addu		30.46907	70.96699	PPL	PK	04	104217	136	Asia/Karachi	Kot-Addu|Kot-Adu
+1173464	Kohlu		29.903	69.231	PPLA2	PK	02	11089	1158	Asia/Karachi	
+1173491	Kohat		33.58196	71.44929	PPLA2	PK	03	151427	503	Asia/Karachi	Kokhat|OHT
+1173664	Khuzdar		27.81193	66.61096	PPL	PK	02	218112	1233	Asia/Karachi	KDD|Khozdar|khddar
+1173687	Khushāb	Khushab	32.29667	72.3525	PPLA3	PK	04	102793	186	Asia/Karachi	Khushah
+1173692	Khurarianwala		31.49936	73.26763	PPL	PK	04	96743	190	Asia/Karachi	Chak Two Hundred Sixty-six Rakh Branch|Khurianwala|Khurrianwala|Kurrianwala
+1173744	Khuiratta		33.35731	74.02785	PPL	PK	06	8220	749	Asia/Karachi	khu'irata|khwyyrata
+1173920	Khewra		32.6491	73.01059	PPL	PK	04	80000	374	Asia/Karachi	
+1174042	Kharian		32.81612	73.88697	PPL	PK	04	103036	285	Asia/Karachi	Kkharijan
+1174062	Kharan		28.58459	65.41501	PPLA2	PK	02	30841	722	Asia/Karachi	Kharan Kalat|Kharon Kalat
+1174074	Karak		33.11633	71.09354	PPLA2	PK	03	13679	582	Asia/Karachi	Kark|Kharak
+1174089	Khar		34.7361	71.52739	PPL	PK	03	10000	865	Asia/Karachi	
+1174167	Khanpur		28.64739	70.65694	PPL	PK	04	142426	90	Asia/Karachi	
+1174171	Khanpur Mahar		27.84088	69.41302	PPL	PK	05	22273	74	Asia/Karachi	Khanpoor|Khanpur
+1174211	Khangarh		29.91446	71.16067	PPL	PK	04	19698	120	Asia/Karachi	
+1174217	Khangah Dogran		31.83294	73.62213	PPL	PK	04	34949	207	Asia/Karachi	Khanga Dogran|Khangah-Dogra|Khangan Dogran|Khanqah Dogran
+1174301	Khalabat		34.05997	72.88963	PPLW	PK	03	39148	439	Asia/Karachi	
+1174344	Khairpur Nathan Shah		27.09064	67.73489	PPL	PK	05	30286	49	Asia/Karachi	Khairpur|Khairpur Nathoshah
+1174355	Khairpur Tamewah		29.58139	72.23804	PPL	PK	04	30967	133	Asia/Karachi	Khairpur
+1174357	Khairpur		28.06437	69.70363	PPL	PK	05	40083	72	Asia/Karachi	Khairpur Daherki|Khajrpura
+1174376	Garhi Khairo		28.05717	67.97898	PPL	PK	05	193297	41	Asia/Karachi	Garkhi Khairo
+1174408	Khadro		26.14713	68.71777	PPL	PK	05	9997	29	Asia/Karachi	
+1174515	Kaure Shah Zerin		30.84219	73.1078	PPL	PK	04	8475	173	Asia/Karachi	Koray Shah|Koray Shah Zaireen|Koray Shah Zerin|Koraysha Zarin
+1174572	Katir		30.34196	66.92169	PPL	PK	02	16116	1556	Asia/Karachi	Kati|Kili Katir
+1174625	Kasur		31.11866	74.45025	PPLA2	PK	04	510875	213	Asia/Karachi	Kansur
+1174653	Kashmor		28.4326	69.58364	PPL	PK	05	33732	81	Asia/Karachi	Kashmore
+1174720	Karor		31.2246	70.95153	PPL	PK	04	25634	157	Asia/Karachi	Haror|Karor Lal Isa
+1174765	Kario Ghanwar		24.80817	68.60483	PPL	PK	05	5685	11	Asia/Karachi	Kario
+1174815	Karaundi		26.89709	68.40643	PPL	PK	05	8604	50	Asia/Karachi	Karoondi|Karundi
+1174872	Karachi		24.8608	67.0104	PPLA	PK	05	11624219	8	Asia/Karachi	Carachi|KHI|Karaaji|Karaces|Karachy|Karaci|Karacio|Karacis|Karacsi|Karaczi|Karanchi|Karasi|Karatschi|Karatsi|Karatsji|Karatxi|Karochi|Keraci|Kurrachee|Kurrachi|ka la qi|ka ra ci|kalachi|karaaci|karacci|karachi|karachy|karaci|karatshy|ke la chi|krachy|kratshy|pechs
+1174984	Kanganpur		30.76468	74.12286	PPL	PK	04	45000	188	Asia/Karachi	
+1175010	Kandiaro		27.05918	68.21022	PPL	PK	05	44382	51	Asia/Karachi	
+1175012	Kandiari		26.9155	68.52193	PPL	PK	05	6861	58	Asia/Karachi	
+1175021	Kandhkot		28.24574	69.17974	PPL	PK	05	99155	71	Asia/Karachi	
+1175082	Kamra		33.74698	73.51229	PPL	PK	04	43779	1006	Asia/Karachi	Kamara
+1175088	Kamoke		31.97526	74.22304	PPL	PK	04	292023	221	Asia/Karachi	Kamoki
+1175098	Chak One Hundred Twenty Nine Left		30.42919	73.04522	PPL	PK	04	24053	162	Asia/Karachi	Kamir
+1175125	Kamar Mushani		32.84318	71.36192	PPL	PK	04	39013	213	Asia/Karachi	kamara musani|kmr mshany|kmrmshany
+1175156	Kamalia		30.72708	72.64607	PPL	PK	04	166617	160	Asia/Karachi	Kamalija|kamali'a|kamaliya|kmalya|kmalyh  pakstan
+1175180	Kalur Kot		32.15512	71.26631	PPL	PK	04	29578	191	Asia/Karachi	Kallur Kot Town
+1175232	Kallar Kahar		32.77998	72.69793	PPL	PK	04	15800	644	Asia/Karachi	Kalar Kahar
+1175283	Kaleke Mandi		31.97597	73.59999	PPL	PK	04	16361	202	Asia/Karachi	Mandi Kaleke
+1175296	Kalat		29.02663	66.59361	PPLA2	PK	02	26701	2014	Asia/Karachi	Kelat|Khelat
+1175297	Kalaswala		32.20081	74.64858	PPL	PK	04	12576	240	Asia/Karachi	
+1175365	Kalabagh		32.96164	71.54638	PPL	PK	04	15976	218	Asia/Karachi	kala baga|kala bagh|kalabagha
+1175436	Kahuta		33.59183	73.38736	PPL	PK	04	22551	610	Asia/Karachi	Kachouta|Kachuta|Kaguta|Kakhuta|Kakhute|ka hu ta|kafuta|kahata|kahuta|kahwta|khah ta|khwth
+1175446	Kahror Pakka		29.6243	71.91437	PPL	PK	04	69743	132	Asia/Karachi	Kahror|Kehror Pakka Town|Kharor|Kohror Pakka
+1175453	Kahna Nau		31.36709	74.36899	PPL	PK	04	79301	211	Asia/Karachi	Kahna|Khana|kahana na'o
+1175506	Kadhan		24.48041	68.98551	PPL	PK	05	6854	6	Asia/Karachi	
+1175560	Kabirwala		30.40472	71.86269	PPL	PK	04	91932	138	Asia/Karachi	kbyr wala
+1175678	Johi		26.69225	67.61431	PPL	PK	05	16311	43	Asia/Karachi	Dzhokhi
+1175712	Jiwani		25.04852	61.74573	PPL	PK	02	25332	10	Asia/Karachi	JIW|Jinwri|Jiunri|Jiyuni
+1175748	Chak Jhumra		31.56808	73.18317	PPL	PK	04	385169	190	Asia/Karachi	Chak Jumra|Jhumra|Kkhak Dzhkhumra
+1175762	Jhol		25.95533	68.88871	PPL	PK	05	19363	25	Asia/Karachi	
+1175864	Jhelum		32.93448	73.73102	PPLA2	PK	04	190425	230	Asia/Karachi	Alessandria Bucefala|Dzelam|Dzelamas|Dzhelam|Jhelam|jehalama|jellum|jhelama sahara|jhlm|jie he lei mu
+1175870	Jhawarian		32.36192	72.62275	PPL	PK	04	27893	193	Asia/Karachi	
+1175892	Jhang Sadr		31.26981	72.31687	PPL	PK	04	606533	160	Asia/Karachi	Dzchang Sadaras|Dzhang-Sadar|Dzhang-Sadara|Dzhkhang-Sadr|Jhang|Jhang Marghiana|Jhang Sadar|Jhang-Maghiana|Maghiana|Zan'nk Santar|cang sa dar|j'han catar|jam sadara|jang sadar|jang seda|jangh sdr|jhang sadar|jhanga sadara|zhang sa de er
+1176022	Jauharabad		32.29016	72.28182	PPL	PK	04	113188	185	Asia/Karachi	Dzhaukharabad|Joharabad
+1176035	Jatoi Shimali		29.51827	70.84474	PPL	PK	04	47144	106	Asia/Karachi	Jatoi Shumali
+1176047	Jattial		33.87518	72.44049	PPL	PK	04	16926	313	Asia/Karachi	Jalial|Jatial|jtyal
+1176048	Jati		24.35492	68.26732	PPL	PK	05	9152	11	Asia/Karachi	Mughal Bhim|Mughalbhin
+1176106	Jaranwala		31.3332	73.41868	PPL	PK	04	150380	193	Asia/Karachi	Dzaranvala|Dzharanvala|Garanvala|Jaranvala|Jarnawala|Tzaran'gouala|ca ran wa la|caranvala|gu lan wa la|jalan-walla|jarana'oyala|jaranavala|jaranvala|jaranwara|jarhamvala|jarhanvala|jie lan wa la|jranwala|jranwalh  pakstan
+1176206	Jandiala Sher Khan		31.82098	73.91815	PPL	PK	04	10985	214	Asia/Karachi	
+1176218	Jand		33.43304	72.01877	PPL	PK	04	18170	349	Asia/Karachi	Jand Ja
+1176233	Jamrud		34.00152	71.38007	PPL	PK	03	56642	467	Asia/Karachi	Dzamrud|Dzhamrud|Jamrud Fort|jamarauda|jamaruda|jamurudo|jmrwd
+1176241	Jampur		29.64235	70.59518	PPL	PK	04	155243	107	Asia/Karachi	Dzhampur
+1176261	Jamgah		33.89624	72.28968	PPL	PK	04	10044	297	Asia/Karachi	
+1176358	Jalalpur Pirwala		29.5051	71.22202	PPL	PK	04	500000	109	Asia/Karachi	Dzalalpur Pirwala|Dzhalalpur Piruala|Jalalpur|jalalapura piravala|jlalpwr pyrwala
+1176368	Jalalpur Jattan		32.64118	74.20561	PPL	PK	04	146743	250	Asia/Karachi	Dzhalalpur|Jalalpur
+1176444	Jahanian Shah		31.80541	72.2774	PPL	PK	04	29095	171	Asia/Karachi	
+1176445	Jahanian		30.03928	71.8167	PPL	PK	04	50318	129	Asia/Karachi	Jahania
+1176452	Jahangira		33.96416	72.22097	PPL	PK	03	57011	299	Asia/Karachi	Dzehangira|Dzhakhangira|Jehangira|jhangyra
+1176470	Jaglot		35.68842	74.62412	PPL	PK	07	27000	1425	Asia/Karachi	
+1176515	Jacobabad		28.28187	68.43761	PPLA2	PK	05	219315	60	Asia/Karachi	Dzhejkobabad|JAG|Jacobadad|Khangarh|jakobabada|jykb abad|ya ge bu a ba de
+1176606	Chak One Hundred Fifty-three -Nine Left		30.44539	72.99238	PPL	PK	04	5348	159	Asia/Karachi	Islampur|Tilok Chandwala
+1176608	Islamkot		24.69904	70.17982	PPL	PK	05	12426	59	Asia/Karachi	
+1176615	Islamabad		33.72148	73.04329	PPLC	PK	08	601600	579	Asia/Karachi	ISB|Islamabada|Islamabadas|Islamabade|Islamabadi|Islamabado|Islamahbad|Islamampant|Iszlamabad|aslam abad|isalamabada|iseullamabadeu|islamabad|islamabada|islamabadi|islamapat|isuramabado|xislamabad|yi si lan bao|yyslamabad|yyslamyabad
+1176734	Hyderabad		25.39689	68.37718	PPLA2	PK	05	1921275	14	Asia/Karachi	Chainterampant|HDD|Haidarabad|Haidarabadas|Hajdarabad|Hajderabad|Hajderabado|Haydarabad|Haydarobod|Hiderabad|Hyderabad City|Hyderabad i Pakistan|Khajdarabad|Khajderabad|aitarapat|hai de la ba|haidarabad|haidarabada|haidarabadi|haidelabadeu|haiderabado|hydr abad|hydrabad
+1176800	Hujra Shah Muqim		30.74168	73.82327	PPL	PK	04	76462	183	Asia/Karachi	Hujra
+1176889	Hingorja		27.21088	68.41598	PPL	PK	05	22263	55	Asia/Karachi	
+1176948	Hazro City		33.9099	72.49179	PPL	PK	04	26309	320	Asia/Karachi	Hazro|hazaro|hazro|hdrw|hdrw  pnjab
+1176995	Havelian		34.05348	73.15993	PPL	PK	03	37509	863	Asia/Karachi	Gavelian|Khavelian|ha wei lian|havuerian|hwylyan
+1176997	Haveli Lakha		30.45097	73.69371	PPL	PK	04	122389	175	Asia/Karachi	Haveli|Khaveli Lakha
+1177009	Hattiān Bāla	Hattian Bala	34.1704	73.73379	PPL	PK	06	11880	948	Asia/Karachi	Hatian
+1177042	Hasilpur		29.69221	72.54566	PPL	PK	04	168146	141	Asia/Karachi	Chasilmpour|Hasilpura|Hasipur|Khasilpur|ha si li pu|ha si phxr thach sil|hacilppur tehasil|haseupilleo tesil|hashipuru|hasilapora tesila|hasilapura tahasila|hasilapura tahesila|hasilpur tahasil|hasilpur tehsil|hasl pwr|hasylbwr
+1177064	Chak Thirty-one -Eleven Left		30.42388	72.69737	PPL	PK	04	45665	154	Asia/Karachi	Hasan Abdal|Hasanabad
+1177073	Harunabad		29.61206	73.13802	PPL	PK	04	149679	162	Asia/Karachi	Badruwala Mandi|Haroonabad Municipality|Haru Zbad|Kharunabad
+1177089	Harnoli		32.27871	71.55429	PPL	PK	04	15669	194	Asia/Karachi	Haranoli
+1177098	Harnai		30.10077	67.93824	PPL	PK	02	14277	903	Asia/Karachi	Harnai Bazar
+1177107	Haripur		33.99783	72.93493	PPLA2	PK	03	56977	538	Asia/Karachi	Kharipur
+1177116	Chak One Hundred Forty Nine Left		30.4977	72.98525	PPL	PK	04	5630	161	Asia/Karachi	Harigarh
+1177169	Harappa		30.63251	72.87032	PPL	PK	04	23500	165	Asia/Karachi	Harapa|Harapo|Kharapa|Kharappa|Xarappa|arappa|ha la pa|hadappa|halapa|haraba|harapa|harappa
+1177203	Hangu		33.53198	71.0595	PPLA2	PK	03	36150	840	Asia/Karachi	
+1177257	Chak One Hundred Twelve -Nine Left		30.53561	73.13924	PPL	PK	04	9498	163	Asia/Karachi	Halla
+1177278	Hala		25.81459	68.42198	PPL	PK	05	71094	30	Asia/Karachi	Halu|Khala|hala|hala  snd|xin de sheng ha la cheng xiang
+1177303	Haji Shah		33.87686	72.32763	PPL	PK	04	18586	341	Asia/Karachi	Haji Shah Nahia
+1177308	Hajira		33.77389	73.89438	PPL	PK	06	28953	986	Asia/Karachi	hjyrh|hjyrt
+1177384	Hafizabad		32.07095	73.68802	PPLA2	PK	04	318621	210	Asia/Karachi	Khafizabad
+1177397	Hadali		32.64043	74.56898	PPL	PK	04	49663	252	Asia/Karachi	
+1177446	Gwadar		25.12163	62.32541	PPLA2	PK	02	70852	7	Asia/Karachi	GWD|Gvadar|Gvadaras|Gwadur|gua da er|guwadaru|gvadara|gwadaleu|gwadr|jwadr
+1177494	Chak Sixty-eight-Four Right		30.75228	73.20257	PPL	PK	04	5589	178	Asia/Karachi	Gurgejan
+1177498	Chak One Hundred Thirty-nine Nine Left		30.52962	72.98869	PPL	PK	04	6354	165	Asia/Karachi	Gurdialpur
+1177654	Gujrat		32.5742	74.07542	PPLA2	PK	04	574240	237	Asia/Karachi	GRT|Gudzharat|Gudzhrat|Gudzrat|gjrat|gujarata  pakistana
+1177662	Gujranwala		32.15567	74.18705	PPLA2	PK	04	2511118	230	Asia/Karachi	Gajranvala|Gudzhranvala|Gudzranvala|Gudzranwala|Gujranvala|Qucranvala|gu jie lan wa la|gujaranvala
+1177682	Gujar Khan		33.25411	73.30433	PPL	PK	04	69374	461	Asia/Karachi	Gudzar Khan|Gudzhar Khan|gujara khana|gwjr khan|gwjrkhan
+1178231	Gojra		31.14926	72.68323	PPL	PK	04	214000	169	Asia/Karachi	Godzhra|Godzra|Gogra|Goira|Gorja|Nkotzra|gajara|ge ji la|ge jie la|ghwjra|gojara|gojila|gojra|gojura|gwjra|gwjrh|gwjrh  pakstan|jwjra|kujra|kx cra
+1178338	Gilgit		35.91869	74.31245	PPLA	PK	07	216760	1467	Asia/Karachi	GIL|Nkilnkit|gilagita|girugitto|glgt|glyt|gylgyt|ji er ji te|klkt
+1178456	Ghotki		28.00437	69.31569	PPLA2	PK	05	119879	71	Asia/Karachi	Gotki
+1178560	Ghauspur		28.13882	69.08245	PPL	PK	05	29767	73	Asia/Karachi	Ghouspur
+1178587	Gharo		24.74182	67.58534	PPL	PK	05	19524	5	Asia/Karachi	Garho
+1178841	Garh Maharaja		30.83383	71.90491	PPL	PK	04	29153	143	Asia/Karachi	
+1178843	Garhiyasin		27.90631	68.5121	PPL	PK	05	14810	60	Asia/Karachi	Garhi Yasin|Gari Yasin|Gharhi Yasin
+1178902	Goth Garelo		27.43521	68.07572	PPL	PK	05	6853	58	Asia/Karachi	Garelo
+1179038	Gandakha		28.01057	67.84976	PPL	PK	02	81190	54	Asia/Karachi	Gandaka|Gandakna
+1179061	Gambat		27.3517	68.5215	PPL	PK	05	93884	53	Asia/Karachi	Gampat|Gumbad|gmbt
+1179082	Gahkuch		36.17683	73.76383	PPLA2	PK	07	10000	1892	Asia/Karachi	Gakuch
+1179185	Gadani		25.11879	66.73219	PPL	PK	02	17540	7	Asia/Karachi	
+1179223	Fort Abbas		29.19344	72.85525	PPL	PK	04	83192	147	Asia/Karachi	Abbas|Mandi
+1179255	Fazilpur		32.17629	75.06583	PPL	PK	04	28213	248	Asia/Karachi	Fazalpur
+1179305	Fatehpur		31.17772	71.2048	PPL	PK	04	44084	156	Asia/Karachi	Chak Two Hundred Forty-Nine TDA|Chak Two Hundred Forty-nine Thal Development Authority|Fateh Pur
+1179331	Fatehjang		33.56492	72.64281	PPL	PK	04	81321	518	Asia/Karachi	Fatahjang
+1179346	Faruka		31.88642	72.41362	PPL	PK	04	60000	173	Asia/Karachi	Farooka
+1179377	Faqirwali		29.46799	73.03489	PPL	PK	04	61586	155	Asia/Karachi	Fagirwali|Faqirwala|fqyrwaly
+1179400	Faisalabad		31.41554	73.08969	PPLA2	PK	04	3800193	186	Asia/Karachi	Faisalabada|Faisalabado|Fajsalabad|Feisalabadas|Fejsalabad|LYP|Lyallpur|Shah Faisalabad|faisarabado|fysl abad
+1179406	Eminabad		32.04237	74.25996	PPL	PK	04	150646	229	Asia/Karachi	
+1179423	Dursh Khela		35.00028	72.45217	PPL	PK	03	31732	1173	Asia/Karachi	Bar Durshkhela|Bara Drush Khel|Durshkhela|Durushkhela|Kuz Durshkela|Kuza Drushkela
+1179439	Dureji		25.88405	67.30311	PPL	PK	02	15688	237	Asia/Karachi	Dareji
+1179450	Dunyapur		29.80275	71.74344	PPL	PK	04	41575	122	Asia/Karachi	
+1179463	Dunga Bunga		29.74975	73.24294	PPL	PK	04	25893	161	Asia/Karachi	dwngh bwngh
+1179496	Dullewala		31.83439	71.43639	PPL	PK	04	54277	183	Asia/Karachi	Dull-wali|Dullewali|Dulliwala|dlywala
+1179515	Duki		30.15307	68.57323	PPL	PK	02	6384	1092	Asia/Karachi	
+1179660	Dokri		27.37421	68.09715	PPL	PK	05	125000	54	Asia/Karachi	Dakri|dkry|dokari
+1179724	Doaba		33.4245	70.73676	PPL	PK	03	8893	890	Asia/Karachi	
+1179757	Upper Dir		35.2074	71.8768	PPLA2	PK	03	29869	1407	Asia/Karachi	Dir
+1179758	Diplo		24.46688	69.58114	PPL	PK	05	11575	12	Asia/Karachi	
+1179760	Dipalpur		30.66984	73.65306	PPL	PK	04	99858	176	Asia/Karachi	Depalpur|dypal pwr|dypalpwr|tipalpur
+1179762	Dinan Bashnoian Wala		29.76584	73.26557	PPL	PK	04	7500	155	Asia/Karachi	Dinan Wala
+1179769	Chak Three Ten Left		30.58218	72.88106	PPL	PK	04	5596	166	Asia/Karachi	Dinpur|Jalal-ud-din
+1179790	Dinga		32.64101	73.72039	PPL	PK	04	89922	229	Asia/Karachi	dinga|dynga
+1179834	Dijkot		31.21735	72.99621	PPL	PK	04	96934	179	Asia/Karachi	dajakota
+1179837	Digri		25.15657	69.11098	PPL	PK	05	234578	18	Asia/Karachi	
+1179902	Dhoro Naro		25.50484	69.5709	PPL	PK	05	19907	17	Asia/Karachi	
+1180071	Dhaunkal		32.40613	74.13706	PPL	PK	04	19871	236	Asia/Karachi	Dhaonkal|dhwnkl
+1180133	Dhanot		29.57991	71.75213	PPL	PK	04	15672	120	Asia/Karachi	Dhanote
+1180281	Dera Ismail Khan		31.83129	70.9017	PPLA2	PK	03	763195	177	Asia/Karachi	DSK|Dera-Ismail-Khan
+1180289	Dera Ghazi Khan		30.04587	70.64029	PPLA2	PK	04	494464	125	Asia/Karachi	DEA|Dera Gazi Chanas|Dera Gazi Hano|Dera Gazi Khan|Dera Ghoz Khan|Dera-Gazi-Khan|Deri-Ghazi Khan|de la jia qi han|de ra ka si khan|dera gazi khana
+1180295	Dera Bugti		29.03619	69.15849	PPLA2	PK	02	18120	473	Asia/Karachi	Dera Bagti
+1180359	Chak One Hundred Eighty-seven Nine Left		30.60569	72.95684	PPL	PK	04	7224	168	Asia/Karachi	Chak Hundred Eighty-seven Nine Left|Dayalpura
+1180374	Daur		26.45528	68.31835	PPL	PK	05	128958	37	Asia/Karachi	
+1180379	Daultala		33.19282	73.14099	PPL	PK	04	11814	547	Asia/Karachi	
+1180397	Daulatpur		26.50158	67.97079	PPL	PK	05	14574	46	Asia/Karachi	Doulatpur
+1180419	Daud Khel		32.87533	71.57118	PPL	PK	04	26395	216	Asia/Karachi	
+1180436	Daska		32.32422	74.35039	PPLA4	PK	04	126924	242	Asia/Karachi	Daska Kalan
+1180453	Darya Khan Marri		26.67765	68.28666	PPL	PK	05	8973	44	Asia/Karachi	Darya Khan Mari
+1180454	Darya Khan		31.78447	71.10197	PPL	PK	04	68622	176	Asia/Karachi	Darva Khan|Darya Khan Daggar|daraya khana|drya khan|dryakhan
+1180491	Daromehar		24.79382	68.17978	PPL	PK	05	10869	17	Asia/Karachi	Daro|Daro Mehar|Durro
+1180729	Dalbandin		28.88846	64.40616	PPLA2	PK	02	14621	851	Asia/Karachi	DBA
+1180752	Dajal		29.55769	70.37614	PPL	PK	04	200000	124	Asia/Karachi	
+1180757	Daira Din Panah		30.57053	70.93722	PPL	PK	04	14878	139	Asia/Karachi	Daira Din Pannah Mustaqil
+1180809	Dadu		26.73033	67.7769	PPLA2	PK	05	201017	45	Asia/Karachi	DDU|dadu
+1180825	Dadhar		29.47489	67.65167	PPL	PK	02	17276	160	Asia/Karachi	Dhadar
+1180942	Chunian		30.96621	73.97908	PPL	PK	04	634236	195	Asia/Karachi	Kkhunian|chnyan|chwnyan
+1180983	Chuhar Kana		31.75	73.8	PPL	PK	04	69321	206	Asia/Karachi	Chuchar-kana Mandi|Chuhar Kand
+1181022	Chhor		25.5126	69.78437	PPL	PK	05	21178	6	Asia/Karachi	Chhor Purano|Chor
+1181053	Choa Saidan Shah		32.71962	72.98625	PPL	PK	04	40000	625	Asia/Karachi	Choa Saidanshah|Saidan Shah|Saiyidan Shah|chwasydn shah
+1181065	Chitral		35.8518	71.78636	PPLA2	PK	03	57157	1514	Asia/Karachi	CJL|Chetrar|Citral|Czitral|chiteulal|chitoraru|chtral|chytral|ci tra l|citrala
+1181073	Chishtian		29.79713	72.85772	PPL	PK	04	149939	149	Asia/Karachi	Chishtian Mandi|Chishtian-Mandi|Chishtijan|Chistian|Cistian|chshtya|chshtyan|chshtyan  pakstan|shshtyan shryf
+1181096	Chiniot		31.72091	72.97836	PPLA2	PK	04	318165	189	Asia/Karachi	Chaniot|Chinot|chnywt  pakstan|ji ni ao de
+1181163	Chichawatni		30.5301	72.69155	PPL	PK	04	112191	165	Asia/Karachi	Chichavatni
+1181352	Chawinda		32.34434	74.70507	PPL	PK	04	26906	255	Asia/Karachi	
+1181439	Charsadda		34.14822	71.7406	PPLA2	PK	03	120170	301	Asia/Karachi	
+1181600	Chamber		25.29362	68.81176	PPL	PK	05	12746	20	Asia/Karachi	Chakkar|Chambar
+1181611	Chaman		30.91769	66.45259	PPL	PK	02	130139	1336	Asia/Karachi	Caman|Camanas|camana|chaman|chmn
+1181636	Chakwal		32.93286	72.85394	PPLA2	PK	04	101200	523	Asia/Karachi	Chakval
+1181887	Chak Azam Sahu		30.75202	73.02834	PPL	PK	04	38216	170	Asia/Karachi	Chak Azam Saffo|Chak Azam Saho
+1181910	Chak		27.85838	68.83378	PPL	PK	05	40000	66	Asia/Karachi	Tjak
+1182092	Burewala		30.16667	72.65	PPL	PK	04	361664	146	Asia/Karachi	Bur'juala
+1182122	Buni		36.27333	72.25929	PPL	PK	03	50000	2081	Asia/Karachi	buniy
+1182295	Bozdar Wada		27.183	68.6358	PPL	PK	05	9175	54	Asia/Karachi	Bozdar
+1182577	Bhopalwala		32.42968	74.3635	PPL	PK	04	17341	245	Asia/Karachi	
+1182607	Bhit Shah		25.80565	68.49143	PPL	PK	05	19325	31	Asia/Karachi	
+1182622	Bhiria		26.91041	68.19466	PPL	PK	05	14370	50	Asia/Karachi	Bkhiria
+1182637	Bhimber		32.97465	74.07846	PPLA2	PK	06	27636	332	Asia/Karachi	Bhimbar
+1182665	Bhera		32.48206	72.90865	PPL	PK	04	31781	201	Asia/Karachi	Bkhera|Bwera|bhera|bhyrh|bhyrt|thsyl bhyrh
+1182682	Bhawana		31.56884	72.64917	PPL	PK	04	373841	172	Asia/Karachi	Banava|Bawana|Bchavana|Bhanawa|Bhavana|Bhowana|Bkhavana|ba wa na|ba'oyana|bahwaa|bawana|bhavana|bhawna|bhwanh|pavana
+1182688	Bhaun		32.86048	72.75677	PPL	PK	04	21711	576	Asia/Karachi	
+1182775	Bhan		26.55831	67.72139	PPL	PK	05	16961	40	Asia/Karachi	
+1182787	Bhalwal		32.26576	72.89809	PPL	PK	04	74744	196	Asia/Karachi	Balvalas|Bchalval|Bgalval|Bhalval|Bhalvala|Bhalwai|Bkhalval|b ha wal|ba ha wa|bahawal|balval|balwal|baruwaru|bha'oyala|bhalavala|bhalval|bhlwal|palval
+1182815	Bhakkar		31.62685	71.06471	PPLA2	PK	04	131658	171	Asia/Karachi	Bkhakkar
+1182829	Phool Nagar		31.2024	73.94857	PPL	PK	04	114530	200	Asia/Karachi	Bhai Pheru|Bhar Pheru|Ful Nagar|Mian-ki-Maur|Mianke Mor|Mianwala
+1182872	Bhag		29.04174	67.82394	PPL	PK	02	14555	103	Asia/Karachi	
+1182953	Berani		25.78497	68.80754	PPL	PK	05	9975	26	Asia/Karachi	
+1182998	Bela		26.22718	66.31178	PPL	PK	02	29380	92	Asia/Karachi	Armabel|Armail|Armel|Beila|Kambakia|Karabel|Las Bela
+1183018	Begowala		32.43816	74.26794	PPL	PK	04	9259	238	Asia/Karachi	Begawala
+1183090	Bat Khela		34.6178	71.97247	PPL	PK	03	73525	673	Asia/Karachi	Batkhel
+1183105	Battagram		34.67719	73.02329	PPLA2	PK	03	700000	1031	Asia/Karachi	Batagram|Batgram|Batgran|Battagram City
+1183224	Basirpur		30.57759	73.83912	PPL	PK	04	65541	181	Asia/Karachi	
+1183307	Barkhan		29.89773	69.52558	PPLA2	PK	02	8760	1100	Asia/Karachi	
+1183460	Bannu		32.98527	70.60403	PPLA2	PK	03	1357890	379	Asia/Karachi	BNP|Banu|ban'nu|bannu
+1183511	Bandhi		26.58761	68.30215	PPL	PK	05	8608	39	Asia/Karachi	
+1183592	Chak One Hundred Three Seven Right		30.61657	72.84482	PPL	PK	04	6540	167	Asia/Karachi	Bambewala
+1183614	Karimabad		36.32692	74.66141	PPL	PK	07	16000	2386	Asia/Karachi	Baltit|Hunza|Khunza|krym abad
+1183880	Bahawalpur		29.39779	71.6752	PPLA2	PK	04	903795	121	Asia/Karachi	BHV|Bakhavalpura
+1183883	Bahawalnagar		29.99835	73.25272	PPLA2	PK	04	241873	159	Asia/Karachi	Bahawalpur|Bahawatnagar|Bakhavalnagar
+1183992	Bāgh	Bagh	33.98111	73.77608	PPLA2	PK	06	33548	1100	Asia/Karachi	
+1183994	Bagh		31.18936	72.34742	PPL	PK	04	16560	156	Asia/Karachi	
+1184008	Bagarji		27.75431	68.75866	PPL	PK	05	8005	63	Asia/Karachi	Bagerji
+1184020	Baffa		34.4377	73.22368	PPL	PK	03	17556	923	Asia/Karachi	
+1184055	Badin		24.656	68.837	PPLA2	PK	05	117455	13	Asia/Karachi	BDN
+1184075	Baddomalhi		31.99042	74.6641	PPL	PK	04	19351	228	Asia/Karachi	baddomal'hi|badomali|bdw mlhy|bdwmlhy
+1184249	Attock City		33.76671	72.35977	PPLA2	PK	04	141945	355	Asia/Karachi	Attock|Attok|Campbellpore|Campbellpur
+1184370	Arifwala		30.29058	73.06574	PPL	PK	04	854462	159	Asia/Karachi	Arifvala
+1184569	Amangarh		34.00584	71.92971	PPL	PK	03	42123	301	Asia/Karachi	Aman Garh
+1184644	Alipur		33.64894	73.17787	PPL	PK	08	17566	522	Asia/Karachi	
+1184655	Alipur		29.38242	70.91106	PPL	PK	04	33601	107	Asia/Karachi	
+1184752	Akora Khattak		34.00337	72.12561	PPL	PK	03	29750	294	Asia/Karachi	Akora
+1184845	Ahmadpur East		29.14269	71.25771	PPL	PK	04	196718	105	Asia/Karachi	Ahmadpur|Ahmedpur East|Ahmedpur East Municipality|Ahmedpur Sarki|Ahmedpur Sharqia|Akhmadpur Ist|Amidper-Ist|Orienta Ahmedpur|Timur Ahmedpur|ahmd pwr|ahmdpwr|ahmdpwr shrqy|shrq ahmdbwr|thsyl ahmdpwr shrqy  pakstan
+1185056	Abbottabad		34.1463	73.21168	PPLA2	PK	03	275890	1241	Asia/Karachi	Abbotabad
+1332083	Bahawalnagar		30.55083	73.39083	PPL	PK	04	241873	165	Asia/Karachi	Bakhaualnagar
+1335232	Talagang		33.07278	71.93222	PPL	PK	04	79431	476	Asia/Karachi	Awan Mahal|talajanj
+1340606	Abdul Khel		32.39967	70.91311	PPL	PK	03	12000	498	Asia/Karachi	
+1340665	Kamra		33.85497	72.39421	PPL	PK	04	45738	312	Asia/Karachi	
+1341204	Nowshera Cantonment		33.99829	71.99834	PPL	PK	03	30599	298	Asia/Karachi	
+1344320	Sakran		25.06369	66.95828	PPL	PK	02	23457	36	Asia/Karachi	Goth Bachu Khan
+1346926	Pakistan Employees Cooperative Housing Society		24.87417	67.06419	PPLX	PK	05	19500	34	Asia/Karachi	Pakistan Employees Cooperative Housing Society Block A
+1347134	Alik Ghund		30.48976	67.52177	PPL	PK	02	7630	2325	Asia/Karachi	
+1347927	Khadan Khak		30.75236	67.71133	PPL	PK	02	6622	1939	Asia/Karachi	Khadar Khak
+1354961	Ali Pur		28.51581	70.12279	PPL	PK	04	5113	84	Asia/Karachi	Alipur
+1356491	Ahmadpur Sial		30.67791	71.74344	PPL	PK	04	24889	133	Asia/Karachi	
+1357699	New Badah		27.34167	68.03194	PPL	PK	05	38855	47	Asia/Karachi	
+1359673	Kurkali Sindh Pakistan		25.94123	68.81765	PPL	PK	05	59387	24	Asia/Karachi	Kurkali
+1383465	Kotlai		34.78655	72.23517	PPL	PK	03	14763	1075	Asia/Karachi	
+1385128	Musa Banda/Musa khan kallay		34.03374	72.48176	PPL	PK	03	18000	314	Asia/Karachi	Musa Banda
+1386114	Khai Gala		33.84589	73.82722	PPL	PK	06	19119	1736	Asia/Karachi	kayy ghla
+1386292	Charhoi		33.30185	73.95484	PPL	PK	06	7535	848	Asia/Karachi	Barala
+1386329	Islamgarh		33.18969	73.83834	PPL	PK	06	16651	436	Asia/Karachi	Akalgarh
+1387786	Chak Hundred One		30.64411	72.92556	PPL	PK	04	5469	168	Asia/Karachi	Chak One Hundred One-Six AR|Kolewala
+1387846	Chak One Hundred Thirty-eight Nine Left		30.55988	72.96739	PPL	PK	04	13089	167	Asia/Karachi	Chak One Hundred Thirty-eight-Nine L
+1387847	Chak One Hundred Forty-two Nine Left		30.55177	72.94758	PPL	PK	04	6465	167	Asia/Karachi	Satpar|Satpur
+1390288	Arbora		34.46235	73.05705	PPL	PK	03	8715	1260	Asia/Karachi	
+1397479	Dera Murad Jamali		28.54657	68.22308	PPLA2	PK	02	106952	68	Asia/Karachi	Dera-Murad-Dzhamali|Temple Dera
+1403734	Jām Sāhib	Jam Sahib	26.29583	68.62917	PPL	PK	05	6869	30	Asia/Karachi	
+1412008	Setharja Old		27.2127	68.46883	PPL	PK	05	32651	54	Asia/Karachi	
+1412851	Sook Kalan		32.59702	74.14652	PPL	PK	04	20000	240	Asia/Karachi	Dhera Virkan|Sukh Kaian
+1434326	Bannu Cantonment		32.99889	70.60083	PPLX	PK	03	7383	386	Asia/Karachi	
+1448637	Risalpur Cantonment		34.06048	71.99276	PPL	PK	03	36074	306	Asia/Karachi	Risalpur
+6457378	Malakwal City		32.55492	73.2122	PPL	PK	04	35000	452	Asia/Karachi	
+7046010	Karachi University Employees Co-operative Housing Society		24.96281	67.11937	PPLX	PK	05	41000	43	Asia/Karachi	
+7091688	Oghi		34.49847	73.01399	PPL	PK	03	21129	1128	Asia/Karachi	
+7101024	Dayal		33.31222	73.70346	PPLW	PK	06	19290	354	Asia/Karachi	Dadial
+7649128	Nazir Town		33.30614	73.4833	PPL	PK	04	6750	495	Asia/Karachi	
+8986037	Dhirkot		34.03917	73.57694	PPL	PK	06	195000	1629	Asia/Karachi	Dkhirkot
+8990172	Garhi Dupatta		34.2256	73.6154	PPL	PK	06	7931	819	Asia/Karachi	
+9969716	Taftan		28.94687	61.58661	PPL	PK	02	18510	787	Asia/Karachi	
+9973340	Allah Abad		28.93333	70.96667	PPL	PK	04	10530	97	Asia/Karachi	
+10867126	Fatehpur		33.4915	74.10552	PPL	PK	06	6188	1440	Asia/Karachi	
+10944629	Athhmuqam		34.58887	73.91306	PPLA2	PK	06	8000	1430	Asia/Karachi	Athmakam|Athmuqam
+11124382	Nowshera Kalan		34.0191	71.97445	PPL	PK	03	88003	291	Asia/Karachi	
+11179544	Daharki		28.05361	69.70249	PPL	PK	05	90177	75	Asia/Karachi	
+11250625	Arif Wala		26.32478	66.29587	PPL	PK	02	157063	137	Asia/Karachi	Arif Uala
+11467709	Chaksawari		33.2641	73.7853	PPL	PK	06	21475	462	Asia/Karachi	
+11535259	Alahabad		30.87696	74.05524	PPL	PK	04	80084	185	Asia/Karachi	Elah Abad|Thing Mor
+11538943	Chak Sixty-five A Gugera Distributary		30.81901	73.22666	PPL	PK	04	9401	175	Asia/Karachi	Chak Sixty-five A GD|Sharqi
+11539306	Chak One Hundred Thirty-two -Nine Left		30.62251	73.0127	PPL	PK	04	5167	170	Asia/Karachi	
+11539312	Chak One Hundred Four -Nine Left		30.59539	73.03006	PPL	PK	04	5429	168	Asia/Karachi	
+11539315	Chak One Hundred Six -Nine Left		30.56919	73.05113	PPL	PK	04	5044	169	Asia/Karachi	
+11539316	Chak One Hundred Twenty-nine -Nine Left		30.56816	73.01283	PPL	PK	04	7180	167	Asia/Karachi	Waddi
+11539345	Chak One Hundred Eight -Nine Left		30.56043	73.09316	PPL	PK	04	6690	166	Asia/Karachi	Budhawala
+11539348	Chak Ninety-eight -Nine Left		30.595	73.11335	PPL	PK	04	9500	171	Asia/Karachi	Lakanwala
+11539361	Chak Ninety-nine -Nine Left		30.61742	73.12186	PPL	PK	04	8105	171	Asia/Karachi	
+11539368	Chak One Hundred -Nine Left		30.59378	73.09016	PPL	PK	04	6081	169	Asia/Karachi	
+11539407	Chak Fifty-six -Four Right		30.73972	73.09342	PPL	PK	04	5480	170	Asia/Karachi	Chak Fifty-Six GD
+11539438	Chak One Hundred Ten -Nine Left		30.56437	73.13949	PPL	PK	04	5706	165	Asia/Karachi	
+11539500	Chak Ninety-nine -Six Right		30.6362	73.00173	PPL	PK	04	5076	168	Asia/Karachi	
+11539513	Chak One Hundred Eighteen Nine Left		30.47779	73.056	PPL	PK	04	6314	160	Asia/Karachi	Khawaja Arif|Khuwaja Arif
+11539519	Chak One Hundred Twenty-one Nine Left		30.42899	73.00773	PPL	PK	04	5383	158	Asia/Karachi	
+11539605	Chak One Hundred Seventeen Nine Left		30.49799	73.0799	PPL	PK	04	5198	162	Asia/Karachi	Kagniwala|Kangniwala
+11648362	Chak One Hundred Twenty -Fifteen Left		30.36981	72.40351	PPL	PK	04	6236	149	Asia/Karachi	Chak No 120/15-L
+11650805	Chak One Hundred Eighty-five A Nine Left		30.56427	72.92878	PPL	PK	04	7743	167	Asia/Karachi	Araianwala|Chak One Hundred Eighty-five Nine Left
+11650814	Chak One Hundred Ninety Nine A Left		30.62561	72.9248	PPL	PK	04	8296	160	Asia/Karachi	Asianiwala
+11766136	Zahir Peer Mamay Wala		29.1766	71.35359	PPLL	PK	04	30000	108	Asia/Karachi	Zahir Pir
+11785389	Wah Cantt		33.77094	72.75116	PPLX	PK	04	400733	465	Asia/Karachi	Uakh Kantt|Wah|Wah Cantonment
+12524485	Hub		25.02555	66.88534	PPL	PK	02	195661	34	Asia/Karachi	Khub
+12747019	Muhammad Pur		30.71015	73.01782	PPL	PK	04	14018	162	Asia/Karachi	
+12747020	Tibbi Jay Singh		30.87699	73.21607	PPL	PK	04	9559	162	Asia/Karachi	Tibbi Jaye Singh|Tibi Jay Singh
+13732115	Kabal		34.79176	72.28451	PPL	PK	03	132414	890	Asia/Karachi	

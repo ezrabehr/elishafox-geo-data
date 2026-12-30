@@ -1,0 +1,169 @@
+CO	880001	San Andres	Archipielago De San Andres	25	San Andrés	12.5847	-81.7006	4
+CO	880007	San Andres	Archipielago De San Andres	25	San Andrés	12.5472	-81.7192	4
+CO	880008	San Andres	Archipielago De San Andres	25	San Andrés	12.5065	-81.7231	4
+CO	880020	Providencia	Archipielago De San Andres	25	Providencia	13.3754	-81.3691	4
+CO	880027	Providencia	Archipielago De San Andres	25	Providencia	13.349	-81.3746	4
+CO	880028	Providencia	Archipielago De San Andres	25	Providencia	13.3881	-81.3753	4
+CR	20101	Alajuela	Provincia de Alajuela	01	Alajuela	10.0241	-84.2061	6
+CR	20102	San José	Provincia de Alajuela	01	Alajuela	10.0075	-84.2475	6
+CR	20103	Carrizal	Provincia de Alajuela	01	Alajuela	10.0856	-84.1742	6
+CR	20106	San Isidro	Provincia de Alajuela	01	Alajuela	10.0882	-84.1937	6
+CR	20107	Sabanilla	Provincia de Alajuela	01	Alajuela	10.0732	-84.2143	6
+CR	20109	Río Segundo	Provincia de Alajuela	01	Alajuela	10.0003	-84.1951	6
+CR	20110	Desamparados	Provincia de Alajuela	01	Alajuela	10.0275	-84.185	6
+CR	20112	Tambor	Provincia de Alajuela	01	Alajuela	10.0281	-84.2573	6
+CR	20114	Sarapiquí	Provincia de Alajuela	01	Alajuela	10.2655	-84.1878	6
+CR	20201	San Ramón	Provincia de Alajuela	01	San Ramón	10.0873	-84.4699	6
+CR	20202	Santiago	Provincia de Alajuela	01	San Ramón	10.0384	-84.5285	6
+CR	20203	San Juan	Provincia de Alajuela	01	San Ramón	10.1061	-84.4622	6
+CR	20204	Piedades Norte	Provincia de Alajuela	01	San Ramón	10.1473	-84.5373	6
+CR	20205	Piedades Sur	Provincia de Alajuela	01	San Ramón	10.0942	-84.5738	6
+CR	20206	San Rafael	Provincia de Alajuela	01	San Ramón	10.0267	-84.4748	6
+CR	20207	San Isidro	Provincia de Alajuela	01	San Ramón	10.0869	-84.4501	6
+CR	20208	Ángeles	Provincia de Alajuela	01	San Ramón	10.2521	-84.5929	6
+CR	20209	Alfaro	Provincia de Alajuela	01	San Ramón	10.0885	-84.503	6
+CR	20210	Volio	Provincia de Alajuela	01	San Ramón	10.1509	-84.4526	6
+CR	20211	Concepción	Provincia de Alajuela	01	San Ramón	10.1279	-84.436	6
+CR	20212	Zapotal	Provincia de Alajuela	01	San Ramón	10.1445	-84.6379	6
+CR	20213	Peñas Blancas	Provincia de Alajuela	01	San Ramón	10.3787	-84.6787	6
+CR	20301	Grecia	Provincia de Alajuela	01	Grecia	10.0697	-84.3131	6
+CR	20302	San Isidro	Provincia de Alajuela	01	Grecia	10.1245	-84.2683	6
+CR	20303	San José	Provincia de Alajuela	01	Grecia	10.0887	-84.2758	6
+CR	20304	San Roque	Provincia de Alajuela	01	Grecia	10.1229	-84.2876	6
+CR	20305	Tacares	Provincia de Alajuela	01	Grecia	10.0276	-84.3094	6
+CR	20306	Río Cuarto	Provincia de Alajuela	01	Grecia	10.4085	-84.2094	6
+CR	20307	Puente de Piedra	Provincia de Alajuela	01	Grecia	10.0354	-84.3358	6
+CR	20308	Bolívar	Provincia de Alajuela	01	Grecia	10.1363	-84.2983	6
+CR	20506	San José	Provincia de Alajuela	01	Atenas	10.0146	-84.4042	6
+CR	20507	Santa Eulalia	Provincia de Alajuela	01	Atenas	10.0149	-84.3753	6
+CR	20601	Naranjo	Provincia de Alajuela	01	Naranjo	10.101	-84.3908	6
+CR	20602	San Miguel	Provincia de Alajuela	01	Naranjo	10.0714	-84.395	6
+CR	20603	San José	Provincia de Alajuela	01	Naranjo	10.1517	-84.4044	6
+CR	20604	Cirrí Sur	Provincia de Alajuela	01	Naranjo	10.1524	-84.3657	6
+CR	20605	San Jerónimo	Provincia de Alajuela	01	Naranjo	10.1241	-84.355	6
+CR	20606	San Juan	Provincia de Alajuela	01	Naranjo	10.1198	-84.4155	6
+CR	20607	El Rosario	Provincia de Alajuela	01	Naranjo	10.0488	-84.3783	6
+CR	20608	Palmitos	Provincia de Alajuela	01	Naranjo	10.0973	-84.4248	6
+CR	20701	Palmares	Provincia de Alajuela	01	Palmares	10.0541	-84.4329	6
+CR	20702	Zaragoza	Provincia de Alajuela	01	Palmares	10.0375	-84.4438	6
+CR	20703	Buenos Aires	Provincia de Alajuela	01	Palmares	10.0719	-84.4347	6
+CR	20704	Santiago	Provincia de Alajuela	01	Palmares	10.021	-84.4473	6
+CR	20705	Candelaria	Provincia de Alajuela	01	Palmares	10.0283	-84.4231	6
+CR	20706	Esquipulas	Provincia de Alajuela	01	Palmares	10.0585	-84.4185	6
+CR	20707	La Granja	Provincia de Alajuela	01	Palmares	10.0527	-84.4492	6
+CR	20801	San Pedro	Provincia de Alajuela	01	Poás	10.0775	-84.2453	6
+CR	20802	San Juan	Provincia de Alajuela	01	Poás	10.1333	-84.2357	6
+CR	20803	San Rafael	Provincia de Alajuela	01	Poás	10.0985	-84.2578	6
+CR	20804	Carrillos	Provincia de Alajuela	01	Poás	10.0363	-84.2732	6
+CR	20805	Sabana Redonda	Provincia de Alajuela	01	Poás	10.1427	-84.2144	6
+CR	21001	Quesada	Provincia de Alajuela	01	San Carlos	10.3262	-84.4126	6
+CR	21002	Florencia	Provincia de Alajuela	01	San Carlos	10.3936	-84.4892	6
+CR	21003	Buenavista	Provincia de Alajuela	01	San Carlos	10.2772	-84.4782	6
+CR	21004	Aguas Zarcas	Provincia de Alajuela	01	San Carlos	10.4652	-84.3491	6
+CR	21005	Venecia	Provincia de Alajuela	01	San Carlos	10.3349	-84.2893	6
+CR	21006	Pital	Provincia de Alajuela	01	San Carlos	10.5832	-84.2413	6
+CR	21007	La Fortuna	Provincia de Alajuela	01	San Carlos	10.4666	-84.6639	6
+CR	21008	La Tigra	Provincia de Alajuela	01	San Carlos	10.3501	-84.5882	6
+CR	21009	La Palmera	Provincia de Alajuela	01	San Carlos	10.3982	-84.3844	6
+CR	21010	Venado	Provincia de Alajuela	01	San Carlos	10.566	-84.7645	6
+CR	21011	Cutris	Provincia de Alajuela	01	San Carlos	10.7105	-84.3437	6
+CR	21012	Monterrey	Provincia de Alajuela	01	San Carlos	10.5647	-84.6325	6
+CR	21013	Pocosol	Provincia de Alajuela	01	San Carlos	10.7564	-84.4727	6
+CR	21101	Zarcero	Provincia de Alajuela	01	Zarcero	10.1896	-84.3796	6
+CR	21102	Laguna	Provincia de Alajuela	01	Zarcero	10.2131	-84.4446	6
+CR	21103	Tapesco	Provincia de Alajuela	01	Zarcero	10.2188	-84.4062	6
+CR	21104	Guadalupe	Provincia de Alajuela	01	Zarcero	10.1869	-84.4352	6
+CR	21105	Palmira	Provincia de Alajuela	01	Zarcero	10.2103	-84.349	6
+CR	21106	Zapote	Provincia de Alajuela	01	Zarcero	10.2435	-84.4519	6
+CR	21107	Brisas	Provincia de Alajuela	01	Zarcero	10.2424	-84.3873	6
+CR	21201	Sarchí Norte	Provincia de Alajuela	01	Valverde Vega	10.1403	-84.3273	6
+CR	21202	Sarchí Sur	Provincia de Alajuela	01	Valverde Vega	10.0772	-84.3438	6
+CR	21203	Toro Amarillo	Provincia de Alajuela	01	Valverde Vega	10.2218	-84.2864	6
+CR	21204	San Pedro	Provincia de Alajuela	01	Valverde Vega	10.1102	-84.3288	6
+CR	21205	Rodríguez	Provincia de Alajuela	01	Valverde Vega	10.1175	-84.3482	6
+CR	21307	Yolillal	Provincia de Alajuela	01	Upala	10.9042	-84.9391	6
+CR	21401	Los Chiles	Provincia de Alajuela	01	Los Chiles	10.9627	-84.6042	6
+CR	21402	Caño Negro	Provincia de Alajuela	01	Los Chiles	10.9254	-84.81	6
+CR	21403	El Amparo	Provincia de Alajuela	01	Los Chiles	10.8311	-84.6658	6
+CR	21404	San Jorge	Provincia de Alajuela	01	Los Chiles	10.7187	-84.6101	6
+CR	21501	San Rafael	Provincia de Alajuela	01	Guatuso	10.6806	-84.7883	6
+CR	21502	Buenavista	Provincia de Alajuela	01	Guatuso	10.7759	-84.8158	6
+CR	21503	Cote	Provincia de Alajuela	01	Guatuso	10.6202	-84.9027	6
+CR	21504	Katira	Provincia de Alajuela	01	Guatuso	10.7458	-84.9183	6
+CR	30504	Santa Cruz	Provincia de Cartago	02	Turrialba	10.0086	-83.7555	6
+CR	30705	Santa Rosa	Provincia de Cartago	02	Oreamuno	10.0453	-83.864	6
+CR	50701	Las Juntas	Provincia de Guanacaste	03	Abangares	10.2486	-84.9969	6
+CR	50702	Sierra	Provincia de Guanacaste	03	Abangares	10.3222	-84.8996	6
+CR	50703	San Juan	Provincia de Guanacaste	03	Abangares	10.2303	-84.9226	6
+CR	50801	Tilarán	Provincia de Guanacaste	03	Tilarán	10.4574	-84.9641	6
+CR	50802	Quebrada Grande	Provincia de Guanacaste	03	Tilarán	10.3887	-84.8865	6
+CR	50803	Tronadora	Provincia de Guanacaste	03	Tilarán	10.4243	-84.8356	6
+CR	50805	Líbano	Provincia de Guanacaste	03	Tilarán	10.4033	-84.9862	6
+CR	50806	Tierras Morenas	Provincia de Guanacaste	03	Tilarán	10.582	-84.9998	6
+CR	50807	Arenal	Provincia de Guanacaste	03	Tilarán	10.5203	-84.8519	6
+CR	40102	Mercedes	Provincia de Heredia	04	Heredia	10.0052	-84.1318	6
+CR	40105	Varablanca	Provincia de Heredia	04	Heredia	10.1654	-84.069	6
+CR	40201	Barva	Provincia de Heredia	04	Barva	10.0204	-84.1236	6
+CR	40202	San Pedro	Provincia de Heredia	04	Barva	10.0435	-84.1316	6
+CR	40203	San Pablo	Provincia de Heredia	04	Barva	10.0421	-84.1145	6
+CR	40204	San Roque	Provincia de Heredia	04	Barva	10.0153	-84.1367	6
+CR	40205	Santa Lucía	Provincia de Heredia	04	Barva	10.0237	-84.1129	6
+CR	40206	San José de la Montaña	Provincia de Heredia	04	Barva	10.0955	-84.1106	6
+CR	40304	Paracito	Provincia de Heredia	04	Santo Domingo	10.0004	-84.0273	6
+CR	40308	Pará	Provincia de Heredia	04	Santo Domingo	10.0048	-84.0346	6
+CR	40401	Santa Bárbara	Provincia de Heredia	04	Santa Bárbara	10.0376	-84.1587	6
+CR	40402	San Pedro	Provincia de Heredia	04	Santa Bárbara	10.032	-84.1682	6
+CR	40403	San Juan	Provincia de Heredia	04	Santa Bárbara	10.0213	-84.159	6
+CR	40404	Jesús	Provincia de Heredia	04	Santa Bárbara	10.0573	-84.1426	6
+CR	40405	Santo Domingo	Provincia de Heredia	04	Santa Bárbara	10.113	-84.1485	6
+CR	40406	Purabá	Provincia de Heredia	04	Santa Bárbara	10.0647	-84.1543	6
+CR	40501	San Rafael	Provincia de Heredia	04	San Rafael	10.0161	-84.0994	6
+CR	40502	San Josecito	Provincia de Heredia	04	San Rafael	10.0113	-84.1113	6
+CR	40503	Santiago	Provincia de Heredia	04	San Rafael	10.0068	-84.1008	6
+CR	40504	Ángeles	Provincia de Heredia	04	San Rafael	10.06	-84.0874	6
+CR	40505	Concepción	Provincia de Heredia	04	San Rafael	10.0442	-84.0664	6
+CR	40601	San Isidro	Provincia de Heredia	04	San Isidro	10.0125	-84.0533	6
+CR	40602	San José	Provincia de Heredia	04	San Isidro	10.0293	-84.0275	6
+CR	40603	Concepción	Provincia de Heredia	04	San Isidro	10.0416	-84.0394	6
+CR	40604	San Francisco	Provincia de Heredia	04	San Isidro	10.0091	-84.0661	6
+CR	40801	San Joaquín	Provincia de Heredia	04	Flores	10.0064	-84.1556	6
+CR	40802	Barrantes	Provincia de Heredia	04	Flores	10.0137	-84.1518	6
+CR	41001	Puerto Viejo	Provincia de Heredia	04	Sarapiquí	10.4609	-84.0052	6
+CR	41002	La Virgen	Provincia de Heredia	04	Sarapiquí	10.4385	-84.0914	6
+CR	41003	Las Horquetas	Provincia de Heredia	04	Sarapiquí	10.3132	-83.9572	6
+CR	41004	Llanuras del Gaspar	Provincia de Heredia	04	Sarapiquí	10.6766	-83.8432	6
+CR	41005	Cureña	Provincia de Heredia	04	Sarapiquí	10.6906	-84.0753	6
+CR	70201	Guápiles	Provincia de Limón	06	Pococí	10.1917	-83.8467	6
+CR	70202	Jiménez	Provincia de Limón	06	Pococí	10.1869	-83.7573	6
+CR	70203	Rita	Provincia de Limón	06	Pococí	10.4626	-83.7753	6
+CR	70204	Roxana	Provincia de Limón	06	Pococí	10.3665	-83.6588	6
+CR	70205	Cariari	Provincia de Limón	06	Pococí	10.4312	-83.6804	6
+CR	70206	Colorado	Provincia de Limón	06	Pococí	10.575	-83.5943	6
+CR	70301	Siquirres	Provincia de Limón	06	Siquirres	10.1589	-83.4546	6
+CR	70302	Pacuarito	Provincia de Limón	06	Siquirres	10.1031	-83.4211	6
+CR	70303	Florida	Provincia de Limón	06	Siquirres	10.0437	-83.6261	6
+CR	70304	Germania	Provincia de Limón	06	Siquirres	10.1649	-83.5643	6
+CR	70305	El Cairo	Provincia de Limón	06	Siquirres	10.2005	-83.5076	6
+CR	70306	Alegría	Provincia de Limón	06	Siquirres	10.1168	-83.5913	6
+CR	70502	Batán	Provincia de Limón	06	Matina	10.0929	-83.3516	6
+CR	70503	Carrandi	Provincia de Limón	06	Matina	10.0295	-83.2289	6
+CR	70601	Guácimo	Provincia de Limón	06	Guácimo	10.175	-83.7034	6
+CR	70602	Mercedes	Provincia de Limón	06	Guácimo	10.1401	-83.6549	6
+CR	70603	Pocora	Provincia de Limón	06	Guácimo	10.134	-83.6222	6
+CR	70604	Río Jiménez	Provincia de Limón	06	Guácimo	10.2613	-83.5624	6
+CR	70605	Duacarí	Provincia de Limón	06	Guácimo	10.3214	-83.6171	6
+CR	60102	Pitahaya	Provincia de Puntarenas	07	Puntarenas	10.0432	-84.8304	6
+CR	60103	Chomes	Provincia de Puntarenas	07	Puntarenas	10.0951	-84.9103	6
+CR	60107	Guacimal	Provincia de Puntarenas	07	Puntarenas	10.2191	-84.831	6
+CR	60108	Barranca	Provincia de Puntarenas	07	Puntarenas	10.0071	-84.7079	6
+CR	60109	Monte Verde	Provincia de Puntarenas	07	Puntarenas	10.2914	-84.8248	6
+CR	60114	Acapulco	Provincia de Puntarenas	07	Puntarenas	10.1618	-84.8064	6
+CR	60116	Arancibia	Provincia de Puntarenas	07	Puntarenas	10.2312	-84.7184	6
+CR	60203	Macacona	Provincia de Puntarenas	07	Esparza	10.0138	-84.6162	6
+CR	60205	San Jerónimo	Provincia de Puntarenas	07	Esparza	10.0634	-84.6562	6
+CR	60401	Miramar	Provincia de Puntarenas	07	Montes de Oro	10.1124	-84.7394	6
+CR	60402	La Unión	Provincia de Puntarenas	07	Montes de Oro	10.1909	-84.7058	6
+CR	60403	San Isidro	Provincia de Puntarenas	07	Montes de Oro	10.053	-84.7213	6
+CR	11103	Dulce Nombre de Jesús	Provincia de San José	08	Vázquez de Coronado	10.0889	-83.9798	6
+CR	11105	Cascajal	Provincia de San José	08	Vázquez de Coronado	10.0324	-83.9289	6
+CR	11402	San Jerónimo	Provincia de San José	08	Moravia	10.0313	-84.0055	6

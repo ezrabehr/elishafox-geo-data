@@ -1,0 +1,916 @@
+UA	19317	Дубина	Cherkaska	01	Lysianskyi	48.8489	28.3129	4
+UA	19318	Чеснівка	Cherkaska	01	Lysianskyi	49.7517	28.1256	4
+UA	19410	Пішки	Cherkaska	01	Korsun-Shevchenkivskyi	49.7761	27.675	4
+UA	19441	Дацьки	Cherkaska	01	Korsun-Shevchenkivskyi	49.9822	28.2036	4
+UA	19517	Калинівка	Cherkaska	01	Horodyshchenskyi	49.4539	28.5261	4
+UA	20381	Рижавка	Cherkaska	01	Umanskyi	49.031	28.2972	4
+UA	20382	Ладижинка	Cherkaska	01	Umanskyi	49.4709	28.6446	1
+UA	20384	Колодисте	Cherkaska	01	Umanskyi	49.4709	28.6446	1
+UA	20385	Затишок	Cherkaska	01	Umanskyi	49.4709	28.6446	1
+UA	20386	Малий Затишок	Cherkaska	01	Umanskyi	49.4709	28.6446	1
+UA	20387	Коржова Слобідка	Cherkaska	01	Umanskyi	49.4709	28.6446	1
+UA	20521	Бродецьке	Cherkaska	01	Katerynopilskyi	49.7604	28.6308	4
+UA	20533	Потоки	Cherkaska	01	Katerynopilskyi	49.0359	28.2353	4
+UA	20644	Соболівка	Cherkaska	01	Shpolianskyi	49.336	28.651	4
+UA	16464	Махнівка	Chernihivska	02	Borznianskyi	49.7194	28.6666	4
+UA	59232	Вовчинець	Chernivetska	03	Vyzhnytskyi	49.7495	28.5616	4
+UA	59431	Митків	Chernivetska	03	Zastavnivskyi	49.473	28.4957	1
+UA	59432	Самушин	Chernivetska	03	Zastavnivskyi	49.473	28.4957	1
+UA	59437	Баламутівка	Chernivetska	03	Zastavnivskyi	49.473	28.4957	1
+UA	59450	Малий Кучурів	Chernivetska	03	Zastavnivskyi	49.5904	28.2785	1
+UA	59451	Васловівці	Chernivetska	03	Zastavnivskyi	49.5904	28.2785	1
+UA	59452	Горішні Шерівці	Chernivetska	03	Zastavnivskyi	49.5904	28.2785	1
+UA	59453	Задубрівка	Chernivetska	03	Zastavnivskyi	49.5904	28.2785	1
+UA	59454	Шубранець	Chernivetska	03	Zastavnivskyi	49.5904	28.2785	1
+UA	60110	Вороновиця	Chernivetska	03	Kelmenetskyi	49.1095	28.6808	4
+UA	60113	Грушівці	Chernivetska	03	Kelmenetskyi	49.2864	27.6652	1
+UA	60119	Кроква	Chernivetska	03	Kelmenetskyi	49.2864	27.6652	1
+UA	60150	Вовчинець	Chernivetska	03	Kelmenetskyi	49.7495	28.5616	4
+UA	60223	Олексіївка	Chernivetska	03	Sokyrianskyi	48.9579	28.0637	4
+UA	60308	Строїнці	Chernivetska	03	Novoselytskyi	48.9082	28.2994	4
+UA	60542	Петрашівка	Chernivetska	03	Hertsaivskyi	48.8024	28.6724	4
+UA	76491	Вовчинець	Ivano-Frankivska	06	Ivano-Frankivsk	49.7495	28.5616	4
+UA	78006	Гринівці	Ivano-Frankivska	06	Tlumatskyi	49.8867	27.7453	4
+UA	78020	Кутище	Ivano-Frankivska	06	Tlumatskyi	49.9539	27.8463	4
+UA	30242	Калинівка	Khmelnytska	09	Bilohirskyi	49.4539	28.5261	4
+UA	30310	Антонівка	Khmelnytska	09	Iziaslavskyi	49.4537	27.7173	4
+UA	30310	Кунів	Khmelnytska	09	Iziaslavskyi	49.4537	27.7173	3
+UA	30310	Долочча	Khmelnytska	09	Iziaslavskyi	49.4537	27.7173	3
+UA	30536	Бражинці	Khmelnytska	09	Polonskyi	49.9686	27.5187	4
+UA	30614	Лісогірка	Khmelnytska	09	Teofipolskyi	49.7667	27.9	4
+UA	30617	Антонівка	Khmelnytska	09	Teofipolskyi	49.4537	27.7173	4
+UA	30631	Марянівка	Khmelnytska	09	Teofipolskyi	49.6445	28.6128	3
+UA	30631	Колісець	Khmelnytska	09	Teofipolskyi	49.6445	28.6128	3
+UA	30631	Воронівці	Khmelnytska	09	Teofipolskyi	49.6667	28.1667	4
+UA	31062	Митинці	Khmelnytska	09	Krasylivskyi	49.6751	27.9634	4
+UA	31073	Мотрунки	Khmelnytska	09	Krasylivskyi	49.8829	27.9454	4
+UA	31073	Мовчани	Khmelnytska	09	Krasylivskyi	48.8767	28.0223	4
+UA	31141	Вишнопіль	Khmelnytska	09	Starokostiantynivskyi	49.8473	27.5268	1
+UA	31142	Сиверини (Миртинівка)	Khmelnytska	09	Starokostiantynivskyi	49.8706	27.5099	3
+UA	31142	Мартинівка	Khmelnytska	09	Starokostiantynivskyi	49.8706	27.5099	4
+UA	31144	Сербенівка	Khmelnytska	09	Starokostiantynivskyi	49.8473	27.5268	1
+UA	31145	Коржівка	Khmelnytska	09	Starokostiantynivskyi	49.8358	27.5966	4
+UA	31145	Махаринці (Коржівка)	Khmelnytska	09	Starokostiantynivskyi	49.8358	27.5966	3
+UA	31146	Старий Остропіль	Khmelnytska	09	Starokostiantynivskyi	49.8082	27.5591	4
+UA	31146	Йосипівка (Остропіль)	Khmelnytska	09	Starokostiantynivskyi	49.8082	27.5591	3
+UA	31146	Калинівка (Остропіль)	Khmelnytska	09	Starokostiantynivskyi	49.8082	27.5591	3
+UA	31146	Володарівка	Khmelnytska	09	Starokostiantynivskyi	49.8082	27.5591	3
+UA	31146	Слобода (Остропіль)	Khmelnytska	09	Starokostiantynivskyi	49.8082	27.5591	3
+UA	31146	Северини (Остропіль)	Khmelnytska	09	Starokostiantynivskyi	49.8082	27.5591	3
+UA	31146	Райки (Остропіль)	Khmelnytska	09	Starokostiantynivskyi	49.8082	27.5591	3
+UA	31172	Семереньки (Самченці)	Khmelnytska	09	Starokostiantynivskyi	49.6594	27.7525	1
+UA	31172	Самчинці	Khmelnytska	09	Starokostiantynivskyi	49.6594	27.7525	1
+UA	31180	Левківка	Khmelnytska	09	Starokostiantynivskyi	49.7895	27.5707	4
+UA	31211	Пальчинці	Khmelnytska	09	Volochyskyi	49.8799	27.8221	3
+UA	31211	Збручівка	Khmelnytska	09	Volochyskyi	49.8799	27.8221	3
+UA	31211	Авратин	Khmelnytska	09	Volochyskyi	49.8799	27.8221	4
+UA	31220	Червоний Острів	Khmelnytska	09	Volochyskyi	49.4962	28.2687	3
+UA	31222	Великі Жеребки	Khmelnytska	09	Volochyskyi	49.6463	28.0725	3
+UA	31222	Червоний Кут	Khmelnytska	09	Volochyskyi	49.6463	28.0725	3
+UA	31223	Холодець	Khmelnytska	09	Volochyskyi	49.456	27.9886	1
+UA	31224	Кушнирівка	Khmelnytska	09	Volochyskyi	49.456	27.9886	1
+UA	31224	Клинини	Khmelnytska	09	Volochyskyi	49.456	27.9886	1
+UA	31224	Гонорівка	Khmelnytska	09	Volochyskyi	49.456	27.9886	1
+UA	31225	Рябіївка	Khmelnytska	09	Volochyskyi	49.456	27.9886	1
+UA	31226	Кущівка	Khmelnytska	09	Volochyskyi	49.456	27.9886	1
+UA	31226	Гайдайки	Khmelnytska	09	Volochyskyi	49.456	27.9886	1
+UA	31226	Купіль	Khmelnytska	09	Volochyskyi	49.456	27.9886	1
+UA	31292	Канівка	Khmelnytska	09	Volochyskyi	49.665	28.2398	1
+UA	31293	Петрівка	Khmelnytska	09	Volochyskyi	49.665	28.2398	1
+UA	31296	Постолівка	Khmelnytska	09	Volochyskyi	49.665	28.2398	1
+UA	31312	Калинівка	Khmelnytska	09	Khmelnytskyi	49.4539	28.5261	4
+UA	31327	Антонівка	Khmelnytska	09	Khmelnytskyi	49.4537	27.7173	4
+UA	31330	Лапківці	Khmelnytska	09	Khmelnytskyi	49.7763	27.9917	1
+UA	31330	Рідкодуби	Khmelnytska	09	Khmelnytskyi	49.7763	27.9917	1
+UA	31337	Ляпинці	Khmelnytska	09	Khmelnytskyi	49.7763	27.9917	1
+UA	31337	Мацьківці	Khmelnytska	09	Khmelnytskyi	49.7763	27.9917	1
+UA	31338	Мартинівка	Khmelnytska	09	Khmelnytskyi	49.8706	27.5099	4
+UA	31340	Лісові Гринівці	Khmelnytska	09	Khmelnytskyi	49.7066	27.9419	3
+UA	31340	Скаржинці	Khmelnytska	09	Khmelnytskyi	49.7066	27.9419	4
+UA	31363	Шумівці	Khmelnytska	09	Khmelnytskyi	49.6541	27.5547	3
+UA	31363	Карпівці	Khmelnytska	09	Khmelnytskyi	49.9616	28.1188	4
+UA	31371	Волиця (Малашівці)	Khmelnytska	09	Khmelnytskyi	49.7661	28.5542	1
+UA	31373	Червона Зірка	Khmelnytska	09	Khmelnytskyi	49.7661	28.5542	1
+UA	31409	Уласово-Русанівка	Khmelnytska	09	Starosyniavskyi	49.6142	27.5596	4
+UA	31410	Ожарівка	Khmelnytska	09	Starosyniavskyi	49.7833	27.7	4
+UA	31410	Пишки	Khmelnytska	09	Starosyniavskyi	49.7761	27.675	4
+UA	31411	Мшанець	Khmelnytska	09	Starosyniavskyi	49.7207	27.6501	1
+UA	31412	Харківці	Khmelnytska	09	Starosyniavskyi	49.7297	27.6146	4
+UA	31413	Яблунівка	Khmelnytska	09	Starosyniavskyi	49.7173	27.7792	4
+UA	31413	Цимбалівка	Khmelnytska	09	Starosyniavskyi	49.7161	27.7169	4
+UA	31414	Рідкодуб	Khmelnytska	09	Starosyniavskyi	49.7068	27.5285	4
+UA	31414	Пасічна	Khmelnytska	09	Starosyniavskyi	49.6985	27.5797	4
+UA	31415	Гречана	Khmelnytska	09	Starosyniavskyi	49.6927	27.6006	4
+UA	31416	Адампіль	Khmelnytska	09	Starosyniavskyi	49.6679	27.6565	4
+UA	31416	Липки	Khmelnytska	09	Starosyniavskyi	49.7	27.65	4
+UA	31416	Перекора	Khmelnytska	09	Starosyniavskyi	49.6917	27.6961	4
+UA	31417	Заставці	Khmelnytska	09	Starosyniavskyi	49.7207	27.6501	1
+UA	31418	Йосипівка	Khmelnytska	09	Starosyniavskyi	49.7686	27.6037	4
+UA	31419	Теліжинці	Khmelnytska	09	Starosyniavskyi	49.7207	27.6501	1
+UA	31420	Пилявка	Khmelnytska	09	Starosyniavskyi	49.9616	28.1188	3
+UA	31420	Миколаївка	Khmelnytska	09	Starosyniavskyi	49.9616	28.1188	3
+UA	31420	Карпівці	Khmelnytska	09	Starosyniavskyi	49.9616	28.1188	4
+UA	31421	Олексіївка	Khmelnytska	09	Starosyniavskyi	48.9579	28.0637	4
+UA	31424	Івки	Khmelnytska	09	Starosyniavskyi	49.6505	27.5703	4
+UA	31439	Дубова	Khmelnytska	09	Starosyniavskyi	49.9584	28.6511	4
+UA	31440	Лисанівці	Khmelnytska	09	Starosyniavskyi	49.6399	27.5645	1
+UA	31441	Паньківці	Khmelnytska	09	Starosyniavskyi	49.6399	27.5645	1
+UA	31442	Сьомаки	Khmelnytska	09	Starosyniavskyi	49.6399	27.5645	1
+UA	31443	Ілятка	Khmelnytska	09	Starosyniavskyi	49.6399	27.5645	1
+UA	31445	Чехи	Khmelnytska	09	Starosyniavskyi	49.5484	27.6579	4
+UA	31446	Мисюрівка	Khmelnytska	09	Starosyniavskyi	49.6399	27.5645	1
+UA	31447	Травневе	Khmelnytska	09	Starosyniavskyi	49.6833	27.5667	4
+UA	31448	Гончариха	Khmelnytska	09	Starosyniavskyi	49.6753	27.7417	4
+UA	31449	Буглаї	Khmelnytska	09	Starosyniavskyi	49.5244	27.5543	4
+UA	31450	Щербані	Khmelnytska	09	Starosyniavskyi	49.756	28.1523	1
+UA	31500	Свічна	Khmelnytska	09	Letychivskyi	49.5142	27.7265	4
+UA	31500	Летичів	Khmelnytska	09	Letychivskyi	49.3826	27.6305	4
+UA	31520	Кудинка	Khmelnytska	09	Letychivskyi	49.4828	27.7138	4
+UA	31522	Копитинці	Khmelnytska	09	Letychivskyi	49.4856	28.5079	3
+UA	31522	Суслівці	Khmelnytska	09	Letychivskyi	49.4378	27.6491	4
+UA	31523	Антонівка	Khmelnytska	09	Letychivskyi	49.4537	27.7173	4
+UA	31523	Новокостянтинів	Khmelnytska	09	Letychivskyi	49.4537	27.7173	3
+UA	31525	Вербка	Khmelnytska	09	Letychivskyi	49.3876	27.7471	4
+UA	31530	Меджибіж	Khmelnytska	09	Letychivskyi	49.8449	27.6761	1
+UA	31531	Ставниця	Khmelnytska	09	Letychivskyi	49.8449	27.6761	1
+UA	31532	Требухівці	Khmelnytska	09	Letychivskyi	49.8449	27.6761	1
+UA	31533	Головчинці	Khmelnytska	09	Letychivskyi	49.8449	27.6761	1
+UA	31534	Лисогірка	Khmelnytska	09	Letychivskyi	49.7667	27.9	4
+UA	31535	Голосків	Khmelnytska	09	Letychivskyi	49.8449	27.6761	1
+UA	31535	Русанівці	Khmelnytska	09	Letychivskyi	49.8449	27.6761	1
+UA	31538	Лісо-Березівка	Khmelnytska	09	Letychivskyi	49.8449	27.6761	1
+UA	31547	Варенка	Khmelnytska	09	Letychivskyi	49.301	27.6627	4
+UA	31560	Майдан-Вербецький	Khmelnytska	09	Letychivskyi	49.3784	27.8338	1
+UA	31561	Лозни	Khmelnytska	09	Letychivskyi	49.3784	27.8338	1
+UA	31562	Майдан-Сахнівський	Khmelnytska	09	Letychivskyi	49.3784	27.8338	1
+UA	31610	Вівся (Вівсяньська сільська рада)	Khmelnytska	09	Chemerovetskyi	49.7667	27.9	3
+UA	31610	Лисогірка	Khmelnytska	09	Chemerovetskyi	49.7667	27.9	4
+UA	31611	Романівка	Khmelnytska	09	Chemerovetskyi	49.8947	28.4816	4
+UA	31611	Голенищеве (Голенищівська сільська рада)	Khmelnytska	09	Chemerovetskyi	49.8947	28.4816	3
+UA	31612	Кутківці (Кутковецька сільська рада)	Khmelnytska	09	Chemerovetskyi	49.5995	27.6608	1
+UA	31613	Дубівка (Кутковецька сільська рада)	Khmelnytska	09	Chemerovetskyi	49.5995	27.6608	1
+UA	31614	Закупне (Закупненська сільська рада)	Khmelnytska	09	Chemerovetskyi	49.5995	27.6608	1
+UA	31616	Кузьминчик (Вільховецька сільська рада)	Khmelnytska	09	Chemerovetskyi	49.5995	27.6608	1
+UA	31617	Гусятин (Гусятинська сільська рада)	Khmelnytska	09	Chemerovetskyi	49.7686	27.6037	3
+UA	31617	Йосипівка	Khmelnytska	09	Chemerovetskyi	49.7686	27.6037	4
+UA	31618	Івахнівці (Івахновецька сільська рада)	Khmelnytska	09	Chemerovetskyi	49.5995	27.6608	1
+UA	31640	Слобідка-Смотрицька (Слобідко-Смотрицька сільська рада)	Khmelnytska	09	Chemerovetskyi	49.4537	27.7173	1
+UA	31641	Хропотова (Хропотівська сільська рада)	Khmelnytska	09	Chemerovetskyi	49.4537	27.7173	1
+UA	31642	Антонівка	Khmelnytska	09	Chemerovetskyi	49.4537	27.7173	4
+UA	31642	Чорна (Чорнянська сільська рада)	Khmelnytska	09	Chemerovetskyi	49.4537	27.7173	3
+UA	31643	Біла (Білянська сільська рада)	Khmelnytska	09	Chemerovetskyi	49.4537	27.7173	1
+UA	31644	Степанівка (Степанівська сільська рада)	Khmelnytska	09	Chemerovetskyi	49.4537	27.7173	1
+UA	31645	Цикова (Циківська сільська рада)	Khmelnytska	09	Chemerovetskyi	49.4537	27.7173	1
+UA	31645	Карачківці	Khmelnytska	09	Chemerovetskyi	49.4537	27.7173	1
+UA	31646	Залуччя (Залучанська сільська рада)	Khmelnytska	09	Chemerovetskyi	49.4537	27.7173	1
+UA	31647	Черче (Залучанська сільська рада)	Khmelnytska	09	Chemerovetskyi	49.4537	27.7173	1
+UA	32020	Варівці	Khmelnytska	09	Horodotskyi	49.5707	28.1011	1
+UA	32026	Підлісний Олексинець	Khmelnytska	09	Horodotskyi	49.5707	28.1011	1
+UA	32027	Кузьминська Слобідка	Khmelnytska	09	Horodotskyi	49.5707	28.1011	1
+UA	32027	Кузьмин	Khmelnytska	09	Horodotskyi	49.5707	28.1011	1
+UA	32027	Шишківці	Khmelnytska	09	Horodotskyi	49.5707	28.1011	1
+UA	32053	Лісогірка	Khmelnytska	09	Horodotskyi	49.7667	27.9	4
+UA	32120	Скаржинці	Khmelnytska	09	Yarmolynetskyi	49.7066	27.9419	4
+UA	32121	Перегінка	Khmelnytska	09	Yarmolynetskyi	48.8768	27.8924	1
+UA	32122	Баламутівка	Khmelnytska	09	Yarmolynetskyi	48.8768	27.8924	1
+UA	32124	Лугове	Khmelnytska	09	Yarmolynetskyi	48.8768	27.8924	1
+UA	32126	Іванківці	Khmelnytska	09	Yarmolynetskyi	48.8768	27.8924	1
+UA	32130	Правдівка	Khmelnytska	09	Yarmolynetskyi	49.5161	27.7017	1
+UA	32132	Шарівка	Khmelnytska	09	Yarmolynetskyi	49.5161	27.7017	1
+UA	32133	Пасічна	Khmelnytska	09	Yarmolynetskyi	49.6985	27.5797	4
+UA	32134	Сутківці	Khmelnytska	09	Yarmolynetskyi	49.5161	27.7017	1
+UA	32136	Боднарівка	Khmelnytska	09	Yarmolynetskyi	49.5161	27.7017	1
+UA	32137	Васильківці	Khmelnytska	09	Yarmolynetskyi	49.5161	27.7017	1
+UA	32138	Вихилівка	Khmelnytska	09	Yarmolynetskyi	49.5161	27.7017	1
+UA	32139	Магнишівка	Khmelnytska	09	Yarmolynetskyi	49.5161	27.7017	1
+UA	32141	Вербка	Khmelnytska	09	Yarmolynetskyi	49.3876	27.7471	4
+UA	32207	Яблунівка	Khmelnytska	09	Derazhnianskyi	49.7173	27.7792	4
+UA	32220	Осикове	Khmelnytska	09	Derazhnianskyi	49.9678	28.6154	4
+UA	32222	Подолянське	Khmelnytska	09	Derazhnianskyi	49.8201	27.8257	3
+UA	32222	Згарок	Khmelnytska	09	Derazhnianskyi	49.2372	27.616	4
+UA	32236	Гришки	Khmelnytska	09	Derazhnianskyi	49.1873	27.7539	4
+UA	32260	Явтухи	Khmelnytska	09	Derazhnianskyi	49.5342	27.8713	1
+UA	32261	Слобідка-Шелехівська	Khmelnytska	09	Derazhnianskyi	49.5342	27.8713	1
+UA	32261	Адамівка	Khmelnytska	09	Derazhnianskyi	49.5342	27.8713	1
+UA	32262	Божиківці	Khmelnytska	09	Derazhnianskyi	49.5342	27.8713	1
+UA	32263	Радянське	Khmelnytska	09	Derazhnianskyi	49.8947	28.4816	4
+UA	32264	Шелехове	Khmelnytska	09	Derazhnianskyi	49.5342	27.8713	1
+UA	32380	Грушка (Грушковецька сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	49.0827	28.5385	1
+UA	32381	Подільське (Подільська сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	49.0827	28.5385	1
+UA	32382	Рункошів (Грушковаецька сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	49.0827	28.5385	1
+UA	32383	Чабанівка (Чабанівська сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	49.0827	28.5385	1
+UA	32383	Лисківці	Khmelnytska	09	Kamianets-Podilskyi	49.0827	28.5385	1
+UA	32384	Гута-Чугорська (Чабанівська сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	49.0827	28.5385	1
+UA	32384	Липи	Khmelnytska	09	Kamianets-Podilskyi	49.0827	28.5385	1
+UA	32385	Стара Ушиця (Староушицька сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	49.0827	28.5385	1
+UA	32386	Гораївка (Гораївецька сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	49.0827	28.5385	1
+UA	32394	Врублівці	Khmelnytska	09	Kamianets-Podilskyi	49.2551	28.101	3
+UA	32410	Томашівка	Khmelnytska	09	Dunaievetskyi	49.5096	27.7309	1
+UA	32411	Малий Карабчиїв	Khmelnytska	09	Dunaievetskyi	49.5096	27.7309	1
+UA	32411	Тинна	Khmelnytska	09	Dunaievetskyi	49.5096	27.7309	1
+UA	32413	Дунаївці СМТ	Khmelnytska	09	Dunaievetskyi	49.5096	27.7309	1
+UA	32414	Лошківці	Khmelnytska	09	Dunaievetskyi	49.5096	27.7309	1
+UA	32415	Удріївці	Khmelnytska	09	Dunaievetskyi	49.5096	27.7309	1
+UA	32416	Тернова	Khmelnytska	09	Dunaievetskyi	49.5096	27.7309	1
+UA	32416	Харитонівка	Khmelnytska	09	Dunaievetskyi	49.5096	27.7309	1
+UA	32420	Лисогірка	Khmelnytska	09	Dunaievetskyi	49.7667	27.9	4
+UA	32462	Антонівка	Khmelnytska	09	Dunaievetskyi	49.4537	27.7173	4
+UA	32621	Хворосна	Khmelnytska	09	Novoushytskyi	49.4537	27.7173	3
+UA	32621	Антонівка	Khmelnytska	09	Novoushytskyi	49.4537	27.7173	4
+UA	32621	Кружківці	Khmelnytska	09	Novoushytskyi	49.4537	27.7173	3
+UA	32721	Лисогірка	Khmelnytska	09	Kamianets-Podilskyi	49.7667	27.9	4
+UA	26202	Олексіївка	Kirovohradska	10	Malovyskivskyi	48.9579	28.0637	4
+UA	26206	Паліївка	Kirovohradska	10	Malovyskivskyi	49.0246	27.6908	4
+UA	26225	Хмельове	Kirovohradska	10	Malovyskivskyi	49.9505	28.657	4
+UA	26225	Запашка	Kirovohradska	10	Malovyskivskyi	49.9505	28.657	3
+UA	26318	Кленове	Kirovohradska	10	Haivoronskyi	48.7809	28.5237	4
+UA	26539	Олексіївка	Kirovohradska	10	Holovanivskyi	48.9579	28.0637	4
+UA	27007	Дружелюбівка	Kirovohradska	10	Dobrovelychkivskyi	49.4667	28.6	4
+UA	27614	Олексіївка	Kirovohradska	10	Kirovohradskyi	48.9579	28.0637	4
+UA	27649	Мальовниче	Kirovohradska	10	Kirovohradskyi	48.7875	28.1432	4
+UA	28337	Іскрівка	Kirovohradska	10	Petrivskyi	48.8864	28.3383	4
+UA	07039	Калинівка	Kyivska	12	Poliskyi	49.4539	28.5261	4
+UA	07051	Романівка	Kyivska	12	Poliskyi	49.8947	28.4816	4
+UA	07309	Круги	Kyivska	12	Vyshhorodskyi	48.8365	28.3319	4
+UA	07419	Соболівка	Kyivska	12	Brovarskyi	49.336	28.651	4
+UA	07443	Калинівка	Kyivska	12	Brovarskyi	49.4539	28.5261	4
+UA	07615	Олексіївка	Kyivska	12	Zghurivskyi	48.9579	28.0637	4
+UA	07730	Лемешівка	Kyivska	12	Yahotynskyi	49.6602	28.4558	4
+UA	08004	Калинівка	Kyivska	12	Makarivskyi	49.4539	28.5261	4
+UA	08018	Соболівка	Kyivska	12	Makarivskyi	49.336	28.651	4
+UA	08522	Мотовилівка	Kyivska	12	Fastivskyi	49.8137	27.8017	4
+UA	08623	Калинівка	Kyivska	12	Vasylkivskyi	49.4539	28.5261	4
+UA	09018	Краснянка	Kyivska	12	Skvyrskyi	48.8634	28.3383	4
+UA	09020	Рогізна	Kyivska	12	Skvyrskyi	49.7783	27.7323	4
+UA	09222	Горохове	Kyivska	12	Kaharlytskyi	49.3974	28.6293	1
+UA	09223	Новосілки	Kyivska	12	Kaharlytskyi	49.3974	28.6293	1
+UA	09224	Антонівка	Kyivska	12	Kaharlytskyi	49.3974	28.6293	1
+UA	09225	Горохівське (Горохівська сільська рада)	Kyivska	12	Kaharlytskyi	49.3974	28.6293	1
+UA	09226	Дібрівка	Kyivska	12	Kaharlytskyi	49.3974	28.6293	1
+UA	09227	Кузьминці	Kyivska	12	Kaharlytskyi	49.3974	28.6293	1
+UA	09228	Тернівка (Ліщинської Сільської Ради)	Kyivska	12	Kaharlytskyi	49.3974	28.6293	1
+UA	09229	Землянка	Kyivska	12	Kaharlytskyi	49.3974	28.6293	1
+UA	09314	Рогізна	Kyivska	12	Volodarskyi	49.7783	27.7323	4
+UA	09361	Петрашівка	Kyivska	12	Volodarskyi	48.8024	28.6724	4
+UA	09515	Потоки	Kyivska	12	Tarashchanskyi	49.0359	28.2353	4
+UA	09642	Калинівка	Kyivska	12	Rokytnianskyi	49.4539	28.5261	4
+UA	09701	Богуслав	Kyivska	12	Bohuslavskyi	49.8854	27.6523	1
+UA	09703	Калинівка	Kyivska	12	Bohuslavskyi	49.4539	28.5261	4
+UA	09704	Половецьке	Kyivska	12	Bohuslavskyi	49.964	28.6714	4
+UA	09706	Бородані	Kyivska	12	Bohuslavskyi	49.8854	27.6523	1
+UA	09707	Івки	Kyivska	12	Bohuslavskyi	49.6505	27.5703	4
+UA	09708	Туники	Kyivska	12	Bohuslavskyi	49.8854	27.6523	1
+UA	09709	Софійка	Kyivska	12	Bohuslavskyi	49.8854	27.6523	1
+UA	09726	Олексіївка	Kyivska	12	Bohuslavskyi	48.9579	28.0637	4
+UA	09811	Бурківці	Kyivska	12	Tetiivskyi	49.8804	28.0458	4
+UA	09833	Голодьки	Kyivska	12	Tetiivskyi	49.5226	27.976	4
+UA	09835	Дубина	Kyivska	12	Tetiivskyi	48.8489	28.3129	4
+UA	09850	Тайниця	Kyivska	12	Tetiivskyi	49.7863	27.8063	1
+UA	09851	Високе	Kyivska	12	Tetiivskyi	49.7863	27.8063	1
+UA	09854	Ріденьке	Kyivska	12	Tetiivskyi	49.7863	27.8063	1
+UA	80668	Дубина	Lvivska	15	Brodivskyi	48.8489	28.3129	4
+UA	80683	Кутище	Lvivska	15	Brodivskyi	49.9539	27.8463	4
+UA	80692	Чепелі	Lvivska	15	Brodivskyi	49.725	28.2335	4
+UA	81017	Дацьки	Lvivska	15	Yavorivskyi	49.9822	28.2036	4
+UA	81374	Вишенька	Lvivska	15	Mostyskyi	49.7183	28.365	4
+UA	81711	Калинівка	Lvivska	15	Zhydachivskyi	49.4539	28.5261	4
+UA	21000	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21001	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21003	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21004	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21005	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21007	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21008	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21009	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21010	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21011	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21012	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21014	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21016	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21017	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21018	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21019	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21020	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21021	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21022	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21023	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21027	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21028	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21029	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21030	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21031	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21032	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21034	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21036	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21037	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	21050	Вінниця	Vinnytska	23	Vinnytska	49.2328	28.481	4
+UA	22000	Хмільник	Vinnytska	23	Khmilnyk	49.5708	27.8966	1
+UA	22003	Хмільник	Vinnytska	23	Khmilnyk	49.5708	27.8966	1
+UA	22008	Лелітка	Vinnytska	23	Khmilnytskyi	49.5708	27.8966	1
+UA	22009	Соколова	Vinnytska	23	Khmilnytskyi	49.5708	27.8966	4
+UA	22010	Мар'янівка	Vinnytska	23	Khmilnytskyi	49.702	27.8732	1
+UA	22011	Скаржинці	Vinnytska	23	Khmilnytskyi	49.7066	27.9419	4
+UA	22012	Лисогірка	Vinnytska	23	Khmilnytskyi	49.7667	27.9	4
+UA	22013	Торчин	Vinnytska	23	Khmilnytskyi	49.6934	27.9325	4
+UA	22014	Терешпіль	Vinnytska	23	Khmilnytskyi	49.6832	27.7975	4
+UA	22015	Качанівка	Vinnytska	23	Khmilnytskyi	49.702	27.8732	1
+UA	22016	Семки	Vinnytska	23	Khmilnytskyi	49.6586	27.9164	4
+UA	22017	Нова Сулківка	Vinnytska	23	Khmilnytskyi	49.717	27.8325	4
+UA	22018	Софіївка	Vinnytska	23	Khmilnytskyi	49.6938	27.7919	4
+UA	22019	Сулківка	Vinnytska	23	Khmilnytskyi	49.6966	27.8731	4
+UA	22020	Лип'ятин	Vinnytska	23	Khmilnytskyi	49.751	28.0883	4
+UA	22021	Морозівка	Vinnytska	23	Khmilnytskyi	49.7152	28.1037	4
+UA	22022	Сальниця	Vinnytska	23	Khmilnytskyi	49.7388	28.0336	4
+UA	22023	Петриківці	Vinnytska	23	Khmilnytskyi	49.7553	28.1995	4
+UA	22024	Подорожня	Vinnytska	23	Khmilnytskyi	49.7951	28.2611	4
+UA	22025	Сміла	Vinnytska	23	Khmilnytskyi	49.7806	28.1616	4
+UA	22026	Кропивна	Vinnytska	23	Khmilnytskyi	49.75	28.3167	4
+UA	22027	Клітенка	Vinnytska	23	Khmilnytskyi	49.7833	28.35	4
+UA	22028	Українське	Vinnytska	23	Khmilnytskyi	49.7579	28.1822	1
+UA	22029	Чеснівка	Vinnytska	23	Khmilnytskyi	49.7517	28.1256	4
+UA	22030	Маркуші	Vinnytska	23	Khmilnytskyi	49.6738	28.0234	4
+UA	22031	Рибчинці	Vinnytska	23	Khmilnytskyi	49.6889	28.0856	4
+UA	22032	Уланів	Vinnytska	23	Khmilnytskyi	49.6951	28.133	4
+UA	22033	Тараски	Vinnytska	23	Khmilnytskyi	49.7032	28.2347	4
+UA	22034	Воронівці	Vinnytska	23	Khmilnytskyi	49.6667	28.1667	4
+UA	22035	Пагурці	Vinnytska	23	Khmilnytskyi	49.7022	28.1805	4
+UA	22036	Пустовійти	Vinnytska	23	Khmilnytskyi	49.6722	28.214	1
+UA	22037	Чернятинці	Vinnytska	23	Khmilnytskyi	49.6722	28.214	1
+UA	22039	Митинці	Vinnytska	23	Khmilnytskyi	49.6751	27.9634	4
+UA	22040	Великий Остріжок	Vinnytska	23	Khmilnytskyi	49.5748	28.6615	1
+UA	22041	Вишенька	Vinnytska	23	Khmilnytskyi	49.7183	28.365	4
+UA	22042	Крижанівка	Vinnytska	23	Khmilnytskyi	49.7061	28.4212	4
+UA	22044	Рогинці	Vinnytska	23	Khmilnytskyi	49.5748	28.6615	1
+UA	22045	Лозна	Vinnytska	23	Khmilnytskyi	49.6531	28.2306	4
+UA	22046	Хутори-Кривошиїнецькі	Vinnytska	23	Khmilnytskyi	49.5748	28.6615	1
+UA	22047	Вугли	Vinnytska	23	Khmilnytskyi	49.5748	28.6615	1
+UA	22048	Малий Остріжок	Vinnytska	23	Khmilnytskyi	49.5748	28.6615	1
+UA	22050	Війтівці	Vinnytska	23	Khmilnytskyi	49.6411	27.6547	1
+UA	22052	Березна	Vinnytska	23	Khmilnytskyi	49.5621	27.8492	4
+UA	22053	Куманівці	Vinnytska	23	Khmilnytskyi	49.6411	27.6547	1
+UA	22054	Лозова	Vinnytska	23	Khmilnytskyi	49.5156	27.8393	4
+UA	22055	Думенки	Vinnytska	23	Khmilnytskyi	49.5216	27.8002	4
+UA	22057	Дубина	Vinnytska	23	Khmilnytskyi	49.7701	28.5932	4
+UA	22058	Слобода-Кустовецька	Vinnytska	23	Khmilnytskyi	49.6411	27.6547	1
+UA	22059	Чепелі	Vinnytska	23	Khmilnytskyi	49.725	28.2335	4
+UA	22060	Великий Митник	Vinnytska	23	Khmilnytskyi	49.2131	28.441	1
+UA	22061	Малий Митник	Vinnytska	23	Khmilnytskyi	49.2131	28.441	1
+UA	22062	Будків	Vinnytska	23	Khmilnytskyi	49.2131	28.441	1
+UA	22063	Філіопіль	Vinnytska	23	Khmilnytskyi	49.2131	28.441	1
+UA	22064	Голодьки	Vinnytska	23	Khmilnytskyi	49.5226	27.976	4
+UA	22066	Порик	Vinnytska	23	Khmilnytskyi	49.2131	28.441	1
+UA	22068	Курилівка	Vinnytska	23	Khmilnytskyi	49.2131	28.441	1
+UA	22069	Чудинівці	Vinnytska	23	Khmilnytskyi	49.2131	28.441	1
+UA	22070	Сьомаки	Vinnytska	23	Khmilnytskyi	49.6863	28.1555	1
+UA	22071	Білий Рукав	Vinnytska	23	Khmilnytskyi	49.6863	28.1555	1
+UA	22072	Колибабинці	Vinnytska	23	Khmilnytskyi	49.6863	28.1555	1
+UA	22073	Кривошиї	Vinnytska	23	Khmilnytskyi	49.6863	28.1555	1
+UA	22074	Сербанівка	Vinnytska	23	Khmilnytskyi	49.6863	28.1555	1
+UA	22075	Ступник	Vinnytska	23	Khmilnytskyi	49.7441	28.2883	4
+UA	22076	Червоний Степ	Vinnytska	23	Khmilnytskyi	49.7381	28.3635	4
+UA	22077	Ольгине	Vinnytska	23	Khmilnytskyi	49.6863	28.1555	1
+UA	22078	Крупин	Vinnytska	23	Khmilnytskyi	49.5768	27.8146	4
+UA	22079	Педоси	Vinnytska	23	Khmilnytskyi	49.6863	28.1555	1
+UA	22080	Кушелівка	Vinnytska	23	Khmilnytskyi	49.6523	27.7479	1
+UA	22082	Гнатівка	Vinnytska	23	Khmilnytskyi	49.7698	28.0046	4
+UA	22083	Кустовецьке	Vinnytska	23	Khmilnytskyi	49.6821	28.3784	4
+UA	22086	Стара Гута	Vinnytska	23	Khmilnytskyi	49.6523	27.7479	1
+UA	22088	Володимирівка	Vinnytska	23	Khmilnytskyi	49.7301	27.8437	4
+UA	22110	Поличинці	Vinnytska	23	Koziatynskyi	49.7997	28.5277	4
+UA	22111	Тернівка	Vinnytska	23	Koziatynskyi	49.8012	28.4415	4
+UA	22112	Юрівка	Vinnytska	23	Koziatynskyi	49.7504	28.4699	4
+UA	22113	Вовчинець	Vinnytska	23	Koziatynskyi	49.7495	28.5616	4
+UA	22114	Безіменне	Vinnytska	23	Koziatynskyi	49.6966	28.5532	4
+UA	22115	Бродецьке	Vinnytska	23	Koziatynskyi	49.7604	28.6308	4
+UA	22116	Жежелів	Vinnytska	23	Koziatynskyi	49.8003	28.6436	4
+UA	22117	Дубина	Vinnytska	23	Koziatynskyi	49.7701	28.5932	4
+UA	22119	Листопадівка	Vinnytska	23	Koziatynskyi	49.7577	28.4211	4
+UA	22130	Глухівці	Vinnytska	23	Koziatynskyi	49.7704	28.7334	4
+UA	22131	Залізничне	Vinnytska	23	Koziatynskyi	49.7114	28.6843	1
+UA	22132	Пляхова	Vinnytska	23	Koziatynskyi	49.7403	28.7358	4
+UA	22133	Махнівка	Vinnytska	23	Koziatynskyi	49.7194	28.6666	4
+UA	22134	Перемога	Vinnytska	23	Koziatynskyi	49.6647	28.6438	4
+UA	22135	Куманівка	Vinnytska	23	Koziatynskyi	49.6497	28.7038	4
+UA	22136	Глухівці (сільска рада с.Глухівці)	Vinnytska	23	Koziatynskyi	49.7114	28.6843	1
+UA	22137	Марківці	Vinnytska	23	Koziatynskyi	49.6878	28.6408	4
+UA	22138	Медведівка	Vinnytska	23	Koziatynskyi	49.7478	28.6657	4
+UA	22139	Мшанець	Vinnytska	23	Koziatynskyi	49.7114	28.6843	1
+UA	22149	Пустоха	Vinnytska	23	Koziatynskyi	49.6812	28.7254	4
+UA	22152	Блажіївка	Vinnytska	23	Koziatynskyi	49.4832	28.745	1
+UA	22156	Садове	Vinnytska	23	Koziatynskyi	49.7177	28.7244	4
+UA	22157	Воскодавинці	Vinnytska	23	Koziatynskyi	49.4832	28.745	1
+UA	22158	Малишівка	Vinnytska	23	Koziatynskyi	49.4832	28.745	1
+UA	22166	Коритувата	Vinnytska	23	Koziatynskyi	49.6459	28.245	1
+UA	22167	Красне	Vinnytska	23	Koziatynskyi	48.9139	28.4048	4
+UA	22168	Лозівка	Vinnytska	23	Koziatynskyi	49.6459	28.245	1
+UA	22169	Мухувата	Vinnytska	23	Koziatynskyi	49.6459	28.245	1
+UA	22170	Туча	Vinnytska	23	Koziatynskyi	49.638	28.6633	4
+UA	22171	Сошанське	Vinnytska	23	Koziatynskyi	49.7085	28.6693	1
+UA	22173	Великий Степ	Vinnytska	23	Koziatynskyi	49.7085	28.6693	1
+UA	22175	Чернички	Vinnytska	23	Koziatynskyi	49.7195	28.5694	4
+UA	22176	Хліборобне	Vinnytska	23	Koziatynskyi	49.6696	28.5507	4
+UA	22178	Мала Клітинка	Vinnytska	23	Koziatynskyi	49.7979	28.4771	4
+UA	22179	Молодіжне	Vinnytska	23	Koziatynskyi	49.6854	28.4972	4
+UA	22180	Молотківці	Vinnytska	23	Koziatynskyi	49.7139	28.5288	4
+UA	22220	Морозівка	Vinnytska	23	Pohrebyshchenskyi	49.7152	28.1037	4
+UA	22226	Бурківці	Vinnytska	23	Pohrebyshchenskyi	49.8804	28.0458	4
+UA	22250	Спичинці	Vinnytska	23	Pohrebyshchenskyi	49.2659	28.7017	1
+UA	22251	Васильківці	Vinnytska	23	Pohrebyshchenskyi	49.2659	28.7017	1
+UA	22252	Плисків	Vinnytska	23	Pohrebyshchenskyi	49.2659	28.7017	1
+UA	22253	Очеретня	Vinnytska	23	Pohrebyshchenskyi	49.2659	28.7017	1
+UA	22256	Паріївка	Vinnytska	23	Pohrebyshchenskyi	49.2659	28.7017	1
+UA	22257	Травневе	Vinnytska	23	Pohrebyshchenskyi	48.9437	28.114	4
+UA	22258	Філютка	Vinnytska	23	Pohrebyshchenskyi	49.2659	28.7017	1
+UA	22259	Юнашки	Vinnytska	23	Pohrebyshchenskyi	49.2659	28.7017	1
+UA	22300	Літин	Vinnytska	23	Litynskyi	49.3251	28.0809	4
+UA	22308	Садове	Vinnytska	23	Litynskyi	49.7177	28.7244	4
+UA	22309	Майдан-Бобрик	Vinnytska	23	Litynskyi	49.6254	28.574	1
+UA	22312	Шевченка	Vinnytska	23	Litynskyi	49.7204	27.7311	1
+UA	22313	Кожухів	Vinnytska	23	Litynskyi	49.7204	27.7311	1
+UA	22315	Лисогірка	Vinnytska	23	Litynskyi	49.7667	27.9	4
+UA	22317	Медведівка	Vinnytska	23	Litynskyi	49.7478	28.6657	4
+UA	22318	Осічок	Vinnytska	23	Litynskyi	49.7204	27.7311	1
+UA	22320	Уладівка	Vinnytska	23	Litynskyi	49.5013	28.234	4
+UA	22321	Іванопіль	Vinnytska	23	Litynskyi	49.8625	28.2145	4
+UA	22324	Супрунів	Vinnytska	23	Litynskyi	49.6819	28.2243	1
+UA	22325	Журавне	Vinnytska	23	Litynskyi	49.6819	28.2243	1
+UA	22326	Олександрівка	Vinnytska	23	Litynskyi	49.6819	28.2243	1
+UA	22327	Кам'янка	Vinnytska	23	Litynskyi	49.6819	28.2243	1
+UA	22328	Пиківська Слобідка	Vinnytska	23	Litynskyi	49.6819	28.2243	1
+UA	22329	Матяшівка	Vinnytska	23	Litynskyi	49.6819	28.2243	1
+UA	22330	Осолинка	Vinnytska	23	Litynskyi	49.4191	28.1096	4
+UA	22332	Івча	Vinnytska	23	Litynskyi	49.4117	28.0578	4
+UA	22336	Пеньківка	Vinnytska	23	Litynskyi	48.8967	28.2648	4
+UA	22342	Літинка	Vinnytska	23	Litynskyi	49.3522	27.9266	4
+UA	22350	Багринівці	Vinnytska	23	Litynskyi	49.2916	27.5865	1
+UA	22351	Горбівці	Vinnytska	23	Litynskyi	49.2916	27.5865	1
+UA	22352	Бірків	Vinnytska	23	Litynskyi	49.2916	27.5865	1
+UA	22354	Антонівка	Vinnytska	23	Litynskyi	49.0858	27.7842	4
+UA	22355	Вінниківці	Vinnytska	23	Litynskyi	49.2916	27.5865	1
+UA	22357	Кільянівка	Vinnytska	23	Litynskyi	49.2916	27.5865	1
+UA	22359	Лука	Vinnytska	23	Litynskyi	49.2916	27.5865	1
+UA	22361	Балин	Vinnytska	23	Litynskyi	49.3544	28.2122	4
+UA	22367	Вишенька	Vinnytska	23	Litynskyi	49.7183	28.365	4
+UA	22368	Трибухи	Vinnytska	23	Litynskyi	49.4371	28.0304	4
+UA	22370	Ріжок	Vinnytska	23	Litynskyi	49.3302	28.726	1
+UA	22371	Теси	Vinnytska	23	Litynskyi	49.3302	28.726	1
+UA	22400	Калинівка	Vinnytska	23	Kalynivskyi	49.4539	28.5261	4
+UA	22403	Калинівка	Vinnytska	23	Kalynivskyi	49.4539	28.5261	4
+UA	22407	Писарівка	Vinnytska	23	Kalynivskyi	49.5276	28.4689	4
+UA	22408	Рівнинне	Vinnytska	23	Kalynivskyi	49.4785	28.507	1
+UA	22410	Лемешівка	Vinnytska	23	Kalynivskyi	49.6602	28.4558	4
+UA	22423	Жигалівка	Vinnytska	23	Kalynivskyi	49.5373	28.3139	4
+UA	22440	Заливанщина	Vinnytska	23	Kalynivskyi	49.4683	28.464	1
+UA	22441	Червоний Степ	Vinnytska	23	Kalynivskyi	49.7381	28.3635	4
+UA	22442	Голендри	Vinnytska	23	Kalynivskyi	49.5648	28.7174	4
+UA	22443	Черепашинці	Vinnytska	23	Kalynivskyi	49.4683	28.464	1
+UA	22444	Чернятин	Vinnytska	23	Kalynivskyi	49.5	28.7333	4
+UA	22445	Корделівка	Vinnytska	23	Kalynivskyi	49.5215	28.5501	4
+UA	22446	Загребельня	Vinnytska	23	Kalynivskyi	49.4683	28.464	1
+UA	22447	Котюжинці	Vinnytska	23	Kalynivskyi	49.4683	28.464	1
+UA	22448	Герасимівка	Vinnytska	23	Kalynivskyi	49.4683	28.464	1
+UA	22449	Голубівка	Vinnytska	23	Kalynivskyi	49.017	27.9558	4
+UA	22450	Дружелюбівка	Vinnytska	23	Kalynivskyi	49.4667	28.6	4
+UA	22451	Мирне	Vinnytska	23	Kalynivskyi	49.46	28.7327	4
+UA	22455	Польова Лисіївка	Vinnytska	23	Kalynivskyi	49.4078	28.5567	1
+UA	22456	Тарасівка	Vinnytska	23	Kalynivskyi	48.9067	28.1661	4
+UA	22457	Забара	Vinnytska	23	Kalynivskyi	49.6833	28.25	4
+UA	22458	Гулівці	Vinnytska	23	Kalynivskyi	49.4078	28.5567	1
+UA	22459	Мізяківська Слобідка	Vinnytska	23	Kalynivskyi	49.4078	28.5567	1
+UA	22460	Сальник	Vinnytska	23	Kalynivskyi	49.405	28.556	4
+UA	22461	Лісова Лисіївка	Vinnytska	23	Kalynivskyi	49.6863	28.5273	1
+UA	22463	Павленки	Vinnytska	23	Kalynivskyi	49.6863	28.5273	1
+UA	22464	Первомайське	Vinnytska	23	Kalynivskyi	49.6863	28.5273	1
+UA	22465	Софіївка	Vinnytska	23	Kalynivskyi	49.6863	28.5273	1
+UA	22466	Весела	Vinnytska	23	Kalynivskyi	49.6863	28.5273	1
+UA	22467	Райки	Vinnytska	23	Kalynivskyi	49.9675	28.4986	4
+UA	22507	Петрівка	Vinnytska	23	Lypovetskyi	49.0112	28.2214	4
+UA	22512	Нова Прилука	Vinnytska	23	Lypovetskyi	49.3749	28.6995	4
+UA	22513	Турбів	Vinnytska	23	Lypovetskyi	49.3479	28.7212	4
+UA	22521	Зозівка	Vinnytska	23	Lypovetskyi	49.3384	28.3648	1
+UA	22528	Ксаверівка	Vinnytska	23	Lypovetskyi	49.2655	28.2991	4
+UA	22544	Липовець (Росошанська сільська рада)	Vinnytska	23	Lypovetskyi	49.1891	28.6343	1
+UA	22546	Ганнівка	Vinnytska	23	Lypovetskyi	49.1891	28.6343	1
+UA	22547	Білозерівка	Vinnytska	23	Lypovetskyi	49.1891	28.6343	1
+UA	22548	Пилипенкове	Vinnytska	23	Lypovetskyi	49.1891	28.6343	1
+UA	22549	Пеньківка	Vinnytska	23	Lypovetskyi	48.8967	28.2648	4
+UA	22552	Троща	Vinnytska	23	Lypovetskyi	49.9084	28.0911	4
+UA	22560	Теклинівка	Vinnytska	23	Lypovetskyi	49.5848	28.5292	1
+UA	22561	Вернянка	Vinnytska	23	Lypovetskyi	49.5848	28.5292	1
+UA	22640	Стрижаків	Vinnytska	23	Orativskyi	49.7941	27.749	1
+UA	22641	Синарна	Vinnytska	23	Orativskyi	49.7941	27.749	1
+UA	22642	Яблуновиця	Vinnytska	23	Orativskyi	49.7941	27.749	1
+UA	22644	Кошлани	Vinnytska	23	Orativskyi	49.7941	27.749	1
+UA	22645	Дібровинці	Vinnytska	23	Orativskyi	49.7941	27.749	1
+UA	22647	Оратівка	Vinnytska	23	Orativskyi	49.7941	27.749	1
+UA	22648	Тарасівка (Підвисоцька)	Vinnytska	23	Orativskyi	49.7941	27.749	1
+UA	22649	Ступки	Vinnytska	23	Orativskyi	49.7941	27.749	1
+UA	22652	Юшківці	Vinnytska	23	Orativskyi	49.2823	28.6815	1
+UA	22654	Фронтівка	Vinnytska	23	Orativskyi	49.2823	28.6815	1
+UA	22657	Дівочина	Vinnytska	23	Orativskyi	49.2823	28.6815	1
+UA	22658	Лінеччина	Vinnytska	23	Orativskyi	49.2823	28.6815	1
+UA	22711	Володимирівка	Vinnytska	23	Illinetskyi	49.7301	27.8437	4
+UA	22719	Хмельове	Vinnytska	23	Illinetskyi	49.9505	28.657	4
+UA	22721	Жорнище	Vinnytska	23	Illinetskyi	49.6251	28.2444	1
+UA	22722	Красненьке	Vinnytska	23	Illinetskyi	49.6251	28.2444	1
+UA	22723	Лиса Гора	Vinnytska	23	Illinetskyi	49.6251	28.2444	1
+UA	22724	Хрінівка	Vinnytska	23	Illinetskyi	49.6251	28.2444	1
+UA	22726	Паріївка	Vinnytska	23	Illinetskyi	49.6251	28.2444	1
+UA	22727	Василівка	Vinnytska	23	Illinetskyi	48.9878	28.4445	4
+UA	22728	В'язовиця	Vinnytska	23	Illinetskyi	49.6251	28.2444	1
+UA	22739	Райки	Vinnytska	23	Illinetskyi	49.9675	28.4986	4
+UA	22820	Кудлаї	Vinnytska	23	Nemyrivskyi	49.0003	28.7087	1
+UA	22821	Никифорівці	Vinnytska	23	Nemyrivskyi	49.0003	28.7087	1
+UA	22823	Гостинне	Vinnytska	23	Nemyrivskyi	49.0049	28.7374	4
+UA	22824	Козаківка	Vinnytska	23	Nemyrivskyi	49.0003	28.7087	1
+UA	22827	Чаульське	Vinnytska	23	Nemyrivskyi	49.0003	28.7087	1
+UA	22829	Потоки	Vinnytska	23	Nemyrivskyi	49.0359	28.2353	4
+UA	22843	Стрільчинці	Vinnytska	23	Nemyrivskyi	48.9552	28.6882	4
+UA	22844	Воробіївка	Vinnytska	23	Nemyrivskyi	48.9217	28.678	4
+UA	22877	Нова Миколаївка	Vinnytska	23	Nemyrivskyi	48.9315	28.6521	4
+UA	22889	Олексіївка	Vinnytska	23	Nemyrivskyi	48.8805	28.6745	4
+UA	22892	Семенки	Vinnytska	23	Nemyrivskyi	49.0013	27.6461	4
+UA	22894	Гвоздів	Vinnytska	23	Nemyrivskyi	48.8991	28.6429	4
+UA	23000	Бар	Vinnytska	23	Barskyi	49.0772	27.6826	4
+UA	23001	Бар	Vinnytska	23	Barskyi	49.0772	27.6826	4
+UA	23005	Мельники	Vinnytska	23	Barskyi	49.0717	27.6812	1
+UA	23006	Балки	Vinnytska	23	Barskyi	49.0607	27.6784	4
+UA	23007	Бар (Войнашівська сільська рада)	Vinnytska	23	Barskyi	49.0717	27.6812	1
+UA	23008	Окладне	Vinnytska	23	Barskyi	49.0717	27.6812	1
+UA	23009	Чемериси-Барські	Vinnytska	23	Barskyi	49.0717	27.6812	1
+UA	23011	Гармаки	Vinnytska	23	Barskyi	49.111	27.5423	4
+UA	23014	Антонівка	Vinnytska	23	Barskyi	49.0858	27.7842	4
+UA	23027	Терешки	Vinnytska	23	Barskyi	49.0176	27.6153	4
+UA	23040	Кузьминці	Vinnytska	23	Barskyi	48.8127	27.9093	1
+UA	23041	Голубівка	Vinnytska	23	Barskyi	49.017	27.9558	4
+UA	23043	Підлісний Ялтушків	Vinnytska	23	Barskyi	48.8127	27.9093	1
+UA	23044	Верхівка	Vinnytska	23	Barskyi	48.8127	27.9093	1
+UA	23045	Супівка	Vinnytska	23	Barskyi	48.8127	27.9093	1
+UA	23046	Мурашка	Vinnytska	23	Barskyi	48.8127	27.9093	1
+UA	23047	Павлівка	Vinnytska	23	Barskyi	48.8127	27.9093	1
+UA	23048	Переліски	Vinnytska	23	Barskyi	48.8127	27.9093	1
+UA	23050	Матейків	Vinnytska	23	Barskyi	49.1963	28.5818	1
+UA	23052	Кошаринці	Vinnytska	23	Barskyi	49.1963	28.5818	1
+UA	23053	Копайгород	Vinnytska	23	Barskyi	48.8592	27.7969	4
+UA	23054	Копай	Vinnytska	23	Barskyi	49.1963	28.5818	1
+UA	23055	Шевченкове	Vinnytska	23	Barskyi	49.1963	28.5818	1
+UA	23056	Шипинки	Vinnytska	23	Barskyi	49.1963	28.5818	1
+UA	23057	Зелене	Vinnytska	23	Barskyi	49.1963	28.5818	1
+UA	23058	Примощаниця	Vinnytska	23	Barskyi	49.1963	28.5818	1
+UA	23059	Регентівка	Vinnytska	23	Barskyi	49.1963	28.5818	1
+UA	23077	Шпирки	Vinnytska	23	Barskyi	49.1105	27.6726	4
+UA	23078	Барок	Vinnytska	23	Barskyi	48.8495	27.6878	4
+UA	23084	Мирне	Vinnytska	23	Barskyi	49.46	28.7327	4
+UA	23100	Жмеринка	Vinnytska	23	Zhmerynka	49.0371	28.112	4
+UA	23102	Жмеринка	Vinnytska	23	Zhmerynka	49.0371	28.112	4
+UA	23104	Жмеринка	Vinnytska	23	Zhmerynka	49.0371	28.112	4
+UA	23108	Леляки	Vinnytska	23	Zhmerynskyi	49.031	28.1094	1
+UA	23109	Мала Жмеринка	Vinnytska	23	Zhmerynskyi	49.0127	28.1015	4
+UA	23110	Дубова	Vinnytska	23	Zhmerynskyi	49.9584	28.6511	4
+UA	23111	Зоринці	Vinnytska	23	Zhmerynskyi	49.3219	28.0853	1
+UA	23112	Почапинці	Vinnytska	23	Zhmerynskyi	49.3219	28.0853	1
+UA	23113	Матейкове	Vinnytska	23	Zhmerynskyi	49.3219	28.0853	1
+UA	23115	Василівка	Vinnytska	23	Zhmerynskyi	48.9878	28.4445	4
+UA	23116	Лисогірка	Vinnytska	23	Zhmerynskyi	49.7667	27.9	4
+UA	23117	Повал	Vinnytska	23	Zhmerynskyi	49.3219	28.0853	1
+UA	23118	Петрані	Vinnytska	23	Zhmerynskyi	49.1729	27.9118	4
+UA	23119	Мельники	Vinnytska	23	Zhmerynskyi	49.3219	28.0853	1
+UA	23120	Кармалюкове	Vinnytska	23	Zhmerynskyi	48.8899	28.3011	1
+UA	23121	Стодульці	Vinnytska	23	Zhmerynskyi	48.8899	28.3011	1
+UA	23122	Сербинівці	Vinnytska	23	Zhmerynskyi	48.8899	28.3011	1
+UA	23123	Слобода-Межирівська	Vinnytska	23	Zhmerynskyi	48.8899	28.3011	1
+UA	23124	Чернятин	Vinnytska	23	Zhmerynskyi	49.5	28.7333	4
+UA	23125	Токарівка	Vinnytska	23	Zhmerynskyi	49.0677	27.871	4
+UA	23128	Кудіївці	Vinnytska	23	Zhmerynskyi	48.8899	28.3011	1
+UA	23129	Голубівка	Vinnytska	23	Zhmerynskyi	49.017	27.9558	4
+UA	23130	Браїлів	Vinnytska	23	Zhmerynskyi	49.1099	28.1746	4
+UA	23131	Сьомаки	Vinnytska	23	Zhmerynskyi	49.5155	27.5905	1
+UA	23132	Людавка	Vinnytska	23	Zhmerynskyi	49.5155	27.5905	1
+UA	23133	Біликівці	Vinnytska	23	Zhmerynskyi	49.5155	27.5905	1
+UA	23134	Мартинівка	Vinnytska	23	Zhmerynskyi	49.5155	27.5905	1
+UA	23136	Межирів	Vinnytska	23	Zhmerynskyi	49.5155	27.5905	1
+UA	23137	Лопатинці	Vinnytska	23	Zhmerynskyi	48.8135	28.3695	4
+UA	23138	Слобода-Чернятинська	Vinnytska	23	Zhmerynskyi	49.5155	27.5905	1
+UA	23139	Хатки	Vinnytska	23	Zhmerynskyi	49.5155	27.5905	1
+UA	23140	Демидівка	Vinnytska	23	Zhmerynskyi	49.076	28.4655	1
+UA	23141	Могилівка	Vinnytska	23	Zhmerynskyi	49.076	28.4655	1
+UA	23143	Жуківці	Vinnytska	23	Zhmerynskyi	49.076	28.4655	1
+UA	23144	Щучинці	Vinnytska	23	Zhmerynskyi	48.9627	28.2467	4
+UA	23146	Рижавка	Vinnytska	23	Zhmerynskyi	49.031	28.2972	4
+UA	23147	Сідава	Vinnytska	23	Zhmerynskyi	49.0374	28.1663	4
+UA	23148	Малі Коростівці	Vinnytska	23	Zhmerynskyi	49.076	28.4655	1
+UA	23149	Ярошенка	Vinnytska	23	Zhmerynskyi	48.9429	28.2374	4
+UA	23152	Телелинці	Vinnytska	23	Zhmerynskyi	48.9168	27.995	4
+UA	23154	Мовчани	Vinnytska	23	Zhmerynskyi	48.8767	28.0223	4
+UA	23155	Лука-Мовчанська	Vinnytska	23	Zhmerynskyi	48.861	27.9692	4
+UA	23158	Демків	Vinnytska	23	Zhmerynskyi	48.9689	28.0213	4
+UA	23160	Станіславчик	Vinnytska	23	Zhmerynskyi	48.9712	28.11	4
+UA	23161	Тарасівка	Vinnytska	23	Zhmerynskyi	48.9067	28.1661	4
+UA	23162	Будьки	Vinnytska	23	Zhmerynskyi	48.96	28.2016	4
+UA	23163	Кам'яногірка	Vinnytska	23	Zhmerynskyi	48.9452	28.124	1
+UA	23164	Вознівці	Vinnytska	23	Zhmerynskyi	48.8996	28.214	4
+UA	23165	Рожепи	Vinnytska	23	Zhmerynskyi	48.9452	28.124	1
+UA	23166	Олексіївка	Vinnytska	23	Zhmerynskyi	48.9579	28.0637	4
+UA	23167	Травневе	Vinnytska	23	Zhmerynskyi	48.9437	28.114	4
+UA	23168	Настасіївка	Vinnytska	23	Zhmerynskyi	48.9452	28.124	1
+UA	23169	Слобода-Носковецька	Vinnytska	23	Zhmerynskyi	48.9772	27.9989	4
+UA	23173	Володимирівка	Vinnytska	23	Zhmerynskyi	49.7301	27.8437	4
+UA	23204	Михайлівка	Vinnytska	23	Vinnytskyi	48.8068	28.2954	4
+UA	23205	Писарівка	Vinnytska	23	Vinnytskyi	49.5276	28.4689	4
+UA	23214	Переорки	Vinnytska	23	Vinnytskyi	49.3157	28.414	4
+UA	23218	Сосонка	Vinnytska	23	Vinnytskyi	49.3352	28.5766	4
+UA	23220	Ксаверівка	Vinnytska	23	Vinnytskyi	49.2655	28.2991	4
+UA	23221	Лисогора	Vinnytska	23	Vinnytskyi	49.2688	28.3331	4
+UA	23222	Якушинці	Vinnytska	23	Vinnytskyi	49.7396	27.6842	1
+UA	23223	Зарванці	Vinnytska	23	Vinnytskyi	49.7396	27.6842	1
+UA	23224	Майдан	Vinnytska	23	Vinnytskyi	48.9886	28.4119	4
+UA	23225	Некрасове	Vinnytska	23	Vinnytskyi	49.7396	27.6842	1
+UA	23226	Медвеже Вушко	Vinnytska	23	Vinnytskyi	49.7396	27.6842	1
+UA	23227	Агрономічне	Vinnytska	23	Vinnytskyi	49.7396	27.6842	1
+UA	23229	Слобода Дашковецька	Vinnytska	23	Vinnytskyi	49.7396	27.6842	1
+UA	23231	Ільківка	Vinnytska	23	Vinnytskyi	49.143	28.293	4
+UA	23232	Горбанівка	Vinnytska	23	Vinnytskyi	49.5822	28.4523	1
+UA	23233	Бохоники	Vinnytska	23	Vinnytskyi	49.5822	28.4523	1
+UA	23234	Лука-Мелешківська	Vinnytska	23	Vinnytskyi	49.5822	28.4523	1
+UA	23235	Прибузьке	Vinnytska	23	Vinnytskyi	49.5822	28.4523	1
+UA	23236	Тютьки	Vinnytska	23	Vinnytskyi	49.5822	28.4523	1
+UA	23237	Славне	Vinnytska	23	Vinnytskyi	49.5822	28.4523	1
+UA	23239	Рівець	Vinnytska	23	Vinnytskyi	49.5822	28.4523	1
+UA	23251	Комарів	Vinnytska	23	Vinnytskyi	49.1333	28.3833	4
+UA	23252	Вороновиця	Vinnytska	23	Vinnytskyi	49.1095	28.6808	4
+UA	23257	Вороновиця	Vinnytska	23	Vinnytskyi	49.1095	28.6808	4
+UA	23263	Махнівка	Vinnytska	23	Vinnytskyi	49.7194	28.6666	4
+UA	23300	Тиврів	Vinnytska	23	Tyvrivskyi	49.014	28.5085	4
+UA	23303	Василівка	Vinnytska	23	Tyvrivskyi	48.9878	28.4445	4
+UA	23304	Шершні	Vinnytska	23	Tyvrivskyi	49.0235	28.4295	4
+UA	23305	Дзвониха	Vinnytska	23	Tyvrivskyi	48.9858	28.5695	4
+UA	23306	Колюхів	Vinnytska	23	Tyvrivskyi	48.9902	28.635	4
+UA	23307	Зарванка	Vinnytska	23	Tyvrivskyi	48.991	28.4699	4
+UA	23308	Курники	Vinnytska	23	Tyvrivskyi	48.9916	28.4103	4
+UA	23309	Майдан	Vinnytska	23	Tyvrivskyi	48.9886	28.4119	4
+UA	23310	Гнівань	Vinnytska	23	Tyvrivskyi	49.089	28.3459	4
+UA	23315	Грижинці	Vinnytska	23	Tyvrivskyi	49.1142	28.591	1
+UA	23318	Лани	Vinnytska	23	Tyvrivskyi	49.1142	28.591	1
+UA	23319	Соколинці	Vinnytska	23	Tyvrivskyi	49.0082	28.5908	4
+UA	23320	Сутиски	Vinnytska	23	Tyvrivskyi	49.0424	28.4173	4
+UA	23323	Ворошилівка	Vinnytska	23	Tyvrivskyi	49.1707	28.442	1
+UA	23324	Маянів	Vinnytska	23	Tyvrivskyi	49.0117	28.325	4
+UA	23325	Черемошне	Vinnytska	23	Tyvrivskyi	48.9539	28.4193	4
+UA	23326	Іванківці	Vinnytska	23	Tyvrivskyi	48.9589	28.3882	4
+UA	23327	Гришівці	Vinnytska	23	Tyvrivskyi	48.9503	28.3442	4
+UA	23328	Кобелецьке	Vinnytska	23	Tyvrivskyi	48.9364	28.302	4
+UA	23336	Потуш	Vinnytska	23	Tyvrivskyi	49.0237	28.6481	4
+UA	23338	Федорівка	Vinnytska	23	Tyvrivskyi	48.8759	28.1722	4
+UA	23339	Канава	Vinnytska	23	Tyvrivskyi	48.971	28.654	4
+UA	23340	Строїнці	Vinnytska	23	Tyvrivskyi	48.9082	28.2994	4
+UA	23341	Нове Місто	Vinnytska	23	Tyvrivskyi	48.9016	28.403	4
+UA	23342	Красне	Vinnytska	23	Tyvrivskyi	48.9139	28.4048	4
+UA	23343	Краснянка	Vinnytska	23	Tyvrivskyi	48.8634	28.3383	4
+UA	23344	Уяринці	Vinnytska	23	Tyvrivskyi	48.8643	28.4828	4
+UA	23345	Бушинка	Vinnytska	23	Tyvrivskyi	48.8338	28.4593	4
+UA	23346	Сліди	Vinnytska	23	Tyvrivskyi	48.8154	28.5198	4
+UA	23347	Гута-Бушинська	Vinnytska	23	Tyvrivskyi	48.8359	28.413	4
+UA	23348	Дубина	Vinnytska	23	Tyvrivskyi	48.8489	28.3129	4
+UA	23349	Іскрівка	Vinnytska	23	Tyvrivskyi	48.8864	28.3383	4
+UA	23350	Жахнівка	Vinnytska	23	Tyvrivskyi	48.936	28.578	4
+UA	23351	Івонівці	Vinnytska	23	Tyvrivskyi	48.9068	28.5888	4
+UA	23352	Рахни-Польові	Vinnytska	23	Tyvrivskyi	48.9152	28.5113	4
+UA	23353	Мала Вулига	Vinnytska	23	Tyvrivskyi	48.8637	28.6289	4
+UA	23354	Онитківці	Vinnytska	23	Tyvrivskyi	48.9424	28.5362	4
+UA	23355	Велика Вулига	Vinnytska	23	Tyvrivskyi	48.8593	28.5844	4
+UA	23356	Пирогів	Vinnytska	23	Tyvrivskyi	48.9065	28.4819	4
+UA	23357	Підлісівка	Vinnytska	23	Tyvrivskyi	48.843	28.6485	4
+UA	23358	Польова Слобідка	Vinnytska	23	Tyvrivskyi	48.8334	28.628	4
+UA	23359	Кліщів	Vinnytska	23	Tyvrivskyi	48.8896	28.5762	1
+UA	23360	Рогізна	Vinnytska	23	Tyvrivskyi	48.8842	28.6329	4
+UA	23361	Гута-Шершнівська	Vinnytska	23	Tyvrivskyi	48.8603	28.4824	1
+UA	23363	Борсків	Vinnytska	23	Tyvrivskyi	48.8603	28.4824	1
+UA	23364	Круги	Vinnytska	23	Tyvrivskyi	48.8365	28.3319	4
+UA	23400	Муровані Курилівці	Vinnytska	23	Murovanokurylovetskyi	49.6667	28.1667	1
+UA	23406	Роздолівка	Vinnytska	23	Murovanokurylovetskyi	49.6667	28.1667	1
+UA	23407	Дружба	Vinnytska	23	Murovanokurylovetskyi	49.6667	28.1667	1
+UA	23408	Воронівці	Vinnytska	23	Murovanokurylovetskyi	49.6667	28.1667	4
+UA	23409	Бахтинок	Vinnytska	23	Murovanokurylovetskyi	49.6667	28.1667	1
+UA	23410	Конищів	Vinnytska	23	Murovanokurylovetskyi	49.1248	27.6608	1
+UA	23413	Петримани	Vinnytska	23	Murovanokurylovetskyi	49.1248	27.6608	1
+UA	23414	Дерешова	Vinnytska	23	Murovanokurylovetskyi	49.1248	27.6608	1
+UA	23415	Долиняни	Vinnytska	23	Murovanokurylovetskyi	49.1248	27.6608	1
+UA	23416	Кривохижинці	Vinnytska	23	Murovanokurylovetskyi	49.1248	27.6608	1
+UA	23417	Снітків	Vinnytska	23	Murovanokurylovetskyi	49.1248	27.6608	1
+UA	23418	Золотогірка	Vinnytska	23	Murovanokurylovetskyi	49.1248	27.6608	1
+UA	23419	Красне	Vinnytska	23	Murovanokurylovetskyi	48.9139	28.4048	4
+UA	23427	Володимирівка	Vinnytska	23	Murovanokurylovetskyi	49.7301	27.8437	4
+UA	23433	Морозівка	Vinnytska	23	Murovanokurylovetskyi	49.7152	28.1037	4
+UA	23440	Котюжани	Vinnytska	23	Murovanokurylovetskyi	49.4878	27.9675	1
+UA	23441	Обухів	Vinnytska	23	Murovanokurylovetskyi	49.4878	27.9675	1
+UA	23442	Котюжани (Обухівська сільска рада)	Vinnytska	23	Murovanokurylovetskyi	49.4878	27.9675	1
+UA	23447	Новосілка	Vinnytska	23	Murovanokurylovetskyi	49.4878	27.9675	1
+UA	23448	Яр	Vinnytska	23	Murovanokurylovetskyi	49.4878	27.9675	1
+UA	23449	Ягідне	Vinnytska	23	Murovanokurylovetskyi	49.4878	27.9675	1
+UA	23510	Плебанівка	Vinnytska	23	Sharhorodskyi	48.7967	28.0091	4
+UA	23511	Перепільчинці	Vinnytska	23	Sharhorodskyi	48.7947	28.0689	1
+UA	23512	Калинівка	Vinnytska	23	Sharhorodskyi	48.7502	28.0277	4
+UA	23513	Носиківка	Vinnytska	23	Sharhorodskyi	48.8105	28.0542	4
+UA	23514	Козлівка	Vinnytska	23	Sharhorodskyi	48.7786	28.1324	4
+UA	23515	Руданське	Vinnytska	23	Sharhorodskyi	48.7947	28.0689	1
+UA	23516	Івашківці	Vinnytska	23	Sharhorodskyi	48.7947	28.0689	1
+UA	23517	Конатківці	Vinnytska	23	Sharhorodskyi	48.7947	28.0689	1
+UA	23518	Андріївка	Vinnytska	23	Sharhorodskyi	48.8446	28.0469	4
+UA	23519	Мальовниче	Vinnytska	23	Sharhorodskyi	48.7875	28.1432	4
+UA	23520	Пасинки	Vinnytska	23	Sharhorodskyi	48.8768	28.0848	4
+UA	23521	Пеньківка	Vinnytska	23	Sharhorodskyi	48.8967	28.2648	4
+UA	23522	Федорівка	Vinnytska	23	Sharhorodskyi	48.8759	28.1722	4
+UA	23523	Михайлівка	Vinnytska	23	Sharhorodskyi	48.8068	28.2954	4
+UA	23524	Юхимівка	Vinnytska	23	Sharhorodskyi	48.8415	28.2578	4
+UA	23525	Клекотина	Vinnytska	23	Sharhorodskyi	48.7906	28.2203	4
+UA	23526	Копистирин	Vinnytska	23	Sharhorodskyi	48.8517	28.1381	4
+UA	23527	Бабина Долина	Vinnytska	23	Sharhorodskyi	48.9096	28.2429	4
+UA	23529	Оліхи	Vinnytska	23	Sharhorodskyi	48.8379	28.1989	1
+UA	23530	Мурафа	Vinnytska	23	Sharhorodskyi	48.7676	28.2157	4
+UA	23532	Деребчин	Vinnytska	23	Sharhorodskyi	48.7556	28.3356	4
+UA	23533	Аристівка	Vinnytska	23	Sharhorodskyi	48.7809	28.3089	4
+UA	23536	Рахни-Лісові	Vinnytska	23	Sharhorodskyi	48.7826	28.4793	4
+UA	23560	Юліямпільське	Vinnytska	23	Sharhorodskyi	48.7515	28.2826	1
+UA	23561	Семенівка	Vinnytska	23	Sharhorodskyi	48.7924	28.3424	4
+UA	23563	Лопатинці	Vinnytska	23	Sharhorodskyi	48.8135	28.3695	4
+UA	23610	Печера	Vinnytska	23	Tulchynskyi	48.8546	28.7191	4
+UA	23611	Петрашівка	Vinnytska	23	Tulchynskyi	48.8024	28.6724	4
+UA	23613	Торків	Vinnytska	23	Tulchynskyi	48.7645	28.6917	4
+UA	23614	Шпиків	Vinnytska	23	Tulchynskyi	48.7887	28.5657	4
+UA	23617	Винокурня	Vinnytska	23	Tulchynskyi	48.7703	28.5489	4
+UA	23618	Кленове	Vinnytska	23	Tulchynskyi	48.7809	28.5237	4
+UA	23619	Соснівка	Vinnytska	23	Tulchynskyi	48.8133	28.6033	4
+UA	23628	Шпиківка	Vinnytska	23	Tulchynskyi	48.7724	28.6212	4
+UA	23633	Михайлівка	Vinnytska	23	Tulchynskyi	48.8068	28.2954	4
+UA	23665	Василівка	Vinnytska	23	Tulchynskyi	48.9878	28.4445	4
+UA	23731	Гранів	Vinnytska	23	Haisynskyi	49.6105	28.1241	1
+UA	23732	Михайлівка	Vinnytska	23	Haisynskyi	48.8068	28.2954	4
+UA	23733	Краснопілка	Vinnytska	23	Haisynskyi	49.6105	28.1241	1
+UA	23734	Митків	Vinnytska	23	Haisynskyi	49.6105	28.1241	1
+UA	23736	Рахнівка	Vinnytska	23	Haisynskyi	49.6105	28.1241	1
+UA	23737	Степове	Vinnytska	23	Haisynskyi	49.6105	28.1241	1
+UA	23739	Тимар	Vinnytska	23	Haisynskyi	49.6105	28.1241	1
+UA	23750	Жерденівка	Vinnytska	23	Haisynskyi	49.6021	28.6621	1
+UA	23751	Зятківці	Vinnytska	23	Haisynskyi	49.6021	28.6621	1
+UA	23752	Зятківці (Зятковецька сільська рада)	Vinnytska	23	Haisynskyi	49.6021	28.6621	1
+UA	23753	Кущинці	Vinnytska	23	Haisynskyi	49.6021	28.6621	1
+UA	23754	Гнатівка	Vinnytska	23	Haisynskyi	49.7698	28.0046	4
+UA	23755	Кіблич	Vinnytska	23	Haisynskyi	49.6021	28.6621	1
+UA	23756	Грузьке	Vinnytska	23	Haisynskyi	49.6021	28.6621	1
+UA	23758	Бережне	Vinnytska	23	Haisynskyi	49.6021	28.6621	1
+UA	23759	Тишківка	Vinnytska	23	Haisynskyi	49.6021	28.6621	1
+UA	23820	Соболівка	Vinnytska	23	Teplytskyi	49.336	28.651	4
+UA	24012	Нова григорівка	Vinnytska	23	Mohyliv-Podilskyi	48.9925	27.7806	1
+UA	24013	Нижчий Ольчедаїв	Vinnytska	23	Mohyliv-Podilskyi	48.9925	27.7806	1
+UA	24014	Серебринці	Vinnytska	23	Mohyliv-Podilskyi	48.9925	27.7806	1
+UA	24016	Слобода-Яришівська	Vinnytska	23	Mohyliv-Podilskyi	48.9925	27.7806	1
+UA	24017	Ломазів	Vinnytska	23	Mohyliv-Podilskyi	48.9925	27.7806	1
+UA	24018	Іракліївка	Vinnytska	23	Mohyliv-Podilskyi	48.9925	27.7806	1
+UA	24020	Хоньківці	Vinnytska	23	Mohyliv-Podilskyi	49.1348	27.9078	1
+UA	24022	Липчани	Vinnytska	23	Mohyliv-Podilskyi	49.1348	27.9078	1
+UA	24024	Яришів	Vinnytska	23	Mohyliv-Podilskyi	49.1348	27.9078	1
+UA	24025	Лядова	Vinnytska	23	Mohyliv-Podilskyi	49.1348	27.9078	1
+UA	24028	Одая	Vinnytska	23	Mohyliv-Podilskyi	49.1348	27.9078	1
+UA	24029	Тарасівка	Vinnytska	23	Mohyliv-Podilskyi	48.9067	28.1661	4
+UA	24035	Сліди	Vinnytska	23	Mohyliv-Podilskyi	48.8154	28.5198	4
+UA	24065	Петрівка	Vinnytska	23	Mohyliv-Podilskyi	49.0112	28.2214	4
+UA	24066	Садки	Vinnytska	23	Mohyliv-Podilskyi	48.8	28.5667	4
+UA	24463	Михайлівка	Vinnytska	23	Bershadskyi	48.8068	28.2954	4
+UA	24525	Петрашівка	Vinnytska	23	Yampilskyi	48.8024	28.6724	4
+UA	24527	Михайлівка	Vinnytska	23	Yampilskyi	48.8068	28.2954	4
+UA	24734	Козлівка	Vinnytska	23	Pishchanskyi	48.7786	28.1324	4
+UA	24816	Тарасівка	Vinnytska	23	Chechelnytskyi	48.9067	28.1661	4
+UA	24817	Василівка	Vinnytska	23	Chechelnytskyi	48.9878	28.4445	4
+UA	12006	Мирне	Zhytomyrska	27	Pulynskyi	49.8823	28.5442	4
+UA	13043	Романівка	Zhytomyrska	27	Romanivskyi	49.8917	28.532	4
+UA	13101	Любар	Zhytomyrska	27	Lyubarskyi	49.9205	27.7592	4
+UA	13106	Юрівка	Zhytomyrska	27	Lyubarskyi	49.9431	27.7841	4
+UA	13109	Великобраталівське	Zhytomyrska	27	Lyubarskyi	49.9999	27.913	4
+UA	13113	Великий Браталів	Zhytomyrska	27	Lyubarskyi	49.9907	27.9522	4
+UA	13114	Липне	Zhytomyrska	27	Lyubarskyi	49.9798	27.8474	4
+UA	13115	Веселка	Zhytomyrska	27	Lyubarskyi	49.95	27.9333	4
+UA	13116	Филинці	Zhytomyrska	27	Lyubarskyi	49.929	27.8948	4
+UA	13117	Кутище	Zhytomyrska	27	Lyubarskyi	49.9539	27.8463	4
+UA	13118	Перетік	Zhytomyrska	27	Lyubarskyi	49.9589	27.6797	4
+UA	13119	Дослідне	Zhytomyrska	27	Lyubarskyi	49.9956	27.6711	4
+UA	13121	Коростки	Zhytomyrska	27	Lyubarskyi	49.9893	27.7573	4
+UA	13123	Борушківці	Zhytomyrska	27	Lyubarskyi	49.9754	27.6377	4
+UA	13124	Глезне	Zhytomyrska	27	Lyubarskyi	49.9787	27.7079	4
+UA	13125	Мала Деревичка	Zhytomyrska	27	Lyubarskyi	49.996	27.7168	4
+UA	13126	Великі Деревичі	Zhytomyrska	27	Lyubarskyi	49.9664	27.5914	4
+UA	13127	Кириївка	Zhytomyrska	27	Lyubarskyi	49.8607	27.8772	4
+UA	13128	Михайлівка	Zhytomyrska	27	Lyubarskyi	49.9617	27.9485	4
+UA	13129	Озерне	Zhytomyrska	27	Lyubarskyi	49.9354	27.6565	4
+UA	13130	Гізівщина	Zhytomyrska	27	Lyubarskyi	49.9176	27.6059	4
+UA	13131	Стрижівка	Zhytomyrska	27	Lyubarskyi	49.922	27.7399	4
+UA	13132	Громада	Zhytomyrska	27	Lyubarskyi	49.9504	27.7581	4
+UA	13133	Старий Любар	Zhytomyrska	27	Lyubarskyi	49.9258	27.7167	4
+UA	13134	Іванківці	Zhytomyrska	27	Lyubarskyi	49.9087	27.7146	4
+UA	13135	Демківці	Zhytomyrska	27	Lyubarskyi	49.9201	27.6291	4
+UA	13136	Житинці	Zhytomyrska	27	Lyubarskyi	49.9151	27.5736	4
+UA	13137	Коваленки	Zhytomyrska	27	Lyubarskyi	49.8976	27.9081	4
+UA	13138	Провалівка	Zhytomyrska	27	Lyubarskyi	49.8631	27.6644	4
+UA	13139	Северинівка	Zhytomyrska	27	Lyubarskyi	49.8214	27.8785	4
+UA	13140	Панасівка	Zhytomyrska	27	Lyubarskyi	49.8984	27.8841	4
+UA	13141	Авратин	Zhytomyrska	27	Lyubarskyi	49.8799	27.8221	4
+UA	13142	Малий Браталів	Zhytomyrska	27	Lyubarskyi	49.8608	27.7969	4
+UA	13143	Гринівці	Zhytomyrska	27	Lyubarskyi	49.8867	27.7453	4
+UA	13144	Пединки	Zhytomyrska	27	Lyubarskyi	49.8623	27.6952	4
+UA	13145	Вигнанка	Zhytomyrska	27	Lyubarskyi	49.846	27.6605	4
+UA	13146	Семенівка	Zhytomyrska	27	Lyubarskyi	49.816	27.7545	4
+UA	13150	Мотовилівка	Zhytomyrska	27	Lyubarskyi	49.8137	27.8017	4
+UA	13151	Велика Волиця	Zhytomyrska	27	Lyubarskyi	49.7921	27.8178	4
+UA	13152	Березівка	Zhytomyrska	27	Lyubarskyi	49.7769	27.8613	4
+UA	13153	Бичева	Zhytomyrska	27	Lyubarskyi	49.7504	27.7869	4
+UA	13154	Рогізна	Zhytomyrska	27	Lyubarskyi	49.7783	27.7323	4
+UA	13218	Ясопіль	Zhytomyrska	27	Chudnivskyi	49.8817	28.1098	4
+UA	13226	Дацьки	Zhytomyrska	27	Chudnivskyi	49.9822	28.2036	4
+UA	13233	Волосівка	Zhytomyrska	27	Chudnivskyi	49.9945	28.1227	4
+UA	13234	Красносілка	Zhytomyrska	27	Chudnivskyi	49.9915	28.0029	4
+UA	13235	Карпівці	Zhytomyrska	27	Chudnivskyi	49.9616	28.1188	4
+UA	13237	Шевченка	Zhytomyrska	27	Chudnivskyi	49.9515	28.0425	4
+UA	13238	Ясногірка	Zhytomyrska	27	Chudnivskyi	49.9667	28	4
+UA	13240	Великі Коровинці	Zhytomyrska	27	Chudnivskyi	49.982	28.2953	4
+UA	13241	Мясківка	Zhytomyrska	27	Chudnivskyi	49.969	28.1974	4
+UA	13242	Подолянці	Zhytomyrska	27	Chudnivskyi	49.9187	28.1896	1
+UA	13243	Михайленки	Zhytomyrska	27	Chudnivskyi	49.9864	28.2523	4
+UA	13244	Бейзимівка	Zhytomyrska	27	Chudnivskyi	49.9654	28.1609	4
+UA	13245	Рачки	Zhytomyrska	27	Chudnivskyi	49.9644	28.365	4
+UA	13246	Вакуленчук	Zhytomyrska	27	Chudnivskyi	49.9467	28.2963	4
+UA	13247	Мотрунки	Zhytomyrska	27	Chudnivskyi	49.8829	27.9454	4
+UA	13248	Радісне	Zhytomyrska	27	Chudnivskyi	49.7776	28.0901	4
+UA	13249	Поштове	Zhytomyrska	27	Chudnivskyi	49.7942	28.1035	4
+UA	13250	Мала Волиця	Zhytomyrska	27	Chudnivskyi	49.8997	28.2012	4
+UA	13251	Галіївка	Zhytomyrska	27	Chudnivskyi	49.9218	28.1827	4
+UA	13252	Дібрівка	Zhytomyrska	27	Chudnivskyi	49.8836	28.1577	4
+UA	13253	Іванопіль	Zhytomyrska	27	Chudnivskyi	49.8625	28.2145	4
+UA	13253	Певна	Zhytomyrska	27	Chudnivskyi	49.8448	28.1042	4
+UA	13254	Медведиха	Zhytomyrska	27	Chudnivskyi	49.8899	28.2342	4
+UA	13255	Польова слобідка	Zhytomyrska	27	Chudnivskyi	49.7966	28.2203	4
+UA	13256	Жеребки	Zhytomyrska	27	Chudnivskyi	49.8249	28.1649	4
+UA	13257	Степок	Zhytomyrska	27	Chudnivskyi	49.803	28.1854	4
+UA	13259	Лихосілка	Zhytomyrska	27	Chudnivskyi	49.8634	28.0272	4
+UA	13260	Троща	Zhytomyrska	27	Chudnivskyi	49.9084	28.0911	4
+UA	13261	Бурківці	Zhytomyrska	27	Chudnivskyi	49.8804	28.0458	4
+UA	13262	Молочки	Zhytomyrska	27	Chudnivskyi	49.8574	27.9878	4
+UA	13263	Стетківці	Zhytomyrska	27	Chudnivskyi	49.843	27.9274	4
+UA	13264	Краснопіль	Zhytomyrska	27	Chudnivskyi	49.8357	28.0523	4
+UA	13266	Носівка	Zhytomyrska	27	Chudnivskyi	49.8035	27.9598	4
+UA	13267	Суслівка	Zhytomyrska	27	Chudnivskyi	49.7947	27.9237	4
+UA	13300	Бердичів	Zhytomyrska	27	Berdychivskyi	49.8993	28.6023	4
+UA	13301	Бердичів	Zhytomyrska	27	Berdychivskyi	49.8993	28.6023	4
+UA	13302	Бердичів	Zhytomyrska	27	Berdychivskyi	49.8993	28.6023	4
+UA	13303	Бердичів	Zhytomyrska	27	Berdychivskyi	49.8993	28.6023	4
+UA	13304	Бердичів	Zhytomyrska	27	Berdychivskyi	49.8993	28.6023	4
+UA	13306	Бердичів	Zhytomyrska	27	Berdychivskyi	49.8993	28.6023	4
+UA	13307	Бердичів	Zhytomyrska	27	Berdychivskyi	49.8993	28.6023	4
+UA	13308	Бердичів	Zhytomyrska	27	Berdychivskyi	49.8993	28.6023	4
+UA	13308	Мирний	Zhytomyrska	27	Berdychivskyi	49.8993	28.6023	3
+UA	13312	Бердичів	Zhytomyrska	27	Berdychivskyi	49.8993	28.6023	4
+UA	13319	Романівка	Zhytomyrska	27	Berdychivskyi	49.8917	28.532	4
+UA	13322	Гальчин	Zhytomyrska	27	Berdychivskyi	49.9808	28.6917	1
+UA	13323	Сьомаки	Zhytomyrska	27	Berdychivskyi	49.9808	28.6917	1
+UA	13326	Скаківка	Zhytomyrska	27	Berdychivskyi	49.9545	28.7206	4
+UA	13327	Хмелище	Zhytomyrska	27	Berdychivskyi	49.9359	28.7412	4
+UA	13329	Житинці	Zhytomyrska	27	Berdychivskyi	49.8494	28.5416	4
+UA	13331	Швайківка	Zhytomyrska	27	Berdychivskyi	49.996	28.511	4
+UA	13333	Райки	Zhytomyrska	27	Berdychivskyi	49.9675	28.4986	4
+UA	13334	Осикове	Zhytomyrska	27	Berdychivskyi	49.9678	28.6154	4
+UA	13335	Агатівка	Zhytomyrska	27	Berdychivskyi	49.9859	28.6038	4
+UA	13336	Половецьке	Zhytomyrska	27	Berdychivskyi	49.964	28.6714	4
+UA	13337	Гришківці	Zhytomyrska	27	Berdychivskyi	49.9353	28.6038	4
+UA	13338	Хмельове	Zhytomyrska	27	Berdychivskyi	49.9505	28.657	4
+UA	13339	Берізки	Zhytomyrska	27	Berdychivskyi	49.9909	28.4502	4
+UA	13340	Малосілка	Zhytomyrska	27	Berdychivskyi	49.9833	28.4167	4
+UA	13341	Мирославка	Zhytomyrska	27	Berdychivskyi	49.95	28.45	4
+UA	13342	Демчин	Zhytomyrska	27	Berdychivskyi	49.9505	28.4011	4
+UA	13343	Скраглівка	Zhytomyrska	27	Berdychivskyi	49.9406	28.5292	4
+UA	13344	Підгороднє	Zhytomyrska	27	Berdychivskyi	49.9167	28.5167	4
+UA	13345	Гардишівка	Zhytomyrska	27	Berdychivskyi	49.9084	28.4342	4
+UA	13346	Кустин	Zhytomyrska	27	Berdychivskyi	49.9374	28.4748	4
+UA	13347	Журбинці	Zhytomyrska	27	Berdychivskyi	49.983	28.7165	4
+UA	13348	Сингаївка	Zhytomyrska	27	Berdychivskyi	49.9411	28.5208	1
+UA	13349	Нова Олександрівка	Zhytomyrska	27	Berdychivskyi	49.9003	28.7478	4
+UA	13352	Великі Низгірці	Zhytomyrska	27	Berdychivskyi	49.8913	28.6941	4
+UA	13355	Великі Гадомці	Zhytomyrska	27	Berdychivskyi	49.8176	28.7361	4
+UA	13358	Костянтинівка	Zhytomyrska	27	Berdychivskyi	49.8784	28.3185	4
+UA	13359	Богданівка	Zhytomyrska	27	Berdychivskyi	49.9123	28.3117	4
+UA	13360	Озадівка	Zhytomyrska	27	Berdychivskyi	49.9	28.3942	4
+UA	13361	Велика П'ятигірка	Zhytomyrska	27	Berdychivskyi	49.8687	28.4822	4
+UA	13362	Райгородок	Zhytomyrska	27	Berdychivskyi	49.8266	28.3782	4
+UA	13363	Лемеші	Zhytomyrska	27	Berdychivskyi	49.8183	28.354	4
+UA	13364	Андріяшівка	Zhytomyrska	27	Berdychivskyi	49.7991	28.3623	4
+UA	13365	Буряки	Zhytomyrska	27	Berdychivskyi	49.8178	28.2847	4
+UA	13366	Лісова слобідка	Zhytomyrska	27	Berdychivskyi	49.8943	28.3267	4
+UA	13367	Любомирка	Zhytomyrska	27	Berdychivskyi	49.8624	28.4902	4
+UA	13368	Мартинівка	Zhytomyrska	27	Berdychivskyi	49.8502	28.3675	4
+UA	13370	Бистрик	Zhytomyrska	27	Berdychivskyi	49.8646	28.5736	4
+UA	13371	Іванківці	Zhytomyrska	27	Berdychivskyi	49.8467	28.6779	4
+UA	13372	Семенівка	Zhytomyrska	27	Berdychivskyi	49.8686	28.6573	4
+UA	13373	Маркуші	Zhytomyrska	27	Berdychivskyi	49.8384	28.511	4
+UA	13374	Хажин	Zhytomyrska	27	Berdychivskyi	49.8286	28.6274	4
+UA	13375	Терехове	Zhytomyrska	27	Berdychivskyi	49.8145	28.5828	4
+UA	13376	Кикишівка	Zhytomyrska	27	Berdychivskyi	49.8239	28.5537	4
+UA	13377	Обухівка	Zhytomyrska	27	Berdychivskyi	49.8288	28.452	4
+UA	13380	Бенедівка	Zhytomyrska	27	Berdychivskyi	49.8833	28.4833	4
+UA	13381	Дубова	Zhytomyrska	27	Berdychivskyi	49.9584	28.6511	4

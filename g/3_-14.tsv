@@ -1,0 +1,472 @@
+DO	10101	Centro de Los Heroes				18.6881	-69.9905	1
+DO	10102	Mata Hambre				18.45	-69.9333	4
+DO	10103	Zona Universitaria				18.6881	-69.9905	1
+DO	10104	San Geronimo				18.7667	-69.4667	4
+DO	10105	Ciudad Universitaria				18.6881	-69.9905	1
+DO	10109	La Julia				18.4667	-69.9333	4
+DO	10110	El Embajador				18.45	-69.9333	1
+DO	10111	Bella Vista				18.45	-69.9333	4
+DO	10112	Bella Vista				18.45	-69.9333	4
+DO	10113	Sarasota				18.45	-69.9333	1
+DO	10114	Mirador Norte				18.45	-69.9333	1
+DO	10115	El Portal				18.45	-69.9333	1
+DO	10115	Atala				18.45	-69.9333	1
+DO	10115	Rocamar				18.45	-69.9333	1
+DO	10116	Ciudad Gandera				18.45	-69.9333	1
+DO	10116	30 de Mayo				18.45	-69.9333	1
+DO	10117	Hoduras				18.45	-69.9333	1
+DO	10117	Ensanche La Paz				18.45	-69.9333	1
+DO	10118	Los Arrecifes				18.45	-69.9333	1
+DO	10118	El Cacique				18.45	-69.9333	1
+DO	10118	Costa Brava				18.45	-69.9333	1
+DO	10118	Antillas				18.45	-69.9333	1
+DO	10119	Naco				18.45	-69.9333	1
+DO	10120	La Yuca				18.4833	-69.9833	4
+DO	10121	Arboleda (Naco)				18.4667	-69.7833	1
+DO	10122	Centro Olimpico				18.4667	-69.7833	1
+DO	10122	Naco				18.4667	-69.7833	1
+DO	10123	Naco				18.4667	-69.7833	1
+DO	10124	Naco				18.4667	-69.7833	1
+DO	10125	Lopez de Vega				18.4667	-69.7833	1
+DO	10126	Paraiso				18.45	-69.4167	4
+DO	10127	Piantini				18.4667	-69.95	4
+DO	10128	Carmelita				18.4667	-69.7833	1
+DO	10129	Urbanizacion Fernandez				18.4667	-69.7833	1
+DO	10130	Los Praditos				18.55	-69.8125	1
+DO	10130	Julieta Morales				18.55	-69.8125	1
+DO	10131	Los Prados				18.4667	-69.95	4
+DO	10132	Los Prados				18.4667	-69.95	4
+DO	10133	Castellana				18.55	-69.8125	1
+DO	10134	San Geronimo				18.7667	-69.4667	4
+DO	10135	Ciudad Moderna				18.55	-69.8125	1
+DO	10135	Encarnacion				18.55	-69.8125	1
+DO	10135	Urb. Las Praderas				18.55	-69.8125	1
+DO	10136	Residencial Rosmil				18.55	-69.8125	1
+DO	10137	Los Restauradores				18.55	-69.8125	1
+DO	10138	Manganagua				18.5	-69.8833	4
+DO	10139	Los Millones				18.55	-69.8125	1
+DO	10140	Los Millones				18.4556	-69.95	1
+DO	10141	Los Millones				18.4556	-69.95	1
+DO	10142	Los Millones				18.4556	-69.95	1
+DO	10143	Estela Marina ( Los Millones).				18.4556	-69.95	1
+DO	10144	Los Millones				18.4556	-69.95	1
+DO	10145	Ensanche Quisqueya				18.45	-69.95	4
+DO	10146	Ensanche Quisqueya				18.45	-69.95	4
+DO	10147	Evaristo Morales				18.4556	-69.95	1
+DO	10148	Piantini				18.4667	-69.95	4
+DO	10149	El Millon				18.4556	-69.95	1
+DO	10150	Piantini				18.4667	-69.95	4
+DO	10201	Don Bosco				18.4667	-69.9	1
+DO	10202	Don Bosco				18.4667	-69.9	1
+DO	10203	Miraflores				18.4667	-69.9	1
+DO	10204	Gazcue ( Plaza de La Cultura )				18.4667	-69.9	1
+DO	10205	Gazcue				18.4667	-69.9	1
+DO	10206	Ensanche Independencia				18.4667	-69.9	4
+DO	10207	La Primavera				18.4667	-69.9	4
+DO	10208	Ciudad Nueva				18.4667	-69.9	4
+DO	10209	Ensanche Lugo				18.4667	-69.9	4
+DO	10210	Zona Colonial				18.5917	-69.8944	1
+DO	10211	San Lazaro				18.5917	-69.8944	1
+DO	10213	Borojol				19.15	-69.75	4
+DO	10214	Villa Francisca				18.4667	-69.9	4
+DO	10215	Villa Francisca				18.4667	-69.9	4
+DO	10216	San Carlos				18.4833	-69.9	4
+DO	10217	San Carlos				18.4833	-69.9	4
+DO	10218	Reparto Aguedita ( Gazcue)				18.5917	-69.8944	1
+DO	10302	La Fuente				18.4833	-69.8833	4
+DO	10302	Maria Auxiliadora				18.5	-69.8833	4
+DO	10302	Guachupita				18.75	-69.4	4
+DO	10302	San Martin de Porres				18.5	-69.8833	4
+DO	10305	Maria Auxiliadora				18.5	-69.8833	4
+DO	10305	Agua Dulce				18.5	-69.8833	4
+DO	10305	27 de Febrero				18.5	-69.8833	3
+DO	10307	Villa Maria				18.4833	-69.9	4
+DO	10308	Villa Consuelo				18.4833	-69.9	4
+DO	10309	Villa Consuelo				18.4833	-69.9	4
+DO	10401	Ensanche Luperon				18.5	-69.9	4
+DO	10402	Ensanche Espaillat				18.5	-69.8833	4
+DO	10403	Gualey				18.5	-69.9167	1
+DO	10404	24 de Abril				18.5	-69.9167	1
+DO	10405	Simon Bolivar				18.5	-69.9	4
+DO	10406	Ensanche Luperon				18.5	-69.9	4
+DO	10407	Capotillo				18.5	-69.9	4
+DO	10409	Villas Agricolas				18.5	-69.9167	1
+DO	10410	La Caridad				18.5	-69.9	4
+DO	10410	Villas Agricolas				18.5	-69.9	3
+DO	10411	El Ensanchito				18.4833	-69.9	4
+DO	10412	Villa Juana				18.4917	-69.9	1
+DO	10413	Villa Juana				18.4917	-69.9	1
+DO	10501	Cristo Rey				18.5	-69.9333	4
+DO	10501	Trueva				18.4917	-69.9583	3
+DO	10501	El Caliche				18.4833	-69.9833	4
+DO	10505	Manzano				18.5167	-69.9667	4
+DO	10510	Viejo Arroyo Hondo				18.4917	-69.9292	1
+DO	10510	Los Caminos				18.4917	-69.9292	1
+DO	10511	La Fe				18.4833	-69.9333	4
+DO	10512	La Fe				18.4833	-69.9333	4
+DO	10513	Ens. Kennedy				18.4917	-69.9292	1
+DO	10514	Ens. La Fe				18.4917	-69.9292	1
+DO	10514	Cachiman				18.4917	-69.9292	1
+DO	10515	Barrio Obrero				18.5	-69.9167	4
+DO	10516	La Cementera				18.5	-69.9333	3
+DO	10516	La Agustina				18.5	-69.9333	4
+DO	10516	Lanna Gautier				18.5	-69.9333	3
+DO	10701	Pantoja				18.5167	-70	4
+DO	10702	Los Peralejos				19.0167	-70	4
+DO	10803	Savica				18.4833	-69.8333	4
+DO	10901	Villa Aura				18.4833	-69.9833	3
+DO	10901	Urb. Olimpo				18.4833	-69.9833	3
+DO	10901	Urb. Las Palmas				18.4833	-69.9833	3
+DO	10901	El Caliche				18.4833	-69.9833	4
+DO	10902	La Venta				18.4833	-69.9667	4
+DO	10902	Manoguayabo				18.4833	-70	4
+DO	10903	Bayona				18.4667	-70	4
+DO	10903	Paraiso del Caribe				18.4667	-70	3
+DO	10903	Rivera del Haina				18.4667	-70	3
+DO	10903	Villa Nazaret				18.4667	-70	3
+DO	10904	Ens. Ivan Guzman Klan				18.45	-69.9833	3
+DO	10904	Rosa Maria				18.45	-69.9833	3
+DO	10904	El Abanico de Herrera				18.45	-69.9833	3
+DO	10904	El Palmar				18.45	-69.9833	4
+DO	10904	Residencial Loyola				18.45	-69.9833	3
+DO	10904	Lotificacion Engombe				18.45	-69.9833	3
+DO	10904	Engome				18.45	-69.9833	3
+DO	11101	Barrio Invi				18.65	-69.75	1
+DO	11101	Atlantida				18.65	-69.75	1
+DO	11101	16 de Agosto				18.65	-69.75	1
+DO	11101	Aesa				18.65	-69.75	1
+DO	11102	Residencial Jose Contreras				18.825	-69.4417	3
+DO	11102	Gacela				18.825	-69.4417	3
+DO	11102	Costa Caribe				18.825	-69.4417	3
+DO	11102	Buenos Aires del				18.8167	-69.05	4
+DO	11102	Mirador				18.8333	-69.8333	4
+DO	11103	Miramar				18.65	-69.75	1
+DO	11103	Nordesa III				18.65	-69.75	1
+DO	11103	Km. 8				18.65	-69.75	1
+DO	11104	Mar Azul				18.65	-69.75	1
+DO	11104	Las Acacias				18.65	-69.75	1
+DO	11105	Jardines del Sur				18.5	-69.8167	3
+DO	11105	Km. 7				18.5	-69.8167	3
+DO	11105	San Jose				18.5	-69.8167	4
+DO	11105	Dominicanos Ausentes				18.5	-69.8167	3
+DO	11105	Tropicana				18.5	-69.8167	3
+DO	11108	Los Cacicazgos				18.65	-69.75	1
+DO	11109	Mirador Sur				18.65	-69.75	1
+DO	11110	Los Maestros				18.4278	-70	1
+DO	11111	Renacimiento				18.4278	-70	1
+DO	11112	Renacimiento				18.4278	-70	1
+DO	11112	Urb. Real				18.4278	-70	1
+DO	11113	Zona Industrial de Herrera				18.4278	-70	1
+DO	11114	Ensanche Altagracia				18.4278	-70	1
+DO	11114	Res. Santo Domingo				18.4278	-70	1
+DO	11115	El Café				18.4333	-70	4
+DO	11115	Barrio Paraiso				18.4333	-70	3
+DO	11115	Colinas de Canaan				18.4333	-70	3
+DO	11116	Residencial Canaan				18.4278	-70	1
+DO	11116	Villas del Café				18.4278	-70	1
+DO	11116	12 de Haina				18.4278	-70	1
+DO	11117	Costa Azul				18.425	-70	3
+DO	11117	Puerto de Haina				18.425	-70	3
+DO	11117	Manresa				18.425	-70	3
+DO	11117	Costa Verde				18.4167	-70	4
+DO	11117	La Placeta				18.4333	-70	4
+DO	11201	Villa Mella				18.55	-69.9	4
+DO	11202	Marañon II				18.5667	-69.9167	3
+DO	11202	Res. El Dorado				18.5667	-69.9167	3
+DO	11202	Urb. El Remanso				18.5667	-69.9167	3
+DO	11202	Carlos Alvarez				18.5667	-69.9167	3
+DO	11202	Ensanche Paraiso				18.5667	-69.9167	3
+DO	11202	Mata Los Indios				18.5667	-69.9167	4
+DO	11205	Isabela				18.5333	-69.9833	4
+DO	11302	Los Casabes				18.5667	-69.95	4
+DO	11302	Jacagua				18.55	-69.95	4
+DO	11404	Altos de Sabana Perdida				18.525	-69.8917	3
+DO	11404	2 de Enero				18.525	-69.8917	3
+DO	11404	Colinas del Ozama				18.525	-69.8917	3
+DO	11404	La Barquita				18.5	-69.9167	4
+DO	11404	Cerros de Sabana Perdida				18.525	-69.8917	3
+DO	11404	Ensanche Cristal				18.525	-69.8917	3
+DO	11404	Sabana Perdida				18.55	-69.8667	4
+DO	11404	Sabana Centro				18.525	-69.8917	3
+DO	11501	Ensanche Ozama				18.4833	-69.8667	4
+DO	11505	Villa Faro				18.5	-69.85	4
+DO	11507	Savica				18.4833	-69.8333	4
+DO	11507	Ralma				18.4833	-69.8333	3
+DO	11510	El Brisal				18.5	-69.8167	3
+DO	11510	Mi Hogar				18.5	-69.8167	3
+DO	11510	Res. del Este				18.5	-69.8167	3
+DO	11510	Carolina				18.5	-69.8167	3
+DO	11510	Mendoza				18.5	-69.8167	4
+DO	11512	Los Trinitarios				18.5	-69.8333	3
+DO	11512	Cancino I				18.5	-69.8333	3
+DO	11512	Duarte				18.5	-69.8333	3
+DO	11512	Narcisa				18.5	-69.8333	3
+DO	11512	Mandinga				18.5	-69.8333	4
+DO	11512	Cancino II				18.5	-69.8333	3
+DO	11513	Cabirma del Este I				18.5083	-69.9361	1
+DO	11513	Res. Lomisa				18.5083	-69.9361	1
+DO	11514	Res. Idalia A I				18.5083	-69.9361	1
+DO	11515	El Cachon				18.5	-69.9333	4
+DO	11515	Prados del Cachon				18.5	-69.9333	3
+DO	11516	Lucerna				18.5167	-69.85	3
+DO	11516	Cancino				18.5167	-69.85	4
+DO	11517	Cancino Adentro				18.5333	-69.85	4
+DO	11517	Colinas del Este				18.5333	-69.85	3
+DO	11517	Res. Don Oscar				18.5333	-69.85	3
+DO	11517	Vista Hermosa				18.5333	-69.85	3
+DO	11517	El Cachon de La Rubia				18.5333	-69.85	3
+DO	11518	San Pablo II				18.5083	-69.9361	1
+DO	11518	Res. Amapola				18.5083	-69.9361	1
+DO	11519	Altos de Cancino				18.5083	-69.9361	1
+DO	11601	Calero				18.4833	-69.8833	4
+DO	11602	La Francia				18.4667	-69.8667	4
+DO	11602	Simonico				18.4833	-69.8667	4
+DO	11602	Villa Duarte				18.4833	-69.8667	4
+DO	11603	San Souci				18.4722	-69.9167	1
+DO	11603	Los Molinos				18.4722	-69.9167	1
+DO	11603	Parque del Este I				18.4722	-69.9167	1
+DO	11604	Faro A Colon				18.4722	-69.9167	1
+DO	11604	Parque Mirador Este				18.4722	-69.9167	1
+DO	11604	Res. Parque del Este				18.4722	-69.9167	1
+DO	11604	Maquiteria				18.4722	-69.9167	1
+DO	11605	Los Tres Ojos				18.4833	-69.85	4
+DO	11606	Las Americas				18.4722	-69.9167	1
+DO	11606	Villa Olimpica				18.4722	-69.9167	1
+DO	11704	Corales del Sur				18.4667	-69.825	1
+DO	11704	Res. Teresa				18.4667	-69.825	1
+DO	11704	Tropical del Este				18.4667	-69.825	1
+DO	11705	Arismar				18.4667	-69.8167	3
+DO	11705	Marbella III				18.4667	-69.8167	3
+DO	11705	Los Frailes				18.4667	-69.8167	4
+DO	11706	Los Frailes II				18.4667	-69.8333	3
+DO	11706	Reparto Caribe				18.4667	-69.8333	3
+DO	11706	San Bartolo				18.4667	-69.8333	4
+DO	11707	Lotificacion del Este				18.4667	-69.825	1
+DO	11707	Villa Eloisa				18.4667	-69.825	1
+DO	11707	Villa Adela				18.4667	-69.825	1
+DO	11708	Mirador Este				18.4667	-69.825	1
+DO	11801	Los Trinitarios II				18.5028	-69.9139	1
+DO	11801	Los Molinos				18.5028	-69.9139	1
+DO	11801	Issfapol				18.5028	-69.9139	1
+DO	11801	Ana Virginia				18.5028	-69.9139	1
+DO	11802	Invivienda				18.5028	-69.9139	1
+DO	11802	Trabajadores				18.5028	-69.9139	1
+DO	11802	Eugenio M. de Hostos				18.5028	-69.9139	1
+DO	11802	Rep. Villa Carmen				18.5028	-69.9139	1
+DO	11802	Villa Carmen				18.5028	-69.9139	1
+DO	11802	Ciudad de Los Trabajadores				18.5028	-69.9139	1
+DO	11803	Barrio Brisa de Charles				18.5	-69.8167	3
+DO	11803	Res. Clarimar				18.5	-69.8167	3
+DO	11803	Brisa del Eden				18.5	-69.8167	3
+DO	11803	San Jose de Mendoza				18.5	-69.8167	4
+DO	11804	Res. Mirador del Este				18.5028	-69.9139	1
+DO	11804	Amarilis III				18.5028	-69.9139	1
+DO	11804	Res. Fernandez Oriental				18.5028	-69.9139	1
+DO	11804	Nuevo Amanecer				18.5028	-69.9139	1
+DO	11805	Barrio John F. Kennedy				18.5028	-69.9139	1
+DO	11805	Villa Esfuerzo				18.5028	-69.9139	1
+DO	11805	Los Restauradores				18.5028	-69.9139	1
+DO	11805	Buena Ventura II				18.5028	-69.9139	1
+DO	11806	Ciudad del Almirante II				18.5028	-69.9139	1
+DO	11806	Ciudad del Almirante I				18.5028	-69.9139	1
+DO	11806	Zona Franca Industrial de Herrera				18.5028	-69.9139	1
+DO	11807	Hainamosa				18.5167	-69.8333	4
+DO	11808	Batey La Balsa				18.5167	-69.2167	4
+DO	11808	Sabaneta				18.55	-69.8	4
+DO	11808	Batey Piragua				18.5333	-69.5083	3
+DO	11901	Pidoca				18.5667	-68.9167	3
+DO	11901	La Milagrosa				18.5667	-68.9167	4
+DO	11901	Los Mina Sur				18.5667	-68.9167	3
+DO	11903	Los Mina Norte				18.7278	-69.3944	1
+DO	11903	Katanga				18.7278	-69.3944	1
+DO	11904	Francisco del				18.85	-69.2333	4
+DO	11904	Puerto Rico				18.85	-69.2333	3
+DO	11904	Rosario Sanchez				18.85	-69.2333	3
+DO	11904	Cerros del Ozama				18.85	-69.2333	3
+DO	11904	Las Frutas				18.85	-69.2333	3
+DO	11905	Mil Flores				18.7278	-69.3944	1
+DO	11905	Los 3 Brazos				18.7278	-69.3944	1
+DO	11906	Las Enfermeras				18.7278	-69.3944	1
+DO	11906	Los Mina Viejo				18.7278	-69.3944	1
+PR	00601	Adjuntas	Adjuntas	001		18.1627	-66.7221	4
+PR	00602	Aguada	Aguada	003		18.3794	-67.1882	4
+PR	00603	Aguadilla	Aguadilla	005		18.4274	-67.1541	4
+PR	00604	Aguadilla	Aguadilla	005		18.4274	-67.1541	4
+PR	00605	Aguadilla	Aguadilla	005		18.4274	-67.1541	4
+PR	00690	San Antonio	Aguadilla	005		18.4922	-67.0985	4
+PR	00703	Aguas Buenas	Aguas Buenas	007		18.2569	-66.1029	4
+PR	00705	Aibonito	Aibonito	009		18.14	-66.266	4
+PR	00786	La Plata	Aibonito	009		18.1544	-66.2329	4
+PR	00610	Anasco	Anasco	011		18.2827	-67.1396	4
+PR	00612	Arecibo	Arecibo	013		18.4724	-66.7157	4
+PR	00613	Arecibo	Arecibo	013		18.4724	-66.7157	4
+PR	00614	Arecibo	Arecibo	013		18.4724	-66.7157	4
+PR	00616	Bajadero	Arecibo	013		18.4266	-66.6832	4
+PR	00652	Garrochales	Arecibo	013		18.4577	-66.611	4
+PR	00688	Sabana Hoyos	Arecibo	013		18.4338	-66.6138	4
+PR	00714	Arroyo	Arroyo	015		17.9658	-66.0613	4
+PR	00617	Barceloneta	Barceloneta	017		18.4505	-66.5385	4
+PR	00794	Barranquitas	Barranquitas	019		18.1866	-66.3063	4
+PR	00934	Fort Buchanan	Bayamon	021		18.4122	-66.1221	4
+PR	00956	Bayamon	Bayamon	021		18.3986	-66.1557	4
+PR	00957	Bayamon	Bayamon	021		18.3986	-66.1557	4
+PR	00958	Bayamon	Bayamon	021		18.3986	-66.1557	4
+PR	00959	Bayamon	Bayamon	021		18.3986	-66.1557	4
+PR	00960	Bayamon	Bayamon	021		18.3986	-66.1557	4
+PR	00961	Bayamon	Bayamon	021		18.3986	-66.1557	4
+PR	00622	Boqueron	Cabo Rojo	023		18.0269	-67.1691	4
+PR	00623	Cabo Rojo	Cabo Rojo	023		18.0866	-67.1457	4
+PR	00725	Caguas	Caguas	025		18.2341	-66.0485	4
+PR	00726	Caguas	Caguas	025		18.2341	-66.0485	4
+PR	00727	Caguas	Caguas	025		18.2341	-66.0485	4
+PR	00627	Camuy	Camuy	027		18.4838	-66.8449	4
+PR	00729	Canovanas	Canovanas	029		18.3751	-65.8993	4
+PR	00983	Carolina	Carolina	031		18.3808	-65.9574	4
+PR	00984	Carolina	Carolina	031		18.3808	-65.9574	4
+PR	00985	Carolina	Carolina	031		18.3808	-65.9574	4
+PR	00986	Carolina	Carolina	031		18.3808	-65.9574	4
+PR	00987	Carolina	Carolina	031		18.3808	-65.9574	4
+PR	00988	Carolina	Carolina	031		18.3808	-65.9574	4
+PR	00962	Catano	Catano	033		18.4413	-66.1182	4
+PR	00963	Catano	Catano	033		18.4413	-66.1182	4
+PR	00736	Cayey	Cayey	035		18.1119	-66.166	4
+PR	00737	Cayey	Cayey	035		18.1119	-66.166	4
+PR	00735	Ceiba	Ceiba	037		18.2641	-65.6485	4
+PR	00742	Roosevelt Roads	Ceiba	037		18.235	-65.6291	4
+PR	00638	Ciales	Ciales	039		18.3361	-66.4688	4
+PR	00739	Cidra	Cidra	041		18.1758	-66.1613	4
+PR	00769	Coamo	Coamo	043		18.08	-66.3579	4
+PR	00782	Comerio	Comerio	045		18.218	-66.226	4
+PR	00783	Corozal	Corozal	047		18.3411	-66.3168	4
+PR	00775	Culebra	Culebra	049		18.303	-65.301	4
+PR	00646	Dorado	Dorado	051		18.4588	-66.2677	4
+PR	00738	Fajardo	Fajardo	053		18.3258	-65.6524	4
+PR	00740	Puerto Real	Fajardo	053		18.25	-65.7493	1
+PR	00650	Florida	Florida	054		18.3624	-66.5613	4
+PR	00647	Ensenada	Guanica	055		17.9689	-66.9335	4
+PR	00653	Guanica	Guanica	055		17.9716	-66.908	4
+PR	00704	Aguirre	Guayama	057		17.9529	-66.262	4
+PR	00784	Guayama	Guayama	057		17.9841	-66.1138	4
+PR	00656	Guayanilla	Guayanilla	059		18.0191	-66.7918	4
+PR	00785	Guayama	Guayanilla	059		17.9841	-66.1138	4
+PR	00965	Guaynabo	Guaynabo	061		18.3575	-66.111	4
+PR	00966	Guaynabo	Guaynabo	061		18.3575	-66.111	4
+PR	00969	Guaynabo	Guaynabo	061		18.3575	-66.111	4
+PR	00970	Guaynabo	Guaynabo	061		18.3575	-66.111	4
+PR	00971	Guaynabo	Guaynabo	061		18.3575	-66.111	4
+PR	00778	Gurabo	Gurabo	063		18.2544	-65.9729	4
+PR	00659	Hatillo	Hatillo	065		18.4863	-66.8255	4
+PR	00660	Hormigueros	Hormigueros	067		18.1397	-67.1274	4
+PR	00741	Punta Santiago	Humacao	069		18.1663	-65.7482	4
+PR	00791	Humacao	Humacao	069		18.1497	-65.8274	4
+PR	00792	Humacao	Humacao	069		18.1497	-65.8274	4
+PR	00662	Isabela	Isabela	071		18.5008	-67.0243	4
+PR	00664	Jayuya	Jayuya	073		18.2186	-66.5916	4
+PR	00795	Juana Diaz	Juana Diaz	075		18.0525	-66.5066	4
+PR	00777	Juncos	Juncos	077		18.2275	-65.921	4
+PR	00667	Lajas	Lajas	079		18.05	-67.0593	4
+PR	00631	Castaner	Lares	081		18.1805	-66.8321	4
+PR	00669	Lares	Lares	081		18.2947	-66.8771	4
+PR	00670	Las Marias	Las Marias	083		18.2519	-66.9921	4
+PR	00771	Las Piedras	Las Piedras	085		18.183	-65.8663	4
+PR	00772	Loiza	Loiza	087		18.4313	-65.8802	4
+PR	00773	Luquillo	Luquillo	089		18.3725	-65.7166	4
+PR	00674	Manati	Manati	091		18.4274	-66.4921	4
+PR	00606	Maricao	Maricao	093		18.1808	-66.9799	4
+PR	00707	Maunabo	Maunabo	095		18.0072	-65.8993	4
+PR	00680	Mayaguez	Mayaguez	097		18.2011	-67.1396	4
+PR	00681	Mayaguez	Mayaguez	097		18.2011	-67.1396	4
+PR	00682	Mayaguez	Mayaguez	097		18.2011	-67.1396	4
+PR	00676	Moca	Moca	099		18.3947	-67.1132	4
+PR	00687	Morovis	Morovis	101		18.3258	-66.4066	4
+PR	00718	Naguabo	Naguabo	103		18.2116	-65.7349	4
+PR	00744	Rio Blanco	Naguabo	103		18.2183	-65.7885	4
+PR	00719	Naranjito	Naranjito	105		18.3008	-66.2449	4
+PR	00720	Orocovis	Orocovis	107		18.2269	-66.391	4
+PR	00723	Patillas	Patillas	109		18.0064	-66.0157	4
+PR	00624	Penuelas	Penuelas	111		18.0564	-66.7216	4
+PR	00715	Mercedita	Ponce	113		18.011	-66.5632	4
+PR	00716	Ponce	Ponce	113		18.0111	-66.6141	4
+PR	00717	Ponce	Ponce	113		18.0111	-66.6141	4
+PR	00728	Ponce	Ponce	113		18.0111	-66.6141	4
+PR	00730	Ponce	Ponce	113		18.0111	-66.6141	4
+PR	00731	Ponce	Ponce	113		18.0111	-66.6141	4
+PR	00732	Ponce	Ponce	113		18.0111	-66.6141	4
+PR	00733	Ponce	Ponce	113		18.0111	-66.6141	4
+PR	00734	Ponce	Ponce	113		18.0111	-66.6141	4
+PR	00780	Coto Laurel	Ponce	113		18.0497	-66.5513	4
+PR	00678	Quebradillas	Quebradillas	115		18.4738	-66.9385	4
+PR	00677	Rincon	Rincon	117		18.3402	-67.2499	4
+PR	00721	Palmer	Rio Grande	119		18.3705	-65.7741	4
+PR	00745	Rio Grande	Rio Grande	119		18.3802	-65.8313	4
+PR	00637	Sabana Grande	Sabana Grande	121		18.0777	-66.9605	4
+PR	00751	Salinas	Salinas	123		17.9775	-66.2979	4
+PR	00636	Rosario	San German	125		18.1625	-67.0791	4
+PR	00683	San German	San German	125		18.0816	-67.0449	4
+PR	00901	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00902	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00906	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00907	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00908	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00909	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00910	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00911	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00912	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00913	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00914	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00915	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00916	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00917	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00918	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00919	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00920	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00921	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00922	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00923	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00924	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00925	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00926	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00927	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00928	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00929	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00930	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00931	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00933	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00935	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00936	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00937	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00938	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00939	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00940	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00955	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00968	Guaynabo	San Juan	127		18.3575	-66.111	4
+PR	00975	San Juan	San Juan	127		18.4663	-66.1057	4
+PR	00979	Carolina	San Juan	127		18.3808	-65.9574	4
+PR	00981	Carolina	San Juan	127		18.3808	-65.9574	4
+PR	00982	Carolina	San Juan	127		18.3808	-65.9574	4
+PR	00754	San Lorenzo	San Lorenzo	129		18.1894	-65.961	4
+PR	00685	San Sebastian	San Sebastian	131		18.3366	-66.9902	4
+PR	00757	Santa Isabel	Santa Isabel	133		17.9661	-66.4049	4
+PR	00953	Toa Alta	Toa Alta	135		18.3883	-66.2482	4
+PR	00954	Toa Alta	Toa Alta	135		18.3883	-66.2482	4
+PR	00949	Toa Baja	Toa Baja	137		18.4438	-66.2596	4
+PR	00950	Toa Baja	Toa Baja	137		18.4438	-66.2596	4
+PR	00951	Toa Baja	Toa Baja	137		18.4438	-66.2596	4
+PR	00952	Sabana Seca	Toa Baja	137		18.4269	-66.1846	4
+PR	00976	Trujillo Alto	Trujillo Alto	139		18.3547	-66.0074	4
+PR	00977	Trujillo Alto	Trujillo Alto	139		18.3547	-66.0074	4
+PR	00978	St Just	Trujillo Alto	139		18.3786	-66.05	1
+PR	00611	Angeles	Utuado	141		18.285	-66.7993	4
+PR	00641	Utuado	Utuado	141		18.2655	-66.7005	4
+PR	00692	Vega Alta	Vega Alta	143		18.4122	-66.3313	4
+PR	00693	Vega Baja	Vega Baja	145		18.4444	-66.3877	4
+PR	00694	Vega Baja	Vega Baja	145		18.4444	-66.3877	4
+PR	00765	Vieques	Vieques	147		18.0859	-66.2431	1
+PR	00766	Villalba	Villalba	149		18.1272	-66.4921	4
+PR	00767	Yabucoa	Yabucoa	151		18.0505	-65.8793	4
+PR	00698	Yauco	Yauco	153		18.035	-66.8499	4
+US	34040	APO AA				18.4663	-66.1057	
+US	34041	APO AA				18.5001	-69.9886	
+US	34050	FPO AA				18.4786	-67.1688	
+US	34051	FPO AA				18.235	-65.6291	
+US	34053	FPO AA				18.4269	-66.1846	

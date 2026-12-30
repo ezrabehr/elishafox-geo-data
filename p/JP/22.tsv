@@ -1,0 +1,621 @@
+220-0000	Nishi Ku	Kanagawa Ken	19	Yokohama Shi 	35.4654	139.6175	
+220-0001	Kitakaruizawa	Kanagawa Ken	19	Yokohama Shi 	35.4702	139.6099	4
+220-0002	Minamikaruizawa	Kanagawa Ken	19	Yokohama Shi 	35.4684	139.6117	4
+220-0003	Kusunokicho	Kanagawa Ken	19	Yokohama Shi 	35.4672	139.6134	
+220-0004	Kitasaiwai	Kanagawa Ken	19	Yokohama Shi 	35.4665	139.6168	4
+220-0005	Minamisaiwai	Kanagawa Ken	19	Yokohama Shi 	35.4643	139.6181	4
+220-0006	Miyagaya	Kanagawa Ken	19	Yokohama Shi 	35.4674	139.6075	
+220-0011	Takashima	Kanagawa Ken	19	Yokohama Shi 	35.4618	139.6229	4
+220-0012	Minatomirai (Tsuginobiruonozoku)	Kanagawa Ken	19	Yokohama Shi 	35.4618	139.6229	
+220-0013	Midoricho	Kanagawa Ken	19	Yokohama Shi 	35.4618	139.6229	
+220-0021	Sakuragicho(4-7-Chome)	Kanagawa Ken	19	Yokohama Shi 	35.459	139.6164	
+220-0022	Hanasakicho(4-7-Chome)	Kanagawa Ken	19	Yokohama Shi 	35.459	139.6164	
+220-0023	Hiranuma	Kanagawa Ken	19	Yokohama Shi 	35.4593	139.6183	
+220-0024	Nishihiranumacho	Kanagawa Ken	19	Yokohama Shi 	35.4574	139.6128	4
+220-0031	Miyazakicho	Kanagawa Ken	19	Yokohama Shi 	35.4502	139.6269	
+220-0032	Oimatsucho	Kanagawa Ken	19	Yokohama Shi 	35.4473	139.6242	4
+220-0033	Azumagaoka	Kanagawa Ken	19	Yokohama Shi 	35.4445	139.6246	
+220-0034	Akamoncho	Kanagawa Ken	19	Yokohama Shi 	35.4565	139.6145	
+220-0035	Kasumigaoka	Kanagawa Ken	19	Yokohama Shi 	35.4444	139.6184	
+220-0041	Tobehoncho	Kanagawa Ken	19	Yokohama Shi 	35.4569	139.6207	4
+220-0042	Tobecho	Kanagawa Ken	19	Yokohama Shi 	35.4565	139.6211	4
+220-0043	Goshoyamacho	Kanagawa Ken	19	Yokohama Shi 	35.4545	139.6218	4
+220-0044	Momijigaoka	Kanagawa Ken	19	Yokohama Shi 	35.4525	139.626	
+220-0045	Isecho	Kanagawa Ken	19	Yokohama Shi 	35.4565	139.6211	4
+220-0046	Nishitobecho	Kanagawa Ken	19	Yokohama Shi 	35.4565	139.6211	4
+220-0051	Chuo	Kanagawa Ken	19	Yokohama Shi 	35.4542	139.6156	4
+220-0052	Nishimaecho	Kanagawa Ken	19	Yokohama Shi 	35.4534	139.6135	
+220-0053	Fujidanacho	Kanagawa Ken	19	Yokohama Shi 	35.4534	139.6135	4
+220-0054	Sakainotani	Kanagawa Ken	19	Yokohama Shi 	35.4453	139.614	4
+220-0055	Hamamatsucho	Kanagawa Ken	19	Yokohama Shi 	35.4528	139.6106	
+220-0061	Kubocho	Kanagawa Ken	19	Yokohama Shi 	35.4488	139.611	4
+220-0062	Higashikubocho	Kanagawa Ken	19	Yokohama Shi 	35.4477	139.607	4
+220-0063	Motokubocho	Kanagawa Ken	19	Yokohama Shi 	35.4449	139.6069	4
+220-0071	Sengendai	Kanagawa Ken	19	Yokohama Shi 	35.4644	139.6076	4
+220-0072	Sengencho	Kanagawa Ken	19	Yokohama Shi 	35.4615	139.6138	
+220-0073	Okano	Kanagawa Ken	19	Yokohama Shi 	35.4615	139.6138	4
+220-0074	Minamisengencho	Kanagawa Ken	19	Yokohama Shi 	35.4559	139.6082	4
+220-6001	Minatomirai Kuinzutawaa(1-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6002	Minatomirai Kuinzutawaa(2-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6003	Minatomirai Kuinzutawaa(3-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6004	Minatomirai Kuinzutawaa(4-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6005	Minatomirai Kuinzutawaa(5-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6006	Minatomirai Kuinzutawaa(6-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6007	Minatomirai Kuinzutawaa(7-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6008	Minatomirai Kuinzutawaa(8-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6009	Minatomirai Kuinzutawaa(9-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6010	Minatomirai Kuinzutawaa(10-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6011	Minatomirai Kuinzutawaa(11-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6012	Minatomirai Kuinzutawaa(12-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6013	Minatomirai Kuinzutawaa(13-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6014	Minatomirai Kuinzutawaa(14-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6015	Minatomirai Kuinzutawaa(15-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6016	Minatomirai Kuinzutawaa(16-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6017	Minatomirai Kuinzutawaa(17-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6018	Minatomirai Kuinzutawaa(18-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6019	Minatomirai Kuinzutawaa(19-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6020	Minatomirai Kuinzutawaa(20-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6021	Minatomirai Kuinzutawaa(21-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6022	Minatomirai Kuinzutawaa(22-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6023	Minatomirai Kuinzutawaa(23-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6024	Minatomirai Kuinzutawaa(24-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6025	Minatomirai Kuinzutawaa(25-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6026	Minatomirai Kuinzutawaa(26-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6027	Minatomirai Kuinzutawaa(27-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6028	Minatomirai Kuinzutawaa(28-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6029	Minatomirai Kuinzutawaa(29-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6030	Minatomirai Kuinzutawaa(30-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6031	Minatomirai Kuinzutawaa(31-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6032	Minatomirai Kuinzutawaa(32-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6033	Minatomirai Kuinzutawaa(33-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6034	Minatomirai Kuinzutawaa(34-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6035	Minatomirai Kuinzutawaa(35-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6090	Minatomirai Kuinzutawaa(Chikai.Kais	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6101	Minatomirai Kuinzutawab(1-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6102	Minatomirai Kuinzutawab(2-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6103	Minatomirai Kuinzutawab(3-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6104	Minatomirai Kuinzutawab(4-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6105	Minatomirai Kuinzutawab(5-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6106	Minatomirai Kuinzutawab(6-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6107	Minatomirai Kuinzutawab(7-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6108	Minatomirai Kuinzutawab(8-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6109	Minatomirai Kuinzutawab(9-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6110	Minatomirai Kuinzutawab(10-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6111	Minatomirai Kuinzutawab(11-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6112	Minatomirai Kuinzutawab(12-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6113	Minatomirai Kuinzutawab(13-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6114	Minatomirai Kuinzutawab(14-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6115	Minatomirai Kuinzutawab(15-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6116	Minatomirai Kuinzutawab(16-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6117	Minatomirai Kuinzutawab(17-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6118	Minatomirai Kuinzutawab(18-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6119	Minatomirai Kuinzutawab(19-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6120	Minatomirai Kuinzutawab(20-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6121	Minatomirai Kuinzutawab(21-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6122	Minatomirai Kuinzutawab(22-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6123	Minatomirai Kuinzutawab(23-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6124	Minatomirai Kuinzutawab(24-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6125	Minatomirai Kuinzutawab(25-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6126	Minatomirai Kuinzutawab(26-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6127	Minatomirai Kuinzutawab(27-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6128	Minatomirai Kuinzutawab(28-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6190	Minatomirai Kuinzutawab(Chikai.Kais	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6201	Minatomirai Kuinzutawac(1-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6202	Minatomirai Kuinzutawac(2-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6203	Minatomirai Kuinzutawac(3-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6204	Minatomirai Kuinzutawac(4-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6205	Minatomirai Kuinzutawac(5-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6206	Minatomirai Kuinzutawac(6-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6207	Minatomirai Kuinzutawac(7-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6208	Minatomirai Kuinzutawac(8-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6209	Minatomirai Kuinzutawac(9-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6210	Minatomirai Kuinzutawac(10-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6211	Minatomirai Kuinzutawac(11-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6212	Minatomirai Kuinzutawac(12-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6213	Minatomirai Kuinzutawac(13-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6214	Minatomirai Kuinzutawac(14-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6215	Minatomirai Kuinzutawac(15-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6216	Minatomirai Kuinzutawac(16-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6217	Minatomirai Kuinzutawac(17-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6218	Minatomirai Kuinzutawac(18-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6219	Minatomirai Kuinzutawac(19-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6220	Minatomirai Kuinzutawac(20-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6221	Minatomirai Kuinzutawac(21-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-6290	Minatomirai Kuinzutawac(Chikai.Kais	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8080	株式会社　ＷＯＷＯＷコミュニケーションズ	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8101	Minatomirai Randomakutawa(1-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8102	Minatomirai Randomakutawa(2-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8103	Minatomirai Randomakutawa(3-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8104	Minatomirai Randomakutawa(4-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8105	Minatomirai Randomakutawa(5-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8106	Minatomirai Randomakutawa(6-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8107	Minatomirai Randomakutawa(7-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8108	Minatomirai Randomakutawa(8-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8109	Minatomirai Randomakutawa(9-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8110	Minatomirai Randomakutawa(10-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8111	Minatomirai Randomakutawa(11-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8112	Minatomirai Randomakutawa(12-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8113	Minatomirai Randomakutawa(13-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8114	Minatomirai Randomakutawa(14-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8115	Minatomirai Randomakutawa(15-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8116	Minatomirai Randomakutawa(16-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8117	Minatomirai Randomakutawa(17-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8118	Minatomirai Randomakutawa(18-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8119	Minatomirai Randomakutawa(19-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8120	Minatomirai Randomakutawa(20-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8121	Minatomirai Randomakutawa(21-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8122	Minatomirai Randomakutawa(22-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8123	Minatomirai Randomakutawa(23-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8124	Minatomirai Randomakutawa(24-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8125	Minatomirai Randomakutawa(25-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8126	Minatomirai Randomakutawa(26-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8127	Minatomirai Randomakutawa(27-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8128	Minatomirai Randomakutawa(28-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8129	Minatomirai Randomakutawa(29-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8130	Minatomirai Randomakutawa(30-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8131	Minatomirai Randomakutawa(31-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8132	Minatomirai Randomakutawa(32-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8133	Minatomirai Randomakutawa(33-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8134	Minatomirai Randomakutawa(34-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8135	Minatomirai Randomakutawa(35-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8136	Minatomirai Randomakutawa(36-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8137	Minatomirai Randomakutawa(37-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8138	Minatomirai Randomakutawa(38-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8139	Minatomirai Randomakutawa(39-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8140	Minatomirai Randomakutawa(40-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8141	Minatomirai Randomakutawa(41-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8142	Minatomirai Randomakutawa(42-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8143	Minatomirai Randomakutawa(43-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8144	Minatomirai Randomakutawa(44-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8145	Minatomirai Randomakutawa(45-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8146	Minatomirai Randomakutawa(46-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8147	Minatomirai Randomakutawa(47-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8148	Minatomirai Randomakutawa(48-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8149	Minatomirai Randomakutawa(49-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8150	Minatomirai Randomakutawa(50-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8151	Minatomirai Randomakutawa(51-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8152	Minatomirai Randomakutawa(52-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8153	Minatomirai Randomakutawa(53-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8154	Minatomirai Randomakutawa(54-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8155	Minatomirai Randomakutawa(55-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8156	Minatomirai Randomakutawa(56-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8157	Minatomirai Randomakutawa(57-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8158	Minatomirai Randomakutawa(58-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8159	Minatomirai Randomakutawa(59-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8160	Minatomirai Randomakutawa(60-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8161	Minatomirai Randomakutawa(61-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8162	Minatomirai Randomakutawa(62-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8163	Minatomirai Randomakutawa(63-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8164	Minatomirai Randomakutawa(64-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8165	Minatomirai Randomakutawa(65-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8166	Minatomirai Randomakutawa(66-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8167	Minatomirai Randomakutawa(67-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8168	Minatomirai Randomakutawa(68-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8169	Minatomirai Randomakutawa(69-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8170	Minatomirai Randomakutawa(70-Kai)	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8173	株式会社　横浜ロイヤルパークホテル	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8190	Minatomirai Randomakutawa(Chikai.Ka	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8401	三菱重工業　株式会社	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8501	Kitasaiwai	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8502	国際連合大学高等研究所	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8510	Takashima	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8511	Kitasaiwai	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8515	Takashima	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8520	Takashima	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8521	財団法人　神奈川県警友会　けいゆう病院	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8522	ヨコハマグランドインターコンチネンタルホテル	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8523	Hanasakicho	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8530	Kitasaiwai	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8536	株式会社　ドコモＣＳ　神奈川支店	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8538	全国健康保険協会　神奈川支部	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8539	Minamisaiwai	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8540	Hiranuma	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8541	Hanasakicho	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8542	株式会社　クイーンズイースト	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8558	Sakuragicho	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8559	Takashima	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8560	株式会社　エクサ	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8565	東京海上日動火災保険　株式会社	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8566	Fujidanacho	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8567	株式会社　ＰＦＵ	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8577	Minamisaiwai	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8580	Sakuragicho	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8585	Momijigaoka	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8586	日本ＫＦＣホールディングス　株式会社	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8588	Otacho	Kanagawa Ken	19	Yokohama Shi 	35.4292	139.6572	
+220-8601	Minamisaiwai	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8609	Kitasaiwai	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8611	株式会社　横浜銀行	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8612	株式会社　横浜銀行　本店営業部	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8613	浜銀ファイナンス	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8614	横浜信用保証　株式会社	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8615	横浜銀行バンクカード	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8616	株式会社　浜銀総合研究所	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8620	大和ハウス工業　株式会社　横浜支社	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8623	Takaramachi	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+220-8625	Takashima	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8653	Minamisaiwai	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8660	Kitasaiwai	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8668	富士ゼロックス　株式会社　横浜みなとみらい事業所	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8678	富士ゼロックスアドバンストテクノロジー　株式会社　横浜みなとみらい事業所	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8680	株式会社　シンクロン	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8684	スリーエムジャパン　株式会社	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8686	Takashima	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8711	Takashima	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8722	Takashima	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8739	学校法人　神奈川大学　みなとみらいキャンパス	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8750	ソニーグループ　株式会社　ソニーシティみなとみらい	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8755	オーケー　株式会社	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+220-8765	千代田化工建設　株式会社	Kanagawa Ken	19	Yokohama Shi 	35.4568	139.6186	
+221-0000	Kanagawa Ku	Kanagawa Ken	19	Yokohama Shi 	35.499	139.649	
+221-0001	Nishiterao	Kanagawa Ken	19	Yokohama Shi 	35.499	139.649	4
+221-0002	Oguchidori	Kanagawa Ken	19	Yokohama Shi 	35.491	139.6453	4
+221-0003	Oguchinakamachi	Kanagawa Ken	19	Yokohama Shi 	35.4928	139.6413	4
+221-0004	Nishioguchi	Kanagawa Ken	19	Yokohama Shi 	35.4925	139.6387	4
+221-0005	Matsumicho	Kanagawa Ken	19	Yokohama Shi 	35.499	139.649	4
+221-0011	Kaminokidai	Kanagawa Ken	19	Yokohama Shi 	35.4935	139.6523	4
+221-0012	Koyasudai	Kanagawa Ken	19	Yokohama Shi 	35.4933	139.6573	4
+221-0013	Shinkoyasu	Kanagawa Ken	19	Yokohama Shi 	35.4903	139.6542	4
+221-0014	Irie	Kanagawa Ken	19	Yokohama Shi 	35.4891	139.649	4
+221-0015	Kaminokicho	Kanagawa Ken	19	Yokohama Shi 	35.4945	139.6476	4
+221-0021	Koyasudori	Kanagawa Ken	19	Yokohama Shi 	35.4931	139.6485	4
+221-0022	Moriyacho	Kanagawa Ken	19	Yokohama Shi 	35.4931	139.6485	4
+221-0023	Takaracho	Kanagawa Ken	19	Yokohama Shi 	35.481	139.6638	4
+221-0024	Ebisucho	Kanagawa Ken	19	Yokohama Shi 	35.4796	139.6564	4
+221-0031	Shinurashimacho	Kanagawa Ken	19	Yokohama Shi 	35.4931	139.6485	4
+221-0032	Izutacho	Kanagawa Ken	19	Yokohama Shi 	35.4779	139.649	4
+221-0033	Suzushigecho	Kanagawa Ken	19	Yokohama Shi 	35.471	139.6511	4
+221-0034	Mizuhocho	Kanagawa Ken	19	Yokohama Shi 	35.4685	139.6486	4
+221-0035	Hoshinocho	Kanagawa Ken	19	Yokohama Shi 	35.4728	139.6359	
+221-0036	Chiwakacho	Kanagawa Ken	19	Yokohama Shi 	35.4931	139.6485	4
+221-0041	Kamezumicho	Kanagawa Ken	19	Yokohama Shi 	35.4828	139.64	4
+221-0042	Urashimacho	Kanagawa Ken	19	Yokohama Shi 	35.4823	139.6429	
+221-0043	Shimmachi	Kanagawa Ken	19	Yokohama Shi 	35.4802	139.6397	
+221-0044	Higashikanagawa	Kanagawa Ken	19	Yokohama Shi 	35.4931	139.6485	4
+221-0045	Kanagawa	Kanagawa Ken	19	Yokohama Shi 	35.4931	139.6485	4
+221-0046	Kanagawahoncho	Kanagawa Ken	19	Yokohama Shi 	35.475	139.6324	
+221-0051	Kogaya	Kanagawa Ken	19	Yokohama Shi 	35.4736	139.63	
+221-0052	Sakaecho	Kanagawa Ken	19	Yokohama Shi 	35.4699	139.631	
+221-0053	Hashimotocho	Kanagawa Ken	19	Yokohama Shi 	35.4931	139.6485	4
+221-0054	Yamanochicho	Kanagawa Ken	19	Yokohama Shi 	35.467	139.6351	4
+221-0055	Onocho	Kanagawa Ken	19	Yokohama Shi 	35.4673	139.63	4
+221-0056	Kinkocho	Kanagawa Ken	19	Yokohama Shi 	35.4683	139.626	4
+221-0057	Aokicho	Kanagawa Ken	19	Yokohama Shi 	35.4713	139.629	
+221-0061	Nanashimacho	Kanagawa Ken	19	Yokohama Shi 	35.487	139.6434	4
+221-0062	Urashimaoka	Kanagawa Ken	19	Yokohama Shi 	35.4844	139.6405	4
+221-0063	Tatemachi	Kanagawa Ken	19	Yokohama Shi 	35.4828	139.6364	
+221-0064	Torigoe	Kanagawa Ken	19	Yokohama Shi 	35.4825	139.6331	4
+221-0065	Hakuraku	Kanagawa Ken	19	Yokohama Shi 	35.4862	139.6299	4
+221-0071	Shirahata Nakacho	Kanagawa Ken	19	Yokohama Shi 	35.4923	139.6301	
+221-0072	Shirahata Higashicho	Kanagawa Ken	19	Yokohama Shi 	35.4923	139.6301	
+221-0073	Shirahata Minamicho	Kanagawa Ken	19	Yokohama Shi 	35.4923	139.6301	
+221-0074	Shirahata Nishicho	Kanagawa Ken	19	Yokohama Shi 	35.4923	139.6301	
+221-0075	Shirahata Kamicho	Kanagawa Ken	19	Yokohama Shi 	35.4923	139.6301	
+221-0076	Shirahatacho	Kanagawa Ken	19	Yokohama Shi 	35.492	139.6288	
+221-0077	Shirahata Mukaicho	Kanagawa Ken	19	Yokohama Shi 	35.4923	139.6301	
+221-0801	Kandaiji	Kanagawa Ken	19	Yokohama Shi 	35.4851	139.6114	4
+221-0802	Rokkakubashi	Kanagawa Ken	19	Yokohama Shi 	35.4883	139.6203	4
+221-0803	Nakamaru	Kanagawa Ken	19	Yokohama Shi 	35.4819	139.6209	4
+221-0804	Kuritaya	Kanagawa Ken	19	Yokohama Shi 	35.4791	139.6201	4
+221-0811	Saitobuncho	Kanagawa Ken	19	Yokohama Shi 	35.483	139.625	4
+221-0812	Hirakawacho	Kanagawa Ken	19	Yokohama Shi 	35.4819	139.6282	
+221-0813	Nihonenoki	Kanagawa Ken	19	Yokohama Shi 	35.481	139.6258	
+221-0814	Asahigaoka	Kanagawa Ken	19	Yokohama Shi 	35.4781	139.6258	
+221-0821	Tomiyacho	Kanagawa Ken	19	Yokohama Shi 	35.4805	139.6339	
+221-0822	Nishikanagawa	Kanagawa Ken	19	Yokohama Shi 	35.4827	139.6144	4
+221-0823	Futatsuyacho	Kanagawa Ken	19	Yokohama Shi 	35.4781	139.63	
+221-0824	Hirodaiotamachi	Kanagawa Ken	19	Yokohama Shi 	35.4772	139.6288	
+221-0825	Tammachi	Kanagawa Ken	19	Yokohama Shi 	35.4827	139.6144	4
+221-0831	Kamitammachi	Kanagawa Ken	19	Yokohama Shi 	35.4827	139.6144	
+221-0832	Kiribatake	Kanagawa Ken	19	Yokohama Shi 	35.4735	139.627	4
+221-0833	Takashimadai	Kanagawa Ken	19	Yokohama Shi 	35.472	139.623	
+221-0834	Daimachi	Kanagawa Ken	19	Yokohama Shi 	35.4704	139.6236	
+221-0835	Tsuruyacho	Kanagawa Ken	19	Yokohama Shi 	35.4827	139.6144	4
+221-0841	Matsumotocho	Kanagawa Ken	19	Yokohama Shi 	35.4827	139.6144	4
+221-0842	Izumicho	Kanagawa Ken	19	Yokohama Shi 	35.4739	139.6207	
+221-0843	Matsugaoka	Kanagawa Ken	19	Yokohama Shi 	35.4748	139.6189	
+221-0844	Sawatari	Kanagawa Ken	19	Yokohama Shi 	35.4717	139.6166	4
+221-0851	Mitsuzawa Nakamachi	Kanagawa Ken	19	Yokohama Shi 	35.4827	139.6144	
+221-0852	Mitsuzawa Shimomachi	Kanagawa Ken	19	Yokohama Shi 	35.4827	139.6144	
+221-0853	Mitsuzawa Higashimachi	Kanagawa Ken	19	Yokohama Shi 	35.4827	139.6144	
+221-0854	Mitsuzawa Minamimachi	Kanagawa Ken	19	Yokohama Shi 	35.4827	139.6144	
+221-0855	Mitsuzawa Nishimachi	Kanagawa Ken	19	Yokohama Shi 	35.4827	139.6144	
+221-0856	Mitsuzawa Kamimachi	Kanagawa Ken	19	Yokohama Shi 	35.4827	139.6144	
+221-0862	Sammaicho	Kanagawa Ken	19	Yokohama Shi 	35.4894	139.5959	
+221-0863	Hazawacho	Kanagawa Ken	19	Yokohama Shi 	35.4867	139.5833	4
+221-0864	Sugetacho	Kanagawa Ken	19	Yokohama Shi 	35.4981	139.5858	4
+221-0865	Katakura	Kanagawa Ken	19	Yokohama Shi 	35.4893	139.6055	4
+221-0866	Hazawaminami	Kanagawa Ken	19	Yokohama Shi 	35.4773	139.5827	4
+221-8510	Tsuruyacho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8511	Higashikanagawa	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8517	Ebisucho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8520	Shinurashimacho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8522	Shinurashimacho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8523	Shinkoyasu	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8529	Shinurashimacho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8537	Sakaemachi	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8540	Kinkocho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8550	Irie	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8558	Shinurashimacho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8560	Sakaemachi	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8588	Kinkocho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8611	Sorimachi	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8623	Shinkoyasu	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8666	Daimachi	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8686	Rokkakubashi	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8688	Takashimadai	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8701	Katakura	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8702	Tsuruyacho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8703	Tsuruyacho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8705	Tsuruyacho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8712	Hazawacho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8718	Katakura	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8741	Katakura	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+221-8765	Tsuruyacho	Kanagawa Ken	19	Yokohama Shi 	35.4856	139.6188	
+222-0000	Kohoku Ku	Kanagawa Ken	19	Yokohama Shi 	35.529	139.632	
+222-0001	Tarumachi	Kanagawa Ken	19	Yokohama Shi 	35.5293	139.6386	4
+222-0002	Morokacho	Kanagawa Ken	19	Yokohama Shi 	35.5217	139.6374	4
+222-0003	Osone	Kanagawa Ken	19	Yokohama Shi 	35.5297	139.63	4
+222-0004	Osonedai	Kanagawa Ken	19	Yokohama Shi 	35.5286	139.6266	4
+222-0011	Kikuna	Kanagawa Ken	19	Yokohama Shi 	35.5085	139.634	4
+222-0012	Fujizuka	Kanagawa Ken	19	Yokohama Shi 	35.5038	139.6303	4
+222-0013	Nishikigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5077	139.6318	4
+222-0021	Shinoharakita	Kanagawa Ken	19	Yokohama Shi 	35.5088	139.6271	4
+222-0022	Shinoharahigashi	Kanagawa Ken	19	Yokohama Shi 	35.5	139.6268	4
+222-0023	Nakatehara	Kanagawa Ken	19	Yokohama Shi 	35.4957	139.631	4
+222-0024	Shinoharadaimachi	Kanagawa Ken	19	Yokohama Shi 	35.492	139.6257	4
+222-0025	Shinoharanishicho	Kanagawa Ken	19	Yokohama Shi 	35.4935	139.6218	4
+222-0026	Shinoharacho	Kanagawa Ken	19	Yokohama Shi 	35.5025	139.619	4
+222-0032	Mamedocho	Kanagawa Ken	19	Yokohama Shi 	35.5135	139.6257	4
+222-0033	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.5242	139.6241	4
+222-0034	Kishinecho	Kanagawa Ken	19	Yokohama Shi 	35.4977	139.613	4
+222-0035	Toriyamacho	Kanagawa Ken	19	Yokohama Shi 	35.506	139.6041	4
+222-0036	Kozukuecho	Kanagawa Ken	19	Yokohama Shi 	35.5093	139.5947	4
+222-0037	Okurayama	Kanagawa Ken	19	Yokohama Shi 	35.5242	139.6241	4
+222-8501	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8505	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8507	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8508	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8509	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8511	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8515	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8520	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8523	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8525	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8530	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8533	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8550	Mamedocho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8552	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8556	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8558	Mamedocho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8561	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8562	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8563	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8564	Kikuna	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8565	Kikuna	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8566	Kikuna	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8575	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8577	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8580	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8585	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8586	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8622	Mamedocho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+222-8652	Shinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-0051	Minowacho	Kanagawa Ken	19	Yokohama Shi 	35.5466	139.6446	4
+223-0052	Tsunashimahigashi	Kanagawa Ken	19	Yokohama Shi 	35.5383	139.6432	4
+223-0053	Tsunashimanishi	Kanagawa Ken	19	Yokohama Shi 	35.5406	139.6315	4
+223-0054	Tsunashimadai	Kanagawa Ken	19	Yokohama Shi 	35.5408	139.6327	4
+223-0055	Tsunashimakamicho	Kanagawa Ken	19	Yokohama Shi 	35.5366	139.625	4
+223-0056	Shinyoshidacho	Kanagawa Ken	19	Yokohama Shi 	35.5416	139.6081	4
+223-0057	Nippacho	Kanagawa Ken	19	Yokohama Shi 	35.5276	139.6094	4
+223-0058	Shinyoshidahigashi	Kanagawa Ken	19	Yokohama Shi 	35.54	139.6186	4
+223-0059	Kitashinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.5413	139.6341	4
+223-0061	Hiyoshi	Kanagawa Ken	19	Yokohama Shi 	35.5512	139.6498	4
+223-0062	Hiyoshihoncho	Kanagawa Ken	19	Yokohama Shi 	35.5515	139.6349	4
+223-0063	Takatacho	Kanagawa Ken	19	Yokohama Shi 	35.5587	139.6188	4
+223-0064	Shimodacho	Kanagawa Ken	19	Yokohama Shi 	35.5587	139.6312	4
+223-0065	Takatahigashi	Kanagawa Ken	19	Yokohama Shi 	35.5495	139.6238	4
+223-0066	Takatanishi	Kanagawa Ken	19	Yokohama Shi 	35.5538	139.6161	4
+223-8501	Shinyoshidacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8502	Nippacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8505	Tsunashimahigashi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8506	Shinyoshidacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8507	Shinyoshidacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8508	Tsunashimahigashi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8510	Takatanishi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8511	Shinyoshidahigashi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8512	Tsunashimahigashi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8515	Kitashinyokohama	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8520	Shinyoshidacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8521	Hiyoshi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8522	Hiyoshi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8523	Hiyoshihoncho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8525	Tsunashimanishi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8526	Hiyoshi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8527	Hiyoshihoncho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8530	Shinyoshidacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8533	Minowacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8539	Tsunashimahigashi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8540	Tsunashimahigashi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8541	Shinyoshidacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8542	Tsunashimahigashi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8550	Shinyoshidacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8555	Tsunashimanishi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8558	Nippacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8560	Tsunashimahigashi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8566	Minowacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8567	Minowacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8572	Shinyoshidahigashi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8577	Hiyoshihoncho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8580	Nippacho	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8585	Tsunashimanishi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+223-8588	Tsunashimahigashi	Kanagawa Ken	19	Yokohama Shi 	35.528	139.6229	
+224-0000	Tsuzuki Ku	Kanagawa Ken	19	Yokohama Shi 	35.5511	139.5675	
+224-0001	Nakagawa	Kanagawa Ken	19	Yokohama Shi 	35.559	139.569	4
+224-0003	Nakagawachuo	Kanagawa Ken	19	Yokohama Shi 	35.5529	139.5783	4
+224-0004	Edahigashicho	Kanagawa Ken	19	Yokohama Shi 	35.5543	139.5669	4
+224-0006	Edahigashi	Kanagawa Ken	19	Yokohama Shi 	35.5459	139.5654	4
+224-0007	Edaminami	Kanagawa Ken	19	Yokohama Shi 	35.5464	139.5572	4
+224-0008	Edaminamicho	Kanagawa Ken	19	Yokohama Shi 	35.5546	139.5644	4
+224-0011	Ushikubocho	Kanagawa Ken	19	Yokohama Shi 	35.5677	139.5701	4
+224-0012	Ushikubo	Kanagawa Ken	19	Yokohama Shi 	35.5645	139.5775	4
+224-0013	Sumiregaoka	Kanagawa Ken	19	Yokohama Shi 	35.5665	139.5803	4
+224-0014	Ushikubohigashi	Kanagawa Ken	19	Yokohama Shi 	35.5523	139.5858	4
+224-0015	Ushikubonishi	Kanagawa Ken	19	Yokohama Shi 	35.5596	139.5762	4
+224-0016	Ayumigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5685	139.567	4
+224-0021	Kitayamata	Kanagawa Ken	19	Yokohama Shi 	35.5629	139.5898	4
+224-0023	Higashiyamata	Kanagawa Ken	19	Yokohama Shi 	35.5628	139.6019	4
+224-0024	Higashiyamatacho	Kanagawa Ken	19	Yokohama Shi 	35.5584	139.6081	4
+224-0025	Hayabuchi	Kanagawa Ken	19	Yokohama Shi 	35.5464	139.6002	4
+224-0026	Minamiyamatacho	Kanagawa Ken	19	Yokohama Shi 	35.5526	139.5967	4
+224-0027	Odanacho	Kanagawa Ken	19	Yokohama Shi 	35.5496	139.5947	4
+224-0028	Odananishi	Kanagawa Ken	19	Yokohama Shi 	35.5509	139.5804	
+224-0029	Minamiyamata	Kanagawa Ken	19	Yokohama Shi 	35.5561	139.5936	4
+224-0031	Chigasakicho	Kanagawa Ken	19	Yokohama Shi 	35.548	139.5819	
+224-0032	Chigasakichuo	Kanagawa Ken	19	Yokohama Shi 	35.5469	139.5734	
+224-0033	Chigasakihigashi	Kanagawa Ken	19	Yokohama Shi 	35.5445	139.5811	
+224-0034	Kachidacho	Kanagawa Ken	19	Yokohama Shi 	35.5436	139.5907	4
+224-0035	Shineicho	Kanagawa Ken	19	Yokohama Shi 	35.5384	139.5945	4
+224-0036	Kachidaminami	Kanagawa Ken	19	Yokohama Shi 	35.54	139.5887	4
+224-0037	Chigasakiminami	Kanagawa Ken	19	Yokohama Shi 	35.5392	139.5749	
+224-0041	Nakamachidai	Kanagawa Ken	19	Yokohama Shi 	35.5343	139.5911	4
+224-0042	Okumacho	Kanagawa Ken	19	Yokohama Shi 	35.5266	139.5988	4
+224-0043	Orimotocho	Kanagawa Ken	19	Yokohama Shi 	35.527	139.5902	4
+224-0044	Kawamukocho	Kanagawa Ken	19	Yokohama Shi 	35.5165	139.589	4
+224-0045	Higashikatacho	Kanagawa Ken	19	Yokohama Shi 	35.5253	139.5809	4
+224-0046	Sakuranamiki	Kanagawa Ken	19	Yokohama Shi 	35.5348	139.58	4
+224-0051	Fujimigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5332	139.5572	4
+224-0052	Ninomaru	Kanagawa Ken	19	Yokohama Shi 	35.5305	139.5597	4
+224-0053	Ikonobecho	Kanagawa Ken	19	Yokohama Shi 	35.5236	139.5687	4
+224-0054	Saedocho	Kanagawa Ken	19	Yokohama Shi 	35.5165	139.5573	4
+224-0055	Kagahara	Kanagawa Ken	19	Yokohama Shi 	35.5234	139.5578	4
+224-0056	Kawawadai	Kanagawa Ken	19	Yokohama Shi 	35.5282	139.5544	4
+224-0057	Kawawacho	Kanagawa Ken	19	Yokohama Shi 	35.5288	139.5488	4
+224-0061	Omaru	Kanagawa Ken	19	Yokohama Shi 	35.5397	139.5569	4
+224-0062	Kuzugaya	Kanagawa Ken	19	Yokohama Shi 	35.537	139.563	4
+224-0063	Nagasaka	Kanagawa Ken	19	Yokohama Shi 	35.5375	139.5705	
+224-0064	Hiradai	Kanagawa Ken	19	Yokohama Shi 	35.5354	139.5695	4
+224-0065	Takayama	Kanagawa Ken	19	Yokohama Shi 	35.5347	139.5618	4
+224-0066	Mihanayama	Kanagawa Ken	19	Yokohama Shi 	35.5376	139.5549	4
+224-8501	Ushikubo	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8502	Kagahara	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8503	昭和大学　横浜市北部病院	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8504	Edahigashi	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8505	Kawawacho	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8507	Ushikubo	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8510	Nakamachidai	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8515	Ushikubohigashi	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8520	Ikebemachi	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8522	Nakamachidai	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8524	Orimotocho	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8524	Orimotocho	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8539	Saedocho	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8540	Nakagawachuo	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8550	Chigasakiminami	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8551	Ushikubonishi	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8578	Kuzugaya	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8580	Chigasakichuo	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8585	Edahigashi	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8588	Kuzugaya	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8686	Nakamachidai	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+224-8688	Kuzugaya	Kanagawa Ken	19	Yokohama Shi 	35.5402	139.5777	
+225-0001	Utsukushigaokanishi	Kanagawa Ken	19	Yokohama Shi 	35.5801	139.5462	4
+225-0002	Utsukushigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5801	139.5462	4
+225-0003	Shinishikawa	Kanagawa Ken	19	Yokohama Shi 	35.5801	139.5462	4
+225-0004	Motoishikawacho	Kanagawa Ken	19	Yokohama Shi 	35.5801	139.5462	4
+225-0005	Ekoda	Kanagawa Ken	19	Yokohama Shi 	35.5801	139.5462	4
+225-0011	Azamino	Kanagawa Ken	19	Yokohama Shi 	35.5609	139.5492	4
+225-0012	Azaminominami	Kanagawa Ken	19	Yokohama Shi 	35.5609	139.5492	4
+225-0013	Edacho	Kanagawa Ken	19	Yokohama Shi 	35.5601	139.5581	4
+225-0014	Edanishi	Kanagawa Ken	19	Yokohama Shi 	35.5609	139.5492	4
+225-0015	Edakita	Kanagawa Ken	19	Yokohama Shi 	35.5609	139.5492	4
+225-0016	Misuzugaoka	Kanagawa Ken	19	Yokohama Shi 	35.5617	139.5403	4
+225-0021	Susukino	Kanagawa Ken	19	Yokohama Shi 	35.5638	139.5313	4
+225-0022	Kurosuda	Kanagawa Ken	19	Yokohama Shi 	35.5679	139.5319	4
+225-0023	Obacho	Kanagawa Ken	19	Yokohama Shi 	35.5653	139.5356	4
+225-0024	Ichigaocho	Kanagawa Ken	19	Yokohama Shi 	35.5482	139.5431	
+225-0025	Kuroganecho	Kanagawa Ken	19	Yokohama Shi 	35.5647	139.5212	4
+225-0026	Mominokidai	Kanagawa Ken	19	Yokohama Shi 	35.5729	139.5249	4
+225-8501	Edacho	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+225-8502	Kuroganecho	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+225-8503	Kuroganecho	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+225-8508	Shinishikawa	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+225-8513	Ichigaocho	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+225-8525	Ichigaocho	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+225-8530	Shinishikawa	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+225-8535	Shinishikawa	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+225-8539	Utsukushigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+225-8550	Ichigaocho	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+225-8560	Ichigaocho	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+225-8585	Azamino	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+226-0000	Midori Ku	Kanagawa Ken	19	Yokohama Shi 	35.5057	139.566	
+226-0001	Higashihongocho	Kanagawa Ken	19	Yokohama Shi 	35.514	139.5767	4
+226-0002	Higashihongo	Kanagawa Ken	19	Yokohama Shi 	35.5078	139.5782	4
+226-0003	Kamoi	Kanagawa Ken	19	Yokohama Shi 	35.5053	139.5649	4
+226-0004	Kamoicho	Kanagawa Ken	19	Yokohama Shi 	35.4983	139.5675	
+226-0005	Takeyama	Kanagawa Ken	19	Yokohama Shi 	35.5057	139.566	4
+226-0006	Hakusan	Kanagawa Ken	19	Yokohama Shi 	35.5041	139.5548	4
+226-0012	Kamiyama	Kanagawa Ken	19	Yokohama Shi 	35.5047	139.5481	4
+226-0013	Terayamacho	Kanagawa Ken	19	Yokohama Shi 	35.5061	139.5396	4
+226-0014	Daimuracho	Kanagawa Ken	19	Yokohama Shi 	35.5099	139.5297	4
+226-0015	Mihocho	Kanagawa Ken	19	Yokohama Shi 	35.5094	139.5228	4
+226-0016	Kirigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5047	139.5481	4
+226-0017	Niiharucho	Kanagawa Ken	19	Yokohama Shi 	35.5159	139.5154	4
+226-0018	Nagatsutaminamidai	Kanagawa Ken	19	Yokohama Shi 	35.5047	139.5481	
+226-0019	Nakayama	Kanagawa Ken	19	Yokohama Shi 	35.5047	139.5481	
+226-0021	Kitahassakucho	Kanagawa Ken	19	Yokohama Shi 	35.5276	139.5396	4
+226-0022	Aotocho	Kanagawa Ken	19	Yokohama Shi 	35.5193	139.5464	4
+226-0023	Koyamacho	Kanagawa Ken	19	Yokohama Shi 	35.522	139.5349	4
+226-0024	Nishihassakucho	Kanagawa Ken	19	Yokohama Shi 	35.5296	139.5278	4
+226-0025	Tokaichibacho	Kanagawa Ken	19	Yokohama Shi 	35.5232	139.5165	4
+226-0026	Nagatsutacho	Kanagawa Ken	19	Yokohama Shi 	35.5204	139.4891	4
+226-0027	Nagatsuta	Kanagawa Ken	19	Yokohama Shi 	35.5326	139.4976	4
+226-0028	Ibukino	Kanagawa Ken	19	Yokohama Shi 	35.5301	139.5073	4
+226-0029	Morinodai	Kanagawa Ken	19	Yokohama Shi 	35.5093	139.533	4
+226-8501	Nagatsutacho	Kanagawa Ken	19	Yokohama Shi 	35.5155	139.5262	
+226-8502	Nagatsutacho	Kanagawa Ken	19	Yokohama Shi 	35.5155	139.5262	
+226-8503	Nagatsutacho	Kanagawa Ken	19	Yokohama Shi 	35.5155	139.5262	
+226-8507	Hakusan	Kanagawa Ken	19	Yokohama Shi 	35.5155	139.5262	
+226-8510	Nagatsutacho	Kanagawa Ken	19	Yokohama Shi 	35.5155	139.5262	
+226-8512	Nakayama	Kanagawa Ken	19	Yokohama Shi 	35.5155	139.5262	
+226-8525	Hakusan	Kanagawa Ken	19	Yokohama Shi 	35.5155	139.5262	
+226-8555	Tokaichibacho	Kanagawa Ken	19	Yokohama Shi 	35.5155	139.5262	
+226-8570	Terayamacho	Kanagawa Ken	19	Yokohama Shi 	35.5155	139.5262	
+227-0000	Aoba Ku	Kanagawa Ken	19	Yokohama Shi 	35.5501	139.5118	
+227-0031	Jikecho	Kanagawa Ken	19	Yokohama Shi 	35.5698	139.5062	4
+227-0032	Nariaicho	Kanagawa Ken	19	Yokohama Shi 	35.5643	139.5104	
+227-0033	Kamoshidacho	Kanagawa Ken	19	Yokohama Shi 	35.5606	139.5057	4
+227-0034	Katsuradai	Kanagawa Ken	19	Yokohama Shi 	35.5631	139.497	4
+227-0035	Sumiyoshidai	Kanagawa Ken	19	Yokohama Shi 	35.5535	139.4939	
+227-0036	Naracho	Kanagawa Ken	19	Yokohama Shi 	35.5621	139.4828	
+227-0037	Midoriyama	Kanagawa Ken	19	Yokohama Shi 	35.5682	139.4831	
+227-0038	Nara	Kanagawa Ken	19	Yokohama Shi 	35.5631	139.497	
+227-0041	Kamiyamotocho	Kanagawa Ken	19	Yokohama Shi 	35.5566	139.5267	4
+227-0042	Shimoyamotocho	Kanagawa Ken	19	Yokohama Shi 	35.5436	139.5386	4
+227-0043	Fujigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5513	139.5241	4
+227-0044	Moegino	Kanagawa Ken	19	Yokohama Shi 	35.5475	139.5231	4
+227-0045	Wakakusadai	Kanagawa Ken	19	Yokohama Shi 	35.5539	139.5063	4
+227-0046	Tachibanadai	Kanagawa Ken	19	Yokohama Shi 	35.5513	139.5241	4
+227-0047	Mitakedai	Kanagawa Ken	19	Yokohama Shi 	35.5552	139.5215	4
+227-0048	Kakinokidai	Kanagawa Ken	19	Yokohama Shi 	35.5511	139.5286	4
+227-0051	Chigusadai	Kanagawa Ken	19	Yokohama Shi 	35.5388	139.5334	4
+227-0052	Umegaoka	Kanagawa Ken	19	Yokohama Shi 	35.5354	139.5263	4
+227-0053	Satsukigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5318	139.5205	4
+227-0054	Shiratoridai	Kanagawa Ken	19	Yokohama Shi 	35.5352	139.5133	4
+227-0055	Tsutsujigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5384	139.5196	4
+227-0061	Sakuradai	Kanagawa Ken	19	Yokohama Shi 	35.5513	139.5156	4
+227-0062	Aobadai	Kanagawa Ken	19	Yokohama Shi 	35.5439	139.5067	4
+227-0063	Enokigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5409	139.5103	4
+227-0064	Tanacho	Kanagawa Ken	19	Yokohama Shi 	35.5386	139.5044	4
+227-0065	Ondacho	Kanagawa Ken	19	Yokohama Shi 	35.5434	139.4971	4
+227-0066	Akanedai	Kanagawa Ken	19	Yokohama Shi 	35.5439	139.5067	
+227-0067	Matsukazedai	Kanagawa Ken	19	Yokohama Shi 	35.5453	139.5061	4
+227-8501	Fujigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+227-8502	Kamoshidacho	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+227-8505	Fujigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+227-8508	Shiratoridai	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+227-8512	Umegaoka	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+227-8518	Fujigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+227-8522	Satsukigaoka	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+227-8540	Ondamachi	Kanagawa Ken	19	Yokohama Shi 	35.5589	139.524	
+220-8604	Nippombashi	Tokyo To	40	Chuo Ku	35.6699	139.777	

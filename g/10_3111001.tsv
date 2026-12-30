@@ -1,0 +1,898 @@
+PL	80-174	Otomin	Pomerania	82	Gdańsk County	54.3222	18.5147	6
+PL	80-180	Kowale	Pomerania	82	Gdańsk County	54.3104	18.5623	6
+PL	80-180	Jankowo Gdańskie	Pomerania	82	Gdańsk County	54.2938	18.5634	6
+PL	80-180	Borkowo	Pomerania	82	Gdańsk County	54.2992	18.5924	6
+PL	83-000	Radunica	Pomerania	82	Gdańsk County	54.2794	18.6546	6
+PL	83-000	Pruszcz Gdański	Pomerania	82	Gdańsk County	54.2591	18.652	6
+PL	83-000	Borzęcin	Pomerania	82	Gdańsk County	54.2444	18.574	6
+PL	83-000	Juszkowo	Pomerania	82	Gdańsk County	54.2598	18.6032	6
+PL	83-000	Wojanowo	Pomerania	82	Gdańsk County	54.2322	18.5977	6
+PL	83-000	Świńcz	Pomerania	82	Gdańsk County	54.2233	18.5823	6
+PL	83-000	Będzieszyn	Pomerania	82	Gdańsk County	54.2424	18.5996	6
+PL	83-000	Roszkowo	Pomerania	82	Gdańsk County	54.2562	18.6836	6
+PL	83-010	Rekcin	Pomerania	82	Gdańsk County	54.2416	18.5522	6
+PL	83-010	Arciszewo	Pomerania	82	Gdańsk County	54.2595	18.5649	6
+PL	83-010	Goszyn	Pomerania	82	Gdańsk County	54.2644	18.5356	6
+PL	83-010	Żuława	Pomerania	82	Gdańsk County	54.2337	18.5353	6
+PL	83-010	Rotmanka	Pomerania	82	Gdańsk County	54.2716	18.6088	6
+PL	83-010	Straszyn	Pomerania	82	Gdańsk County	54.2733	18.5734	6
+PL	83-010	Jagatowo	Pomerania	82	Gdańsk County	54.2177	18.5445	6
+PL	83-021	Krępiec	Pomerania	82	Gdańsk County	54.3098	18.706	6
+PL	83-021	Rokitnica	Pomerania	82	Gdańsk County	54.2685	18.6818	6
+PL	83-021	Dziewięć Włók	Pomerania	82	Gdańsk County	54.3117	18.7411	6
+PL	83-021	Lędowo	Pomerania	82	Gdańsk County	54.2644	18.7314	6
+PL	83-021	Mokry Dwór	Pomerania	82	Gdańsk County	54.2906	18.716	6
+PL	83-021	Przejazdowo	Pomerania	82	Gdańsk County	54.3265	18.7426	6
+PL	83-021	Wiślina	Pomerania	82	Gdańsk County	54.294	18.7237	6
+PL	83-022	Grabiny-Zameczek	Pomerania	82	Gdańsk County	54.2392	18.7498	6
+PL	83-022	Ostrowite	Pomerania	82	Gdańsk County	54.2035	18.7257	6
+PL	83-022	Wróblewo	Pomerania	82	Gdańsk County	54.2555	18.7481	6
+PL	83-031	Różyny	Pomerania	82	Gdańsk County	54.2021	18.6606	6
+PL	83-031	Łęgowo	Pomerania	82	Gdańsk County	54.2227	18.6439	6
+PL	83-031	Żukczyn	Pomerania	82	Gdańsk County	54.213	18.6038	6
+PL	83-031	Rusocin	Pomerania	82	Gdańsk County	54.2276	18.6236	6
+PL	83-031	Cieplewo	Pomerania	82	Gdańsk County	54.234	18.6477	6
+PL	83-031	Kleszczewko	Pomerania	82	Gdańsk County	54.2	18.6409	6
+PL	83-032	Żelisławki	Pomerania	82	Gdańsk County	54.1582	18.6505	6
+PL	83-032	Pszczółki	Pomerania	82	Gdańsk County	54.1724	18.6921	6
+PL	83-032	Rębielcz	Pomerania	82	Gdańsk County	54.1538	18.6685	6
+PL	83-032	Skowarcz	Pomerania	82	Gdańsk County	54.1885	18.6851	6
+PL	83-032	Kolnik	Pomerania	82	Gdańsk County	54.1558	18.7077	6
+PL	83-032	Ostrowite	Pomerania	82	Gdańsk County	54.1858	18.7097	6
+PL	83-032	Ulkowy	Pomerania	82	Gdańsk County	54.1775	18.6413	6
+PL	83-033	Gołębiewko	Pomerania	82	Gdańsk County	54.1188	18.5463	6
+PL	83-033	Klępiny	Pomerania	82	Gdańsk County	54.1604	18.614	6
+PL	83-033	Łaguszewo	Pomerania	82	Gdańsk County	54.1737	18.5941	6
+PL	83-033	Zła Wieś	Pomerania	82	Gdańsk County	54.1925	18.6042	6
+PL	83-033	Zaskoczyn	Pomerania	82	Gdańsk County	54.1929	18.4734	6
+PL	83-033	Pawłowo	Pomerania	82	Gdańsk County	54.135	18.4052	6
+PL	83-033	Mierzeszyn	Pomerania	82	Gdańsk County	54.1955	18.4255	6
+PL	83-033	Trąbki Wielkie	Pomerania	82	Gdańsk County	54.1735	18.5285	6
+PL	83-033	Kaczki	Pomerania	82	Gdańsk County	54.176	18.5678	6
+PL	83-033	Gołębiewo Średnie	Pomerania	82	Gdańsk County	54.1369	18.5395	6
+PL	83-033	Gołębiewo Wielkie	Pomerania	82	Gdańsk County	54.1507	18.5509	6
+PL	83-033	Kleszczewo	Pomerania	82	Gdańsk County	54.193	18.5147	6
+PL	83-033	Cząstkowo	Pomerania	82	Gdańsk County	54.1441	18.4372	6
+PL	83-033	Czerniewo	Pomerania	82	Gdańsk County	54.1776	18.4899	6
+PL	83-033	Czerniec	Pomerania	82	Gdańsk County	54.1786	18.483	6
+PL	83-033	Błotnia	Pomerania	82	Gdańsk County	54.1738	18.4037	6
+PL	83-033	Postołowo	Pomerania	82	Gdańsk County	54.1336	18.4721	6
+PL	83-033	Rościszewko	Pomerania	82	Gdańsk County	54.1298	18.5803	6
+PL	83-033	Rościszewo	Pomerania	82	Gdańsk County	54.1179	18.5644	6
+PL	83-033	Sobowidz	Pomerania	82	Gdańsk County	54.1442	18.599	6
+PL	83-034	Trąbki Wielkie	Pomerania	82	Gdańsk County	54.1739	18.5346	6
+PL	83-034	Trąbki Małe	Pomerania	82	Gdańsk County	54.1853	18.5709	6
+PL	83-034	Kleszczewo	Pomerania	82	Gdańsk County	54.1969	18.5169	6
+PL	83-034	Kaczki	Pomerania	82	Gdańsk County	54.1744	18.5626	6
+PL	83-034	Łaguszewo	Pomerania	82	Gdańsk County	54.1741	18.592	6
+PL	83-034	Zła Wieś	Pomerania	82	Gdańsk County	54.1929	18.6052	6
+PL	83-035	Kleszczewo	Pomerania	82	Gdańsk County	54.1889	18.5089	6
+PL	83-035	Kłodawa	Pomerania	82	Gdańsk County	54.2007	18.5852	6
+PL	83-035	Trąbki Wielkie	Pomerania	82	Gdańsk County	54.1756	18.5312	6
+PL	83-035	Zła Wieś	Pomerania	82	Gdańsk County	54.191	18.6032	6
+PL	83-041	Drzewina	Pomerania	82	Gdańsk County	54.1446	18.3872	6
+PL	83-041	Gromadzin	Pomerania	82	Gdańsk County	54.1836	18.3378	6
+PL	83-041	Huta Dolna	Pomerania	82	Gdańsk County	54.2308	18.3566	6
+PL	83-041	Zaskoczyn	Pomerania	82	Gdańsk County	54.1925	18.4766	6
+PL	83-041	Kaczki	Pomerania	82	Gdańsk County	54.1745	18.5604	6
+PL	83-041	Kozia Góra	Pomerania	82	Gdańsk County	54.2124	18.4089	6
+PL	83-041	Malentyn	Pomerania	82	Gdańsk County	54.2276	18.476	6
+PL	83-041	Mierzeszyn	Pomerania	82	Gdańsk County	54.1986	18.4181	6
+PL	83-041	Szklana Góra	Pomerania	82	Gdańsk County	54.2099	18.3879	6
+PL	83-041	Miłowo	Pomerania	82	Gdańsk County	54.1911	18.3809	6
+PL	83-041	Żuławka	Pomerania	82	Gdańsk County	54.2231	18.5042	6
+PL	83-041	Trąbki Wielkie	Pomerania	82	Gdańsk County	54.1763	18.5323	6
+PL	83-041	Olszanka	Pomerania	82	Gdańsk County	54.1632	18.3905	6
+PL	83-041	Pawłowo	Pomerania	82	Gdańsk County	54.1357	18.4094	6
+PL	83-041	Pomlewo	Pomerania	82	Gdańsk County	54.2255	18.3764	6
+PL	83-041	Postołowo	Pomerania	82	Gdańsk County	54.1304	18.4638	6
+PL	83-041	Warcz	Pomerania	82	Gdańsk County	54.2065	18.4829	6
+PL	83-041	Przywidz	Pomerania	82	Gdańsk County	54.1945	18.3186	6
+PL	83-041	Domachowo	Pomerania	82	Gdańsk County	54.2111	18.4625	6
+PL	83-041	Częstocin	Pomerania	82	Gdańsk County	54.2077	18.239	6
+PL	83-041	Błotnia	Pomerania	82	Gdańsk County	54.1755	18.4019	6
+PL	83-041	Borowina	Pomerania	82	Gdańsk County	54.1631	18.29	6
+PL	83-041	Sucha Huta	Pomerania	82	Gdańsk County	54.1485	18.3487	6
+PL	83-041	Łaguszewo	Pomerania	82	Gdańsk County	54.1725	18.5922	6
+PL	83-041	Czerniewo	Pomerania	82	Gdańsk County	54.1746	18.4862	6
+PL	83-041	Kleszczewo	Pomerania	82	Gdańsk County	54.1897	18.5161	6
+PL	83-042	Pawłowo	Pomerania	82	Gdańsk County	54.1469	18.4365	6
+PL	83-042	Mierzeszyn	Pomerania	82	Gdańsk County	54.2082	18.4188	6
+PL	83-042	Postołowo	Pomerania	82	Gdańsk County	54.1306	18.4642	6
+PL	83-042	Graniczna Wieś	Pomerania	82	Gdańsk County	54.16	18.4545	6
+PL	83-042	Ełganowo	Pomerania	82	Gdańsk County	54.1516	18.492	6
+PL	83-042	Domachowo	Pomerania	82	Gdańsk County	54.2102	18.4587	6
+PL	83-042	Cząstkowo	Pomerania	82	Gdańsk County	54.1448	18.4397	6
+PL	83-042	Czerniewo	Pomerania	82	Gdańsk County	54.1739	18.4883	6
+PL	83-042	Czerniec	Pomerania	82	Gdańsk County	54.1767	18.481	6
+PL	83-042	Błotnia	Pomerania	82	Gdańsk County	54.1808	18.4067	6
+PL	83-047	Piekło Dolne	Pomerania	82	Gdańsk County	54.1875	18.303	6
+PL	83-047	Nowa Wieś Przywidzka	Pomerania	82	Gdańsk County	54.2326	18.2698	6
+PL	83-047	Miłowo	Pomerania	82	Gdańsk County	54.1903	18.3842	6
+PL	83-047	Michalin	Pomerania	82	Gdańsk County	54.2272	18.2955	6
+PL	83-047	Marszewska Kolonia	Pomerania	82	Gdańsk County	54.2631	18.3928	6
+PL	83-047	Przywidz	Pomerania	82	Gdańsk County	54.1952	18.3172	6
+PL	83-047	Roztoka	Pomerania	82	Gdańsk County	54.219	18.2542	6
+PL	83-047	Stara Huta	Pomerania	82	Gdańsk County	54.2031	18.2809	6
+PL	83-047	Huta Dolna	Pomerania	82	Gdańsk County	54.2323	18.3325	6
+PL	83-047	Borowina	Pomerania	82	Gdańsk County	54.1655	18.2877	6
+PL	83-047	Trzepowo	Pomerania	82	Gdańsk County	54.1752	18.2637	6
+PL	83-047	Ząbrsko Górne	Pomerania	82	Gdańsk County	54.2494	18.3428	6
+PL	83-047	Huta Górna	Pomerania	82	Gdańsk County	54.2232	18.3329	6
+PL	83-047	Czarna Huta	Pomerania	82	Gdańsk County	54.1977	18.2622	6
+PL	83-047	Kierzkowo	Pomerania	82	Gdańsk County	54.1664	18.339	6
+PL	83-047	Bliziny	Pomerania	82	Gdańsk County	54.1763	18.3605	6
+PL	83-047	Klonowo Dolne	Pomerania	82	Gdańsk County	54.2159	18.3067	6
+PL	83-047	Pomlewo	Pomerania	82	Gdańsk County	54.2252	18.3714	6
+PL	83-047	Piekło Górne	Pomerania	82	Gdańsk County	54.1732	18.3107	6
+PL	83-047	Częstocin	Pomerania	82	Gdańsk County	54.2026	18.2381	6
+PL	83-047	Klonowo Górne	Pomerania	82	Gdańsk County	54.2126	18.2828	6
+PL	83-047	Majdany	Pomerania	82	Gdańsk County	54.2393	18.2968	6
+PL	83-047	Marszewo	Pomerania	82	Gdańsk County	54.2522	18.3642	6
+PL	83-047	Marszewska Góra	Pomerania	82	Gdańsk County	54.2449	18.3643	6
+PL	83-047	Gromadzin	Pomerania	82	Gdańsk County	54.1875	18.3349	6
+PL	83-047	Jodłowno	Pomerania	82	Gdańsk County	54.2475	18.3856	6
+PL	83-050	Buszkowy	Pomerania	82	Gdańsk County	54.2314	18.4382	6
+PL	83-050	Bielkowo	Pomerania	82	Gdańsk County	54.2719	18.4954	6
+PL	83-050	Babidół	Pomerania	82	Gdańsk County	54.2624	18.4441	6
+PL	83-050	Łapino	Pomerania	82	Gdańsk County	54.2865	18.4441	6
+PL	83-050	Pręgowo	Pomerania	82	Gdańsk County	54.2514	18.4777	6
+PL	83-050	Ostróżki	Pomerania	82	Gdańsk County	54.2435	18.4613	6
+PL	83-050	Lublewo Gdańskie	Pomerania	82	Gdańsk County	54.2846	18.5005	6
+PL	83-050	Lisewiec	Pomerania	82	Gdańsk County	54.2397	18.4929	6
+PL	83-050	Kolbudy	Pomerania	82	Gdańsk County	54.2705	18.4705	6
+PL	83-050	Czapielsk	Pomerania	82	Gdańsk County	54.2684	18.4148	6
+PL	83-050	Bąkowo	Pomerania	82	Gdańsk County	54.2959	18.5389	6
+PL	83-050	Bielkówko	Pomerania	82	Gdańsk County	54.2592	18.5093	6
+PL	83-209	Rościszewo	Pomerania	82	Gdańsk County	54.1161	18.5648	6
+PL	83-209	Gołębiewko	Pomerania	82	Gdańsk County	54.1213	18.5432	6
+PL	80-298	Leźno	Pomerania	82	Powiat kartuski	54.3481	18.4358	6
+PL	80-298	Czaple	Pomerania	82	Powiat kartuski	54.3623	18.4329	6
+PL	83-300	Kosy	Pomerania	82	Powiat kartuski	54.3187	18.1556	6
+PL	83-300	Prokowo	Pomerania	82	Powiat kartuski	54.3604	18.1685	6
+PL	83-300	Smętowo Chmieleńskie	Pomerania	82	Powiat kartuski	54.3025	18.1445	6
+PL	83-300	Grzybno	Pomerania	82	Powiat kartuski	54.3554	18.2168	6
+PL	83-300	Kartuzy	Pomerania	82	Powiat kartuski	54.3327	18.1941	6
+PL	83-300	Łapalice	Pomerania	82	Powiat kartuski	54.3446	18.141	6
+PL	83-304	Brzeziny	Pomerania	82	Powiat kartuski	54.3749	18.231	6
+PL	83-304	Kobysewo	Pomerania	82	Powiat kartuski	54.3571	18.259	6
+PL	83-304	Młynek	Pomerania	82	Powiat kartuski	54.3679	18.3013	6
+PL	83-304	Osowa Góra	Pomerania	82	Powiat kartuski	54.3672	18.2536	6
+PL	83-304	Smołdzino	Pomerania	82	Powiat kartuski	54.3547	18.3051	6
+PL	83-305	Osowa Góra	Pomerania	82	Powiat kartuski	54.3676	18.2529	6
+PL	83-305	Brzeziny	Pomerania	82	Powiat kartuski	54.3735	18.2269	6
+PL	83-305	Gliniewo	Pomerania	82	Powiat kartuski	54.3719	18.233	6
+PL	83-305	Młynek	Pomerania	82	Powiat kartuski	54.3703	18.3047	6
+PL	83-307	Kiełpino	Pomerania	82	Powiat kartuski	54.2931	18.2256	6
+PL	83-307	Somonino	Pomerania	82	Powiat kartuski	54.288	18.2048	6
+PL	83-311	Goręczyno	Pomerania	82	Powiat kartuski	54.269	18.1639	6
+PL	83-311	Ramleje	Pomerania	82	Powiat kartuski	54.2785	18.1327	6
+PL	83-311	Rąty	Pomerania	82	Powiat kartuski	54.2531	18.1554	6
+PL	83-312	Egiertowo	Pomerania	82	Powiat kartuski	54.2397	18.1989	6
+PL	83-312	Połęczyno	Pomerania	82	Powiat kartuski	54.2067	18.2181	6
+PL	83-312	Kamela	Pomerania	82	Powiat kartuski	54.2257	18.2365	6
+PL	83-312	Starkowa Huta	Pomerania	82	Powiat kartuski	54.2261	18.1801	6
+PL	83-312	Borcz	Pomerania	82	Powiat kartuski	54.2694	18.2843	6
+PL	83-312	Wyczechowo	Pomerania	82	Powiat kartuski	54.267	18.2525	6
+PL	83-312	Hopowo	Pomerania	82	Powiat kartuski	54.2585	18.2335	6
+PL	83-314	Sławki	Pomerania	82	Powiat kartuski	54.2544	18.1835	6
+PL	83-314	Ostrzyce	Pomerania	82	Powiat kartuski	54.2521	18.1355	6
+PL	83-314	Somonino	Pomerania	82	Powiat kartuski	54.2749	18.2024	6
+PL	83-315	Drozdowo	Pomerania	82	Powiat kartuski	54.2111	18.1375	6
+PL	83-315	Kaplica	Pomerania	82	Powiat kartuski	54.2092	18.1776	6
+PL	83-315	Piotrowo	Pomerania	82	Powiat kartuski	54.194	18.1461	6
+PL	83-315	Rybaki	Pomerania	82	Powiat kartuski	54.2249	18.1447	6
+PL	83-324	Grzybno	Pomerania	82	Powiat kartuski	54.3679	18.2155	6
+PL	83-330	Babi Dół	Pomerania	82	Powiat kartuski	54.2997	18.3112	6
+PL	83-330	Glincz	Pomerania	82	Powiat kartuski	54.3189	18.3466	6
+PL	83-330	Rutki	Pomerania	82	Powiat kartuski	54.3312	18.3404	6
+PL	83-330	Żukowo	Pomerania	82	Powiat kartuski	54.3484	18.3593	6
+PL	83-330	Lniska	Pomerania	82	Powiat kartuski	54.3385	18.4064	6
+PL	83-330	Otomino	Pomerania	82	Powiat kartuski	54.3271	18.3778	6
+PL	83-330	Pępowo	Pomerania	82	Powiat kartuski	54.3717	18.3891	6
+PL	83-330	Skrzeszewo	Pomerania	82	Powiat kartuski	54.291	18.3465	6
+PL	83-330	Sitno	Pomerania	82	Powiat kartuski	54.336	18.299	6
+PL	83-330	Małkowo	Pomerania	82	Powiat kartuski	54.3716	18.343	6
+PL	83-330	Borkowo	Pomerania	82	Powiat kartuski	54.3333	18.3242	6
+PL	83-331	Niestępowo	Pomerania	82	Powiat kartuski	54.3204	18.4299	6
+PL	83-331	Sulmin	Pomerania	82	Powiat kartuski	54.3136	18.4752	6
+PL	83-331	Łapino Kartuskie	Pomerania	82	Powiat kartuski	54.2879	18.4211	6
+PL	83-331	Widlino	Pomerania	82	Powiat kartuski	54.3008	18.4426	6
+PL	83-331	Przyjaźń	Pomerania	82	Powiat kartuski	54.3059	18.3922	6
+PL	83-332	Borowo	Pomerania	82	Powiat kartuski	54.3206	18.2928	6
+PL	83-332	Dzierżążno	Pomerania	82	Powiat kartuski	54.3187	18.2642	6
+PL	83-332	Mezowo	Pomerania	82	Powiat kartuski	54.3077	18.2551	6
+PL	83-332	Kaliska	Pomerania	82	Powiat kartuski	54.3397	18.24	6
+PL	83-403	Sztofrowa Huta	Pomerania	82	Powiat kościerski	54.176	18.218	6
+PL	83-403	Szpon	Pomerania	82	Powiat kościerski	54.1839	18.2094	6
+PL	83-403	Jasiowa Huta	Pomerania	82	Powiat kościerski	54.1719	18.1946	6
+PL	83-403	Grabówko	Pomerania	82	Powiat kościerski	54.1497	18.1754	6
+PL	83-403	Grabowska Huta	Pomerania	82	Powiat kościerski	54.1848	18.1738	6
+PL	83-403	Grabowo Kościerskie	Pomerania	82	Powiat kościerski	54.1659	18.1459	6
+PL	83-404	Olszowy Kierz	Pomerania	82	Powiat kościerski	54.1186	18.2411	6
+PL	83-404	Liniewko Kaszubskie	Pomerania	82	Powiat kościerski	54.1176	18.1951	6
+PL	83-404	Liniewko Kościerskie	Pomerania	82	Powiat kościerski	54.0994	18.1819	6
+PL	83-404	Lubieszynek	Pomerania	82	Powiat kościerski	54.1208	18.2076	6
+PL	83-404	Nowa Karczma	Pomerania	82	Powiat kościerski	54.1345	18.2044	6
+PL	83-404	Skrzydłowo	Pomerania	82	Powiat kościerski	54.1292	18.269	6
+PL	83-404	Skrzydłówko	Pomerania	82	Powiat kościerski	54.1292	18.2489	6
+PL	83-404	Szumleś Królewski	Pomerania	82	Powiat kościerski	54.1579	18.2438	6
+PL	83-404	Szumleś Szlachecki	Pomerania	82	Powiat kościerski	54.1473	18.2489	6
+PL	83-404	Zielona Wieś	Pomerania	82	Powiat kościerski	54.1286	18.1879	6
+PL	83-404	Zimne Zdroje	Pomerania	82	Powiat kościerski	54.1198	18.2347	6
+PL	83-412	Stefanowo	Pomerania	82	Powiat kościerski	54.0592	18.2861	6
+PL	83-412	Liniewo	Pomerania	82	Powiat kościerski	54.0779	18.2232	6
+PL	83-412	Milonki	Pomerania	82	Powiat kościerski	54.0457	18.2836	6
+PL	83-412	Stary Wiec	Pomerania	82	Powiat kościerski	54.089	18.325	6
+PL	83-412	Deka	Pomerania	82	Powiat kościerski	54.0583	18.3373	6
+PL	83-412	Głodowo	Pomerania	82	Powiat kościerski	54.0716	18.3212	6
+PL	83-412	Iłownica	Pomerania	82	Powiat kościerski	54.0684	18.2677	6
+PL	83-412	Mestwinowo	Pomerania	82	Powiat kościerski	54.0493	18.3098	6
+PL	83-420	Sobącz	Pomerania	82	Powiat kościerski	54.069	18.1547	6
+PL	83-420	Orle	Pomerania	82	Powiat kościerski	54.0527	18.2113	6
+PL	83-420	Lubieszynek	Pomerania	82	Powiat kościerski	54.101	18.2101	6
+PL	83-420	Liniewo	Pomerania	82	Powiat kościerski	54.0784	18.2199	6
+PL	83-420	Liniewskie Góry	Pomerania	82	Powiat kościerski	54.0858	18.2158	6
+PL	83-420	Lubieszyn	Pomerania	82	Powiat kościerski	54.1062	18.237	6
+PL	83-420	Bukowe Pole	Pomerania	82	Powiat kościerski	54.0817	18.1562	6
+PL	83-420	Garczyn	Pomerania	82	Powiat kościerski	54.0447	18.2417	6
+PL	83-420	Płachty	Pomerania	82	Powiat kościerski	54.0881	18.254	6
+PL	83-420	Równe	Pomerania	82	Powiat kościerski	54.0519	18.1678	6
+PL	83-420	Chrztowo	Pomerania	82	Powiat kościerski	54.0587	18.1478	6
+PL	83-421	Guzy	Pomerania	82	Powiat kościerski	54.1399	18.3143	6
+PL	83-421	Chrósty Wysińskie	Pomerania	82	Powiat kościerski	54.1235	18.295	6
+PL	83-421	Rymanowiec	Pomerania	82	Powiat kościerski	54.1248	18.3179	6
+PL	83-421	Wysin	Pomerania	82	Powiat kościerski	54.1028	18.2868	6
+PL	83-421	Szatarpy	Pomerania	82	Powiat kościerski	54.139	18.2883	6
+PL	83-422	Nowy Barkoczyn	Pomerania	82	Powiat kościerski	54.102	18.1328	6
+PL	83-422	Lubań	Pomerania	82	Powiat kościerski	54.1185	18.1612	6
+PL	83-430	Chwarzno	Pomerania	82	Powiat kościerski	53.9691	18.1813	6
+PL	83-430	Chwarzenko	Pomerania	82	Powiat kościerski	54.0055	18.1275	6
+PL	83-430	Bożepole Szlacheckie	Pomerania	82	Powiat kościerski	53.9778	18.2303	6
+PL	83-430	Zamek Kiszewski	Pomerania	82	Powiat kościerski	53.9864	18.1932	6
+PL	83-430	Wygonin	Pomerania	82	Powiat kościerski	53.9603	18.1279	6
+PL	83-430	Wilcze Błota Kościerskie	Pomerania	82	Powiat kościerski	54.0145	18.1773	6
+PL	83-430	Strzelki	Pomerania	82	Powiat kościerski	54.0044	18.1893	6
+PL	83-430	Struga	Pomerania	82	Powiat kościerski	53.9673	18.2574	6
+PL	83-430	Stare Polaszki	Pomerania	82	Powiat kościerski	54.0315	18.1888	6
+PL	83-430	Stara Kiszewa	Pomerania	82	Powiat kościerski	53.9871	18.1635	6
+PL	83-430	Pałubin	Pomerania	82	Powiat kościerski	53.9934	18.2175	6
+PL	83-430	Nowe Polaszki	Pomerania	82	Powiat kościerski	54.0369	18.1316	6
+PL	83-430	Lipy	Pomerania	82	Powiat kościerski	53.9572	18.2283	6
+PL	83-430	Kobyle	Pomerania	82	Powiat kościerski	54.0142	18.263	6
+PL	83-430	Górne Maliki	Pomerania	82	Powiat kościerski	53.9835	18.2552	6
+PL	83-430	Góra-Nowy Dworzec	Pomerania	82	Powiat kościerski	54.0004	18.3272	6
+PL	83-430	Góra	Pomerania	82	Powiat kościerski	53.9772	18.2798	6
+PL	83-430	Dolne Maliki	Pomerania	82	Powiat kościerski	53.9974	18.2551	6
+PL	83-430	Czerniki	Pomerania	82	Powiat kościerski	54.0115	18.2239	6
+PL	83-115	Brzeźno Wielkie	Pomerania	82	Powiat starogardzki	53.9906	18.6471	6
+PL	83-115	Zduny	Pomerania	82	Powiat starogardzki	54.0127	18.626	6
+PL	83-130	Klonówka	Pomerania	82	Powiat starogardzki	53.9664	18.6462	6
+PL	83-200	Koteże	Pomerania	82	Powiat starogardzki	53.9278	18.4947	6
+PL	83-200	Nowa Wieś Rzeczna	Pomerania	82	Powiat starogardzki	53.9623	18.4859	6
+PL	83-200	Sumin	Pomerania	82	Powiat starogardzki	53.9161	18.4519	6
+PL	83-200	Krąg	Pomerania	82	Powiat starogardzki	53.9998	18.4505	6
+PL	83-200	Rokocin	Pomerania	82	Powiat starogardzki	53.9414	18.4719	6
+PL	83-200	Szpęgawsk	Pomerania	82	Powiat starogardzki	54.0025	18.606	6
+PL	83-200	Sucumin	Pomerania	82	Powiat starogardzki	53.9366	18.4306	6
+PL	83-200	Rywałd	Pomerania	82	Powiat starogardzki	53.9827	18.6066	6
+PL	83-200	Starogard Gdański	Pomerania	82	Powiat starogardzki	53.9655	18.5187	6
+PL	83-200	Żabno	Pomerania	82	Powiat starogardzki	53.9839	18.4786	6
+PL	83-200	Linowiec	Pomerania	82	Powiat starogardzki	54.0145	18.4977	6
+PL	83-200	Okole	Pomerania	82	Powiat starogardzki	53.999	18.4819	6
+PL	83-200	Stary Las	Pomerania	82	Powiat starogardzki	53.958	18.4401	6
+PL	83-206	Lipia Góra Mała	Pomerania	82	Powiat starogardzki	54.0062	18.4189	6
+PL	83-206	Wałdówko	Pomerania	82	Powiat starogardzki	54.0155	18.4059	6
+PL	83-206	Zawada	Pomerania	82	Powiat starogardzki	54.0059	18.36	6
+PL	83-206	Zblewo	Pomerania	82	Powiat starogardzki	53.9378	18.3219	6
+PL	83-206	Bytonia	Pomerania	82	Powiat starogardzki	53.9173	18.2747	6
+PL	83-206	Jezierce	Pomerania	82	Powiat starogardzki	53.9923	18.3587	6
+PL	83-206	Kleszczewo Kościerskie	Pomerania	82	Powiat starogardzki	53.9955	18.3896	6
+PL	83-206	Królewski Bukowiec	Pomerania	82	Powiat starogardzki	54.0188	18.4309	6
+PL	83-206	Pinczyn	Pomerania	82	Powiat starogardzki	53.9622	18.3485	6
+PL	83-206	Semlin	Pomerania	82	Powiat starogardzki	53.9821	18.3963	6
+PL	83-207	Ciecholewy	Pomerania	82	Powiat starogardzki	54.0297	18.5702	6
+PL	83-207	Janin	Pomerania	82	Powiat starogardzki	54.0331	18.5193	6
+PL	83-207	Kokoszkowy	Pomerania	82	Powiat starogardzki	53.9949	18.53	6
+PL	83-208	Zelgoszcz	Pomerania	82	Powiat starogardzki	53.8312	18.4362	6
+PL	83-209	Demlin	Pomerania	82	Powiat starogardzki	54.0872	18.523	6
+PL	83-209	Godziszewo	Pomerania	82	Powiat starogardzki	54.0971	18.5576	6
+PL	83-209	Marianka	Pomerania	82	Powiat starogardzki	54.0977	18.5841	6
+PL	83-209	Nowe Gołębiewko	Pomerania	82	Powiat starogardzki	54.1009	18.5272	6
+PL	83-209	Siwiałka	Pomerania	82	Powiat starogardzki	54.0785	18.5512	6
+PL	83-209	Mirowo Duże	Pomerania	82	Powiat starogardzki	54.116	18.5133	6
+PL	83-209	Trzcińsk	Pomerania	82	Powiat starogardzki	54.0517	18.5373	6
+PL	83-210	Piesienica	Pomerania	82	Powiat starogardzki	53.9594	18.4065	6
+PL	83-210	Pałubinek	Pomerania	82	Powiat starogardzki	53.9678	18.3061	6
+PL	83-210	Stara Lipa	Pomerania	82	Powiat starogardzki	53.9494	18.2451	6
+PL	83-210	Trzosowo	Pomerania	82	Powiat starogardzki	53.9276	18.2559	6
+PL	83-210	Zblewo	Pomerania	82	Powiat starogardzki	53.9351	18.3233	6
+PL	83-210	Miradowo	Pomerania	82	Powiat starogardzki	53.938	18.3833	6
+PL	83-210	Lipski Młyn	Pomerania	82	Powiat starogardzki	53.9548	18.2616	6
+PL	83-210	Cis	Pomerania	82	Powiat starogardzki	53.9383	18.2568	6
+PL	83-210	Bytonia	Pomerania	82	Powiat starogardzki	53.9219	18.2804	6
+PL	83-210	Borzechowo	Pomerania	82	Powiat starogardzki	53.8822	18.3275	6
+PL	83-210	Białachówko	Pomerania	82	Powiat starogardzki	53.9151	18.3648	6
+PL	83-210	Białachowo	Pomerania	82	Powiat starogardzki	53.9153	18.3481	6
+PL	83-210	Pinczyn	Pomerania	82	Powiat starogardzki	53.9634	18.3534	6
+PL	83-211	Kolincz	Pomerania	82	Powiat starogardzki	53.9601	18.5979	6
+PL	83-211	Owidz	Pomerania	82	Powiat starogardzki	53.9523	18.5727	6
+PL	83-211	Janowo	Pomerania	82	Powiat starogardzki	53.9438	18.5517	6
+PL	83-211	Barchnowy	Pomerania	82	Powiat starogardzki	53.9421	18.5873	6
+PL	83-211	Jabłowo	Pomerania	82	Powiat starogardzki	53.9254	18.5826	6
+PL	83-211	Lipinki Szlacheckie	Pomerania	82	Powiat starogardzki	53.9274	18.6082	6
+PL	83-212	Lipinki Królewskie	Pomerania	82	Powiat starogardzki	53.8866	18.4801	6
+PL	83-212	Dąbrówka	Pomerania	82	Powiat starogardzki	53.9183	18.522	6
+PL	83-212	Wysoka	Pomerania	82	Powiat starogardzki	53.8747	18.4961	6
+PL	83-212	Smoląg	Pomerania	82	Powiat starogardzki	53.8919	18.5896	6
+PL	83-212	Grabowiec	Pomerania	82	Powiat starogardzki	53.9045	18.5997	6
+PL	83-212	Jabłówko	Pomerania	82	Powiat starogardzki	53.9081	18.5702	6
+PL	83-212	Grabowo	Pomerania	82	Powiat starogardzki	53.8441	18.5823	6
+PL	83-212	Bobowo	Pomerania	82	Powiat starogardzki	53.8818	18.5561	6
+PL	83-213	Czarnylas	Pomerania	82	Powiat starogardzki	53.8393	18.4898	6
+PL	83-213	Pączewo	Pomerania	82	Powiat starogardzki	53.8474	18.5314	6
+PL	83-213	Wolental	Pomerania	82	Powiat starogardzki	53.8253	18.5316	6
+PL	83-220	Ryzowie	Pomerania	82	Powiat starogardzki	53.7873	18.5396	6
+PL	83-220	Zajączek	Pomerania	82	Powiat starogardzki	53.7889	18.4703	6
+PL	83-220	Wybudowanie Wielbrandowskie	Pomerania	82	Powiat starogardzki	53.8038	18.5414	6
+PL	83-220	Wielki Bukowiec	Pomerania	82	Powiat starogardzki	53.8189	18.4694	6
+PL	83-220	Wielbrandowo	Pomerania	82	Powiat starogardzki	53.8166	18.5717	6
+PL	83-220	Skórcz	Pomerania	82	Powiat starogardzki	53.7925	18.5217	6
+PL	83-220	Pólko	Pomerania	82	Powiat starogardzki	53.8325	18.5582	6
+PL	83-220	Nowy Bukowiec	Pomerania	82	Powiat starogardzki	53.8039	18.4725	6
+PL	83-220	Mieliczki	Pomerania	82	Powiat starogardzki	53.7723	18.5335	6
+PL	83-220	Drewniaczki	Pomerania	82	Powiat starogardzki	53.8059	18.4491	6
+PL	83-220	Czarne	Pomerania	82	Powiat starogardzki	53.7642	18.5204	6
+PL	83-220	Cisiny	Pomerania	82	Powiat starogardzki	53.7633	18.3588	6
+PL	83-220	Boraszewo	Pomerania	82	Powiat starogardzki	53.7979	18.4935	6
+PL	83-220	Bojanowo	Pomerania	82	Powiat starogardzki	53.7987	18.4271	6
+PL	83-220	Kranek	Pomerania	82	Powiat starogardzki	53.8089	18.5068	6
+PL	83-221	Szlaga	Pomerania	82	Powiat starogardzki	53.75	18.3954	6
+PL	83-221	Wierzbiny	Pomerania	82	Powiat starogardzki	53.7549	18.4476	6
+PL	83-221	Lipinki Królewskie	Pomerania	82	Powiat starogardzki	53.8866	18.4788	6
+PL	83-221	Głuche	Pomerania	82	Powiat starogardzki	53.769	18.4849	6
+PL	83-221	Karszanek	Pomerania	82	Powiat starogardzki	53.7517	18.4741	6
+PL	83-221	Kasparus (osada leśna)	Pomerania	82	Powiat starogardzki	53.7552	18.3413	6
+PL	83-221	Gęby	Pomerania	82	Powiat starogardzki	53.7521	18.3671	6
+PL	83-221	Długie	Pomerania	82	Powiat starogardzki	53.7749	18.3463	6
+PL	83-221	Cisiny	Pomerania	82	Powiat starogardzki	53.7633	18.3602	6
+PL	83-224	Mały Bukowiec	Pomerania	82	Powiat starogardzki	53.8787	18.2849	6
+PL	83-224	Pazda	Pomerania	82	Powiat starogardzki	53.8811	18.3148	6
+PL	83-224	Radziejewo	Pomerania	82	Powiat starogardzki	53.9158	18.4012	6
+PL	83-224	Borzechowo	Pomerania	82	Powiat starogardzki	53.8907	18.3567	6
+PL	83-224	Bytonia	Pomerania	82	Powiat starogardzki	53.9226	18.2833	6
+PL	83-224	Jeziornik	Pomerania	82	Powiat starogardzki	53.8848	18.3855	6
+PL	83-224	Wirty	Pomerania	82	Powiat starogardzki	53.9026	18.3809	6
+PL	83-225	Barłożno	Pomerania	82	Powiat starogardzki	53.7869	18.6098	6
+PL	83-225	Miryce	Pomerania	82	Powiat starogardzki	53.7804	18.5696	6
+PL	83-225	Mirotki	Pomerania	82	Powiat starogardzki	53.7613	18.5794	6
+PL	83-230	Kościelna Jania	Pomerania	82	Powiat starogardzki	53.7534	18.6054	6
+PL	83-230	Smarzewo	Pomerania	82	Powiat starogardzki	53.7568	18.7083	6
+PL	83-230	Bobrowiec	Pomerania	82	Powiat starogardzki	53.7633	18.6548	6
+PL	83-236	Tomaszewo	Pomerania	82	Powiat starogardzki	54.0041	18.3393	6
+PL	83-236	Pogódki	Pomerania	82	Powiat starogardzki	54.0261	18.3213	6
+PL	83-236	Barka	Pomerania	82	Powiat starogardzki	54.0372	18.4016	6
+PL	83-236	Malary	Pomerania	82	Powiat starogardzki	54.047	18.361	6
+PL	83-236	Koźmin	Pomerania	82	Powiat starogardzki	54.0068	18.305	6
+PL	83-236	Jastrzębce	Pomerania	82	Powiat starogardzki	54.0457	18.3257	6
+PL	83-236	Jaroszewy	Pomerania	82	Powiat starogardzki	54.0266	18.3621	6
+PL	83-240	Budy	Pomerania	82	Powiat starogardzki	53.8778	18.4429	6
+PL	83-240	Bietowo	Pomerania	82	Powiat starogardzki	53.8693	18.3949	6
+PL	83-240	Baby	Pomerania	82	Powiat starogardzki	53.8335	18.2949	6
+PL	83-240	Osowo Leśne	Pomerania	82	Powiat starogardzki	53.8599	18.3231	6
+PL	83-240	Ocypel	Pomerania	82	Powiat starogardzki	53.8095	18.3118	6
+PL	83-240	Mermet	Pomerania	82	Powiat starogardzki	53.7841	18.3496	6
+PL	83-240	Lubichowo	Pomerania	82	Powiat starogardzki	53.852	18.402	6
+PL	83-240	Lipinki Królewskie	Pomerania	82	Powiat starogardzki	53.8852	18.4774	6
+PL	83-240	Lasek	Pomerania	82	Powiat starogardzki	53.7824	18.4339	6
+PL	83-240	Krępki	Pomerania	82	Powiat starogardzki	53.8217	18.3399	6
+PL	83-240	Krępka	Pomerania	82	Powiat starogardzki	53.8125	18.3333	6
+PL	83-240	Mościska	Pomerania	82	Powiat starogardzki	53.861	18.435	6
+PL	83-240	Młynki	Pomerania	82	Powiat starogardzki	53.8452	18.3589	6
+PL	83-240	Sowi Dół	Pomerania	82	Powiat starogardzki	53.8557	18.2702	6
+PL	83-240	Zielona Góra	Pomerania	82	Powiat starogardzki	53.8786	18.4653	6
+PL	83-240	Wilcze Błota	Pomerania	82	Powiat starogardzki	53.8251	18.4032	6
+PL	83-240	Smolniki	Pomerania	82	Powiat starogardzki	53.7671	18.422	6
+PL	83-240	Wdecki Młyn	Pomerania	82	Powiat starogardzki	53.7806	18.397	6
+PL	83-240	Wda	Pomerania	82	Powiat starogardzki	53.7973	18.3957	6
+PL	83-240	Szteklin	Pomerania	82	Powiat starogardzki	53.8952	18.4154	6
+PL	83-242	Osieczna	Pomerania	82	Powiat starogardzki	53.7696	18.202	6
+PL	83-242	Zdrójno	Pomerania	82	Powiat starogardzki	53.7509	18.2613	6
+PL	83-242	Osieczna-Wybudowanie	Pomerania	82	Powiat starogardzki	53.7574	18.1744	6
+PL	83-243	Jastrzębie	Pomerania	82	Powiat starogardzki	53.8251	18.1321	6
+PL	83-243	Klaniny	Pomerania	82	Powiat starogardzki	53.828	18.2028	6
+PL	83-243	Leśny Dwór	Pomerania	82	Powiat starogardzki	53.7988	18.1795	6
+PL	83-243	Małe Krówno	Pomerania	82	Powiat starogardzki	53.7614	18.2036	6
+PL	83-243	Nowy Dwór	Pomerania	82	Powiat starogardzki	53.778	18.2898	6
+PL	83-243	Osówek	Pomerania	82	Powiat starogardzki	53.7809	18.1397	6
+PL	83-243	Owcze Błota	Pomerania	82	Powiat starogardzki	53.7994	18.2033	6
+PL	83-243	Starzyska	Pomerania	82	Powiat starogardzki	53.7884	18.1654	6
+PL	83-243	Zimne Zdroje	Pomerania	82	Powiat starogardzki	53.8226	18.1597	6
+PL	83-243	Cisiny	Pomerania	82	Powiat starogardzki	53.7629	18.3604	6
+PL	83-250	Krabusin	Pomerania	82	Powiat starogardzki	54.0956	18.4303	6
+PL	83-250	Kamierowo	Pomerania	82	Powiat starogardzki	54.0935	18.4659	6
+PL	83-250	Wilcze Góry	Pomerania	82	Powiat starogardzki	54.0961	18.4372	6
+PL	83-250	Wilki	Pomerania	82	Powiat starogardzki	54.0916	18.3996	6
+PL	83-250	Więckowy	Pomerania	82	Powiat starogardzki	54.0577	18.3876	6
+PL	83-250	Rusia	Pomerania	82	Powiat starogardzki	54.0904	18.4138	6
+PL	83-250	Przerębska Huta	Pomerania	82	Powiat starogardzki	54.1003	18.407	6
+PL	83-250	Probostwo	Pomerania	82	Powiat starogardzki	54.0545	18.4077	6
+PL	83-250	Skarszewy	Pomerania	82	Powiat starogardzki	54.0695	18.4438	6
+PL	83-250	Obozin	Pomerania	82	Powiat starogardzki	54.0659	18.5229	6
+PL	83-250	Kamierowskie Piece	Pomerania	82	Powiat starogardzki	54.1041	18.4451	6
+PL	83-250	Zamkowa Góra	Pomerania	82	Powiat starogardzki	54.0798	18.3768	6
+PL	83-250	Zapowiednik	Pomerania	82	Powiat starogardzki	54.0405	18.4724	6
+PL	83-250	Bączek	Pomerania	82	Powiat starogardzki	54.0295	18.4606	6
+PL	83-250	Wolny Dwór	Pomerania	82	Powiat starogardzki	54.0862	18.4281	6
+PL	83-250	Bolesławowo	Pomerania	82	Powiat starogardzki	54.074	18.4777	6
+PL	83-250	Bożepole Królewskie	Pomerania	82	Powiat starogardzki	54.1115	18.4298	6
+PL	83-250	Celmerostwo	Pomerania	82	Powiat starogardzki	54.1271	18.3752	6
+PL	83-250	Wałachowo	Pomerania	82	Powiat starogardzki	54.0761	18.394	6
+PL	83-250	Czarnocin	Pomerania	82	Powiat starogardzki	54.0343	18.4247	6
+PL	83-250	Szczodrowski Młyn	Pomerania	82	Powiat starogardzki	54.0866	18.341	6
+PL	83-250	Jastrzębie Skarszewskie	Pomerania	82	Powiat starogardzki	54.0477	18.5194	6
+PL	83-250	Junkrowy	Pomerania	82	Powiat starogardzki	54.0738	18.3633	6
+PL	83-250	Szczodrowo	Pomerania	82	Powiat starogardzki	54.1064	18.3743	6
+PL	83-250	Trzcianka	Pomerania	82	Powiat starogardzki	54.1168	18.4565	6
+PL	83-250	Nygut	Pomerania	82	Powiat starogardzki	54.0665	18.4781	6
+PL	83-251	Biały Bukowiec	Pomerania	82	Powiat starogardzki	53.9486	18.3813	6
+PL	83-251	Pałubinek	Pomerania	82	Powiat starogardzki	53.9642	18.3156	6
+PL	83-251	Karolewo	Pomerania	82	Powiat starogardzki	53.9484	18.4034	6
+PL	83-251	Bytonia	Pomerania	82	Powiat starogardzki	53.922	18.2835	6
+PL	83-251	Radziejewo	Pomerania	82	Powiat starogardzki	53.9163	18.4015	6
+PL	83-251	Pinczyn	Pomerania	82	Powiat starogardzki	53.9627	18.3424	6
+PL	83-251	Piesienica	Pomerania	82	Powiat starogardzki	53.9583	18.3987	6
+PL	83-251	Semlin	Pomerania	82	Powiat starogardzki	53.9844	18.393	6
+PL	83-260	Okoniny	Pomerania	82	Powiat starogardzki	53.9477	18.1712	6
+PL	83-260	Kaliska	Pomerania	82	Powiat starogardzki	53.9075	18.2196	6
+PL	83-260	Frank	Pomerania	82	Powiat starogardzki	53.8999	18.2352	6
+PL	83-260	Dunajki	Pomerania	82	Powiat starogardzki	53.9408	18.2055	6
+PL	83-260	Cieciorka	Pomerania	82	Powiat starogardzki	53.9309	18.2106	6
+PL	83-260	Bartel Mały	Pomerania	82	Powiat starogardzki	53.9099	18.1534	6
+PL	83-260	Kazub	Pomerania	82	Powiat starogardzki	53.9422	18.2254	6
+PL	83-260	Okoninki	Pomerania	82	Powiat starogardzki	53.9497	18.182	6
+PL	83-260	Płociczno	Pomerania	82	Powiat starogardzki	53.942	18.1942	6
+PL	83-260	Strych	Pomerania	82	Powiat starogardzki	53.9174	18.2454	6
+PL	83-260	Studzienice	Pomerania	82	Powiat starogardzki	53.8928	18.1523	6
+PL	83-260	Wygoninki	Pomerania	82	Powiat starogardzki	53.9508	18.1443	6
+PL	83-260	Dąbrowa	Pomerania	82	Powiat starogardzki	53.905	18.2504	6
+PL	83-260	Bartel Wielki	Pomerania	82	Powiat starogardzki	53.9136	18.1525	6
+PL	83-261	Czubek	Pomerania	82	Powiat starogardzki	53.8379	18.2153	6
+PL	83-261	Lubiki	Pomerania	82	Powiat starogardzki	53.8502	18.1781	6
+PL	83-261	Huta Kalna	Pomerania	82	Powiat starogardzki	53.8432	18.1992	6
+PL	83-261	Iwiczno	Pomerania	82	Powiat starogardzki	53.8847	18.242	6
+PL	83-261	Kamienna Karczma	Pomerania	82	Powiat starogardzki	53.8773	18.1741	6
+PL	83-261	Trzechowo	Pomerania	82	Powiat starogardzki	53.8697	18.2289	6
+PL	83-261	Piece	Pomerania	82	Powiat starogardzki	53.8852	18.2149	6
+PL	83-261	Studzienice	Pomerania	82	Powiat starogardzki	53.8914	18.1507	6
+PL	83-261	Cegielnia	Pomerania	82	Powiat starogardzki	53.8874	18.1355	6
+PL	83-261	Łążek	Pomerania	82	Powiat starogardzki	53.8932	18.276	6
+PL	83-261	Biedaczek	Pomerania	82	Powiat starogardzki	53.8814	18.1987	6
+PL	83-261	Młyńsk	Pomerania	82	Powiat starogardzki	53.8676	18.2585	6
+PL	83-261	Czarne	Pomerania	82	Powiat starogardzki	53.8524	18.2305	6
+PL	83-261	Lubiki Małe	Pomerania	82	Powiat starogardzki	53.8544	18.1636	6
+PL	83-261	Czechowo	Pomerania	82	Powiat starogardzki	53.8756	18.2441	6
+PL	83-262	Zimne Zdroje	Pomerania	82	Powiat starogardzki	53.823	18.1643	6
+PL	83-262	Podlesie	Pomerania	82	Powiat starogardzki	53.8625	18.1353	6
+PL	83-262	Starzyska	Pomerania	82	Powiat starogardzki	53.7882	18.1649	6
+PL	83-262	Małe Krówno	Pomerania	82	Powiat starogardzki	53.7615	18.2057	6
+PL	83-262	Huta Kalna	Pomerania	82	Powiat starogardzki	53.8451	18.1943	6
+PL	83-262	Klaniny	Pomerania	82	Powiat starogardzki	53.8284	18.203	6
+PL	83-262	Jastrzębie	Pomerania	82	Powiat starogardzki	53.8256	18.1313	6
+PL	83-262	Kamionna	Pomerania	82	Powiat starogardzki	53.8417	18.1461	6
+PL	83-421	Nowy Wiec	Pomerania	82	Powiat starogardzki	54.1201	18.3392	6
+PL	83-110	Młynki	Pomerania	82	Powiat tczewski	54.053	18.663	6
+PL	83-110	Świetlikowo	Pomerania	82	Powiat tczewski	54.1345	18.6366	6
+PL	83-110	Gniszewo	Pomerania	82	Powiat tczewski	54.0436	18.7338	6
+PL	83-110	Zwierzynek	Pomerania	82	Powiat tczewski	54.0528	18.6756	6
+PL	83-110	Zabagno	Pomerania	82	Powiat tczewski	54.0253	18.6404	6
+PL	83-110	Waćmierek	Pomerania	82	Powiat tczewski	54.0442	18.7034	6
+PL	83-110	Śliwiny	Pomerania	82	Powiat tczewski	54.0614	18.7241	6
+PL	83-111	Malenin	Pomerania	82	Powiat tczewski	54.1362	18.6827	6
+PL	83-111	Mieścin	Pomerania	82	Powiat tczewski	54.1226	18.699	6
+PL	83-111	Zajączkowo	Pomerania	82	Powiat tczewski	54.12	18.7415	6
+PL	83-111	Dąbrówka Tczewska	Pomerania	82	Powiat tczewski	54.1082	18.7331	6
+PL	83-111	Mały Miłobądz	Pomerania	82	Powiat tczewski	54.1465	18.7468	6
+PL	83-111	Miłobądz	Pomerania	82	Powiat tczewski	54.1352	18.7213	6
+PL	83-112	Lubiszewo Tczewskie	Pomerania	82	Powiat tczewski	54.0825	18.7049	6
+PL	83-112	Szpęgawa	Pomerania	82	Powiat tczewski	54.1016	18.7353	6
+PL	83-112	Rokitki	Pomerania	82	Powiat tczewski	54.0788	18.7377	6
+PL	83-112	Stanisławie	Pomerania	82	Powiat tczewski	54.0923	18.6998	6
+PL	83-113	Małżewo	Pomerania	82	Powiat tczewski	54.0779	18.6303	6
+PL	83-113	Dalwin	Pomerania	82	Powiat tczewski	54.1144	18.6411	6
+PL	83-113	Damaszka	Pomerania	82	Powiat tczewski	54.0831	18.5984	6
+PL	83-113	Małżewko	Pomerania	82	Powiat tczewski	54.0839	18.6509	6
+PL	83-113	Rukosin	Pomerania	82	Powiat tczewski	54.0992	18.6701	6
+PL	83-113	Szczerbięcin	Pomerania	82	Powiat tczewski	54.1147	18.6145	6
+PL	83-113	Turze	Pomerania	82	Powiat tczewski	54.0948	18.617	6
+PL	83-113	Łukocin	Pomerania	82	Powiat tczewski	54.1144	18.6725	6
+PL	83-115	Swarożyn	Pomerania	82	Powiat tczewski	54.0387	18.6624	6
+PL	83-115	Waćmierz	Pomerania	82	Powiat tczewski	54.0232	18.6931	6
+PL	83-115	Wędkowy	Pomerania	82	Powiat tczewski	54.0573	18.6143	6
+PL	83-115	Liniewko	Pomerania	82	Powiat tczewski	54.0475	18.6274	6
+PL	83-115	Boroszewo	Pomerania	82	Powiat tczewski	54.0616	18.5864	6
+PL	83-115	Goszyn	Pomerania	82	Powiat tczewski	54.0643	18.6592	6
+PL	83-120	Radostowo	Pomerania	82	Powiat tczewski	53.9916	18.7294	6
+PL	83-120	Brzuśce	Pomerania	82	Powiat tczewski	54.0086	18.7263	6
+PL	83-120	Bukowiec	Pomerania	82	Powiat tczewski	54.0069	18.6962	6
+PL	83-120	Starzęcin	Pomerania	82	Powiat tczewski	53.9904	18.7025	6
+PL	83-123	Piaseckie Pole	Pomerania	82	Powiat tczewski	53.8042	18.7465	6
+PL	83-130	Rombark	Pomerania	82	Powiat tczewski	53.8885	18.6467	6
+PL	83-130	Nadleśnictwo	Pomerania	82	Powiat tczewski	53.9276	18.6644	6
+PL	83-130	Wybudowanie	Pomerania	82	Powiat tczewski	53.9148	18.7066	6
+PL	83-130	Pomyje	Pomerania	82	Powiat tczewski	53.9097	18.743	6
+PL	83-130	Rajkowy	Pomerania	82	Powiat tczewski	53.9613	18.7146	6
+PL	83-130	Ropuchy	Pomerania	82	Powiat tczewski	53.9302	18.6466	6
+PL	83-130	Rożental	Pomerania	82	Powiat tczewski	53.915	18.6866	6
+PL	83-130	Pelplin	Pomerania	82	Powiat tczewski	53.9268	18.693	6
+PL	83-130	Bielawki	Pomerania	82	Powiat tczewski	53.9094	18.6532	6
+PL	83-130	Janiszewko	Pomerania	82	Powiat tczewski	53.9024	18.7097	6
+PL	83-130	Janiszewo	Pomerania	82	Powiat tczewski	53.8896	18.7235	6
+PL	83-130	Kulice	Pomerania	82	Powiat tczewski	53.883	18.6963	6
+PL	83-130	Wola	Pomerania	82	Powiat tczewski	53.9248	18.7279	6
+PL	83-130	Stocki Młyn	Pomerania	82	Powiat tczewski	53.8823	18.7089	6
+PL	83-130	Nowy Dwór	Pomerania	82	Powiat tczewski	53.9426	18.6529	6
+PL	83-132	Kierwałd	Pomerania	82	Powiat tczewski	53.8122	18.6116	6
+PL	83-132	Dzierżążno	Pomerania	82	Powiat tczewski	53.8414	18.7157	6
+PL	83-132	Lipia Góra	Pomerania	82	Powiat tczewski	53.7883	18.6594	6
+PL	83-132	Nowa Cerkiew	Pomerania	82	Powiat tczewski	53.8678	18.6548	6
+PL	83-132	Olsze	Pomerania	82	Powiat tczewski	53.859	18.6241	6
+PL	83-132	Królów Las	Pomerania	82	Powiat tczewski	53.8152	18.6999	6
+PL	83-132	Morzeszczyn	Pomerania	82	Powiat tczewski	53.8392	18.6919	6
+PL	83-132	Gąsiorki	Pomerania	82	Powiat tczewski	53.8108	18.6502	6
+PL	83-132	Majewo	Pomerania	82	Powiat tczewski	53.7998	18.6773	6
+PL	83-132	Rzeżęcin	Pomerania	82	Powiat tczewski	53.8346	18.6606	6
+PL	83-132	Gętomie	Pomerania	82	Powiat tczewski	53.8646	18.6902	6
+PL	83-132	Borkowo	Pomerania	82	Powiat tczewski	53.837	18.6345	6
+PL	83-135	Małe Wyręby	Pomerania	82	Powiat tczewski	53.7794	18.7292	6
+PL	83-135	Dębowo	Pomerania	82	Powiat tczewski	53.7504	18.7236	6
+PL	83-135	Wielkie Wyręby	Pomerania	82	Powiat tczewski	53.7826	18.702	6
+PL	83-212	Brzeźno	Pomerania	82	Powiat tczewski	53.8539	18.5986	6
+PL	83-230	Bielsk	Pomerania	82	Powiat tczewski	53.793	18.7174	6
+PL	80-001	Gdańsk	Pomerania	82	Gdańsk	54.3024	18.6307	6
+PL	80-003	Gdańsk	Pomerania	82	Gdańsk	54.3037	18.6464	6
+PL	80-007	Gdańsk	Pomerania	82	Gdańsk	54.2904	18.6356	6
+PL	80-008	Gdańsk	Pomerania	82	Gdańsk	54.2786	18.6339	6
+PL	80-010	Gdańsk	Pomerania	82	Gdańsk	54.2856	18.637	6
+PL	80-011	Gdańsk	Pomerania	82	Gdańsk	54.3189	18.7075	6
+PL	80-012	Gdańsk	Pomerania	82	Gdańsk	54.2836	18.6318	6
+PL	80-013	Gdańsk	Pomerania	82	Gdańsk	54.2788	18.6338	6
+PL	80-014	Gdańsk	Pomerania	82	Gdańsk	54.2817	18.638	6
+PL	80-016	Gdańsk	Pomerania	82	Gdańsk	54.3038	18.6358	6
+PL	80-017	Gdańsk	Pomerania	82	Gdańsk	54.3169	18.6304	6
+PL	80-018	Gdańsk	Pomerania	82	Gdańsk	54.3088	18.6307	6
+PL	80-020	Gdańsk	Pomerania	82	Gdańsk	54.3152	18.6286	6
+PL	80-021	Gdańsk	Pomerania	82	Gdańsk	54.325	18.6297	6
+PL	80-022	Gdańsk	Pomerania	82	Gdańsk	54.325	18.6306	6
+PL	80-024	Gdańsk	Pomerania	82	Gdańsk	54.329	18.6262	6
+PL	80-025	Gdańsk	Pomerania	82	Gdańsk	54.3286	18.6273	6
+PL	80-026	Gdańsk	Pomerania	82	Gdańsk	54.325	18.6337	6
+PL	80-027	Gdańsk	Pomerania	82	Gdańsk	54.3277	18.6318	6
+PL	80-028	Gdańsk	Pomerania	82	Gdańsk	54.327	18.6299	6
+PL	80-029	Gdańsk	Pomerania	82	Gdańsk	54.3298	18.6281	6
+PL	80-030	Gdańsk	Pomerania	82	Gdańsk	54.3291	18.6242	6
+PL	80-031	Gdańsk	Pomerania	82	Gdańsk	54.3296	18.6267	6
+PL	80-032	Gdańsk	Pomerania	82	Gdańsk	54.3228	18.6325	6
+PL	80-033	Gdańsk	Pomerania	82	Gdańsk	54.3258	18.6305	6
+PL	80-034	Gdańsk	Pomerania	82	Gdańsk	54.3291	18.6082	6
+PL	80-035	Gdańsk	Pomerania	82	Gdańsk	54.3317	18.6238	6
+PL	80-036	Gdańsk	Pomerania	82	Gdańsk	54.3318	18.6302	6
+PL	80-037	Gdańsk	Pomerania	82	Gdańsk	54.3301	18.6252	6
+PL	80-038	Gdańsk	Pomerania	82	Gdańsk	54.3303	18.6316	6
+PL	80-039	Gdańsk	Pomerania	82	Gdańsk	54.3281	18.6332	6
+PL	80-041	Gdańsk	Pomerania	82	Gdańsk	54.3245	18.6159	6
+PL	80-042	Gdańsk	Pomerania	82	Gdańsk	54.3318	18.6362	6
+PL	80-043	Gdańsk	Pomerania	82	Gdańsk	54.3287	18.6342	6
+PL	80-044	Gdańsk	Pomerania	82	Gdańsk	54.3363	18.6376	6
+PL	80-045	Gdańsk	Pomerania	82	Gdańsk	54.3356	18.6354	6
+PL	80-046	Gdańsk	Pomerania	82	Gdańsk	54.337	18.6322	6
+PL	80-047	Gdańsk	Pomerania	82	Gdańsk	54.3292	18.6371	6
+PL	80-048	Gdańsk	Pomerania	82	Gdańsk	54.3391	18.6365	6
+PL	80-049	Gdańsk	Pomerania	82	Gdańsk	54.3357	18.6343	6
+PL	80-050	Gdańsk	Pomerania	82	Gdańsk	54.3287	18.6361	6
+PL	80-051	Gdańsk	Pomerania	82	Gdańsk	54.3325	18.6424	6
+PL	80-052	Gdańsk	Pomerania	82	Gdańsk	54.3284	18.6378	6
+PL	80-053	Gdańsk	Pomerania	82	Gdańsk	54.3267	18.6381	6
+PL	80-054	Gdańsk	Pomerania	82	Gdańsk	54.3222	18.637	6
+PL	80-055	Gdańsk	Pomerania	82	Gdańsk	54.3291	18.6365	6
+PL	80-056	Gdańsk	Pomerania	82	Gdańsk	54.325	18.6357	6
+PL	80-057	Gdańsk	Pomerania	82	Gdańsk	54.322	18.635	6
+PL	80-058	Gdańsk	Pomerania	82	Gdańsk	54.3158	18.6323	6
+PL	80-059	Gdańsk	Pomerania	82	Gdańsk	54.3155	18.6376	6
+PL	80-060	Gdańsk	Pomerania	82	Gdańsk	54.3206	18.6358	6
+PL	80-061	Gdańsk	Pomerania	82	Gdańsk	54.3211	18.6357	6
+PL	80-062	Gdańsk	Pomerania	82	Gdańsk	54.3233	18.6362	6
+PL	80-063	Gdańsk	Pomerania	82	Gdańsk	54.3064	18.6671	6
+PL	80-064	Gdańsk	Pomerania	82	Gdańsk	54.3235	18.6574	6
+PL	80-065	Gdańsk	Pomerania	82	Gdańsk	54.3244	18.6382	6
+PL	80-066	Gdańsk	Pomerania	82	Gdańsk	54.3234	18.6469	6
+PL	80-067	Gdańsk	Pomerania	82	Gdańsk	54.3266	18.6423	6
+PL	80-068	Gdańsk	Pomerania	82	Gdańsk	54.3292	18.6448	6
+PL	80-069	Gdańsk	Pomerania	82	Gdańsk	54.3311	18.6549	6
+PL	80-070	Gdańsk	Pomerania	82	Gdańsk	54.3298	18.6483	6
+PL	80-071	Gdańsk	Pomerania	82	Gdańsk	54.3326	18.648	6
+PL	80-073	Gdańsk	Pomerania	82	Gdańsk	54.331	18.6456	6
+PL	80-074	Gdańsk	Pomerania	82	Gdańsk	54.3349	18.6478	6
+PL	80-075	Gdańsk	Pomerania	82	Gdańsk	54.3332	18.6486	6
+PL	80-076	Gdańsk	Pomerania	82	Gdańsk	54.3324	18.6486	6
+PL	80-077	Gdańsk	Pomerania	82	Gdańsk	54.3217	18.6371	6
+PL	80-078	Gdańsk	Pomerania	82	Gdańsk	54.3288	18.6171	6
+PL	80-101	Gdańsk	Pomerania	82	Gdańsk	54.3526	18.6344	6
+PL	80-103	Gdańsk	Pomerania	82	Gdańsk	54.3511	18.6334	6
+PL	80-104	Gdańsk	Pomerania	82	Gdańsk	54.3493	18.6255	6
+PL	80-105	Gdańsk	Pomerania	82	Gdańsk	54.35	18.6346	6
+PL	80-107	Gdańsk	Pomerania	82	Gdańsk	54.3485	18.6232	6
+PL	80-108	Gdańsk	Pomerania	82	Gdańsk	54.3474	18.6272	6
+PL	80-110	Gdańsk	Pomerania	82	Gdańsk	54.3464	18.6237	6
+PL	80-111	Gdańsk	Pomerania	82	Gdańsk	54.3484	18.6219	6
+PL	80-112	Gdańsk	Pomerania	82	Gdańsk	54.3486	18.628	6
+PL	80-113	Gdańsk	Pomerania	82	Gdańsk	54.3468	18.6166	6
+PL	80-114	Gdańsk	Pomerania	82	Gdańsk	54.3482	18.6232	6
+PL	80-115	Gdańsk	Pomerania	82	Gdańsk	54.3486	18.6127	6
+PL	80-116	Gdańsk	Pomerania	82	Gdańsk	54.348	18.6099	6
+PL	80-117	Gdańsk	Pomerania	82	Gdańsk	54.3481	18.6159	6
+PL	80-118	Gdańsk	Pomerania	82	Gdańsk	54.3408	18.606	6
+PL	80-119	Gdańsk	Pomerania	82	Gdańsk	54.3422	18.6058	6
+PL	80-120	Gdańsk	Pomerania	82	Gdańsk	54.3415	18.6102	6
+PL	80-121	Gdańsk	Pomerania	82	Gdańsk	54.3441	18.6024	6
+PL	80-122	Gdańsk	Pomerania	82	Gdańsk	54.3466	18.6	6
+PL	80-123	Gdańsk	Pomerania	82	Gdańsk	54.3458	18.6095	6
+PL	80-124	Gdańsk	Pomerania	82	Gdańsk	54.3443	18.6125	6
+PL	80-125	Gdańsk	Pomerania	82	Gdańsk	54.3431	18.5598	6
+PL	80-126	Gdańsk	Pomerania	82	Gdańsk	54.3442	18.5829	6
+PL	80-130	Gdańsk	Pomerania	82	Gdańsk	54.3439	18.5917	6
+PL	80-133	Gdańsk	Pomerania	82	Gdańsk	54.3512	18.6049	6
+PL	80-134	Gdańsk	Pomerania	82	Gdańsk	54.3514	18.6138	6
+PL	80-135	Gdańsk	Pomerania	82	Gdańsk	54.354	18.6176	6
+PL	80-136	Gdańsk	Pomerania	82	Gdańsk	54.3492	18.6207	6
+PL	80-137	Gdańsk	Pomerania	82	Gdańsk	54.3507	18.6117	6
+PL	80-138	Gdańsk	Pomerania	82	Gdańsk	54.3495	18.6139	6
+PL	80-139	Gdańsk	Pomerania	82	Gdańsk	54.3497	18.6209	6
+PL	80-140	Gdańsk	Pomerania	82	Gdańsk	54.3517	18.6183	6
+PL	80-141	Gdańsk	Pomerania	82	Gdańsk	54.3499	18.6266	6
+PL	80-142	Gdańsk	Pomerania	82	Gdańsk	54.3509	18.626	6
+PL	80-143	Gdańsk	Pomerania	82	Gdańsk	54.3505	18.6287	6
+PL	80-145	Gdańsk	Pomerania	82	Gdańsk	54.3535	18.621	6
+PL	80-146	Gdańsk	Pomerania	82	Gdańsk	54.3543	18.6233	6
+PL	80-147	Gdańsk	Pomerania	82	Gdańsk	54.354	18.6261	6
+PL	80-148	Gdańsk	Pomerania	82	Gdańsk	54.3547	18.6176	6
+PL	80-150	Gdańsk	Pomerania	82	Gdańsk	54.3536	18.6294	6
+PL	80-151	Gdańsk	Pomerania	82	Gdańsk	54.3524	18.6337	6
+PL	80-152	Gdańsk	Pomerania	82	Gdańsk	54.3547	18.6318	6
+PL	80-153	Gdańsk	Pomerania	82	Gdańsk	54.3553	18.6331	6
+PL	80-154	Gdańsk	Pomerania	82	Gdańsk	54.3577	18.634	6
+PL	80-155	Gdańsk	Pomerania	82	Gdańsk	54.3555	18.6347	6
+PL	80-156	Gdańsk	Pomerania	82	Gdańsk	54.3574	18.6309	6
+PL	80-163	Gdańsk	Pomerania	82	Gdańsk	54.3538	18.5985	6
+PL	80-165	Gdańsk	Pomerania	82	Gdańsk	54.3572	18.6215	6
+PL	80-168	Gdańsk	Pomerania	82	Gdańsk	54.3579	18.6038	6
+PL	80-169	Gdańsk	Pomerania	82	Gdańsk	54.354	18.6006	6
+PL	80-170	Gdańsk	Pomerania	82	Gdańsk	54.3542	18.6114	6
+PL	80-171	Gdańsk	Pomerania	82	Gdańsk	54.3571	18.6068	6
+PL	80-172	Gdańsk	Pomerania	82	Gdańsk	54.3585	18.5969	6
+PL	80-174	Gdańsk	Pomerania	82	Gdańsk	54.3307	18.5479	6
+PL	80-175	Gdańsk	Pomerania	82	Gdańsk	54.3385	18.5539	6
+PL	80-176	Gdańsk	Pomerania	82	Gdańsk	54.3507	18.531	6
+PL	80-177	Gdańsk	Pomerania	82	Gdańsk	54.349	18.5351	6
+PL	80-178	Gdańsk	Pomerania	82	Gdańsk	54.3409	18.5072	6
+PL	80-180	Gdańsk	Pomerania	82	Gdańsk	54.3174	18.5904	6
+PL	80-187	Gdańsk	Pomerania	82	Gdańsk	54.3407	18.499	6
+PL	80-201	Gdańsk	Pomerania	82	Gdańsk	54.3632	18.6419	6
+PL	80-203	Gdańsk	Pomerania	82	Gdańsk	54.3602	18.6341	6
+PL	80-204	Gdańsk	Pomerania	82	Gdańsk	54.3629	18.6294	6
+PL	80-205	Gdańsk	Pomerania	82	Gdańsk	54.3737	18.627	6
+PL	80-206	Gdańsk	Pomerania	82	Gdańsk	54.3658	18.5826	6
+PL	80-207	Gdańsk	Pomerania	82	Gdańsk	54.3643	18.6367	6
+PL	80-208	Gdańsk	Pomerania	82	Gdańsk	54.3633	18.6344	6
+PL	80-210	Gdańsk	Pomerania	82	Gdańsk	54.3656	18.6304	6
+PL	80-211	Gdańsk	Pomerania	82	Gdańsk	54.3625	18.6151	6
+PL	80-214	Gdańsk	Pomerania	82	Gdańsk	54.3668	18.6257	6
+PL	80-215	Gdańsk	Pomerania	82	Gdańsk	54.3634	18.6017	6
+PL	80-216	Gdańsk	Pomerania	82	Gdańsk	54.3653	18.6123	6
+PL	80-217	Gdańsk	Pomerania	82	Gdańsk	54.3645	18.6137	6
+PL	80-218	Gdańsk	Pomerania	82	Gdańsk	54.3739	18.6241	6
+PL	80-219	Gdańsk	Pomerania	82	Gdańsk	54.3707	18.6273	6
+PL	80-221	Gdańsk	Pomerania	82	Gdańsk	54.3694	18.6234	6
+PL	80-222	Gdańsk	Pomerania	82	Gdańsk	54.3712	18.615	6
+PL	80-225	Gdańsk	Pomerania	82	Gdańsk	54.3744	18.6106	6
+PL	80-226	Gdańsk	Pomerania	82	Gdańsk	54.3699	18.6083	6
+PL	80-227	Gdańsk	Pomerania	82	Gdańsk	54.3727	18.6108	6
+PL	80-229	Gdańsk	Pomerania	82	Gdańsk	54.3717	18.6136	6
+PL	80-230	Gdańsk	Pomerania	82	Gdańsk	54.3746	18.6159	6
+PL	80-231	Gdańsk	Pomerania	82	Gdańsk	54.3739	18.6146	6
+PL	80-233	Gdańsk	Pomerania	82	Gdańsk	54.3728	18.6185	6
+PL	80-234	Gdańsk	Pomerania	82	Gdańsk	54.3735	18.6185	6
+PL	80-235	Gdańsk	Pomerania	82	Gdańsk	54.3736	18.6172	6
+PL	80-238	Gdańsk	Pomerania	82	Gdańsk	54.3742	18.6167	6
+PL	80-246	Gdańsk	Pomerania	82	Gdańsk	54.3727	18.6021	6
+PL	80-249	Gdańsk	Pomerania	82	Gdańsk	54.3746	18.6074	6
+PL	80-252	Gdańsk	Pomerania	82	Gdańsk	54.3741	18.6029	6
+PL	80-281	Gdańsk	Pomerania	82	Gdańsk	54.3732	18.5608	6
+PL	80-282	Gdańsk	Pomerania	82	Gdańsk	54.3636	18.5713	6
+PL	80-283	Gdańsk	Pomerania	82	Gdańsk	54.3588	18.5585	6
+PL	80-286	Gdańsk	Pomerania	82	Gdańsk	54.3651	18.5935	6
+PL	80-287	Gdańsk	Pomerania	82	Gdańsk	54.3639	18.5937	6
+PL	80-288	Gdańsk	Pomerania	82	Gdańsk	54.3572	18.5831	6
+PL	80-293	Gdańsk	Pomerania	82	Gdańsk	54.3629	18.5662	6
+PL	80-296	Gdańsk	Pomerania	82	Gdańsk	54.3692	18.5998	6
+PL	80-298	Gdańsk	Pomerania	82	Gdańsk	54.3694	18.4868	6
+PL	80-561	Gdańsk	Pomerania	82	Gdańsk	54.372	18.6588	6
+PL	80-603	Gdańsk	Pomerania	82	Gdańsk	54.3604	18.6984	6
+PL	80-605	Gdańsk	Pomerania	82	Gdańsk	54.3587	18.6972	6
+PL	80-606	Gdańsk	Pomerania	82	Gdańsk	54.3593	18.7099	6
+PL	80-607	Gdańsk	Pomerania	82	Gdańsk	54.3597	18.7071	6
+PL	80-609	Gdańsk	Pomerania	82	Gdańsk	54.3585	18.7076	6
+PL	80-610	Gdańsk	Pomerania	82	Gdańsk	54.3576	18.7107	6
+PL	80-611	Gdańsk	Pomerania	82	Gdańsk	54.3611	18.71	6
+PL	80-612	Gdańsk	Pomerania	82	Gdańsk	54.3624	18.7052	6
+PL	80-614	Gdańsk	Pomerania	82	Gdańsk	54.3643	18.6991	6
+PL	80-616	Gdańsk	Pomerania	82	Gdańsk	54.3627	18.7094	6
+PL	80-617	Gdańsk	Pomerania	82	Gdańsk	54.3623	18.7079	6
+PL	80-618	Gdańsk	Pomerania	82	Gdańsk	54.3641	18.7106	6
+PL	80-620	Gdańsk	Pomerania	82	Gdańsk	54.3616	18.7161	6
+PL	80-621	Gdańsk	Pomerania	82	Gdańsk	54.3624	18.7112	6
+PL	80-623	Gdańsk	Pomerania	82	Gdańsk	54.3623	18.7117	6
+PL	80-624	Gdańsk	Pomerania	82	Gdańsk	54.3625	18.714	6
+PL	80-625	Gdańsk	Pomerania	82	Gdańsk	54.3601	18.7099	6
+PL	80-626	Gdańsk	Pomerania	82	Gdańsk	54.3603	18.7166	6
+PL	80-627	Gdańsk	Pomerania	82	Gdańsk	54.3594	18.7159	6
+PL	80-628	Gdańsk	Pomerania	82	Gdańsk	54.36	18.7131	6
+PL	80-631	Gdańsk	Pomerania	82	Gdańsk	54.3614	18.7249	6
+PL	80-632	Gdańsk	Pomerania	82	Gdańsk	54.3602	18.7193	6
+PL	80-633	Gdańsk	Pomerania	82	Gdańsk	54.3602	18.7272	6
+PL	80-634	Gdańsk	Pomerania	82	Gdańsk	54.3592	18.7219	6
+PL	80-635	Gdańsk	Pomerania	82	Gdańsk	54.36	18.7405	6
+PL	80-636	Gdańsk	Pomerania	82	Gdańsk	54.3612	18.7259	6
+PL	80-637	Gdańsk	Pomerania	82	Gdańsk	54.3608	18.7301	6
+PL	80-645	Gdańsk	Pomerania	82	Gdańsk	54.3558	18.7413	6
+PL	80-648	Gdańsk	Pomerania	82	Gdańsk	54.3554	18.7431	6
+PL	80-652	Gdańsk	Pomerania	82	Gdańsk	54.363	18.7161	6
+PL	80-653	Gdańsk	Pomerania	82	Gdańsk	54.3645	18.7152	6
+PL	80-654	Gdańsk	Pomerania	82	Gdańsk	54.3651	18.7134	6
+PL	80-656	Gdańsk	Pomerania	82	Gdańsk	54.3711	18.731	6
+PL	80-658	Gdańsk	Pomerania	82	Gdańsk	54.3638	18.7143	6
+PL	80-660	Gdańsk	Pomerania	82	Gdańsk	54.3645	18.714	6
+PL	80-663	Gdańsk	Pomerania	82	Gdańsk	54.3634	18.7064	6
+PL	80-665	Gdańsk	Pomerania	82	Gdańsk	54.3641	18.7092	6
+PL	80-701	Gdańsk	Pomerania	82	Gdańsk	54.367	18.6738	6
+PL	80-702	Gdańsk	Pomerania	82	Gdańsk	54.3591	18.6758	6
+PL	80-703	Gdańsk	Pomerania	82	Gdańsk	54.3577	18.6829	6
+PL	80-704	Gdańsk	Pomerania	82	Gdańsk	54.3575	18.6858	6
+PL	80-705	Gdańsk	Pomerania	82	Gdańsk	54.3555	18.6865	6
+PL	80-706	Gdańsk	Pomerania	82	Gdańsk	54.3562	18.6855	6
+PL	80-707	Gdańsk	Pomerania	82	Gdańsk	54.3554	18.6816	6
+PL	80-708	Gdańsk	Pomerania	82	Gdańsk	54.3556	18.6839	6
+PL	80-716	Gdańsk	Pomerania	82	Gdańsk	54.3476	18.7025	6
+PL	80-717	Gdańsk	Pomerania	82	Gdańsk	54.3499	18.6987	6
+PL	80-718	Gdańsk	Pomerania	82	Gdańsk	54.348	18.7075	6
+PL	80-719	Gdańsk	Pomerania	82	Gdańsk	54.3518	18.6832	6
+PL	80-720	Gdańsk	Pomerania	82	Gdańsk	54.3446	18.6891	6
+PL	80-721	Gdańsk	Pomerania	82	Gdańsk	54.3477	18.6943	6
+PL	80-722	Gdańsk	Pomerania	82	Gdańsk	54.3526	18.717	6
+PL	80-723	Gdańsk	Pomerania	82	Gdańsk	54.3502	18.6725	6
+PL	80-724	Gdańsk	Pomerania	82	Gdańsk	54.3474	18.6715	6
+PL	80-725	Gdańsk	Pomerania	82	Gdańsk	54.3456	18.6769	6
+PL	80-726	Gdańsk	Pomerania	82	Gdańsk	54.34	18.686	6
+PL	80-727	Gdańsk	Pomerania	82	Gdańsk	54.3443	18.6787	6
+PL	80-728	Gdańsk	Pomerania	82	Gdańsk	54.35	18.6697	6
+PL	80-729	Gdańsk	Pomerania	82	Gdańsk	54.3471	18.6714	6
+PL	80-730	Gdańsk	Pomerania	82	Gdańsk	54.3466	18.6809	6
+PL	80-731	Gdańsk	Pomerania	82	Gdańsk	54.3361	18.6792	6
+PL	80-732	Gdańsk	Pomerania	82	Gdańsk	54.3339	18.6682	6
+PL	80-733	Gdańsk	Pomerania	82	Gdańsk	54.335	18.6583	6
+PL	80-734	Gdańsk	Pomerania	82	Gdańsk	54.3331	18.6546	6
+PL	80-735	Gdańsk	Pomerania	82	Gdańsk	54.3357	18.6556	6
+PL	80-736	Gdańsk	Pomerania	82	Gdańsk	54.3302	18.683	6
+PL	80-737	Gdańsk	Pomerania	82	Gdańsk	54.3388	18.6677	6
+PL	80-738	Gdańsk	Pomerania	82	Gdańsk	54.337	18.6702	6
+PL	80-739	Gdańsk	Pomerania	82	Gdańsk	54.3377	18.6725	6
+PL	80-740	Gdańsk	Pomerania	82	Gdańsk	54.336	18.6691	6
+PL	80-741	Gdańsk	Pomerania	82	Gdańsk	54.341	18.6629	6
+PL	80-742	Gdańsk	Pomerania	82	Gdańsk	54.3405	18.6586	6
+PL	80-743	Gdańsk	Pomerania	82	Gdańsk	54.3417	18.6606	6
+PL	80-744	Gdańsk	Pomerania	82	Gdańsk	54.3429	18.6641	6
+PL	80-745	Gdańsk	Pomerania	82	Gdańsk	54.3443	18.6675	6
+PL	80-746	Gdańsk	Pomerania	82	Gdańsk	54.3401	18.6541	6
+PL	80-747	Gdańsk	Pomerania	82	Gdańsk	54.3416	18.6546	6
+PL	80-748	Gdańsk	Pomerania	82	Gdańsk	54.3464	18.6565	6
+PL	80-749	Gdańsk	Pomerania	82	Gdańsk	54.3457	18.6573	6
+PL	80-750	Gdańsk	Pomerania	82	Gdańsk	54.3472	18.6585	6
+PL	80-751	Gdańsk	Pomerania	82	Gdańsk	54.3521	18.6604	6
+PL	80-752	Gdańsk	Pomerania	82	Gdańsk	54.3522	18.6636	6
+PL	80-753	Gdańsk	Pomerania	82	Gdańsk	54.3494	18.6654	6
+PL	80-754	Gdańsk	Pomerania	82	Gdańsk	54.3508	18.6647	6
+PL	80-755	Gdańsk	Pomerania	82	Gdańsk	54.3496	18.6606	6
+PL	80-756	Gdańsk	Pomerania	82	Gdańsk	54.3506	18.6657	6
+PL	80-757	Gdańsk	Pomerania	82	Gdańsk	54.3528	18.669	6
+PL	80-758	Gdańsk	Pomerania	82	Gdańsk	54.3567	18.6798	6
+PL	80-759	Gdańsk	Pomerania	82	Gdańsk	54.351	18.6743	6
+PL	80-760	Gdańsk	Pomerania	82	Gdańsk	54.3567	18.6671	6
+PL	80-761	Gdańsk	Pomerania	82	Gdańsk	54.3497	18.6741	6
+PL	80-762	Gdańsk	Pomerania	82	Gdańsk	54.3459	18.661	6
+PL	80-763	Gdańsk	Pomerania	82	Gdańsk	54.3432	18.6591	6
+PL	80-764	Gdańsk	Pomerania	82	Gdańsk	54.3441	18.6615	6
+PL	80-765	Gdańsk	Pomerania	82	Gdańsk	54.347	18.6646	6
+PL	80-766	Gdańsk	Pomerania	82	Gdańsk	54.3333	18.6262	6
+PL	80-767	Gdańsk	Pomerania	82	Gdańsk	54.3427	18.6602	6
+PL	80-768	Gdańsk	Pomerania	82	Gdańsk	54.3401	18.6554	6
+PL	80-769	Gdańsk	Pomerania	82	Gdańsk	54.3437	18.6624	6
+PL	80-770	Gdańsk	Pomerania	82	Gdańsk	54.3412	18.6567	6
+PL	80-771	Gdańsk	Pomerania	82	Gdańsk	54.3465	18.668	6
+PL	80-772	Gdańsk	Pomerania	82	Gdańsk	54.3355	18.6233	6
+PL	80-774	Gdańsk	Pomerania	82	Gdańsk	54.3434	18.6775	6
+PL	80-776	Gdańsk	Pomerania	82	Gdańsk	54.3374	18.6639	6
+PL	80-777	Gdańsk	Pomerania	82	Gdańsk	54.3245	18.6749	6
+PL	80-778	Gdańsk	Pomerania	82	Gdańsk	54.3371	18.6475	6
+PL	80-802	Gdańsk	Pomerania	82	Gdańsk	54.3572	18.6415	6
+PL	80-803	Gdańsk	Pomerania	82	Gdańsk	54.3522	18.6389	6
+PL	80-804	Gdańsk	Pomerania	82	Gdańsk	54.3496	18.6397	6
+PL	80-805	Gdańsk	Pomerania	82	Gdańsk	54.3469	18.6424	6
+PL	80-806	Gdańsk	Pomerania	82	Gdańsk	54.3504	18.6441	6
+PL	80-807	Gdańsk	Pomerania	82	Gdańsk	54.3426	18.6222	6
+PL	80-808	Gdańsk	Pomerania	82	Gdańsk	54.3427	18.629	6
+PL	80-809	Gdańsk	Pomerania	82	Gdańsk	54.3362	18.6178	6
+PL	80-811	Gdańsk	Pomerania	82	Gdańsk	54.3442	18.6423	6
+PL	80-812	Gdańsk	Pomerania	82	Gdańsk	54.3434	18.6324	6
+PL	80-813	Gdańsk	Pomerania	82	Gdańsk	54.3451	18.6353	6
+PL	80-818	Gdańsk	Pomerania	82	Gdańsk	54.349	18.6474	6
+PL	80-819	Gdańsk	Pomerania	82	Gdańsk	54.346	18.6461	6
+PL	80-821	Gdańsk	Pomerania	82	Gdańsk	54.341	18.6481	6
+PL	80-822	Gdańsk	Pomerania	82	Gdańsk	54.3444	18.6481	6
+PL	80-823	Gdańsk	Pomerania	82	Gdańsk	54.3477	18.6505	6
+PL	80-824	Gdańsk	Pomerania	82	Gdańsk	54.3468	18.6493	6
+PL	80-826	Gdańsk	Pomerania	82	Gdańsk	54.3479	18.6514	6
+PL	80-827	Gdańsk	Pomerania	82	Gdańsk	54.3491	18.6499	6
+PL	80-828	Gdańsk	Pomerania	82	Gdańsk	54.348	18.6539	6
+PL	80-830	Gdańsk	Pomerania	82	Gdańsk	54.3487	18.6546	6
+PL	80-831	Gdańsk	Pomerania	82	Gdańsk	54.3497	18.6507	6
+PL	80-833	Gdańsk	Pomerania	82	Gdańsk	54.3504	18.6544	6
+PL	80-834	Gdańsk	Pomerania	82	Gdańsk	54.3506	18.6531	6
+PL	80-835	Gdańsk	Pomerania	82	Gdańsk	54.3513	18.6538	6
+PL	80-836	Gdańsk	Pomerania	82	Gdańsk	54.3505	18.6491	6
+PL	80-837	Gdańsk	Pomerania	82	Gdańsk	54.3526	18.6558	6
+PL	80-838	Gdańsk	Pomerania	82	Gdańsk	54.3525	18.6575	6
+PL	80-839	Gdańsk	Pomerania	82	Gdańsk	54.3552	18.6566	6
+PL	80-840	Gdańsk	Pomerania	82	Gdańsk	54.3521	18.6545	6
+PL	80-841	Gdańsk	Pomerania	82	Gdańsk	54.354	18.6594	6
+PL	80-842	Gdańsk	Pomerania	82	Gdańsk	54.356	18.6547	6
+PL	80-843	Gdańsk	Pomerania	82	Gdańsk	54.3545	18.655	6
+PL	80-844	Gdańsk	Pomerania	82	Gdańsk	54.3531	18.6523	6
+PL	80-846	Gdańsk	Pomerania	82	Gdańsk	54.3534	18.649	6
+PL	80-847	Gdańsk	Pomerania	82	Gdańsk	54.3569	18.6497	6
+PL	80-848	Gdańsk	Pomerania	82	Gdańsk	54.3546	18.6488	6
+PL	80-849	Gdańsk	Pomerania	82	Gdańsk	54.354	18.6503	6
+PL	80-850	Gdańsk	Pomerania	82	Gdańsk	54.3561	18.6484	6
+PL	80-851	Gdańsk	Pomerania	82	Gdańsk	54.3547	18.6476	6
+PL	80-852	Gdańsk	Pomerania	82	Gdańsk	54.36	18.6453	6
+PL	80-853	Gdańsk	Pomerania	82	Gdańsk	54.3526	18.6461	6
+PL	80-855	Gdańsk	Pomerania	82	Gdańsk	54.3585	18.6495	6
+PL	80-856	Gdańsk	Pomerania	82	Gdańsk	54.3551	18.6525	6
+PL	80-857	Gdańsk	Pomerania	82	Gdańsk	54.3568	18.6562	6
+PL	80-858	Gdańsk	Pomerania	82	Gdańsk	54.3583	18.6529	6
+PL	80-859	Gdańsk	Pomerania	82	Gdańsk	54.3573	18.6641	6
+PL	80-860	Gdańsk	Pomerania	82	Gdańsk	54.3588	18.6578	6
+PL	80-861	Gdańsk	Pomerania	82	Gdańsk	54.3576	18.6541	6
+PL	80-862	Gdańsk	Pomerania	82	Gdańsk	54.3557	18.6624	6
+PL	80-863	Gdańsk	Pomerania	82	Gdańsk	54.3619	18.6484	6
+PL	80-864	Gdańsk	Pomerania	82	Gdańsk	54.3626	18.6478	6
+PL	80-866	Gdańsk	Pomerania	82	Gdańsk	54.3606	18.6457	6
+PL	80-868	Gdańsk	Pomerania	82	Gdańsk	54.3724	18.6354	6
+PL	80-873	Gdańsk	Pomerania	82	Gdańsk	54.3721	18.6514	6
+PL	80-874	Gdańsk	Pomerania	82	Gdańsk	54.3476	18.6404	6
+PL	80-875	Gdańsk	Pomerania	82	Gdańsk	54.3466	18.6411	6
+PL	80-877	Gdańsk	Pomerania	82	Gdańsk	54.345	18.63	6
+PL	80-878	Gdańsk	Pomerania	82	Gdańsk	54.3455	18.6335	6
+PL	80-880	Gdańsk	Pomerania	82	Gdańsk	54.3452	18.6521	6
+PL	80-881	Gdańsk	Pomerania	82	Gdańsk	54.3458	18.6538	6
+PL	80-882	Gdańsk	Pomerania	82	Gdańsk	54.3547	18.659	6
+PL	80-883	Gdańsk	Pomerania	82	Gdańsk	54.3551	18.6536	6
+PL	80-884	Gdańsk	Pomerania	82	Gdańsk	54.3538	18.6531	6
+PL	80-885	Gdańsk	Pomerania	82	Gdańsk	54.3535	18.6509	6
+PL	80-886	Gdańsk	Pomerania	82	Gdańsk	54.3523	18.6478	6
+PL	80-887	Gdańsk	Pomerania	82	Gdańsk	54.351	18.6468	6
+PL	80-888	Gdańsk	Pomerania	82	Gdańsk	54.3499	18.657	6
+PL	80-890	Gdańsk	Pomerania	82	Gdańsk	54.356	18.6496	6
+PL	80-891	Gdańsk	Pomerania	82	Gdańsk	54.3555	18.652	6
+PL	80-894	Gdańsk	Pomerania	82	Gdańsk	54.3531	18.647	6
+PL	80-895	Gdańsk	Pomerania	82	Gdańsk	54.3554	18.6452	6
+PL	80-980	Gdańsk	Pomerania	82	Gdańsk	54.3471	18.6567	6

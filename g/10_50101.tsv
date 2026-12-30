@@ -1,0 +1,751 @@
+UA	19039	Гамарня	Cherkaska	01	Kanivskyi	50.7758	29.1732	4
+UA	19050	Горобіївка	Cherkaska	01	Kanivskyi	50.2899	29.8952	4
+UA	19053	Поташня	Cherkaska	01	Kanivskyi	50.3837	29.3047	4
+UA	19121	Зарубинці	Cherkaska	01	Monastyryshchenskyi	50.0385	29.13	4
+UA	19852	Квітневе	Cherkaska	01	Drabivskyi	50.3167	29.25	4
+UA	20015	Чайківка	Cherkaska	01	Khrystynivskyi	50.5344	29.0477	4
+UA	20041	Сичівка	Cherkaska	01	Khrystynivskyi	50.7521	28.874	4
+UA	20221	Майданівка	Cherkaska	01	Zvenyhorodskyi	50.9041	28.8768	4
+UA	20515	Кайтанівка	Cherkaska	01	Katerynopilskyi	50.4891	29.0107	4
+UA	59355	Глиниця	Chernivetska	03	Kitsmanskyi	50.4428	29.1063	4
+UA	60215	Кулішівка	Chernivetska	03	Sokyrianskyi	50.2454	29.0635	4
+UA	77177	Садки	Ivano-Frankivska	06	Halytskyi	50.7092	29.4756	4
+UA	30225	Юрівка	Khmelnytska	09	Bilohirskyi	50.2357	29.7065	4
+UA	30244	Квітневе	Khmelnytska	09	Bilohirskyi	50.3167	29.25	4
+UA	31520	Юрченки	Khmelnytska	09	Letychivskyi	50.0749	29.2244	3
+UA	31520	Чапля	Khmelnytska	09	Letychivskyi	50.0749	29.2244	3
+UA	31551	Білецьке	Khmelnytska	09	Letychivskyi	50.2609	29.2898	1
+UA	31553	Майдан-Голенищівський	Khmelnytska	09	Letychivskyi	50.2609	29.2898	1
+UA	31553	Голенищеве	Khmelnytska	09	Letychivskyi	50.2609	29.2898	1
+UA	31554	Буцні	Khmelnytska	09	Letychivskyi	50.9152	29.453	3
+UA	31554	Нова Гута	Khmelnytska	09	Letychivskyi	50.9152	29.453	4
+UA	32054	Золотарка	Khmelnytska	09	Horodotskyi	50.3167	29.05	4
+UA	32054	Велика Яромирка	Khmelnytska	09	Horodotskyi	50.3167	29.05	3
+UA	32143	Круті Броди	Khmelnytska	09	Yarmolynetskyi	50.8745	29.2201	3
+UA	32143	Баранівка	Khmelnytska	09	Yarmolynetskyi	50.8745	29.2201	4
+UA	32144	Лисівка	Khmelnytska	09	Yarmolynetskyi	50.0225	29.0582	4
+UA	32223	Кайтанівка	Khmelnytska	09	Derazhnianskyi	50.4891	29.0107	4
+UA	32431	Ставище	Khmelnytska	09	Dunaievetskyi	50.4005	29.528	4
+UA	32434	Морозів	Khmelnytska	09	Dunaievetskyi	50.7758	29.1732	3
+UA	32434	Г Морозівська	Khmelnytska	09	Dunaievetskyi	50.7758	29.1732	3
+UA	32434	Гамарня	Khmelnytska	09	Dunaievetskyi	50.7758	29.1732	4
+UA	32520	Виселок	Khmelnytska	09	Vinkovetskyi	50.1229	29.1337	1
+UA	32520	Яснозір'я	Khmelnytska	09	Vinkovetskyi	50.1229	29.1337	1
+UA	32520	Фащіївка	Khmelnytska	09	Vinkovetskyi	50.1229	29.1337	1
+UA	32523	Слобідка-Охрімовецька	Khmelnytska	09	Vinkovetskyi	50.1229	29.1337	1
+UA	32523	Охрімівці	Khmelnytska	09	Vinkovetskyi	50.1229	29.1337	1
+UA	32524	Гоголі	Khmelnytska	09	Vinkovetskyi	50.1229	29.1337	1
+UA	32524	Женишківці	Khmelnytska	09	Vinkovetskyi	50.1229	29.1337	1
+UA	32526	Нетечинці	Khmelnytska	09	Vinkovetskyi	50.1229	29.1337	1
+UA	32526	Дружба	Khmelnytska	09	Vinkovetskyi	50.1229	29.1337	1
+UA	32526	Славута	Khmelnytska	09	Vinkovetskyi	50.1229	29.1337	1
+UA	26531	Журавлинка	Kirovohradska	10	Holovanivskyi	50.4774	29.0312	4
+UA	26604	Осички	Kirovohradska	10	Vilshanskyi	50.5713	29.1215	4
+UA	27200	Пенькове	Kirovohradska	10	Bobrynetskyi	50.1379	29.7348	1
+UA	27200	Бобринець	Kirovohradska	10	Bobrynetskyi	50.1379	29.7348	1
+UA	27202	Коржеве	Kirovohradska	10	Bobrynetskyi	50.1379	29.7348	1
+UA	27203	Мюдівка	Kirovohradska	10	Bobrynetskyi	50.1379	29.7348	1
+UA	27208	Завадівка	Kirovohradska	10	Bobrynetskyi	50.1379	29.7348	1
+UA	07024	Радинка	Kyivska	12	Poliskyi	51.1942	29.7171	4
+UA	07025	Буда Радинська	Kyivska	12	Poliskyi	51.1833	29.6807	4
+UA	07026	Нівецьке	Kyivska	12	Poliskyi	51.2388	29.7839	4
+UA	07027	Черемошна	Kyivska	12	Poliskyi	51.2034	29.8333	4
+UA	07028	Городещина	Kyivska	12	Poliskyi	51.1087	29.6764	4
+UA	07029	Дубова (Красятицька сільська рада)	Kyivska	12	Poliskyi	51.1857	29.7383	1
+UA	07030	Омельянівка	Kyivska	12	Poliskyi	50.4936	28.9796	1
+UA	07032	Зірка	Kyivska	12	Poliskyi	50.4936	28.9796	1
+UA	07033	Рагівка	Kyivska	12	Poliskyi	50.4936	28.9796	1
+UA	07034	Мар'янівка	Kyivska	12	Poliskyi	50.4936	28.9796	1
+UA	07035	Федорівка	Kyivska	12	Poliskyi	50.4936	28.9796	1
+UA	07037	Буда Вовчівська	Kyivska	12	Poliskyi	50.4936	28.9796	1
+UA	07040	Максимовичі	Kyivska	12	Poliskyi	51.1227	29.5127	1
+UA	07041	Млачівка	Kyivska	12	Poliskyi	51.1918	29.5427	4
+UA	07042	Дубова 1 (Володарська сільська Рада)	Kyivska	12	Poliskyi	51.1227	29.5127	1
+UA	07043	Шкнева	Kyivska	12	Poliskyi	51.116	29.4919	4
+UA	07044	Вовчків	Kyivska	12	Poliskyi	51.1141	29.5521	4
+UA	07045	Стара Марківка	Kyivska	12	Poliskyi	51.1167	29.4597	4
+UA	07046	Стовпне	Kyivska	12	Poliskyi	51.0748	29.5171	4
+UA	07050	Стещино	Kyivska	12	Poliskyi	50.9142	28.763	1
+UA	07053	Красятичі	Kyivska	12	Poliskyi	51.0764	29.649	4
+UA	07057	Михлівщина	Kyivska	12	Poliskyi	51.0951	29.6414	4
+UA	07201	Іванків	Kyivska	12	Ivankivskyi	50.9386	29.8943	4
+UA	07204	Білий Берег	Kyivska	12	Ivankivskyi	50.7592	29.4807	4
+UA	07205	Сукачі	Kyivska	12	Ivankivskyi	50.8489	29.6875	1
+UA	07206	Воропаївка	Kyivska	12	Ivankivskyi	50.8489	29.6875	1
+UA	07207	Доманівка	Kyivska	12	Ivankivskyi	50.8489	29.6875	1
+UA	07208	Запрудка	Kyivska	12	Ivankivskyi	50.8489	29.6875	1
+UA	07209	Захарівка	Kyivska	12	Ivankivskyi	50.8489	29.6875	1
+UA	07210	Димарка	Kyivska	12	Ivankivskyi	51.1069	29.7765	4
+UA	07211	Мусійки	Kyivska	12	Ivankivskyi	51.051	29.771	4
+UA	07214	Старі Соколи	Kyivska	12	Ivankivskyi	51.1265	29.9329	4
+UA	07219	Коленцівське	Kyivska	12	Ivankivskyi	50.8739	29.8449	4
+UA	07224	Мокра Корма	Kyivska	12	Ivankivskyi	50.92	29.5713	4
+UA	07227	Нові Макалевичі	Kyivska	12	Ivankivskyi	51.0752	29.9111	4
+UA	07228	Нові Соколи	Kyivska	12	Ivankivskyi	51.1362	29.8744	4
+UA	07230	Жміївка	Kyivska	12	Ivankivskyi	51.0107	29.5232	4
+UA	07231	Олізарівка	Kyivska	12	Ivankivskyi	50.9753	29.5256	4
+UA	07232	Сидоровичі	Kyivska	12	Ivankivskyi	50.9877	29.5887	4
+UA	07233	Варівськ	Kyivska	12	Ivankivskyi	50.9556	29.4848	4
+UA	07237	Пироговичі	Kyivska	12	Ivankivskyi	50.9868	29.9795	4
+UA	07239	Полідарівка	Kyivska	12	Ivankivskyi	51.0146	29.6223	4
+UA	07240	Термахівка	Kyivska	12	Ivankivskyi	51.0167	29.7	4
+UA	07241	Розважів	Kyivska	12	Ivankivskyi	50.9255	29.6511	4
+UA	07245	Тетерівське	Kyivska	12	Ivankivskyi	50.8581	29.7249	4
+UA	07247	Поталіївка	Kyivska	12	Ivankivskyi	51.068	29.8104	4
+UA	07249	Рахвалівка	Kyivska	12	Ivankivskyi	50.9826	29.4319	4
+UA	07252	Русаки	Kyivska	12	Ivankivskyi	51.0196	29.9555	4
+UA	07254	Обуховичі	Kyivska	12	Ivankivskyi	50.9918	29.7714	4
+UA	07255	Рокитна Слобода	Kyivska	12	Ivankivskyi	50.9333	29.9667	4
+UA	07256	Рудня Сидоровицька	Kyivska	12	Ivankivskyi	50.8286	29.8898	1
+UA	07257	Рудня Тальська	Kyivska	12	Ivankivskyi	50.8541	29.9812	4
+UA	07258	Рудня Шпилівська	Kyivska	12	Ivankivskyi	50.8849	29.9867	4
+UA	07259	Слобода Кухарівська	Kyivska	12	Ivankivskyi	50.8286	29.8898	1
+UA	07260	Шпилі	Kyivska	12	Ivankivskyi	50.9163	29.9465	4
+UA	07261	Блідча	Kyivska	12	Ivankivskyi	50.8356	29.7996	4
+UA	07262	Коленці	Kyivska	12	Ivankivskyi	50.8751	29.8702	4
+UA	07265	Ставрівка	Kyivska	12	Ivankivskyi	50.9241	29.7137	4
+UA	07268	Старовичі	Kyivska	12	Ivankivskyi	50.8998	29.6097	4
+UA	07269	Степанівка	Kyivska	12	Ivankivskyi	50.7301	29.2091	1
+UA	07281	Болотня	Kyivska	12	Ivankivskyi	50.9598	29.8841	4
+UA	07289	Буда Полідарівська	Kyivska	12	Ivankivskyi	51.0165	29.5632	4
+UA	07290	Жерева	Kyivska	12	Ivankivskyi	50.8902	29.7161	4
+UA	07291	Жеревпілля	Kyivska	12	Ivankivskyi	50.9135	29.6505	4
+UA	07296	Рудня Левківська	Kyivska	12	Ivankivskyi	51.0987	29.762	4
+UA	07298	Мала Макарівка	Kyivska	12	Ivankivskyi	51.0314	29.9147	4
+UA	07326	Сичівка	Kyivska	12	Vyshhorodskyi	50.7521	28.874	4
+UA	07408	Квітневе	Kyivska	12	Brovarskyi	50.3167	29.25	4
+UA	07801	Бородянка	Kyivska	12	Borodianskyi	50.6448	29.9201	4
+UA	07802	Бородянка	Kyivska	12	Borodianskyi	50.6448	29.9201	4
+UA	07806	Хутір Гай	Kyivska	12	Borodianskyi	50.7685	29.5184	1
+UA	07807	Дружня	Kyivska	12	Borodianskyi	50.6274	29.8586	4
+UA	07809	Коблицький ліс	Kyivska	12	Borodianskyi	50.7697	29.9139	4
+UA	07810	Мирча	Kyivska	12	Borodianskyi	50.6463	29.2792	4
+UA	07811	Нове Залісся	Kyivska	12	Borodianskyi	50.6628	29.7608	1
+UA	07813	Качали	Kyivska	12	Borodianskyi	50.6978	29.8338	4
+UA	07814	Небрат	Kyivska	12	Borodianskyi	50.6951	29.9452	4
+UA	07815	Берестянка	Kyivska	12	Borodianskyi	50.6941	29.9845	4
+UA	07816	Коблиця	Kyivska	12	Borodianskyi	50.7786	29.8894	4
+UA	07817	Хутір Михайленків	Kyivska	12	Borodianskyi	50.6628	29.7608	1
+UA	07818	Галинка	Kyivska	12	Borodianskyi	50.6775	29.8327	4
+UA	07819	Поташня	Kyivska	12	Borodianskyi	50.3837	29.3047	4
+UA	07820	Пісківка	Kyivska	12	Borodianskyi	50.6938	29.6193	4
+UA	07821	Бондарня	Kyivska	12	Borodianskyi	50.691	29.7691	4
+UA	07822	Мигалки	Kyivska	12	Borodianskyi	50.6753	29.5571	4
+UA	07824	Майданівка	Kyivska	12	Borodianskyi	50.9041	28.8768	4
+UA	07825	Вишняки	Kyivska	12	Borodianskyi	50.4512	29.5268	1
+UA	07826	Раска	Kyivska	12	Borodianskyi	50.7595	29.5982	4
+UA	07827	Стара буда	Kyivska	12	Borodianskyi	50.6524	28.8957	4
+UA	07828	Тальське	Kyivska	12	Borodianskyi	50.7704	29.8338	4
+UA	07829	Торфяне	Kyivska	12	Borodianskyi	50.698	29.7873	4
+UA	07837	Язвинка	Kyivska	12	Borodianskyi	50.6127	29.6712	4
+UA	07841	Дмитрівка	Kyivska	12	Borodianskyi	50.3119	28.9781	1
+UA	07843	Новий Корогод	Kyivska	12	Borodianskyi	50.5921	29.7956	4
+UA	07844	Вабля	Kyivska	12	Borodianskyi	50.5911	29.8612	4
+UA	07845	Озірщина	Kyivska	12	Borodianskyi	50.3119	28.9781	1
+UA	07846	Червоний ріг	Kyivska	12	Borodianskyi	50.3119	28.9781	1
+UA	07851	Пороскотень	Kyivska	12	Borodianskyi	50.5657	29.9538	4
+UA	08001	Макарів	Kyivska	12	Makarivskyi	50.4641	29.8113	4
+UA	08002	Макарів	Kyivska	12	Makarivskyi	50.4641	29.8113	4
+UA	08003	Гавронщина	Kyivska	12	Makarivskyi	50.4786	29.8716	4
+UA	08005	Березівка	Kyivska	12	Makarivskyi	50.2963	29.6414	1
+UA	08006	Горобіївка	Kyivska	12	Makarivskyi	50.2899	29.8952	4
+UA	08007	Фасівочка	Kyivska	12	Makarivskyi	50.4333	29.8	4
+UA	08008	Почепин	Kyivska	12	Makarivskyi	50.4906	29.7743	4
+UA	08009	Макар-Буда	Kyivska	12	Makarivskyi	50.2963	29.6414	1
+UA	08010	Кодра	Kyivska	12	Makarivskyi	50.5949	29.5587	4
+UA	08011	Забуяння	Kyivska	12	Makarivskyi	50.5636	29.6472	4
+UA	08013	Андріївка	Kyivska	12	Makarivskyi	50.3319	28.8883	1
+UA	08014	Липівка	Kyivska	12	Makarivskyi	50.3319	28.8883	1
+UA	08015	Волосінь	Kyivska	12	Makarivskyi	50.5834	29.6664	4
+UA	08016	Лозовик	Kyivska	12	Makarivskyi	50.5148	29.8528	4
+UA	08017	Новомирівка	Kyivska	12	Makarivskyi	50.3319	28.8883	1
+UA	08019	Зуровка	Kyivska	12	Makarivskyi	50.4512	29.7494	4
+UA	08021	Ніжиловичі	Kyivska	12	Makarivskyi	50.4881	29.634	4
+UA	08022	Наливайківка	Kyivska	12	Makarivskyi	50.4849	29.7207	4
+UA	08024	Небелиця	Kyivska	12	Makarivskyi	50.4162	29.599	4
+UA	08025	Лисиця	Kyivska	12	Makarivskyi	50.4254	29.4942	4
+UA	08026	Садки-строївка	Kyivska	12	Makarivskyi	50.4436	29.5117	4
+UA	08028	Лубське	Kyivska	12	Makarivskyi	50.2254	29.8886	4
+UA	08029	Малий карашин	Kyivska	12	Makarivskyi	50.3513	29.6389	4
+UA	08030	Плахтянка	Kyivska	12	Makarivskyi	50.5153	29.9014	4
+UA	08032	Колонщина	Kyivska	12	Makarivskyi	50.4519	29.9482	4
+UA	08033	Копилів	Kyivska	12	Makarivskyi	50.4097	29.8902	4
+UA	08034	Маковище	Kyivska	12	Makarivskyi	50.4551	29.8606	4
+UA	08035	Нові Опачичі	Kyivska	12	Makarivskyi	50.2536	29.7921	4
+UA	08036	Вишеград	Kyivska	12	Makarivskyi	50.4574	29.9235	4
+UA	08037	Миколаївка	Kyivska	12	Makarivskyi	50.5419	29.2774	1
+UA	08038	Мар'янівка (Колонщинська сільська рада)	Kyivska	12	Makarivskyi	50.5419	29.2774	1
+UA	08040	Ситняки	Kyivska	12	Makarivskyi	50.4164	29.7019	4
+UA	08041	Юрів	Kyivska	12	Makarivskyi	50.4147	29.7263	4
+UA	08043	Рожів	Kyivska	12	Makarivskyi	50.3844	29.6506	4
+UA	08047	Завалівка	Kyivska	12	Makarivskyi	50.4264	29.7338	4
+UA	08048	Ферма (Королівська сільська рада)	Kyivska	12	Makarivskyi	50.2327	29.6703	1
+UA	08049	Червоногірка	Kyivska	12	Makarivskyi	50.2327	29.6703	1
+UA	08050	Великий Карашин	Kyivska	12	Makarivskyi	50.361	29.6545	4
+UA	08051	Мар'янівка (Мар'янівська сільська рада)	Kyivska	12	Makarivskyi	50.2977	29.1548	1
+UA	08052	Грузьке	Kyivska	12	Makarivskyi	50.2977	29.1548	1
+UA	08053	Козичанка	Kyivska	12	Makarivskyi	50.2604	29.7727	4
+UA	08055	Вільне	Kyivska	12	Makarivskyi	50.2977	29.1548	1
+UA	08056	Весела Слобідка	Kyivska	12	Makarivskyi	50.2714	29.7442	4
+UA	08057	Конопельки	Kyivska	12	Makarivskyi	50.2344	29.7978	4
+UA	08058	Шнурів Ліс	Kyivska	12	Makarivskyi	50.4043	29.4746	4
+UA	08059	Юрівка	Kyivska	12	Makarivskyi	50.2357	29.7065	4
+UA	08060	Мотижин	Kyivska	12	Makarivskyi	50.3878	29.9236	4
+UA	08074	Чорногородка	Kyivska	12	Makarivskyi	50.2192	29.9753	4
+UA	08109	Іванків	Kyivska	12	Kyievo-Sviatoshynskyi	50.9386	29.8943	4
+UA	08141	Святопетрівське	Kyivska	12	Kyievo-Sviatoshynskyi	50.9288	29.8104	1
+UA	08144	Святопетрівське	Kyivska	12	Kyievo-Sviatoshynskyi	50.9288	29.8104	1
+UA	08145	Забір'я	Kyivska	12	Kyievo-Sviatoshynskyi	50.9288	29.8104	1
+UA	08175	Юрівка	Kyivska	12	Kyievo-Sviatoshynskyi	50.2357	29.7065	4
+UA	08315	Горобіївка	Kyivska	12	Boryspilskyi	50.2899	29.8952	4
+UA	08335	Іванків	Kyivska	12	Boryspilskyi	50.9386	29.8943	4
+UA	08411	Вовчків	Kyivska	12	Pereiaslav-Khmelnytskyi	51.1141	29.5521	4
+UA	08500	Фастів	Kyivska	12	Fastivskyi	50.0767	29.9177	4
+UA	08501	Фастів	Kyivska	12	Fastivskyi	50.0767	29.9177	4
+UA	08502	Фастів	Kyivska	12	Fastivskyi	50.0767	29.9177	4
+UA	08503	Фастів	Kyivska	12	Fastivskyi	50.0767	29.9177	4
+UA	08504	Фастів	Kyivska	12	Fastivskyi	50.0767	29.9177	4
+UA	08505	Фастів	Kyivska	12	Fastivskyi	50.0767	29.9177	4
+UA	08507	Велика Мотовилівка	Kyivska	12	Fastivskyi	50.0767	29.9177	1
+UA	08508	Велика Офірна	Kyivska	12	Fastivskyi	50.0767	29.9177	1
+UA	08509	Королівка	Kyivska	12	Fastivskyi	50.0767	29.9177	1
+UA	08511	Великі Гуляки	Kyivska	12	Fastivskyi	50.1636	29.6998	4
+UA	08513	Пришивальня	Kyivska	12	Fastivskyi	50.1743	29.8188	4
+UA	08521	Вишня	Kyivska	12	Fastivskyi	50.1333	29.8333	4
+UA	08526	Деминівка	Kyivska	12	Fastivskyi	50.2	29.7	4
+UA	08530	Скригалівка	Kyivska	12	Fastivskyi	50.0883	29.7271	4
+UA	08624	Багрин	Kyivska	12	Vasylkivskyi	50.3587	28.9651	1
+UA	08625	Путрівка	Kyivska	12	Vasylkivskyi	50.3587	28.9651	1
+UA	08626	Здорівка	Kyivska	12	Vasylkivskyi	50.3587	28.9651	1
+UA	08628	Застугна	Kyivska	12	Vasylkivskyi	50.3587	28.9651	1
+UA	08629	Безп'ятне	Kyivska	12	Vasylkivskyi	50.3587	28.9651	1
+UA	08662	Гребінки	Kyivska	12	Vasylkivskyi	50.2089	29.9408	1
+UA	08666	Соколівка	Kyivska	12	Vasylkivskyi	50.2089	29.9408	1
+UA	08668	Мала Бугаївка	Kyivska	12	Vasylkivskyi	50.2089	29.9408	1
+UA	08738	Макарів	Kyivska	12	Obukhivskyi	50.4641	29.8113	4
+UA	08825	Горобіївка	Kyivska	12	Myronivskyi	50.2899	29.8952	4
+UA	09006	Квітневе	Kyivska	12	Skvyrskyi	50.3167	29.25	4
+UA	09009	Ями	Kyivska	12	Skvyrskyi	50.2104	29.9268	1
+UA	09030	Великополовецьке	Kyivska	12	Skvyrskyi	50.5306	29.6614	1
+UA	09033	Тарасівка	Kyivska	12	Skvyrskyi	50.5306	29.6614	1
+UA	09036	Безугляки	Kyivska	12	Skvyrskyi	50.5306	29.6614	1
+UA	09053	Горобіївка	Kyivska	12	Skvyrskyi	50.2899	29.8952	4
+UA	09184	Потіївка	Kyivska	12	Bilotserkivskyi	50.6204	28.9683	4
+UA	09401	Ставище	Kyivska	12	Stavyshchenskyi	50.4005	29.528	4
+UA	09409	Любча	Kyivska	12	Stavyshchenskyi	50.4005	29.528	1
+UA	09422	Винарівка	Kyivska	12	Stavyshchenskyi	50.8607	28.867	4
+UA	09523	Степок	Kyivska	12	Tarashchanskyi	50.4831	29.6168	1
+UA	09524	Бовкун	Kyivska	12	Tarashchanskyi	50.4831	29.6168	1
+UA	09525	Кислівка	Kyivska	12	Tarashchanskyi	50.4831	29.6168	1
+UA	09526	Буда	Kyivska	12	Tarashchanskyi	50.4831	29.6168	1
+UA	09601	Рокитне	Kyivska	12	Rokytnianskyi	50.0193	29.7291	1
+UA	09602	Рокитне	Kyivska	12	Rokytnianskyi	50.0193	29.7291	1
+UA	09603	Рокитне	Kyivska	12	Rokytnianskyi	50.0193	29.7291	1
+UA	09620	Запруддя	Kyivska	12	Rokytnianskyi	50.0193	29.7291	1
+UA	09621	Маківка	Kyivska	12	Rokytnianskyi	50.0193	29.7291	1
+UA	09622	Телешівка	Kyivska	12	Rokytnianskyi	50.0193	29.7291	1
+UA	09623	Ромашки	Kyivska	12	Rokytnianskyi	50.0193	29.7291	1
+UA	09624	Нова Маківка	Kyivska	12	Rokytnianskyi	50.0193	29.7291	1
+UA	09643	Бушеве	Kyivska	12	Rokytnianskyi	50.5003	29.1882	1
+UA	09644	Любка	Kyivska	12	Rokytnianskyi	50.5003	29.1882	1
+UA	09737	Поташня	Kyivska	12	Bohuslavskyi	50.3837	29.3047	4
+UA	09812	Кашперівка	Kyivska	12	Tetiivskyi	50.4334	28.9586	4
+UA	09815	Григорівка	Kyivska	12	Tetiivskyi	50.3667	29.3026	1
+UA	09818	Софіпіль	Kyivska	12	Tetiivskyi	50.3667	29.3026	1
+UA	09819	Хмелівка	Kyivska	12	Tetiivskyi	50.3667	29.3026	1
+UA	80258	Пустельники	Lvivska	15	Radekhivskyi	50.1141	29.2201	4
+UA	81580	Любовичі	Lvivska	15	Horodotskyi	50.7949	29.4255	4
+UA	39066	Майданівка	Poltavska	18	Hlobynskyi	50.9041	28.8768	4
+UA	35540	Сестрятин	Rivnenska	19	Radyvylivskyi	50.7181	28.7806	1
+UA	35541	Крупець	Rivnenska	19	Radyvylivskyi	50.7181	28.7806	1
+UA	35545	Казмірі	Rivnenska	19	Radyvylivskyi	50.7181	28.7806	1
+UA	35547	Підлипки	Rivnenska	19	Radyvylivskyi	50.7181	28.7806	1
+UA	35548	Стоянівка	Rivnenska	19	Radyvylivskyi	50.7181	28.7806	1
+UA	22255	Андрушівка	Vinnytska	23	Pohrebyshchenskyi	50.0229	29.0202	4
+UA	22415	Радівка	Vinnytska	23	Kalynivskyi	50.3	29.1937	4
+UA	23030	Маньківці	Vinnytska	23	Barskyi	50.134	29.9256	1
+UA	23031	Войнашівка	Vinnytska	23	Barskyi	50.134	29.9256	1
+UA	23034	Мальчівці	Vinnytska	23	Barskyi	50.134	29.9256	1
+UA	23036	Митки	Vinnytska	23	Barskyi	50.134	29.9256	1
+UA	23037	Киянівка	Vinnytska	23	Barskyi	50.134	29.9256	1
+UA	23329	Студениця	Vinnytska	23	Tyvrivskyi	50.3411	28.8983	4
+UA	24009	Яструбна	Vinnytska	23	Mohyliv-Podilskyi	50.2962	29.6561	4
+UA	24461	Поташня	Vinnytska	23	Bershadskyi	50.3837	29.3047	4
+UA	24636	Левків	Vinnytska	23	Kryzhopilskyi	50.2378	28.8501	4
+UA	10416	Красносілка	Zhytomyrska	27	Korostenskyi	50.6089	29.2802	4
+UA	10417	Стасіва	Zhytomyrska	27	Malynskyi	50.7858	29.1397	1
+UA	10418	П'ятидуб	Zhytomyrska	27	Malynskyi	50.8719	29.4195	3
+UA	10418	Вороб'ївщина	Zhytomyrska	27	Malynskyi	50.9762	29.404	4
+UA	10418	Ялцівка	Zhytomyrska	27	Malynskyi	50.7676	29.435	4
+UA	10419	Лідівка	Zhytomyrska	27	Malynskyi	50.819	29.1462	4
+UA	10420	Болярка	Zhytomyrska	27	Korostenskyi	50.8908	28.8317	4
+UA	10421	Субине	Zhytomyrska	27	Korostenskyi	50.9936	28.8887	4
+UA	10421	Горбачі	Zhytomyrska	27	Korostenskyi	50.9679	28.8243	4
+UA	10421	Обиходівка	Zhytomyrska	27	Korostenskyi	50.9942	28.9682	4
+UA	10421	Батьківщина	Zhytomyrska	27	Narodytskyi	51.0691	28.9816	4
+UA	10421	Булахівка	Zhytomyrska	27	Korostenskyi	51.0555	28.8858	4
+UA	10429	Болярка	Zhytomyrska	27	Novohrad-Volynskyi	50.8908	28.8317	4
+UA	11156	Потаповичі	Zhytomyrska	27	Ovrutskyi	51.2379	28.7641	4
+UA	11160	Слобода-Новоселицька	Zhytomyrska	27	Ovrutskyi	51.2201	28.9439	4
+UA	11160	Новосілки	Zhytomyrska	27	Ovrutskyi	51.2383	28.9375	4
+UA	11162	Веселівка	Zhytomyrska	27	Ovrutskyi	51.2354	28.84	4
+UA	11162	Невгоди	Zhytomyrska	27	Ovrutskyi	51.2212	28.8366	4
+UA	11165	Ясенець	Zhytomyrska	27	Ovrutskyi	51.2482	28.8347	1
+UA	11401	Народичі	Zhytomyrska	27	Narodytskyi	51.2029	29.0823	4
+UA	11404	Ганнівка	Zhytomyrska	27	Narodytskyi	51.1489	29.0454	4
+UA	11406	Селець	Zhytomyrska	27	Narodytskyi	51.1779	29.0947	1
+UA	11407	Гута Ксаверівська	Zhytomyrska	27	Narodytskyi	51.0909	28.9571	4
+UA	11409	Лозниця	Zhytomyrska	27	Narodytskyi	51.1244	29.0843	4
+UA	11418	Ноздрище	Zhytomyrska	27	Narodytskyi	51.2418	29.1801	4
+UA	11430	Болотниця	Zhytomyrska	27	Narodytskyi	51.2122	28.9384	4
+UA	11431	Закусили	Zhytomyrska	27	Narodytskyi	51.1708	28.9483	4
+UA	11432	Вязівка	Zhytomyrska	27	Narodytskyi	51.1222	29.0058	1
+UA	11433	Липлянщина	Zhytomyrska	27	Narodytskyi	51.1933	28.8468	4
+UA	11434	Розсохівське	Zhytomyrska	27	Narodytskyi	51.1316	29.0068	4
+UA	11435	Бабиничі	Zhytomyrska	27	Narodytskyi	51.1717	28.9751	4
+UA	11436	Слобода - Вязівка	Zhytomyrska	27	Narodytskyi	51.1625	28.8926	4
+UA	11438	Рудня Базарська	Zhytomyrska	27	Narodytskyi	51.073	29.2677	4
+UA	11439	Рубежівка	Zhytomyrska	27	Narodytskyi	51.0183	29.4554	4
+UA	11442	Любарка	Zhytomyrska	27	Narodytskyi	51.0808	29.0654	4
+UA	11444	Калинівка	Zhytomyrska	27	Narodytskyi	51.022	29.0856	4
+UA	11445	Червоне	Zhytomyrska	27	Narodytskyi	51.2163	28.9725	4
+UA	11449	Вила	Zhytomyrska	27	Narodytskyi	51.0594	29.474	4
+UA	11450	Голубієвичі	Zhytomyrska	27	Narodytskyi	51.0887	29.41	4
+UA	11451	Межиліска	Zhytomyrska	27	Narodytskyi	51.0562	29.3683	4
+UA	11452	Базар	Zhytomyrska	27	Narodytskyi	51.0434	29.2959	4
+UA	11453	Гуто-Мар'ятин	Zhytomyrska	27	Narodytskyi	51.0621	29.3707	1
+UA	11454	Бродник	Zhytomyrska	27	Narodytskyi	51.0172	29.2715	4
+UA	11455	Великі Міньки	Zhytomyrska	27	Narodytskyi	51.0884	29.3114	4
+UA	11456	Буда-Голубієвичі	Zhytomyrska	27	Narodytskyi	51.0714	29.4565	4
+UA	11457	Недашківка	Zhytomyrska	27	Narodytskyi	51.0515	29.4858	4
+UA	11458	Осика	Zhytomyrska	27	Narodytskyi	51.0806	29.3661	4
+UA	11460	Славковиці	Zhytomyrska	27	Narodytskyi	51.0546	29.4247	4
+UA	11462	Рудня-Камянка	Zhytomyrska	27	Narodytskyi	51.0801	28.9619	4
+UA	11463	Старий Кужіль	Zhytomyrska	27	Narodytskyi	51.0353	29.422	4
+UA	11465	Сухарівка	Zhytomyrska	27	Narodytskyi	51.026	29.251	4
+UA	11466	Жерев	Zhytomyrska	27	Narodytskyi	51.1613	28.9268	4
+UA	11514	Полянка	Zhytomyrska	27	Korostenskyi	50.8226	28.7606	4
+UA	11520	Дідковичі	Zhytomyrska	27	Korostenskyi	51.1034	28.834	4
+UA	11524	Межирічка	Zhytomyrska	27	Korostenskyi	51.0749	28.7726	4
+UA	11525	Сарновичі	Zhytomyrska	27	Korostenskyi	51.0841	28.9199	4
+UA	11530	Калинівка	Zhytomyrska	27	Korostenskyi	51.022	29.0856	4
+UA	11531	Обиходи	Zhytomyrska	27	Korostenskyi	51.019	28.9756	4
+UA	11532	Берестовець	Zhytomyrska	27	Korostenskyi	51.0227	28.8741	4
+UA	11533	Мединівка	Zhytomyrska	27	Korostenskyi	50.976	28.9552	4
+UA	11534	Каленське	Zhytomyrska	27	Korostenskyi	50.9627	28.8525	4
+UA	11535	Мала Зубівщина	Zhytomyrska	27	Korostenskyi	50.9565	28.8244	1
+UA	11538	Зубівщина	Zhytomyrska	27	Korostenskyi	50.9603	28.8167	4
+UA	11539	Корма	Zhytomyrska	27	Korostenskyi	50.9506	28.8901	4
+UA	11540	Ходаки	Zhytomyrska	27	Korostenskyi	50.981	28.8088	4
+UA	11543	Новаки	Zhytomyrska	27	Korostenskyi	50.9337	28.7813	4
+UA	11544	Хотинівка	Zhytomyrska	27	Korostenskyi	50.916	28.7517	4
+UA	11545	Стремигород	Zhytomyrska	27	Korostenskyi	50.9114	28.8373	4
+UA	11546	Діброва	Zhytomyrska	27	Korostenskyi	50.8783	28.8075	4
+UA	11549	Купеч	Zhytomyrska	27	Korostenskyi	50.9989	28.7807	4
+UA	11576	Винарівка	Zhytomyrska	27	Korostenskyi	50.8607	28.867	4
+UA	11576	Мелені	Zhytomyrska	27	Korostenskyi	50.8252	28.8489	4
+UA	11579	Граби	Zhytomyrska	27	Korostenskyi	50.8503	28.7506	4
+UA	11581	Шершні	Zhytomyrska	27	Korostenskyi	50.7925	28.7909	4
+UA	11595	Майданівка	Zhytomyrska	27	Korostenskyi	50.9041	28.8768	4
+UA	11600	Малин	Zhytomyrska	27	Malynskyi	50.7723	29.2383	4
+UA	11601	Малин	Zhytomyrska	27	Malynskyi	50.7723	29.2383	4
+UA	11602	Малин	Zhytomyrska	27	Malynskyi	50.7723	29.2383	4
+UA	11603	Малин	Zhytomyrska	27	Malynskyi	50.7723	29.2383	4
+UA	11604	Малин	Zhytomyrska	27	Malynskyi	50.7723	29.2383	4
+UA	11606	Білий Берег	Zhytomyrska	27	Malynskyi	50.7592	29.4807	4
+UA	11607	Юрівка	Zhytomyrska	27	Malynskyi	50.7796	29.2874	4
+UA	11608	Бучки	Zhytomyrska	27	Malynskyi	50.7303	28.8707	4
+UA	11609	Вишнянка	Zhytomyrska	27	Malynskyi	50.9489	29.2629	4
+UA	11610	Недашки	Zhytomyrska	27	Malynskyi	50.9796	29.2267	4
+UA	11610	Зелений гай	Zhytomyrska	27	Malynskyi	50.9863	29.2582	4
+UA	11611	Вишів	Zhytomyrska	27	Malynskyi	50.9682	29.3449	4
+UA	11612	Ксаверів	Zhytomyrska	27	Malynskyi	50.9665	29.1497	4
+UA	11612	Рудня Калинівка	Zhytomyrska	27	Malynskyi	50.9981	29.0717	4
+UA	11613	Скурати	Zhytomyrska	27	Malynskyi	50.9426	29.0972	4
+UA	11614	Морозівка	Zhytomyrska	27	Malynskyi	50.9279	29.4149	4
+UA	11615	Діброва	Zhytomyrska	27	Malynskyi	50.91	29.2229	4
+UA	11616	Владівка	Zhytomyrska	27	Malynskyi	50.9145	29.0396	4
+UA	11617	Візня	Zhytomyrska	27	Malynskyi	50.7266	29.3164	4
+UA	11618	Баранівка	Zhytomyrska	27	Malynskyi	50.8745	29.2201	4
+UA	11619	Будницьке	Zhytomyrska	27	Malynskyi	50.9207	28.9831	4
+UA	11620	Чоповичі	Zhytomyrska	27	Malynskyi	50.8333	28.9533	4
+UA	11621	Гуска	Zhytomyrska	27	Malynskyi	50.9112	29.3065	4
+UA	11622	Пристанційне	Zhytomyrska	27	Malynskyi	50.8678	28.9392	4
+UA	11623	Шевченкове	Zhytomyrska	27	Malynskyi	50.873	29.0458	4
+UA	11624	Барвінки	Zhytomyrska	27	Malynskyi	50.8178	28.9783	4
+UA	11625	Новобратське	Zhytomyrska	27	Malynskyi	50.8464	28.9648	4
+UA	11626	Гута- Логанівська	Zhytomyrska	27	Malynskyi	50.8482	29.0425	1
+UA	11627	Гутянське	Zhytomyrska	27	Malynskyi	50.908	28.9716	4
+UA	11628	Маклаївка	Zhytomyrska	27	Malynskyi	50.8482	29.0425	1
+UA	11629	Єлівка	Zhytomyrska	27	Malynskyi	50.7284	29.1803	4
+UA	11630	Нові Вороб'ї	Zhytomyrska	27	Malynskyi	50.8701	29.3455	4
+UA	11631	Будо-Вороб' ї	Zhytomyrska	27	Malynskyi	50.8548	29.4673	4
+UA	11632	Любовичі	Zhytomyrska	27	Malynskyi	50.7949	29.4255	4
+UA	11633	Українка	Zhytomyrska	27	Malynskyi	50.7697	29.3705	4
+UA	11634	Гранітне	Zhytomyrska	27	Malynskyi	50.7433	29.3516	4
+UA	11635	Забране	Zhytomyrska	27	Malynskyi	50.744	28.8015	4
+UA	11636	Заліски	Zhytomyrska	27	Malynskyi	50.9124	29.1585	4
+UA	11637	Загребля	Zhytomyrska	27	Malynskyi	50.8016	28.9778	4
+UA	11638	Зибен	Zhytomyrska	27	Malynskyi	50.5255	29.1574	1
+UA	11639	Йосипівка	Zhytomyrska	27	Malynskyi	50.388	29.5023	4
+UA	11640	Головки	Zhytomyrska	27	Malynskyi	50.8419	29.1357	4
+UA	11641	Пиріжки	Zhytomyrska	27	Malynskyi	50.8313	29.2095	4
+UA	11642	Малинівка	Zhytomyrska	27	Malynskyi	50.7941	29.2703	4
+UA	11643	Слобідка	Zhytomyrska	27	Malynskyi	50.7915	29.177	4
+UA	11644	Щербатівка	Zhytomyrska	27	Malynskyi	50.7843	29.141	4
+UA	11645	Гамарня	Zhytomyrska	27	Malynskyi	50.7758	29.1732	4
+UA	11646	Камянка	Zhytomyrska	27	Malynskyi	50.7957	29.2065	1
+UA	11647	Квітневе	Zhytomyrska	27	Malynskyi	50.8289	29.1053	4
+UA	11648	Клітня	Zhytomyrska	27	Malynskyi	50.8406	29.4291	4
+UA	11649	Королівка	Zhytomyrska	27	Malynskyi	50.673	29.2174	4
+UA	11650	Березине	Zhytomyrska	27	Malynskyi	50.7483	29.1122	4
+UA	11651	Горинь	Zhytomyrska	27	Malynskyi	50.7202	29.0177	1
+UA	11652	Устинівка	Zhytomyrska	27	Malynskyi	50.7498	28.9958	4
+UA	11653	Буки	Zhytomyrska	27	Malynskyi	50.719	28.8463	4
+UA	11654	Сичівка	Zhytomyrska	27	Malynskyi	50.7521	28.874	4
+UA	11654	Луки	Zhytomyrska	27	Malynskyi	50.7409	28.9125	4
+UA	11655	Ворсівка	Zhytomyrska	27	Malynskyi	50.6946	29.2493	4
+UA	11656	Іванівка	Zhytomyrska	27	Malynskyi	50.6953	29.0606	4
+UA	11657	Жабоч	Zhytomyrska	27	Malynskyi	50.6614	29.0909	4
+UA	11658	Студень	Zhytomyrska	27	Malynskyi	50.7202	29.0177	1
+UA	11659	Крушники	Zhytomyrska	27	Malynskyi	50.7202	29.0177	1
+UA	11660	Кутище	Zhytomyrska	27	Malynskyi	50.8362	29.0765	4
+UA	11661	Липляни	Zhytomyrska	27	Malynskyi	50.916	28.9111	4
+UA	11663	Лісна колона	Zhytomyrska	27	Malynskyi	50.9256	29.2992	4
+UA	11664	Лісове	Zhytomyrska	27	Malynskyi	50.8818	29.1356	4
+UA	11665	Лумля	Zhytomyrska	27	Malynskyi	50.839	29.2586	4
+UA	11666	Омельянівка	Zhytomyrska	27	Malynskyi	50.8732	29.0861	1
+UA	11667	Марятин	Zhytomyrska	27	Malynskyi	50.8732	29.0861	1
+UA	11668	Нова Гута	Zhytomyrska	27	Malynskyi	50.9152	29.453	4
+UA	11669	Нова діброва	Zhytomyrska	27	Malynskyi	50.9305	29.2546	4
+UA	11670	Нова Рутвянка	Zhytomyrska	27	Malynskyi	50.9308	29.3941	4
+UA	11671	Косня	Zhytomyrska	27	Malynskyi	50.8155	29.1998	1
+UA	11672	Новоселиця	Zhytomyrska	27	Malynskyi	50.7552	29.4349	4
+UA	11673	Нянівка	Zhytomyrska	27	Malynskyi	50.6845	29.1154	4
+UA	11674	Ободівка	Zhytomyrska	27	Malynskyi	50.737	29.0836	4
+UA	11675	Червоний лан	Zhytomyrska	27	Malynskyi	50.8622	29.1314	4
+UA	11676	Писарівка	Zhytomyrska	27	Malynskyi	50.9451	29.0062	4
+UA	11677	Привітне	Zhytomyrska	27	Malynskyi	50.8238	29.4058	4
+UA	11678	Соснівка	Zhytomyrska	27	Malynskyi	50.6996	29.1548	4
+UA	11679	Репище	Zhytomyrska	27	Malynskyi	50.901	29.0715	4
+UA	11680	Різня	Zhytomyrska	27	Malynskyi	50.8174	29.3409	4
+UA	11681	Рубанка	Zhytomyrska	27	Malynskyi	50.7203	29.053	4
+UA	11682	Рудня-Вороб'ївська	Zhytomyrska	27	Malynskyi	50.8504	29.301	1
+UA	11683	Рудня Городищенська	Zhytomyrska	27	Malynskyi	50.71	29.2848	4
+UA	11684	Стара гута	Zhytomyrska	27	Malynskyi	50.8862	29.4912	4
+UA	11685	Рутвянка (Морозівська сільська рада)	Zhytomyrska	27	Malynskyi	50.8504	29.301	1
+UA	11686	Савлуки	Zhytomyrska	27	Malynskyi	50.981	29.1142	4
+UA	11687	Свиридівка	Zhytomyrska	27	Malynskyi	50.9527	29.3865	4
+UA	11688	Дружнє	Zhytomyrska	27	Malynskyi	50.8504	29.301	1
+UA	11689	Першотравневе	Zhytomyrska	27	Malynskyi	50.8853	29.4364	4
+UA	11690	Вюнище	Zhytomyrska	27	Malynskyi	50.712	29.1442	4
+UA	11691	Ярочище	Zhytomyrska	27	Malynskyi	50.9393	29.192	4
+UA	11692	Старі Воробї	Zhytomyrska	27	Malynskyi	50.8864	29.3967	4
+UA	11693	Фортунатівка	Zhytomyrska	27	Malynskyi	50.7206	29.0186	4
+UA	11694	Стримівщина	Zhytomyrska	27	Malynskyi	50.8612	28.8928	4
+UA	11695	Тарасівка	Zhytomyrska	27	Malynskyi	50.7327	28.9659	4
+UA	11696	Тишів	Zhytomyrska	27	Malynskyi	50.8574	29.0753	4
+UA	11697	Тростяниця	Zhytomyrska	27	Malynskyi	50.7771	28.9434	4
+UA	11698	Трудолюбівка	Zhytomyrska	27	Malynskyi	51.0002	29.3276	4
+UA	11699	Федорівка	Zhytomyrska	27	Malynskyi	50.7048	29.3482	4
+UA	12038	Видумка	Zhytomyrska	27	Pulynskyi	50.2291	29.1976	4
+UA	12163	Зелений Гай	Zhytomyrska	27	Horoshivskiy	50.9863	29.2582	4
+UA	12171	Торчин	Zhytomyrska	27	Horoshivskiy	50.5112	28.9606	4
+UA	12177	Ягодинка Друга	Zhytomyrska	27	Horoshivskiy	50.6854	28.9903	1
+UA	12179	Губенкове	Zhytomyrska	27	Horoshivskiy	50.6862	28.8442	4
+UA	12180	Гута-Добринь	Zhytomyrska	27	Horoshivskiy	50.7088	28.7601	4
+UA	12201	Радомишль	Zhytomyrska	27	Radomyshlskyi	50.4961	29.2291	4
+UA	12210	Макалевичі	Zhytomyrska	27	Radomyshlskyi	50.691	29.5322	4
+UA	12211	Ірша	Zhytomyrska	27	Radomyshlskyi	50.7232	29.4525	4
+UA	12212	Веприн	Zhytomyrska	27	Radomyshlskyi	50.6576	29.4404	4
+UA	12213	Біла Криниця	Zhytomyrska	27	Radomyshlskyi	50.6398	29.4704	4
+UA	12214	Вишевичі	Zhytomyrska	27	Radomyshlskyi	50.6322	29.4083	4
+UA	12215	Межирічка	Zhytomyrska	27	Radomyshlskyi	50.5945	29.3678	4
+UA	12216	Кримок	Zhytomyrska	27	Radomyshlskyi	50.5625	29.406	4
+UA	12217	Нова Юрівка	Zhytomyrska	27	Radomyshlskyi	50.4333	29.1333	4
+UA	12218	Клен	Zhytomyrska	27	Radomyshlskyi	50.6726	28.897	4
+UA	12219	Заміри	Zhytomyrska	27	Radomyshlskyi	50.6981	28.9255	4
+UA	12220	Гута Потіївка	Zhytomyrska	27	Radomyshlskyi	50.6944	28.8668	4
+UA	12221	Вихля	Zhytomyrska	27	Radomyshlskyi	50.6609	28.8469	4
+UA	12222	Нова Буда	Zhytomyrska	27	Radomyshlskyi	50.6662	28.9696	4
+UA	12223	Облітки	Zhytomyrska	27	Radomyshlskyi	50.6472	29.0501	4
+UA	12224	Дітинець	Zhytomyrska	27	Radomyshlskyi	50.6311	29.1166	4
+UA	12225	Потіївка	Zhytomyrska	27	Radomyshlskyi	50.6204	28.9683	4
+UA	12226	Буглаки	Zhytomyrska	27	Radomyshlskyi	50.6985	29.006	4
+UA	12227	Будилівка	Zhytomyrska	27	Radomyshlskyi	50.6894	28.98	4
+UA	12228	Вівче	Zhytomyrska	27	Radomyshlskyi	50.6314	29.0086	4
+UA	12229	Городчин	Zhytomyrska	27	Radomyshlskyi	50.6246	29.2025	4
+UA	12230	Меньківка	Zhytomyrska	27	Radomyshlskyi	50.6487	29.1695	4
+UA	12231	Мірча	Zhytomyrska	27	Radomyshlskyi	50.6463	29.2792	4
+UA	12232	Меделівка	Zhytomyrska	27	Radomyshlskyi	50.6417	29.326	4
+UA	12233	Котівка	Zhytomyrska	27	Radomyshlskyi	50.5863	29.1761	4
+UA	12234	Заболоть	Zhytomyrska	27	Radomyshlskyi	50.5757	29.2254	4
+UA	12235	Краснобірка	Zhytomyrska	27	Radomyshlskyi	50.5901	29.2915	4
+UA	12236	Красносілка	Zhytomyrska	27	Radomyshlskyi	50.6089	29.2802	4
+UA	12237	Мирне	Zhytomyrska	27	Radomyshlskyi	50.643	28.9177	4
+UA	12238	Моделів	Zhytomyrska	27	Radomyshlskyi	50.5815	28.971	4
+UA	12239	Морогівка	Zhytomyrska	27	Radomyshlskyi	50.6493	29.1048	4
+UA	12240	Заньки	Zhytomyrska	27	Radomyshlskyi	50.5311	29.1803	1
+UA	12241	Осички	Zhytomyrska	27	Radomyshlskyi	50.5713	29.1215	4
+UA	12242	Велика Рача	Zhytomyrska	27	Radomyshlskyi	50.5578	29.3373	4
+UA	12243	Чудин	Zhytomyrska	27	Radomyshlskyi	50.5418	29.3524	4
+UA	12244	Мала Рача	Zhytomyrska	27	Radomyshlskyi	50.5446	29.2841	4
+UA	12245	Лутівка	Zhytomyrska	27	Radomyshlskyi	50.5184	29.2768	4
+UA	12246	Русанівка	Zhytomyrska	27	Radomyshlskyi	50.5976	29.1509	4
+UA	12247	Переміжжя	Zhytomyrska	27	Radomyshlskyi	50.4824	29.0577	4
+UA	12248	Кайтанівка	Zhytomyrska	27	Radomyshlskyi	50.4891	29.0107	4
+UA	12249	Журавлинка	Zhytomyrska	27	Radomyshlskyi	50.4774	29.0312	4
+UA	12250	Чайківка	Zhytomyrska	27	Radomyshlskyi	50.5344	29.0477	4
+UA	12251	Борщів	Zhytomyrska	27	Radomyshlskyi	50.5147	29.1087	4
+UA	12252	Верлок	Zhytomyrska	27	Radomyshlskyi	50.4957	29.1683	4
+UA	12253	Пилиповичі	Zhytomyrska	27	Radomyshlskyi	50.494	29.0319	4
+UA	12254	Кичкирі	Zhytomyrska	27	Radomyshlskyi	50.4411	29.1841	4
+UA	12255	Ставки	Zhytomyrska	27	Radomyshlskyi	50.3996	29.2202	4
+UA	12256	Бистриївка	Zhytomyrska	27	Radomyshlskyi	50.4783	29.1631	4
+UA	12257	Брід	Zhytomyrska	27	Radomyshlskyi	50.473	29.0967	4
+UA	12258	Глиниця	Zhytomyrska	27	Radomyshlskyi	50.4428	29.1063	4
+UA	12259	Мар'янівка	Zhytomyrska	27	Radomyshlskyi	50.4749	29.1252	1
+UA	12260	Раковичі	Zhytomyrska	27	Radomyshlskyi	50.4423	29.4635	4
+UA	12261	Раївка	Zhytomyrska	27	Radomyshlskyi	50.4799	29.4458	4
+UA	12262	Забілоччя	Zhytomyrska	27	Radomyshlskyi	50.4005	29.3764	4
+UA	12263	Гута -Забілоцька	Zhytomyrska	27	Radomyshlskyi	50.451	29.3485	4
+UA	12264	Кочерів	Zhytomyrska	27	Radomyshlskyi	50.3588	29.3502	4
+UA	12266	Поташня	Zhytomyrska	27	Radomyshlskyi	50.3837	29.3047	4
+UA	12267	Рудня Городецька	Zhytomyrska	27	Radomyshlskyi	50.3774	29.2256	4
+UA	12268	Стара Гребля	Zhytomyrska	27	Radomyshlskyi	50.6425	29.078	4
+UA	12269	Спірне	Zhytomyrska	27	Radomyshlskyi	50.5004	29.4812	4
+UA	12270	Став-Слобода	Zhytomyrska	27	Radomyshlskyi	50.4012	29.2708	4
+UA	12271	Таборище	Zhytomyrska	27	Radomyshlskyi	50.5029	29.4576	4
+UA	12272	Товсте	Zhytomyrska	27	Radomyshlskyi	50.4777	29.4017	4
+UA	12273	Філонівка	Zhytomyrska	27	Radomyshlskyi	50.5609	29.1949	4
+UA	12274	Ходори	Zhytomyrska	27	Radomyshlskyi	50.6327	29.2227	4
+UA	12275	Хомівка	Zhytomyrska	27	Radomyshlskyi	50.5485	29.4531	4
+UA	12276	Гришківка	Zhytomyrska	27	Radomyshlskyi	50.5639	29.0624	4
+UA	12277	Дорогунь	Zhytomyrska	27	Radomyshlskyi	50.6114	29.0934	4
+UA	12278	Дубовик	Zhytomyrska	27	Radomyshlskyi	50.6089	29.0159	4
+UA	12279	Нeгребівка	Zhytomyrska	27	Radomyshlskyi	50.4471	29.4008	4
+UA	12280	Нова Марянівка	Zhytomyrska	27	Radomyshlskyi	50.644	28.8616	4
+UA	12281	Прибуток	Zhytomyrska	27	Radomyshlskyi	50.6117	29.0692	4
+UA	12282	Стара Буда	Zhytomyrska	27	Radomyshlskyi	50.6524	28.8957	4
+UA	12283	Теклянівка	Zhytomyrska	27	Radomyshlskyi	50.5726	29.0362	4
+UA	12284	Березці	Zhytomyrska	27	Radomyshlskyi	50.5082	29.3103	4
+UA	12285	Білка	Zhytomyrska	27	Radomyshlskyi	50.5234	29.4613	4
+UA	12286	Глухів Другий	Zhytomyrska	27	Radomyshlskyi	50.5337	29.2013	4
+UA	12287	Глухів Перший	Zhytomyrska	27	Radomyshlskyi	50.5372	29.1662	4
+UA	12288	Садки	Zhytomyrska	27	Radomyshlskyi	50.7092	29.4756	4
+UA	12289	Осів	Zhytomyrska	27	Radomyshlskyi	50.6242	29.4373	4
+UA	12290	Новосілка	Zhytomyrska	27	Radomyshlskyi	50.6595	28.9453	4
+UA	12291	Вирва	Zhytomyrska	27	Radomyshlskyi	50.7095	29.4376	4
+UA	12306	Нераж	Zhytomyrska	27	Cherniakhivskyi	50.6041	28.8872	4
+UA	12307	Науменка	Zhytomyrska	27	Cherniakhivskyi	50.5789	28.9068	4
+UA	12308	Малинівка	Zhytomyrska	27	Cherniakhivskyi	50.5379	28.7546	4
+UA	12310	Сали	Zhytomyrska	27	Cherniakhivskyi	50.6326	28.754	4
+UA	12311	Жадьки	Zhytomyrska	27	Cherniakhivskyi	50.6082	28.8041	4
+UA	12312	Селець	Zhytomyrska	27	Cherniakhivskyi	50.5638	28.821	1
+UA	12313	Браженка	Zhytomyrska	27	Cherniakhivskyi	50.5741	28.7508	4
+UA	12314	Видибор	Zhytomyrska	27	Cherniakhivskyi	50.5464	28.8298	4
+UA	12315	Свидя	Zhytomyrska	27	Cherniakhivskyi	50.5318	28.8538	4
+UA	12316	Горбулів	Zhytomyrska	27	Cherniakhivskyi	50.5418	28.9315	4
+UA	12317	Ганнопіль	Zhytomyrska	27	Cherniakhivskyi	50.5638	28.821	1
+UA	12318	Коростелівка	Zhytomyrska	27	Cherniakhivskyi	50.5631	28.7958	4
+UA	12319	Корчівка	Zhytomyrska	27	Cherniakhivskyi	50.5122	28.8484	4
+UA	12323	Федорівка	Zhytomyrska	27	Cherniakhivskyi	50.5274	28.7682	4
+UA	12324	Сліпчиці	Zhytomyrska	27	Cherniakhivskyi	50.4765	28.8587	4
+UA	12325	Головине	Zhytomyrska	27	Cherniakhivskyi	50.4712	28.8253	4
+UA	12326	Бежів	Zhytomyrska	27	Cherniakhivskyi	50.4792	28.7996	4
+UA	12340	Дівочки	Zhytomyrska	27	Cherniakhivskyi	50.4465	28.7526	4
+UA	12341	Високе	Zhytomyrska	27	Cherniakhivskyi	50.4049	28.8031	4
+UA	12342	Осники	Zhytomyrska	27	Cherniakhivskyi	50.4446	28.819	4
+UA	12344	Забріддя	Zhytomyrska	27	Cherniakhivskyi	50.3929	28.8516	4
+UA	12346	Некраші	Zhytomyrska	27	Cherniakhivskyi	50.3783	28.7502	4
+UA	12347	Городище	Zhytomyrska	27	Cherniakhivskyi	50.339	28.8185	4
+UA	12352	Росівка	Zhytomyrska	27	Cherniakhivskyi	50.6584	28.7959	4
+UA	12355	Щеніїв	Zhytomyrska	27	Cherniakhivskyi	50.4062	28.8917	4
+UA	12358	Осівка	Zhytomyrska	27	Cherniakhivskyi	50.6497	28.8	4
+UA	12359	Нові Сали	Zhytomyrska	27	Cherniakhivskyi	50.6635	28.7689	4
+UA	12401	Вереси	Zhytomyrska	27	Zhytomyrskyi	50.3373	28.7626	4
+UA	12403	Глибочиця	Zhytomyrska	27	Zhytomyrskyi	50.2799	28.7779	4
+UA	12404	Гадзинка	Zhytomyrska	27	Zhytomyrskyi	50.3042	28.8258	4
+UA	12405	Левків	Zhytomyrska	27	Zhytomyrskyi	50.2378	28.8501	4
+UA	12406	Калинівка	Zhytomyrska	27	Zhytomyrskyi	50.2601	28.7995	4
+UA	12407	Березина	Zhytomyrska	27	Zhytomyrskyi	50.2833	28.85	4
+UA	12408	Клітчин	Zhytomyrska	27	Zhytomyrskyi	50.2932	28.7927	1
+UA	12409	Дубовець	Zhytomyrska	27	Zhytomyrskyi	50.2932	28.7927	1
+UA	12431	Піски	Zhytomyrska	27	Zhytomyrskyi	50.1872	28.7723	4
+UA	12433	Лука	Zhytomyrska	27	Zhytomyrskyi	50.1722	28.8179	4
+UA	12434	Млинище	Zhytomyrska	27	Zhytomyrskyi	50.1782	28.7986	4
+UA	12435	Туровець	Zhytomyrska	27	Zhytomyrskyi	50.1784	28.9361	4
+UA	12436	Ліщин	Zhytomyrska	27	Zhytomyrskyi	50.1526	28.8383	4
+UA	12437	Бистрі	Zhytomyrska	27	Zhytomyrskyi	50.2189	28.7821	4
+UA	12446	Волиця	Zhytomyrska	27	Zhytomyrskyi	50.0879	29.0878	4
+UA	12448	Нова Вигода	Zhytomyrska	27	Zhytomyrskyi	50.3144	28.8547	4
+UA	12453	Миролюбівка	Zhytomyrska	27	Zhytomyrskyi	50.0052	29.412	4
+UA	12454	Городище	Zhytomyrska	27	Zhytomyrskyi	50.339	28.8185	4
+UA	12455	Садки	Zhytomyrska	27	Zhytomyrskyi	50.7092	29.4756	4
+UA	12456	Павленківка	Zhytomyrska	27	Zhytomyrskyi	50.38	29.3069	1
+UA	12461	Глибочок	Zhytomyrska	27	Zhytomyrskyi	50.2685	29.0197	4
+UA	12473	Тарасівка	Zhytomyrska	27	Zhytomyrskyi	50.1771	28.858	4
+UA	12477	Червоний Степок	Zhytomyrska	27	Zhytomyrskyi	50.1111	28.7674	4
+UA	12479	Леонівка	Zhytomyrska	27	Zhytomyrskyi	50.0846	28.8372	4
+UA	12482	Кринички	Zhytomyrska	27	Zhytomyrskyi	50.225	28.9501	4
+UA	12486	Вершина	Zhytomyrska	27	Zhytomyrskyi	50.1348	28.7936	4
+UA	12487	Мошківка	Zhytomyrska	27	Zhytomyrskyi	50.1823	28.9761	4
+UA	12488	Лісівщина	Zhytomyrska	27	Zhytomyrskyi	50.1667	28.9667	4
+UA	12489	Руденька	Zhytomyrska	27	Zhytomyrskyi	50.3374	28.8495	4
+UA	12492	Грабівка	Zhytomyrska	27	Zhytomyrskyi	50.1833	29.05	4
+UA	12500	Коростишів	Zhytomyrska	27	Korostyshivskyi	50.3172	29.0563	4
+UA	12501	Коростишів	Zhytomyrska	27	Korostyshivskyi	50.3172	29.0563	4
+UA	12502	Коростишів	Zhytomyrska	27	Korostyshivskyi	50.3172	29.0563	4
+UA	12504	Коростишів	Zhytomyrska	27	Korostyshivskyi	50.3172	29.0563	4
+UA	12505	Коростишів	Zhytomyrska	27	Korostyshivskyi	50.3172	29.0563	4
+UA	12510	Торчин	Zhytomyrska	27	Korostyshivskyi	50.5112	28.9606	4
+UA	12511	Кам'яний Брід	Zhytomyrska	27	Korostyshivskyi	50.3568	29.0937	1
+UA	12512	Слобідка	Zhytomyrska	27	Korostyshivskyi	50.4531	28.8978	4
+UA	12513	Садове	Zhytomyrska	27	Korostyshivskyi	50.44	29.0318	4
+UA	12514	Минійки	Zhytomyrska	27	Korostyshivskyi	50.4187	29.0271	4
+UA	12515	Старосільці	Zhytomyrska	27	Korostyshivskyi	50.4075	28.9911	4
+UA	12516	Щигліївка	Zhytomyrska	27	Korostyshivskyi	50.2194	29.2282	4
+UA	12517	Вишневе	Zhytomyrska	27	Korostyshivskyi	50.1643	29.2857	4
+UA	12518	Віленька	Zhytomyrska	27	Korostyshivskyi	50.2307	29.2805	4
+UA	12519	Високий камінь	Zhytomyrska	27	Korostyshivskyi	50.366	29.1407	4
+UA	12520	Гуменники	Zhytomyrska	27	Korostyshivskyi	50.3957	28.9369	4
+UA	12521	Більківці	Zhytomyrska	27	Korostyshivskyi	50.3643	28.9767	4
+UA	12522	Козіївка	Zhytomyrska	27	Korostyshivskyi	50.3649	29.1161	4
+UA	12523	Городське	Zhytomyrska	27	Korostyshivskyi	50.3769	29.1678	4
+UA	12524	Студениця	Zhytomyrska	27	Korostyshivskyi	50.3411	28.8983	4
+UA	12525	Стрижівка	Zhytomyrska	27	Korostyshivskyi	50.3045	28.9943	4
+UA	12526	Кмитів	Zhytomyrska	27	Korostyshivskyi	50.3041	28.8844	4
+UA	12527	Великі Кошарища	Zhytomyrska	27	Korostyshivskyi	50.2816	28.9088	4
+UA	12528	Видумка	Zhytomyrska	27	Korostyshivskyi	50.2291	29.1976	4
+UA	12529	Антонівка	Zhytomyrska	27	Korostyshivskyi	50.314	29.3337	4
+UA	12530	Квітневе	Zhytomyrska	27	Korostyshivskyi	50.3167	29.25	4
+UA	12531	Глибочок	Zhytomyrska	27	Korostyshivskyi	50.2685	29.0197	4
+UA	12532	Смолівка	Zhytomyrska	27	Korostyshivskyi	50.2489	28.9983	4
+UA	12533	Кропивня	Zhytomyrska	27	Korostyshivskyi	50.2465	29.1885	4
+UA	12534	Грубське	Zhytomyrska	27	Korostyshivskyi	50.1985	29.2578	4
+UA	12535	Шахворостівка	Zhytomyrska	27	Korostyshivskyi	50.2476	29.1013	4
+UA	12536	Вільня	Zhytomyrska	27	Korostyshivskyi	50.2672	29.2831	4
+UA	12537	Борок	Zhytomyrska	27	Korostyshivskyi	50.3078	29.2126	4
+UA	12538	Браженець	Zhytomyrska	27	Korostyshivskyi	50.3054	29.3047	4
+UA	12539	Вільнянка	Zhytomyrska	27	Korostyshivskyi	50.2675	29.1796	1
+UA	12540	Голубівка	Zhytomyrska	27	Korostyshivskyi	50.2639	29.2451	4
+UA	12541	Горіхове	Zhytomyrska	27	Korostyshivskyi	50.2167	29.15	4
+UA	12542	Городенка	Zhytomyrska	27	Korostyshivskyi	50.366	28.854	4
+UA	12544	Єлизаветівка	Zhytomyrska	27	Korostyshivskyi	50.2487	29.1485	4
+UA	12545	Здвижка	Zhytomyrska	27	Korostyshivskyi	50.2415	29.3321	4
+UA	12546	Красилівка	Zhytomyrska	27	Korostyshivskyi	50.3363	29.3223	4
+UA	12547	Кулишівка	Zhytomyrska	27	Korostyshivskyi	50.2454	29.0635	4
+UA	12548	Малі Кошарища	Zhytomyrska	27	Korostyshivskyi	50.2706	28.8872	4
+UA	12549	Мамрин	Zhytomyrska	27	Korostyshivskyi	50.3087	29.02	4
+UA	12550	Машина	Zhytomyrska	27	Korostyshivskyi	50.2341	29.1276	4
+UA	12551	Онишпіль	Zhytomyrska	27	Korostyshivskyi	50.2135	29.309	4
+UA	12552	Осикове	Zhytomyrska	27	Korostyshivskyi	50.1896	29.1118	4
+UA	12553	Осиковий копець	Zhytomyrska	27	Korostyshivskyi	50.2707	29.0995	4
+UA	12554	Продубієвка	Zhytomyrska	27	Korostyshivskyi	50.2857	29.0876	1
+UA	12555	Радівка	Zhytomyrska	27	Korostyshivskyi	50.3	29.1937	4
+UA	12556	Розкідайлівка	Zhytomyrska	27	Korostyshivskyi	50.2423	29.0434	4
+UA	12557	Руденька	Zhytomyrska	27	Korostyshivskyi	50.3374	28.8495	4
+UA	12559	Семенівка	Zhytomyrska	27	Korostyshivskyi	50.2304	29.341	4
+UA	12560	Смиківка	Zhytomyrska	27	Korostyshivskyi	50.4565	28.9554	4
+UA	12561	Струцівка	Zhytomyrska	27	Korostyshivskyi	50.384	29.0195	1
+UA	12562	Теснівка	Zhytomyrska	27	Korostyshivskyi	50.3789	29.0228	4
+UA	12563	Травневе	Zhytomyrska	27	Korostyshivskyi	50.4333	29.0833	4
+UA	12564	Трикопці	Zhytomyrska	27	Korostyshivskyi	50.2349	29.0746	4
+UA	12565	Царівка	Zhytomyrska	27	Korostyshivskyi	50.3609	29.2572	4
+UA	12566	Червоний Гай	Zhytomyrska	27	Korostyshivskyi	50.4448	28.8558	4
+UA	12567	Червоний Ровець	Zhytomyrska	27	Korostyshivskyi	50.3791	28.8874	4
+UA	12571	Харитонівка	Zhytomyrska	27	Korostyshivskyi	50.2841	29.0178	4
+UA	12572	Новогородське	Zhytomyrska	27	Korostyshivskyi	50.3469	28.9852	1
+UA	12573	Бобрик	Zhytomyrska	27	Korostyshivskyi	50.3753	29.0737	4
+UA	12574	Колодязьки	Zhytomyrska	27	Korostyshivskyi	50.3007	28.9073	4
+UA	12575	Козак	Zhytomyrska	27	Korostyshivskyi	50.3412	28.9684	4
+UA	12576	Кашперівка	Zhytomyrska	27	Korostyshivskyi	50.4334	28.9586	4
+UA	12601	Брусилів	Zhytomyrska	27	Brusylivskyi	50.2845	29.5263	4
+UA	12606	Осівці	Zhytomyrska	27	Brusylivskyi	50.3365	29.4696	4
+UA	12608	Яструбна	Zhytomyrska	27	Brusylivskyi	50.2962	29.6561	4
+UA	12609	Хомянка	Zhytomyrska	27	Brusylivskyi	50.3269	29.5813	4
+UA	12610	Ставище	Zhytomyrska	27	Brusylivskyi	50.4005	29.528	4
+UA	12611	Високе	Zhytomyrska	27	Brusylivskyi	50.3848	29.5236	4
+UA	12612	Йосипівка	Zhytomyrska	27	Brusylivskyi	50.388	29.5023	4
+UA	12613	Містечко	Zhytomyrska	27	Brusylivskyi	50.3411	29.6002	4
+UA	12614	Яструбенька	Zhytomyrska	27	Brusylivskyi	50.2826	29.641	4
+UA	12615	Лазарівка	Zhytomyrska	27	Brusylivskyi	50.3133	29.5863	4
+UA	12616	Дібрівка	Zhytomyrska	27	Brusylivskyi	50.287	29.5917	4
+UA	12617	Ковганівка	Zhytomyrska	27	Brusylivskyi	50.3564	29.6207	4
+UA	12618	Костівці	Zhytomyrska	27	Brusylivskyi	50.3285	29.5425	4
+UA	12619	Старицьке	Zhytomyrska	27	Brusylivskyi	50.3158	29.6198	4
+UA	12620	Нові Озеряни	Zhytomyrska	27	Brusylivskyi	50.3167	29.4167	4
+UA	12621	Привороття	Zhytomyrska	27	Brusylivskyi	50.2559	29.3988	1
+UA	12622	Карабачин	Zhytomyrska	27	Brusylivskyi	50.2767	29.4571	4
+UA	12623	Романівка	Zhytomyrska	27	Brusylivskyi	50.2447	29.3697	4
+UA	12624	Водотиї	Zhytomyrska	27	Brusylivskyi	50.2206	29.4306	4
+UA	12625	Покришів	Zhytomyrska	27	Brusylivskyi	50.2426	29.4075	4
+UA	12626	Болячів	Zhytomyrska	27	Brusylivskyi	50.2122	29.3681	4
+UA	12627	Пилипонка	Zhytomyrska	27	Brusylivskyi	50.278	29.3422	4
+UA	12630	Хомутець	Zhytomyrska	27	Brusylivskyi	50.2471	29.5915	4
+UA	12631	Вільшка	Zhytomyrska	27	Brusylivskyi	50.2331	29.6513	4
+UA	12632	Краківщина	Zhytomyrska	27	Brusylivskyi	50.2388	29.5681	4
+UA	12633	Соловіївка	Zhytomyrska	27	Brusylivskyi	50.195	29.549	4
+UA	12634	Морозівка	Zhytomyrska	27	Brusylivskyi	50.2345	29.5338	4
+UA	12635	Малинівка	Zhytomyrska	27	Brusylivskyi	50.5379	28.7546	4
+UA	12639	Долинівка	Zhytomyrska	27	Brusylivskyi	50.1667	29.45	4
+UA	12640	Соболівка	Zhytomyrska	27	Brusylivskyi	50.1405	29.4194	4
+UA	12641	Дивин	Zhytomyrska	27	Brusylivskyi	50.2052	29.609	4
+UA	12642	Озера	Zhytomyrska	27	Brusylivskyi	50.1565	29.3248	4
+UA	12643	Скочище	Zhytomyrska	27	Brusylivskyi	50.1083	29.3482	4
+UA	12645	Скочище станція	Zhytomyrska	27	Brusylivskyi	50.1643	29.3882	1
+UA	12646	Западня	Zhytomyrska	27	Brusylivskyi	50.1931	29.3272	4
+UA	12647	Мар'янівка	Zhytomyrska	27	Brusylivskyi	50.1643	29.3882	1
+UA	12648	Биків	Zhytomyrska	27	Brusylivskyi	50.1824	29.3009	4
+UA	13107	Квітневе	Zhytomyrska	27	Lyubarskyi	50.3167	29.25	4
+UA	13328	Новий Солотвин	Zhytomyrska	27	Berdychivskyi	50.0322	28.7514	4
+UA	13401	Андрушівка	Zhytomyrska	27	Andrushivskyi	50.0229	29.0202	4
+UA	13402	Андрушівка	Zhytomyrska	27	Andrushivskyi	50.0229	29.0202	4
+UA	13403	Лісівка	Zhytomyrska	27	Andrushivskyi	50.0225	29.0582	4
+UA	13404	Тарасівка	Zhytomyrska	27	Andrushivskyi	50.0525	29.0771	4
+UA	13410	Іванків	Zhytomyrska	27	Andrushivskyi	50.1396	28.8774	4
+UA	13411	Волосів	Zhytomyrska	27	Andrushivskyi	50.1199	28.9176	4
+UA	13412	Нова Котельня	Zhytomyrska	27	Andrushivskyi	50.101	28.9327	4
+UA	13413	Стара Котельня	Zhytomyrska	27	Andrushivskyi	50.1127	28.9679	4
+UA	13414	Антопіль	Zhytomyrska	27	Andrushivskyi	50.0716	28.8761	4
+UA	13415	Глинівці	Zhytomyrska	27	Andrushivskyi	50.048	28.8152	4
+UA	13416	Великі Мошківці	Zhytomyrska	27	Andrushivskyi	50.0333	28.8333	4
+UA	13417	Старосілля	Zhytomyrska	27	Andrushivskyi	50.0968	28.954	4
+UA	13418	Града	Zhytomyrska	27	Andrushivskyi	50.1823	28.9761	4
+UA	13419	Новоївницьке	Zhytomyrska	27	Andrushivskyi	50.1427	29.0815	4
+UA	13420	Івниця	Zhytomyrska	27	Andrushivskyi	50.1488	29.0493	4
+UA	13421	Степок	Zhytomyrska	27	Andrushivskyi	50.1153	29.1129	4
+UA	13422	Борок	Zhytomyrska	27	Andrushivskyi	50.1576	28.9935	4
+UA	13423	Яроповичі	Zhytomyrska	27	Andrushivskyi	50.1007	29.2054	4
+UA	13424	Волиця	Zhytomyrska	27	Andrushivskyi	50.0879	29.0878	4
+UA	13425	Зарубинці	Zhytomyrska	27	Andrushivskyi	50.0385	29.13	4
+UA	13426	Любимівка	Zhytomyrska	27	Andrushivskyi	50.0333	29.2333	4
+UA	13427	Корчмище	Zhytomyrska	27	Andrushivskyi	50.1117	29.1496	4
+UA	13501	Попільня (Попільнянська сільська  Рада)	Zhytomyrska	27	Popilnianskyi	50.0059	29.4345	1
+UA	13501	Попільня	Zhytomyrska	27	Popilnianskyi	50.0059	29.4345	1
+UA	13504	Кам'янка	Zhytomyrska	27	Popilnianskyi	50.0059	29.4345	1
+UA	13505	Пустельники	Zhytomyrska	27	Popilnianskyi	50.1141	29.2201	4
+UA	13506	Корнинське	Zhytomyrska	27	Popilnianskyi	50.0059	29.4345	1
+UA	13507	Рудка	Zhytomyrska	27	Popilnianskyi	50.0901	29.4678	4
+UA	13510	Турбівка	Zhytomyrska	27	Popilnianskyi	50.1627	29.5895	4
+UA	13511	Лисівка	Zhytomyrska	27	Popilnianskyi	50.1505	29.5293	4
+UA	13512	Лучин	Zhytomyrska	27	Popilnianskyi	50.1376	29.6392	4
+UA	13513	Сущанка	Zhytomyrska	27	Popilnianskyi	50.1005	29.6336	4
+UA	13514	Корнин	Zhytomyrska	27	Popilnianskyi	50.0953	29.5358	4
+UA	13515	Корнин	Zhytomyrska	27	Popilnianskyi	50.0953	29.5358	4
+UA	13518	Мохначка	Zhytomyrska	27	Popilnianskyi	50.062	29.63	4
+UA	13519	Бухалівщина	Zhytomyrska	27	Popilnianskyi	50.0856	29.3827	4
+UA	13520	Ходорків	Zhytomyrska	27	Popilnianskyi	50.0954	29.3058	4
+UA	13521	Липки	Zhytomyrska	27	Popilnianskyi	50.0688	29.4162	4
+UA	13522	Криве	Zhytomyrska	27	Popilnianskyi	50.0682	29.4654	4
+UA	13523	Котлярка	Zhytomyrska	27	Popilnianskyi	50.0272	29.3364	4
+UA	13524	Миролюбівка	Zhytomyrska	27	Popilnianskyi	50.0052	29.412	4
+UA	13526	Великі Лісівці	Zhytomyrska	27	Popilnianskyi	50.0307	29.4329	1
+UA	13527	Відродження	Zhytomyrska	27	Popilnianskyi	50.0614	29.3552	4
+UA	13532	Квітневе	Zhytomyrska	27	Popilnianskyi	50.3167	29.25	4
+UA	13536	Парипси	Zhytomyrska	27	Popilnianskyi	50.0038	29.5842	1
+UA	13538	Кошляки	Zhytomyrska	27	Popilnianskyi	50.0036	29.6778	4
+UA	13539	Новополоцьке	Zhytomyrska	27	Popilnianskyi	50.0038	29.5842	1
+UA	13549	Мишерине	Zhytomyrska	27	Popilnianskyi	50.1531	29.4921	4
+UA	13550	Королівка	Zhytomyrska	27	Popilnianskyi	50.1268	29.4913	4
+UA	13606	Зоряне	Zhytomyrska	27	Ruzhynskyi	50.0739	28.9372	1

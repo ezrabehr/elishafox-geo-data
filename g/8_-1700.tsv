@@ -1,0 +1,676 @@
+CA	N0R	Essex (Belle River)	Ontario	ON		42.1783	-82.7715	6
+CA	N8H	Leamington	Ontario	ON		42.0549	-82.6062	4
+CA	N8M	Essex	Ontario	ON		42.1751	-82.8248	4
+CA	N8N	Tecumseh Outskirts	Ontario	ON	Tecumseh	42.2946	-82.8667	1
+CA	N8P	Windsor (East Riverside)	Ontario	ON	Windsor	42.3276	-82.9104	1
+CA	N8R	Windsor (East Forest Glade)	Ontario	ON	Windsor	42.3067	-82.915	1
+CA	N8S	Windsor (Riverside)	Ontario	ON	Windsor	42.3283	-82.9472	1
+CA	N8T	Windsor (West Forest Glade / East Fontainbleu)	Ontario	ON	Windsor	42.3037	-82.9459	1
+CA	N8V	Tecumseh (YQG)	Ontario	ON	Tecumseh	42.2773	-82.9447	1
+CA	N8W	Windsor (South Walkerville / West Fontainbleu / Walker Farm / Devonshire)	Ontario	ON	Windsor	42.2836	-82.9771	1
+CA	N8X	Windsor South Central (West Walkerville / Remington Park)	Ontario	ON	Windsor	42.2926	-83.0186	1
+CA	N8Y	Windsor East (East Walkerville)	Ontario	ON	Windsor	42.3176	-82.9929	1
+CA	N9A	Windsor (City Centre / NW Walkerville)	Ontario	ON	Windsor	42.2007	-83.0276	5
+CA	N9B	Windsor (University / South Cameron)	Ontario	ON	Windsor	42.2949	-83.052	1
+CA	N9C	Windsor (Sandwich / Ojibway / West Malden)	Ontario	ON	Windsor	42.2767	-83.0793	1
+CA	N9E	Windsor South (East Malden)	Ontario	ON	Windsor	42.2652	-83.0314	1
+CA	N9G	Windsor (Roseland)	Ontario	ON	Windsor	42.2481	-82.9952	1
+CA	N9H	La Salle East	Ontario	ON	La Salle 	42.2318	-83.0281	1
+CA	N9J	La Salle West	Ontario	ON	La Salle 	42.2187	-83.0801	1
+CA	N9K	Tecumseh Central	Ontario	ON		42.2978	-82.8701	1
+CA	N9V	Amherstburg	Ontario	ON		42.1168	-83.0498	4
+CA	N9Y	Kingsville	Ontario	ON		42.0502	-82.7598	4
+US	46711	Berne	Indiana	IN	Adams	40.6716	-84.9343	4
+US	46733	Decatur	Indiana	IN	Adams	40.8273	-84.9314	4
+US	46740	Geneva	Indiana	IN	Adams	40.6071	-84.9621	4
+US	46772	Monroe	Indiana	IN	Adams	40.7005	-84.8441	4
+US	46780	Pleasant Mills	Indiana	IN	Adams	40.7778	-84.8422	4
+US	46741	Grabill	Indiana	IN	Allen	41.2108	-84.9406	4
+US	46743	Harlan	Indiana	IN	Allen	41.2285	-84.8386	4
+US	46773	Monroeville	Indiana	IN	Allen	40.987	-84.8937	4
+US	46797	Woodburn	Indiana	IN	Allen	41.1253	-84.8533	4
+US	46721	Butler	Indiana	IN	DeKalb	41.4287	-84.8787	4
+US	46785	Saint Joe	Indiana	IN	DeKalb	41.324	-84.9043	4
+US	46788	Spencerville	Indiana	IN	DeKalb	41.2696	-84.9398	4
+US	47326	Bryant	Indiana	IN	Jay	40.5446	-84.9117	4
+US	47371	Portland	Indiana	IN	Jay	40.4306	-84.9928	4
+US	47381	Salamonia	Indiana	IN	Jay	40.3818	-84.8669	4
+US	47355	Lynn	Indiana	IN	Randolph	40.0519	-84.93	4
+US	47382	Saratoga	Indiana	IN	Randolph	40.2347	-84.9185	4
+US	47390	Union City	Indiana	IN	Randolph	40.2024	-84.8268	4
+US	46737	Fremont	Indiana	IN	Steuben	41.7331	-84.9452	4
+US	46742	Hamilton	Indiana	IN	Steuben	41.5566	-84.8951	4
+US	49082	Quincy	Michigan	MI	Branch	41.9442	-84.8839	4
+US	49255	Montgomery	Michigan	MI	Branch	41.7928	-84.8496	4
+US	49068	Marshall	Michigan	MI	Calhoun	42.272	-84.9583	4
+US	49092	Tekonsha	Michigan	MI	Calhoun	42.0863	-84.9926	4
+US	49224	Albion	Michigan	MI	Calhoun	42.2581	-84.7561	4
+US	49245	Homer	Michigan	MI	Calhoun	42.1416	-84.8157	4
+US	49076	Olivet	Michigan	MI	Eaton	42.4459	-84.8973	4
+US	49227	Allen	Michigan	MI	Hillsdale	41.957	-84.7677	4
+US	49232	Camden	Michigan	MI	Hillsdale	41.7361	-84.7245	4
+US	49239	Frontier	Michigan	MI	Hillsdale	41.7825	-84.6047	4
+US	49242	Hillsdale	Michigan	MI	Hillsdale	41.924	-84.6208	4
+US	49249	Jerome	Michigan	MI	Hillsdale	42.0484	-84.4455	4
+US	49250	Jonesville	Michigan	MI	Hillsdale	41.9798	-84.6451	4
+US	49252	Litchfield	Michigan	MI	Hillsdale	42.0369	-84.7673	4
+US	49257	Moscow	Michigan	MI	Hillsdale	42.0548	-84.5039	4
+US	49258	Mosherville	Michigan	MI	Hillsdale	42.0603	-84.6594	4
+US	49262	North Adams	Michigan	MI	Hillsdale	41.9715	-84.5208	4
+US	49266	Osseo	Michigan	MI	Hillsdale	41.8384	-84.5974	4
+US	49271	Pittsford	Michigan	MI	Hillsdale	41.8963	-84.444	4
+US	49274	Reading	Michigan	MI	Hillsdale	41.8442	-84.7648	4
+US	49281	Somerset	Michigan	MI	Hillsdale	42.023	-84.3794	4
+US	49282	Somerset Center	Michigan	MI	Hillsdale	42.0388	-84.406	4
+US	49288	Waldron	Michigan	MI	Hillsdale	41.7386	-84.4496	4
+US	49251	Leslie	Michigan	MI	Ingham	42.4603	-84.4207	4
+US	49264	Onondaga	Michigan	MI	Ingham	42.4487	-84.5535	4
+US	49285	Stockbridge	Michigan	MI	Ingham	42.4604	-84.1752	4
+US	49201	Jackson	Michigan	MI	Jackson	42.2545	-84.3875	4
+US	49202	Jackson	Michigan	MI	Jackson	42.2634	-84.4083	4
+US	49203	Jackson	Michigan	MI	Jackson	42.229	-84.4132	4
+US	49204	Jackson	Michigan	MI	Jackson	42.2459	-84.4013	4
+US	49230	Brooklyn	Michigan	MI	Jackson	42.1044	-84.2414	4
+US	49234	Clarklake	Michigan	MI	Jackson	42.1235	-84.3521	4
+US	49237	Concord	Michigan	MI	Jackson	42.1875	-84.6529	4
+US	49240	Grass Lake	Michigan	MI	Jackson	42.2711	-84.194	4
+US	49241	Hanover	Michigan	MI	Jackson	42.1025	-84.5848	4
+US	49246	Horton	Michigan	MI	Jackson	42.1191	-84.4976	4
+US	49254	Michigan Center	Michigan	MI	Jackson	42.2271	-84.3161	4
+US	49259	Munith	Michigan	MI	Jackson	42.3703	-84.2485	4
+US	49261	Napoleon	Michigan	MI	Jackson	42.1643	-84.2458	4
+US	49263	Norvell	Michigan	MI	Jackson	42.1582	-84.1838	4
+US	49269	Parma	Michigan	MI	Jackson	42.2739	-84.5999	4
+US	49272	Pleasant Lake	Michigan	MI	Jackson	42.3903	-84.3428	4
+US	49277	Rives Junction	Michigan	MI	Jackson	42.3887	-84.4589	4
+US	49283	Spring Arbor	Michigan	MI	Jackson	42.2069	-84.5501	4
+US	49284	Springport	Michigan	MI	Jackson	42.3805	-84.7039	4
+US	49220	Addison	Michigan	MI	Lenawee	42.0036	-84.3122	4
+US	49221	Adrian	Michigan	MI	Lenawee	41.9005	-84.0446	4
+US	49228	Blissfield	Michigan	MI	Lenawee	41.8276	-83.8773	4
+US	49229	Britton	Michigan	MI	Lenawee	41.9887	-83.8377	4
+US	49233	Cement City	Michigan	MI	Lenawee	42.0604	-84.3254	4
+US	49235	Clayton	Michigan	MI	Lenawee	41.8636	-84.2147	4
+US	49236	Clinton	Michigan	MI	Lenawee	42.0639	-83.9442	4
+US	49238	Deerfield	Michigan	MI	Lenawee	41.8909	-83.7847	4
+US	49247	Hudson	Michigan	MI	Lenawee	41.8581	-84.338	4
+US	49248	Jasper	Michigan	MI	Lenawee	41.7704	-84.0011	4
+US	49253	Manitou Beach	Michigan	MI	Lenawee	41.9671	-84.2767	4
+US	49256	Morenci	Michigan	MI	Lenawee	41.7386	-84.2192	4
+US	49265	Onsted	Michigan	MI	Lenawee	42.0295	-84.1839	4
+US	49268	Palmyra	Michigan	MI	Lenawee	41.8729	-83.9263	4
+US	49276	Riga	Michigan	MI	Lenawee	41.7953	-83.8011	4
+US	49279	Sand Creek	Michigan	MI	Lenawee	41.8259	-84.1016	4
+US	49286	Tecumseh	Michigan	MI	Lenawee	41.9953	-83.9555	4
+US	49287	Tipton	Michigan	MI	Lenawee	42.0369	-84.0768	4
+US	49289	Weston	Michigan	MI	Lenawee	41.7683	-84.1076	4
+US	48137	Gregory	Michigan	MI	Livingston	42.496	-84.0847	4
+US	48139	Hamburg	Michigan	MI	Livingston	42.4523	-83.8147	4
+US	48143	Lakeland	Michigan	MI	Livingston	42.4573	-83.8366	4
+US	48169	Pinckney	Michigan	MI	Livingston	42.4596	-83.9099	4
+US	48015	Center Line	Michigan	MI	Macomb	42.4788	-83.0248	4
+US	48021	Eastpointe	Michigan	MI	Macomb	42.4658	-82.9459	4
+US	48080	Saint Clair Shores	Michigan	MI	Macomb	42.4706	-82.9022	4
+US	48081	Saint Clair Shores	Michigan	MI	Macomb	42.4941	-82.899	4
+US	48089	Warren	Michigan	MI	Macomb	42.4685	-82.9974	4
+US	48090	Warren	Michigan	MI	Macomb	42.4775	-83.0277	4
+US	48091	Warren	Michigan	MI	Macomb	42.4665	-83.0593	4
+US	48397	Warren	Michigan	MI	Macomb	42.4917	-83.0402	4
+US	48110	Azalia	Michigan	MI	Monroe	42.0082	-83.6643	4
+US	48117	Carleton	Michigan	MI	Monroe	42.0529	-83.3755	4
+US	48131	Dundee	Michigan	MI	Monroe	41.9514	-83.6522	4
+US	48133	Erie	Michigan	MI	Monroe	41.7829	-83.4958	4
+US	48140	Ida	Michigan	MI	Monroe	41.8549	-83.5916	4
+US	48144	Lambertville	Michigan	MI	Monroe	41.7531	-83.6259	4
+US	48145	La Salle	Michigan	MI	Monroe	41.8585	-83.4715	4
+US	48157	Luna Pier	Michigan	MI	Monroe	41.8146	-83.4382	4
+US	48159	Maybee	Michigan	MI	Monroe	42.0288	-83.5179	4
+US	48160	Milan	Michigan	MI	Monroe	42.0914	-83.6776	4
+US	48161	Monroe	Michigan	MI	Monroe	41.908	-83.4719	4
+US	48162	Monroe	Michigan	MI	Monroe	41.9293	-83.4448	4
+US	48166	Newport	Michigan	MI	Monroe	41.9766	-83.2804	4
+US	48177	Samaria	Michigan	MI	Monroe	41.8076	-83.5793	4
+US	48179	South Rockwood	Michigan	MI	Monroe	42.0624	-83.2663	4
+US	48182	Temperance	Michigan	MI	Monroe	41.7682	-83.5797	4
+US	49267	Ottawa Lake	Michigan	MI	Monroe	41.7683	-83.6856	4
+US	49270	Petersburg	Michigan	MI	Monroe	41.8757	-83.6877	4
+US	48030	Hazel Park	Michigan	MI	Oakland	42.4608	-83.0982	4
+US	48033	Southfield	Michigan	MI	Oakland	42.4723	-83.294	4
+US	48034	Southfield	Michigan	MI	Oakland	42.4969	-83.2911	4
+US	48067	Royal Oak	Michigan	MI	Oakland	42.4906	-83.1366	4
+US	48068	Royal Oak	Michigan	MI	Oakland	42.4895	-83.1446	4
+US	48069	Pleasant Ridge	Michigan	MI	Oakland	42.471	-83.1438	4
+US	48070	Huntington Woods	Michigan	MI	Oakland	42.4825	-83.1749	4
+US	48075	Southfield	Michigan	MI	Oakland	42.4638	-83.2255	4
+US	48076	Southfield	Michigan	MI	Oakland	42.4981	-83.2058	4
+US	48086	Southfield	Michigan	MI	Oakland	42.4734	-83.2219	4
+US	48178	South Lyon	Michigan	MI	Oakland	42.4567	-83.659	4
+US	48220	Ferndale	Michigan	MI	Oakland	42.4586	-83.1363	4
+US	48237	Oak Park	Michigan	MI	Oakland	42.4662	-83.184	4
+US	48332	Farmington	Michigan	MI	Oakland	42.4645	-83.3763	4
+US	48333	Farmington	Michigan	MI	Oakland	42.4645	-83.3763	4
+US	48335	Farmington	Michigan	MI	Oakland	42.4617	-83.4053	4
+US	48336	Farmington	Michigan	MI	Oakland	42.4656	-83.3638	4
+US	48374	Novi	Michigan	MI	Oakland	42.4735	-83.5224	4
+US	48375	Novi	Michigan	MI	Oakland	42.4604	-83.4577	4
+US	48376	Novi	Michigan	MI	Oakland	42.471	-83.4748	4
+US	48377	Novi	Michigan	MI	Oakland	42.4992	-83.4773	4
+US	48103	Ann Arbor	Michigan	MI	Washtenaw	42.2794	-83.784	4
+US	48104	Ann Arbor	Michigan	MI	Washtenaw	42.2694	-83.7282	4
+US	48105	Ann Arbor	Michigan	MI	Washtenaw	42.3042	-83.7068	4
+US	48106	Ann Arbor	Michigan	MI	Washtenaw	42.2535	-83.8366	4
+US	48107	Ann Arbor	Michigan	MI	Washtenaw	42.2535	-83.8366	4
+US	48108	Ann Arbor	Michigan	MI	Washtenaw	42.2328	-83.7015	4
+US	48109	Ann Arbor	Michigan	MI	Washtenaw	42.2776	-83.7409	4
+US	48113	Ann Arbor	Michigan	MI	Washtenaw	42.2535	-83.8366	4
+US	48115	Bridgewater	Michigan	MI	Washtenaw	42.1602	-83.9117	4
+US	48118	Chelsea	Michigan	MI	Washtenaw	42.3207	-84.0334	4
+US	48130	Dexter	Michigan	MI	Washtenaw	42.3583	-83.9	4
+US	48158	Manchester	Michigan	MI	Washtenaw	42.1555	-84.0332	4
+US	48175	Salem	Michigan	MI	Washtenaw	42.4056	-83.5781	4
+US	48176	Saline	Michigan	MI	Washtenaw	42.1698	-83.7849	4
+US	48189	Whitmore Lake	Michigan	MI	Washtenaw	42.4289	-83.7828	4
+US	48190	Whittaker	Michigan	MI	Washtenaw	42.1244	-83.5946	4
+US	48191	Willis	Michigan	MI	Washtenaw	42.1292	-83.5687	4
+US	48197	Ypsilanti	Michigan	MI	Washtenaw	42.2325	-83.6336	4
+US	48198	Ypsilanti	Michigan	MI	Washtenaw	42.2439	-83.583	4
+US	48101	Allen Park	Michigan	MI	Wayne	42.2522	-83.212	4
+US	48111	Belleville	Michigan	MI	Wayne	42.1949	-83.4854	4
+US	48112	Belleville	Michigan	MI	Wayne	42.2048	-83.4852	4
+US	48120	Dearborn	Michigan	MI	Wayne	42.3223	-83.1763	4
+US	48121	Dearborn	Michigan	MI	Wayne	42.2399	-83.1508	4
+US	48122	Melvindale	Michigan	MI	Wayne	42.2812	-83.1826	4
+US	48123	Dearborn	Michigan	MI	Wayne	42.2399	-83.1508	4
+US	48124	Dearborn	Michigan	MI	Wayne	42.2941	-83.2536	4
+US	48125	Dearborn Heights	Michigan	MI	Wayne	42.2768	-83.2606	4
+US	48126	Dearborn	Michigan	MI	Wayne	42.3349	-83.1801	4
+US	48127	Dearborn Heights	Michigan	MI	Wayne	42.3353	-83.2864	4
+US	48128	Dearborn	Michigan	MI	Wayne	42.32	-83.2701	4
+US	48134	Flat Rock	Michigan	MI	Wayne	42.1055	-83.2795	4
+US	48135	Garden City	Michigan	MI	Wayne	42.3242	-83.3402	4
+US	48136	Garden City	Michigan	MI	Wayne	42.2399	-83.1508	4
+US	48138	Grosse Ile	Michigan	MI	Wayne	42.1352	-83.1561	4
+US	48141	Inkster	Michigan	MI	Wayne	42.294	-83.3146	4
+US	48146	Lincoln Park	Michigan	MI	Wayne	42.2422	-83.1807	4
+US	48150	Livonia	Michigan	MI	Wayne	42.3615	-83.3649	4
+US	48151	Livonia	Michigan	MI	Wayne	42.3684	-83.3527	4
+US	48152	Livonia	Michigan	MI	Wayne	42.4258	-83.3636	4
+US	48153	Livonia	Michigan	MI	Wayne	42.3684	-83.3527	4
+US	48154	Livonia	Michigan	MI	Wayne	42.3958	-83.3772	4
+US	48164	New Boston	Michigan	MI	Wayne	42.1449	-83.3589	4
+US	48167	Northville	Michigan	MI	Wayne	42.4262	-83.4794	4
+US	48168	Northville	Michigan	MI	Wayne	42.4086	-83.4978	4
+US	48170	Plymouth	Michigan	MI	Wayne	42.3688	-83.4799	4
+US	48173	Rockwood	Michigan	MI	Wayne	42.0731	-83.2127	4
+US	48174	Romulus	Michigan	MI	Wayne	42.2223	-83.3966	4
+US	48180	Taylor	Michigan	MI	Wayne	42.2317	-83.2673	4
+US	48183	Trenton	Michigan	MI	Wayne	42.1382	-83.2179	4
+US	48184	Wayne	Michigan	MI	Wayne	42.2768	-83.3758	4
+US	48185	Westland	Michigan	MI	Wayne	42.3358	-83.3846	4
+US	48186	Westland	Michigan	MI	Wayne	42.289	-83.3686	4
+US	48187	Canton	Michigan	MI	Wayne	42.332	-83.4695	4
+US	48188	Canton	Michigan	MI	Wayne	42.291	-83.465	4
+US	48192	Wyandotte	Michigan	MI	Wayne	42.2084	-83.1616	4
+US	48193	Riverview	Michigan	MI	Wayne	42.1782	-83.2461	4
+US	48195	Southgate	Michigan	MI	Wayne	42.2044	-83.1999	4
+US	48201	Detroit	Michigan	MI	Wayne	42.3474	-83.0604	4
+US	48202	Detroit	Michigan	MI	Wayne	42.377	-83.0796	4
+US	48203	Highland Park	Michigan	MI	Wayne	42.4212	-83.1009	4
+US	48204	Detroit	Michigan	MI	Wayne	42.3661	-83.1422	4
+US	48205	Detroit	Michigan	MI	Wayne	42.4313	-82.9813	4
+US	48206	Detroit	Michigan	MI	Wayne	42.3749	-83.1087	4
+US	48207	Detroit	Michigan	MI	Wayne	42.3524	-83.0271	4
+US	48208	Detroit	Michigan	MI	Wayne	42.3495	-83.0927	4
+US	48209	Detroit	Michigan	MI	Wayne	42.3097	-83.1155	4
+US	48210	Detroit	Michigan	MI	Wayne	42.3376	-83.1303	4
+US	48211	Detroit	Michigan	MI	Wayne	42.3809	-83.0409	4
+US	48212	Hamtramck	Michigan	MI	Wayne	42.4081	-83.0583	4
+US	48213	Detroit	Michigan	MI	Wayne	42.3982	-82.9925	4
+US	48214	Detroit	Michigan	MI	Wayne	42.3669	-82.9938	4
+US	48215	Detroit	Michigan	MI	Wayne	42.3773	-82.9513	4
+US	48216	Detroit	Michigan	MI	Wayne	42.3275	-83.0827	4
+US	48217	Detroit	Michigan	MI	Wayne	42.2719	-83.1545	4
+US	48218	River Rouge	Michigan	MI	Wayne	42.2692	-83.1364	4
+US	48219	Detroit	Michigan	MI	Wayne	42.426	-83.2495	4
+US	48221	Detroit	Michigan	MI	Wayne	42.426	-83.15	4
+US	48222	Detroit	Michigan	MI	Wayne	42.2399	-83.1508	4
+US	48223	Detroit	Michigan	MI	Wayne	42.3945	-83.2454	4
+US	48224	Detroit	Michigan	MI	Wayne	42.4098	-82.9441	4
+US	48225	Harper Woods	Michigan	MI	Wayne	42.4377	-82.9289	4
+US	48226	Detroit	Michigan	MI	Wayne	42.3333	-83.0484	4
+US	48227	Detroit	Michigan	MI	Wayne	42.3883	-83.1937	4
+US	48228	Detroit	Michigan	MI	Wayne	42.3547	-83.2168	4
+US	48229	Ecorse	Michigan	MI	Wayne	42.2519	-83.1489	4
+US	48230	Grosse Pointe	Michigan	MI	Wayne	42.3847	-82.9244	4
+US	48231	Detroit	Michigan	MI	Wayne	42.3314	-83.0458	4
+US	48232	Detroit	Michigan	MI	Wayne	42.3314	-83.0458	4
+US	48233	Detroit	Michigan	MI	Wayne	42.2399	-83.1508	4
+US	48234	Detroit	Michigan	MI	Wayne	42.4337	-83.0434	4
+US	48235	Detroit	Michigan	MI	Wayne	42.4261	-83.1951	4
+US	48236	Grosse Pointe	Michigan	MI	Wayne	42.4274	-82.9002	4
+US	48238	Detroit	Michigan	MI	Wayne	42.3959	-83.1411	4
+US	48239	Redford	Michigan	MI	Wayne	42.3756	-83.2889	4
+US	48240	Redford	Michigan	MI	Wayne	42.4264	-83.3017	4
+US	48242	Detroit	Michigan	MI	Wayne	42.2166	-83.3532	4
+US	48243	Detroit	Michigan	MI	Wayne	42.3314	-83.0458	4
+US	48244	Detroit	Michigan	MI	Wayne	42.2399	-83.1508	4
+US	48255	Detroit	Michigan	MI	Wayne	42.3314	-83.0458	4
+US	48260	Detroit	Michigan	MI	Wayne	42.2399	-83.1508	4
+US	48264	Detroit	Michigan	MI	Wayne	42.3314	-83.0458	4
+US	48265	Detroit	Michigan	MI	Wayne	42.2399	-83.1508	4
+US	48266	Detroit	Michigan	MI	Wayne	42.2399	-83.1508	4
+US	48267	Detroit	Michigan	MI	Wayne	42.3314	-83.0458	4
+US	48268	Detroit	Michigan	MI	Wayne	42.3314	-83.0458	4
+US	48269	Detroit	Michigan	MI	Wayne	42.3314	-83.0458	4
+US	48272	Detroit	Michigan	MI	Wayne	42.3314	-83.0458	4
+US	48275	Detroit	Michigan	MI	Wayne	42.3314	-83.0458	4
+US	48277	Detroit	Michigan	MI	Wayne	42.2399	-83.1508	4
+US	48278	Detroit	Michigan	MI	Wayne	42.2399	-83.1508	4
+US	48279	Detroit	Michigan	MI	Wayne	42.3314	-83.0458	4
+US	48288	Detroit	Michigan	MI	Wayne	42.2399	-83.1508	4
+US	45801	Lima	Ohio	OH	Allen	40.7641	-84.0973	4
+US	45802	Lima	Ohio	OH	Allen	40.7818	-84.1386	4
+US	45804	Lima	Ohio	OH	Allen	40.7275	-84.089	4
+US	45805	Lima	Ohio	OH	Allen	40.7399	-84.1459	4
+US	45807	Lima	Ohio	OH	Allen	40.7955	-84.1383	4
+US	45808	Beaverdam	Ohio	OH	Allen	40.8314	-83.9758	4
+US	45809	Gomer	Ohio	OH	Allen	40.8451	-84.1872	4
+US	45817	Bluffton	Ohio	OH	Allen	40.879	-83.8914	4
+US	45820	Cairo	Ohio	OH	Allen	40.8304	-84.0852	4
+US	45833	Delphos	Ohio	OH	Allen	40.8336	-84.3247	4
+US	45850	Harrod	Ohio	OH	Allen	40.7177	-83.9436	4
+US	45854	Lafayette	Ohio	OH	Allen	40.7582	-83.9499	4
+US	45887	Spencerville	Ohio	OH	Allen	40.7038	-84.3413	4
+US	45806	Lima	Ohio	OH	Auglaize	40.6752	-84.1244	4
+US	45819	Buckland	Ohio	OH	Auglaize	40.6241	-84.2603	4
+US	45865	Minster	Ohio	OH	Auglaize	40.391	-84.3729	4
+US	45869	New Bremen	Ohio	OH	Auglaize	40.4389	-84.3821	4
+US	45870	New Hampshire	Ohio	OH	Auglaize	40.5563	-83.9514	4
+US	45871	New Knoxville	Ohio	OH	Auglaize	40.5039	-84.3118	4
+US	45884	Saint Johns	Ohio	OH	Auglaize	40.5559	-84.0836	4
+US	45885	Saint Marys	Ohio	OH	Auglaize	40.544	-84.3944	4
+US	45888	Uniopolis	Ohio	OH	Auglaize	40.6023	-84.086	4
+US	45895	Wapakoneta	Ohio	OH	Auglaize	40.569	-84.1774	4
+US	45896	Waynesfield	Ohio	OH	Auglaize	40.6072	-83.9585	4
+US	43009	Cable	Ohio	OH	Champaign	40.1784	-83.647	4
+US	43044	Mechanicsburg	Ohio	OH	Champaign	40.0647	-83.5724	4
+US	43047	Mingo	Ohio	OH	Champaign	40.2049	-83.6466	4
+US	43060	North Lewisburg	Ohio	OH	Champaign	40.2229	-83.5615	4
+US	43070	Rosewood	Ohio	OH	Champaign	40.2158	-83.9579	4
+US	43072	Saint Paris	Ohio	OH	Champaign	40.1058	-83.9631	4
+US	43078	Urbana	Ohio	OH	Champaign	40.1066	-83.7671	4
+US	43083	Westville	Ohio	OH	Champaign	40.1022	-83.8379	4
+US	43084	Woodstock	Ohio	OH	Champaign	40.1816	-83.5461	4
+US	45389	Christiansburg	Ohio	OH	Champaign	40.0564	-84.0254	4
+US	45372	Tremont City	Ohio	OH	Clark	40.0139	-83.8333	4
+US	44820	Bucyrus	Ohio	OH	Crawford	40.8103	-82.9698	4
+US	44825	Chatfield	Ohio	OH	Crawford	40.9542	-82.9432	4
+US	44827	Crestline	Ohio	OH	Crawford	40.7927	-82.7367	4
+US	44833	Galion	Ohio	OH	Crawford	40.7303	-82.7939	4
+US	44854	New Washington	Ohio	OH	Crawford	40.9571	-82.8504	4
+US	44856	North Robinson	Ohio	OH	Crawford	40.7934	-82.8566	4
+US	44860	Oceola	Ohio	OH	Crawford	40.8357	-83.1029	4
+US	44881	Sulphur Springs	Ohio	OH	Crawford	40.8709	-82.8771	4
+US	44887	Tiro	Ohio	OH	Crawford	40.881	-82.797	4
+US	45303	Ansonia	Ohio	OH	Darke	40.2151	-84.6406	4
+US	45328	Gettysburg	Ohio	OH	Darke	40.1147	-84.4934	4
+US	45331	Greenville	Ohio	OH	Darke	40.0987	-84.6342	4
+US	45348	New Weston	Ohio	OH	Darke	40.3349	-84.6308	4
+US	45350	North Star	Ohio	OH	Darke	40.3243	-84.5737	4
+US	45351	Osgood	Ohio	OH	Darke	40.3406	-84.4963	4
+US	45352	Palestine	Ohio	OH	Darke	40.0503	-84.7457	4
+US	45362	Rossburg	Ohio	OH	Darke	40.2946	-84.6264	4
+US	45380	Versailles	Ohio	OH	Darke	40.2273	-84.4957	4
+US	45388	Yorkshire	Ohio	OH	Darke	40.3283	-84.4836	4
+US	45390	Union City	Ohio	OH	Darke	40.2018	-84.7832	4
+US	43512	Defiance	Ohio	OH	Defiance	41.2799	-84.3626	4
+US	43519	Evansport	Ohio	OH	Defiance	41.4222	-84.3966	4
+US	43520	Farmer	Ohio	OH	Defiance	41.3907	-84.6313	4
+US	43526	Hicksville	Ohio	OH	Defiance	41.3034	-84.7589	4
+US	43530	Jewell	Ohio	OH	Defiance	41.3258	-84.2793	4
+US	43536	Mark Center	Ohio	OH	Defiance	41.2917	-84.6278	4
+US	43549	Ney	Ohio	OH	Defiance	41.3781	-84.5269	4
+US	43556	Sherwood	Ohio	OH	Defiance	41.2946	-84.5417	4
+US	43003	Ashley	Ohio	OH	Delaware	40.4163	-82.9542	4
+US	43015	Delaware	Ohio	OH	Delaware	40.2932	-83.0723	4
+US	43021	Galena	Ohio	OH	Delaware	40.2011	-82.8749	4
+US	43032	Kilbourne	Ohio	OH	Delaware	40.3286	-82.9588	4
+US	43035	Lewis Center	Ohio	OH	Delaware	40.1879	-82.9878	4
+US	43061	Ostrander	Ohio	OH	Delaware	40.274	-83.1978	4
+US	43065	Powell	Ohio	OH	Delaware	40.1834	-83.0912	4
+US	43066	Radnor	Ohio	OH	Delaware	40.3918	-83.1781	4
+US	43074	Sunbury	Ohio	OH	Delaware	40.2655	-82.8511	4
+US	43082	Westerville	Ohio	OH	Delaware	40.1524	-82.882	4
+US	43438	Kelleys Island	Ohio	OH	Erie	41.6008	-82.7068	4
+US	44824	Castalia	Ohio	OH	Erie	41.3872	-82.7994	4
+US	44839	Huron	Ohio	OH	Erie	41.3757	-82.5386	4
+US	44846	Milan	Ohio	OH	Erie	41.3111	-82.6126	4
+US	44870	Sandusky	Ohio	OH	Erie	41.4349	-82.7063	4
+US	44871	Sandusky	Ohio	OH	Erie	41.4489	-82.708	4
+US	43002	Amlin	Ohio	OH	Franklin	40.072	-83.1792	4
+US	43004	Blacklick	Ohio	OH	Franklin	40.021	-82.8079	4
+US	43016	Dublin	Ohio	OH	Franklin	40.0985	-83.1537	4
+US	43017	Dublin	Ohio	OH	Franklin	40.1093	-83.1146	4
+US	43026	Hilliard	Ohio	OH	Franklin	40.0322	-83.1383	4
+US	43054	New Albany	Ohio	OH	Franklin	40.0847	-82.7988	4
+US	43081	Westerville	Ohio	OH	Franklin	40.1146	-82.9105	4
+US	43085	Columbus	Ohio	OH	Franklin	40.0999	-83.0157	4
+US	43202	Columbus	Ohio	OH	Franklin	40.0201	-83.0118	4
+US	43210	Columbus	Ohio	OH	Franklin	40.0028	-83.0164	4
+US	43211	Columbus	Ohio	OH	Franklin	40.0118	-82.9732	4
+US	43214	Columbus	Ohio	OH	Franklin	40.0535	-83.0187	4
+US	43219	Columbus	Ohio	OH	Franklin	40.0326	-82.9103	4
+US	43220	Columbus	Ohio	OH	Franklin	40.0495	-83.0669	4
+US	43221	Columbus	Ohio	OH	Franklin	40.0226	-83.0776	4
+US	43224	Columbus	Ohio	OH	Franklin	40.0425	-82.9689	4
+US	43229	Columbus	Ohio	OH	Franklin	40.0839	-82.9726	4
+US	43230	Columbus	Ohio	OH	Franklin	40.0347	-82.8726	4
+US	43231	Columbus	Ohio	OH	Franklin	40.081	-82.9383	4
+US	43235	Columbus	Ohio	OH	Franklin	40.1088	-82.9742	4
+US	43236	Columbus	Ohio	OH	Franklin	40.1357	-83.0076	4
+US	43240	Columbus	Ohio	OH	Franklin	40.1454	-82.9817	4
+US	43502	Archbold	Ohio	OH	Fulton	41.5333	-84.3048	4
+US	43515	Delta	Ohio	OH	Fulton	41.5577	-83.9866	4
+US	43521	Fayette	Ohio	OH	Fulton	41.6717	-84.325	4
+US	43533	Lyons	Ohio	OH	Fulton	41.6905	-84.0624	4
+US	43540	Metamora	Ohio	OH	Fulton	41.6952	-83.926	4
+US	43553	Pettisville	Ohio	OH	Fulton	41.5306	-84.2297	4
+US	43558	Swanton	Ohio	OH	Fulton	41.5945	-83.8718	4
+US	43567	Wauseon	Ohio	OH	Fulton	41.5668	-84.1537	4
+US	44804	Arcadia	Ohio	OH	Hancock	41.1116	-83.5019	4
+US	45814	Arlington	Ohio	OH	Hancock	40.8761	-83.6685	4
+US	45816	Benton Ridge	Ohio	OH	Hancock	41.0031	-83.7931	4
+US	45839	Findlay	Ohio	OH	Hancock	41.0442	-83.6499	4
+US	45840	Findlay	Ohio	OH	Hancock	41.0449	-83.6457	4
+US	45841	Jenera	Ohio	OH	Hancock	40.9004	-83.7256	4
+US	45858	Mc Comb	Ohio	OH	Hancock	41.1125	-83.8014	1
+US	45867	Mount Blanchard	Ohio	OH	Hancock	40.8929	-83.5553	4
+US	45868	Mount Cory	Ohio	OH	Hancock	40.9437	-83.8093	4
+US	45881	Rawson	Ohio	OH	Hancock	40.9589	-83.7841	4
+US	45889	Van Buren	Ohio	OH	Hancock	41.1327	-83.6473	4
+US	45890	Vanlue	Ohio	OH	Hancock	40.9583	-83.4971	4
+US	45897	Williamstown	Ohio	OH	Hancock	40.834	-83.6518	4
+US	43326	Kenton	Ohio	OH	Hardin	40.6404	-83.6111	4
+US	43340	Mount Victory	Ohio	OH	Hardin	40.5232	-83.4942	4
+US	43345	Ridgeway	Ohio	OH	Hardin	40.5209	-83.5702	4
+US	43346	Roundhead	Ohio	OH	Hardin	40.5732	-83.8462	4
+US	45810	Ada	Ohio	OH	Hardin	40.7709	-83.8154	4
+US	45812	Alger	Ohio	OH	Hardin	40.706	-83.825	4
+US	45835	Dola	Ohio	OH	Hardin	40.7598	-83.7001	4
+US	45836	Dunkirk	Ohio	OH	Hardin	40.7824	-83.6339	4
+US	45843	Forest	Ohio	OH	Hardin	40.7816	-83.5351	4
+US	45859	Mc Guffey	Ohio	OH	Hardin	40.6899	-83.8111	1
+US	43510	Colton	Ohio	OH	Henry	41.4199	-84.0137	4
+US	43516	Deshler	Ohio	OH	Henry	41.2239	-83.8964	4
+US	43523	Grelton	Ohio	OH	Henry	41.3411	-84.0005	4
+US	43524	Hamler	Ohio	OH	Henry	41.2292	-84.0341	4
+US	43527	Holgate	Ohio	OH	Henry	41.2549	-84.1447	4
+US	43532	Liberty Center	Ohio	OH	Henry	41.4514	-83.9859	4
+US	43534	Mc Clure	Ohio	OH	Henry	41.3773	-83.9425	1
+US	43535	Malinta	Ohio	OH	Henry	41.3084	-84.0457	4
+US	43545	Napoleon	Ohio	OH	Henry	41.391	-84.1433	4
+US	43548	New Bavaria	Ohio	OH	Henry	41.2037	-84.1683	4
+US	43550	Okolona	Ohio	OH	Henry	41.3267	-84.1117	4
+US	43555	Ridgeville Corners	Ohio	OH	Henry	41.4351	-84.2544	4
+US	44811	Bellevue	Ohio	OH	Huron	41.2684	-82.8577	4
+US	44837	Greenwich	Ohio	OH	Huron	41.0407	-82.5133	4
+US	44847	Monroeville	Ohio	OH	Huron	41.2181	-82.7023	4
+US	44850	New Haven	Ohio	OH	Huron	41.035	-82.677	4
+US	44855	North Fairfield	Ohio	OH	Huron	41.103	-82.5998	4
+US	44857	Norwalk	Ohio	OH	Huron	41.2403	-82.6078	4
+US	44888	Willard	Ohio	OH	Huron	41.0531	-82.7263	4
+US	44890	Willard	Ohio	OH	Huron	41.0628	-82.7288	4
+US	43011	Centerburg	Ohio	OH	Knox	40.2865	-82.68	4
+US	43019	Fredericktown	Ohio	OH	Knox	40.4976	-82.5857	4
+US	43048	Mount Liberty	Ohio	OH	Knox	40.3467	-82.6302	4
+US	43001	Alexandria	Ohio	OH	Licking	40.106	-82.6077	4
+US	43013	Croton	Ohio	OH	Licking	40.2376	-82.6989	4
+US	43023	Granville	Ohio	OH	Licking	40.0788	-82.5194	4
+US	43027	Homer	Ohio	OH	Licking	40.2528	-82.5177	4
+US	43031	Johnstown	Ohio	OH	Licking	40.1445	-82.6973	4
+US	43062	Pataskala	Ohio	OH	Licking	40.0009	-82.6687	4
+US	43310	Belle Center	Ohio	OH	Logan	40.5024	-83.7688	4
+US	43311	Bellefontaine	Ohio	OH	Logan	40.3605	-83.7571	4
+US	43318	De Graff	Ohio	OH	Logan	40.3058	-83.9153	4
+US	43319	East Liberty	Ohio	OH	Logan	40.3077	-83.5862	4
+US	43324	Huntsville	Ohio	OH	Logan	40.4413	-83.7927	4
+US	43331	Lakeview	Ohio	OH	Logan	40.5019	-83.9202	4
+US	43333	Lewistown	Ohio	OH	Logan	40.4277	-83.9209	4
+US	43336	Middleburg	Ohio	OH	Logan	40.2926	-83.5824	4
+US	43343	Quincy	Ohio	OH	Logan	40.2876	-83.9744	4
+US	43347	Rushsylvania	Ohio	OH	Logan	40.4658	-83.6598	4
+US	43348	Russells Point	Ohio	OH	Logan	40.4675	-83.887	4
+US	43357	West Liberty	Ohio	OH	Logan	40.2625	-83.7528	4
+US	43358	West Mansfield	Ohio	OH	Logan	40.4043	-83.5243	4
+US	43360	Zanesfield	Ohio	OH	Logan	40.3211	-83.6405	4
+US	43405	Toledo	Ohio	OH	Lucas	41.6639	-83.5552	4
+US	43434	Harbor View	Ohio	OH	Lucas	41.6934	-83.4444	4
+US	43504	Berkey	Ohio	OH	Lucas	41.6989	-83.831	4
+US	43528	Holland	Ohio	OH	Lucas	41.6226	-83.7257	4
+US	43537	Maumee	Ohio	OH	Lucas	41.5817	-83.6628	4
+US	43542	Monclova	Ohio	OH	Lucas	41.5684	-83.7757	4
+US	43547	Neapolis	Ohio	OH	Lucas	41.492	-83.8706	4
+US	43560	Sylvania	Ohio	OH	Lucas	41.708	-83.7068	4
+US	43566	Waterville	Ohio	OH	Lucas	41.5022	-83.7331	4
+US	43571	Whitehouse	Ohio	OH	Lucas	41.5194	-83.8115	4
+US	43601	Toledo	Ohio	OH	Lucas	41.7207	-83.5694	4
+US	43603	Toledo	Ohio	OH	Lucas	41.6868	-83.4394	4
+US	43604	Toledo	Ohio	OH	Lucas	41.6614	-83.5249	4
+US	43605	Toledo	Ohio	OH	Lucas	41.6525	-83.5085	4
+US	43606	Toledo	Ohio	OH	Lucas	41.6712	-83.606	4
+US	43607	Toledo	Ohio	OH	Lucas	41.6504	-83.5974	4
+US	43608	Toledo	Ohio	OH	Lucas	41.6779	-83.5344	4
+US	43609	Toledo	Ohio	OH	Lucas	41.6298	-83.5773	4
+US	43610	Toledo	Ohio	OH	Lucas	41.6767	-83.5573	4
+US	43611	Toledo	Ohio	OH	Lucas	41.7045	-83.4892	4
+US	43612	Toledo	Ohio	OH	Lucas	41.7046	-83.5656	4
+US	43613	Toledo	Ohio	OH	Lucas	41.7039	-83.6034	4
+US	43614	Toledo	Ohio	OH	Lucas	41.6028	-83.6292	4
+US	43615	Toledo	Ohio	OH	Lucas	41.6492	-83.6706	4
+US	43616	Oregon	Ohio	OH	Lucas	41.6418	-83.4714	4
+US	43617	Toledo	Ohio	OH	Lucas	41.6668	-83.717	4
+US	43620	Toledo	Ohio	OH	Lucas	41.6654	-83.5536	4
+US	43623	Toledo	Ohio	OH	Lucas	41.708	-83.6434	4
+US	43635	Toledo	Ohio	OH	Lucas	41.6868	-83.4394	4
+US	43652	Toledo	Ohio	OH	Lucas	41.6868	-83.4394	4
+US	43654	Toledo	Ohio	OH	Lucas	41.6868	-83.4394	4
+US	43656	Toledo	Ohio	OH	Lucas	41.6782	-83.4972	4
+US	43657	Toledo	Ohio	OH	Lucas	41.6868	-83.4394	4
+US	43659	Toledo	Ohio	OH	Lucas	41.6868	-83.4394	4
+US	43660	Toledo	Ohio	OH	Lucas	41.6546	-83.5329	4
+US	43661	Toledo	Ohio	OH	Lucas	41.6782	-83.4972	4
+US	43666	Toledo	Ohio	OH	Lucas	41.6782	-83.4972	4
+US	43667	Toledo	Ohio	OH	Lucas	41.6868	-83.4394	4
+US	43681	Toledo	Ohio	OH	Lucas	41.6868	-83.4394	4
+US	43682	Toledo	Ohio	OH	Lucas	41.6868	-83.4394	4
+US	43697	Toledo	Ohio	OH	Lucas	41.6868	-83.4394	4
+US	43699	Toledo	Ohio	OH	Lucas	41.6538	-83.6589	4
+US	43064	Plain City	Ohio	OH	Madison	40.0974	-83.269	4
+US	43301	Marion	Ohio	OH	Marion	40.6166	-83.0693	4
+US	43302	Marion	Ohio	OH	Marion	40.5876	-83.1271	4
+US	43314	Caledonia	Ohio	OH	Marion	40.6272	-82.9925	4
+US	43322	Green Camp	Ohio	OH	Marion	40.5322	-83.2078	4
+US	43332	La Rue	Ohio	OH	Marion	40.5789	-83.3734	4
+US	43335	Martel	Ohio	OH	Marion	40.6685	-82.91	4
+US	43337	Morral	Ohio	OH	Marion	40.6954	-83.2046	4
+US	43341	New Bloomington	Ohio	OH	Marion	40.6073	-83.3224	4
+US	43342	Prospect	Ohio	OH	Marion	40.4727	-83.1763	4
+US	43356	Waldo	Ohio	OH	Marion	40.4605	-83.0706	4
+US	45310	Burkettsville	Ohio	OH	Mercer	40.3541	-84.6435	4
+US	45822	Celina	Ohio	OH	Mercer	40.5566	-84.6287	4
+US	45826	Chickasaw	Ohio	OH	Mercer	40.437	-84.4933	4
+US	45828	Coldwater	Ohio	OH	Mercer	40.4846	-84.6517	4
+US	45846	Fort Recovery	Ohio	OH	Mercer	40.4018	-84.7613	4
+US	45860	Maria Stein	Ohio	OH	Mercer	40.4062	-84.5076	4
+US	45862	Mendon	Ohio	OH	Mercer	40.6777	-84.5152	4
+US	45866	Montezuma	Ohio	OH	Mercer	40.489	-84.5494	4
+US	45882	Rockford	Ohio	OH	Mercer	40.6771	-84.6642	4
+US	45883	Saint Henry	Ohio	OH	Mercer	40.4091	-84.6333	4
+US	45308	Bradford	Ohio	OH	Miami	40.1286	-84.4293	4
+US	45312	Casstown	Ohio	OH	Miami	40.0716	-84.1088	4
+US	45317	Conover	Ohio	OH	Miami	40.1457	-84.0283	4
+US	45318	Covington	Ohio	OH	Miami	40.1176	-84.3496	4
+US	45326	Fletcher	Ohio	OH	Miami	40.1445	-84.101	4
+US	45356	Piqua	Ohio	OH	Miami	40.1486	-84.2531	4
+US	45359	Pleasant Hill	Ohio	OH	Miami	40.0531	-84.3436	4
+US	45373	Troy	Ohio	OH	Miami	40.0374	-84.2032	4
+US	45374	Troy	Ohio	OH	Miami	40.04	-84.2298	4
+US	43315	Cardington	Ohio	OH	Morrow	40.5066	-82.9337	4
+US	43317	Chesterville	Ohio	OH	Morrow	40.4789	-82.6828	4
+US	43320	Edison	Ohio	OH	Morrow	40.5905	-82.9023	4
+US	43321	Fulton	Ohio	OH	Morrow	40.4626	-82.8288	4
+US	43325	Iberia	Ohio	OH	Morrow	40.6703	-82.8435	4
+US	43334	Marengo	Ohio	OH	Morrow	40.3895	-82.8121	4
+US	43338	Mount Gilead	Ohio	OH	Morrow	40.5384	-82.8062	4
+US	43349	Shauck	Ohio	OH	Morrow	40.6142	-82.6619	4
+US	43350	Sparta	Ohio	OH	Morrow	40.5289	-82.8229	4
+US	43408	Clay Center	Ohio	OH	Ottawa	41.5686	-83.3632	4
+US	43412	Curtice	Ohio	OH	Ottawa	41.6477	-83.2858	4
+US	43416	Elmore	Ohio	OH	Ottawa	41.4681	-83.2767	4
+US	43430	Genoa	Ohio	OH	Ottawa	41.53	-83.359	4
+US	43432	Graytown	Ohio	OH	Ottawa	41.5647	-83.2613	4
+US	43433	Gypsum	Ohio	OH	Ottawa	41.5038	-82.8708	4
+US	43436	Isle Saint George	Ohio	OH	Ottawa	41.7153	-82.8227	4
+US	43439	Lacarne	Ohio	OH	Ottawa	41.5181	-83.0413	4
+US	43440	Lakeside Marblehead	Ohio	OH	Ottawa	41.5247	-82.7766	1
+US	43445	Martin	Ohio	OH	Ottawa	41.5694	-83.3116	4
+US	43446	Middle Bass	Ohio	OH	Ottawa	41.6835	-82.8047	4
+US	43449	Oak Harbor	Ohio	OH	Ottawa	41.5236	-83.1278	4
+US	43452	Port Clinton	Ohio	OH	Ottawa	41.512	-82.9377	4
+US	43456	Put In Bay	Ohio	OH	Ottawa	41.6514	-82.8226	4
+US	43458	Rocky Ridge	Ohio	OH	Ottawa	41.5302	-83.2128	4
+US	43468	Williston	Ohio	OH	Ottawa	41.6037	-83.3399	4
+US	45813	Antwerp	Ohio	OH	Paulding	41.1887	-84.7448	4
+US	45821	Cecil	Ohio	OH	Paulding	41.2174	-84.6296	4
+US	45849	Grover Hill	Ohio	OH	Paulding	41.0245	-84.4956	4
+US	45851	Haviland	Ohio	OH	Paulding	41.0329	-84.6139	4
+US	45855	Latty	Ohio	OH	Paulding	41.0879	-84.5841	4
+US	45861	Melrose	Ohio	OH	Paulding	41.0812	-84.4287	4
+US	45873	Oakwood	Ohio	OH	Paulding	41.0908	-84.3969	4
+US	45879	Paulding	Ohio	OH	Paulding	41.141	-84.5722	4
+US	45880	Payne	Ohio	OH	Paulding	41.0807	-84.7341	4
+US	45815	Belmore	Ohio	OH	Putnam	41.1539	-83.9413	4
+US	45827	Cloverdale	Ohio	OH	Putnam	41.0379	-84.2938	4
+US	45830	Columbus Grove	Ohio	OH	Putnam	40.9137	-84.0705	4
+US	45831	Continental	Ohio	OH	Putnam	41.1148	-84.2358	4
+US	45837	Dupont	Ohio	OH	Putnam	41.0463	-84.3195	4
+US	45844	Fort Jennings	Ohio	OH	Putnam	40.9484	-84.2374	4
+US	45848	Glandorf	Ohio	OH	Putnam	41.0289	-84.0791	4
+US	45853	Kalida	Ohio	OH	Putnam	40.9828	-84.1994	4
+US	45856	Leipsic	Ohio	OH	Putnam	41.1092	-83.9957	4
+US	45864	Miller City	Ohio	OH	Putnam	41.1038	-84.1315	4
+US	45875	Ottawa	Ohio	OH	Putnam	41.0192	-84.0472	4
+US	45876	Ottoville	Ohio	OH	Putnam	40.9323	-84.3388	4
+US	45877	Pandora	Ohio	OH	Putnam	40.9509	-83.9521	4
+US	45893	Vaughnsville	Ohio	OH	Putnam	40.8821	-84.148	4
+US	44813	Bellville	Ohio	OH	Richland	40.6136	-82.5175	4
+US	44862	Ontario	Ohio	OH	Richland	40.7729	-82.5321	4
+US	44865	Plymouth	Ohio	OH	Richland	41.0003	-82.6635	4
+US	44875	Shelby	Ohio	OH	Richland	40.8784	-82.6549	4
+US	44878	Shiloh	Ohio	OH	Richland	40.934	-82.5222	4
+US	44901	Mansfield	Ohio	OH	Richland	40.8508	-82.5114	4
+US	44902	Mansfield	Ohio	OH	Richland	40.7559	-82.5123	4
+US	44903	Mansfield	Ohio	OH	Richland	40.7623	-82.5254	4
+US	44904	Mansfield	Ohio	OH	Richland	40.6824	-82.5286	4
+US	44906	Mansfield	Ohio	OH	Richland	40.7627	-82.5593	4
+US	44907	Mansfield	Ohio	OH	Richland	40.7345	-82.5198	4
+US	43407	Burgoon	Ohio	OH	Sandusky	41.268	-83.2475	4
+US	43410	Clyde	Ohio	OH	Sandusky	41.3024	-82.9918	4
+US	43420	Fremont	Ohio	OH	Sandusky	41.3498	-83.1181	4
+US	43431	Gibsonburg	Ohio	OH	Sandusky	41.3805	-83.3358	4
+US	43435	Helena	Ohio	OH	Sandusky	41.326	-83.3186	4
+US	43442	Lindsey	Ohio	OH	Sandusky	41.4147	-83.2135	4
+US	43464	Vickery	Ohio	OH	Sandusky	41.391	-82.899	4
+US	43469	Woodville	Ohio	OH	Sandusky	41.4512	-83.3646	4
+US	44802	Alvada	Ohio	OH	Seneca	41.0463	-83.377	4
+US	44807	Attica	Ohio	OH	Seneca	41.0773	-82.9032	4
+US	44809	Bascom	Ohio	OH	Seneca	41.1328	-83.2854	4
+US	44815	Bettsville	Ohio	OH	Seneca	41.2469	-83.2398	4
+US	44818	Bloomville	Ohio	OH	Seneca	41.0182	-82.9899	4
+US	44828	Flat Rock	Ohio	OH	Seneca	41.2371	-82.8597	4
+US	44830	Fostoria	Ohio	OH	Seneca	41.1623	-83.4139	4
+US	44836	Green Springs	Ohio	OH	Seneca	41.2281	-83.0885	4
+US	44841	Kansas	Ohio	OH	Seneca	41.2512	-83.306	4
+US	44845	Melmore	Ohio	OH	Seneca	41.0242	-83.1098	4
+US	44853	New Riegel	Ohio	OH	Seneca	41.0514	-83.3185	4
+US	44861	Old Fort	Ohio	OH	Seneca	41.2395	-83.1479	4
+US	44867	Republic	Ohio	OH	Seneca	41.1259	-83.0194	4
+US	44883	Tiffin	Ohio	OH	Seneca	41.1238	-83.1844	4
+US	45302	Anna	Ohio	OH	Shelby	40.4051	-84.2103	4
+US	45306	Botkins	Ohio	OH	Shelby	40.4659	-84.178	4
+US	45333	Houston	Ohio	OH	Shelby	40.2535	-84.3521	4
+US	45334	Jackson Center	Ohio	OH	Shelby	40.4358	-84.0457	4
+US	45336	Kettlersville	Ohio	OH	Shelby	40.4413	-84.2626	4
+US	45340	Maplewood	Ohio	OH	Shelby	40.3643	-84.0565	4
+US	45353	Pemberton	Ohio	OH	Shelby	40.2952	-84.0323	4
+US	45360	Port Jefferson	Ohio	OH	Shelby	40.3307	-84.0926	4
+US	45363	Russia	Ohio	OH	Shelby	40.2341	-84.4123	4
+US	45365	Sidney	Ohio	OH	Shelby	40.2874	-84.1622	4
+US	45367	Sidney	Ohio	OH	Shelby	40.2842	-84.1555	4
+US	45845	Fort Loramie	Ohio	OH	Shelby	40.3306	-84.3741	4
+US	43007	Broadway	Ohio	OH	Union	40.3406	-83.4163	4
+US	43029	Irwin	Ohio	OH	Union	40.1284	-83.4587	4
+US	43036	Magnetic Springs	Ohio	OH	Union	40.3528	-83.2634	4
+US	43040	Marysville	Ohio	OH	Union	40.2477	-83.3622	4
+US	43041	Marysville	Ohio	OH	Union	40.2364	-83.3671	4
+US	43045	Milford Center	Ohio	OH	Union	40.1817	-83.4373	4
+US	43067	Raymond	Ohio	OH	Union	40.338	-83.4655	4
+US	43077	Unionville Center	Ohio	OH	Union	40.1367	-83.3408	4
+US	43344	Richwood	Ohio	OH	Union	40.437	-83.3136	4
+US	45832	Convoy	Ohio	OH	Van Wert	40.927	-84.7238	4
+US	45838	Elgin	Ohio	OH	Van Wert	40.7425	-84.4758	4
+US	45863	Middle Point	Ohio	OH	Van Wert	40.8993	-84.4541	4
+US	45874	Ohio City	Ohio	OH	Van Wert	40.7854	-84.6731	4
+US	45886	Scott	Ohio	OH	Van Wert	40.9892	-84.5845	4
+US	45891	Van Wert	Ohio	OH	Van Wert	40.8689	-84.5904	4
+US	45894	Venedocia	Ohio	OH	Van Wert	40.7685	-84.462	4
+US	45898	Willshire	Ohio	OH	Van Wert	40.7346	-84.7777	4
+US	45899	Wren	Ohio	OH	Van Wert	40.8009	-84.7752	4
+US	43501	Alvordton	Ohio	OH	Williams	41.6625	-84.4355	4
+US	43505	Blakeslee	Ohio	OH	Williams	41.5239	-84.7303	4
+US	43506	Bryan	Ohio	OH	Williams	41.4748	-84.5629	4
+US	43517	Edgerton	Ohio	OH	Williams	41.4425	-84.7349	4
+US	43518	Edon	Ohio	OH	Williams	41.5842	-84.757	4
+US	43531	Kunkle	Ohio	OH	Williams	41.6367	-84.4952	4
+US	43543	Montpelier	Ohio	OH	Williams	41.5982	-84.6147	4
+US	43554	Pioneer	Ohio	OH	Williams	41.6656	-84.5363	4
+US	43557	Stryker	Ohio	OH	Williams	41.4861	-84.4089	4
+US	43570	West Unity	Ohio	OH	Williams	41.5756	-84.4421	4
+US	43402	Bowling Green	Ohio	OH	Wood	41.3815	-83.6507	4
+US	43403	Bowling Green	Ohio	OH	Wood	41.377	-83.6371	4
+US	43406	Bradner	Ohio	OH	Wood	41.3298	-83.4456	4
+US	43413	Cygnet	Ohio	OH	Wood	41.2401	-83.6433	4
+US	43414	Dunbridge	Ohio	OH	Wood	41.4581	-83.6102	4
+US	43437	Jerry City	Ohio	OH	Wood	41.2559	-83.6022	4
+US	43441	Lemoyne	Ohio	OH	Wood	41.4959	-83.4741	4
+US	43443	Luckey	Ohio	OH	Wood	41.4517	-83.4674	4
+US	43447	Millbury	Ohio	OH	Wood	41.5611	-83.4381	4
+US	43450	Pemberville	Ohio	OH	Wood	41.4023	-83.4736	4
+US	43451	Portage	Ohio	OH	Wood	41.3127	-83.6143	4
+US	43457	Risingsun	Ohio	OH	Wood	41.2706	-83.4326	4
+US	43460	Rossford	Ohio	OH	Wood	41.6049	-83.5638	4
+US	43462	Rudolph	Ohio	OH	Wood	41.2967	-83.6832	4
+US	43463	Stony Ridge	Ohio	OH	Wood	41.5091	-83.5085	4
+US	43465	Walbridge	Ohio	OH	Wood	41.5861	-83.493	4
+US	43466	Wayne	Ohio	OH	Wood	41.2993	-83.4701	4
+US	43467	West Millgrove	Ohio	OH	Wood	41.2426	-83.4896	4
+US	43511	Custar	Ohio	OH	Wood	41.2953	-83.8349	4
+US	43522	Grand Rapids	Ohio	OH	Wood	41.4379	-83.8552	4
+US	43525	Haskins	Ohio	OH	Wood	41.4667	-83.7055	4
+US	43529	Hoytville	Ohio	OH	Wood	41.1872	-83.7847	4
+US	43541	Milton Center	Ohio	OH	Wood	41.3009	-83.8296	4
+US	43551	Perrysburg	Ohio	OH	Wood	41.5429	-83.5927	4
+US	43552	Perrysburg	Ohio	OH	Wood	41.557	-83.6272	4
+US	43565	Tontogany	Ohio	OH	Wood	41.4192	-83.7408	4
+US	43569	Weston	Ohio	OH	Wood	41.3516	-83.7973	4
+US	43619	Northwood	Ohio	OH	Wood	41.608	-83.4806	4
+US	44817	Bloomdale	Ohio	OH	Wood	41.1815	-83.5724	4
+US	45872	North Baltimore	Ohio	OH	Wood	41.1867	-83.6806	4
+US	43316	Carey	Ohio	OH	Wyandot	40.9486	-83.3836	4
+US	43323	Harpster	Ohio	OH	Wyandot	40.7475	-83.2343	4
+US	43330	Kirby	Ohio	OH	Wyandot	40.813	-83.4196	4
+US	43351	Upper Sandusky	Ohio	OH	Wyandot	40.8249	-83.2977	4
+US	43359	Wharton	Ohio	OH	Wyandot	40.8612	-83.463	4
+US	44844	Mc Cutchenville	Ohio	OH	Wyandot	40.9752	-83.2637	1
+US	44849	Nevada	Ohio	OH	Wyandot	40.8259	-83.1266	4
+US	44882	Sycamore	Ohio	OH	Wyandot	40.9413	-83.1492	4

@@ -1,0 +1,765 @@
+SG	637141	Cleantech Loop				1.3554	103.6924	
+SG	637143	Cleantech Loop				1.3552	103.6934	
+SG	637144	Cleantech Loop				1.3543	103.6924	
+SG	637145	Cleantech Loop				1.3538	103.6942	
+SG	637146	Cleantech Heights				1.354	103.6955	
+SG	639823	Lorong Tawas				1.3535	103.6929	
+SG	639824	Lorong Tawas				1.3518	103.6928	
+SG	640177	Boon Lay Drive				1.3478	103.7095	
+SG	640180	Boon Lay Drive				1.3481	103.7082	
+SG	640181	Boon Lay Drive				1.3484	103.7078	
+SG	640182	Boon Lay Avenue				1.3489	103.709	
+SG	640183	Boon Lay Avenue				1.3493	103.7094	
+SG	640218	Boon Lay Avenue				1.3502	103.7103	
+SG	640219	Boon Lay Avenue				1.3494	103.7108	
+SG	640268	Boon Lay Drive				1.3478	103.7078	
+SG	640271	Jurong West Street 24				1.3505	103.7039	
+SG	640272	Jurong West Street 24				1.3503	103.7047	
+SG	640273	Jurong West Avenue 3				1.352	103.7028	
+SG	640274	Jurong West Street 25				1.3525	103.7038	
+SG	640275	Jurong West Street 25				1.3531	103.7031	
+SG	640276	Jurong West Street 25				1.3536	103.7037	
+SG	640748	Jurong West Street 73				1.3478	103.698	
+SG	640749	Jurong West Street 73				1.3481	103.6981	
+SG	640750	Jurong West Street 73				1.3479	103.6992	
+SG	640752	Jurong West Street 74				1.3485	103.6994	
+SG	640753	Jurong West Street 74				1.3485	103.6999	
+SG	640754	Jurong West Street 74				1.3487	103.7004	
+SG	640755	Jurong West Street 74				1.3484	103.7008	
+SG	640756	Jurong West Street 74				1.3493	103.7007	
+SG	640757	Jurong West Street 74				1.3497	103.7008	
+SG	640758	Jurong West Street 74				1.3502	103.7003	
+SG	640759	Jurong West Street 74				1.3501	103.6997	
+SG	640760	Jurong West Street 74				1.3494	103.6999	
+SG	640761	Jurong West Street 74				1.349	103.6995	
+SG	640762	Jurong West Street 75				1.3487	103.6977	
+SG	640763	Jurong West Street 75				1.3487	103.6983	
+SG	640764	Jurong West Street 74				1.3494	103.6984	
+SG	640765	Jurong West Street 74				1.3501	103.6984	
+SG	640766	Jurong West Street 74				1.3498	103.6978	
+SG	640857	Jurong West Street 81				1.348	103.6967	
+SG	640858	Jurong West Street 81				1.3483	103.6962	
+SG	640859	Jurong West Street 81				1.3491	103.6961	
+SG	640860	Jurong West Street 81				1.3488	103.6968	
+SG	640861	Jurong West Street 81				1.3496	103.6967	
+SG	640862	Jurong West Street 81				1.3501	103.6967	
+SG	640863	Jurong West Street 81				1.3493	103.6953	
+SG	640864	Jurong West Street 81				1.3495	103.6946	
+SG	640865	Jurong West Street 81				1.3498	103.6954	
+SG	640866	Jurong West Street 81				1.3506	103.6955	
+SG	641181	Boon Lay Drive				1.3486	103.7082	
+SG	641183	Boon Lay Avenue				1.3486	103.7097	
+SG	641218	Boon Lay Avenue				1.35	103.7105	
+SG	641268	Boon Lay Drive				1.348	103.7075	
+SG	641271	Jurong West Street 24				1.3509	103.7041	
+SG	641272	Jurong West Street 24				1.3503	103.7052	
+SG	641273	Jurong West Avenue 3				1.3515	103.7035	
+SG	641274	Jurong West Avenue 3				1.3523	103.7036	
+SG	641275	Jurong West Street 25				1.3524	103.7022	
+SG	641276	Jurong West Street 25				1.3532	103.7037	
+SG	641760	Jurong West Street 74				1.3496	103.7002	
+SG	641762	Jurong West Street 75				1.349	103.6979	
+SG	641764	Jurong West Street 74				1.35	103.699	
+SG	641854	Jurong West Street 81				1.3477	103.6965	
+SG	641859	Jurong West Street 81				1.35	103.6962	
+SG	641864	Jurong West Street 81				1.3497	103.6951	
+SG	641865	Jurong West Street 81				1.3502	103.6951	
+SG	642180	Boon Lay Drive				1.3478	103.7091	
+SG	642181	Boon Lay Drive				1.3488	103.7085	
+SG	642183	Boon Lay Avenue				1.3481	103.7094	
+SG	642217	Boon Lay Avenue				1.3497	103.7108	
+SG	642218	Boon Lay Avenue				1.3503	103.7109	
+SG	642271	Jurong West Street 24				1.3505	103.7043	
+SG	642272	Jurong West Street 24				1.3505	103.7049	
+SG	642273	Jurong West Avenue 3				1.3516	103.7036	
+SG	642274	Jurong West Street 25				1.3529	103.7033	
+SG	642275	Jurong West Street 25				1.3529	103.7025	
+SG	642276	Jurong West Avenue 3				1.3527	103.7044	
+SG	642760	Jurong West Street 74				1.3491	103.7002	
+SG	643180	Boon Lay Drive				1.3484	103.7087	
+SG	643183	Boon Lay Avenue				1.3487	103.7091	
+SG	643271	Jurong West Street 24				1.3502	103.7043	
+SG	643272	Jurong West Street 24				1.3509	103.7046	
+SG	643273	Jurong West Avenue 3				1.3518	103.704	
+SG	643274	Jurong West Street 25				1.3529	103.7038	
+SG	643275	Jurong West Street 25				1.3531	103.7028	
+SG	643276	Jurong West Street 25				1.3532	103.7044	
+SG	644183	Boon Lay Avenue				1.3491	103.709	
+SG	644271	Jurong West Street 24				1.35	103.7049	
+SG	644272	Jurong West Street 24				1.3511	103.7044	
+SG	644273	Jurong West Avenue 3				1.3523	103.7031	
+SG	644274	Jurong West Avenue 3				1.3522	103.7044	
+SG	644275	Jurong West Street 25				1.3537	103.7029	
+SG	644276	Jurong West Street 25				1.3535	103.7045	
+SG	648120	Jurong West Street 76				1.3477	103.7037	
+SG	648125	Jurong West Street 26				1.3485	103.705	
+SG	648126	Jurong West Street 26				1.3479	103.7053	
+SG	648141	Jurong West Street 24				1.3498	103.7083	
+SG	648145	Westwood Avenue				1.3519	103.6962	
+SG	648146	Westwood Avenue				1.3521	103.6964	
+SG	648147	Westwood Avenue				1.3523	103.6965	
+SG	648148	Westwood Avenue				1.3525	103.6967	
+SG	648149	Westwood Avenue				1.3527	103.6969	
+SG	648150	Westwood Avenue				1.3525	103.6971	
+SG	648151	Westwood Avenue				1.3522	103.6969	
+SG	648152	Westwood Avenue				1.3519	103.6967	
+SG	648153	Westwood Avenue				1.3517	103.6966	
+SG	648165	Bulim Avenue				1.3546	103.7094	
+SG	648166	Bulim Avenue				1.3529	103.7093	
+SG	648167	Bulim Avenue				1.3579	103.7073	
+SG	648170	Bulim Drive				1.3604	103.7062	
+SG	648171	Bulim Drive				1.3545	103.7005	
+SG	648172	Bulim Drive				1.3547	103.6996	
+SG	648175	Bulim Street				1.3551	103.7072	
+SG	648195	Jurong West Street 23				1.3513	103.7096	
+SG	648196	Jurong West Street 23				1.3528	103.7072	
+SG	648205	Westwood Avenue				1.3524	103.6976	
+SG	648206	Westwood Avenue				1.3524	103.6976	
+SG	648207	Westwood Avenue				1.3525	103.6978	
+SG	648208	Westwood Avenue				1.3525	103.6979	
+SG	648209	Westwood Avenue				1.3524	103.6979	
+SG	648210	Westwood Avenue				1.3524	103.698	
+SG	648211	Westwood Avenue				1.3524	103.698	
+SG	648212	Westwood Avenue				1.3522	103.6981	
+SG	648213	Westwood Avenue				1.3522	103.6977	
+SG	648214	Westwood Avenue				1.3522	103.6977	
+SG	648215	Westwood Avenue				1.3522	103.6976	
+SG	648216	Westwood Avenue				1.3522	103.6976	
+SG	648217	Westwood Avenue				1.3522	103.6975	
+SG	648218	Westwood Avenue				1.3522	103.6975	
+SG	648219	Westwood Avenue				1.3521	103.6974	
+SG	648220	Westwood Avenue				1.3521	103.6975	
+SG	648221	Westwood Avenue				1.3521	103.6975	
+SG	648222	Westwood Avenue				1.3521	103.6976	
+SG	648223	Westwood Avenue				1.3521	103.6976	
+SG	648224	Westwood Avenue				1.3521	103.6977	
+SG	648225	Westwood Avenue				1.3521	103.6979	
+SG	648226	Westwood Avenue				1.3521	103.6979	
+SG	648227	Westwood Avenue				1.3521	103.698	
+SG	648228	Westwood Avenue				1.3521	103.698	
+SG	648229	Westwood Avenue				1.3521	103.6981	
+SG	648230	Westwood Avenue				1.3521	103.6981	
+SG	648232	Westwood Avenue				1.3519	103.6981	
+SG	648238	Westwood Avenue				1.3519	103.6981	
+SG	648239	Westwood Avenue				1.3519	103.698	
+SG	648240	Westwood Avenue				1.3519	103.698	
+SG	648241	Westwood Avenue				1.3519	103.6979	
+SG	648242	Westwood Avenue				1.3519	103.6979	
+SG	648243	Westwood Avenue				1.3519	103.6977	
+SG	648244	Westwood Avenue				1.3519	103.6977	
+SG	648245	Westwood Avenue				1.3519	103.6976	
+SG	648246	Westwood Avenue				1.3519	103.6976	
+SG	648247	Westwood Avenue				1.3519	103.6975	
+SG	648248	Westwood Avenue				1.3519	103.6974	
+SG	648249	Westwood Avenue				1.3519	103.6974	
+SG	648250	Westwood Avenue				1.3519	103.6973	
+SG	648251	Westwood Avenue				1.3519	103.6973	
+SG	648252	Westwood Avenue				1.3518	103.6972	
+SG	648253	Westwood Avenue				1.3518	103.6973	
+SG	648254	Westwood Avenue				1.3518	103.6973	
+SG	648255	Westwood Avenue				1.3518	103.6974	
+SG	648256	Westwood Avenue				1.3518	103.6974	
+SG	648257	Westwood Avenue				1.3518	103.6975	
+SG	648258	Westwood Avenue				1.3518	103.6976	
+SG	648259	Westwood Avenue				1.3518	103.6976	
+SG	648260	Westwood Avenue				1.3518	103.6977	
+SG	648261	Westwood Avenue				1.3518	103.6977	
+SG	648262	Westwood Avenue				1.3518	103.6979	
+SG	648263	Westwood Avenue				1.3518	103.6979	
+SG	648264	Westwood Avenue				1.3518	103.698	
+SG	648265	Westwood Avenue				1.3518	103.698	
+SG	648266	Westwood Avenue				1.3518	103.6981	
+SG	648267	Westwood Avenue				1.3518	103.6981	
+SG	648268	Westwood Avenue				1.3516	103.6981	
+SG	648269	Westwood Avenue				1.3516	103.6981	
+SG	648270	Westwood Avenue				1.3516	103.698	
+SG	648271	Westwood Avenue				1.3516	103.698	
+SG	648272	Westwood Avenue				1.3516	103.6979	
+SG	648273	Westwood Avenue				1.3516	103.6979	
+SG	648274	Westwood Avenue				1.3516	103.6978	
+SG	648275	Westwood Avenue				1.3516	103.6977	
+SG	648276	Westwood Avenue				1.3516	103.6977	
+SG	648277	Westwood Avenue				1.3516	103.6976	
+SG	648278	Westwood Avenue				1.3516	103.6975	
+SG	648279	Westwood Avenue				1.3516	103.6975	
+SG	648280	Westwood Avenue				1.3516	103.6974	
+SG	648281	Westwood Avenue				1.3516	103.6974	
+SG	648282	Westwood Avenue				1.3516	103.6973	
+SG	648283	Westwood Avenue				1.3516	103.6973	
+SG	648284	Westwood Avenue				1.3515	103.6974	
+SG	648285	Westwood Avenue				1.3515	103.6974	
+SG	648286	Westwood Avenue				1.3515	103.6975	
+SG	648287	Westwood Avenue				1.3515	103.6975	
+SG	648288	Westwood Avenue				1.3515	103.6976	
+SG	648289	Westwood Avenue				1.3515	103.6977	
+SG	648290	Westwood Avenue				1.3515	103.6977	
+SG	648291	Westwood Avenue				1.3515	103.6978	
+SG	648292	Westwood Avenue				1.3515	103.6979	
+SG	648293	Westwood Avenue				1.3515	103.6979	
+SG	648294	Westwood Avenue				1.3515	103.698	
+SG	648295	Westwood Avenue				1.3515	103.698	
+SG	648296	Westwood Avenue				1.3515	103.6981	
+SG	648297	Westwood Avenue				1.3515	103.6981	
+SG	648298	Westwood Avenue				1.3526	103.6976	
+SG	648299	Westwood Avenue				1.3522	103.6981	
+SG	648300	Westwood Avenue				1.3522	103.698	
+SG	648301	Westwood Avenue				1.3522	103.698	
+SG	648302	Westwood Avenue				1.3522	103.6979	
+SG	648303	Westwood Avenue				1.3522	103.6979	
+SG	648304	Westwood Avenue				1.3521	103.6977	
+SG	648325	Jurong West Street 25				1.3547	103.7026	
+SG	648326	Jurong West Street 25				1.3551	103.7028	
+SG	648347	Jurong West Street 24				1.3512	103.7076	
+SG	648350	Jurong West Street 25				1.3537	103.7018	
+SG	648351	Westwood Avenue				1.351	103.6972	
+SG	648352	Westwood Avenue				1.3512	103.697	
+SG	648353	Westwood Avenue				1.351	103.6978	
+SG	648355	Westwood Avenue				1.3512	103.6964	
+SG	648356	Westwood Avenue				1.3511	103.6965	
+SG	648357	Westwood Avenue				1.3514	103.6961	
+SG	648358	Westwood Avenue				1.3514	103.6959	
+SG	648359	Westwood Avenue				1.351	103.6956	
+SG	648360	Westwood Avenue				1.3508	103.6958	
+SG	648361	Westwood Avenue				1.3508	103.6961	
+SG	648362	Westwood Avenue				1.3506	103.6964	
+SG	648363	Westwood Avenue				1.3505	103.6968	
+SG	648364	Westwood Avenue				1.3505	103.6969	
+SG	648365	Westwood Avenue				1.3505	103.6972	
+SG	648366	Westwood Avenue				1.3506	103.6975	
+SG	648367	Westwood Avenue				1.351	103.6977	
+SG	648369	Jurong West Street 76				1.3478	103.7041	
+SG	648371	Westwood Avenue				1.3521	103.6997	
+SG	648372	Westwood Avenue				1.3521	103.6996	
+SG	648373	Westwood Avenue				1.3522	103.6996	
+SG	648374	Westwood Avenue				1.3522	103.6995	
+SG	648375	Westwood Avenue				1.3523	103.6995	
+SG	648376	Westwood Avenue				1.3523	103.6994	
+SG	648377	Westwood Avenue				1.3524	103.6993	
+SG	648378	Westwood Avenue				1.3524	103.6993	
+SG	648379	Westwood Avenue				1.3524	103.6992	
+SG	648380	Westwood Avenue				1.3523	103.7	
+SG	648381	Westwood Avenue				1.3525	103.6992	
+SG	648382	Westwood Avenue				1.3524	103.7	
+SG	648383	Westwood Avenue				1.3525	103.6991	
+SG	648384	Westwood Avenue				1.3524	103.6999	
+SG	648385	Westwood Avenue				1.3525	103.6991	
+SG	648386	Westwood Avenue				1.3524	103.6999	
+SG	648387	Westwood Avenue				1.3526	103.699	
+SG	648388	Westwood Avenue				1.3525	103.6998	
+SG	648389	Westwood Avenue				1.3526	103.6989	
+SG	648390	Westwood Avenue				1.3525	103.6998	
+SG	648391	Westwood Avenue				1.3527	103.6989	
+SG	648392	Westwood Avenue				1.3525	103.6998	
+SG	648393	Westwood Avenue				1.3527	103.6988	
+SG	648394	Westwood Avenue				1.3526	103.6997	
+SG	648395	Westwood Avenue				1.3528	103.6988	
+SG	648396	Westwood Avenue				1.3526	103.6996	
+SG	648397	Westwood Avenue				1.3528	103.6987	
+SG	648398	Westwood Avenue				1.3526	103.6996	
+SG	648399	Westwood Avenue				1.3528	103.6986	
+SG	648400	Westwood Avenue				1.3527	103.6996	
+SG	648401	Westwood Avenue				1.3529	103.6986	
+SG	648402	Westwood Avenue				1.3527	103.6995	
+SG	648403	Westwood Avenue				1.3529	103.6985	
+SG	648404	Westwood Avenue				1.3527	103.6995	
+SG	648405	Westwood Avenue				1.353	103.6985	
+SG	648406	Westwood Avenue				1.3528	103.6994	
+SG	648407	Westwood Avenue				1.353	103.6984	
+SG	648408	Westwood Avenue				1.3528	103.6994	
+SG	648409	Westwood Avenue				1.353	103.6984	
+SG	648410	Westwood Avenue				1.3528	103.6993	
+SG	648411	Westwood Avenue				1.3531	103.6983	
+SG	648412	Westwood Avenue				1.3529	103.6993	
+SG	648413	Westwood Avenue				1.3531	103.6982	
+SG	648414	Westwood Avenue				1.3529	103.6992	
+SG	648415	Westwood Avenue				1.3532	103.6982	
+SG	648416	Westwood Avenue				1.3529	103.6992	
+SG	648417	Westwood Avenue				1.3532	103.6981	
+SG	648418	Westwood Avenue				1.353	103.6991	
+SG	648419	Westwood Avenue				1.353	103.6991	
+SG	648420	Westwood Avenue				1.353	103.699	
+SG	648421	Westwood Avenue				1.3531	103.699	
+SG	648422	Westwood Avenue				1.3531	103.6989	
+SG	648423	Westwood Avenue				1.3531	103.6989	
+SG	648424	Westwood Avenue				1.3532	103.6989	
+SG	648425	Westwood Avenue				1.3532	103.6988	
+SG	648426	Westwood Avenue				1.3532	103.6987	
+SG	648427	Westwood Avenue				1.3533	103.6987	
+SG	648428	Westwood Avenue				1.3533	103.6986	
+SG	648429	Westwood Avenue				1.3533	103.6986	
+SG	648430	Westwood Avenue				1.3534	103.6986	
+SG	648431	Westwood Avenue				1.3534	103.6985	
+SG	648432	Westwood Avenue				1.3534	103.6985	
+SG	648433	Westwood Avenue				1.3535	103.6984	
+SG	648434	Westwood Avenue				1.3535	103.6984	
+SG	648435	Westwood Avenue				1.3535	103.6983	
+SG	648436	Westwood Avenue				1.3535	103.698	
+SG	648437	Westwood Avenue				1.3535	103.6979	
+SG	648438	Westwood Avenue				1.3534	103.6979	
+SG	648439	Westwood Avenue				1.3534	103.6978	
+SG	648440	Westwood Avenue				1.3533	103.6978	
+SG	648441	Westwood Avenue				1.3533	103.6978	
+SG	648442	Westwood Avenue				1.3532	103.6977	
+SG	648443	Westwood Avenue				1.3532	103.6977	
+SG	648444	Westwood Avenue				1.3531	103.6976	
+SG	648445	Westwood Avenue				1.3531	103.6976	
+SG	648446	Westwood Avenue				1.3531	103.6976	
+SG	648447	Westwood Avenue				1.353	103.6976	
+SG	648448	Westwood Avenue				1.353	103.6975	
+SG	648449	Westwood Avenue				1.3529	103.6975	
+SG	648450	Westwood Avenue				1.3511	103.6983	
+SG	648451	Westwood Avenue				1.3514	103.6982	
+SG	648452	Westwood Avenue				1.3511	103.6983	
+SG	648453	Westwood Avenue				1.3514	103.6983	
+SG	648454	Westwood Avenue				1.351	103.6983	
+SG	648455	Westwood Avenue				1.3514	103.6984	
+SG	648456	Westwood Avenue				1.351	103.6983	
+SG	648457	Westwood Avenue				1.3514	103.6984	
+SG	648458	Westwood Avenue				1.3509	103.6983	
+SG	648459	Westwood Avenue				1.3514	103.6985	
+SG	648460	Westwood Avenue				1.3509	103.6983	
+SG	648461	Westwood Avenue				1.3514	103.6986	
+SG	648462	Westwood Avenue				1.3508	103.6983	
+SG	648463	Westwood Avenue				1.3514	103.6987	
+SG	648464	Westwood Avenue				1.3508	103.6983	
+SG	648465	Westwood Avenue				1.3514	103.6987	
+SG	648466	Westwood Avenue				1.3507	103.6986	
+SG	648467	Westwood Avenue				1.3514	103.6988	
+SG	648468	Westwood Avenue				1.3508	103.6986	
+SG	648469	Westwood Avenue				1.3514	103.6988	
+SG	648470	Westwood Avenue				1.3509	103.6986	
+SG	648471	Westwood Avenue				1.3514	103.6989	
+SG	648472	Westwood Avenue				1.3509	103.6986	
+SG	648473	Westwood Avenue				1.3514	103.6989	
+SG	648474	Westwood Avenue				1.351	103.6986	
+SG	648475	Westwood Avenue				1.3514	103.699	
+SG	648476	Westwood Avenue				1.351	103.6986	
+SG	648477	Westwood Avenue				1.3514	103.699	
+SG	648478	Westwood Avenue				1.3511	103.6986	
+SG	648479	Westwood Avenue				1.3511	103.6986	
+SG	648480	Westwood Avenue				1.3511	103.6989	
+SG	648481	Westwood Avenue				1.3511	103.6989	
+SG	648482	Westwood Avenue				1.351	103.6989	
+SG	648483	Westwood Avenue				1.351	103.6989	
+SG	648484	Westwood Avenue				1.3509	103.6988	
+SG	648485	Westwood Avenue				1.3508	103.6988	
+SG	648486	Westwood Avenue				1.3508	103.6988	
+SG	648487	Westwood Avenue				1.3507	103.6988	
+SG	648488	Westwood Avenue				1.3507	103.6992	
+SG	648489	Westwood Avenue				1.3508	103.6992	
+SG	648490	Westwood Avenue				1.3508	103.6992	
+SG	648491	Westwood Avenue				1.3509	103.6992	
+SG	648492	Westwood Avenue				1.351	103.6992	
+SG	648493	Westwood Avenue				1.351	103.6992	
+SG	648494	Westwood Avenue				1.3511	103.6992	
+SG	648495	Westwood Crescent				1.353	103.7001	
+SG	648496	Westwood Crescent				1.3525	103.7001	
+SG	648497	Westwood Crescent				1.353	103.7001	
+SG	648498	Westwood Crescent				1.3525	103.7001	
+SG	648499	Westwood Crescent				1.353	103.7	
+SG	648500	Westwood Crescent				1.3526	103.7001	
+SG	648501	Westwood Crescent				1.353	103.7	
+SG	648502	Westwood Crescent				1.3526	103.7	
+SG	648503	Westwood Crescent				1.3531	103.6999	
+SG	648504	Westwood Crescent				1.3526	103.7	
+SG	648505	Westwood Crescent				1.3531	103.6999	
+SG	648506	Westwood Crescent				1.3527	103.6999	
+SG	648507	Westwood Crescent				1.3531	103.6999	
+SG	648508	Westwood Crescent				1.3527	103.6999	
+SG	648509	Westwood Crescent				1.3532	103.6998	
+SG	648510	Westwood Crescent				1.3528	103.6998	
+SG	648511	Westwood Crescent				1.3532	103.6998	
+SG	648512	Westwood Crescent				1.3528	103.6998	
+SG	648513	Westwood Crescent				1.3532	103.6997	
+SG	648514	Westwood Crescent				1.3528	103.6997	
+SG	648515	Westwood Crescent				1.3533	103.6996	
+SG	648516	Westwood Crescent				1.3529	103.6997	
+SG	648517	Westwood Crescent				1.3533	103.6996	
+SG	648518	Westwood Crescent				1.3529	103.6996	
+SG	648519	Westwood Crescent				1.3533	103.6996	
+SG	648520	Westwood Crescent				1.3529	103.6996	
+SG	648521	Westwood Crescent				1.3534	103.6995	
+SG	648522	Westwood Crescent				1.3529	103.6995	
+SG	648523	Westwood Crescent				1.3534	103.6995	
+SG	648524	Westwood Crescent				1.353	103.6995	
+SG	648525	Westwood Crescent				1.3534	103.6994	
+SG	648526	Westwood Crescent				1.353	103.6995	
+SG	648527	Westwood Crescent				1.3535	103.6994	
+SG	648528	Westwood Crescent				1.3531	103.6994	
+SG	648529	Westwood Crescent				1.3535	103.6993	
+SG	648530	Westwood Crescent				1.3531	103.6993	
+SG	648531	Westwood Crescent				1.3535	103.6993	
+SG	648532	Westwood Crescent				1.3531	103.6993	
+SG	648533	Westwood Crescent				1.3536	103.6992	
+SG	648534	Westwood Crescent				1.3532	103.6992	
+SG	648535	Westwood Crescent				1.3536	103.6992	
+SG	648536	Westwood Crescent				1.3532	103.6992	
+SG	648537	Westwood Crescent				1.3537	103.6991	
+SG	648538	Westwood Crescent				1.3532	103.6992	
+SG	648539	Westwood Crescent				1.3537	103.6991	
+SG	648540	Westwood Crescent				1.3532	103.6991	
+SG	648541	Westwood Crescent				1.3537	103.699	
+SG	648542	Westwood Crescent				1.3533	103.6991	
+SG	648543	Westwood Crescent				1.3537	103.699	
+SG	648544	Westwood Crescent				1.3533	103.699	
+SG	648545	Westwood Crescent				1.3538	103.6989	
+SG	648546	Westwood Crescent				1.3533	103.699	
+SG	648547	Westwood Crescent				1.3538	103.6989	
+SG	648548	Westwood Crescent				1.3534	103.6989	
+SG	648549	Westwood Crescent				1.3538	103.6988	
+SG	648550	Westwood Crescent				1.3534	103.6989	
+SG	648551	Westwood Crescent				1.3539	103.6988	
+SG	648552	Westwood Crescent				1.3535	103.6988	
+SG	648553	Westwood Crescent				1.3539	103.6984	
+SG	648554	Westwood Crescent				1.3535	103.6988	
+SG	648555	Westwood Crescent				1.3539	103.6983	
+SG	648556	Westwood Crescent				1.3535	103.6987	
+SG	648557	Westwood Crescent				1.3538	103.6983	
+SG	648558	Westwood Crescent				1.3535	103.6987	
+SG	648559	Westwood Crescent				1.3538	103.6982	
+SG	648560	Westwood Crescent				1.3536	103.6986	
+SG	648561	Westwood Crescent				1.3538	103.6982	
+SG	648562	Westwood Crescent				1.3536	103.6986	
+SG	648563	Westwood Crescent				1.3537	103.6982	
+SG	648564	Westwood Crescent				1.3536	103.6986	
+SG	648565	Westwood Crescent				1.3537	103.6981	
+SG	648566	Westwood Crescent				1.3537	103.6985	
+SG	648567	Westwood Crescent				1.3536	103.6981	
+SG	648568	Westwood Crescent				1.3536	103.698	
+SG	648569	Westwood Crescent				1.3535	103.698	
+SG	648570	Westwood Road				1.3513	103.6992	
+SG	648571	Westwood Road				1.3514	103.6992	
+SG	648572	Westwood Road				1.3514	103.6992	
+SG	648573	Westwood Road				1.3515	103.6992	
+SG	648574	Westwood Road				1.3516	103.6993	
+SG	648575	Westwood Road				1.3516	103.6993	
+SG	648576	Westwood Road				1.3516	103.6993	
+SG	648577	Westwood Road				1.3517	103.6993	
+SG	648578	Westwood Road				1.3517	103.6994	
+SG	648579	Westwood Road				1.3518	103.6994	
+SG	648580	Westwood Road				1.3519	103.6995	
+SG	648581	Westwood Road				1.3519	103.6995	
+SG	648582	Westwood Road				1.352	103.6995	
+SG	648583	Westwood Road				1.352	103.6996	
+SG	648584	Westwood Terrace				1.354	103.6982	
+SG	648585	Westwood Terrace				1.354	103.6986	
+SG	648586	Westwood Terrace				1.354	103.6981	
+SG	648587	Westwood Terrace				1.3541	103.6986	
+SG	648588	Westwood Terrace				1.354	103.6981	
+SG	648589	Westwood Terrace				1.3541	103.6986	
+SG	648590	Westwood Terrace				1.3539	103.6981	
+SG	648591	Westwood Terrace				1.3541	103.6985	
+SG	648592	Westwood Terrace				1.3539	103.698	
+SG	648593	Westwood Terrace				1.3542	103.6985	
+SG	648594	Westwood Terrace				1.3539	103.698	
+SG	648595	Westwood Terrace				1.3542	103.6984	
+SG	648596	Westwood Terrace				1.3538	103.6979	
+SG	648597	Westwood Terrace				1.3542	103.6984	
+SG	648598	Westwood Terrace				1.3538	103.6979	
+SG	648599	Westwood Terrace				1.3543	103.6983	
+SG	648600	Westwood Terrace				1.3537	103.6978	
+SG	648601	Westwood Terrace				1.3543	103.6983	
+SG	648602	Westwood Terrace				1.3537	103.6978	
+SG	648603	Westwood Terrace				1.3543	103.6983	
+SG	648604	Westwood Terrace				1.3536	103.6978	
+SG	648605	Westwood Terrace				1.3544	103.6981	
+SG	648606	Westwood Terrace				1.3536	103.6977	
+SG	648607	Westwood Terrace				1.3544	103.698	
+SG	648608	Westwood Terrace				1.3536	103.6977	
+SG	648609	Westwood Terrace				1.3543	103.698	
+SG	648610	Westwood Terrace				1.3535	103.6977	
+SG	648611	Westwood Terrace				1.3543	103.6979	
+SG	648612	Westwood Terrace				1.3535	103.6976	
+SG	648613	Westwood Terrace				1.3543	103.6979	
+SG	648614	Westwood Terrace				1.3534	103.6976	
+SG	648615	Westwood Terrace				1.3542	103.6979	
+SG	648616	Westwood Terrace				1.3534	103.6975	
+SG	648617	Westwood Terrace				1.3542	103.6978	
+SG	648618	Westwood Terrace				1.3533	103.6975	
+SG	648619	Westwood Terrace				1.3541	103.6978	
+SG	648620	Westwood Terrace				1.3533	103.6975	
+SG	648621	Westwood Terrace				1.3541	103.6978	
+SG	648622	Westwood Terrace				1.3532	103.6974	
+SG	648623	Westwood Terrace				1.3541	103.6977	
+SG	648624	Westwood Terrace				1.3532	103.6974	
+SG	648625	Westwood Terrace				1.354	103.6977	
+SG	648626	Westwood Terrace				1.3531	103.6974	
+SG	648627	Westwood Terrace				1.354	103.6976	
+SG	648628	Westwood Terrace				1.3539	103.6976	
+SG	648629	Westwood Terrace				1.3539	103.6975	
+SG	648630	Westwood Terrace				1.3538	103.6975	
+SG	648631	Westwood Terrace				1.3538	103.6975	
+SG	648632	Westwood Terrace				1.3538	103.6974	
+SG	648633	Westwood Terrace				1.3537	103.6974	
+SG	648634	Westwood Terrace				1.3537	103.6974	
+SG	648635	Westwood Terrace				1.3536	103.6973	
+SG	648636	Westwood Terrace				1.3536	103.6972	
+SG	648637	Westwood Terrace				1.3535	103.6972	
+SG	648638	Westwood Terrace				1.3535	103.6972	
+SG	648639	Westwood Terrace				1.3535	103.6971	
+SG	648640	Westwood Terrace				1.3534	103.6971	
+SG	648641	Westwood Terrace				1.3534	103.6971	
+SG	648642	Westwood Terrace				1.3533	103.697	
+SG	648643	Westwood Terrace				1.3533	103.697	
+SG	648644	Westwood Walk				1.3531	103.698	
+SG	648645	Westwood Walk				1.3528	103.6978	
+SG	648646	Westwood Walk				1.353	103.698	
+SG	648647	Westwood Walk				1.3527	103.6978	
+SG	648648	Westwood Walk				1.353	103.6981	
+SG	648649	Westwood Walk				1.3527	103.6979	
+SG	648650	Westwood Walk				1.353	103.6981	
+SG	648651	Westwood Walk				1.3527	103.6979	
+SG	648652	Westwood Walk				1.3529	103.6982	
+SG	648653	Westwood Walk				1.3526	103.698	
+SG	648654	Westwood Walk				1.3529	103.6982	
+SG	648655	Westwood Walk				1.3526	103.698	
+SG	648656	Westwood Walk				1.3528	103.6983	
+SG	648657	Westwood Walk				1.3525	103.6981	
+SG	648658	Westwood Walk				1.3528	103.6984	
+SG	648659	Westwood Walk				1.3525	103.6982	
+SG	648660	Westwood Walk				1.3527	103.6984	
+SG	648661	Westwood Walk				1.3524	103.6982	
+SG	648662	Westwood Walk				1.3527	103.6985	
+SG	648663	Westwood Walk				1.3524	103.6983	
+SG	648664	Westwood Walk				1.3526	103.6986	
+SG	648665	Westwood Walk				1.3524	103.6984	
+SG	648666	Westwood Walk				1.3526	103.6986	
+SG	648667	Westwood Walk				1.3523	103.6984	
+SG	648668	Westwood Walk				1.3526	103.6987	
+SG	648669	Westwood Walk				1.3523	103.6985	
+SG	648670	Westwood Walk				1.3525	103.6987	
+SG	648671	Westwood Walk				1.3522	103.6985	
+SG	648672	Westwood Walk				1.3525	103.6988	
+SG	648673	Westwood Walk				1.3522	103.6986	
+SG	648674	Westwood Walk				1.3525	103.6988	
+SG	648675	Westwood Walk				1.3522	103.6986	
+SG	648676	Westwood Walk				1.3524	103.6989	
+SG	648677	Westwood Walk				1.3521	103.6987	
+SG	648678	Westwood Walk				1.3524	103.699	
+SG	648679	Westwood Walk				1.3521	103.6988	
+SG	648680	Westwood Walk				1.3523	103.699	
+SG	648681	Westwood Walk				1.352	103.6988	
+SG	648682	Westwood Walk				1.3523	103.6991	
+SG	648683	Westwood Walk				1.352	103.6989	
+SG	648684	Westwood Walk				1.3522	103.6991	
+SG	648685	Westwood Walk				1.352	103.6986	
+SG	648686	Westwood Walk				1.3522	103.6992	
+SG	648687	Westwood Walk				1.352	103.6985	
+SG	648688	Westwood Walk				1.3522	103.6993	
+SG	648689	Westwood Walk				1.352	103.6985	
+SG	648690	Westwood Walk				1.3521	103.6993	
+SG	648691	Westwood Walk				1.352	103.6984	
+SG	648692	Westwood Walk				1.3518	103.6992	
+SG	648693	Westwood Walk				1.3521	103.6983	
+SG	648694	Westwood Walk				1.3518	103.6992	
+SG	648695	Westwood Walk				1.3521	103.6983	
+SG	648696	Westwood Walk				1.3518	103.6991	
+SG	648697	Westwood Walk				1.3519	103.699	
+SG	648698	Westwood Walk				1.3517	103.699	
+SG	648699	Westwood Walk				1.3516	103.699	
+SG	648700	Westwood Walk				1.3516	103.6989	
+SG	648701	Westwood Walk				1.3516	103.6988	
+SG	648702	Westwood Walk				1.3516	103.6987	
+SG	648703	Westwood Walk				1.3516	103.6987	
+SG	648704	Westwood Walk				1.3516	103.6986	
+SG	648705	Westwood Walk				1.3517	103.6985	
+SG	648706	Westwood Walk				1.3517	103.6984	
+SG	648707	Westwood Walk				1.3517	103.6984	
+SG	648708	Westwood Walk				1.3517	103.6983	
+SG	648709	Westwood Walk				1.3517	103.6982	
+SG	648710	Westwood Avenue				1.3518	103.7007	
+SG	648711	Westwood Avenue				1.3518	103.7001	
+SG	648712	Westwood Avenue				1.3519	103.7007	
+SG	648713	Westwood Avenue				1.3519	103.7	
+SG	648714	Westwood Avenue				1.3519	103.7006	
+SG	648715	Westwood Avenue				1.3519	103.7	
+SG	648716	Westwood Avenue				1.3519	103.7006	
+SG	648717	Westwood Avenue				1.3519	103.6999	
+SG	648718	Westwood Avenue				1.352	103.7005	
+SG	648719	Westwood Avenue				1.3519	103.6999	
+SG	648720	Westwood Avenue				1.352	103.7005	
+SG	648721	Westwood Avenue				1.352	103.7005	
+SG	648722	Westwood Avenue				1.352	103.7004	
+SG	648723	Westwood Avenue				1.3521	103.7003	
+SG	648724	Westwood Avenue				1.3521	103.7003	
+SG	648725	Westwood Avenue				1.3522	103.7002	
+SG	648726	Westwood Avenue				1.3522	103.7002	
+SG	648727	Westwood Avenue				1.3522	103.7002	
+SG	648728	Westwood Avenue				1.3523	103.7001	
+SG	648729	Westwood Crescent				1.3517	103.6997	
+SG	648730	Westwood Crescent				1.3513	103.6995	
+SG	648731	Westwood Crescent				1.3517	103.6998	
+SG	648732	Westwood Crescent				1.3513	103.6996	
+SG	648733	Westwood Crescent				1.3517	103.6999	
+SG	648734	Westwood Crescent				1.3513	103.6997	
+SG	648735	Westwood Crescent				1.3517	103.6999	
+SG	648736	Westwood Crescent				1.3513	103.6997	
+SG	648737	Westwood Crescent				1.3517	103.7	
+SG	648738	Westwood Crescent				1.3513	103.6998	
+SG	648739	Westwood Crescent				1.3517	103.7	
+SG	648740	Westwood Crescent				1.3513	103.6998	
+SG	648741	Westwood Crescent				1.3517	103.7001	
+SG	648742	Westwood Crescent				1.3513	103.6999	
+SG	648743	Westwood Crescent				1.3517	103.7001	
+SG	648744	Westwood Crescent				1.3513	103.6999	
+SG	648745	Westwood Crescent				1.3517	103.7002	
+SG	648746	Westwood Crescent				1.3513	103.7	
+SG	648747	Westwood Crescent				1.3517	103.7002	
+SG	648748	Westwood Crescent				1.3513	103.7001	
+SG	648749	Westwood Crescent				1.3517	103.7003	
+SG	648750	Westwood Crescent				1.3513	103.7001	
+SG	648751	Westwood Crescent				1.3517	103.7004	
+SG	648752	Westwood Crescent				1.3513	103.7002	
+SG	648753	Westwood Crescent				1.3516	103.7004	
+SG	648754	Westwood Crescent				1.3513	103.7002	
+SG	648755	Westwood Crescent				1.3513	103.7003	
+SG	648756	Westwood Crescent				1.3513	103.7003	
+SG	648757	Westwood Crescent				1.3513	103.7004	
+SG	648758	Westwood Crescent				1.3513	103.7005	
+SG	648759	Westwood Crescent				1.3513	103.7005	
+SG	648760	Westwood Crescent				1.3513	103.7006	
+SG	648761	Westwood Crescent				1.3513	103.7008	
+SG	648762	Westwood Crescent				1.3513	103.7008	
+SG	648763	Westwood Crescent				1.3513	103.7009	
+SG	648764	Westwood Crescent				1.3513	103.701	
+SG	648765	Westwood Crescent				1.3513	103.701	
+SG	648766	Westwood Crescent				1.3513	103.7011	
+SG	648767	Westwood Crescent				1.3513	103.7012	
+SG	648768	Westwood Crescent				1.3513	103.7012	
+SG	648769	Westwood Crescent				1.3513	103.7013	
+SG	648770	Westwood Crescent				1.3513	103.7013	
+SG	648771	Westwood Crescent				1.3513	103.7014	
+SG	648772	Westwood Crescent				1.3513	103.7014	
+SG	648773	Westwood Crescent				1.3513	103.7015	
+SG	648774	Westwood Crescent				1.3513	103.7015	
+SG	648775	Westwood Crescent				1.3514	103.7016	
+SG	648776	Westwood Crescent				1.3516	103.7016	
+SG	648777	Westwood Crescent				1.3516	103.7016	
+SG	648778	Westwood Crescent				1.3517	103.7016	
+SG	648779	Westwood Crescent				1.3517	103.7016	
+SG	648780	Westwood Crescent				1.3518	103.7016	
+SG	648781	Westwood Crescent				1.3519	103.7016	
+SG	648782	Westwood Crescent				1.352	103.7015	
+SG	648783	Westwood Crescent				1.352	103.7015	
+SG	648784	Westwood Crescent				1.3521	103.7014	
+SG	648785	Westwood Crescent				1.3521	103.7013	
+SG	648786	Westwood Crescent				1.3521	103.7013	
+SG	648787	Westwood Crescent				1.3522	103.7012	
+SG	648788	Westwood Crescent				1.3522	103.7012	
+SG	648789	Westwood Crescent				1.3522	103.7012	
+SG	648790	Westwood Crescent				1.3523	103.7011	
+SG	648791	Westwood Crescent				1.3523	103.701	
+SG	648792	Westwood Crescent				1.352	103.7008	
+SG	648793	Westwood Crescent				1.3523	103.701	
+SG	648794	Westwood Crescent				1.352	103.7008	
+SG	648795	Westwood Crescent				1.3524	103.701	
+SG	648796	Westwood Crescent				1.3521	103.7008	
+SG	648797	Westwood Crescent				1.3524	103.7009	
+SG	648798	Westwood Crescent				1.3521	103.7007	
+SG	648799	Westwood Crescent				1.3524	103.7009	
+SG	648800	Westwood Crescent				1.3521	103.7007	
+SG	648801	Westwood Crescent				1.3525	103.7008	
+SG	648802	Westwood Crescent				1.3522	103.7006	
+SG	648803	Westwood Crescent				1.3525	103.7008	
+SG	648804	Westwood Crescent				1.3522	103.7006	
+SG	648805	Westwood Crescent				1.3525	103.7007	
+SG	648806	Westwood Crescent				1.3522	103.7005	
+SG	648807	Westwood Crescent				1.3526	103.7007	
+SG	648808	Westwood Crescent				1.3523	103.7005	
+SG	648809	Westwood Crescent				1.3526	103.7006	
+SG	648810	Westwood Crescent				1.3523	103.7004	
+SG	648811	Westwood Crescent				1.3526	103.7006	
+SG	648812	Westwood Crescent				1.3523	103.7004	
+SG	648813	Westwood Crescent				1.3527	103.7005	
+SG	648814	Westwood Crescent				1.3524	103.7003	
+SG	648815	Westwood Crescent				1.3527	103.7005	
+SG	648816	Westwood Crescent				1.3524	103.7003	
+SG	648817	Westwood Crescent				1.3527	103.7004	
+SG	648818	Westwood Crescent				1.3524	103.7002	
+SG	648819	Westwood Drive				1.3511	103.6995	
+SG	648820	Westwood Drive				1.3508	103.6995	
+SG	648821	Westwood Drive				1.3511	103.6995	
+SG	648822	Westwood Drive				1.3508	103.6995	
+SG	648823	Westwood Drive				1.3511	103.6996	
+SG	648824	Westwood Drive				1.3508	103.6996	
+SG	648825	Westwood Drive				1.3511	103.6997	
+SG	648826	Westwood Drive				1.3508	103.6996	
+SG	648827	Westwood Drive				1.3511	103.6997	
+SG	648828	Westwood Drive				1.3508	103.6997	
+SG	648829	Westwood Drive				1.3511	103.6998	
+SG	648830	Westwood Drive				1.3508	103.6998	
+SG	648831	Westwood Drive				1.3511	103.6998	
+SG	648832	Westwood Drive				1.3508	103.6998	
+SG	648833	Westwood Drive				1.3511	103.6999	
+SG	648834	Westwood Drive				1.3508	103.6999	
+SG	648835	Westwood Drive				1.3511	103.6999	
+SG	648836	Westwood Drive				1.3508	103.6999	
+SG	648837	Westwood Drive				1.3511	103.7	
+SG	648838	Westwood Drive				1.3508	103.7	
+SG	648839	Westwood Drive				1.3511	103.7001	
+SG	648840	Westwood Drive				1.3508	103.7001	
+SG	648841	Westwood Drive				1.3511	103.7001	
+SG	648842	Westwood Drive				1.3508	103.7001	
+SG	648843	Westwood Drive				1.3511	103.7002	
+SG	648844	Westwood Drive				1.3508	103.7002	
+SG	648845	Westwood Drive				1.3511	103.7002	
+SG	648846	Westwood Drive				1.3508	103.7002	
+SG	648847	Westwood Drive				1.3511	103.7003	
+SG	648848	Westwood Drive				1.3507	103.7003	
+SG	648849	Westwood Drive				1.3511	103.7003	
+SG	648850	Westwood Drive				1.3507	103.7003	
+SG	648851	Westwood Drive				1.3511	103.7004	
+SG	648852	Westwood Drive				1.3507	103.7004	
+SG	648853	Westwood Drive				1.3511	103.7004	
+SG	648854	Westwood Drive				1.3507	103.7004	
+SG	648855	Westwood Drive				1.3511	103.7005	
+SG	648856	Westwood Drive				1.3507	103.7005	
+SG	648857	Westwood Drive				1.3511	103.7006	
+SG	648858	Westwood Drive				1.3507	103.7005	
+SG	648859	Westwood Drive				1.3511	103.7008	
+SG	648860	Westwood Drive				1.3507	103.7008	
+SG	648861	Westwood Drive				1.3511	103.7008	
+SG	648862	Westwood Drive				1.3507	103.7008	
+SG	648863	Westwood Drive				1.3511	103.7009	
+SG	648864	Westwood Drive				1.3507	103.7009	
+SG	648865	Westwood Drive				1.3511	103.7009	
+SG	648866	Westwood Drive				1.3507	103.7009	
+SG	648867	Westwood Drive				1.3511	103.701	
+SG	648868	Westwood Drive				1.3507	103.701	
+SG	648869	Westwood Drive				1.3511	103.7011	
+SG	648870	Westwood Drive				1.3507	103.7011	
+SG	648871	Westwood Drive				1.3511	103.7011	
+SG	648872	Westwood Drive				1.3507	103.7011	
+SG	648873	Westwood Drive				1.3511	103.7012	
+SG	648874	Westwood Drive				1.3507	103.7012	
+SG	648875	Westwood Drive				1.3511	103.7013	
+SG	648876	Westwood Drive				1.3507	103.7013	
+SG	648877	Westwood Drive				1.3511	103.7013	
+SG	648878	Westwood Drive				1.3507	103.7013	
+SG	648879	Westwood Drive				1.3511	103.7014	
+SG	648880	Westwood Drive				1.3507	103.7014	
+SG	648881	Westwood Drive				1.3511	103.7014	
+SG	648882	Westwood Drive				1.3507	103.7014	
+SG	648883	Westwood Drive				1.3511	103.7015	
+SG	648884	Westwood Drive				1.3507	103.7015	
+SG	648885	Westwood Drive				1.3511	103.7015	
+SG	649076	Jurong West Street 81				1.3488	103.6949	
+SG	649149	Jurong West Street 74				1.3487	103.6987	
+SG	649151	Jurong West Street 74				1.3494	103.6989	
+SG	649481	Jurong West Avenue 5				1.3501	103.7012	
+SG	649482	Jurong West Avenue 5				1.351	103.7023	
+SG	649483	Jurong West Avenue 5				1.3499	103.7027	
+SG	649484	Jurong West Avenue 5				1.3499	103.703	
+SG	649485	Jurong West Avenue 5				1.3497	103.7031	
+SG	649486	Jurong West Avenue 5				1.3488	103.7034	
+SG	649487	Jurong West Avenue 5				1.3491	103.7029	
+SG	649488	Jurong West Avenue 5				1.3486	103.703	
+SG	649489	Jurong West Avenue 5				1.3484	103.7018	
+SG	649490	Jurong West Avenue 5				1.3487	103.702	
+SG	649491	Jurong West Avenue 5				1.3492	103.7016	
+SG	649492	Jurong West Avenue 5				1.3499	103.7018	
+SG	649696	Jurong West Street 24				1.3492	103.7072	
+SG	649697	Jurong West Street 24				1.3498	103.7076	
+SG	649736	Jalan Bahar				1.3566	103.6967	
+SG	649962	Boon Lay Avenue				1.3492	103.7105	
+SG	649965	Boon Lay Avenue				1.3497	103.7099	

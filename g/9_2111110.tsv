@@ -1,0 +1,667 @@
+CZ	142 00	Lhotka	Hlavní město Praha	52	Hlavní město Praha	49.9013	14.189	4
+CZ	155 31	Praha 5-Lipence	Hlavní město Praha	52	Hlavní město Praha	49.9587	14.3579	3
+CZ	155 31	Lipence	Hlavní město Praha	52	Hlavní město Praha	49.9587	14.3579	4
+CZ	375 01	Dražíč	Jihočeský kraj	79	Písek	49.3878	14.2143	4
+CZ	375 01	Březí	Jihočeský kraj	79	Písek	49.3878	14.2143	4
+CZ	375 01	Vranov	Jihočeský kraj	79	Písek	49.3878	14.2143	4
+CZ	397 01	Zbonín	Jihočeský kraj	79	Písek	49.4467	14.1788	4
+CZ	397 01	Tukleky	Jihočeský kraj	79	Písek	49.3833	14.2	4
+CZ	397 01	Dědovice	Jihočeský kraj	79	Písek	49.3948	14.1657	4
+CZ	397 01	Varvažov	Jihočeský kraj	79	Písek	49.4389	14.1426	4
+CZ	397 01	Malčice	Jihočeský kraj	79	Písek	49.3897	14.0444	4
+CZ	397 01	Louka	Jihočeský kraj	79	Písek	49.378	14.1642	4
+CZ	397 01	Svatá Anna	Jihočeský kraj	79	Písek	49.4167	14.1833	4
+CZ	397 01	Štědronín-Plazy	Jihočeský kraj	79	Písek	49.4196	14.1792	4
+CZ	397 01	Zvíkovské Podhradí	Jihočeský kraj	79	Písek	49.4266	14.2006	4
+CZ	398 01	Mirotice	Jihočeský kraj	79	Písek	49.4291	14.037	4
+CZ	398 04	Lety	Jihočeský kraj	79	Písek	49.5169	14.0878	4
+CZ	398 04	Svučice	Jihočeský kraj	79	Písek	49.5	13.9833	4
+CZ	398 04	Vrábsko	Jihočeský kraj	79	Písek	49.4643	14.1057	4
+CZ	398 04	Mišovice	Jihočeský kraj	79	Písek	49.4953	14.0049	4
+CZ	398 04	Ráztely	Jihočeský kraj	79	Písek	49.5085	13.9927	4
+CZ	398 04	Obora u Cerhonic	Jihočeský kraj	79	Písek	49.478	14.0585	3
+CZ	398 04	Stráž	Jihočeský kraj	79	Písek	49.4248	13.9962	4
+CZ	398 04	Smetanova Lhota	Jihočeský kraj	79	Písek	49.4476	14.0872	4
+CZ	398 04	Myslín	Jihočeský kraj	79	Písek	49.5321	14.0273	4
+CZ	398 04	Lučkovice	Jihočeský kraj	79	Písek	49.4426	14.0014	4
+CZ	398 04	Rakovické Chalupy	Jihočeský kraj	79	Písek	49.478	14.0585	3
+CZ	398 04	Dolní Nerestce	Jihočeský kraj	79	Písek	49.5004	14.0629	4
+CZ	398 04	Radobytce	Jihočeský kraj	79	Písek	49.4128	14.0323	4
+CZ	398 04	Kožlí	Jihočeský kraj	79	Písek	49.5158	14.1467	4
+CZ	398 04	Slavkovice	Jihočeský kraj	79	Písek	49.4904	14.0193	4
+CZ	398 04	Strážovice	Jihočeský kraj	79	Písek	49.4163	14.0176	4
+CZ	398 04	Kakovice	Jihočeský kraj	79	Písek	49.4956	14.031	4
+CZ	398 04	Rakovice	Jihočeský kraj	79	Písek	49.4712	14.0546	4
+CZ	398 04	Horosedly	Jihočeský kraj	79	Písek	49.5128	14.054	4
+CZ	398 04	Pohoří	Jihočeský kraj	79	Písek	49.4862	14.0139	4
+CZ	398 04	Probulov	Jihočeský kraj	79	Písek	49.4928	14.1451	4
+CZ	398 04	Sochovice	Jihočeský kraj	79	Písek	49.5074	14.0057	4
+CZ	398 04	Ohař	Jihočeský kraj	79	Písek	49.5457	14.0388	4
+CZ	398 04	Cerhonice	Jihočeský kraj	79	Písek	49.418	14.0556	4
+CZ	398 04	Krsice	Jihočeský kraj	79	Písek	49.4849	14.0725	4
+CZ	398 04	Nevězice	Jihočeský kraj	79	Písek	49.4777	14.1534	4
+CZ	398 04	Horní Nerestce	Jihočeský kraj	79	Písek	49.4951	14.0581	4
+CZ	398 04	Laziště	Jihočeský kraj	79	Písek	49.4835	14.1194	4
+CZ	398 04	Jarotice	Jihočeský kraj	79	Písek	49.4034	13.9996	4
+CZ	398 04	Řeteč	Jihočeský kraj	79	Písek	49.5569	14.0524	4
+CZ	398 04	Draheničky	Jihočeský kraj	79	Písek	49.5066	13.973	4
+CZ	398 04	Boudy	Jihočeský kraj	79	Písek	49.448	14.0355	4
+CZ	398 04	Obora u Radobytec	Jihočeský kraj	79	Písek	49.4043	14.0553	4
+CZ	398 04	Bořice	Jihočeský kraj	79	Písek	49.4018	14.0174	4
+CZ	398 04	Plíškovice	Jihočeský kraj	79	Písek	49.5143	14.0194	4
+CZ	398 04	Čimelice	Jihočeský kraj	79	Písek	49.4656	14.0692	4
+CZ	398 04	Boješice	Jihočeský kraj	79	Písek	49.5393	14.0417	4
+CZ	398 04	Králova Lhota	Jihočeský kraj	79	Písek	49.4957	14.1105	4
+CZ	398 04	Minice	Jihočeský kraj	79	Písek	49.4898	14.0121	4
+CZ	398 04	Pukňov	Jihočeský kraj	79	Písek	49.5318	14.1374	4
+CZ	398 04	Touškov	Jihočeský kraj	79	Písek	49.5448	14.0616	4
+CZ	398 04	Šerkov	Jihočeský kraj	79	Písek	49.5259	14.1124	4
+CZ	398 06	Mirovice	Jihočeský kraj	79	Písek	49.5156	14.0358	4
+CZ	398 07	Orlík nad Vltavou	Jihočeský kraj	79	Písek	49.5038	14.1667	3
+CZ	398 07	Staré Sedlo	Jihočeský kraj	79	Písek	49.5038	14.1667	4
+CZ	398 32	Stará Vráž	Jihočeský kraj	79	Písek	49.3831	14.128	4
+CZ	398 32	Nová Vráž	Jihočeský kraj	79	Písek	49.389	14.1279	4
+CZ	398 32	Vráž u Písku	Jihočeský kraj	79	Písek	49.3861	14.1279	3
+CZ	398 33	Horní Ostrovec	Jihočeský kraj	79	Písek	49.4253	14.1205	4
+CZ	398 33	Dolní Ostrovec	Jihočeský kraj	79	Písek	49.4206	14.1169	4
+CZ	398 33	Ostrovec	Jihočeský kraj	79	Písek	49.4229	14.1187	3
+CZ	398 34	Kučeř	Jihočeský kraj	79	Písek	49.4342	14.2456	4
+CZ	398 35	Oslov	Jihočeský kraj	79	Písek	49.3993	14.212	4
+CZ	398 42	Veselíčko	Jihočeský kraj	79	Písek	49.388	14.3568	4
+CZ	398 43	Okrouhlá	Jihočeský kraj	79	Písek	49.4136	14.3643	4
+CZ	398 43	Stehlovice	Jihočeský kraj	79	Písek	49.3934	14.3229	4
+CZ	398 43	Červená	Jihočeský kraj	79	Písek	49.4002	14.2423	4
+CZ	398 43	Bilina	Jihočeský kraj	79	Písek	49.3818	14.3657	4
+CZ	398 43	Branice	Jihočeský kraj	79	Písek	49.4025	14.3395	4
+CZ	398 48	Jetětice	Jihočeský kraj	79	Písek	49.3859	14.2926	4
+CZ	398 55	Kovářov	Jihočeský kraj	79	Písek	49.5176	14.2781	4
+CZ	398 58	Kostelec nad Vltavou	Jihočeský kraj	79	Písek	49.4999	14.2118	4
+CZ	398 59	Hrejkovice	Jihočeský kraj	79	Písek	49.4744	14.2908	4
+CZ	399 01	Varta	Jihočeský kraj	79	Písek	49.4444	14.1986	4
+CZ	399 01	Přeborov	Jihočeský kraj	79	Písek	49.4795	14.3571	4
+CZ	399 01	Předbořice	Jihočeský kraj	79	Písek	49.5476	14.274	4
+CZ	399 01	Pechova Lhota	Jihočeský kraj	79	Písek	49.4959	14.287	4
+CZ	399 01	Hněvanice	Jihočeský kraj	79	Písek	49.5161	14.3667	4
+CZ	399 01	Sobědraž	Jihočeský kraj	79	Písek	49.4727	14.2384	4
+CZ	399 01	Větrov	Jihočeský kraj	79	Písek	49.3878	14.2143	4
+CZ	399 01	Branišovice	Jihočeský kraj	79	Písek	49.5169	14.3731	4
+CZ	399 01	Řenkov	Jihočeský kraj	79	Písek	49.5424	14.2894	4
+CZ	399 01	Chrást	Jihočeský kraj	79	Písek	49.5259	14.1989	4
+CZ	399 01	Zahrádka	Jihočeský kraj	79	Písek	49.3878	14.2143	4
+CZ	399 01	Vepice	Jihočeský kraj	79	Písek	49.5254	14.3005	4
+CZ	399 01	Květov	Jihočeský kraj	79	Písek	49.4254	14.2758	4
+CZ	399 01	Zbelítov	Jihočeský kraj	79	Písek	49.4566	14.3291	4
+CZ	399 01	Kotýřina	Jihočeský kraj	79	Písek	49.5065	14.2549	4
+CZ	399 01	Dobrošov	Jihočeský kraj	79	Písek	49.513	14.3247	4
+CZ	399 01	Žebrákov	Jihočeský kraj	79	Písek	49.5313	14.2212	4
+CZ	399 01	Zahořany	Jihočeský kraj	79	Písek	49.5468	14.2306	4
+CZ	399 01	Březí	Jihočeský kraj	79	Písek	49.5002	14.359	4
+CZ	399 01	Přílepov	Jihočeský kraj	79	Písek	49.5001	14.2468	4
+CZ	399 01	Hrazánky	Jihočeský kraj	79	Písek	49.5171	14.3389	4
+CZ	399 01	Lašovice	Jihočeský kraj	79	Písek	49.5543	14.2317	4
+CZ	399 01	Chlumek	Jihočeský kraj	79	Písek	49.4642	14.3019	4
+CZ	399 01	Vladyčín	Jihočeský kraj	79	Písek	49.5428	14.3093	4
+CZ	399 01	Vůsí	Jihočeský kraj	79	Písek	49.4167	14.25	4
+CZ	399 01	Velká	Jihočeský kraj	79	Písek	49.4518	14.2851	4
+CZ	399 01	Něžovice	Jihočeský kraj	79	Písek	49.4904	14.3352	4
+CZ	399 01	Osek	Jihočeský kraj	79	Písek	49.4433	14.3001	4
+CZ	399 01	Rukáveč	Jihočeský kraj	79	Písek	49.4233	14.3241	4
+CZ	399 01	Hrachov	Jihočeský kraj	79	Písek	49.3878	14.2143	4
+CZ	399 01	Klisín	Jihočeský kraj	79	Písek	49.5002	14.3356	4
+CZ	399 01	Jickovice	Jihočeský kraj	79	Písek	49.4506	14.2159	4
+CZ	399 01	Klisinec	Jihočeský kraj	79	Písek	49.5053	14.3206	4
+CZ	399 01	Radvánov	Jihočeský kraj	79	Písek	49.5311	14.2559	4
+CZ	399 01	Dobrá Voda	Jihočeský kraj	79	Písek	49.3878	14.2143	4
+CZ	399 01	Branišov	Jihočeský kraj	79	Písek	49.3878	14.2143	3
+CZ	399 01	Hrazany	Jihočeský kraj	79	Písek	49.5228	14.3349	4
+CZ	399 01	Rohozov	Jihočeský kraj	79	Písek	49.5044	14.3544	3
+CZ	399 01	Hostín	Jihočeský kraj	79	Písek	49.5044	14.3544	3
+CZ	399 01	Vilín	Jihočeský kraj	79	Písek	49.5044	14.3544	3
+CZ	399 01	Ratibořec	Jihočeský kraj	79	Písek	49.5044	14.3544	3
+CZ	399 01	Onen Svět	Jihočeský kraj	79	Písek	49.5044	14.3544	3
+CZ	399 01	Voděrady	Jihočeský kraj	79	Písek	49.5044	14.3544	3
+CZ	399 01	Růžená	Jihočeský kraj	79	Písek	49.5044	14.3544	3
+CZ	399 01	Kvašťov	Jihočeský kraj	79	Písek	49.3878	14.2143	4
+CZ	399 01	Dmýštice	Jihočeský kraj	79	Písek	49.4883	14.3229	4
+CZ	399 01	Vesec	Jihočeský kraj	79	Písek	49.5134	14.2585	4
+CZ	399 01	Níkovice	Jihočeský kraj	79	Písek	49.4843	14.3011	4
+CZ	399 01	Milevsko	Jihočeský kraj	79	Písek	49.4509	14.36	4
+CZ	262 42	Březí	Jihočeský kraj	79	Strakonice	49.5078	13.7975	4
+CZ	262 42	Tisov	Jihočeský kraj	79	Strakonice	49.5164	13.8218	4
+CZ	387 32	Sedlice	Jihočeský kraj	79	Strakonice	49.3772	13.939	4
+CZ	387 33	Kadov	Jihočeský kraj	79	Strakonice	49.4027	13.7748	4
+CZ	387 34	Záboří	Jihočeský kraj	79	Strakonice	49.3788	13.8269	4
+CZ	387 42	Zahorčice	Jihočeský kraj	79	Strakonice	49.4723	13.7877	4
+CZ	387 42	Závišín	Jihočeský kraj	79	Strakonice	49.4836	13.8671	4
+CZ	387 42	Metly	Jihočeský kraj	79	Strakonice	49.5016	13.7635	4
+CZ	387 42	Újezdec	Jihočeský kraj	79	Strakonice	49.5007	13.8331	4
+CZ	387 42	Řiště	Jihočeský kraj	79	Strakonice	49.4812	13.7991	4
+CZ	387 42	Lnáře	Jihočeský kraj	79	Strakonice	49.4579	13.7841	4
+CZ	387 42	Hornosín	Jihočeský kraj	79	Strakonice	49.4827	13.8398	4
+CZ	387 42	Kocelovice	Jihočeský kraj	79	Strakonice	49.4651	13.8276	4
+CZ	387 42	Zámlyní	Jihočeský kraj	79	Strakonice	49.489	13.7608	4
+CZ	387 42	Záhrobí	Jihočeský kraj	79	Strakonice	49.5088	13.8489	4
+CZ	387 42	Předmíř	Jihočeský kraj	79	Strakonice	49.4893	13.7704	4
+CZ	387 43	Bělčice	Jihočeský kraj	79	Strakonice	49.5024	13.8757	4
+CZ	388 01	Hajany	Jihočeský kraj	79	Strakonice	49.4467	13.836	4
+CZ	388 01	Lažánky	Jihočeský kraj	79	Strakonice	49.3914	13.8367	4
+CZ	388 01	Skaličany	Jihočeský kraj	79	Strakonice	49.4333	13.9167	4
+CZ	388 01	Mračov	Jihočeský kraj	79	Strakonice	49.403	13.8278	4
+CZ	388 01	Podruhlí	Jihočeský kraj	79	Strakonice	49.4959	13.9169	4
+CZ	388 01	Chobot	Jihočeský kraj	79	Strakonice	49.4624	13.9337	4
+CZ	388 01	Holušice	Jihočeský kraj	79	Strakonice	49.38	13.9923	4
+CZ	388 01	Vahlovice	Jihočeský kraj	79	Strakonice	49.4476	13.9433	4
+CZ	388 01	Řečice	Jihočeský kraj	79	Strakonice	49.4335	13.853	4
+CZ	388 01	Blatná	Jihočeský kraj	79	Strakonice	49.4249	13.8818	4
+CZ	388 01	Myštice	Jihočeský kraj	79	Strakonice	49.4532	13.9701	4
+CZ	388 01	Hněvkov	Jihočeský kraj	79	Strakonice	49.4007	13.9049	4
+CZ	388 01	Bezdědovice	Jihočeský kraj	79	Strakonice	49.4442	13.88	4
+CZ	388 01	Paštiky	Jihočeský kraj	79	Strakonice	49.4273	13.9095	3
+CZ	388 01	Svobodka	Jihočeský kraj	79	Strakonice	49.4699	13.9868	4
+CZ	388 01	Vrbno	Jihočeský kraj	79	Strakonice	49.4057	13.809	4
+CZ	388 01	Střížovice	Jihočeský kraj	79	Strakonice	49.4534	13.942	4
+CZ	388 01	Pacelice	Jihočeský kraj	79	Strakonice	49.4075	13.9348	4
+CZ	388 01	Mačkov	Jihočeský kraj	79	Strakonice	49.4043	13.8861	4
+CZ	388 01	Pole	Jihočeský kraj	79	Strakonice	49.4156	13.7797	4
+CZ	388 01	Uzenice	Jihočeský kraj	79	Strakonice	49.4732	13.9598	4
+CZ	388 01	Tchořovice	Jihočeský kraj	79	Strakonice	49.437	13.8099	4
+CZ	388 01	Hostišovice	Jihočeský kraj	79	Strakonice	49.4899	13.9297	4
+CZ	388 01	Němčice	Jihočeský kraj	79	Strakonice	49.3939	13.9193	4
+CZ	388 01	Uzeničky	Jihočeský kraj	79	Strakonice	49.4889	13.9524	4
+CZ	388 01	Laciná	Jihočeský kraj	79	Strakonice	49.4396	13.961	4
+CZ	388 01	Mužetice	Jihočeský kraj	79	Strakonice	49.3873	13.9818	4
+CZ	388 01	Černívsko	Jihočeský kraj	79	Strakonice	49.4755	13.9356	4
+CZ	388 01	Blatenka	Jihočeský kraj	79	Strakonice	49.4005	13.8544	4
+CZ	388 01	Drahenický Málkov	Jihočeský kraj	79	Strakonice	49.4724	13.9012	4
+CZ	388 01	Buzice	Jihočeský kraj	79	Strakonice	49.4226	13.9326	4
+CZ	388 01	Míreč	Jihočeský kraj	79	Strakonice	49.432	13.985	4
+CZ	388 01	Důl	Jihočeský kraj	79	Strakonice	49.4	13.9833	4
+CZ	388 01	Škvořetice	Jihočeský kraj	79	Strakonice	49.4024	13.9491	4
+CZ	388 01	Lom	Jihočeský kraj	79	Strakonice	49.4104	13.989	4
+CZ	388 01	Dobšice	Jihočeský kraj	79	Strakonice	49.4551	13.8891	4
+CZ	388 01	Jindřichovice	Jihočeský kraj	79	Strakonice	49.3878	13.8561	4
+CZ	388 01	Václavov	Jihočeský kraj	79	Strakonice	49.4338	13.9557	4
+CZ	388 01	Výšice	Jihočeský kraj	79	Strakonice	49.4545	13.9966	4
+CZ	388 01	Chlum	Jihočeský kraj	79	Strakonice	49.4472	13.8511	4
+CZ	388 01	Újezd u Skaličan	Jihočeský kraj	79	Strakonice	49.4522	13.9243	4
+CZ	388 01	Lnářský Málkov	Jihočeský kraj	79	Strakonice	49.3925	13.7752	4
+CZ	335 44	Zahorčičky	Plzeňský kraj	87	Plzeň-jih	49.4274	13.7603	4
+CZ	335 44	Hradiště	Plzeňský kraj	87	Plzeň-jih	49.4393	13.7561	4
+CZ	338 06	Cheznovice	Plzeňský kraj	87	Rokycany	49.7789	13.7854	4
+CZ	338 08	Týček	Plzeňský kraj	87	Rokycany	49.8692	13.7943	4
+CZ	338 08	Líšná	Plzeňský kraj	87	Rokycany	49.885	13.8064	4
+CZ	338 08	Kařez	Plzeňský kraj	87	Rokycany	49.8242	13.7816	4
+CZ	338 08	Cekov	Plzeňský kraj	87	Rokycany	49.8219	13.7638	4
+CZ	338 08	Přísednice	Plzeňský kraj	87	Rokycany	49.882	13.7501	4
+CZ	338 08	Zbiroh	Plzeňský kraj	87	Rokycany	49.8602	13.7726	4
+CZ	338 08	Jablečno	Plzeňský kraj	87	Rokycany	49.8841	13.7589	4
+CZ	338 45	Strašice	Plzeňský kraj	87	Rokycany	49.7355	13.7575	4
+CZ	338 45	Těně	Plzeňský kraj	87	Rokycany	49.7512	13.7962	4
+CZ	266 01	Lhotka u Berouna	Středočeský kraj	88	Beroun	49.9769	14.0901	3
+CZ	266 01	Beroun-Závodí	Středočeský kraj	88	Beroun	49.9769	14.0901	3
+CZ	266 01	Trubská	Středočeský kraj	88	Beroun	49.9549	13.9934	4
+CZ	266 01	Zavadilka-Beroun	Středočeský kraj	88	Beroun	49.9769	14.0901	3
+CZ	266 01	Beroun-Zavadilka	Středočeský kraj	88	Beroun	49.9769	14.0901	3
+CZ	266 01	Koněprusy	Středočeský kraj	88	Beroun	49.9209	14.0658	4
+CZ	266 01	Zdejcina-Beroun	Středočeský kraj	88	Beroun	49.98	14.0367	4
+CZ	266 01	Beroun-Zdejcina	Středočeský kraj	88	Beroun	49.98	14.0367	4
+CZ	266 01	Bítov	Středočeský kraj	88	Beroun	49.9287	14.0654	4
+CZ	266 01	Sedlec	Středočeský kraj	88	Beroun	49.9774	14.1334	4
+CZ	266 01	Tetín	Středočeský kraj	88	Beroun	49.9493	14.1022	4
+CZ	266 01	Beroun-Hostim	Středočeský kraj	88	Beroun	49.9604	14.1289	4
+CZ	266 01	Beroun-Jarov	Středočeský kraj	88	Beroun	49.9538	14.0723	4
+CZ	266 01	Svatý Jan pod Skalou	Středočeský kraj	88	Beroun	49.9689	14.1332	4
+CZ	266 01	Beroun-Centrum	Středočeský kraj	88	Beroun	49.9769	14.0901	3
+CZ	266 01	Koda	Středočeský kraj	88	Beroun	49.9769	14.0901	3
+CZ	266 01	Jarov-Beroun	Středočeský kraj	88	Beroun	49.9538	14.0723	4
+CZ	266 01	Beroun-Město	Středočeský kraj	88	Beroun	49.9769	14.0901	3
+CZ	266 01	Závodí-Beroun	Středočeský kraj	88	Beroun	49.9769	14.0901	3
+CZ	266 01	Hostim-Beroun	Středočeský kraj	88	Beroun	49.9604	14.1289	4
+CZ	267 01	Karlova Huť	Středočeský kraj	88	Beroun	49.9426	14.0417	4
+CZ	267 01	Králův Dvůr	Středočeský kraj	88	Beroun	49.9498	14.0345	4
+CZ	267 01	Bykoš	Středočeský kraj	88	Beroun	49.883	14.0637	4
+CZ	267 01	Slavíky	Středočeský kraj	88	Beroun	49.9144	14.0202	4
+CZ	267 01	Vinařice	Středočeský kraj	88	Beroun	49.8925	14.0981	4
+CZ	267 01	Popovice	Středočeský kraj	88	Beroun	49.9281	14.0215	4
+CZ	267 01	Trubín	Středočeský kraj	88	Beroun	49.9437	14.0022	4
+CZ	267 01	Lounín	Středočeský kraj	88	Beroun	49.9056	14.0171	4
+CZ	267 01	Levín	Středočeský kraj	88	Beroun	49.9297	14.0041	4
+CZ	267 01	Borek	Středočeský kraj	88	Beroun	49.8871	14.0462	4
+CZ	267 01	Zahořany	Středočeský kraj	88	Beroun	49.9539	14.0234	4
+CZ	267 01	Málkov	Středočeský kraj	88	Beroun	49.8882	14.0235	4
+CZ	267 01	Želkovice	Středočeský kraj	88	Beroun	49.8781	14.0394	4
+CZ	267 01	Počaply	Středočeský kraj	88	Beroun	49.9398	14.0232	4
+CZ	267 01	Křižatky	Středočeský kraj	88	Beroun	49.9169	14.0328	3
+CZ	267 03	Otročiněves	Středočeský kraj	88	Beroun	49.9805	13.9788	4
+CZ	267 03	Nový Jáchymov	Středočeský kraj	88	Beroun	49.9808	13.9432	4
+CZ	267 03	Hudlice	Středočeský kraj	88	Beroun	49.961	13.9706	4
+CZ	267 05	Stradonice	Středočeský kraj	88	Beroun	49.993	14.0222	4
+CZ	267 06	Hýskov	Středočeský kraj	88	Beroun	49.9907	14.0505	4
+CZ	267 11	Vráž	Středočeský kraj	88	Beroun	49.9833	14.1289	4
+CZ	267 11	Záhrabská	Středočeský kraj	88	Beroun	49.9833	14.1289	3
+CZ	267 12	Loděnice	Středočeský kraj	88	Beroun	49.9949	14.1579	4
+CZ	267 16	Vysoký Újezd	Středočeský kraj	88	Beroun	49.9921	14.2062	4
+CZ	267 17	Mořina	Středočeský kraj	88	Beroun	49.9528	14.2086	4
+CZ	267 18	Karlštejn	Středočeský kraj	88	Beroun	49.9373	14.186	4
+CZ	267 18	Lužce	Středočeský kraj	88	Beroun	49.9841	14.1967	4
+CZ	267 18	Rovina	Středočeský kraj	88	Beroun	49.9194	14.2311	4
+CZ	267 18	Trněný Újezd	Středočeský kraj	88	Beroun	49.9715	14.2185	4
+CZ	267 18	Dolní Roblín	Středočeský kraj	88	Beroun	49.9581	14.2014	3
+CZ	267 18	Hlásná Třebaň	Středočeský kraj	88	Beroun	49.9222	14.1987	4
+CZ	267 18	Kozolupy	Středočeský kraj	88	Beroun	49.9725	14.1945	4
+CZ	267 18	Kuchař	Středočeský kraj	88	Beroun	49.9819	14.2359	4
+CZ	267 18	Srbsko	Středočeský kraj	88	Beroun	49.9372	14.1359	4
+CZ	267 18	Mořinka	Středočeský kraj	88	Beroun	49.939	14.2372	4
+CZ	267 18	Bubovice	Středočeský kraj	88	Beroun	49.9697	14.1665	4
+CZ	267 21	Tmaň	Středočeský kraj	88	Beroun	49.9071	14.0338	4
+CZ	267 22	Suchomasty	Středočeský kraj	88	Beroun	49.8954	14.0566	4
+CZ	267 23	Obora	Středočeský kraj	88	Beroun	49.8408	13.9712	4
+CZ	267 23	Libomyšl	Středočeský kraj	88	Beroun	49.8725	13.9986	4
+CZ	267 23	Lochovice	Středočeský kraj	88	Beroun	49.8532	13.9813	4
+CZ	267 23	Lhotka	Středočeský kraj	88	Beroun	49.9013	14.189	4
+CZ	267 24	Lážovice	Středočeský kraj	88	Beroun	49.8582	14.0713	4
+CZ	267 24	Skřipel	Středočeský kraj	88	Beroun	49.842	14.067	4
+CZ	267 24	Bezdědice	Středočeský kraj	88	Beroun	49.8327	14.0309	4
+CZ	267 24	Velký Chlumec	Středočeský kraj	88	Beroun	49.8277	14.087	4
+CZ	267 24	Nové Dvory	Středočeský kraj	88	Beroun	49.9036	14.0066	4
+CZ	267 24	Lštěň	Středočeský kraj	88	Beroun	49.8176	14.0622	4
+CZ	267 24	Vižina	Středočeský kraj	88	Beroun	49.8572	14.1046	4
+CZ	267 24	Neumětely	Středočeský kraj	88	Beroun	49.8525	14.0366	4
+CZ	267 24	Radouš	Středočeský kraj	88	Beroun	49.8413	14.0223	4
+CZ	267 24	Hostomice	Středočeský kraj	88	Beroun	49.8253	14.0456	4
+CZ	267 24	Malý Chlumec	Středočeský kraj	88	Beroun	49.8208	14.0865	4
+CZ	267 24	Běštín	Středočeský kraj	88	Beroun	49.8073	14.0162	4
+CZ	267 25	Osov	Středočeský kraj	88	Beroun	49.8444	14.0839	4
+CZ	267 25	Osovec	Středočeský kraj	88	Beroun	49.85	14.0906	4
+CZ	267 26	Všeradice	Středočeský kraj	88	Beroun	49.8737	14.1048	4
+CZ	267 27	Měňany	Středočeský kraj	88	Beroun	49.91	14.1177	4
+CZ	267 27	Lhotka	Středočeský kraj	88	Beroun	49.9013	14.189	4
+CZ	267 27	Korno	Středočeský kraj	88	Beroun	49.9205	14.1369	4
+CZ	267 27	Podbrdy	Středočeský kraj	88	Beroun	49.863	14.1266	4
+CZ	267 27	Hodyně	Středočeský kraj	88	Beroun	49.8844	14.1748	4
+CZ	267 27	Skuhrov	Středočeský kraj	88	Beroun	49.8733	14.1467	4
+CZ	267 27	Halouny	Středočeský kraj	88	Beroun	49.8871	14.2034	4
+CZ	267 27	Drahlovice	Středočeský kraj	88	Beroun	49.87	14.1415	4
+CZ	267 27	Dolní Vlence	Středočeský kraj	88	Beroun	49.9103	14.1537	4
+CZ	267 27	Tobolka	Středočeský kraj	88	Beroun	49.9216	14.0974	4
+CZ	267 27	Liteň	Středočeský kraj	88	Beroun	49.9037	14.149	4
+CZ	267 27	Nesvačily	Středočeský kraj	88	Beroun	49.8813	14.1244	4
+CZ	267 27	Hatě	Středočeský kraj	88	Beroun	49.8811	14.1639	4
+CZ	267 27	Leč	Středočeský kraj	88	Beroun	49.9045	14.137	3
+CZ	267 27	Běleč	Středočeský kraj	88	Beroun	49.9036	14.0066	4
+CZ	267 28	Svinaře	Středočeský kraj	88	Beroun	49.8916	14.1843	4
+CZ	267 29	Zadní Třebaň	Středočeský kraj	88	Beroun	49.918	14.2081	4
+CZ	267 41	Kublov	Středočeský kraj	88	Beroun	49.9437	13.8767	4
+CZ	267 42	Broumy	Středočeský kraj	88	Beroun	49.9551	13.8523	4
+CZ	267 43	Bzová	Středočeský kraj	88	Beroun	49.8979	13.8624	4
+CZ	267 51	Stašov	Středočeský kraj	88	Beroun	49.8833	13.9575	4
+CZ	267 51	Kočvary	Středočeský kraj	88	Beroun	49.8647	13.972	4
+CZ	267 51	Bavoryně	Středočeský kraj	88	Beroun	49.8958	13.961	4
+CZ	267 51	Zdice	Středočeský kraj	88	Beroun	49.9121	13.9775	4
+CZ	267 51	Sedlec	Středočeský kraj	88	Beroun	49.8671	13.9077	4
+CZ	267 51	Knížkovice	Středočeský kraj	88	Beroun	49.9106	13.9514	4
+CZ	267 51	Netolice	Středočeský kraj	88	Beroun	49.8515	13.9527	4
+CZ	267 51	Otmíče	Středočeský kraj	88	Beroun	49.869	13.9471	4
+CZ	267 51	Svatá	Středočeský kraj	88	Beroun	49.9391	13.9616	4
+CZ	267 51	Chodouň	Středočeský kraj	88	Beroun	49.8982	13.9866	4
+CZ	267 51	Březová	Středočeský kraj	88	Beroun	49.9041	13.883	4
+CZ	267 51	Černín	Středočeský kraj	88	Beroun	49.9274	13.9743	4
+CZ	267 51	Chlustina	Středočeský kraj	88	Beroun	49.8779	13.9195	4
+CZ	267 51	Hředle	Středočeský kraj	88	Beroun	49.9038	13.9206	4
+CZ	267 51	Točník	Středočeský kraj	88	Beroun	49.8854	13.8828	4
+CZ	267 53	Žebrák	Středočeský kraj	88	Beroun	49.8757	13.8973	4
+CZ	267 54	Praskolesy	Středočeský kraj	88	Beroun	49.8659	13.9334	4
+CZ	267 61	Újezd	Středočeský kraj	88	Beroun	49.8312	13.8375	4
+CZ	267 61	Záluží	Středočeský kraj	88	Beroun	49.8427	13.8605	4
+CZ	267 61	Třenice	Středočeský kraj	88	Beroun	49.8566	13.8276	4
+CZ	267 61	Cerhovice	Středočeský kraj	88	Beroun	49.8495	13.8348	4
+CZ	267 61	Drozdov	Středočeský kraj	88	Beroun	49.8631	13.8406	4
+CZ	267 62	Kleštěnice	Středočeský kraj	88	Beroun	49.7949	13.8553	4
+CZ	267 62	Komárov	Středočeský kraj	88	Beroun	49.8065	13.8564	4
+CZ	267 62	Jivina	Středočeský kraj	88	Beroun	49.7934	13.8376	4
+CZ	267 62	Osek	Středočeský kraj	88	Beroun	49.8196	13.8585	4
+CZ	267 62	Neřežín	Středočeský kraj	88	Beroun	49.7861	13.8819	4
+CZ	267 62	Malá Víska	Středočeský kraj	88	Beroun	49.776	13.8755	4
+CZ	267 62	Chaloupky	Středočeský kraj	88	Beroun	49.7913	13.8717	4
+CZ	267 62	Mrtník	Středočeský kraj	88	Beroun	49.7993	13.8724	4
+CZ	267 62	Hvozdec	Středočeský kraj	88	Beroun	49.807	13.8803	4
+CZ	267 62	Kvaň	Středočeský kraj	88	Beroun	49.771	13.8592	4
+CZ	267 63	Nová Ves	Středočeský kraj	88	Beroun	49.7635	13.8389	4
+CZ	267 63	Zaječov	Středočeský kraj	88	Beroun	49.7743	13.8407	4
+CZ	267 64	Olešná	Středočeský kraj	88	Beroun	49.7804	13.81	4
+CZ	268 01	Felbabka	Středočeský kraj	88	Beroun	49.8134	13.9419	4
+CZ	268 01	Kotopeky	Středočeský kraj	88	Beroun	49.8567	13.9252	4
+CZ	268 01	Podluhy	Středočeský kraj	88	Beroun	49.8156	13.9135	4
+CZ	268 01	Tihava	Středočeský kraj	88	Beroun	49.8526	13.9243	4
+CZ	268 01	Hořovice	Středočeský kraj	88	Beroun	49.836	13.9027	4
+CZ	268 01	Rpety	Středočeský kraj	88	Beroun	49.8283	13.9385	4
+CZ	268 01	Tlustice	Středočeský kraj	88	Beroun	49.85	13.8856	4
+CZ	252 02	Jíloviště	Středočeský kraj	88	Praha-západ	49.9275	14.3427	4
+CZ	252 03	Řitka	Středočeský kraj	88	Praha-západ	49.8945	14.2992	4
+CZ	252 04	Čisovice	Středočeský kraj	88	Praha-západ	49.8634	14.3148	4
+CZ	252 05	Bojanovice	Středočeský kraj	88	Praha-západ	49.8544	14.352	4
+CZ	252 05	Bratřínov	Středočeský kraj	88	Praha-západ	49.8426	14.3401	4
+CZ	252 05	Hvozdnice	Středočeský kraj	88	Praha-západ	49.8722	14.3712	4
+CZ	252 10	Mníšek pod Brdy	Středočeský kraj	88	Praha-západ	49.8665	14.2618	4
+CZ	252 10	Bojov	Středočeský kraj	88	Praha-západ	49.8676	14.3406	4
+CZ	252 10	Klínec	Středočeský kraj	88	Praha-západ	49.9009	14.3432	4
+CZ	252 10	Trnová	Středočeský kraj	88	Praha-západ	49.9154	14.3577	4
+CZ	252 10	Zahořany	Středočeský kraj	88	Praha-západ	49.849	14.2955	4
+CZ	252 10	Černolice	Středočeský kraj	88	Praha-západ	49.9097	14.2993	4
+CZ	252 10	Kytín	Středočeský kraj	88	Praha-západ	49.8506	14.219	4
+CZ	252 10	Líšnice	Středočeský kraj	88	Praha-západ	49.8888	14.319	4
+CZ	252 17	Chýnice	Středočeský kraj	88	Praha-západ	49.9957	14.2643	4
+CZ	252 26	Kuchařík	Středočeský kraj	88	Praha-západ	49.9771	14.2873	3
+CZ	252 26	Roblín	Středočeský kraj	88	Praha-západ	49.9618	14.2486	4
+CZ	252 26	Kosoř	Středočeský kraj	88	Praha-západ	49.9875	14.3266	4
+CZ	252 26	Třebotov	Středočeský kraj	88	Praha-západ	49.9724	14.2913	4
+CZ	252 26	Choteč	Středočeský kraj	88	Praha-západ	49.9866	14.2829	4
+CZ	252 28	Solopysky	Středočeský kraj	88	Praha-západ	49.9624	14.2912	4
+CZ	252 28	Černošice	Středočeský kraj	88	Praha-západ	49.9601	14.3198	4
+CZ	252 28	Vonoklasy	Středočeský kraj	88	Praha-západ	49.9501	14.2767	4
+CZ	252 29	Dobřichovice	Středočeský kraj	88	Praha-západ	49.9275	14.2747	4
+CZ	252 29	Karlík	Středočeský kraj	88	Praha-západ	49.9354	14.2595	4
+CZ	252 29	Lety	Středočeský kraj	88	Praha-západ	49.921	14.2552	4
+CZ	252 30	Řevnice	Středočeský kraj	88	Praha-západ	49.9139	14.2359	4
+CZ	252 31	Všenory	Středočeský kraj	88	Praha-západ	49.9288	14.3039	4
+CZ	252 42	Horní Jirčany	Středočeský kraj	88	Praha-západ	49.9712	14.3408	4
+CZ	252 46	Skochovice	Středočeský kraj	88	Praha-západ	49.9265	14.3739	4
+CZ	262 03	Senešnice	Středočeský kraj	88	Praha-západ	49.8346	14.3079	4
+CZ	262 03	Malá Lečice	Středočeský kraj	88	Praha-západ	49.8221	14.3359	4
+CZ	278 01	Debrno	Středočeský kraj	88	Praha-západ	49.9712	14.3408	4
+CZ	278 01	Dolany	Středočeský kraj	88	Praha-západ	49.9712	14.3408	4
+CZ	252 10	Chouzavá	Středočeský kraj	88	Příbram	49.838	14.226	4
+CZ	257 56	Paseky	Středočeský kraj	88	Příbram	49.6624	14.1506	3
+CZ	257 91	Vratkov	Středočeský kraj	88	Příbram	49.6624	14.1506	3
+CZ	261 01	Orlov	Středočeský kraj	88	Příbram	49.6876	13.9489	4
+CZ	261 01	Žežice	Středočeský kraj	88	Příbram	49.6556	13.9972	4
+CZ	261 01	Lazec	Středočeský kraj	88	Příbram	49.6775	13.9629	4
+CZ	261 01	Příbram VIII	Středočeský kraj	88	Příbram	49.691	14.0342	3
+CZ	261 01	Háje	Středočeský kraj	88	Příbram	49.6726	14.0473	4
+CZ	261 01	Kozičín	Středočeský kraj	88	Příbram	49.6749	13.9512	4
+CZ	261 01	Příbram IX	Středočeský kraj	88	Příbram	49.691	14.0342	3
+CZ	261 01	Zdaboř-Příbram V	Středočeský kraj	88	Příbram	49.691	14.0342	3
+CZ	261 01	Drahlín	Středočeský kraj	88	Příbram	49.7322	13.9689	4
+CZ	261 01	Příbram III	Středočeský kraj	88	Příbram	49.691	14.0342	3
+CZ	261 01	Příbram IV	Středočeský kraj	88	Příbram	49.691	14.0342	3
+CZ	261 01	Dubno	Středočeský kraj	88	Příbram	49.6959	14.0517	4
+CZ	261 01	Příbram I	Středočeský kraj	88	Příbram	49.7065	14.2014	4
+CZ	261 01	Příbram VI-Březové Hory	Středočeský kraj	88	Příbram	49.691	14.0342	3
+CZ	261 01	Suchodol	Středočeský kraj	88	Příbram	49.724	14.0824	4
+CZ	261 01	Příbram II	Středočeský kraj	88	Příbram	49.694	14.2086	4
+CZ	261 01	Brod	Středočeský kraj	88	Příbram	49.6609	14.0137	4
+CZ	261 01	Milín	Středočeský kraj	88	Příbram	49.6319	14.046	4
+CZ	261 01	Narysov	Středočeský kraj	88	Příbram	49.6408	13.9709	4
+CZ	261 01	Trhové Dušníky	Středočeský kraj	88	Příbram	49.7138	14.0123	4
+CZ	261 01	Lhota u Příbramě	Středočeský kraj	88	Příbram	49.7141	13.9805	4
+CZ	261 01	Líha	Středočeský kraj	88	Příbram	49.7219	14.0721	4
+CZ	261 01	Kardavec	Středočeský kraj	88	Příbram	49.7306	14.0176	4
+CZ	261 01	Skalka	Středočeský kraj	88	Příbram	49.7071	14.1105	4
+CZ	261 01	Dubenec	Středočeský kraj	88	Příbram	49.6957	14.0792	4
+CZ	261 01	Bytíz	Středočeský kraj	88	Příbram	49.6816	14.0725	4
+CZ	261 01	Oseč	Středočeský kraj	88	Příbram	49.7044	13.9563	4
+CZ	261 01	Zavržice	Středočeský kraj	88	Příbram	49.6321	13.9848	4
+CZ	261 01	Jerusalem	Středočeský kraj	88	Příbram	49.6624	14.0357	4
+CZ	261 01	Březové Hory-Příbram VI	Středočeský kraj	88	Příbram	49.691	14.0342	3
+CZ	261 01	Příbram V-Zdaboř	Středočeský kraj	88	Příbram	49.691	14.0342	3
+CZ	261 01	Podlesí	Středočeský kraj	88	Příbram	49.6903	13.9818	4
+CZ	261 01	Příbram VII	Středočeský kraj	88	Příbram	49.691	14.0342	3
+CZ	261 01	Drásov	Středočeský kraj	88	Příbram	49.7021	14.1177	4
+CZ	261 01	Sádek	Středočeský kraj	88	Příbram	49.7332	13.9831	4
+CZ	261 01	Občov	Středočeský kraj	88	Příbram	49.7131	14.0669	4
+CZ	262 02	Stará Huť	Středočeský kraj	88	Příbram	49.7823	14.1974	4
+CZ	262 03	Cholín	Středočeský kraj	88	Příbram	49.7201	14.3365	4
+CZ	262 03	Lipí	Středočeský kraj	88	Příbram	49.7741	14.3214	3
+CZ	262 03	Záborná Lhota	Středočeský kraj	88	Příbram	49.7688	14.3233	4
+CZ	262 03	Křížov	Středočeský kraj	88	Příbram	49.7879	14.3512	4
+CZ	262 03	Velká Hraštice	Středočeský kraj	88	Příbram	49.806	14.2932	4
+CZ	262 03	Nový Knín	Středočeský kraj	88	Příbram	49.788	14.2936	4
+CZ	262 03	Prostřední Lhota	Středočeský kraj	88	Příbram	49.7553	14.3398	4
+CZ	262 03	Mokrovraty	Středočeský kraj	88	Příbram	49.7741	14.3214	3
+CZ	262 03	Sudovice	Středočeský kraj	88	Příbram	49.7865	14.3111	4
+CZ	262 03	Libčice	Středočeský kraj	88	Příbram	49.7541	14.3084	4
+CZ	262 03	Pouště	Středočeský kraj	88	Příbram	49.7877	14.2429	4
+CZ	262 03	Malá Hraštice	Středočeský kraj	88	Příbram	49.8075	14.2799	4
+CZ	262 03	Hranice	Středočeský kraj	88	Příbram	49.7557	14.2501	4
+CZ	262 03	Mokrsko	Středočeský kraj	88	Příbram	49.7448	14.3378	4
+CZ	262 03	Čelina	Středočeský kraj	88	Příbram	49.732	14.3272	4
+CZ	262 03	Sejcká Lhota	Středočeský kraj	88	Příbram	49.7528	14.3622	4
+CZ	262 03	Dražetice	Středočeský kraj	88	Příbram	49.7455	14.2955	4
+CZ	262 03	Krámy	Středočeský kraj	88	Příbram	49.7996	14.3363	4
+CZ	262 03	Nové Dvory	Středočeský kraj	88	Příbram	49.8032	14.3569	4
+CZ	262 03	Kozí Hory	Středočeský kraj	88	Příbram	49.7659	14.2625	4
+CZ	262 03	Chramiště	Středočeský kraj	88	Příbram	49.7643	14.2748	4
+CZ	262 03	Chotilsko	Středočeský kraj	88	Příbram	49.7705	14.3525	4
+CZ	262 04	Nová Ves pod Pleší	Středočeský kraj	88	Příbram	49.8318	14.2752	4
+CZ	262 05	Velká Lečice	Středočeský kraj	88	Příbram	49.8147	14.3235	4
+CZ	262 06	Korkyně	Středočeský kraj	88	Příbram	49.7804	14.3513	4
+CZ	262 11	Rosovice	Středočeský kraj	88	Příbram	49.7566	14.109	4
+CZ	262 12	Obořiště	Středočeský kraj	88	Příbram	49.7422	14.1519	4
+CZ	262 13	Nečín	Středočeský kraj	88	Příbram	49.6984	14.234	4
+CZ	262 14	Hřiměždice	Středočeský kraj	88	Příbram	49.6869	14.2749	4
+CZ	262 15	Borotice	Středočeský kraj	88	Příbram	49.735	14.2797	4
+CZ	262 21	Obecnice	Středočeský kraj	88	Příbram	49.7162	13.9473	4
+CZ	262 22	Hluboš	Středočeský kraj	88	Příbram	49.7462	14.0202	4
+CZ	262 23	Dominikální Paseky	Středočeský kraj	88	Příbram	49.7556	13.9969	4
+CZ	262 23	Běřín	Středočeský kraj	88	Příbram	49.7889	13.9925	4
+CZ	262 23	Bratkovice	Středočeský kraj	88	Příbram	49.7404	13.9989	4
+CZ	262 23	Kotenčice	Středočeský kraj	88	Příbram	49.7363	14.0938	4
+CZ	262 23	Rejkovice	Středočeský kraj	88	Příbram	49.806	13.9697	4
+CZ	262 23	Jince	Středočeský kraj	88	Příbram	49.7862	13.9787	4
+CZ	262 23	Čenkov	Středočeský kraj	88	Příbram	49.7777	14.0008	4
+CZ	262 23	Ohrazenice	Středočeský kraj	88	Příbram	49.787	13.9597	4
+CZ	262 23	Buková u Příbramě	Středočeský kraj	88	Příbram	49.7844	14.0201	3
+CZ	262 23	Křešín	Středočeský kraj	88	Příbram	49.7994	13.9481	4
+CZ	262 23	Brdy	Středočeský kraj	88	Příbram	49.6624	14.1506	4
+CZ	262 25	Pičín	Středočeský kraj	88	Příbram	49.7454	14.0578	4
+CZ	262 31	Zbenice	Středočeský kraj	88	Příbram	49.5923	14.0887	4
+CZ	262 31	Bohostice	Středočeský kraj	88	Příbram	49.6021	14.1381	4
+CZ	262 31	Konětopy	Středočeský kraj	88	Příbram	49.6508	14.035	4
+CZ	262 31	Palivo	Středočeský kraj	88	Příbram	49.6454	14.072	4
+CZ	262 31	Jesenice	Středočeský kraj	88	Příbram	49.6612	14.0554	4
+CZ	262 31	Cetyně	Středočeský kraj	88	Příbram	49.5996	14.1213	4
+CZ	262 31	Drsník	Středočeský kraj	88	Příbram	49.6274	14.1014	4
+CZ	262 31	Těchařovice	Středočeský kraj	88	Příbram	49.5994	14.0488	4
+CZ	262 31	Mýšlovice	Středočeský kraj	88	Příbram	49.6079	14.0682	4
+CZ	262 31	Vrančice	Středočeský kraj	88	Příbram	49.6106	14.0418	4
+CZ	262 31	Kamenná	Středočeský kraj	88	Příbram	49.5927	14.1294	4
+CZ	262 31	Lazsko	Středočeský kraj	88	Příbram	49.6235	14.0038	4
+CZ	262 31	Radětice	Středočeský kraj	88	Příbram	49.6398	14.0787	4
+CZ	262 31	Lešetice	Středočeský kraj	88	Příbram	49.6472	14.0211	4
+CZ	262 31	Životice	Středočeský kraj	88	Příbram	49.6105	14.0538	4
+CZ	262 31	Buk	Středočeský kraj	88	Příbram	49.6494	14.0592	4
+CZ	262 31	Pečičky	Středočeský kraj	88	Příbram	49.6163	14.1054	4
+CZ	262 31	Rtišovice	Středočeský kraj	88	Příbram	49.6171	14.0674	4
+CZ	262 31	Stěžov	Středočeský kraj	88	Příbram	49.647	14.0966	4
+CZ	262 32	Pečice	Středočeský kraj	88	Příbram	49.6004	14.1055	4
+CZ	262 41	Tisová	Středočeský kraj	88	Příbram	49.6556	13.9604	4
+CZ	262 41	Vysoká Pec	Středočeský kraj	88	Příbram	49.6648	13.9665	4
+CZ	262 41	Láz	Středočeský kraj	88	Příbram	49.6624	14.1506	4
+CZ	262 41	Bohutín	Středočeský kraj	88	Příbram	49.6555	13.9439	4
+CZ	262 41	Havírna	Středočeský kraj	88	Příbram	49.662	13.9572	4
+CZ	262 42	Leletice	Středočeský kraj	88	Příbram	49.5252	13.8415	4
+CZ	262 42	Oslí	Středočeský kraj	88	Příbram	49.5956	13.9286	4
+CZ	262 42	Modřovice	Středočeský kraj	88	Příbram	49.6174	13.9564	4
+CZ	262 42	Rožmitál pod Třemšínem	Středočeský kraj	88	Příbram	49.602	13.8643	4
+CZ	262 42	Roželov	Středočeský kraj	88	Příbram	49.549	13.7961	4
+CZ	262 42	Voltuš	Středočeský kraj	88	Příbram	49.5923	13.8422	4
+CZ	262 42	Bezděkov pod Třemšínem	Středočeský kraj	88	Příbram	49.5771	13.8785	4
+CZ	262 42	Sedlice	Středočeský kraj	88	Příbram	49.6218	13.8808	4
+CZ	262 42	Pozdyně	Středočeský kraj	88	Příbram	49.5193	13.779	4
+CZ	262 42	Vysoká u Příbramě	Středočeský kraj	88	Příbram	49.6348	13.9456	4
+CZ	262 42	Buková	Středočeský kraj	88	Příbram	49.6274	13.8239	4
+CZ	262 42	Strýčkovy	Středočeský kraj	88	Příbram	49.6167	13.9305	4
+CZ	262 42	Starý Rožmitál	Středočeský kraj	88	Příbram	49.6059	13.8523	4
+CZ	262 42	Hoděmyšl	Středočeský kraj	88	Příbram	49.6132	13.8864	4
+CZ	262 42	Planiny	Středočeský kraj	88	Příbram	49.5454	13.7893	4
+CZ	262 42	Hutě pod Třemšínem	Středočeský kraj	88	Příbram	49.5896	13.8719	3
+CZ	262 42	Vranovice	Středočeský kraj	88	Příbram	49.6226	13.899	4
+CZ	262 42	Třebsko	Středočeský kraj	88	Příbram	49.6257	13.9675	4
+CZ	262 42	Nesvačily	Středočeský kraj	88	Příbram	49.6074	13.9125	4
+CZ	262 42	Nepomuk	Středočeský kraj	88	Příbram	49.6428	13.8373	4
+CZ	262 42	Pňovice	Středočeský kraj	88	Příbram	49.5886	13.9133	4
+CZ	262 42	Zalány	Středočeský kraj	88	Příbram	49.6338	13.8581	4
+CZ	262 42	Skuhrov	Středočeský kraj	88	Příbram	49.5955	13.9059	4
+CZ	262 42	Namnice	Středočeský kraj	88	Příbram	49.6019	13.9242	4
+CZ	262 42	Vacíkov	Středočeský kraj	88	Příbram	49.5444	13.8374	4
+CZ	262 43	Věšín	Středočeský kraj	88	Příbram	49.6152	13.8242	4
+CZ	262 44	Hvožďany	Středočeský kraj	88	Příbram	49.5282	13.8051	4
+CZ	262 51	Dublovice	Středočeský kraj	88	Příbram	49.6718	14.3609	4
+CZ	262 55	Žemličkova Lhota	Středočeský kraj	88	Příbram	49.5635	14.3678	4
+CZ	262 55	Kuní	Středočeský kraj	88	Příbram	49.5701	14.3177	4
+CZ	262 55	Zahrádka	Středočeský kraj	88	Příbram	49.5533	14.3006	4
+CZ	262 55	Mašov	Středočeský kraj	88	Příbram	49.5331	14.3402	4
+CZ	262 55	Vitín	Středočeský kraj	88	Příbram	49.588	14.3618	4
+CZ	262 55	Skoupý	Středočeský kraj	88	Příbram	49.5797	14.3479	4
+CZ	262 55	Mezihoří	Středočeský kraj	88	Příbram	49.594	14.326	4
+CZ	262 55	Petrovice	Středočeský kraj	88	Příbram	49.5543	14.3374	4
+CZ	262 55	Týnčany	Středočeský kraj	88	Příbram	49.5824	14.3316	4
+CZ	262 55	Vilasova Lhota	Středočeský kraj	88	Příbram	49.557	14.3524	4
+CZ	262 55	Porešín	Středočeský kraj	88	Příbram	49.5386	14.364	4
+CZ	262 55	Radešín	Středočeský kraj	88	Příbram	49.5684	14.2944	4
+CZ	262 55	Ohrada	Středočeský kraj	88	Příbram	49.6624	14.1506	4
+CZ	262 55	Kojetín	Středočeský kraj	88	Příbram	49.5433	14.347	4
+CZ	262 55	Kuníček	Středočeský kraj	88	Příbram	49.5636	14.319	4
+CZ	262 55	Krchov	Středočeský kraj	88	Příbram	49.5453	14.3482	3
+CZ	262 55	Oukřtalov	Středočeský kraj	88	Příbram	49.5453	14.3482	3
+CZ	262 56	Krásná Hora nad Vltavou	Středočeský kraj	88	Příbram	49.6046	14.2774	4
+CZ	262 56	Vletice	Středočeský kraj	88	Příbram	49.6049	14.3104	4
+CZ	262 56	Zhoř	Středočeský kraj	88	Příbram	49.6624	14.1506	4
+CZ	262 56	Svatý Jan	Středočeský kraj	88	Příbram	49.6368	14.311	4
+CZ	262 56	Vrbice	Středočeský kraj	88	Příbram	49.5851	14.2801	4
+CZ	262 56	Plešiště	Středočeský kraj	88	Příbram	49.5932	14.2619	3
+CZ	262 56	Milešov	Středočeský kraj	88	Příbram	49.5892	14.2214	4
+CZ	262 56	Planá	Středočeský kraj	88	Příbram	49.5645	14.2234	4
+CZ	262 56	Skrýšov	Středočeský kraj	88	Příbram	49.6466	14.3003	4
+CZ	262 56	Přední Chlum	Středočeský kraj	88	Příbram	49.6032	14.2015	4
+CZ	262 56	Voltýřov	Středočeský kraj	88	Příbram	49.544	14.1977	4
+CZ	262 56	Klučenice	Středočeský kraj	88	Příbram	49.5531	14.212	4
+CZ	262 56	Kamenice	Středočeský kraj	88	Příbram	49.5515	14.1898	4
+CZ	262 56	Tisovnice	Středočeský kraj	88	Příbram	49.6153	14.3063	4
+CZ	262 56	Dražkov	Středočeský kraj	88	Příbram	49.5932	14.2619	3
+CZ	262 56	Hrachov	Středočeský kraj	88	Příbram	49.665	14.2951	4
+CZ	262 56	Klenovice	Středočeský kraj	88	Příbram	49.5813	14.203	4
+CZ	262 56	Zadní Chlum	Středočeský kraj	88	Příbram	49.5748	14.2517	4
+CZ	262 56	Mokřice	Středočeský kraj	88	Příbram	49.5749	14.2807	4
+CZ	262 56	Krašovice	Středočeský kraj	88	Příbram	49.5832	14.3032	4
+CZ	262 56	Podmoky	Středočeský kraj	88	Příbram	49.5951	14.2351	4
+CZ	262 56	Hojšín	Středočeský kraj	88	Příbram	49.6543	14.2694	4
+CZ	262 56	Švastalova Lhota	Středočeský kraj	88	Příbram	49.6244	14.2468	4
+CZ	262 56	Bražná	Středočeský kraj	88	Příbram	49.628	14.2978	4
+CZ	262 56	Koubalova Lhota	Středočeský kraj	88	Příbram	49.5731	14.2117	4
+CZ	262 56	Brzina a Radov	Středočeský kraj	88	Příbram	49.5932	14.2619	3
+CZ	262 56	Hostovnice	Středočeský kraj	88	Příbram	49.5966	14.3021	4
+CZ	262 56	Radov-Brzina	Středočeský kraj	88	Příbram	49.5932	14.2619	3
+CZ	262 56	Kosobudy	Středočeský kraj	88	Příbram	49.5792	14.2361	4
+CZ	262 61	Višňová	Středočeský kraj	88	Příbram	49.7058	14.1455	4
+CZ	262 62	Dolní Hbity	Středočeský kraj	88	Příbram	49.6575	14.1698	4
+CZ	262 63	Solenice	Středočeský kraj	88	Příbram	49.6176	14.1958	4
+CZ	262 63	Dolní Líšnice	Středočeský kraj	88	Příbram	49.6163	14.1813	4
+CZ	262 63	Velká	Středočeský kraj	88	Příbram	49.661	14.2512	4
+CZ	262 63	Horní Líšnice	Středočeský kraj	88	Příbram	49.6363	14.164	4
+CZ	262 63	Horní Hbity	Středočeský kraj	88	Příbram	49.6536	14.1496	4
+CZ	262 63	Luhy	Středočeský kraj	88	Příbram	49.6607	14.1969	4
+CZ	262 63	Zduchovice	Středočeský kraj	88	Příbram	49.6386	14.2089	4
+CZ	262 63	Žebrákov	Středočeský kraj	88	Příbram	49.6197	14.2308	4
+CZ	262 63	Nepřejov	Středočeský kraj	88	Příbram	49.641	14.1761	4
+CZ	262 63	Jelence	Středočeský kraj	88	Příbram	49.6724	14.1574	4
+CZ	262 63	Větrov	Středočeský kraj	88	Příbram	49.6288	14.1852	4
+CZ	262 63	Káciň	Středočeský kraj	88	Příbram	49.6483	14.1211	4
+CZ	262 63	Třtí	Středočeský kraj	88	Příbram	49.6423	14.2145	3
+CZ	262 63	Vápenice	Středočeský kraj	88	Příbram	49.6423	14.2145	3
+CZ	262 63	Kamýk nad Vltavou	Středočeský kraj	88	Příbram	49.639	14.2534	4
+CZ	262 63	Kaliště	Středočeský kraj	88	Příbram	49.6624	14.1506	4
+CZ	262 63	Jablonná	Středočeský kraj	88	Příbram	49.661	14.1384	4
+CZ	262 63	Smolotely	Středočeský kraj	88	Příbram	49.6206	14.1356	4
+CZ	262 72	Bor	Středočeský kraj	88	Příbram	49.5559	13.9874	4
+CZ	262 72	Ostrov	Středočeský kraj	88	Příbram	49.6111	14.0145	4
+CZ	262 72	Lisovice	Středočeský kraj	88	Příbram	49.5908	13.9683	4
+CZ	262 72	Březnice	Středočeský kraj	88	Příbram	49.5576	13.9506	4
+CZ	262 72	Stražiště	Středočeský kraj	88	Příbram	49.5498	14.0036	4
+CZ	262 72	Horčápsko	Středočeský kraj	88	Příbram	49.5844	13.9845	4
+CZ	262 72	Stará Voda	Středočeský kraj	88	Příbram	49.5641	13.9912	3
+CZ	262 72	Koupě	Středočeský kraj	88	Příbram	49.5148	13.9184	4
+CZ	262 72	Svojšice	Středočeský kraj	88	Příbram	49.5727	14.0429	4
+CZ	262 72	Nestrašovice	Středočeský kraj	88	Příbram	49.5603	14.0261	4
+CZ	262 72	Vševily	Středočeský kraj	88	Příbram	49.5652	13.8825	4
+CZ	262 72	Přední Poříčí	Středočeský kraj	88	Příbram	49.575	13.9395	4
+CZ	262 72	Hlubyně	Středočeský kraj	88	Příbram	49.5597	13.9232	4
+CZ	262 72	Slavětín	Středočeský kraj	88	Příbram	49.5266	13.8961	4
+CZ	262 72	Vystrkov	Středočeský kraj	88	Příbram	49.5461	14.1488	4
+CZ	262 72	Pročevily	Středočeský kraj	88	Příbram	49.5553	13.8914	4
+CZ	262 72	Hořejany	Středočeský kraj	88	Příbram	49.5906	14.0161	4
+CZ	262 72	Dobrá Voda	Středočeský kraj	88	Příbram	49.5571	13.9998	4
+CZ	262 72	Hudčice	Středočeský kraj	88	Příbram	49.5317	13.9225	4
+CZ	262 72	Bukovany	Středočeský kraj	88	Příbram	49.5745	14.1025	4
+CZ	262 72	Chraštičky	Středočeský kraj	88	Příbram	49.572	14.0808	4
+CZ	262 72	Martinice	Středočeský kraj	88	Příbram	49.5406	13.9584	4
+CZ	262 72	Počaply	Středočeský kraj	88	Příbram	49.5387	13.9835	4
+CZ	262 72	Chraštice	Středočeský kraj	88	Příbram	49.5768	14.0718	4
+CZ	262 72	Tušovice	Středočeský kraj	88	Příbram	49.5756	14.0305	4
+CZ	262 72	Starosedlský Hrádek	Středočeský kraj	88	Příbram	49.5762	14.0082	4
+CZ	262 72	Bubovice	Středočeský kraj	88	Příbram	49.5519	13.928	4
+CZ	262 72	Holušice	Středočeský kraj	88	Příbram	49.5655	14.1134	4
+CZ	262 72	Nouzov	Středočeský kraj	88	Příbram	49.6624	14.1506	3
+CZ	262 72	Sedlečko	Středočeský kraj	88	Příbram	49.5709	14.1	4
+CZ	262 72	Chrást	Středočeský kraj	88	Příbram	49.5947	13.9558	4
+CZ	262 72	Zadní Poříčí	Středočeský kraj	88	Příbram	49.5818	13.9389	4
+CZ	262 72	Volenice	Středočeský kraj	88	Příbram	49.5478	13.8837	4
+CZ	262 72	Kletice	Středočeský kraj	88	Příbram	49.5797	14.0478	4
+CZ	262 81	Tochovice	Středočeský kraj	88	Příbram	49.5955	13.9924	4
+CZ	262 84	Zalužany	Středočeský kraj	88	Příbram	49.5422	14.0859	4
+CZ	262 84	Kozárovice	Středočeský kraj	88	Příbram	49.5555	14.1065	4
+CZ	262 85	Drahenice	Středočeský kraj	88	Příbram	49.5208	13.9584	4
+CZ	262 93	Nalžovice	Středočeský kraj	88	Příbram	49.6986	14.3707	4
+CZ	263 01	Budínek	Středočeský kraj	88	Příbram	49.7547	14.1897	4
+CZ	263 01	Ouběnice	Středočeský kraj	88	Příbram	49.7176	14.1598	4
+CZ	263 01	Hubenov	Středočeský kraj	88	Příbram	49.7263	14.2937	4
+CZ	263 01	Drhovy	Středočeský kraj	88	Příbram	49.7391	14.2324	4
+CZ	263 01	Skalice	Středočeský kraj	88	Příbram	49.7176	14.1894	4
+CZ	263 01	Daleké Dušníky	Středočeský kraj	88	Příbram	49.7274	14.1865	4
+CZ	263 01	Rybníky	Středočeský kraj	88	Příbram	49.7526	14.2059	4
+CZ	263 01	Strupina	Středočeský kraj	88	Příbram	49.694	14.2086	4
+CZ	263 01	Bělohrad	Středočeský kraj	88	Příbram	49.7065	14.2014	4
+CZ	263 01	Dlouhá Lhota	Středočeský kraj	88	Příbram	49.7211	14.1206	4
+CZ	263 01	Svaté Pole	Středočeský kraj	88	Příbram	49.7513	14.169	4
+CZ	263 01	Libice	Středočeský kraj	88	Příbram	49.7378	14.2067	4
+CZ	263 01	Vestec	Středočeský kraj	88	Příbram	49.6807	14.2703	4
+CZ	263 01	Obory	Středočeský kraj	88	Příbram	49.6804	14.2164	4
+CZ	263 01	Slovanská Lhota	Středočeský kraj	88	Příbram	49.7216	14.259	4
+CZ	263 01	Ostrov	Středočeský kraj	88	Příbram	49.7204	14.1469	4
+CZ	263 01	Dobříš	Středočeský kraj	88	Příbram	49.7811	14.1672	4
+CZ	263 01	Sychrov	Středočeský kraj	88	Příbram	49.7632	14.1177	4
+CZ	263 01	Županovice	Středočeský kraj	88	Příbram	49.7078	14.2987	4
+CZ	263 01	Nechalov	Středočeský kraj	88	Příbram	49.7272	14.2483	4
+CZ	263 01	Voznice	Středočeský kraj	88	Příbram	49.8171	14.2165	4
+CZ	263 01	Homole	Středočeský kraj	88	Příbram	49.7344	14.2652	4
+CZ	263 01	Drevníky	Středočeský kraj	88	Příbram	49.7202	14.274	4
+CZ	263 01	Druhlice	Středočeský kraj	88	Příbram	49.7266	14.1686	4
+CZ	263 01	Žebrák	Středočeský kraj	88	Příbram	49.7041	14.2494	4
+CZ	263 01	Vaječník	Středočeský kraj	88	Příbram	49.7141	14.2505	4
+CZ	263 01	Lipiny	Středočeský kraj	88	Příbram	49.6996	14.2487	4
+CZ	263 01	Trnová	Středočeský kraj	88	Příbram	49.8	14.1333	4
+CZ	263 01	Háje	Středočeský kraj	88	Příbram	49.6966	14.2646	4
+CZ	263 01	Jablonce	Středočeský kraj	88	Příbram	49.685	14.2247	4
+CZ	263 01	Budín	Středočeský kraj	88	Příbram	49.7254	14.2207	3
+CZ	263 01	Drhovce	Středočeský kraj	88	Příbram	49.7281	14.2331	4
+CZ	264 01	Sedlečko	Středočeský kraj	88	Příbram	49.5709	14.1	4
+CZ	264 01	Pořešice	Středočeský kraj	88	Příbram	49.6107	14.353	4
+CZ	264 01	Břekova Lhota	Středočeský kraj	88	Příbram	49.6592	14.3646	4
+CZ	264 01	Libčice	Středočeský kraj	88	Příbram	49.7541	14.3084	4
+CZ	264 01	Zvírotice	Středočeský kraj	88	Příbram	49.6985	14.3015	4
+CZ	264 01	Líchovy	Středočeský kraj	88	Příbram	49.6762	14.3202	4
+CZ	264 01	Nalžovické Podhájí	Středočeský kraj	88	Příbram	49.7111	14.3694	4
+CZ	264 01	Chramosty	Středočeský kraj	88	Příbram	49.666	14.3233	4
+CZ	264 01	Hrabří	Středočeský kraj	88	Příbram	49.6624	14.1506	4
+CZ	264 01	Jezvina	Středočeský kraj	88	Příbram	49.6339	14.3587	4
+CZ	264 01	Křepenice	Středočeský kraj	88	Příbram	49.7029	14.3476	4
+CZ	264 01	Brod	Středočeský kraj	88	Příbram	49.6609	14.0137	4
+CZ	264 01	Třebnice	Středočeský kraj	88	Příbram	49.6511	14.3599	4
+CZ	264 01	Bratřejov	Středočeský kraj	88	Příbram	49.5771	14.3734	4
+CZ	264 01	Bláhova Lhota	Středočeský kraj	88	Příbram	49.6101	14.3404	4
+CZ	264 01	Mokřany	Středočeský kraj	88	Příbram	49.6624	14.1506	4
+CZ	264 01	Vršovice	Středočeský kraj	88	Příbram	49.6624	14.1506	4
+CZ	270 23	Karlova Ves	Středočeský kraj	88	Rakovník	49.9873	13.8624	4
+CZ	270 41	Týřovice	Středočeský kraj	88	Rakovník	49.9805	13.7857	4
+CZ	270 41	Hřebečníky	Středočeský kraj	88	Rakovník	49.9845	13.7532	4
+CZ	270 42	Skryje	Středočeský kraj	88	Rakovník	49.9648	13.7645	4

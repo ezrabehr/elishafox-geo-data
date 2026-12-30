@@ -1,0 +1,854 @@
+JP	656-0661	Anaga	Hyogo Ken	13	Minamiawaji Shi	34.2687	134.6811	
+JP	656-0662	Anaga Shichigawa	Hyogo Ken	13	Minamiawaji Shi	34.2687	134.6811	
+JP	656-0663	Anaga Nishiji	Hyogo Ken	13	Minamiawaji Shi	34.2687	134.6811	
+JP	769-2702	Matsubara	Kagawa Ken	17	Higashikagawa Shi	34.25	134.3805	
+JP	769-2703	Iza	Kagawa Ken	17	Higashikagawa Shi	34.2366	134.3795	
+JP	769-2901	Hiketa	Kagawa Ken	17	Higashikagawa Shi	34.2256	134.3952	
+JP	769-2902	Umayado	Kagawa Ken	17	Higashikagawa Shi	34.217	134.4135	
+JP	769-2903	Minamino	Kagawa Ken	17	Higashikagawa Shi	34.2039	134.4197	
+JP	769-2904	Sakamoto	Kagawa Ken	17	Higashikagawa Shi	34.1992	134.4319	
+JP	769-2905	Kureha	Kagawa Ken	17	Higashikagawa Shi	34.2027	134.4091	
+JP	769-2906	Kawamata	Kagawa Ken	17	Higashikagawa Shi	34.1789	134.3998	
+JP	769-2907	Yoshida	Kagawa Ken	17	Higashikagawa Shi	34.2092	134.3995	
+JP	769-2992	Hikida	Kagawa Ken	17	Higashikagawa Shi	34.2057	134.405	
+JP	771-0360	Setochoakinokami(Sonota)	Tokushima Ken	39	Naruto Shi	34.2335	134.5956	
+JP	771-0361	Setochodonora	Tokushima Ken	39	Naruto Shi	34.2194	134.58	
+JP	771-0362	Setochokitadomari(Omi)	Tokushima Ken	39	Naruto Shi	34.2335	134.5956	
+JP	771-0363	Setochominatodani	Tokushima Ken	39	Naruto Shi	34.2327	134.5685	
+JP	771-0364	Setochokitadomari(Sonota)	Tokushima Ken	39	Naruto Shi	34.2335	134.5956	
+JP	771-0365	Setochokoshimada	Tokushima Ken	39	Naruto Shi	34.2287	134.5952	
+JP	771-0366	Setochonakashimada	Tokushima Ken	39	Naruto Shi	34.2373	134.6001	
+JP	771-0367	Setochooshimada	Tokushima Ken	39	Naruto Shi	34.2445	134.6068	
+JP	771-0368	Setochomuro	Tokushima Ken	39	Naruto Shi	34.2399	134.6136	
+JP	771-0369	Setochomusa	Tokushima Ken	39	Naruto Shi	34.2322	134.6051	
+JP	771-0371	Kitanadachokushiki	Tokushima Ken	39	Naruto Shi	34.2091	134.5543	
+JP	771-0372	Kitanadachoawata	Tokushima Ken	39	Naruto Shi	34.2159	134.5377	
+JP	771-0373	Kitanadachooura	Tokushima Ken	39	Naruto Shi	34.2156	134.5268	
+JP	771-0374	Kitanadachoshukumodani	Tokushima Ken	39	Naruto Shi	34.2196	134.5176	
+JP	771-0375	Kitanadachotorigamaru	Tokushima Ken	39	Naruto Shi	34.2213	134.5079	
+JP	771-0376	Kitanadachoorino	Tokushima Ken	39	Naruto Shi	34.2008	134.4765	
+JP	771-0377	Kitanadachoozu	Tokushima Ken	39	Naruto Shi	34.1995	134.4495	
+JP	771-0378	Kitanadachogonora	Tokushima Ken	39	Naruto Shi	34.204	134.4416	
+JP	772-0000	Naruto Shi	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0001	Muyacho Kurosaki	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0002	Muyacho Saita	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0003	Muyacho Minamihama	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0004	Muyacho Kizu	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0011	Muyacho Okuwajima	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0012	Muyacho Kokuwajima	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0013	Muyacho Okazaki	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0014	Muyacho Bezaiten	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0015	Muyacho Kitahama	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0016	Muyacho Hayasaki	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0017	Muyacho Tateiwa	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0021	Satorachosatora	Tokushima Ken	39	Naruto Shi	34.1625	134.6253	
+JP	772-0022	Satorachoawazu	Tokushima Ken	39	Naruto Shi	34.1582	134.6119	
+JP	772-0031	Otsuchokizuno	Tokushima Ken	39	Naruto Shi	34.1647	134.5876	
+JP	772-0032	Otsuchoyoshinaga	Tokushima Ken	39	Naruto Shi	34.1641	134.5993	
+JP	772-0033	Otsuchonagae	Tokushima Ken	39	Naruto Shi	34.1541	134.6064	
+JP	772-0034	Otsuchotokunaga	Tokushima Ken	39	Naruto Shi	34.1534	134.5992	
+JP	772-0035	Otsuchoyagura	Tokushima Ken	39	Naruto Shi	34.1523	134.5888	
+JP	772-0041	Otsuchooshiro	Tokushima Ken	39	Naruto Shi	34.1733	134.5642	
+JP	772-0042	Otsuchobizenjima	Tokushima Ken	39	Naruto Shi	34.1592	134.5809	
+JP	772-0043	Otsuchodanzeki	Tokushima Ken	39	Naruto Shi	34.158	134.5661	
+JP	772-0044	Otsuchodaiko	Tokushima Ken	39	Naruto Shi	34.1563	134.5564	
+JP	772-0051	Narutocho Takashima	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0052	Narutocho Mitsuishi	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0053	Narutocho Tosadomariura	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-0060	Setochoakinokami(Kusunokidani.Niken	Tokushima Ken	39	Naruto Shi	34.1596	134.5896	
+JP	772-8501	鳴門市役所	Tokushima Ken	39	Naruto Shi	34.1788	134.6136	
+JP	772-8502	鳴門教育大学	Tokushima Ken	39	Naruto Shi	34.1788	134.6136	
+JP	772-8503	健康保険　鳴門病院	Tokushima Ken	39	Naruto Shi	34.1788	134.6136	
+JP	772-8510	鳴門市　競艇部	Tokushima Ken	39	Naruto Shi	34.1788	134.6136	
+JP	772-8511	Otsuchokizuno	Tokushima Ken	39	Naruto Shi	34.1788	134.6136	
+JP	772-8515	医療法人　久仁会　鳴門山上病院	Tokushima Ken	39	Naruto Shi	34.1788	134.6136	
+JP	772-8520	鳴門塩業　（株）	Tokushima Ken	39	Naruto Shi	34.1788	134.6136	
+JP	772-8601	（株）　大塚製薬工場	Tokushima Ken	39	Naruto Shi	34.1788	134.6136	
+JP	779-0221	Oasachohagiwara	Tokushima Ken	39	Naruto Shi	34.1563	134.5167	
+JP	779-0222	Oasachomitsumata	Tokushima Ken	39	Naruto Shi	34.1452	134.5274	
+JP	779-0223	Oasachokawasaki	Tokushima Ken	39	Naruto Shi	34.1417	134.5215	
+JP	779-0224	Oasachotsuji	Tokushima Ken	39	Naruto Shi	34.1422	134.5137	
+JP	779-0225	Oasachohinoki	Tokushima Ken	39	Naruto Shi	34.1463	134.5198	
+JP	779-0230	Oasachobando(Sonota)	Tokushima Ken	39	Naruto Shi	34.1463	134.5198	
+JP	779-0231	Oasachobando(Obayashi)	Tokushima Ken	39	Naruto Shi	34.1463	134.5198	
+JP	779-0232	Oasachobando(Tsujimido)	Tokushima Ken	39	Naruto Shi	34.1463	134.5198	
+JP	779-0233	Oasachobando(Hozo)	Tokushima Ken	39	Naruto Shi	34.1463	134.5198	
+JP	779-0234	Oasachobando(Uneme)	Tokushima Ken	39	Naruto Shi	34.1463	134.5198	
+JP	779-0235	Oasachobando(Nagai)	Tokushima Ken	39	Naruto Shi	34.1463	134.5198	
+JP	779-0236	Oasachobando(Nishiyamada)	Tokushima Ken	39	Naruto Shi	34.1463	134.5198	
+JP	779-0237	Oasachobando(Hojo)	Tokushima Ken	39	Naruto Shi	34.1463	134.5198	
+JP	779-0238	Oasachobando(Higashiyamada)	Tokushima Ken	39	Naruto Shi	34.1463	134.5198	
+JP	779-0301	Oasachohimeda	Tokushima Ken	39	Naruto Shi	34.1703	134.554	
+JP	779-0302	Oasachootani	Tokushima Ken	39	Naruto Shi	34.1744	134.5374	
+JP	779-0303	Oasachoikenotani	Tokushima Ken	39	Naruto Shi	34.1615	134.5278	
+JP	779-0304	Oasachomatsumura	Tokushima Ken	39	Naruto Shi	34.1534	134.5386	
+JP	779-0305	Oasachotakabatake	Tokushima Ken	39	Naruto Shi	34.1511	134.5318	
+JP	779-0311	Oasachoushiyajima	Tokushima Ken	39	Naruto Shi	34.1525	134.549	
+JP	779-0312	Oasachohigashiumazume	Tokushima Ken	39	Naruto Shi	34.1452	134.552	
+JP	779-0313	Oasachonakaumazume	Tokushima Ken	39	Naruto Shi	34.1422	134.5438	
+JP	779-0314	Oasachonishiumazume	Tokushima Ken	39	Naruto Shi	34.1442	134.5387	
+JP	779-0315	Oasachoichiba	Tokushima Ken	39	Naruto Shi	34.1396	134.5317	
+JP	770-0000	Tokushima Shi	Tokushima Ken	39	Tokushima Shi	34.0873	134.5316	
+JP	770-0001	Kasugacho	Tokushima Ken	39	Tokushima Shi	34.0995	134.5357	
+JP	770-0002	Kasuga	Tokushima Ken	39	Tokushima Shi	34.0921	134.53	
+JP	770-0003	Kitatamiya	Tokushima Ken	39	Tokushima Shi	34.0891	134.5396	
+JP	770-0004	Minamitamiya	Tokushima Ken	39	Tokushima Shi	34.0847	134.5402	
+JP	770-0005	Minamiyasocho	Tokushima Ken	39	Tokushima Shi	34.0826	134.5264	
+JP	770-0006	Kitayasocho	Tokushima Ken	39	Tokushima Shi	34.0879	134.5217	
+JP	770-0011	Kitasako Ichibancho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0012	Kitasako Nibancho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0021	Sako1-Bancho	Tokushima Ken	39	Tokushima Shi	34.0779	134.5413	
+JP	770-0022	Sako2-Bancho	Tokushima Ken	39	Tokushima Shi	34.0784	134.5385	
+JP	770-0023	Sako3-Bancho	Tokushima Ken	39	Tokushima Shi	34.0787	134.536	
+JP	770-0024	Sako4-Bancho	Tokushima Ken	39	Tokushima Shi	34.0788	134.5334	
+JP	770-0025	Sako5-Bancho	Tokushima Ken	39	Tokushima Shi	34.0789	134.531	
+JP	770-0026	Sako6-Bancho	Tokushima Ken	39	Tokushima Shi	34.0783	134.5273	
+JP	770-0027	Sako7-Bancho	Tokushima Ken	39	Tokushima Shi	34.0781	134.5242	
+JP	770-0028	Sako8-Bancho	Tokushima Ken	39	Tokushima Shi	34.0778	134.5219	
+JP	770-0031	Minamisako 1-Bancho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0032	Minamisako 2-Bancho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0033	Minamisako 3-Bancho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0034	Minamisako 4-Bancho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0035	Minamisako 5-Bancho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0036	Minamisako 6-Bancho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0037	Minamisako 7-Bancho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0038	Minamisako 8-Bancho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0039	Sakoyamacho	Tokushima Ken	39	Tokushima Shi	34.0703	134.523	
+JP	770-0041	Kuramotomotomachi	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0042	Kuramotocho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0043	Minamikuramotocho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0044	Shomachi	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0045	Minamishomachi	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0046	Akuicho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0047	Myodocho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0051	Kitashimadacho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0052	Nakashimadacho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0053	Minamishimadacho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0061	Fudokitamachi	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0062	Fudohigashimachi	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0063	Fudohoncho	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0064	Fudonishimachi	Tokushima Ken	39	Tokushima Shi	34.0817	134.5317	
+JP	770-0801	Kamisuketocho	Tokushima Ken	39	Tokushima Shi	34.0923	134.5519	
+JP	770-0802	Yoshinohoncho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0803	Kamiyoshinocho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0804	Nakayoshinocho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0805	Shimosuketocho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0806	Kitamaegawacho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0807	Nakamaegawacho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0808	Minamimaegawacho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0811	Higashiyoshinocho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0812	Kitajosanjimacho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0813	Nakajosanjimacho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0814	Minamijosanjimacho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0815	Suketobashi	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0816	Suketohoncho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0821	Kitadekijimacho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0822	Higashidekijimacho	Tokushima Ken	39	Tokushima Shi	34.0776	134.5481	
+JP	770-0823	Dekijimahoncho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0824	Minamidekijimacho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0831	Terashimahonchonishi	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0832	Terashimahonchohigashi	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0833	Ichibancho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0834	Motomachi	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0835	Aibacho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0841	Yaoyamachi	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0842	Torimachi	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0843	Ryogokuhoncho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0844	Nakatorimachi	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0845	Shinuchimachi	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0846	Minamiuchimachi	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0847	Saiwaicho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0851	Tokushimachojonai	Tokushima Ken	39	Tokushima Shi	34.0737	134.5552	
+JP	770-0852	Tokushimacho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0853	Nakatokushimacho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0854	Tokushimahoncho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0855	Shinkuracho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0856	Nakazucho	Tokushima Ken	39	Tokushima Shi	34.0691	134.5758	
+JP	770-0861	Sumiyoshi	Tokushima Ken	39	Tokushima Shi	34.0772	134.5707	
+JP	770-0862	Jotocho	Tokushima Ken	39	Tokushima Shi	34.0744	134.575	
+JP	770-0863	Atake	Tokushima Ken	39	Tokushima Shi	34.07	134.5749	
+JP	770-0864	Yamatocho	Tokushima Ken	39	Tokushima Shi	34.0679	134.5714	
+JP	770-0866	Suehiro	Tokushima Ken	39	Tokushima Shi	34.0656	134.5758	
+JP	770-0867	Shimminamifukushima	Tokushima Ken	39	Tokushima Shi	34.0674	134.5663	
+JP	770-0868	Fukushima	Tokushima Ken	39	Tokushima Shi	34.0705	134.5663	
+JP	770-0871	Kanazawa	Tokushima Ken	39	Tokushima Shi	34.0746	134.5839	
+JP	770-0872	Kitaokinosu	Tokushima Ken	39	Tokushima Shi	34.0695	134.5889	
+JP	770-0873	Higashiokinosu	Tokushima Ken	39	Tokushima Shi	34.0687	134.5862	
+JP	770-0901	Nishisembacho	Tokushima Ken	39	Tokushima Shi	34.0706	134.5434	
+JP	770-0902	Nishishimmachi	Tokushima Ken	39	Tokushima Shi	34.0706	134.5434	
+JP	770-0903	Nishidaikumachi	Tokushima Ken	39	Tokushima Shi	34.0706	134.5434	
+JP	770-0904	Shimmachibashi	Tokushima Ken	39	Tokushima Shi	34.0706	134.5434	
+JP	770-0905	Higashidaikumachi	Tokushima Ken	39	Tokushima Shi	34.0706	134.5434	
+JP	770-0906	Higashiyamatecho	Tokushima Ken	39	Tokushima Shi	34.0706	134.5434	
+JP	770-0907	Nishiyamatecho	Tokushima Ken	39	Tokushima Shi	34.0708	134.5452	
+JP	770-0908	Bizancho	Tokushima Ken	39	Tokushima Shi	34.0694	134.5404	
+JP	770-0909	Teramachi	Tokushima Ken	39	Tokushima Shi	34.0718	134.5445	
+JP	770-0911	Higashisembacho	Tokushima Ken	39	Tokushima Shi	34.0678	134.5494	
+JP	770-0912	Higashishimmachi	Tokushima Ken	39	Tokushima Shi	34.0678	134.5494	
+JP	770-0913	Minamishimmachi	Tokushima Ken	39	Tokushima Shi	34.0678	134.5494	
+JP	770-0914	Kagoyamachi	Tokushima Ken	39	Tokushima Shi	34.0678	134.5494	
+JP	770-0915	Tomidamachi	Tokushima Ken	39	Tokushima Shi	34.0678	134.5494	
+JP	770-0916	Ginza	Tokushima Ken	39	Tokushima Shi	34.0685	134.5493	
+JP	770-0917	Ryogokubashi	Tokushima Ken	39	Tokushima Shi	34.0679	134.5501	
+JP	770-0918	Konyamachi	Tokushima Ken	39	Tokushima Shi	34.0671	134.5487	
+JP	770-0921	Sakaemachi	Tokushima Ken	39	Tokushima Shi	34.0626	134.5416	
+JP	770-0922	Takajomachi	Tokushima Ken	39	Tokushima Shi	34.0626	134.5416	
+JP	770-0923	Omichi	Tokushima Ken	39	Tokushima Shi	34.0626	134.5416	
+JP	770-0924	Noboricho	Tokushima Ken	39	Tokushima Shi	34.0626	134.5416	
+JP	770-0925	Yumicho	Tokushima Ken	39	Tokushima Shi	34.0626	134.5416	
+JP	770-0926	Igacho	Tokushima Ken	39	Tokushima Shi	34.0626	134.5416	
+JP	770-0927	Seimicho	Tokushima Ken	39	Tokushima Shi	34.0626	134.5416	
+JP	770-0928	Nikenyacho	Tokushima Ken	39	Tokushima Shi	34.0626	134.5416	
+JP	770-0929	Nishitomidacho	Tokushima Ken	39	Tokushima Shi	34.0626	134.5416	
+JP	770-0931	Tomidahama	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	770-0932	Nakanocho	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	770-0933	Minaminakanocho	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	770-0934	Akitamachi	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	770-0935	Itsukicho	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	770-0936	Chuodori	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	770-0937	Tomidabashi	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	770-0938	Myojincho	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	770-0939	Kachidokibashi	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	770-0941	Bandaicho	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	770-0942	Showacho	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	770-0943	Nakashowacho	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	770-0944	Minamishowacho	Tokushima Ken	39	Tokushima Shi	34.067	134.5446	
+JP	771-0101	Kawauchicho(Asahino)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0102	Kawauchicho(Komatsukita)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0103	Kawauchicho(Komatsuhigashi)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0104	Kawauchicho(Komatsunishi)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0105	Kawauchicho(Shimobetsukunishi)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0106	Kawauchicho(Shimobetsukuhigashi)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0111	Kawauchicho(Tomihisa)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0112	Kawauchicho(Tomiyoshi)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0113	Kawauchicho(Matsuoka)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0114	Kawauchicho(Miyajimahonura)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0115	Kawauchicho(Miyajimahama)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0116	Kawauchicho(Miyajimanishikino)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0117	Kawauchicho(Tsurushima)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0121	Kawauchicho(Suzuehigashi)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0122	Kawauchicho(Suzuenishi)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0123	Kawauchicho(Suzuekita)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0124	Kawauchicho(Suzueminami)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0125	Kawauchicho(Kanaoka)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0126	Kawauchicho(Kamibetsukuhigashi)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0127	Kawauchicho(Kamibetsukuminami)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0128	Kawauchicho(Kamibetsukukita)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0129	Kawauchicho(Kitahara)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0130	Kawauchicho(Kagasuno)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0131	Kawauchicho(Omatsu)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0132	Kawauchicho(Hiraishiebisuno)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0133	Kawauchicho(Hiraishiebisunobangai)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0134	Kawauchicho(Hiraishisumiyoshi)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0135	Kawauchicho(Hiraishiwakamatsu)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0136	Kawauchicho(Hiraishikoden)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0137	Kawauchicho(Hiraishiwakamiya)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0138	Kawauchicho(Hiraishiryutsudanchi)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0139	Kawauchicho(Yonezu)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0141	Kawauchicho(Takezuka)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0142	Kawauchicho(Okinoshima)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0143	Kawauchicho(Nakashima)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0144	Kawauchicho(Enokise)	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0182	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0183	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0185	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0186	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0187	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0188	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0189	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0192	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0193	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0194	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0195	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0196	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0197	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-0198	Kawachimachi	Tokushima Ken	39	Tokushima Shi	34.1635	134.5659	
+JP	771-1151	Ojinchofurukawa	Tokushima Ken	39	Tokushima Shi	34.1032	134.5492	
+JP	771-1152	Ojinchonakahara	Tokushima Ken	39	Tokushima Shi	34.1083	134.5353	
+JP	771-1153	Ojinchoyoshinari	Tokushima Ken	39	Tokushima Shi	34.1141	134.5305	
+JP	771-1154	Ojinchohigashisadakata	Tokushima Ken	39	Tokushima Shi	34.114	134.5188	
+JP	771-1155	Ojinchonishisadakata	Tokushima Ken	39	Tokushima Shi	34.1155	134.5097	
+JP	771-1156	Ojinchoojinsangyodanchi	Tokushima Ken	39	Tokushima Shi	34.1224	134.5231	
+JP	771-1192	Ojinchofurukawa	Tokushima Ken	39	Tokushima Shi	34.1129	134.5278	
+JP	771-1193	Ojinchoojinsangyodanchi	Tokushima Ken	39	Tokushima Shi	34.1129	134.5278	
+JP	779-3101	Kokufuchosanozuka	Tokushima Ken	39	Tokushima Shi	34.1067	134.4634	
+JP	779-3102	Kokufuchonishikuroda	Tokushima Ken	39	Tokushima Shi	34.104	134.4687	
+JP	779-3103	Kokufuchohigashikuroda	Tokushima Ken	39	Tokushima Shi	34.1039	134.4802	
+JP	779-3104	Kokufuchonishitakawa	Tokushima Ken	39	Tokushima Shi	34.0904	134.4782	
+JP	779-3105	Kokufuchohigashitakawa	Tokushima Ken	39	Tokushima Shi	34.0929	134.4809	
+JP	779-3106	Kokufuchohanazono	Tokushima Ken	39	Tokushima Shi	34.0927	134.4863	
+JP	779-3111	Kokufuchoryuo	Tokushima Ken	39	Tokushima Shi	34.0932	134.4544	
+JP	779-3112	Kokufuchoshibahara	Tokushima Ken	39	Tokushima Shi	34.0932	134.463	
+JP	779-3113	Kokufuchokawarada	Tokushima Ken	39	Tokushima Shi	34.091	134.4722	
+JP	779-3114	Kokufuchosakurama	Tokushima Ken	39	Tokushima Shi	34.0832	134.466	
+JP	779-3115	Kokufuchoshikiji	Tokushima Ken	39	Tokushima Shi	34.0758	134.467	
+JP	779-3116	Kokufuchoikejiri	Tokushima Ken	39	Tokushima Shi	34.0786	134.4708	
+JP	779-3117	Kokufuchohigai	Tokushima Ken	39	Tokushima Shi	34.0822	134.4766	
+JP	779-3118	Kokufuchoido	Tokushima Ken	39	Tokushima Shi	34.0833	134.4848	
+JP	779-3119	Kokufuchokitaiwanobu	Tokushima Ken	39	Tokushima Shi	34.0845	134.4925	
+JP	779-3120	Kokufuchominamiiwanobu	Tokushima Ken	39	Tokushima Shi	34.0792	134.4971	
+JP	779-3121	Kokufuchowada	Tokushima Ken	39	Tokushima Shi	34.0736	134.4902	
+JP	779-3122	Kokufuchoko	Tokushima Ken	39	Tokushima Shi	34.0735	134.4801	
+JP	779-3123	Kokufuchokannonji	Tokushima Ken	39	Tokushima Shi	34.0699	134.4721	
+JP	779-3200	Ishii Cho	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3201	Takahara(Nakasu)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3202	Takahara(Seki)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3203	Takahara(Heishima)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3204	Takahara(Nishitakahara)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3205	Takahara(Higashitakahara)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3206	Takahara(Ikekita)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3207	Takahara(Kuwajima)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3208	Takahara(Nakashima)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3211	Aihata(Nishikakuen)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3212	Aihata(Higashikakuen)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3213	Aihata(Takabatake)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3214	Aihata(Daiju)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3215	Aihata(Ryuo)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3221	Takagawara(Minamijima)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3222	Takagawara(Tenjin)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3223	Takagawara(Takagawara)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3224	Takagawara(Kamono)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3225	Takagawara(Sakurama)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3226	Takagawara(Ichiraku)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3231	Ishii(Shigematsu)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3232	Ishii(Jonochi)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3233	Ishii(Ishii)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3234	Ishii(Shirotori)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3235	Ishii(Niji)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3236	Ishii(Uchidani)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3241	Urasho(Suwa)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3242	Urasho(Kunizane)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3243	Urasho(Daiman)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3244	Urasho(Shimora)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3245	Urasho(Kamiura)	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3295	石井町役場	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	779-3298	加賀屋醤油　株式会社	Tokushima Ken	39	Myozai Gun 	34.0755	134.4753	
+JP	771-0200	Matsushige Cho	Tokushima Ken	39	Itano Gun 	34.1283	134.5514	
+JP	771-0200	Kitajima Cho	Tokushima Ken	39	Itano Gun 	34.1283	134.5514	
+JP	771-0201	Kitamura	Tokushima Ken	39	Itano Gun 	34.1373	134.5518	
+JP	771-0202	Tarohachizu	Tokushima Ken	39	Itano Gun 	34.1377	134.566	
+JP	771-0203	Nakamura	Tokushima Ken	39	Itano Gun 	34.1277	134.5532	
+JP	771-0204	Tainohama	Tokushima Ken	39	Itano Gun 	34.115	134.5481	
+JP	771-0205	Ejiri	Tokushima Ken	39	Itano Gun 	34.1235	134.5557	
+JP	771-0206	Takabo	Tokushima Ken	39	Itano Gun 	34.1242	134.5438	
+JP	771-0207	Shinkirai	Tokushima Ken	39	Itano Gun 	34.1328	134.5411	
+JP	771-0211	Nagagishi	Tokushima Ken	39	Itano Gun 	34.1455	134.565	
+JP	771-0212	Nakagirai	Tokushima Ken	39	Itano Gun 	34.1467	134.5805	
+JP	771-0213	Toyohisa	Tokushima Ken	39	Itano Gun 	34.1377	134.6117	
+JP	771-0214	Mitsuho	Tokushima Ken	39	Itano Gun 	34.136	134.5994	
+JP	771-0215	Toyoka	Tokushima Ken	39	Itano Gun 	34.1244	134.6034	
+JP	771-0216	Nagahara	Tokushima Ken	39	Itano Gun 	34.114	134.6016	
+JP	771-0217	Toyonaka	Tokushima Ken	39	Itano Gun 	34.1241	134.599	
+JP	771-0218	Sumiyoshi	Tokushima Ken	39	Itano Gun 	34.1319	134.5928	
+JP	771-0219	Sasagino	Tokushima Ken	39	Itano Gun 	34.1319	134.5841	
+JP	771-0220	Hiroshima	Tokushima Ken	39	Itano Gun 	34.1376	134.5777	
+JP	771-0281	Takabo	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0282	Takabo	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0283	Takabo	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0284	Takabo	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0285	Nakamura	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0287	Tarohachizu	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0288	Ejiri	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0289	Nakamura	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0292	Sumiyoshi	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0293	Sumiyoshi	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0294	Hiroshima	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0295	Hiroshima	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0296	Toyohisa	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-0298	Mitsuho	Tokushima Ken	39	Itano Gun 	34.1308	134.5725	
+JP	771-1200	Aizumi Cho	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1201	Okuno(Sonota)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1202	Okuno(Wada)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1202	Okuno(Maegawa)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1202	Okuno(Higashinakazu)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1202	Okuno(Inokuma)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1203	Okuno(Yakamimae)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1210	Tokumei(Sonota)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1211	Tokumei(Motomurahigashi)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1211	Tokumei(Motomura)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1212	Tokumei(Maezunishi)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1212	Tokumei(Maezuhigashi)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1220	Higashinakatomi(Sonota)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1221	Higashinakatomi(Nagaehoji)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1222	Higashinakatomi(Kitahoji)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1223	Higashinakatomi(Shikijihoji)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1223	Higashinakatomi(Tennohoji)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1224	Higashinakatomi(Yaribahoji)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1224	Higashinakatomi(Teikyo)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1224	Higashinakatomi(Otsukahoji)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1224	Higashinakatomi(Nishianei)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1224	Higashinakatomi(Keicho)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1224	Higashinakatomi(Higashianei)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1230	Tomiyoshi(Sonota)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1231	Tomiyoshi(Toyoyoshi)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1231	Tomiyoshi(Tomiyoshi)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1231	Tomiyoshi(Suzaki)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1232	Tomiyoshi(Homi)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1232	Tomiyoshi(Jigami)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1240	Otoze	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1250	Yakami(Sonota)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1251	Yakami(Nishi)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1251	Yakami(Hara)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1252	Yakami(Kitabun)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1252	Yakami(Kasuga)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1253	Yakami(Enokuchi)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1253	Yakami(Yasuto)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1260	Kasagi(Sonota)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1261	Kasagi(Higashino)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1262	Kasagi(Nishino)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1262	Kasagi(Nakano)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1264	Sumiyoshi(Sonota)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1265	Sumiyoshi(Jinzo)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1265	Sumiyoshi(Chidorigahama)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1265	Sumiyoshi(Sakafuji)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1266	Sumiyoshi(Fujinoki)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1266	Sumiyoshi(Wakamiya)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1267	Sumiyoshi(Ebata)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1267	Sumiyoshi(Inui)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1270	Shozui(Sonota)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1271	Shozui(Kojima)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1272	Shozui(Seicho)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1273	Shozui(Shokichi)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1273	Shozui(Higashikatsuchi)	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1289	Sumiyoshi	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1292	Okuno	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1294	Okuno	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1295	Kasagi	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1297	Okuno	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1298	Okuno	Tokushima Ken	39	Itano Gun 	34.1425	134.4947	
+JP	771-1300	Kamiita Cho	Tokushima Ken	39	Itano Gun 	34.1183	134.4034	
+JP	771-1301	Kajiyabara	Tokushima Ken	39	Itano Gun 	34.1193	134.3975	4
+JP	771-1302	Shichijo	Tokushima Ken	39	Itano Gun 	34.1173	134.4092	4
+JP	771-1310	Izumidani	Tokushima Ken	39	Itano Gun 	34.1485	134.384	
+JP	771-1311	Hikino	Tokushima Ken	39	Itano Gun 	34.1252	134.3887	
+JP	771-1320	Kanyake	Tokushima Ken	39	Itano Gun 	34.1452	134.4111	
+JP	771-1330	Nishibun	Tokushima Ken	39	Itano Gun 	34.1246	134.4264	
+JP	771-1341	Daijushinden	Tokushima Ken	39	Itano Gun 	34.1082	134.4504	
+JP	771-1342	Satozuka	Tokushima Ken	39	Itano Gun 	34.1108	134.4454	4
+JP	771-1343	Shiinomoto	Tokushima Ken	39	Itano Gun 	34.1171	134.4359	
+JP	771-1344	Shimorokujo	Tokushima Ken	39	Itano Gun 	34.1093	134.4366	
+JP	771-1345	Kamirokujo	Tokushima Ken	39	Itano Gun 	34.1079	134.4309	
+JP	771-1346	Takaiso	Tokushima Ken	39	Itano Gun 	34.1071	134.4256	
+JP	771-1347	Takase	Tokushima Ken	39	Itano Gun 	34.103	134.4171	
+JP	771-1350	Sebe	Tokushima Ken	39	Itano Gun 	34.0978	134.4029	
+JP	771-1392	Shichijo	Tokushima Ken	39	Itano Gun 	34.1173	134.4177	
+JP	779-0100	Itano Cho	Tokushima Ken	39	Itano Gun 	34.1524	134.4524	
+JP	779-0101	Osaka	Tokushima Ken	39	Itano Gun 	34.1734	134.447	4
+JP	779-0102	Kawabata(Sonota)	Tokushima Ken	39	Itano Gun 	34.1524	134.4524	
+JP	779-0103	Kawabata(Shinden)	Tokushima Ken	39	Itano Gun 	34.1524	134.4524	
+JP	779-0104	Fukita	Tokushima Ken	39	Itano Gun 	34.1525	134.4622	
+JP	779-0105	Otera(Sonota)	Tokushima Ken	39	Itano Gun 	34.1524	134.4524	
+JP	779-0106	Otera(Okanomiya)	Tokushima Ken	39	Itano Gun 	34.1524	134.4524	
+JP	779-0107	Furushiro	Tokushima Ken	39	Itano Gun 	34.1329	134.4507	
+JP	779-0108	Inubushi	Tokushima Ken	39	Itano Gun 	34.1506	134.4498	
+JP	779-0111	Nato	Tokushima Ken	39	Itano Gun 	34.145	134.4418	
+JP	779-0112	Matsudani	Tokushima Ken	39	Itano Gun 	34.1509	134.4356	
+JP	779-0113	Kurodani	Tokushima Ken	39	Itano Gun 	34.152	134.4256	
+JP	779-0114	Rakan	Tokushima Ken	39	Itano Gun 	34.1336	134.4324	
+JP	779-0115	Yatake	Tokushima Ken	39	Itano Gun 	34.1267	134.4358	
+JP	779-0116	Tonoso	Tokushima Ken	39	Itano Gun 	34.1261	134.4457	
+JP	779-0117	Nakakubo	Tokushima Ken	39	Itano Gun 	34.1182	134.4471	
+JP	779-0118	Shimonosho	Tokushima Ken	39	Itano Gun 	34.1233	134.4524	
+JP	779-0119	Nishinakatomi	Tokushima Ken	39	Itano Gun 	34.1228	134.4643	4
+JP	779-0192	Fukeda	Tokushima Ken	39	Itano Gun 	34.1428	134.4473	
+JP	779-0193	Odera	Tokushima Ken	39	Itano Gun 	34.1428	134.4473	
+JP	779-0194	Yatake	Tokushima Ken	39	Itano Gun 	34.1428	134.4473	
+JP	779-0195	Matsudani	Tokushima Ken	39	Itano Gun 	34.1428	134.4473	
+JP	771-1401	Yoshinocho Kakihara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1402	Yoshinocho Saijo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1403	Yoshinocho Gojo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1492	阿波市　吉野支所	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1493	徳島県立　阿波高等学校	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1494	佐々木建設　株式会社	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1498	株式会社　エスティック	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1501	Donaricho Akizuki	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1502	Donaricho Mizuta	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1503	Donaricho Uranoike	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1504	Donaricho Narito	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1505	Donaricho Kori	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1506	Donaricho Donari	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1507	Donaricho Yoshida	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1508	Donaricho Miyagawauchi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1509	Donaricho Takao	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1592	阿波市　土成支所	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1601	Ichibacho Ichiba(Kozaki)	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1602	Ichibacho Ichiba(Uenodan)	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1603	Ichibacho Ichiba(Kishinoshita)	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1604	Ichibacho Ichiba(Machisuji)	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1610	Ichibacho Kagami(Sonota)	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1611	Ichibacho Kagami(Kitakagami)	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1612	Ichibacho Kamigirai	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1613	Ichibacho Omata	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1614	Ichibacho Inunohaka(Sonota)	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1615	Ichibacho Okage	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1616	Ichibacho Higaidani	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1621	Ichibacho Obari	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1622	Ichibacho Kozaki	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1623	Ichibacho Kirihata	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1624	Ichibacho Yamanoe	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1625	Ichibacho Yawata	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1626	Ichibacho Itsuki	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1627	Ichibacho Onojima	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1695	阿波市役所	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1700	Awa Shi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Tanijima	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Koshimbara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Katsumyokita	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Katsumyo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Isawaichi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Heigawaraminami	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Heigawarakita	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Shimbari	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Shimogirai	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Shimogiraiminami	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Tanijimakita	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Omichiminami	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Otsubo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Ohara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Oji	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Ojiminami	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Minamitanijima	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Nishiseibara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1701	Awacho Seibara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Yamajiri	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Wasada	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Tensaizan	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Ideguchi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Okubo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Nishinoka	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Shibuichi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Kitanomyo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Nogami	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Sanno	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Shimobara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Yasumasa	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Terasako	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Taniguchi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Hisahara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Morisawa	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Hommachi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Kawazoe	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Daijiro	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Ise	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Honyasu	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Kashiwadanisayu	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1702	Awacho Inari	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Isawada	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Nishibara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Kitabara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Higashibara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Nishishibo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Omichikita	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Okaji	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Higashishibo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Maejima	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Maruyama	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Minamishibo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Nakahara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Shimpukuji	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Tojo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Tsunakake	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1703	Awacho Kitashibo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Yamanokami	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Motomachi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Ogura	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Umenohigashi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Imoba	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Umenokibara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Kamezoko	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Mashige	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Hirono	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Kitakubo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Kitamasahiro	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Tatewari	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Hikichi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Minamigomijiri	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Hatchobara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Itoga	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Nishimasahiro	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Kitagomijiri	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Isawadanihigashiberi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1704	Awacho Higashimasahiro	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Baba	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Takagaki	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Ioji	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Kitayama	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Hiyoshidani	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Gomyo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Akasaka	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Kawakubo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Tochigakubo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Ojigawa	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Samukaze	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Juzenji	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Sakuranoka	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Zenji	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Matsukawauchi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Iyashiki	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Umekawauchi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1705	Awacho Kitaseiri	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Kitanishidani	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Higashimura	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Higashinagamine	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Higashiseiri	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Minamikawahara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Minaminishidani	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Minamiseiri	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Nakagawahara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Nishiseiri	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Sambonyanagi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Kitaoka	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Otsuiwazu	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Uezakura	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Nishibayashi	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Nishinagamine	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Nakatsubo	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Higashikawahara	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Higashijima	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Iwazu	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Nishijima	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1706	Awacho Nakanagamine	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1714	Ichibacho Inunohaka(Kotake)	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	771-1792	阿波市　阿波支所	Tokushima Ken	39	Awa Shi	34.1349	134.4832	
+JP	779-3301	Kawashimacho Kawashima	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3302	Kawashimacho Yamada	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3303	Kawashimacho Kuwamura	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3304	Kawashimacho Miyanoshima	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3305	Kawashimacho Kojima	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3306	Kawashimacho Gaku	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3307	Kawashimacho Mitsujima	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3393	株式会社　ヨコタ・コーポレーション	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3394	日本フネン　株式会社	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3395	吉野川市　川島支所	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3401	Yamakawacho Machi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3401	Yamakawacho Ege	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3401	Yamakawacho Kawahigashi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3401	Yamakawacho Ishido	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3401	Yamakawacho Okidai	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3401	Yamakawacho Sumiyoshi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3401	Yamakawacho Tateishi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Kumomiya	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Higashifumoto	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Nagare	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Nakasuka	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Nishikubo	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Yamaji	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Nishifumoto	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Imube	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Tenjin	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Miyakita	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Teinai	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Iwato	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Imubeyama	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3402	Yamakawacho Miyajima	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3403	Yamakawacho Teigai	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3403	Yamakawacho Mishima	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3403	Yamakawacho Maegawa	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3403	Yamakawacho Hachiman	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3403	Yamakawacho Kitasuga	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3403	Yamakawacho Kasuga	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3403	Yamakawacho Suwa	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3403	Yamakawacho Wakamiya	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Kitajima	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Funato	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Fujisho	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Hijiriko	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Osuka	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Tsutsumiyama	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Okake	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Kawata	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Ichikubo	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Ichirizuka	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Kaekibara	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Otsuka	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Yudate	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Hikichi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Kawatatenjin	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3404	Yamakawacho Kawataichi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Sakaguchi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Izuho	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Inosoba	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Inoe	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Akahane	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Hachigakubo	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Harinokibara	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Hirayama	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Hitotsuishi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Hiwashidani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Miyadani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Ushinoko	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Moso	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Nomiyadani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Yaochi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Gongendani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Otodani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Goryokan	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Kozu	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Omuro	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Kuroiwa	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Kuwanomine	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Omine	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Nabekura	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Okubara	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Nakanogo	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Kidoguchi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Sadata	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Sezu	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Kawatahachiman	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Tsukaana	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Tsuchibotokenishimukai	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Tennobara	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Tenjinsako	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Kashinomoto	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Kakinokidani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Dobashinoe	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Dobashi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Yumayama	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Gosemmen	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Shoji	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Murakumo	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Katagishi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3405	Yamakawacho Tanora	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3406	Yamakawacho Kuwauchi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3406	Yamakawacho Enokidani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3406	Yamakawacho Hisamune	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3406	Yamakawacho Mamio	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3406	Yamakawacho Ouchi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3406	Yamakawacho Kusuneji	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3406	Yamakawacho Okunoi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3406	Yamakawacho Nishinomine	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3406	Yamakawacho Kaize	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3406	Yamakawacho Okukawata	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Urayama	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Mugihara	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Tsuyudani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Anrakuji	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Aogi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Nishinohara	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Asahi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Sakaidani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Sakata	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Miyaji	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Maruyama	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Akaiwa	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Shintadani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Hatami	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Yokohashiri	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Furushiro	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Gion	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Mukaezaka	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Yamanokami	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Higashimugihara	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Suekuni	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3407	Yamakawacho Mukozaka	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3495	吉野川市　山川支所	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Ichinoyama	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Muneda	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Takigayama	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Terao	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Shimora	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Aigo	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Anaji	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Miyagura	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Shimojodo	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Kakidani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Taira	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Shigeno	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Ogami	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Ohira	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Jodomine	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Kurara	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Harimine	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Hari	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Koi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3501	Misato Tadaira	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Nishimakiyama	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Higashimakiyama	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Higashijo	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Higashi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Kawamukai	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Kishinomune	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Hiura	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Yanomaru	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Shimohata	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Takeyashiki	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Shimobayashi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Ozako	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Nakabun	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Nishihata	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Nishijo	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Kashidaira	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Tateishi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Tanimukai	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Nakamuranakasuji	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Kodake	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Makiyama	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Nishitani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Nakahata	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Okubun	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Matsuo	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3502	Misato Ogishi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3503	Misato Shinano	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3503	Misato Takano	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3503	Misato Kawamata	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3503	Misato Yudono	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3503	Misato Nakasuji	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3504	Misato Hakeishi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3504	Misato Kenashi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3504	Misato Toge	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3504	Misato Doinoku	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Kurinoki	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Kureishi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Kurumizaka	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Tonokawa	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Hanaji	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Koyanora	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Kamidani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Tsukino	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Maruyama	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Ebisu	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Higashiyamatoge	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Yuge	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Kodochi	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Tochidani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Sugeso	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Ono	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Nakanotani	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Doyoji	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Okumaru	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Sanno	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3505	Misato Ojika	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3595	Misato	Tokushima Ken	39	Yoshinogawa Shi	34.0755	134.4753	
+JP	779-3600	Mima Shi	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3601	Wakimachi(Haibara)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3602	Wakimachi Inoshiri(Sonota)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3603	Wakimachi Inoshiri(Sho.Doi.Nishiuen	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3604	Wakimachi(Kitasho)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3604	Wakimachi Inoshiri(Kosaku)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3610	Wakimachi Wakimachi	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3620	Wakimachi Nomura	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3620	Wakimachi Uenohara	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3620	Wakimachi Shimmachi	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3620	Wakimachi Bessho	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3620	Wakimachi Tanee	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3620	Wakimachi Umaki	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3620	Wakimachi Kinochi	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3620	Wakimachi Iwakura	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3620	Wakimachi Kawaramachi	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3620	Wakimachi Sukematsu	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3625	Wakimachi(Kitaboshi)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3631	Wakimachi(Shinyama)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3632	Wakimachi(Iguchihigashi.Uenohara)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3633	Wakimachi(Iguchi)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3634	Wakimachi(Koboshi)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3635	Wakimachi(Kawarashiba.Kurebatake.Na	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3636	Wakimachi(Imoana.Nakabachi)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3637	Wakimachi(Kaminakano.Shimonakano.Hi	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3638	Wakimachi(Kaguraden.Nishiotani.Higa	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3639	Wakimachi(Imojiri.Komaru.Shiraki.Da	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3695	美馬市脇町市民サービスセンター	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3741	Wakimachi(Soemyo)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3742	Wakimachi(Nishiakatani)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3743	Wakimachi(Higashiakatanimyo)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3744	Wakimachi(Nishimatamyo)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	
+JP	779-3745	Wakimachi(Higashimatamyo)	Tokushima Ken	39	Mima Shi	34.0755	134.4753	

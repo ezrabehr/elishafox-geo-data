@@ -1,0 +1,906 @@
+FR	19120	Altillac	Nouvelle-Aquitaine	75	Corrèze	44.9777	1.8483	5
+FR	19120	Beaulieu-sur-Dordogne	Nouvelle-Aquitaine	75	Corrèze	44.9783	1.8383	5
+FR	19120	Astaillac	Nouvelle-Aquitaine	75	Corrèze	44.9515	1.8315	5
+FR	19120	La Chapelle-aux-Saints	Nouvelle-Aquitaine	75	Corrèze	44.9873	1.7258	5
+FR	19120	Queyssac-les-Vignes	Nouvelle-Aquitaine	75	Corrèze	44.9661	1.7675	5
+FR	19120	Sioniac	Nouvelle-Aquitaine	75	Corrèze	44.9745	1.8126	5
+FR	19120	Végennes	Nouvelle-Aquitaine	75	Corrèze	44.9821	1.7397	5
+FR	19120	Bilhac	Nouvelle-Aquitaine	75	Corrèze	44.9435	1.774	5
+FR	19120	Liourdres	Nouvelle-Aquitaine	75	Corrèze	44.9297	1.8085	5
+FR	19430	Camps-Saint-Mathurin-Léobazel	Nouvelle-Aquitaine	75	Corrèze	44.9833	2	5
+FR	24200	Sainte-Nathalène	Nouvelle-Aquitaine	75	Dordogne	44.9053	1.2865	5
+FR	24200	Proissans	Nouvelle-Aquitaine	75	Dordogne	44.9346	1.2531	5
+FR	24200	Saint-Vincent-le-Paluel	Nouvelle-Aquitaine	75	Dordogne	44.8923	1.2864	5
+FR	24200	Carsac-Aillac	Nouvelle-Aquitaine	75	Dordogne	44.84	1.2754	5
+FR	24250	Nabirat	Nouvelle-Aquitaine	75	Dordogne	44.7533	1.2974	5
+FR	24250	Saint-Martial-de-Nabirat	Nouvelle-Aquitaine	75	Dordogne	44.7446	1.2585	5
+FR	24250	Saint-Aubin-de-Nabirat	Nouvelle-Aquitaine	75	Dordogne	44.7311	1.2891	5
+FR	24250	Groléjac	Nouvelle-Aquitaine	75	Dordogne	44.8169	1.2953	5
+FR	24370	Carlux	Nouvelle-Aquitaine	75	Dordogne	44.8841	1.3532	5
+FR	24370	Peyrillac-et-Millac	Nouvelle-Aquitaine	75	Dordogne	44.8871	1.4076	5
+FR	24370	Cazoulès	Nouvelle-Aquitaine	75	Dordogne	44.8824	1.4338	5
+FR	24370	Orliaguet	Nouvelle-Aquitaine	75	Dordogne	44.9123	1.3652	5
+FR	24370	Calviac-en-Périgord	Nouvelle-Aquitaine	75	Dordogne	44.85	1.3333	5
+FR	24370	Sainte-Mondane	Nouvelle-Aquitaine	75	Dordogne	44.8451	1.3365	5
+FR	24370	Saint-Julien-de-Lampon	Nouvelle-Aquitaine	75	Dordogne	44.8607	1.3628	5
+FR	24370	Prats-de-Carlux	Nouvelle-Aquitaine	75	Dordogne	44.9045	1.3135	5
+FR	24370	Simeyrols	Nouvelle-Aquitaine	75	Dordogne	44.9066	1.3388	5
+FR	24370	Veyrignac	Nouvelle-Aquitaine	75	Dordogne	44.832	1.31	5
+FR	24590	Saint-Geniès	Nouvelle-Aquitaine	75	Dordogne	44.9943	1.251	5
+FR	24590	Salignac-Eyvigues	Nouvelle-Aquitaine	75	Dordogne	44.9746	1.3243	5
+FR	24590	Saint-Crépin-et-Carlucet	Nouvelle-Aquitaine	75	Dordogne	44.9667	1.2667	5
+FR	24590	Borrèze	Nouvelle-Aquitaine	75	Dordogne	44.9543	1.3881	5
+FR	12110	Viviez	Occitanie	76	Aveyron	44.5568	2.2165	5
+FR	12110	Aubin	Occitanie	76	Aveyron	44.5281	2.2444	5
+FR	12110	Cransac	Occitanie	76	Aveyron	44.5241	2.2837	5
+FR	12120	Rullac-Saint-Cirq	Occitanie	76	Aveyron	44.1296	2.4906	5
+FR	12120	Centrès	Occitanie	76	Aveyron	44.1642	2.4089	5
+FR	12120	Meljac	Occitanie	76	Aveyron	44.1384	2.4351	5
+FR	12160	Manhac	Occitanie	76	Aveyron	44.2544	2.4689	5
+FR	12160	Boussac	Occitanie	76	Aveyron	44.2795	2.3679	5
+FR	12160	Gramond	Occitanie	76	Aveyron	44.265	2.3653	5
+FR	12160	Moyrazès	Occitanie	76	Aveyron	44.3434	2.4391	5
+FR	12160	Camboulazet	Occitanie	76	Aveyron	44.2285	2.4429	5
+FR	12160	Baraqueville	Occitanie	76	Aveyron	44.2765	2.4318	5
+FR	12170	Lédergues	Occitanie	76	Aveyron	44.089	2.4409	5
+FR	12170	Saint-Just-sur-Viaur	Occitanie	76	Aveyron	44.1249	2.3659	5
+FR	12170	Saint-Jean-Delnous	Occitanie	76	Aveyron	44.0441	2.4918	5
+FR	12200	Saint-Rémy	Occitanie	76	Aveyron	44.3987	2.0386	5
+FR	12200	Martiel	Occitanie	76	Aveyron	44.3764	1.9223	5
+FR	12200	La Rouquette	Occitanie	76	Aveyron	44.3027	1.9737	5
+FR	12200	Saint-Salvadou	Occitanie	76	Aveyron	44.281	2.1006	5
+FR	12200	Morlhon-le-Haut	Occitanie	76	Aveyron	44.3247	2.0625	5
+FR	12200	Le Bas Ségala	Occitanie	76	Aveyron	44.3406	2.1344	5
+FR	12200	La Bastide-l'Évêque	Occitanie	76	Aveyron	44.3404	2.1346	5
+FR	12200	Toulonjac	Occitanie	76	Aveyron	44.3814	2.0003	5
+FR	12200	Villefranche-de-Rouergue	Occitanie	76	Aveyron	44.3517	2.037	5
+FR	12200	Sanvensa	Occitanie	76	Aveyron	44.2924	2.0487	5
+FR	12200	Monteils	Occitanie	76	Aveyron	44.2659	1.9972	5
+FR	12200	Savignac	Occitanie	76	Aveyron	44.3588	1.9652	5
+FR	12200	Vailhourles	Occitanie	76	Aveyron	44.3053	1.9067	5
+FR	12201 CEDEX	Villefranche-de-Rouergue	Occitanie	76	Aveyron	44.3517	2.037	5
+FR	12202 CEDEX	Villefranche-de-Rouergue	Occitanie	76	Aveyron	44.3517	2.037	5
+FR	12203 CEDEX	Villefranche-de-Rouergue	Occitanie	76	Aveyron	44.3517	2.037	5
+FR	12204 CEDEX	Villefranche-de-Rouergue	Occitanie	76	Aveyron	44.3517	2.037	5
+FR	12220	Lugan	Occitanie	76	Aveyron	44.4832	2.2582	5
+FR	12220	Roussennac	Occitanie	76	Aveyron	44.454	2.2524	5
+FR	12220	Valzergues	Occitanie	76	Aveyron	44.4998	2.2228	5
+FR	12220	Les Albres	Occitanie	76	Aveyron	44.5385	2.1735	5
+FR	12220	Montbazens	Occitanie	76	Aveyron	44.4781	2.2298	5
+FR	12220	Peyrusse-le-Roc	Occitanie	76	Aveyron	44.496	2.1413	5
+FR	12220	Galgan	Occitanie	76	Aveyron	44.5031	2.1795	5
+FR	12220	Vaureilles	Occitanie	76	Aveyron	44.4529	2.198	5
+FR	12240	Rieupeyroux	Occitanie	76	Aveyron	44.3075	2.2361	5
+FR	12240	Colombiès	Occitanie	76	Aveyron	44.3443	2.3367	5
+FR	12240	La Capelle-Bleys	Occitanie	76	Aveyron	44.2949	2.1824	5
+FR	12240	Pradinas	Occitanie	76	Aveyron	44.2397	2.2639	5
+FR	12240	Castanet	Occitanie	76	Aveyron	44.2783	2.2902	5
+FR	12240	Vabre-Tizac	Occitanie	76	Aveyron	44.2709	2.1502	5
+FR	12240	Le Bas Ségala	Occitanie	76	Aveyron	44.3406	2.1344	5
+FR	12260	Sainte-Croix	Occitanie	76	Aveyron	44.4265	1.9669	5
+FR	12260	Salles-Courbatiès	Occitanie	76	Aveyron	44.4729	2.0786	5
+FR	12260	Ambeyrac	Occitanie	76	Aveyron	44.5098	1.9442	5
+FR	12260	Saujac	Occitanie	76	Aveyron	44.4963	1.892	5
+FR	12260	Saint-Igest	Occitanie	76	Aveyron	44.4392	2.0861	5
+FR	12260	Villeneuve	Occitanie	76	Aveyron	44.4373	2.0315	5
+FR	12260	La Capelle-Balaguier	Occitanie	76	Aveyron	44.437	1.936	5
+FR	12260	Montsalès	Occitanie	76	Aveyron	44.4911	1.9613	5
+FR	12260	Ols-et-Rinhodes	Occitanie	76	Aveyron	44.4667	1.9833	5
+FR	12260	Foissac	Occitanie	76	Aveyron	44.5106	2.0028	5
+FR	12260	Balaguier-d'Olt	Occitanie	76	Aveyron	44.5248	1.9726	5
+FR	12260	Salvagnac-Cajarc	Occitanie	76	Aveyron	44.475	1.8474	5
+FR	12270	La Fouillade	Occitanie	76	Aveyron	44.2312	2.0416	5
+FR	12270	Najac	Occitanie	76	Aveyron	44.22	1.9787	5
+FR	12270	Saint-André-de-Najac	Occitanie	76	Aveyron	44.1901	2.0405	5
+FR	12270	Bor-et-Bar	Occitanie	76	Aveyron	44.1977	2.0813	5
+FR	12270	Lunac	Occitanie	76	Aveyron	44.2355	2.1125	5
+FR	12300	Almont-les-Junies	Occitanie	76	Aveyron	44.5976	2.2928	5
+FR	12300	Bouillac	Occitanie	76	Aveyron	44.5754	2.1631	5
+FR	12300	Saint-Parthem	Occitanie	76	Aveyron	44.627	2.315	5
+FR	12300	Boisse-Penchot	Occitanie	76	Aveyron	44.5923	2.2072	5
+FR	12300	Livinhac-le-Haut	Occitanie	76	Aveyron	44.5921	2.2312	5
+FR	12300	Flagnac	Occitanie	76	Aveyron	44.6051	2.2481	5
+FR	12300	Saint-Santin	Occitanie	76	Aveyron	44.65	2.2167	5
+FR	12300	Firmi	Occitanie	76	Aveyron	44.5411	2.3076	5
+FR	12300	Decazeville	Occitanie	76	Aveyron	44.5604	2.2509	5
+FR	12320	Sénergues	Occitanie	76	Aveyron	44.6055	2.4849	5
+FR	12320	Grand-Vabre	Occitanie	76	Aveyron	44.6298	2.3586	5
+FR	12320	Conques	Occitanie	76	Aveyron	44.5994	2.3974	5
+FR	12320	Conques-en-Rouergue	Occitanie	76	Aveyron	44.5994	2.3964	5
+FR	12320	Noailhac	Occitanie	76	Aveyron	44.5661	2.3763	5
+FR	12320	Saint-Cyprien-sur-Dourdou	Occitanie	76	Aveyron	44.5474	2.4132	5
+FR	12330	Marcillac-Vallon	Occitanie	76	Aveyron	44.4746	2.4645	5
+FR	12330	Clairvaux-d'Aveyron	Occitanie	76	Aveyron	44.4277	2.411	5
+FR	12330	Valady	Occitanie	76	Aveyron	44.4563	2.4275	5
+FR	12330	Nauviale	Occitanie	76	Aveyron	44.5206	2.4289	5
+FR	12330	Saint-Christophe-Vallon	Occitanie	76	Aveyron	44.4707	2.4118	5
+FR	12350	Lanuéjouls	Occitanie	76	Aveyron	44.4255	2.1599	5
+FR	12350	Brandonnet	Occitanie	76	Aveyron	44.3876	2.135	5
+FR	12350	Prévinquières	Occitanie	76	Aveyron	44.3741	2.2301	5
+FR	12350	Maleville	Occitanie	76	Aveyron	44.3971	2.1019	5
+FR	12350	Drulhe	Occitanie	76	Aveyron	44.4618	2.1294	5
+FR	12350	Compolibat	Occitanie	76	Aveyron	44.3775	2.1951	5
+FR	12350	Privezac	Occitanie	76	Aveyron	44.4124	2.1874	5
+FR	12390	Belcastel	Occitanie	76	Aveyron	44.3882	2.3361	5
+FR	12390	Bournazel	Occitanie	76	Aveyron	44.4609	2.2994	5
+FR	12390	Escandolières	Occitanie	76	Aveyron	44.469	2.3379	5
+FR	12390	Auzits	Occitanie	76	Aveyron	44.5061	2.3287	5
+FR	12390	Rignac	Occitanie	76	Aveyron	44.4087	2.2897	5
+FR	12390	Goutrens	Occitanie	76	Aveyron	44.4431	2.3706	5
+FR	12390	Mayran	Occitanie	76	Aveyron	44.3886	2.3637	5
+FR	12390	Anglars	Occitanie	76	Aveyron	44.4233	2.2184	5
+FR	12440	Tayrac	Occitanie	76	Aveyron	44.2025	2.2334	5
+FR	12440	La Salvetat-Peyralès	Occitanie	76	Aveyron	44.2198	2.2026	5
+FR	12440	Lescure-Jaoul	Occitanie	76	Aveyron	44.2311	2.1459	5
+FR	12510	Balsac	Occitanie	76	Aveyron	44.4032	2.4455	5
+FR	12700	Capdenac-Gare	Occitanie	76	Aveyron	44.5757	2.0808	5
+FR	12700	Sonnac	Occitanie	76	Aveyron	44.5486	2.1089	5
+FR	12700	Causse-et-Diège	Occitanie	76	Aveyron	44.5322	2.0561	5
+FR	12700	Asprières	Occitanie	76	Aveyron	44.5455	2.1455	5
+FR	12700	Naussac	Occitanie	76	Aveyron	44.5203	2.0944	5
+FR	12800	Camjac	Occitanie	76	Aveyron	44.1807	2.3786	5
+FR	12800	Naucelle	Occitanie	76	Aveyron	44.198	2.3417	5
+FR	12800	Crespin	Occitanie	76	Aveyron	44.1605	2.2831	5
+FR	12800	Sauveterre-de-Rouergue	Occitanie	76	Aveyron	44.2202	2.3181	5
+FR	12800	Quins	Occitanie	76	Aveyron	44.233	2.3738	5
+FR	12800	Cabanès	Occitanie	76	Aveyron	44.1854	2.3058	5
+FR	12800	Castelmary	Occitanie	76	Aveyron	44.1827	2.2463	5
+FR	12800	Saint-Just-sur-Viaur	Occitanie	76	Aveyron	44.1249	2.3659	5
+FR	12800	Tauriac-de-Naucelle	Occitanie	76	Aveyron	44.153	2.3058	5
+FR	31330	Grenade	Occitanie	76	Haute-Garonne	43.7713	1.2928	5
+FR	31330	Ondes	Occitanie	76	Haute-Garonne	43.7825	1.3082	5
+FR	31340	La Magdelaine-sur-Tarn	Occitanie	76	Haute-Garonne	43.811	1.5438	5
+FR	31340	Le Born	Occitanie	76	Haute-Garonne	43.8848	1.5448	5
+FR	31340	Villematier	Occitanie	76	Haute-Garonne	43.8286	1.5092	5
+FR	31340	Vacquiers	Occitanie	76	Haute-Garonne	43.7767	1.4813	5
+FR	31340	Layrac-sur-Tarn	Occitanie	76	Haute-Garonne	43.835	1.5561	5
+FR	31340	Mirepoix-sur-Tarn	Occitanie	76	Haute-Garonne	43.8145	1.5707	5
+FR	31340	Bondigoux	Occitanie	76	Haute-Garonne	43.8408	1.5407	5
+FR	31340	Villemur-sur-Tarn	Occitanie	76	Haute-Garonne	43.8671	1.5028	5
+FR	31380	Montjoire	Occitanie	76	Haute-Garonne	43.769	1.5336	5
+FR	31380	Paulhac	Occitanie	76	Haute-Garonne	43.7564	1.5567	5
+FR	31380	Villariès	Occitanie	76	Haute-Garonne	43.7505	1.4914	5
+FR	31620	Saint-Rustice	Occitanie	76	Haute-Garonne	43.8064	1.3283	5
+FR	31620	Castelnau-d'Estrétefonds	Occitanie	76	Haute-Garonne	43.7837	1.359	5
+FR	31620	Gargas	Occitanie	76	Haute-Garonne	43.7573	1.4677	5
+FR	31620	Fronton	Occitanie	76	Haute-Garonne	43.8403	1.3885	5
+FR	31620	Villaudric	Occitanie	76	Haute-Garonne	43.8304	1.4317	5
+FR	31620	Bouloc	Occitanie	76	Haute-Garonne	43.7816	1.4052	5
+FR	31620	Villeneuve-lès-Bouloc	Occitanie	76	Haute-Garonne	43.769	1.4256	5
+FR	31621 CEDEX	Eurocentre	Occitanie	76	Haute-Garonne	43.771	1.3578	5
+FR	31629 CEDEX	Eurocentre	Occitanie	76	Haute-Garonne	43.771	1.3578	5
+FR	31660	Buzet-sur-Tarn	Occitanie	76	Haute-Garonne	43.7798	1.633	5
+FR	31660	Bessières	Occitanie	76	Haute-Garonne	43.7986	1.6062	5
+FR	46000	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46001 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46002 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46003 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46004 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46005 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46008 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46009 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46010 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46014 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46015 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46016 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46017 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46018 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46019 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46020 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46021 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46022 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46023 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46090	Arcambal	Occitanie	76	Lot	44.4566	1.5139	5
+FR	46090	Mercuès	Occitanie	76	Lot	44.4971	1.3856	5
+FR	46090	Flaujac-Poujols	Occitanie	76	Lot	44.4058	1.4989	5
+FR	46090	Trespoux	Occitanie	76	Lot	44.4126	1.3777	5
+FR	46090	Francoulès	Occitanie	76	Lot	44.5434	1.4893	5
+FR	46090	Pradines	Occitanie	76	Lot	44.4789	1.4039	5
+FR	46090	Esclauzels	Occitanie	76	Lot	44.4217	1.6208	5
+FR	46090	Valroufié	Occitanie	76	Lot	44.5194	1.4885	5
+FR	46090	Laroque-des-Arcs	Occitanie	76	Lot	44.476	1.4679	5
+FR	46090	Cours	Occitanie	76	Lot	44.5186	1.5404	5
+FR	46090	Labastide-Marnhac	Occitanie	76	Lot	44.3884	1.3999	5
+FR	46090	Vers	Occitanie	76	Lot	44.4861	1.554	5
+FR	46090	Le Montat	Occitanie	76	Lot	44.3804	1.4485	5
+FR	46090	Villesèque	Occitanie	76	Lot	44.3911	1.3174	5
+FR	46090	Lamagdelaine	Occitanie	76	Lot	44.4684	1.4896	5
+FR	46090	Maxou	Occitanie	76	Lot	44.5365	1.4435	5
+FR	46090	Aujols	Occitanie	76	Lot	44.4082	1.549	5
+FR	46090	Saint-Pierre-Lafeuille	Occitanie	76	Lot	44.5235	1.4542	5
+FR	46090	Espère	Occitanie	76	Lot	44.5121	1.376	5
+FR	46090	Berganty	Occitanie	76	Lot	44.4438	1.6468	5
+FR	46091 CEDEX 9	Cahors	Occitanie	76	Lot	44.4491	1.4366	5
+FR	46100	Lunan	Occitanie	76	Lot	44.6033	2.0794	5
+FR	46100	Lissac-et-Mouret	Occitanie	76	Lot	44.6265	1.9889	5
+FR	46100	Capdenac	Occitanie	76	Lot	44.5833	2.0667	5
+FR	46100	Cambes	Occitanie	76	Lot	44.615	1.9414	5
+FR	46100	Saint-Perdoux	Occitanie	76	Lot	44.6752	2.0507	5
+FR	46100	Figeac	Occitanie	76	Lot	44.6089	2.0316	5
+FR	46100	Camboulit	Occitanie	76	Lot	44.5997	1.95	5
+FR	46100	Camburat	Occitanie	76	Lot	44.6435	1.9976	5
+FR	46100	Boussac	Occitanie	76	Lot	44.6007	1.9187	5
+FR	46100	Cardaillac	Occitanie	76	Lot	44.6798	1.9966	5
+FR	46100	Lentillac-Saint-Blaise	Occitanie	76	Lot	44.5912	2.1209	5
+FR	46100	Saint-Félix	Occitanie	76	Lot	44.6114	2.1179	5
+FR	46100	Viazac	Occitanie	76	Lot	44.6422	2.0758	5
+FR	46100	Faycelles	Occitanie	76	Lot	44.5656	1.9862	5
+FR	46100	Béduer	Occitanie	76	Lot	44.5809	1.9479	5
+FR	46100	Corn	Occitanie	76	Lot	44.6077	1.8988	5
+FR	46100	Fons	Occitanie	76	Lot	44.6644	1.9511	5
+FR	46100	Fourmagnac	Occitanie	76	Lot	44.6635	1.9793	5
+FR	46100	Planioles	Occitanie	76	Lot	44.6343	2.0233	5
+FR	46101 CEDEX	Figeac	Occitanie	76	Lot	44.6089	2.0316	5
+FR	46102 CEDEX	Figeac	Occitanie	76	Lot	44.6089	2.0316	5
+FR	46103 CEDEX	Figeac	Occitanie	76	Lot	44.6089	2.0316	5
+FR	46106 CEDEX	Figeac	Occitanie	76	Lot	44.6089	2.0316	5
+FR	46110	Bétaille	Occitanie	76	Lot	44.9439	1.7334	5
+FR	46110	Saint-Michel-de-Bannières	Occitanie	76	Lot	44.9764	1.6878	5
+FR	46110	Carennac	Occitanie	76	Lot	44.9184	1.7321	5
+FR	46110	Strenquels	Occitanie	76	Lot	44.9847	1.6372	5
+FR	46110	Condat	Occitanie	76	Lot	44.9906	1.6644	5
+FR	46110	Vayrac	Occitanie	76	Lot	44.9531	1.7033	5
+FR	46120	Molières	Occitanie	76	Lot	44.7939	1.9358	5
+FR	46120	Lacapelle-Marival	Occitanie	76	Lot	44.7285	1.9253	5
+FR	46120	Rueyres	Occitanie	76	Lot	44.7483	1.8472	5
+FR	46120	Terrou	Occitanie	76	Lot	44.7841	1.9842	5
+FR	46120	Le Bouyssou	Occitanie	76	Lot	44.692	1.9436	5
+FR	46120	Théminettes	Occitanie	76	Lot	44.7138	1.852	5
+FR	46120	Le Bourg	Occitanie	76	Lot	44.7094	1.9037	5
+FR	46120	Leyme	Occitanie	76	Lot	44.7854	1.9004	5
+FR	46120	Aynac	Occitanie	76	Lot	44.7846	1.8511	5
+FR	46120	Anglars	Occitanie	76	Lot	44.7396	1.9057	5
+FR	46120	Espeyroux	Occitanie	76	Lot	44.7625	1.923	5
+FR	46120	Rudelle	Occitanie	76	Lot	44.7227	1.8784	5
+FR	46120	Labathude	Occitanie	76	Lot	44.7527	1.9882	5
+FR	46120	Thémines	Occitanie	76	Lot	44.7396	1.828	5
+FR	46120	Saint-Bressou	Occitanie	76	Lot	44.7044	1.972	5
+FR	46120	Sainte-Colombe	Occitanie	76	Lot	44.7232	2.0027	5
+FR	46120	Saint-Maurice-en-Quercy	Occitanie	76	Lot	44.7434	1.9475	5
+FR	46130	Bretenoux	Occitanie	76	Lot	44.9151	1.8381	5
+FR	46130	Biars-sur-Cère	Occitanie	76	Lot	44.9283	1.8465	5
+FR	46130	Glanes	Occitanie	76	Lot	44.9217	1.8789	5
+FR	46130	Loubressac	Occitanie	76	Lot	44.8715	1.8037	5
+FR	46130	Laval-de-Cère	Occitanie	76	Lot	44.9531	1.9341	5
+FR	46130	Tauriac	Occitanie	76	Lot	44.9062	1.7757	5
+FR	46130	Belmont-Bretenoux	Occitanie	76	Lot	44.8896	1.8803	5
+FR	46130	Prudhomat	Occitanie	76	Lot	44.8985	1.8262	5
+FR	46130	Cornac	Occitanie	76	Lot	44.9091	1.8809	5
+FR	46130	Puybrun	Occitanie	76	Lot	44.9185	1.7865	5
+FR	46130	Estal	Occitanie	76	Lot	44.9167	1.85	5
+FR	46130	Cahus	Occitanie	76	Lot	44.9565	1.9191	5
+FR	46130	Girac	Occitanie	76	Lot	44.9169	1.8113	5
+FR	46130	Saint-Michel-Loubéjou	Occitanie	76	Lot	44.895	1.8498	5
+FR	46130	Gagnac-sur-Cère	Occitanie	76	Lot	44.9333	1.8833	5
+FR	46130	Gintrac	Occitanie	76	Lot	44.8954	1.7626	5
+FR	46140	Sauzet	Occitanie	76	Lot	44.4177	1.2548	5
+FR	46140	Saint-Vincent-Rive-d'Olt	Occitanie	76	Lot	44.4655	1.2996	5
+FR	46140	Parnac	Occitanie	76	Lot	44.4901	1.3143	5
+FR	46140	Cambayrac	Occitanie	76	Lot	44.4273	1.2855	5
+FR	46140	Luzech	Occitanie	76	Lot	44.4782	1.2867	5
+FR	46140	Caillac	Occitanie	76	Lot	44.4881	1.3566	5
+FR	46140	Douelle	Occitanie	76	Lot	44.4697	1.3602	5
+FR	46150	Catus	Occitanie	76	Lot	44.5563	1.3364	5
+FR	46150	Nuzéjouls	Occitanie	76	Lot	44.5387	1.3795	5
+FR	46150	Labastide-du-Vert	Occitanie	76	Lot	44.5121	1.2627	5
+FR	46150	Mechmont	Occitanie	76	Lot	44.5793	1.4502	5
+FR	46150	Thédirac	Occitanie	76	Lot	44.601	1.3173	5
+FR	46150	Saint-Denis-Catus	Occitanie	76	Lot	44.5646	1.3917	5
+FR	46150	Saint-Médard	Occitanie	76	Lot	44.5387	1.2935	5
+FR	46150	Crayssac	Occitanie	76	Lot	44.5095	1.3271	5
+FR	46150	Calamane	Occitanie	76	Lot	44.5259	1.3909	5
+FR	46150	Pontcirq	Occitanie	76	Lot	44.5479	1.2628	5
+FR	46150	Montgesty	Occitanie	76	Lot	44.579	1.2966	5
+FR	46150	Boissières	Occitanie	76	Lot	44.5434	1.4003	5
+FR	46150	Gigouzac	Occitanie	76	Lot	44.5833	1.434	5
+FR	46160	Saint-Chels	Occitanie	76	Lot	44.5288	1.8013	5
+FR	46160	Gréalou	Occitanie	76	Lot	44.5356	1.8857	5
+FR	46160	Larroque-Toirac	Occitanie	76	Lot	44.5203	1.9411	5
+FR	46160	Larnagol	Occitanie	76	Lot	44.4761	1.7775	5
+FR	46160	Saint-Pierre-Toirac	Occitanie	76	Lot	44.5273	1.9539	5
+FR	46160	Carayac	Occitanie	76	Lot	44.5476	1.9236	5
+FR	46160	Cadrieu	Occitanie	76	Lot	44.4916	1.8798	5
+FR	46160	Marcilhac-sur-Célé	Occitanie	76	Lot	44.5532	1.7707	5
+FR	46160	Montbrun	Occitanie	76	Lot	44.5056	1.9007	5
+FR	46160	Cajarc	Occitanie	76	Lot	44.4855	1.8426	5
+FR	46160	Frontenac	Occitanie	76	Lot	44.5393	1.9711	5
+FR	46160	Saint-Sulpice	Occitanie	76	Lot	44.5696	1.7909	5
+FR	46160	Calvignac	Occitanie	76	Lot	44.4643	1.7787	5
+FR	46170	Castelnau-Montratier	Occitanie	76	Lot	44.2687	1.353	5
+FR	46170	Lhospitalet	Occitanie	76	Lot	44.3609	1.4077	5
+FR	46170	Sainte-Alauzie	Occitanie	76	Lot	44.3133	1.315	5
+FR	46170	Saint-Paul-Flaugnac	Occitanie	76	Lot	44.2783	1.3936	5
+FR	46170	Saint-Paul-de-Loubressac	Occitanie	76	Lot	44.2971	1.4489	5
+FR	46170	Flaugnac	Occitanie	76	Lot	44.2788	1.3936	5
+FR	46170	Cézac	Occitanie	76	Lot	44.3403	1.3418	5
+FR	46190	Comiac	Occitanie	76	Lot	44.9409	1.9897	5
+FR	46190	Lacam-d'Ourcet	Occitanie	76	Lot	44.848	2.0031	5
+FR	46190	Lamativie	Occitanie	76	Lot	44.9595	2.0407	5
+FR	46190	Sousceyrac-en-Quercy	Occitanie	76	Lot	44.8733	2.0356	5
+FR	46190	Sousceyrac	Occitanie	76	Lot	44.8739	2.0341	5
+FR	46190	Calviac	Occitanie	76	Lot	44.9222	2.0478	5
+FR	46190	Teyssieu	Occitanie	76	Lot	44.919	1.9551	5
+FR	46200	Lanzac	Occitanie	76	Lot	44.8741	1.483	5
+FR	46200	Saint-Sozy	Occitanie	76	Lot	44.8804	1.5648	5
+FR	46200	Lachapelle-Auzac	Occitanie	76	Lot	44.9287	1.492	5
+FR	46200	Le Roc	Occitanie	76	Lot	44.8663	1.4408	5
+FR	46200	Mayrac	Occitanie	76	Lot	44.8985	1.5579	5
+FR	46200	Souillac	Occitanie	76	Lot	44.8979	1.4738	5
+FR	46200	Pinsac	Occitanie	76	Lot	44.8557	1.5141	5
+FR	46200	Meyronne	Occitanie	76	Lot	44.8754	1.5787	5
+FR	46200	Lacave	Occitanie	76	Lot	44.845	1.557	5
+FR	46210	Labastide-du-Haut-Mont	Occitanie	76	Lot	44.8345	2.122	5
+FR	46210	Bessonies	Occitanie	76	Lot	44.8108	2.1503	5
+FR	46210	Latronquière	Occitanie	76	Lot	44.7998	2.0777	5
+FR	46210	Saint-Médard	Occitanie	76	Lot	44.7738	2.025	5
+FR	46210	Saint-Cirgues	Occitanie	76	Lot	44.7378	2.124	5
+FR	46210	Gorses	Occitanie	76	Lot	44.7943	2.0247	5
+FR	46210	Saint-Hilaire	Occitanie	76	Lot	44.7749	2.1552	5
+FR	46210	Sabadel-Latronquière	Occitanie	76	Lot	44.7359	2.0604	5
+FR	46210	Lauresses	Occitanie	76	Lot	44.768	2.123	5
+FR	46210	Sénaillac-Latronquière	Occitanie	76	Lot	44.8252	2.0601	5
+FR	46210	Le Montet	Occitanie	76	Lot	44.7471	2.0462	5
+FR	46230	Escamps	Occitanie	76	Lot	44.4	1.5833	5
+FR	46230	Belfort-du-Quercy	Occitanie	76	Lot	44.2682	1.5436	5
+FR	46230	Vaylats	Occitanie	76	Lot	44.3371	1.6426	5
+FR	46230	Fontanes	Occitanie	76	Lot	44.3116	1.4981	5
+FR	46230	Laburgade	Occitanie	76	Lot	44.3862	1.5411	5
+FR	46230	Lalbenque	Occitanie	76	Lot	44.3384	1.5452	5
+FR	46230	Montdoumerc	Occitanie	76	Lot	44.2855	1.5205	5
+FR	46230	Cremps	Occitanie	76	Lot	44.389	1.6003	5
+FR	46230	Belmont-Sainte-Foi	Occitanie	76	Lot	44.2824	1.6327	5
+FR	46230	Cieurac	Occitanie	76	Lot	44.3678	1.508	5
+FR	46230	Bach	Occitanie	76	Lot	44.3505	1.6718	5
+FR	46240	Montfaucon	Occitanie	76	Lot	44.6879	1.5614	5
+FR	46240	Lamothe-Cassel	Occitanie	76	Lot	44.6117	1.5061	5
+FR	46240	Soulomès	Occitanie	76	Lot	44.6326	1.5944	5
+FR	46240	Beaumat	Occitanie	76	Lot	44.6595	1.5194	5
+FR	46240	Ussel	Occitanie	76	Lot	44.5937	1.4999	5
+FR	46240	Vaillac	Occitanie	76	Lot	44.6743	1.5298	5
+FR	46240	Saint-Sauveur-la-Vallée	Occitanie	76	Lot	44.6064	1.553	5
+FR	46240	Fontanes-du-Causse	Occitanie	76	Lot	44.6665	1.66	5
+FR	46240	Labastide-Murat	Occitanie	76	Lot	44.6469	1.5673	5
+FR	46240	Cœur de Causse	Occitanie	76	Lot	44.6475	1.5675	5
+FR	46240	Lunegarde	Occitanie	76	Lot	44.6902	1.6885	5
+FR	46240	Caniac-du-Causse	Occitanie	76	Lot	44.6213	1.6428	5
+FR	46240	Séniergues	Occitanie	76	Lot	44.7	1.5464	5
+FR	46250	Les Arques	Occitanie	76	Lot	44.6021	1.2506	5
+FR	46250	Gindou	Occitanie	76	Lot	44.6315	1.25	5
+FR	46260	Lugagnac	Occitanie	76	Lot	44.4086	1.7357	5
+FR	46260	Concots	Occitanie	76	Lot	44.4013	1.6446	5
+FR	46260	Laramière	Occitanie	76	Lot	44.3522	1.8785	5
+FR	46260	Saint-Jean-de-Laur	Occitanie	76	Lot	44.4196	1.8355	5
+FR	46260	Vidaillac	Occitanie	76	Lot	44.3392	1.8259	5
+FR	46260	Varaire	Occitanie	76	Lot	44.3575	1.7234	5
+FR	46260	Beauregard	Occitanie	76	Lot	44.3456	1.7928	5
+FR	46260	Puyjourdes	Occitanie	76	Lot	44.4077	1.8601	5
+FR	46260	Saillac	Occitanie	76	Lot	44.3319	1.7622	5
+FR	46260	Promilhanes	Occitanie	76	Lot	44.3754	1.8156	5
+FR	46260	Limogne-en-Quercy	Occitanie	76	Lot	44.4	1.7833	5
+FR	46270	Felzins	Occitanie	76	Lot	44.6045	2.1356	5
+FR	46270	Prendeignes	Occitanie	76	Lot	44.6977	2.0894	5
+FR	46270	Bagnac-sur-Célé	Occitanie	76	Lot	44.6667	2.1667	5
+FR	46270	Saint-Jean-Mirabel	Occitanie	76	Lot	44.621	2.1085	5
+FR	46270	Linac	Occitanie	76	Lot	44.6654	2.114	5
+FR	46270	Cuzac	Occitanie	76	Lot	44.5792	2.1428	5
+FR	46270	Montredon	Occitanie	76	Lot	44.618	2.1917	5
+FR	46300	Saint-Clair	Occitanie	76	Lot	44.6998	1.4102	5
+FR	46300	Saint-Projet	Occitanie	76	Lot	44.7447	1.491	5
+FR	46300	Fajoles	Occitanie	76	Lot	44.803	1.3963	5
+FR	46300	Saint-Cirq-Souillaguet	Occitanie	76	Lot	44.7058	1.4614	5
+FR	46300	Saint-Cirq-Madelon	Occitanie	76	Lot	44.7915	1.3138	5
+FR	46300	Rouffilhac	Occitanie	76	Lot	44.7894	1.4154	5
+FR	46300	Milhac	Occitanie	76	Lot	44.7986	1.3473	5
+FR	46300	Soucirac	Occitanie	76	Lot	44.7024	1.504	5
+FR	46300	Payrignac	Occitanie	76	Lot	44.7561	1.3514	5
+FR	46300	Le Vigan	Occitanie	76	Lot	44.7415	1.4388	5
+FR	46300	Gourdon	Occitanie	76	Lot	44.7358	1.3807	5
+FR	46300	Léobard	Occitanie	76	Lot	44.7222	1.31	5
+FR	46300	Ginouillac	Occitanie	76	Lot	44.7257	1.5381	5
+FR	46300	Anglars-Nozac	Occitanie	76	Lot	44.7812	1.4149	5
+FR	46310	Concorès	Occitanie	76	Lot	44.6588	1.3949	5
+FR	46310	Uzech	Occitanie	76	Lot	44.5914	1.3958	5
+FR	46310	Peyrilles	Occitanie	76	Lot	44.6197	1.4144	5
+FR	46310	Montamel	Occitanie	76	Lot	44.6067	1.4485	5
+FR	46310	Saint-Germain-du-Bel-Air	Occitanie	76	Lot	44.6468	1.4396	5
+FR	46310	Saint-Chamarand	Occitanie	76	Lot	44.6784	1.461	5
+FR	46310	Frayssinet	Occitanie	76	Lot	44.6624	1.4825	5
+FR	46320	Reyrevignes	Occitanie	76	Lot	44.6547	1.9145	5
+FR	46320	Issepts	Occitanie	76	Lot	44.675	1.926	5
+FR	46320	Brengues	Occitanie	76	Lot	44.5784	1.8318	5
+FR	46320	Livernon	Occitanie	76	Lot	44.6472	1.8428	5
+FR	46320	Espagnac-Sainte-Eulalie	Occitanie	76	Lot	44.5926	1.861	5
+FR	46320	Sonac	Occitanie	76	Lot	44.6964	1.86	5
+FR	46320	Durbans	Occitanie	76	Lot	44.6667	1.7667	5
+FR	46320	Quissac	Occitanie	76	Lot	44.6449	1.73	5
+FR	46320	Flaujac-Gare	Occitanie	76	Lot	44.7114	1.7913	5
+FR	46320	Grèzes	Occitanie	76	Lot	44.6274	1.82	5
+FR	46320	Assier	Occitanie	76	Lot	44.6755	1.8766	5
+FR	46320	Espédaillac	Occitanie	76	Lot	44.6384	1.773	5
+FR	46320	Saint-Simon	Occitanie	76	Lot	44.699	1.8463	5
+FR	46330	Blars	Occitanie	76	Lot	44.5664	1.7194	5
+FR	46330	Sauliac-sur-Célé	Occitanie	76	Lot	44.517	1.7228	5
+FR	46330	Cénevières	Occitanie	76	Lot	44.4628	1.747	5
+FR	46330	Saint-Cirq-Lapopie	Occitanie	76	Lot	44.4647	1.6698	5
+FR	46330	Saint-Martin-Labouval	Occitanie	76	Lot	44.4651	1.7342	5
+FR	46330	Tour-de-Faure	Occitanie	76	Lot	44.4669	1.6934	5
+FR	46330	Crégols	Occitanie	76	Lot	44.4564	1.7004	5
+FR	46330	Bouziès	Occitanie	76	Lot	44.4845	1.6418	5
+FR	46330	Saint-Géry	Occitanie	76	Lot	44.4785	1.5811	5
+FR	46330	Lentillac-du-Causse	Occitanie	76	Lot	44.5622	1.6395	5
+FR	46330	Cabrerets	Occitanie	76	Lot	44.506	1.6547	5
+FR	46330	Orniac	Occitanie	76	Lot	44.5448	1.6673	5
+FR	46340	Rampoux	Occitanie	76	Lot	44.6417	1.3105	5
+FR	46340	Dégagnac	Occitanie	76	Lot	44.665	1.3157	5
+FR	46340	Salviac	Occitanie	76	Lot	44.6813	1.2647	5
+FR	46340	Lavercantière	Occitanie	76	Lot	44.6374	1.319	5
+FR	46350	Reilhaguet	Occitanie	76	Lot	44.7702	1.5048	5
+FR	46350	Payrac	Occitanie	76	Lot	44.7962	1.4721	5
+FR	46350	Nadaillac-de-Rouge	Occitanie	76	Lot	44.8485	1.4286	5
+FR	46350	Loupiac	Occitanie	76	Lot	44.8178	1.4606	5
+FR	46350	Lamothe-Fénelon	Occitanie	76	Lot	44.8347	1.4142	5
+FR	46350	Calès	Occitanie	76	Lot	44.8128	1.5378	5
+FR	46350	Masclat	Occitanie	76	Lot	44.8354	1.3913	5
+FR	46360	Cras	Occitanie	76	Lot	44.5677	1.5327	5
+FR	46360	Lauzès	Occitanie	76	Lot	44.5688	1.5806	5
+FR	46360	Saint-Martin-de-Vers	Occitanie	76	Lot	44.55	1.55	5
+FR	46360	Sabadel-Lauzès	Occitanie	76	Lot	44.5673	1.6032	5
+FR	46360	Les Pechs du Vers	Occitanie	76	Lot	44.5928	1.5822	5
+FR	46360	Saint-Cernin	Occitanie	76	Lot	44.5928	1.5822	5
+FR	46360	Sénaillac-Lauzès	Occitanie	76	Lot	44.6025	1.6513	5
+FR	46360	Nadillac	Occitanie	76	Lot	44.5631	1.5184	5
+FR	46400	Autoire	Occitanie	76	Lot	44.8544	1.8212	5
+FR	46400	Saint-Laurent-les-Tours	Occitanie	76	Lot	44.8766	1.8963	5
+FR	46400	Saint-Jean-Lespinasse	Occitanie	76	Lot	44.8625	1.86	5
+FR	46400	Ladirat	Occitanie	76	Lot	44.8149	1.9693	5
+FR	46400	Bannes	Occitanie	76	Lot	44.8105	1.9099	5
+FR	46400	Saint-Médard-de-Presque	Occitanie	76	Lot	44.8638	1.8476	5
+FR	46400	Latouille-Lentillac	Occitanie	76	Lot	44.8537	1.9605	5
+FR	46400	Frayssinhes	Occitanie	76	Lot	44.8776	1.9377	5
+FR	46400	Saint-Vincent-du-Pendit	Occitanie	76	Lot	44.8387	1.9013	5
+FR	46400	Saint-Jean-Lagineste	Occitanie	76	Lot	44.8239	1.8603	5
+FR	46400	Saint-Céré	Occitanie	76	Lot	44.8593	1.8913	5
+FR	46400	Saint-Paul-de-Vern	Occitanie	76	Lot	44.8396	1.9379	5
+FR	46500	Carlucet	Occitanie	76	Lot	44.7213	1.6128	5
+FR	46500	Miers	Occitanie	76	Lot	44.8533	1.7074	5
+FR	46500	Mayrinhac-Lentour	Occitanie	76	Lot	44.8138	1.8063	5
+FR	46500	Couzou	Occitanie	76	Lot	44.7655	1.6164	5
+FR	46500	Rocamadour	Occitanie	76	Lot	44.8005	1.619	5
+FR	46500	Lavergne	Occitanie	76	Lot	44.7983	1.7602	5
+FR	46500	Saignes	Occitanie	76	Lot	44.7881	1.8158	5
+FR	46500	Rignac	Occitanie	76	Lot	44.8064	1.6954	5
+FR	46500	Gramat	Occitanie	76	Lot	44.7794	1.7247	5
+FR	46500	Alvignac	Occitanie	76	Lot	44.827	1.6926	5
+FR	46500	Thégra	Occitanie	76	Lot	44.8214	1.7562	5
+FR	46500	Le Bastit	Occitanie	76	Lot	44.7226	1.6651	5
+FR	46500	Bio	Occitanie	76	Lot	44.7831	1.7843	5
+FR	46500	Issendolus	Occitanie	76	Lot	44.7428	1.7872	5
+FR	46500	Reilhac	Occitanie	76	Lot	44.7003	1.719	5
+FR	46500	Padirac	Occitanie	76	Lot	44.8417	1.7533	5
+FR	46500	Albiac	Occitanie	76	Lot	44.766	1.8109	5
+FR	46600	Saint-Denis-lès-Martel	Occitanie	76	Lot	44.9405	1.6616	5
+FR	46600	Cuzance	Occitanie	76	Lot	44.9642	1.5391	5
+FR	46600	Montvalent	Occitanie	76	Lot	44.881	1.6189	5
+FR	46600	Baladou	Occitanie	76	Lot	44.9231	1.5557	5
+FR	46600	Floirac	Occitanie	76	Lot	44.9154	1.6548	5
+FR	46600	Cazillac	Occitanie	76	Lot	44.9994	1.6134	5
+FR	46600	Martel	Occitanie	76	Lot	44.9367	1.6085	5
+FR	46600	Creysse	Occitanie	76	Lot	44.8866	1.5964	5
+FR	46800	Bagat-en-Quercy	Occitanie	76	Lot	44.3833	1.2667	5
+FR	46800	Saint-Pantaléon	Occitanie	76	Lot	44.3681	1.2669	5
+FR	46800	Saint-Cyprien	Occitanie	76	Lot	44.3076	1.2638	5
+FR	46800	Lascabanes	Occitanie	76	Lot	44.3395	1.3072	5
+FR	81000	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81001 CEDEX	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81002 CEDEX	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81003 CEDEX	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81004 CEDEX	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81005 CEDEX	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81006 CEDEX	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81007 CEDEX	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81011 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81012 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81013 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81014 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81015 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81016 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81017 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81018 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81019 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81020 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81021 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81022 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81023 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81025 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81026 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81027 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81028 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81030 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81031 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81034 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81035 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81036 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81037 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81038 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81039 CEDEX 9	Albi	Occitanie	76	Tarn	43.9298	2.148	5
+FR	81120	Laboutarie	Occitanie	76	Tarn	43.7837	2.1177	5
+FR	81120	Roumégoux	Occitanie	76	Tarn	43.8002	2.2634	5
+FR	81120	Saint-Antonin-de-Lacalm	Occitanie	76	Tarn	43.7858	2.3057	5
+FR	81120	Terre-Clapier	Occitanie	76	Tarn	43.8543	2.3012	5
+FR	81120	Ronel	Occitanie	76	Tarn	43.8114	2.2114	5
+FR	81120	Saint-Lieux-Lafenasse	Occitanie	76	Tarn	43.785	2.2408	5
+FR	81120	Le Travet	Occitanie	76	Tarn	43.809	2.3316	5
+FR	81120	Lamillarié	Occitanie	76	Tarn	43.8486	2.1598	5
+FR	81120	Fauch	Occitanie	76	Tarn	43.8325	2.2533	5
+FR	81120	Lombers	Occitanie	76	Tarn	43.8047	2.1497	5
+FR	81120	Dénat	Occitanie	76	Tarn	43.8467	2.2049	5
+FR	81120	Réalmont	Occitanie	76	Tarn	43.7775	2.1889	5
+FR	81120	Orban	Occitanie	76	Tarn	43.842	2.0835	5
+FR	81120	Poulan-Pouzols	Occitanie	76	Tarn	43.8589	2.1168	5
+FR	81120	Teillet	Occitanie	76	Tarn	43.8353	2.34	5
+FR	81120	Sieurac	Occitanie	76	Tarn	43.805	2.1028	5
+FR	81120	Labastide-Dénat	Occitanie	76	Tarn	43.8655	2.1948	5
+FR	81120	Mont-Roc	Occitanie	76	Tarn	43.802	2.3691	5
+FR	81130	Cagnac-les-Mines	Occitanie	76	Tarn	43.9852	2.1413	5
+FR	81130	Milhavet	Occitanie	76	Tarn	44.0295	2.0271	5
+FR	81130	Villeneuve-sur-Vère	Occitanie	76	Tarn	44.0021	2.0287	5
+FR	81130	Taïx	Occitanie	76	Tarn	44.0082	2.1233	5
+FR	81130	Mailhoc	Occitanie	76	Tarn	44.0051	2.0705	5
+FR	81140	Cahuzac-sur-Vère	Occitanie	76	Tarn	43.9829	1.9103	5
+FR	81140	Vieux	Occitanie	76	Tarn	43.9933	1.8724	5
+FR	81140	Campagnac	Occitanie	76	Tarn	44.0305	1.8448	5
+FR	81140	Roussayrolles	Occitanie	76	Tarn	44.1019	1.8333	5
+FR	81140	Penne	Occitanie	76	Tarn	44.0771	1.7298	5
+FR	81140	Sainte-Cécile-du-Cayrou	Occitanie	76	Tarn	44.0032	1.8096	5
+FR	81140	Alos	Occitanie	76	Tarn	44.0241	1.8771	5
+FR	81140	Andillac	Occitanie	76	Tarn	43.999	1.891	5
+FR	81140	Saint-Beauzile	Occitanie	76	Tarn	44.021	1.8303	5
+FR	81140	Castelnau-de-Montmiral	Occitanie	76	Tarn	43.9659	1.8204	5
+FR	81140	Saint-Michel-de-Vax	Occitanie	76	Tarn	44.1069	1.7989	5
+FR	81140	Puycelsi	Occitanie	76	Tarn	43.9933	1.7102	5
+FR	81140	Vaour	Occitanie	76	Tarn	44.0723	1.802	5
+FR	81140	Larroque	Occitanie	76	Tarn	44.0033	1.6897	5
+FR	81140	Montels	Occitanie	76	Tarn	43.9626	1.8934	5
+FR	81140	Le Verdier	Occitanie	76	Tarn	43.9884	1.8419	5
+FR	81150	Castanet	Occitanie	76	Tarn	43.9749	2.0291	5
+FR	81150	Castelnau-de-Lévis	Occitanie	76	Tarn	43.9397	2.0849	5
+FR	81150	Labastide-de-Lévis	Occitanie	76	Tarn	43.9277	2.0096	5
+FR	81150	Bernac	Occitanie	76	Tarn	43.9584	2.0198	5
+FR	81150	Terssac	Occitanie	76	Tarn	43.9278	2.0723	5
+FR	81150	Lagrave	Occitanie	76	Tarn	43.8977	1.9926	5
+FR	81150	Fayssac	Occitanie	76	Tarn	43.9561	1.9714	5
+FR	81150	Marssac-sur-Tarn	Occitanie	76	Tarn	43.9177	2.0292	5
+FR	81150	Cestayrols	Occitanie	76	Tarn	43.9807	1.9839	5
+FR	81150	Florentin	Occitanie	76	Tarn	43.8881	2.0333	5
+FR	81150	Rouffiac	Occitanie	76	Tarn	43.8834	2.068	5
+FR	81150	Sainte-Croix	Occitanie	76	Tarn	43.9721	2.0679	5
+FR	81160	Arthès	Occitanie	76	Tarn	43.9559	2.208	5
+FR	81160	Saint-Juéry	Occitanie	76	Tarn	43.9484	2.2091	5
+FR	81170	Milhars	Occitanie	76	Tarn	44.1273	1.879	5
+FR	81170	Le Riols	Occitanie	76	Tarn	44.1513	1.9102	5
+FR	81170	Vindrac-Alayrac	Occitanie	76	Tarn	44.0654	1.9131	5
+FR	81170	Bournazel	Occitanie	76	Tarn	44.0926	1.9682	5
+FR	81170	Loubers	Occitanie	76	Tarn	44.0426	1.8946	5
+FR	81170	Cordes-sur-Ciel	Occitanie	76	Tarn	44.0667	1.95	5
+FR	81170	Souel	Occitanie	76	Tarn	44.0304	1.9558	5
+FR	81170	Saint-Martin-Laguépie	Occitanie	76	Tarn	44.1421	1.9737	5
+FR	81170	Marnaves	Occitanie	76	Tarn	44.0974	1.8876	5
+FR	81170	Montrosier	Occitanie	76	Tarn	44.1384	1.8374	5
+FR	81170	Amarens	Occitanie	76	Tarn	44.0381	1.9141	5
+FR	81170	Donnazac	Occitanie	76	Tarn	44.0145	1.9451	5
+FR	81170	Livers-Cazelles	Occitanie	76	Tarn	44.0523	1.9988	5
+FR	81170	Saint-Marcel-Campes	Occitanie	76	Tarn	44.0803	1.9906	5
+FR	81170	Tonnac	Occitanie	76	Tarn	44.0641	1.8668	5
+FR	81170	Labarthe-Bleys	Occitanie	76	Tarn	44.0768	1.9079	5
+FR	81170	Mouzieys-Panens	Occitanie	76	Tarn	44.0923	1.9321	5
+FR	81170	Les Cabannes	Occitanie	76	Tarn	44.0668	1.9403	5
+FR	81170	Noailles	Occitanie	76	Tarn	44.0102	1.9841	5
+FR	81170	Itzac	Occitanie	76	Tarn	44.0416	1.8591	5
+FR	81170	Frausseilles	Occitanie	76	Tarn	44.0282	1.9298	5
+FR	81170	Lacapelle-Ségalar	Occitanie	76	Tarn	44.1154	1.9921	5
+FR	81190	Tanus	Occitanie	76	Tarn	44.1014	2.3161	5
+FR	81190	Trévien	Occitanie	76	Tarn	44.0938	2.1174	5
+FR	81190	Moularès	Occitanie	76	Tarn	44.0709	2.293	5
+FR	81190	Mirandol-Bourgnounac	Occitanie	76	Tarn	44.1419	2.1668	5
+FR	81190	Almayrac	Occitanie	76	Tarn	44.1012	2.1668	5
+FR	81190	Saint-Christophe	Occitanie	76	Tarn	44.1517	2.0485	5
+FR	81190	Montauriol	Occitanie	76	Tarn	44.0839	2.3212	5
+FR	81190	Jouqueviel	Occitanie	76	Tarn	44.1913	2.1475	5
+FR	81190	Tréban	Occitanie	76	Tarn	44.0942	2.3437	5
+FR	81190	Montirat	Occitanie	76	Tarn	44.1592	2.1031	5
+FR	81190	Sainte-Gemme	Occitanie	76	Tarn	44.0894	2.2005	5
+FR	81190	Pampelonne	Occitanie	76	Tarn	44.1232	2.2441	5
+FR	81250	Paulinet	Occitanie	76	Tarn	43.8487	2.4317	5
+FR	81250	Saint-André	Occitanie	76	Tarn	43.9333	2.4609	5
+FR	81250	Alban	Occitanie	76	Tarn	43.888	2.4612	5
+FR	81300	Lasgraisses	Occitanie	76	Tarn	43.82	2.039	5
+FR	81300	Graulhet	Occitanie	76	Tarn	43.7669	1.9894	5
+FR	81300	Busque	Occitanie	76	Tarn	43.7822	1.9598	5
+FR	81300	Labessière-Candeil	Occitanie	76	Tarn	43.8024	2.0053	5
+FR	81301 CEDEX	Graulhet	Occitanie	76	Tarn	43.7669	1.9894	5
+FR	81302 CEDEX	Graulhet	Occitanie	76	Tarn	43.7669	1.9894	5
+FR	81303 CEDEX	Graulhet	Occitanie	76	Tarn	43.7669	1.9894	5
+FR	81304 CEDEX	Graulhet	Occitanie	76	Tarn	43.7669	1.9894	5
+FR	81305 CEDEX	Graulhet	Occitanie	76	Tarn	43.7669	1.9894	5
+FR	81310	Lisle-sur-Tarn	Occitanie	76	Tarn	43.8535	1.8098	5
+FR	81310	Parisot	Occitanie	76	Tarn	43.8	1.8287	5
+FR	81310	Peyrole	Occitanie	76	Tarn	43.8021	1.9084	5
+FR	81330	Saint-Pierre-de-Trivisy	Occitanie	76	Tarn	43.7613	2.4343	5
+FR	81330	Rayssac	Occitanie	76	Tarn	43.8181	2.4142	5
+FR	81340	Lacapelle-Pinet	Occitanie	76	Tarn	44.0675	2.3388	5
+FR	81340	Trébas	Occitanie	76	Tarn	43.9439	2.4831	5
+FR	81340	Courris	Occitanie	76	Tarn	43.939	2.3996	5
+FR	81340	Faussergues	Occitanie	76	Tarn	44.0375	2.4397	5
+FR	81340	Le Dourn	Occitanie	76	Tarn	44.0212	2.4662	5
+FR	81340	Padiès	Occitanie	76	Tarn	44.0422	2.3657	5
+FR	81340	Saint-Julien-Gaulène	Occitanie	76	Tarn	43.9896	2.346	5
+FR	81340	Valence-d'Albigeois	Occitanie	76	Tarn	44.0196	2.4043	5
+FR	81340	Saint-Michel-Labadié	Occitanie	76	Tarn	44.0045	2.4359	5
+FR	81340	Saint-Cirgue	Occitanie	76	Tarn	43.9649	2.3707	5
+FR	81340	Lédas-et-Penthiès	Occitanie	76	Tarn	44.0849	2.3831	5
+FR	81340	Cadix	Occitanie	76	Tarn	43.9761	2.477	5
+FR	81340	Assac	Occitanie	76	Tarn	43.9753	2.4394	5
+FR	81350	Andouque	Occitanie	76	Tarn	44.0226	2.3048	5
+FR	81350	Sérénac	Occitanie	76	Tarn	43.9638	2.3352	5
+FR	81350	Saussenac	Occitanie	76	Tarn	43.9873	2.2782	5
+FR	81350	Saint-Grégoire	Occitanie	76	Tarn	43.962	2.2614	5
+FR	81350	Crespin	Occitanie	76	Tarn	44.0516	2.2982	5
+FR	81350	Valderiès	Occitanie	76	Tarn	44.0119	2.2324	5
+FR	81350	Crespinet	Occitanie	76	Tarn	43.955	2.3041	5
+FR	81350	Saint-Jean-de-Marcel	Occitanie	76	Tarn	44.0588	2.2455	5
+FR	81360	Arifat	Occitanie	76	Tarn	43.7723	2.3299	5
+FR	81370	Saint-Sulpice-la-Pointe	Occitanie	76	Tarn	43.775	1.6851	5
+FR	81380	Lescure-d'Albigeois	Occitanie	76	Tarn	43.9533	2.1702	5
+FR	81390	Briatexte	Occitanie	76	Tarn	43.7524	1.9088	5
+FR	81390	Puybegon	Occitanie	76	Tarn	43.7889	1.8955	5
+FR	81400	Carmaux	Occitanie	76	Tarn	44.0496	2.1581	5
+FR	81400	Blaye-les-Mines	Occitanie	76	Tarn	44.0307	2.1313	5
+FR	81400	Saint-Benoît-de-Carmaux	Occitanie	76	Tarn	44.052	2.1291	5
+FR	81400	Labastide-Gabausse	Occitanie	76	Tarn	44.0388	2.0961	5
+FR	81400	Rosières	Occitanie	76	Tarn	44.0462	2.1848	5
+FR	81430	Villefranche-d'Albigeois	Occitanie	76	Tarn	43.8963	2.3302	5
+FR	81430	Marsal	Occitanie	76	Tarn	43.9302	2.2868	5
+FR	81430	Bellegarde-Marsal	Occitanie	76	Tarn	43.9065	2.2733	5
+FR	81430	Le Fraysse	Occitanie	76	Tarn	43.8971	2.4205	5
+FR	81430	Ambialet	Occitanie	76	Tarn	43.9471	2.3789	5
+FR	81430	Mouzieys-Teulet	Occitanie	76	Tarn	43.866	2.2766	5
+FR	81430	Bellegarde	Occitanie	76	Tarn	43.9072	2.2726	5
+FR	81440	Saint-Genest-de-Contest	Occitanie	76	Tarn	43.7593	2.1459	5
+FR	81440	Saint-Julien-du-Puy	Occitanie	76	Tarn	43.7573	2.093	5
+FR	81440	Montdragon	Occitanie	76	Tarn	43.7743	2.1039	5
+FR	81450	Le Garric	Occitanie	76	Tarn	44.0097	2.1624	5
+FR	81500	Giroussens	Occitanie	76	Tarn	43.7622	1.7756	5
+FR	81500	Saint-Lieux-lès-Lavaur	Occitanie	76	Tarn	43.7655	1.759	5
+FR	81600	Senouillac	Occitanie	76	Tarn	43.9423	1.9486	5
+FR	81600	Rivières	Occitanie	76	Tarn	43.9137	1.9629	5
+FR	81600	Cadalen	Occitanie	76	Tarn	43.8498	1.981	5
+FR	81600	Brens	Occitanie	76	Tarn	43.8873	1.9072	5
+FR	81600	Montans	Occitanie	76	Tarn	43.867	1.8857	5
+FR	81600	Técou	Occitanie	76	Tarn	43.8436	1.9499	5
+FR	81600	Fénols	Occitanie	76	Tarn	43.847	2.0529	5
+FR	81600	Aussac	Occitanie	76	Tarn	43.8652	2.0405	5
+FR	81600	Broze	Occitanie	76	Tarn	43.9531	1.8915	5
+FR	81600	Gaillac	Occitanie	76	Tarn	43.9016	1.8969	5
+FR	81601 CEDEX	Gaillac	Occitanie	76	Tarn	43.9016	1.8969	5
+FR	81602 CEDEX	Gaillac	Occitanie	76	Tarn	43.9016	1.8969	5
+FR	81603 CEDEX	Gaillac	Occitanie	76	Tarn	43.9016	1.8969	5
+FR	81604 CEDEX	Gaillac	Occitanie	76	Tarn	43.9016	1.8969	5
+FR	81605 CEDEX	Gaillac	Occitanie	76	Tarn	43.9016	1.8969	5
+FR	81609 CEDEX	Gaillac	Occitanie	76	Tarn	43.9016	1.8969	5
+FR	81630	Montvalen	Occitanie	76	Tarn	43.8643	1.5893	5
+FR	81630	Montgaillard	Occitanie	76	Tarn	43.9089	1.5948	5
+FR	81630	Beauvais-sur-Tescou	Occitanie	76	Tarn	43.9108	1.5688	5
+FR	81630	Montdurausse	Occitanie	76	Tarn	43.948	1.5684	5
+FR	81630	Saint-Urcisse	Occitanie	76	Tarn	43.9397	1.6147	5
+FR	81630	Tauriac	Occitanie	76	Tarn	43.8835	1.5923	5
+FR	81630	Salvagnac	Occitanie	76	Tarn	43.9059	1.6878	5
+FR	81630	La Sauzière-Saint-Jean	Occitanie	76	Tarn	43.9604	1.6513	5
+FR	81640	Virac	Occitanie	76	Tarn	44.046	2.0433	5
+FR	81640	Salles	Occitanie	76	Tarn	44.0728	2.035	5
+FR	81640	Monestiés	Occitanie	76	Tarn	44.071	2.0968	5
+FR	81640	Combefa	Occitanie	76	Tarn	44.0546	2.0969	5
+FR	81640	Laparrouquial	Occitanie	76	Tarn	44.0984	2.0243	5
+FR	81640	Le Ségur	Occitanie	76	Tarn	44.1083	2.0585	5
+FR	81800	Grazac	Occitanie	76	Tarn	43.8459	1.6537	5
+FR	81800	Coufouleux	Occitanie	76	Tarn	43.8171	1.7308	5
+FR	81800	Roquemaure	Occitanie	76	Tarn	43.8124	1.6247	5
+FR	81800	Loupiac	Occitanie	76	Tarn	43.8282	1.7798	5
+FR	81800	Mézens	Occitanie	76	Tarn	43.7883	1.67	5
+FR	81800	Rabastens	Occitanie	76	Tarn	43.8251	1.7238	5
+FR	81990	Saliès	Occitanie	76	Tarn	43.8918	2.1288	5
+FR	81990	Carlus	Occitanie	76	Tarn	43.8879	2.1089	5
+FR	81990	Cunac	Occitanie	76	Tarn	43.9285	2.2205	5
+FR	81990	Cambon	Occitanie	76	Tarn	43.9132	2.2128	5
+FR	81990	Le Sequestre	Occitanie	76	Tarn	43.9108	2.118	5
+FR	81990	Puygouzon	Occitanie	76	Tarn	43.8988	2.1697	5
+FR	81990	Fréjairolles	Occitanie	76	Tarn	43.8809	2.2315	5
+FR	82000	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82001 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82002 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82003 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82004 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82005 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82006 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82008 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82009 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82013 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82014 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82015 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82017 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82019 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82024 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82027 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82030 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82032 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82033 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82037 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82040 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82047 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82048 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82053 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82054 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82057 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82060 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82065 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82067 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82070 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82077 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82080 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82087 CEDEX	Montauban	Occitanie	76	Tarn-et-Garonne	44.0176	1.3542	5
+FR	82110	Sauveterre	Occitanie	76	Tarn-et-Garonne	44.2652	1.2715	5
+FR	82130	Piquecos	Occitanie	76	Tarn-et-Garonne	44.1002	1.3209	5
+FR	82130	Lamothe-Capdeville	Occitanie	76	Tarn-et-Garonne	44.0781	1.3728	5
+FR	82130	L'Honor-de-Cos	Occitanie	76	Tarn-et-Garonne	44.1225	1.3499	5
+FR	82130	Montastruc	Occitanie	76	Tarn-et-Garonne	44.1014	1.2936	5
+FR	82130	Villemade	Occitanie	76	Tarn-et-Garonne	44.0753	1.2875	5
+FR	82140	Saint-Antonin-Noble-Val	Occitanie	76	Tarn-et-Garonne	44.15	1.7667	5
+FR	82140	Cazals	Occitanie	76	Tarn-et-Garonne	44.1221	1.7165	5
+FR	82140	Féneyrols	Occitanie	76	Tarn-et-Garonne	44.1309	1.8192	5
+FR	82160	Parisot	Occitanie	76	Tarn-et-Garonne	44.2652	1.8573	5
+FR	82160	Mouillac	Occitanie	76	Tarn-et-Garonne	44.2672	1.6664	5
+FR	82160	Espinas	Occitanie	76	Tarn-et-Garonne	44.1958	1.8292	5
+FR	82160	Castanet	Occitanie	76	Tarn-et-Garonne	44.2668	1.9503	5
+FR	82160	Lacapelle-Livron	Occitanie	76	Tarn-et-Garonne	44.2669	1.7837	5
+FR	82160	Caylus	Occitanie	76	Tarn-et-Garonne	44.2365	1.771	5
+FR	82160	Saint-Projet	Occitanie	76	Tarn-et-Garonne	44.304	1.7931	5
+FR	82160	Puylagarde	Occitanie	76	Tarn-et-Garonne	44.2961	1.8388	5
+FR	82160	Loze	Occitanie	76	Tarn-et-Garonne	44.2865	1.7931	5
+FR	82170	Canals	Occitanie	76	Tarn-et-Garonne	43.8516	1.2917	5
+FR	82170	Pompignan	Occitanie	76	Tarn-et-Garonne	43.8177	1.3121	5
+FR	82170	Dieupentale	Occitanie	76	Tarn-et-Garonne	43.8625	1.2693	5
+FR	82170	Grisolles	Occitanie	76	Tarn-et-Garonne	43.8292	1.2967	5
+FR	82170	Fabas	Occitanie	76	Tarn-et-Garonne	43.8608	1.3503	5
+FR	82170	Bessens	Occitanie	76	Tarn-et-Garonne	43.8786	1.2538	5
+FR	82220	Auty	Occitanie	76	Tarn-et-Garonne	44.1905	1.4677	5
+FR	82220	Vazerac	Occitanie	76	Tarn-et-Garonne	44.1907	1.285	5
+FR	82220	Molières	Occitanie	76	Tarn-et-Garonne	44.1933	1.3636	5
+FR	82220	Labarthe	Occitanie	76	Tarn-et-Garonne	44.2	1.3167	5
+FR	82220	Puycornet	Occitanie	76	Tarn-et-Garonne	44.161	1.3482	5
+FR	82230	Léojac	Occitanie	76	Tarn-et-Garonne	44.0167	1.45	5
+FR	82230	Verlhac-Tescou	Occitanie	76	Tarn-et-Garonne	43.9295	1.5382	5
+FR	82230	Monclar-de-Quercy	Occitanie	76	Tarn-et-Garonne	43.9664	1.5846	5
+FR	82230	Génébrières	Occitanie	76	Tarn-et-Garonne	43.9967	1.5011	5
+FR	82230	La Salvetat-Belmontet	Occitanie	76	Tarn-et-Garonne	43.9642	1.5334	5
+FR	82240	Puylaroque	Occitanie	76	Tarn-et-Garonne	44.2516	1.6107	5
+FR	82240	Septfonds	Occitanie	76	Tarn-et-Garonne	44.1783	1.6181	5
+FR	82240	Saint-Georges	Occitanie	76	Tarn-et-Garonne	44.2223	1.6435	5
+FR	82240	Cayriech	Occitanie	76	Tarn-et-Garonne	44.2189	1.6108	5
+FR	82240	Lavaurette	Occitanie	76	Tarn-et-Garonne	44.2056	1.6704	5
+FR	82240	Labastide-de-Penne	Occitanie	76	Tarn-et-Garonne	44.2845	1.5928	5
+FR	82240	Lapenche	Occitanie	76	Tarn-et-Garonne	44.2243	1.576	5
+FR	82250	Laguépie	Occitanie	76	Tarn-et-Garonne	44.1443	1.9713	5
+FR	82270	Montfermier	Occitanie	76	Tarn-et-Garonne	44.2191	1.4101	5
+FR	82270	Montalzat	Occitanie	76	Tarn-et-Garonne	44.2079	1.5001	5
+FR	82270	Montpezat-de-Quercy	Occitanie	76	Tarn-et-Garonne	44.2388	1.4768	5
+FR	82290	Montbeton	Occitanie	76	Tarn-et-Garonne	44.011	1.2848	5
+FR	82290	Lacourt-Saint-Pierre	Occitanie	76	Tarn-et-Garonne	43.9858	1.2634	5
+FR	82290	Albefeuille-Lagarde	Occitanie	76	Tarn-et-Garonne	44.0479	1.2619	5
+FR	82300	Monteils	Occitanie	76	Tarn-et-Garonne	44.1686	1.5761	5
+FR	82300	Saint-Cirq	Occitanie	76	Tarn-et-Garonne	44.1458	1.6054	5
+FR	82300	Caussade	Occitanie	76	Tarn-et-Garonne	44.1613	1.5369	5
+FR	82300	Saint-Vincent-d'Autéjac	Occitanie	76	Tarn-et-Garonne	44.1608	1.4713	5
+FR	82301 CEDEX	Caussade	Occitanie	76	Tarn-et-Garonne	44.1613	1.5369	5
+FR	82302 CEDEX	Caussade	Occitanie	76	Tarn-et-Garonne	44.1613	1.5369	5
+FR	82303 CEDEX	Caussade	Occitanie	76	Tarn-et-Garonne	44.1613	1.5369	5
+FR	82330	Varen	Occitanie	76	Tarn-et-Garonne	44.1582	1.8935	5
+FR	82330	Ginals	Occitanie	76	Tarn-et-Garonne	44.2194	1.8808	5
+FR	82330	Verfeil	Occitanie	76	Tarn-et-Garonne	44.1867	1.8762	5
+FR	82350	Albias	Occitanie	76	Tarn-et-Garonne	44.0898	1.449	5
+FR	82370	Villebrumier	Occitanie	76	Tarn-et-Garonne	43.9084	1.456	5
+FR	82370	Corbarieu	Occitanie	76	Tarn-et-Garonne	43.9442	1.3681	5
+FR	82370	Orgueil	Occitanie	76	Tarn-et-Garonne	43.9062	1.4107	5
+FR	82370	Nohic	Occitanie	76	Tarn-et-Garonne	43.8902	1.4379	5
+FR	82370	Reyniès	Occitanie	76	Tarn-et-Garonne	43.9177	1.3984	5
+FR	82370	Varennes	Occitanie	76	Tarn-et-Garonne	43.9012	1.4968	5
+FR	82370	Labastide-Saint-Pierre	Occitanie	76	Tarn-et-Garonne	43.9189	1.3674	5
+FR	82370	Campsas	Occitanie	76	Tarn-et-Garonne	43.8959	1.3268	5
+FR	82370	Saint-Nauphary	Occitanie	76	Tarn-et-Garonne	43.9646	1.4284	5
+FR	82410	Saint-Etienne-de-Tulmont	Occitanie	76	Tarn-et-Garonne	44.05	1.4667	5
+FR	82440	Mirabel	Occitanie	76	Tarn-et-Garonne	44.1442	1.4198	5
+FR	82440	Cayrac	Occitanie	76	Tarn-et-Garonne	44.1059	1.4954	5
+FR	82440	Réalville	Occitanie	76	Tarn-et-Garonne	44.1146	1.4796	5
+FR	82700	Montbartier	Occitanie	76	Tarn-et-Garonne	43.9135	1.2746	5
+FR	82710	Bressols	Occitanie	76	Tarn-et-Garonne	43.9681	1.3375	5
+FR	82800	Vaïssac	Occitanie	76	Tarn-et-Garonne	44.033	1.5689	5
+FR	82800	Montricoux	Occitanie	76	Tarn-et-Garonne	44.0757	1.6196	5
+FR	82800	Bioule	Occitanie	76	Tarn-et-Garonne	44.0895	1.5386	5
+FR	82800	Puygaillard-de-Quercy	Occitanie	76	Tarn-et-Garonne	44.0228	1.6413	5
+FR	82800	Nègrepelisse	Occitanie	76	Tarn-et-Garonne	44.0752	1.5213	5
+FR	82800	Bruniquel	Occitanie	76	Tarn-et-Garonne	44.0548	1.6639	5
+FR	15000	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15000	Naucelles	Auvergne-Rhône-Alpes	84	Cantal	44.959	2.4188	5
+FR	15001 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15002 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15003 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15004 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15005 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15006 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15007 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15008 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15010 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15011 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15012 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15013 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15014 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15015 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15017 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15018 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15019 CEDEX	Aurillac	Auvergne-Rhône-Alpes	84	Cantal	44.9254	2.4398	5
+FR	15120	Labesserette	Auvergne-Rhône-Alpes	84	Cantal	44.7418	2.4609	5
+FR	15120	Lacapelle-del-Fraisse	Auvergne-Rhône-Alpes	84	Cantal	44.7803	2.4366	5
+FR	15120	Vieillevie	Auvergne-Rhône-Alpes	84	Cantal	44.6448	2.4197	5
+FR	15120	Sansac-Veinazés	Auvergne-Rhône-Alpes	84	Cantal	44.7417	2.447	5
+FR	15120	Junhac	Auvergne-Rhône-Alpes	84	Cantal	44.7135	2.4522	5
+FR	15130	Sansac-de-Marmiesse	Auvergne-Rhône-Alpes	84	Cantal	44.8838	2.3477	5
+FR	15130	Arpajon-sur-Cère	Auvergne-Rhône-Alpes	84	Cantal	44.9039	2.4566	5
+FR	15130	Lafeuillade-en-Vézie	Auvergne-Rhône-Alpes	84	Cantal	44.7893	2.4601	5
+FR	15130	Prunet	Auvergne-Rhône-Alpes	84	Cantal	44.8204	2.4634	5
+FR	15130	Ytrac	Auvergne-Rhône-Alpes	84	Cantal	44.912	2.3625	5
+FR	15130	Saint-Simon	Auvergne-Rhône-Alpes	84	Cantal	44.9632	2.4899	5
+FR	15150	Lacapelle-Viescamp	Auvergne-Rhône-Alpes	84	Cantal	44.9227	2.2628	5
+FR	15150	Siran	Auvergne-Rhône-Alpes	84	Cantal	44.9549	2.1277	5
+FR	15150	Montvert	Auvergne-Rhône-Alpes	84	Cantal	44.9953	2.1604	5
+FR	15150	Laroquebrou	Auvergne-Rhône-Alpes	84	Cantal	44.9686	2.1916	5
+FR	15150	Saint-Gérons	Auvergne-Rhône-Alpes	84	Cantal	44.9505	2.2164	5
+FR	15150	Glénat	Auvergne-Rhône-Alpes	84	Cantal	44.9013	2.1808	5
+FR	15150	Nieudan	Auvergne-Rhône-Alpes	84	Cantal	44.9837	2.2431	5
+FR	15150	Saint-Étienne-Cantalès	Auvergne-Rhône-Alpes	84	Cantal	44.9477	2.2236	5
+FR	15220	Roannes-Saint-Mary	Auvergne-Rhône-Alpes	84	Cantal	44.857	2.3906	5
+FR	15220	Saint-Mamet-la-Salvetat	Auvergne-Rhône-Alpes	84	Cantal	44.8581	2.3069	5
+FR	15220	Saint-Antoine	Auvergne-Rhône-Alpes	84	Cantal	44.7504	2.3375	5
+FR	15220	Marcolès	Auvergne-Rhône-Alpes	84	Cantal	44.782	2.3531	5
+FR	15220	Vitrac	Auvergne-Rhône-Alpes	84	Cantal	44.8153	2.3147	5
+FR	15229 CEDEX	Saint-Mamet-la-Salvetat	Auvergne-Rhône-Alpes	84	Cantal	44.8581	2.3069	5
+FR	15250	Teissières-de-Cornet	Auvergne-Rhône-Alpes	84	Cantal	44.9702	2.3553	5
+FR	15250	Ayrens	Auvergne-Rhône-Alpes	84	Cantal	44.9847	2.327	5
+FR	15250	Jussac	Auvergne-Rhône-Alpes	84	Cantal	44.9876	2.4231	5
+FR	15250	Naucelles	Auvergne-Rhône-Alpes	84	Cantal	44.959	2.4188	5
+FR	15250	Saint-Paul-des-Landes	Auvergne-Rhône-Alpes	84	Cantal	44.9436	2.3144	5
+FR	15250	Reilhac	Auvergne-Rhône-Alpes	84	Cantal	44.9737	2.4212	5
+FR	15250	Crandelles	Auvergne-Rhône-Alpes	84	Cantal	44.9586	2.3498	5
+FR	15290	Cayrols	Auvergne-Rhône-Alpes	84	Cantal	44.8315	2.2329	5
+FR	15290	Le Rouget-Pers	Auvergne-Rhône-Alpes	84	Cantal	44.8544	2.2317	5
+FR	15290	Parlan	Auvergne-Rhône-Alpes	84	Cantal	44.8291	2.1726	5
+FR	15290	Pers	Auvergne-Rhône-Alpes	84	Cantal	44.8869	2.2399	5
+FR	15290	Roumégoux	Auvergne-Rhône-Alpes	84	Cantal	44.8567	2.1985	5
+FR	15290	Le Rouget	Auvergne-Rhône-Alpes	84	Cantal	44.8545	2.2317	5
+FR	15290	Omps	Auvergne-Rhône-Alpes	84	Cantal	44.878	2.2762	5
+FR	15290	Saint-Saury	Auvergne-Rhône-Alpes	84	Cantal	44.8681	2.1398	5
+FR	15290	La Ségalassière	Auvergne-Rhône-Alpes	84	Cantal	44.8929	2.2083	5
+FR	15340	Calvinet	Auvergne-Rhône-Alpes	84	Cantal	44.7191	2.357	5
+FR	15340	Mourjou	Auvergne-Rhône-Alpes	84	Cantal	44.6914	2.33	5
+FR	15340	Cassaniouze	Auvergne-Rhône-Alpes	84	Cantal	44.6911	2.3831	5
+FR	15340	Sénezergues	Auvergne-Rhône-Alpes	84	Cantal	44.7033	2.413	5
+FR	15600	Quézac	Auvergne-Rhône-Alpes	84	Cantal	44.7478	2.1859	5
+FR	15600	Saint-Étienne-de-Maurs	Auvergne-Rhône-Alpes	84	Cantal	44.7164	2.2068	5
+FR	15600	Le Trioulou	Auvergne-Rhône-Alpes	84	Cantal	44.6687	2.1876	5
+FR	15600	Rouziers	Auvergne-Rhône-Alpes	84	Cantal	44.7935	2.2086	5
+FR	15600	Montmurat	Auvergne-Rhône-Alpes	84	Cantal	44.6295	2.2019	5
+FR	15600	Maurs	Auvergne-Rhône-Alpes	84	Cantal	44.7107	2.198	5
+FR	15600	Saint-Constant	Auvergne-Rhône-Alpes	84	Cantal	44.6847	2.2313	5
+FR	15600	Saint-Julien	Auvergne-Rhône-Alpes	84	Cantal	44.7691	2.2175	5
+FR	15600	Saint-Constant-Fournoulès	Auvergne-Rhône-Alpes	84	Cantal	44.6847	2.2314	5
+FR	15600	Boisset	Auvergne-Rhône-Alpes	84	Cantal	44.7825	2.2536	5
+FR	15600	Fournoulès	Auvergne-Rhône-Alpes	84	Cantal	44.6764	2.2767	5
+FR	15600	Leynhac	Auvergne-Rhône-Alpes	84	Cantal	44.7401	2.3001	5
+FR	15600	Saint-Santin-de-Maurs	Auvergne-Rhône-Alpes	84	Cantal	44.6511	2.2164	5

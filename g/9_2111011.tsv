@@ -1,0 +1,674 @@
+CZ	197 00	Praha 9-Kbely	Hlavní město Praha	52	Hlavní město Praha	49.5667	13.6333	3
+CZ	334 52	Háje	Plzeňský kraj	87	Domažlice	49.5223	13.1563	4
+CZ	345 06	Úsilov	Plzeňský kraj	87	Domažlice	49.3968	13.127	4
+CZ	345 43	Strýčkovice	Plzeňský kraj	87	Domažlice	49.5032	13.1624	4
+CZ	345 43	Těšovice	Plzeňský kraj	87	Domažlice	49.5048	13.1415	4
+CZ	345 43	Chocomyšl	Plzeňský kraj	87	Domažlice	49.4672	13.1307	4
+CZ	345 43	Zichov	Plzeňský kraj	87	Domažlice	49.4843	13.1412	4
+CZ	345 43	Kaničky	Plzeňský kraj	87	Domažlice	49.4745	13.1455	4
+CZ	345 61	Poděvousy	Plzeňský kraj	87	Domažlice	49.5275	13.1311	4
+CZ	334 01	Nezdice	Plzeňský kraj	87	Klatovy	49.5676	13.3291	3
+CZ	334 01	Biřkov	Plzeňský kraj	87	Klatovy	49.518	13.2301	4
+CZ	334 01	Mstice	Plzeňský kraj	87	Klatovy	49.5327	13.2802	4
+CZ	334 01	Vřeskovice	Plzeňský kraj	87	Klatovy	49.5254	13.2711	4
+CZ	335 01	Osobovy	Plzeňský kraj	87	Klatovy	49.4734	13.4607	4
+CZ	339 01	Otín	Plzeňský kraj	87	Klatovy	49.4487	13.3366	4
+CZ	339 01	Andělice	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Hoštičky	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Svrčovec	Plzeňský kraj	87	Klatovy	49.425	13.2458	4
+CZ	339 01	Bezpravovice	Plzeňský kraj	87	Klatovy	49.4471	13.1438	4
+CZ	339 01	Pušperk	Plzeňský kraj	87	Klatovy	49.4336	13.1534	4
+CZ	339 01	Kosmáčov	Plzeňský kraj	87	Klatovy	49.3789	13.3425	4
+CZ	339 01	Němčice	Plzeňský kraj	87	Klatovy	49.4354	13.4278	4
+CZ	339 01	Tetětice	Plzeňský kraj	87	Klatovy	49.4053	13.1984	4
+CZ	339 01	Beňovy	Plzeňský kraj	87	Klatovy	49.3905	13.2626	4
+CZ	339 01	Slavošovice	Plzeňský kraj	87	Klatovy	49.403	13.3326	4
+CZ	339 01	Lučice	Plzeňský kraj	87	Klatovy	49.4528	13.1626	4
+CZ	339 01	Makov	Plzeňský kraj	87	Klatovy	49.4488	13.3908	4
+CZ	339 01	Klatovy I	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Vráž	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Řakom	Plzeňský kraj	87	Klatovy	49.4306	13.2227	4
+CZ	339 01	Obytce	Plzeňský kraj	87	Klatovy	49.3907	13.3785	4
+CZ	339 01	Malechov	Plzeňský kraj	87	Klatovy	49.4556	13.2578	4
+CZ	339 01	Kydliny	Plzeňský kraj	87	Klatovy	49.3883	13.3559	4
+CZ	339 01	Újezd u Plánice	Plzeňský kraj	87	Klatovy	49.4204	13.4594	4
+CZ	339 01	Kal	Plzeňský kraj	87	Klatovy	49.3944	13.2547	4
+CZ	339 01	Mlýnec	Plzeňský kraj	87	Klatovy	49.4127	13.1624	4
+CZ	339 01	Vítkovice	Plzeňský kraj	87	Klatovy	49.4042	13.4282	4
+CZ	339 01	Buková	Plzeňský kraj	87	Klatovy	49.3797	13.1663	4
+CZ	339 01	Mlýnské Struhadlo	Plzeňský kraj	87	Klatovy	49.4315	13.47	4
+CZ	339 01	Bolešiny	Plzeňský kraj	87	Klatovy	49.4099	13.3616	4
+CZ	339 01	Petrovičky	Plzeňský kraj	87	Klatovy	49.4355	13.3928	4
+CZ	339 01	Točník	Plzeňský kraj	87	Klatovy	49.4343	13.3138	4
+CZ	339 01	Bezděkov	Plzeňský kraj	87	Klatovy	49.3808	13.2275	4
+CZ	339 01	Myslovice	Plzeňský kraj	87	Klatovy	49.4068	13.387	4
+CZ	339 01	Poborovice	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Klatovy II	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Klatovy III	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Vícenice	Plzeňský kraj	87	Klatovy	49.4458	13.299	4
+CZ	339 01	Soustov	Plzeňský kraj	87	Klatovy	49.3773	13.1869	4
+CZ	339 01	Pečetín	Plzeňský kraj	87	Klatovy	49.4187	13.4048	4
+CZ	339 01	Věckovice	Plzeňský kraj	87	Klatovy	49.4144	13.2016	4
+CZ	339 01	Tupadly	Plzeňský kraj	87	Klatovy	49.4043	13.2275	4
+CZ	339 01	Klatovy IV	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Chaloupky	Plzeňský kraj	87	Klatovy	49.4205	13.3195	4
+CZ	339 01	Dolany	Plzeňský kraj	87	Klatovy	49.4433	13.2481	4
+CZ	339 01	Klatovy V	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Mlynářovice	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Kněžice	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Čínov	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Drslavice	Plzeňský kraj	87	Klatovy	49.4185	13.2185	4
+CZ	339 01	Zbyslav	Plzeňský kraj	87	Klatovy	49.4173	13.4266	4
+CZ	339 01	Zdeslav	Plzeňský kraj	87	Klatovy	49.419	13.1604	4
+CZ	339 01	Vítaná	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Úloh	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Štěpánovice	Plzeňský kraj	87	Klatovy	49.4277	13.2855	4
+CZ	339 01	Slatina	Plzeňský kraj	87	Klatovy	49.4463	13.1887	4
+CZ	339 01	Sekrýt	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Chudenice	Plzeňský kraj	87	Klatovy	49.4667	13.1739	4
+CZ	339 01	Tajanov	Plzeňský kraj	87	Klatovy	49.4026	13.2552	4
+CZ	339 01	Luby	Plzeňský kraj	87	Klatovy	49.3753	13.3011	4
+CZ	339 01	Poleňka	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Novákovice	Plzeňský kraj	87	Klatovy	49.3757	13.2601	4
+CZ	339 01	Pihovice	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Makalovy	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Koryta	Plzeňský kraj	87	Klatovy	49.3887	13.2153	4
+CZ	339 01	Kvaslice	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Chřepice	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Třebíšov	Plzeňský kraj	87	Klatovy	49.4326	13.4095	4
+CZ	339 01	Habartice	Plzeňský kraj	87	Klatovy	49.3903	13.4056	4
+CZ	339 01	Struhadlo	Plzeňský kraj	87	Klatovy	49.3896	13.1784	4
+CZ	339 01	Předslav	Plzeňský kraj	87	Klatovy	49.4475	13.3544	4
+CZ	339 01	Komošín	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+CZ	339 01	Kroměždice	Plzeňský kraj	87	Klatovy	49.4081	13.3994	4
+CZ	339 01	Dehtín	Plzeňský kraj	87	Klatovy	49.4473	13.286	4
+CZ	339 01	Balkovy	Plzeňský kraj	87	Klatovy	49.4444	13.2177	4
+CZ	339 01	Poleň	Plzeňský kraj	87	Klatovy	49.425	13.1767	4
+CZ	339 01	Měcholupy	Plzeňský kraj	87	Klatovy	49.4422	13.3747	4
+CZ	339 01	Domažličky	Plzeňský kraj	87	Klatovy	49.4203	13.3807	4
+CZ	339 01	Ostřetice	Plzeňský kraj	87	Klatovy	49.4223	13.3469	4
+CZ	340 12	Těšnice	Plzeňský kraj	87	Klatovy	49.4817	13.3093	3
+CZ	340 12	Kokšín	Plzeňský kraj	87	Klatovy	49.464	13.2872	4
+CZ	340 12	Chlumská	Plzeňský kraj	87	Klatovy	49.4695	13.2256	4
+CZ	340 12	Bezděkov	Plzeňský kraj	87	Klatovy	49.3808	13.2275	4
+CZ	340 12	Jíno	Plzeňský kraj	87	Klatovy	49.5095	13.3069	4
+CZ	340 12	Vosí	Plzeňský kraj	87	Klatovy	49.4598	13.3174	4
+CZ	340 12	Kaliště	Plzeňský kraj	87	Klatovy	49.4973	13.3338	4
+CZ	340 12	Přetín	Plzeňský kraj	87	Klatovy	49.4968	13.1866	4
+CZ	340 12	Býšov	Plzeňský kraj	87	Klatovy	49.4823	13.1884	4
+CZ	340 12	Třebýcina	Plzeňský kraj	87	Klatovy	49.4683	13.3571	4
+CZ	340 12	Kamýk	Plzeňský kraj	87	Klatovy	49.4669	13.3232	4
+CZ	340 12	Stropčice	Plzeňský kraj	87	Klatovy	49.508	13.3296	4
+CZ	340 12	Nedaničky	Plzeňský kraj	87	Klatovy	49.4652	13.3771	4
+CZ	340 12	Měčín	Plzeňský kraj	87	Klatovy	49.4801	13.4029	4
+CZ	340 12	Mezihoří	Plzeňský kraj	87	Klatovy	49.4884	13.2546	4
+CZ	340 12	Lhovice	Plzeňský kraj	87	Klatovy	49.5035	13.2679	4
+CZ	340 12	Třebýcinka	Plzeňský kraj	87	Klatovy	49.485	13.3176	4
+CZ	340 12	Kámen	Plzeňský kraj	87	Klatovy	49.4943	13.2129	4
+CZ	340 12	Trnčí	Plzeňský kraj	87	Klatovy	49.4801	13.2123	4
+CZ	340 12	Nedanice	Plzeňský kraj	87	Klatovy	49.4677	13.3868	4
+CZ	340 12	Červené Poříčí	Plzeňský kraj	87	Klatovy	49.4817	13.3093	3
+CZ	340 12	Ježovy	Plzeňský kraj	87	Klatovy	49.4911	13.2284	4
+CZ	340 12	Křenice	Plzeňský kraj	87	Klatovy	49.5027	13.2003	4
+CZ	340 12	Petrovice	Plzeňský kraj	87	Klatovy	49.4532	13.4284	4
+CZ	340 12	Hráz	Plzeňský kraj	87	Klatovy	49.4771	13.3482	4
+CZ	340 12	Bíluky	Plzeňský kraj	87	Klatovy	49.4692	13.4225	4
+CZ	340 12	Babice	Plzeňský kraj	87	Klatovy	49.4817	13.3093	3
+CZ	340 12	Zderaz	Plzeňský kraj	87	Klatovy	49.4817	13.3093	3
+CZ	340 12	Švihov	Plzeňský kraj	87	Klatovy	49.4814	13.2842	4
+CZ	340 34	Plánice	Plzeňský kraj	87	Klatovy	49.3899	13.4711	4
+CZ	340 34	Vracov	Plzeňský kraj	87	Klatovy	49.3874	13.4869	3
+CZ	340 34	Pohoří	Plzeňský kraj	87	Klatovy	49.4189	13.5289	4
+CZ	340 34	Zborovy	Plzeňský kraj	87	Klatovy	49.3811	13.5157	4
+CZ	340 34	Bližanovy	Plzeňský kraj	87	Klatovy	49.4249	13.5075	4
+CZ	340 34	Lovčice	Plzeňský kraj	87	Klatovy	49.4113	13.5111	4
+CZ	340 34	Kvasetice	Plzeňský kraj	87	Klatovy	49.4013	13.4957	4
+CZ	341 01	Olšany	Plzeňský kraj	87	Klatovy	49.4008	13.6269	4
+CZ	341 01	Nehodiv	Plzeňský kraj	87	Klatovy	49.4107	13.5564	4
+CZ	341 01	Milčice	Plzeňský kraj	87	Klatovy	49.4086	13.6049	4
+CZ	341 01	Žďár	Plzeňský kraj	87	Klatovy	49.38	13.5546	4
+CZ	341 01	Myslív	Plzeňský kraj	87	Klatovy	49.4142	13.5724	4
+CZ	341 01	Nalžovské Hory-Žďár	Plzeňský kraj	87	Klatovy	49.38	13.5546	4
+CZ	341 01	Jetenovice	Plzeňský kraj	87	Klatovy	49.3769	13.6678	4
+CZ	341 01	Kovčín	Plzeňský kraj	87	Klatovy	49.4163	13.6054	4
+CZ	341 01	Dobrotice	Plzeňský kraj	87	Klatovy	49.4	13.7167	4
+CZ	341 01	Újezd u Chanovic	Plzeňský kraj	87	Klatovy	49.4	13.7	4
+CZ	341 01	Štipoklasy	Plzeňský kraj	87	Klatovy	49.402	13.535	4
+CZ	341 01	Loužná	Plzeňský kraj	87	Klatovy	49.3961	13.5672	4
+CZ	341 01	Strážovice	Plzeňský kraj	87	Klatovy	49.3816	13.5995	4
+CZ	341 01	Kvášňovice	Plzeňský kraj	87	Klatovy	49.413	13.642	4
+CZ	341 01	Holkovice	Plzeňský kraj	87	Klatovy	49.3829	13.7053	4
+CZ	341 01	Defurovy Lažany	Plzeňský kraj	87	Klatovy	49.408	13.6773	4
+CZ	341 01	Pačejov	Plzeňský kraj	87	Klatovy	49.3879	13.6254	4
+CZ	341 01	Maňovice	Plzeňský kraj	87	Klatovy	49.393	13.6538	4
+CZ	341 01	Chanovice	Plzeňský kraj	87	Klatovy	49.4049	13.7174	4
+CZ	341 01	Černice	Plzeňský kraj	87	Klatovy	49.4185	13.6763	4
+CZ	341 01	Slatina	Plzeňský kraj	87	Klatovy	49.3878	13.7442	4
+CZ	341 42	Tajanov	Plzeňský kraj	87	Klatovy	49.4026	13.2552	4
+CZ	301 00	Valcha	Plzeňský kraj	87	Plzeň-město	49.7067	13.3316	4
+CZ	301 00	Plzeň 3-Vnitřní Město	Plzeňský kraj	87	Plzeň-město	49.6689	13.3154	3
+CZ	301 00	Doudlevce	Plzeňský kraj	87	Plzeň-město	49.7194	13.3814	4
+CZ	301 00	Radobyčice	Plzeňský kraj	87	Plzeň-město	49.6963	13.3953	4
+CZ	301 00	Jižní Předměstí	Plzeňský kraj	87	Plzeň-město	49.6689	13.3154	3
+CZ	301 00	Plzeň 3-Doudlevce	Plzeňský kraj	87	Plzeň-město	49.6689	13.3154	3
+CZ	301 00	Plzeň 2-Doudlevce	Plzeňský kraj	87	Plzeň-město	49.6689	13.3154	3
+CZ	301 00	Plzeň 4-Východní Předměstí	Plzeňský kraj	87	Plzeň-město	49.6689	13.3154	3
+CZ	301 00	Východní Předměstí	Plzeňský kraj	87	Plzeň-město	49.6689	13.3154	3
+CZ	307 00	Plzeň 2-Východní Předměstí	Plzeňský kraj	87	Plzeň-město	49.6689	13.3154	1
+CZ	310 00	Vinice-jih	Plzeňský kraj	87	Plzeň-město	49.7451	13.3339	1
+CZ	312 00	Východní Předměstí	Plzeňský kraj	87	Plzeň-město	49.7592	13.3229	3
+CZ	312 00	Bukovec	Plzeňský kraj	87	Plzeň-město	49.7704	13.4398	4
+CZ	312 00	Lobzy	Plzeňský kraj	87	Plzeň-město	49.7212	13.4285	4
+CZ	312 00	Plzeň 4-Lobzy	Plzeňský kraj	87	Plzeň-město	49.7592	13.3229	3
+CZ	312 00	Plzeň 2-Východní Předměstí	Plzeňský kraj	87	Plzeň-město	49.7592	13.3229	3
+CZ	312 00	Plzeň 4-Červený Hrádek	Plzeňský kraj	87	Plzeň-město	49.7592	13.3229	3
+CZ	312 00	Doubravka	Plzeňský kraj	87	Plzeň-město	49.7556	13.4216	4
+CZ	312 00	Plzeň 4-Doubravka	Plzeňský kraj	87	Plzeň-město	49.7592	13.3229	3
+CZ	312 00	Plzeň 2-Lobzy	Plzeňský kraj	87	Plzeň-město	49.7592	13.3229	3
+CZ	312 00	Plzeň 4-Bukovec	Plzeňský kraj	87	Plzeň-město	49.7592	13.3229	3
+CZ	312 00	Plzeň 4-Újezd	Plzeňský kraj	87	Plzeň-město	49.7592	13.3229	3
+CZ	312 00	Plzeň 3-Východní Předměstí	Plzeňský kraj	87	Plzeň-město	49.7592	13.3229	3
+CZ	312 00	Újezd	Plzeňský kraj	87	Plzeň-město	49.7585	13.4348	4
+CZ	312 00	Červený Hrádek	Plzeňský kraj	87	Plzeň-město	49.758	13.4579	4
+CZ	315 00	Plzeň 2-Božkov	Plzeňský kraj	87	Plzeň-město	49.7451	13.3339	1
+CZ	317 00	Plzeň 3-Radobyčice	Plzeňský kraj	87	Plzeň-město	49.6971	13.4162	3
+CZ	317 00	Plzeň-Černice	Plzeňský kraj	87	Plzeň-město	49.6971	13.4162	4
+CZ	317 00	Plzeň 2-Hradiště	Plzeňský kraj	87	Plzeň-město	49.6971	13.4162	3
+CZ	317 00	Plzeň 2-Koterov	Plzeňský kraj	87	Plzeň-město	49.6971	13.4162	3
+CZ	317 00	Plzeň 2-Východní Předměstí	Plzeňský kraj	87	Plzeň-město	49.6971	13.4162	3
+CZ	317 00	Východní Předměstí	Plzeňský kraj	87	Plzeň-město	49.6971	13.4162	3
+CZ	318 00	Nová Hospoda	Plzeňský kraj	87	Plzeň-město	49.7307	13.3098	4
+CZ	318 00	Plzeň 3-Nová Hospoda	Plzeňský kraj	87	Plzeň-město	49.7338	13.3203	3
+CZ	318 00	Plzeň 3-Skvrňany	Plzeňský kraj	87	Plzeň-město	49.7338	13.3203	3
+CZ	318 00	Skvrňany	Plzeňský kraj	87	Plzeň-město	49.7369	13.3309	4
+CZ	320 00	Plzeň 3-Valcha	Plzeňský kraj	87	Plzeň-město	49.7281	13.3702	1
+CZ	320 00	Plzeň 3-Jižní Předměstí	Plzeňský kraj	87	Plzeň-město	49.7281	13.3702	1
+CZ	321 00	Plzeň-Litice	Plzeňský kraj	87	Plzeň-město	49.697	13.352	4
+CZ	321 00	Litice	Plzeňský kraj	87	Plzeň-město	49.697	13.352	4
+CZ	322 00	Radčice	Plzeňský kraj	87	Plzeň-město	49.7633	13.3254	4
+CZ	322 00	Plzeň-Křimice	Plzeňský kraj	87	Plzeň-město	49.756	13.3065	4
+CZ	322 00	Křimice	Plzeňský kraj	87	Plzeň-město	49.756	13.3065	4
+CZ	322 00	Plzeň-Radčice	Plzeňský kraj	87	Plzeň-město	49.7633	13.3254	4
+CZ	323 00	Severní Předměstí	Plzeňský kraj	87	Plzeň-město	49.7732	13.3705	3
+CZ	323 00	Plzeň 1-Severní Předměstí	Plzeňský kraj	87	Plzeň-město	49.7732	13.3705	3
+CZ	323 00	Plzeň 1-Bolevec	Plzeňský kraj	87	Plzeň-město	49.7732	13.3705	3
+CZ	323 00	Plzeň 1-Vinice-jih	Plzeňský kraj	87	Plzeň-město	49.7732	13.3705	3
+CZ	323 00	Bolevec	Plzeňský kraj	87	Plzeň-město	49.7732	13.3705	4
+CZ	326 00	Plzeň 26	Plzeňský kraj	87	Plzeň-město	49.7166	13.4248	3
+CZ	326 00	Černice	Plzeňský kraj	87	Plzeň-město	49.6971	13.4162	4
+CZ	326 00	Koterov	Plzeňský kraj	87	Plzeň-město	49.7143	13.4271	4
+CZ	326 00	Božkov	Plzeňský kraj	87	Plzeň-město	49.7309	13.4188	4
+CZ	326 00	Východní Předměstí	Plzeňský kraj	87	Plzeň-město	49.7166	13.4248	3
+CZ	326 00	Hradiště	Plzeňský kraj	87	Plzeň-město	49.7102	13.3969	4
+CZ	301 00	Lhota	Plzeňský kraj	87	Plzeň-jih	49.5529	13.1535	4
+CZ	321 00	Šlovice	Plzeňský kraj	87	Plzeň-jih	49.6768	13.3498	4
+CZ	326 00	Letkov	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 01	Tymákov	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 01	Lhůta	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 01	Mokrouše	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 02	Sedlec	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 02	Starý Plzenec	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 03	Šťáhlavy	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 04	Netunice	Plzeňský kraj	87	Plzeň-jih	49.6164	13.4306	4
+CZ	332 04	Chouzovy	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 04	Losiná	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 04	Olešná	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 04	Nezvěstice	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 04	Želčany	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 04	Žákava	Plzeňský kraj	87	Plzeň-jih	49.63	13.5307	4
+CZ	332 04	Milínov	Plzeňský kraj	87	Plzeň-jih	49.6431	13.5659	4
+CZ	332 04	Vlčtejn	Plzeňský kraj	87	Plzeň-jih	49.6146	13.4957	4
+CZ	332 04	Šťáhlavice	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 04	Nezbavětice	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 04	Chlumánky	Plzeňský kraj	87	Plzeň-jih	49.6115	13.5006	4
+CZ	332 04	Nebílovy	Plzeňský kraj	87	Plzeň-jih	49.6301	13.4291	4
+CZ	332 04	Chlum	Plzeňský kraj	87	Plzeň-jih	49.6052	13.4792	4
+CZ	332 05	Chválenice	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 07	Střížovice	Plzeňský kraj	87	Plzeň-jih	49.6118	13.4584	4
+CZ	332 09	Předenice	Plzeňský kraj	87	Plzeň-jih	49.6244	13.3966	4
+CZ	332 09	Čižice	Plzeňský kraj	87	Plzeň-jih	49.6479	13.3979	4
+CZ	332 09	Štěnovický Borek	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 09	Štěnovice	Plzeňský kraj	87	Plzeň-jih	49.6705	13.3996	4
+CZ	332 09	Robčice	Plzeňský kraj	87	Plzeň-jih	49.6682	13.3706	4
+CZ	332 09	Nebílovský Borek	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+CZ	332 09	Útušice	Plzeňský kraj	87	Plzeň-jih	49.6778	13.382	4
+CZ	332 14	Chotěšov	Plzeňský kraj	87	Plzeň-jih	49.6541	13.2027	4
+CZ	333 01	Kotovice	Plzeňský kraj	87	Plzeň-jih	49.672	13.1545	4
+CZ	333 01	Lelov	Plzeňský kraj	87	Plzeň-jih	49.6197	13.1675	4
+CZ	333 01	Týnec	Plzeňský kraj	87	Plzeň-jih	49.6722	13.1949	4
+CZ	333 01	Losina	Plzeňský kraj	87	Plzeň-jih	49.6379	13.2177	4
+CZ	333 01	Střelice	Plzeňský kraj	87	Plzeň-jih	49.6305	13.1346	4
+CZ	333 01	Hoříkovice	Plzeňský kraj	87	Plzeň-jih	49.673	13.1815	4
+CZ	333 01	Nový	Plzeňský kraj	87	Plzeň-jih	49.6814	13.152	4
+CZ	333 01	Mantov	Plzeňský kraj	87	Plzeň-jih	49.6484	13.2095	4
+CZ	333 01	Záluží	Plzeňský kraj	87	Plzeň-jih	49.6783	13.1407	4
+CZ	333 01	Stod	Plzeňský kraj	87	Plzeň-jih	49.6391	13.1647	4
+CZ	333 01	Líšina	Plzeňský kraj	87	Plzeň-jih	49.6035	13.1647	4
+CZ	334 01	Zelené	Plzeňský kraj	87	Plzeň-jih	49.5366	13.3429	4
+CZ	334 01	Oplot	Plzeňský kraj	87	Plzeň-jih	49.5799	13.2742	4
+CZ	334 01	Přeštice	Plzeňský kraj	87	Plzeň-jih	49.573	13.3335	4
+CZ	334 01	Bolkov	Plzeňský kraj	87	Plzeň-jih	49.5336	13.2239	4
+CZ	334 01	Újezd	Plzeňský kraj	87	Plzeň-jih	49.5375	13.4056	4
+CZ	334 01	Plevňov	Plzeňský kraj	87	Plzeň-jih	49.5696	13.3963	4
+CZ	334 01	Otěšice	Plzeňský kraj	87	Plzeň-jih	49.544	13.2202	4
+CZ	334 01	Kucíny	Plzeňský kraj	87	Plzeň-jih	49.5614	13.37	4
+CZ	334 01	Lažany	Plzeňský kraj	87	Plzeň-jih	49.6028	13.2112	4
+CZ	334 01	Lišice	Plzeňský kraj	87	Plzeň-jih	49.6133	13.3547	4
+CZ	334 01	Zelená Hora	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	3
+CZ	334 01	Osek	Plzeňský kraj	87	Plzeň-jih	49.5971	13.4098	4
+CZ	334 01	Snopoušovy	Plzeňský kraj	87	Plzeň-jih	49.6142	13.3839	4
+CZ	334 01	Hradčany	Plzeňský kraj	87	Plzeň-jih	49.6283	13.3519	4
+CZ	334 01	Žerovice	Plzeňský kraj	87	Plzeň-jih	49.5821	13.3016	4
+CZ	334 01	Zálesí	Plzeňský kraj	87	Plzeň-jih	49.5363	13.3514	4
+CZ	334 01	Příchovice	Plzeňský kraj	87	Plzeň-jih	49.562	13.3394	4
+CZ	334 01	Soběkury	Plzeňský kraj	87	Plzeň-jih	49.5762	13.239	4
+CZ	334 01	Háje	Plzeňský kraj	87	Plzeň-jih	49.6032	13.4013	4
+CZ	334 01	Týniště	Plzeňský kraj	87	Plzeň-jih	49.5211	13.4176	4
+CZ	334 01	Vodokrty	Plzeňský kraj	87	Plzeň-jih	49.5902	13.3881	4
+CZ	334 01	Horušany	Plzeňský kraj	87	Plzeň-jih	49.5676	13.3291	3
+CZ	334 01	Zastávka	Plzeňský kraj	87	Plzeň-jih	49.5676	13.3291	3
+CZ	334 01	Libákovice	Plzeňský kraj	87	Plzeň-jih	49.5667	13.4333	4
+CZ	334 01	Dolce	Plzeňský kraj	87	Plzeň-jih	49.5529	13.3934	4
+CZ	334 01	Skočice	Plzeňský kraj	87	Plzeň-jih	49.56	13.298	4
+CZ	334 01	Přestavlky	Plzeňský kraj	87	Plzeň-jih	49.5998	13.2444	4
+CZ	334 01	Dlouhá Louka	Plzeňský kraj	87	Plzeň-jih	49.5412	13.2818	4
+CZ	334 01	Černotín	Plzeňský kraj	87	Plzeň-jih	49.6186	13.2386	4
+CZ	334 01	Knihy	Plzeňský kraj	87	Plzeň-jih	49.5901	13.403	4
+CZ	334 01	Vlčí	Plzeňský kraj	87	Plzeň-jih	49.5119	13.3602	4
+CZ	334 01	Krasavce	Plzeňský kraj	87	Plzeň-jih	49.5987	13.3708	4
+CZ	334 01	Horní Lukavice	Plzeňský kraj	87	Plzeň-jih	49.6123	13.327	4
+CZ	334 01	Radkovice	Plzeňský kraj	87	Plzeň-jih	49.55	13.3667	4
+CZ	334 41	Vstiš	Plzeňský kraj	87	Plzeň-jih	49.6446	13.2483	4
+CZ	334 41	Vodní Újezd	Plzeňský kraj	87	Plzeň-jih	49.6575	13.2575	4
+CZ	334 41	Dobřany	Plzeňský kraj	87	Plzeň-jih	49.6548	13.2931	4
+CZ	334 41	Nová Ves	Plzeňský kraj	87	Plzeň-jih	49.4993	13.3812	4
+CZ	334 42	Chlumčany	Plzeňský kraj	87	Plzeň-jih	49.6326	13.3132	4
+CZ	334 43	Dnešice	Plzeňský kraj	87	Plzeň-jih	49.6048	13.2645	4
+CZ	334 44	Dolní Lukavice	Plzeňský kraj	87	Plzeň-jih	49.6019	13.3442	4
+CZ	334 45	Řenče	Plzeňský kraj	87	Plzeň-jih	49.5799	13.4145	4
+CZ	334 52	Újezdec	Plzeňský kraj	87	Plzeň-jih	49.5166	13.1984	4
+CZ	334 52	Čelákovy	Plzeňský kraj	87	Plzeň-jih	49.5889	13.1724	4
+CZ	334 52	Zemětice	Plzeňský kraj	87	Plzeň-jih	49.5784	13.1863	4
+CZ	334 52	Kloušov	Plzeňský kraj	87	Plzeň-jih	49.5474	13.1802	4
+CZ	334 52	Merklín	Plzeňský kraj	87	Plzeň-jih	49.5604	13.1979	4
+CZ	334 52	Buková	Plzeňský kraj	87	Plzeň-jih	49.5374	13.1588	4
+CZ	334 52	Lhota	Plzeňský kraj	87	Plzeň-jih	49.5529	13.1535	4
+CZ	334 52	Ptenín	Plzeňský kraj	87	Plzeň-jih	49.5315	13.185	4
+CZ	334 52	Chalupy	Plzeňský kraj	87	Plzeň-jih	49.5885	13.193	4
+CZ	334 53	Roupov	Plzeňský kraj	87	Plzeň-jih	49.5385	13.2489	4
+CZ	334 54	Lužany	Plzeňský kraj	87	Plzeň-jih	49.5466	13.3157	4
+CZ	334 55	Horšice	Plzeňský kraj	87	Plzeň-jih	49.5315	13.3862	4
+CZ	335 01	Bezděkovec	Plzeňský kraj	87	Plzeň-jih	49.4611	13.6419	4
+CZ	335 01	Prádlo	Plzeňský kraj	87	Plzeň-jih	49.5034	13.5414	4
+CZ	335 01	Nová Ves u Nepomuka	Plzeňský kraj	87	Plzeň-jih	49.4842	13.5946	3
+CZ	335 01	Polánka	Plzeňský kraj	87	Plzeň-jih	49.4357	13.5555	4
+CZ	335 01	Vojovice	Plzeňský kraj	87	Plzeň-jih	49.4643	13.504	4
+CZ	335 01	Nepomuk	Plzeňský kraj	87	Plzeň-jih	49.4862	13.5823	4
+CZ	335 01	Starý Smolivec	Plzeňský kraj	87	Plzeň-jih	49.5264	13.7499	4
+CZ	335 01	Třebčice	Plzeňský kraj	87	Plzeň-jih	49.4834	13.6121	4
+CZ	335 01	Klikařov	Plzeňský kraj	87	Plzeň-jih	49.4517	13.5076	4
+CZ	335 01	Nová Ves	Plzeňský kraj	87	Plzeň-jih	49.4655	13.5364	4
+CZ	335 01	Čepinec	Plzeňský kraj	87	Plzeň-jih	49.468	13.4842	4
+CZ	335 01	Čmelíny	Plzeňský kraj	87	Plzeň-jih	49.4888	13.6545	4
+CZ	335 01	Soběsuky	Plzeňský kraj	87	Plzeň-jih	49.4617	13.5481	4
+CZ	335 01	Klášter	Plzeňský kraj	87	Plzeň-jih	49.5019	13.5767	4
+CZ	335 01	Maňovice	Plzeňský kraj	87	Plzeň-jih	49.4533	13.5985	4
+CZ	335 01	Mileč	Plzeňský kraj	87	Plzeň-jih	49.4695	13.6044	4
+CZ	335 01	Mladý Smolivec	Plzeňský kraj	87	Plzeň-jih	49.5063	13.7353	4
+CZ	335 01	Kozlovice	Plzeňský kraj	87	Plzeň-jih	49.465	13.5828	4
+CZ	335 01	Kramolín	Plzeňský kraj	87	Plzeň-jih	49.4461	13.577	4
+CZ	335 01	Chlumy	Plzeňský kraj	87	Plzeň-jih	49.4378	13.6386	4
+CZ	335 01	Srby	Plzeňský kraj	87	Plzeň-jih	49.5189	13.6033	4
+CZ	335 01	Liškov	Plzeňský kraj	87	Plzeň-jih	49.5047	13.6706	4
+CZ	335 01	Radochovy	Plzeňský kraj	87	Plzeň-jih	49.454	13.4787	4
+CZ	335 01	Tojice	Plzeňský kraj	87	Plzeň-jih	49.4925	13.6265	4
+CZ	335 01	Podhůří	Plzeňský kraj	87	Plzeň-jih	49.4667	13.6667	4
+CZ	335 01	Březí	Plzeňský kraj	87	Plzeň-jih	49.5017	13.4657	4
+CZ	335 01	Kotouň	Plzeňský kraj	87	Plzeň-jih	49.4515	13.6776	4
+CZ	335 01	Jarov	Plzeňský kraj	87	Plzeň-jih	49.5211	13.5076	4
+CZ	335 01	Želvice	Plzeňský kraj	87	Plzeň-jih	49.4661	13.6292	4
+CZ	335 01	Radošice	Plzeňský kraj	87	Plzeň-jih	49.5339	13.7258	4
+CZ	335 01	Novotníky	Plzeňský kraj	87	Plzeň-jih	49.4976	13.5357	4
+CZ	335 01	Víska	Plzeňský kraj	87	Plzeň-jih	49.4891	13.6609	4
+CZ	335 01	Sedliště	Plzeňský kraj	87	Plzeň-jih	49.5275	13.6322	4
+CZ	335 01	Partoltice	Plzeňský kraj	87	Plzeň-jih	49.4559	13.4688	4
+CZ	335 01	Měrčín	Plzeňský kraj	87	Plzeň-jih	49.5199	13.6832	4
+CZ	335 01	Kokořov	Plzeňský kraj	87	Plzeň-jih	49.4988	13.5041	4
+CZ	335 01	Čečovice	Plzeňský kraj	87	Plzeň-jih	49.5237	13.6588	4
+CZ	335 01	Budislavice	Plzeňský kraj	87	Plzeň-jih	49.5057	13.7144	4
+CZ	335 01	Zhůř	Plzeňský kraj	87	Plzeň-jih	49.5333	13.5167	4
+CZ	335 01	Záhoří	Plzeňský kraj	87	Plzeň-jih	49.4586	13.6195	4
+CZ	335 01	Mohelnice	Plzeňský kraj	87	Plzeň-jih	49.4808	13.6417	4
+CZ	335 03	Dvorec	Plzeňský kraj	87	Plzeň-jih	49.4956	13.6047	4
+CZ	335 41	Vrčeň	Plzeňský kraj	87	Plzeň-jih	49.508	13.6189	4
+CZ	335 43	Dožice	Plzeňský kraj	87	Plzeň-jih	49.5232	13.7037	4
+CZ	335 44	Životice	Plzeňský kraj	87	Plzeň-jih	49.4665	13.6852	4
+CZ	335 44	Chloumek	Plzeňský kraj	87	Plzeň-jih	49.4859	13.7258	4
+CZ	335 44	Kladrubce	Plzeňský kraj	87	Plzeň-jih	49.4833	13.6833	4
+CZ	335 44	Přebudov	Plzeňský kraj	87	Plzeň-jih	49.4952	13.6959	4
+CZ	335 44	Bezděkov	Plzeňský kraj	87	Plzeň-jih	49.415	13.7403	4
+CZ	335 44	Újezd u Kasejovic	Plzeňský kraj	87	Plzeň-jih	49.4775	13.7457	4
+CZ	335 44	Polánka	Plzeňský kraj	87	Plzeň-jih	49.4531	13.7268	4
+CZ	335 44	Kasejovice	Plzeňský kraj	87	Plzeň-jih	49.4627	13.7406	4
+CZ	335 44	Řesanice	Plzeňský kraj	87	Plzeň-jih	49.4406	13.7112	4
+CZ	335 44	Nezdřev	Plzeňský kraj	87	Plzeň-jih	49.4266	13.7281	4
+CZ	335 46	Oselce	Plzeňský kraj	87	Plzeň-jih	49.4372	13.6728	4
+CZ	335 47	Nekvasovy	Plzeňský kraj	87	Plzeň-jih	49.4346	13.6257	4
+CZ	335 51	Měcholupy	Plzeňský kraj	87	Plzeň-jih	49.5195	13.5326	4
+CZ	335 54	Žinkovy	Plzeňský kraj	87	Plzeň-jih	49.4834	13.4894	4
+CZ	335 55	Neurazy	Plzeňský kraj	87	Plzeň-jih	49.441	13.5156	4
+CZ	335 61	Karlov	Plzeňský kraj	87	Plzeň-jih	49.6017	13.584	4
+CZ	335 61	Těnovice	Plzeňský kraj	87	Plzeň-jih	49.625	13.6314	4
+CZ	335 61	Hořehledy	Plzeňský kraj	87	Plzeň-jih	49.6086	13.6469	4
+CZ	335 61	Struhaře	Plzeňský kraj	87	Plzeň-jih	49.59	13.5993	4
+CZ	335 61	Lučiště	Plzeňský kraj	87	Plzeň-jih	49.6366	13.6535	4
+CZ	335 61	Vlkov	Plzeňský kraj	87	Plzeň-jih	49.6213	13.5762	4
+CZ	335 61	Spálené Poříčí	Plzeňský kraj	87	Plzeň-jih	49.6137	13.6056	4
+CZ	335 61	Záluží	Plzeňský kraj	87	Plzeň-jih	49.6284	13.6415	4
+CZ	335 61	Lipnice	Plzeňský kraj	87	Plzeň-jih	49.6346	13.6015	4
+CZ	335 62	Borovno	Plzeňský kraj	87	Plzeň-jih	49.622	13.6904	4
+CZ	335 63	Nechanice	Plzeňský kraj	87	Plzeň-jih	49.5817	13.6378	4
+CZ	335 63	Železný Újezd	Plzeňský kraj	87	Plzeň-jih	49.5608	13.6727	4
+CZ	335 63	Chynín	Plzeňský kraj	87	Plzeň-jih	49.5591	13.7102	4
+CZ	335 63	Nové Mitrovice	Plzeňský kraj	87	Plzeň-jih	49.5796	13.6836	4
+CZ	335 63	Planiny	Plzeňský kraj	87	Plzeň-jih	49.6038	13.6915	4
+CZ	335 63	Číčov	Plzeňský kraj	87	Plzeň-jih	49.6298	13.685	4
+CZ	335 63	Přešín	Plzeňský kraj	87	Plzeň-jih	49.5597	13.6477	4
+CZ	335 63	Hořice	Plzeňský kraj	87	Plzeň-jih	49.6354	13.6975	4
+CZ	335 63	Mítov	Plzeňský kraj	87	Plzeň-jih	49.5922	13.6685	4
+CZ	335 63	Zahrádka	Plzeňský kraj	87	Plzeň-jih	49.5339	13.6621	4
+CZ	335 63	Míšov	Plzeňský kraj	87	Plzeň-jih	49.6197	13.7283	4
+CZ	335 64	Čížkov	Plzeňský kraj	87	Plzeň-jih	49.5404	13.6834	4
+CZ	336 01	Skašov	Plzeňský kraj	87	Plzeň-jih	49.5105	13.4314	4
+CZ	336 01	Hradišťská Lhotka	Plzeňský kraj	87	Plzeň-jih	49.5662	13.5865	4
+CZ	336 01	Únětice	Plzeňský kraj	87	Plzeň-jih	49.5843	13.47	4
+CZ	336 01	Hradiště	Plzeňský kraj	87	Plzeň-jih	49.5775	13.5425	4
+CZ	336 01	Zdemyslice	Plzeňský kraj	87	Plzeň-jih	49.607	13.5198	4
+CZ	336 01	Louňová	Plzeňský kraj	87	Plzeň-jih	49.5625	13.6095	4
+CZ	336 01	Myť	Plzeňský kraj	87	Plzeň-jih	49.5518	13.5723	4
+CZ	336 01	Kbelnice	Plzeňský kraj	87	Plzeň-jih	49.5417	13.4406	4
+CZ	336 01	Žďár	Plzeňský kraj	87	Plzeň-jih	49.5544	13.5822	4
+CZ	336 01	Stará Huť	Plzeňský kraj	87	Plzeň-jih	49.5649	13.5552	4
+CZ	336 01	Štítov	Plzeňský kraj	87	Plzeň-jih	49.6013	13.5683	4
+CZ	336 01	Ždírec	Plzeňský kraj	87	Plzeň-jih	49.5538	13.5721	4
+CZ	336 01	Chocenická Lhota	Plzeňský kraj	87	Plzeň-jih	49.5691	13.5055	4
+CZ	336 01	Hradišťský Újezd	Plzeňský kraj	87	Plzeň-jih	49.5722	13.5797	4
+CZ	336 01	Bzí	Plzeňský kraj	87	Plzeň-jih	49.5466	13.4883	4
+CZ	336 01	Letiny	Plzeňský kraj	87	Plzeň-jih	49.5399	13.4553	4
+CZ	336 01	Chocenický Újezd	Plzeňský kraj	87	Plzeň-jih	49.5686	13.4801	4
+CZ	336 01	Komorno	Plzeňský kraj	87	Plzeň-jih	49.5715	13.5216	4
+CZ	336 01	Smederov	Plzeňský kraj	87	Plzeň-jih	49.561	13.5794	4
+CZ	336 01	Kotousov	Plzeňský kraj	87	Plzeň-jih	49.556	13.5101	4
+CZ	336 01	Blovice	Plzeňský kraj	87	Plzeň-jih	49.5822	13.5401	4
+CZ	336 01	Vlčice	Plzeňský kraj	87	Plzeň-jih	49.5704	13.5458	4
+CZ	336 01	Drahkov	Plzeňský kraj	87	Plzeň-jih	49.5572	13.4724	4
+CZ	336 01	Bohušov	Plzeňský kraj	87	Plzeň-jih	49.5625	13.5239	3
+CZ	336 01	Seč	Plzeňský kraj	87	Plzeň-jih	49.588	13.5049	4
+CZ	336 01	Svárkov	Plzeňský kraj	87	Plzeň-jih	49.519	13.4688	4
+CZ	336 01	Chocenice	Plzeňský kraj	87	Plzeň-jih	49.5475	13.52	4
+CZ	340 12	Nová Ves	Plzeňský kraj	87	Plzeň-jih	49.4993	13.3812	4
+CZ	340 12	Malinec	Plzeňský kraj	87	Plzeň-jih	49.4856	13.3735	4
+CZ	340 12	Mečkov	Plzeňský kraj	87	Plzeň-jih	49.4823	13.364	4
+CZ	340 12	Kbel	Plzeňský kraj	87	Plzeň-jih	49.4937	13.3656	4
+CZ	330 01	Kyšice	Plzeňský kraj	87	Plzeň-sever	49.8962	13.284	4
+CZ	330 02	Dýšina	Plzeňský kraj	87	Plzeň-sever	49.8962	13.284	4
+CZ	330 02	Nová Huť	Plzeňský kraj	87	Plzeň-sever	49.8962	13.284	4
+CZ	330 03	Chrást	Plzeňský kraj	87	Plzeň-sever	49.8962	13.284	4
+CZ	330 04	Hromnice	Plzeňský kraj	87	Plzeň-sever	49.8491	13.4415	4
+CZ	330 05	Dobříč	Plzeňský kraj	87	Plzeň-sever	49.8846	13.4684	4
+CZ	330 07	Druztová	Plzeňský kraj	87	Plzeň-sever	49.7974	13.4487	4
+CZ	330 08	Senec	Plzeňský kraj	87	Plzeň-sever	49.8003	13.4186	4
+CZ	330 08	Zruč	Plzeňský kraj	87	Plzeň-sever	49.8068	13.4247	4
+CZ	330 11	Chotiná	Plzeňský kraj	87	Plzeň-sever	49.8544	13.4851	4
+CZ	330 11	Habrová	Plzeňský kraj	87	Plzeň-sever	49.807	13.4832	4
+CZ	330 11	Kostelec	Plzeňský kraj	87	Plzeň-sever	49.8336	13.5098	4
+CZ	330 11	Nevřeň	Plzeňský kraj	87	Plzeň-sever	49.8228	13.2749	4
+CZ	330 11	Nynice	Plzeňský kraj	87	Plzeň-sever	49.8458	13.5111	4
+CZ	330 11	Příšov	Plzeňský kraj	87	Plzeň-sever	49.8117	13.3041	4
+CZ	330 11	Nadryby	Plzeňský kraj	87	Plzeň-sever	49.8207	13.5245	4
+CZ	330 11	Kokořov	Plzeňský kraj	87	Plzeň-sever	49.8372	13.2681	4
+CZ	330 11	Záluží	Plzeňský kraj	87	Plzeň-sever	49.8146	13.3728	4
+CZ	330 11	Planá	Plzeňský kraj	87	Plzeň-sever	49.8567	13.5174	4
+CZ	330 11	Stýskaly	Plzeňský kraj	87	Plzeň-sever	49.8399	13.2969	4
+CZ	330 11	Česká Bříza	Plzeňský kraj	87	Plzeň-sever	49.8284	13.4297	4
+CZ	330 11	Třemošná	Plzeňský kraj	87	Plzeň-sever	49.8158	13.395	4
+CZ	330 11	Tatiná	Plzeňský kraj	87	Plzeň-sever	49.8486	13.2997	4
+CZ	330 11	Žichlice	Plzeňský kraj	87	Plzeň-sever	49.8398	13.4587	4
+CZ	330 11	Žilov	Plzeňský kraj	87	Plzeň-sever	49.84	13.3132	4
+CZ	330 11	Dolany	Plzeňský kraj	87	Plzeň-sever	49.8078	13.4724	4
+CZ	330 12	Horní Bříza	Plzeňský kraj	87	Plzeň-sever	49.8401	13.3556	4
+CZ	330 13	Trnová	Plzeňský kraj	87	Plzeň-sever	49.861	13.3239	4
+CZ	330 13	Krašovice	Plzeňský kraj	87	Plzeň-sever	49.8723	13.3052	4
+CZ	330 14	Ledce	Plzeňský kraj	87	Plzeň-sever	49.8216	13.3284	4
+CZ	330 16	Všeruby	Plzeňský kraj	87	Plzeň-sever	49.8417	13.2294	4
+CZ	330 17	Chotíkov	Plzeňský kraj	87	Plzeň-sever	49.7929	13.3177	4
+CZ	330 21	Líně	Plzeňský kraj	87	Plzeň-sever	49.6947	13.2569	4
+CZ	330 22	Zbůch	Plzeňský kraj	87	Plzeň-sever	49.6784	13.2256	4
+CZ	330 23	Přehýšov	Plzeňský kraj	87	Plzeň-sever	49.7026	13.1268	4
+CZ	330 23	Kamenný Újezd	Plzeňský kraj	87	Plzeň-sever	49.7214	13.1836	4
+CZ	330 23	Myslinka	Plzeňský kraj	87	Plzeň-sever	49.748	13.219	4
+CZ	330 23	Kbelany	Plzeňský kraj	87	Plzeň-sever	49.7323	13.1263	4
+CZ	330 23	Doubrava	Plzeňský kraj	87	Plzeň-sever	49.7456	13.1895	4
+CZ	330 23	Vochov	Plzeňský kraj	87	Plzeň-sever	49.757	13.2786	4
+CZ	330 23	Rochlov	Plzeňský kraj	87	Plzeň-sever	49.7307	13.1459	4
+CZ	330 23	Nýřany	Plzeňský kraj	87	Plzeň-sever	49.7115	13.2118	4
+CZ	330 23	Červený Újezd	Plzeňský kraj	87	Plzeň-sever	49.6824	13.2449	4
+CZ	330 23	Úherce	Plzeňský kraj	87	Plzeň-sever	49.7014	13.2137	4
+CZ	330 25	Blatnice	Plzeňský kraj	87	Plzeň-sever	49.7197	13.156	4
+CZ	330 26	Tlučná	Plzeňský kraj	87	Plzeň-sever	49.7243	13.2353	4
+CZ	330 27	Vejprnice	Plzeňský kraj	87	Plzeň-sever	49.7299	13.2763	4
+CZ	330 32	Kozolupy	Plzeňský kraj	87	Plzeň-sever	49.7638	13.2521	4
+CZ	330 32	Bdeněves	Plzeňský kraj	87	Plzeň-sever	49.7695	13.2352	4
+CZ	330 33	Rájov	Plzeňský kraj	87	Plzeň-sever	49.785	13.143	4
+CZ	330 33	Město Touškov	Plzeňský kraj	87	Plzeň-sever	49.7759	13.2511	4
+CZ	330 33	Čeminy	Plzeňský kraj	87	Plzeň-sever	49.8	13.2531	4
+CZ	330 33	Kůští	Plzeňský kraj	87	Plzeň-sever	49.8	13.2833	4
+CZ	330 33	Jezná	Plzeňský kraj	87	Plzeň-sever	49.7758	13.1457	4
+CZ	330 33	Plešnice	Plzeňský kraj	87	Plzeň-sever	49.774	13.1767	4
+CZ	330 33	Hracholusky	Plzeňský kraj	87	Plzeň-sever	49.7822	13.1588	4
+CZ	330 33	Újezd nade Mží	Plzeňský kraj	87	Plzeň-sever	49.7887	13.1951	4
+CZ	330 33	Kníje	Plzeňský kraj	87	Plzeň-sever	49.7595	13.1705	4
+CZ	330 33	Dolní Vlkýš	Plzeňský kraj	87	Plzeň-sever	49.8962	13.284	4
+CZ	330 33	Nová Jezná	Plzeňský kraj	87	Plzeň-sever	49.7813	13.207	3
+CZ	330 33	Malesice	Plzeňský kraj	87	Plzeň-sever	49.8962	13.284	4
+CZ	330 34	Úlice	Plzeňský kraj	87	Plzeň-sever	49.7608	13.1482	4
+CZ	330 35	Chrančovice	Plzeňský kraj	87	Plzeň-sever	49.8467	13.156	4
+CZ	330 35	Popovice	Plzeňský kraj	87	Plzeň-sever	49.8549	13.1663	4
+CZ	330 35	Lipno	Plzeňský kraj	87	Plzeň-sever	49.8089	13.1731	4
+CZ	330 35	Náklov	Plzeňský kraj	87	Plzeň-sever	49.8354	13.1732	4
+CZ	330 35	Lípa	Plzeňský kraj	87	Plzeň-sever	49.8641	13.1483	4
+CZ	330 35	Luhov	Plzeňský kraj	87	Plzeň-sever	49.8149	13.1435	4
+CZ	330 35	Podmokly	Plzeňský kraj	87	Plzeň-sever	49.8676	13.1791	4
+CZ	330 35	Klenovice	Plzeňský kraj	87	Plzeň-sever	49.8557	13.185	4
+CZ	330 35	Kunějovice	Plzeňský kraj	87	Plzeň-sever	49.862	13.2369	4
+CZ	330 35	Hunčice	Plzeňský kraj	87	Plzeň-sever	49.8358	13.2035	4
+CZ	330 35	Mostice	Plzeňský kraj	87	Plzeň-sever	49.8772	13.2179	4
+CZ	330 35	Písek	Plzeňský kraj	87	Plzeň-sever	49.8105	13.1878	4
+CZ	330 35	Chrástov	Plzeňský kraj	87	Plzeň-sever	49.8336	13.1459	4
+CZ	330 35	Třebobuz	Plzeňský kraj	87	Plzeň-sever	49.8166	13.1621	4
+CZ	330 35	Radimovice	Plzeňský kraj	87	Plzeň-sever	49.8516	13.2042	4
+CZ	330 35	Zahrádka	Plzeňský kraj	87	Plzeň-sever	49.8807	13.2116	4
+CZ	330 35	Líšťany	Plzeňský kraj	87	Plzeň-sever	49.8431	13.1828	3
+CZ	330 35	Košetice	Plzeňský kraj	87	Plzeň-sever	49.8167	13.2141	4
+CZ	330 36	Březí	Plzeňský kraj	87	Plzeň-sever	49.843	13.1306	4
+CZ	330 38	Hůrky	Plzeňský kraj	87	Plzeň-sever	49.8833	13.1833	4
+CZ	330 38	Úněšov	Plzeňský kraj	87	Plzeň-sever	49.8826	13.1492	4
+CZ	330 38	Čbán	Plzeňský kraj	87	Plzeň-sever	49.907	13.1468	4
+CZ	331 01	Babina	Plzeňský kraj	87	Plzeň-sever	49.9374	13.4291	4
+CZ	331 01	Hvozd	Plzeňský kraj	87	Plzeň-sever	49.9397	13.2631	4
+CZ	331 01	Dražeň	Plzeňský kraj	87	Plzeň-sever	49.9268	13.2879	4
+CZ	331 01	Plasy	Plzeňský kraj	87	Plzeň-sever	49.9345	13.3904	4
+CZ	331 01	Korýtka	Plzeňský kraj	87	Plzeň-sever	49.9435	13.3247	4
+CZ	331 01	Horní Hradiště	Plzeňský kraj	87	Plzeň-sever	49.9572	13.3749	4
+CZ	331 01	Nebřeziny	Plzeňský kraj	87	Plzeň-sever	49.9206	13.4137	4
+CZ	331 01	Lomnička	Plzeňský kraj	87	Plzeň-sever	49.9174	13.3078	4
+CZ	331 01	Vrážné	Plzeňský kraj	87	Plzeň-sever	49.9496	13.3319	4
+CZ	331 01	Žebnice	Plzeňský kraj	87	Plzeň-sever	49.9572	13.3942	4
+CZ	331 01	Hodoviz	Plzeňský kraj	87	Plzeň-sever	49.9559	13.2769	4
+CZ	331 01	Pláně	Plzeňský kraj	87	Plzeň-sever	49.9502	13.3083	4
+CZ	331 41	Strážiště	Plzeňský kraj	87	Plzeň-sever	49.9906	13.3284	4
+CZ	331 41	Ondřejov	Plzeňský kraj	87	Plzeň-sever	49.9666	13.339	4
+CZ	331 41	Slatina	Plzeňský kraj	87	Plzeň-sever	49.9845	13.6339	4
+CZ	331 41	Řemešín	Plzeňský kraj	87	Plzeň-sever	49.9946	13.3884	4
+CZ	331 41	Kočín	Plzeňský kraj	87	Plzeň-sever	49.9304	13.4761	4
+CZ	331 41	Brodeslavy	Plzeňský kraj	87	Plzeň-sever	49.9537	13.557	4
+CZ	331 41	Křečov	Plzeňský kraj	87	Plzeň-sever	49.9735	13.3238	4
+CZ	331 41	Kozojedy	Plzeňský kraj	87	Plzeň-sever	49.9312	13.5424	4
+CZ	331 41	Všehrdy	Plzeňský kraj	87	Plzeň-sever	49.9637	13.5851	4
+CZ	331 41	Kralovice	Plzeňský kraj	87	Plzeň-sever	49.9819	13.4875	4
+CZ	331 41	Lhota	Plzeňský kraj	87	Plzeň-sever	49.8962	13.284	4
+CZ	331 41	Mladotice	Plzeňský kraj	87	Plzeň-sever	49.9852	13.3644	4
+CZ	331 41	Hadačka	Plzeňský kraj	87	Plzeň-sever	49.9644	13.4518	4
+CZ	331 41	Rakolusky	Plzeňský kraj	87	Plzeň-sever	49.9249	13.5966	4
+CZ	331 41	Výrov	Plzeňský kraj	87	Plzeň-sever	49.9617	13.4626	4
+CZ	331 41	Trojany	Plzeňský kraj	87	Plzeň-sever	49.9841	13.405	4
+CZ	331 41	Břízsko	Plzeňský kraj	87	Plzeň-sever	49.9059	13.5197	4
+CZ	331 41	Bukovina	Plzeňský kraj	87	Plzeň-sever	49.991	13.411	4
+CZ	331 41	Studená	Plzeňský kraj	87	Plzeň-sever	49.9606	13.643	4
+CZ	331 41	Buček	Plzeňský kraj	87	Plzeň-sever	49.953	13.5226	4
+CZ	331 41	Štichovice	Plzeňský kraj	87	Plzeň-sever	49.9778	13.3028	4
+CZ	331 41	Mariánský Týnec	Plzeňský kraj	87	Plzeň-sever	49.9859	13.465	4
+CZ	331 41	Lednice	Plzeňský kraj	87	Plzeň-sever	49.9426	13.5154	4
+CZ	331 41	Hlince	Plzeňský kraj	87	Plzeň-sever	49.9482	13.625	4
+CZ	331 41	Chříč	Plzeňský kraj	87	Plzeň-sever	49.9718	13.6459	4
+CZ	331 41	Kopidlo	Plzeňský kraj	87	Plzeň-sever	49.9432	13.4644	4
+CZ	331 41	Robčice	Plzeňský kraj	87	Plzeň-sever	49.9015	13.5354	4
+CZ	331 41	Hedčany	Plzeňský kraj	87	Plzeň-sever	49.987	13.5722	4
+CZ	331 41	Borek	Plzeňský kraj	87	Plzeň-sever	49.9185	13.5184	4
+CZ	331 41	Holovousy	Plzeňský kraj	87	Plzeň-sever	49.9679	13.6147	4
+CZ	331 41	Hodyně	Plzeňský kraj	87	Plzeň-sever	49.9613	13.531	4
+CZ	331 41	Dřevec	Plzeňský kraj	87	Plzeň-sever	49.9703	13.5403	4
+CZ	331 41	Černíkovice	Plzeňský kraj	87	Plzeň-sever	49.9754	13.5669	4
+CZ	331 41	Bohy	Plzeňský kraj	87	Plzeň-sever	49.9379	13.5757	4
+CZ	331 44	Kožlany	Plzeňský kraj	87	Plzeň-sever	49.9939	13.5411	4
+CZ	331 51	Dolní Hradiště	Plzeňský kraj	87	Plzeň-sever	49.9137	13.4962	4
+CZ	331 51	Kaceřov	Plzeňský kraj	87	Plzeň-sever	49.8706	13.5127	4
+CZ	331 51	Rybnice	Plzeňský kraj	87	Plzeň-sever	49.9083	13.3737	4
+CZ	331 51	Kaznějov	Plzeňský kraj	87	Plzeň-sever	49.8931	13.3829	4
+CZ	331 51	Jarov	Plzeňský kraj	87	Plzeň-sever	49.8725	13.4743	4
+CZ	331 51	Čívice	Plzeňský kraj	87	Plzeň-sever	49.8831	13.5129	4
+CZ	331 51	Obora	Plzeňský kraj	87	Plzeň-sever	49.8895	13.4136	4
+CZ	331 51	Koryta	Plzeňský kraj	87	Plzeň-sever	49.9005	13.4748	4
+CZ	331 52	Lhotka	Plzeňský kraj	87	Plzeň-sever	49.8726	13.2478	4
+CZ	331 52	Nekmíř	Plzeňský kraj	87	Plzeň-sever	49.8581	13.2631	4
+CZ	331 52	Líté	Plzeňský kraj	87	Plzeň-sever	49.9136	13.2607	4
+CZ	331 52	Tlucná	Plzeňský kraj	87	Plzeň-sever	49.8794	13.2851	4
+CZ	331 52	Dolní Bělá	Plzeňský kraj	87	Plzeň-sever	49.8962	13.2733	4
+CZ	331 52	Horní Bělá	Plzeňský kraj	87	Plzeň-sever	49.889	13.2641	4
+CZ	331 52	Bučí	Plzeňský kraj	87	Plzeň-sever	49.8852	13.3028	4
+CZ	331 52	Hubenov	Plzeňský kraj	87	Plzeň-sever	49.8866	13.24	4
+CZ	331 52	Loza	Plzeňský kraj	87	Plzeň-sever	49.8938	13.2904	4
+CZ	331 52	Mrtník	Plzeňský kraj	87	Plzeň-sever	49.8954	13.3122	4
+CZ	331 52	Spankov	Plzeňský kraj	87	Plzeň-sever	49.913	13.2302	4
+CZ	331 62	Manětín	Plzeňský kraj	87	Plzeň-sever	49.9918	13.2332	4
+CZ	331 62	Nečtiny	Plzeňský kraj	87	Plzeň-sever	49.9748	13.1646	4
+CZ	331 62	Plachtín	Plzeňský kraj	87	Plzeň-sever	49.9568	13.1553	4
+CZ	331 62	Březín	Plzeňský kraj	87	Plzeň-sever	49.9622	13.134	4
+CZ	331 62	Doubravice	Plzeňský kraj	87	Plzeň-sever	49.9897	13.1644	4
+CZ	331 62	Vladměřice	Plzeňský kraj	87	Plzeň-sever	49.9747	13.2602	4
+CZ	331 62	Hrad Nečtiny	Plzeňský kraj	87	Plzeň-sever	49.9568	13.1553	4
+CZ	331 62	Leopoldov	Plzeňský kraj	87	Plzeň-sever	49.9763	13.1332	4
+CZ	331 62	Česká Doubravice	Plzeňský kraj	87	Plzeň-sever	49.9806	13.2758	4
+CZ	331 62	Nové Městečko	Plzeňský kraj	87	Plzeň-sever	49.9604	13.1637	4
+CZ	331 62	Újezd	Plzeňský kraj	87	Plzeň-sever	49.9993	13.191	4
+CZ	331 62	Lešovice	Plzeňský kraj	87	Plzeň-sever	49.9885	13.193	4
+CZ	331 62	Lipí	Plzeňský kraj	87	Plzeň-sever	49.9682	13.2251	4
+CZ	331 41	Bujesily	Plzeňský kraj	87	Rokycany	49.9146	13.5744	4
+CZ	331 41	Liblín	Plzeňský kraj	87	Rokycany	49.9168	13.5442	4
+CZ	337 01	Nové Město	Plzeňský kraj	87	Rokycany	49.7498	13.6373	3
+CZ	337 01	Pavlovsko	Plzeňský kraj	87	Rokycany	49.7193	13.6666	4
+CZ	337 01	Plzeňské Předměstí	Plzeňský kraj	87	Rokycany	49.7498	13.6373	3
+CZ	337 01	Rokycany (Střed)	Plzeňský kraj	87	Rokycany	49.7498	13.6373	3
+CZ	337 01	Veselá	Plzeňský kraj	87	Rokycany	49.6951	13.6028	4
+CZ	337 01	Medový Újezd	Plzeňský kraj	87	Rokycany	49.7738	13.7191	4
+CZ	337 01	Kařízek (dolní část)	Plzeňský kraj	87	Rokycany	49.7498	13.6373	3
+CZ	337 01	Rokycany	Plzeňský kraj	87	Rokycany	49.7427	13.5946	4
+CZ	337 01	Hůrky	Plzeňský kraj	87	Rokycany	49.7459	13.6831	4
+CZ	337 01	Kamenný Újezd	Plzeňský kraj	87	Rokycany	49.7237	13.6188	4
+CZ	337 01	Litohlavy	Plzeňský kraj	87	Rokycany	49.7664	13.5646	4
+CZ	337 01	Lhota pod Radčem	Plzeňský kraj	87	Rokycany	49.8274	13.7107	4
+CZ	337 01	Těškov	Plzeňský kraj	87	Rokycany	49.8022	13.698	4
+CZ	337 01	Raková	Plzeňský kraj	87	Rokycany	49.7003	13.5819	4
+CZ	337 01	Borek	Plzeňský kraj	87	Rokycany	49.7478	13.624	4
+CZ	337 01	Sirá	Plzeňský kraj	87	Rokycany	49.8214	13.7384	4
+CZ	337 01	Ejpovice	Plzeňský kraj	87	Rokycany	49.7461	13.5143	4
+CZ	337 01	Nevid	Plzeňský kraj	87	Rokycany	49.6854	13.6056	4
+CZ	337 03	Nové Město	Plzeňský kraj	87	Rokycany	49.7498	13.6373	1
+CZ	338 01	Holoubkov	Plzeňský kraj	87	Rokycany	49.776	13.6925	4
+CZ	338 05	Mýto	Plzeňský kraj	87	Rokycany	49.789	13.7346	4
+CZ	338 08	Biskoupky	Plzeňský kraj	87	Rokycany	49.8747	13.6804	4
+CZ	338 08	Skoupý	Plzeňský kraj	87	Rokycany	49.9066	13.6639	4
+CZ	338 08	Chlum	Plzeňský kraj	87	Rokycany	49.9357	13.6597	4
+CZ	338 08	Bílá Skála	Plzeňský kraj	87	Rokycany	49.8856	13.6773	4
+CZ	338 08	Svinná	Plzeňský kraj	87	Rokycany	49.8945	13.6204	4
+CZ	338 08	Prašný Újezd	Plzeňský kraj	87	Rokycany	49.9133	13.6602	4
+CZ	338 08	Plískov	Plzeňský kraj	87	Rokycany	49.8435	13.7353	4
+CZ	338 08	Hlohovičky	Plzeňský kraj	87	Rokycany	49.8937	13.6754	4
+CZ	338 08	Podmokly	Plzeňský kraj	87	Rokycany	49.9432	13.7044	4
+CZ	338 08	Chotětín	Plzeňský kraj	87	Rokycany	49.8565	13.7284	4
+CZ	338 08	Třebnuška	Plzeňský kraj	87	Rokycany	49.8918	13.7212	4
+CZ	338 08	Třímany	Plzeňský kraj	87	Rokycany	49.9402	13.6073	4
+CZ	338 08	Ostrovec	Plzeňský kraj	87	Rokycany	49.9179	13.7259	4
+CZ	338 08	Kařízek (horní část)	Plzeňský kraj	87	Rokycany	49.8948	13.7044	3
+CZ	338 08	Hřešihlavy	Plzeňský kraj	87	Rokycany	49.9285	13.6191	4
+CZ	338 08	Sebečice	Plzeňský kraj	87	Rokycany	49.8699	13.6921	4
+CZ	338 08	Mlečice	Plzeňský kraj	87	Rokycany	49.9203	13.696	4
+CZ	338 08	Terešov	Plzeňský kraj	87	Rokycany	49.8967	13.6997	4
+CZ	338 08	Lhotka	Plzeňský kraj	87	Rokycany	49.9072	13.7301	4
+CZ	338 08	Hradiště	Plzeňský kraj	87	Rokycany	49.963	13.7176	4
+CZ	338 08	Kladruby	Plzeňský kraj	87	Rokycany	49.9129	13.6317	4
+CZ	338 08	Zvíkovec	Plzeňský kraj	87	Rokycany	49.9541	13.6885	4
+CZ	338 08	Čilá	Plzeňský kraj	87	Rokycany	49.8948	13.7044	3
+CZ	338 08	Hlohovice	Plzeňský kraj	87	Rokycany	49.8895	13.6433	4
+CZ	338 08	Drahoňův Újezd	Plzeňský kraj	87	Rokycany	49.8771	13.7258	4
+CZ	338 21	Osek	Plzeňský kraj	87	Rokycany	49.7759	13.5906	4
+CZ	338 22	Volduchy	Plzeňský kraj	87	Rokycany	49.7761	13.623	4
+CZ	338 22	Svojkovice	Plzeňský kraj	87	Rokycany	49.7599	13.6482	4
+CZ	338 23	Sedlecko	Plzeňský kraj	87	Rokycany	49.8059	13.5279	4
+CZ	338 24	Bezděkov	Plzeňský kraj	87	Rokycany	49.8243	13.5965	4
+CZ	338 24	Břasy	Plzeňský kraj	87	Rokycany	49.837	13.5783	4
+CZ	338 24	Němčovice	Plzeňský kraj	87	Rokycany	49.8769	13.5749	4
+CZ	338 24	Darová	Plzeňský kraj	87	Rokycany	49.8387	13.519	4
+CZ	338 24	Všenice	Plzeňský kraj	87	Rokycany	49.8179	13.5607	4
+CZ	338 24	Vitinka	Plzeňský kraj	87	Rokycany	49.7871	13.5665	4
+CZ	338 24	Kříše	Plzeňský kraj	87	Rokycany	49.8308	13.5528	4
+CZ	338 24	Střapole	Plzeňský kraj	87	Rokycany	49.8086	13.5429	4
+CZ	338 24	Chockov	Plzeňský kraj	87	Rokycany	49.8953	13.58	4
+CZ	338 24	Olešná	Plzeňský kraj	87	Rokycany	49.8779	13.5496	4
+CZ	338 24	Vranovice	Plzeňský kraj	87	Rokycany	49.8452	13.5558	4
+CZ	338 24	Březina	Plzeňský kraj	87	Rokycany	49.8075	13.5968	4
+CZ	338 24	Stupno	Plzeňský kraj	87	Rokycany	49.8243	13.5759	4
+CZ	338 24	Bušovice	Plzeňský kraj	87	Rokycany	49.7955	13.5347	4
+CZ	338 24	Lhotka u Radnic	Plzeňský kraj	87	Rokycany	49.8311	13.5598	3
+CZ	338 24	Smědčice	Plzeňský kraj	87	Rokycany	49.7998	13.5121	4
+CZ	338 26	Újezd u Svatého Kříže	Plzeňský kraj	87	Rokycany	49.8597	13.5695	4
+CZ	338 28	Skomelno	Plzeňský kraj	87	Rokycany	49.8474	13.6422	4
+CZ	338 28	Vejvanov	Plzeňský kraj	87	Rokycany	49.8687	13.6524	4
+CZ	338 28	Přívětice	Plzeňský kraj	87	Rokycany	49.8206	13.6338	4
+CZ	338 28	Svatá Barbora	Plzeňský kraj	87	Rokycany	49.8542	13.6286	3
+CZ	338 28	Mostiště	Plzeňský kraj	87	Rokycany	49.8761	13.6306	4
+CZ	338 28	Chomle	Plzeňský kraj	87	Rokycany	49.8623	13.6345	4
+CZ	338 28	Radnice	Plzeňský kraj	87	Rokycany	49.8568	13.6057	4
+CZ	338 28	Sklená Huť	Plzeňský kraj	87	Rokycany	49.8206	13.6338	4
+CZ	338 28	Kamenec	Plzeňský kraj	87	Rokycany	49.8811	13.5962	4
+CZ	338 41	Klabava	Plzeňský kraj	87	Rokycany	49.7534	13.5393	4
+CZ	338 42	Nová Huť	Plzeňský kraj	87	Rokycany	49.7189	13.6375	4
+CZ	338 42	Kocanda	Plzeňský kraj	87	Rokycany	49.7167	13.6333	4
+CZ	338 42	Hrádek	Plzeňský kraj	87	Rokycany	49.7132	13.653	4
+CZ	338 43	Štítov	Plzeňský kraj	87	Rokycany	49.6659	13.6779	4
+CZ	338 43	Mešno	Plzeňský kraj	87	Rokycany	49.6558	13.6219	4
+CZ	338 43	Mirošov	Plzeňský kraj	87	Rokycany	49.6878	13.6581	4
+CZ	338 43	Vísky	Plzeňský kraj	87	Rokycany	49.6512	13.6826	4
+CZ	338 43	Kornatice	Plzeňský kraj	87	Rokycany	49.6589	13.5922	4
+CZ	338 43	Skořice	Plzeňský kraj	87	Rokycany	49.6777	13.7053	4
+CZ	338 43	Trokavec	Plzeňský kraj	87	Rokycany	49.6469	13.7022	4
+CZ	338 43	Příkosice	Plzeňský kraj	87	Rokycany	49.6683	13.6634	4
+CZ	338 43	Drážky	Plzeňský kraj	87	Rokycany	49.6657	13.6603	3
+CZ	338 43	Kakejcov	Plzeňský kraj	87	Rokycany	49.6669	13.6242	4
+CZ	338 43	Myť	Plzeňský kraj	87	Rokycany	49.6774	13.6748	4
+CZ	338 44	Dobřív	Plzeňský kraj	87	Rokycany	49.7157	13.6868	4
+CZ	270 41	Šlovice	Středočeský kraj	88	Rakovník	49.9705	13.749	4
+CZ	270 41	Malé Slabce	Středočeský kraj	88	Rakovník	49.9979	13.7271	3
+CZ	270 41	Modřejovice	Středočeský kraj	88	Rakovník	49.9932	13.6907	4
+CZ	270 41	Kostelík	Středočeský kraj	88	Rakovník	49.9729	13.7072	4
+CZ	270 41	Újezdec	Středočeský kraj	88	Rakovník	49.9942	13.7351	4

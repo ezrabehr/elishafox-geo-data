@@ -1,0 +1,629 @@
+BG	8500	Айтос / Ajtos	Бургас / Burgas	BGS	Айтос / Ajtos	42.7	27.25	4
+BG	8517	Зетьово / Zet'ovo	Бургас / Burgas	BGS	Айтос / Ajtos	42.75	27.2333	4
+BG	8518	Лясково / Ljaskovo	Бургас / Burgas	BGS	Айтос / Ajtos	42.7333	27.3	4
+BG	8519	Малка поляна / Malka poljana	Бургас / Burgas	BGS	Айтос / Ajtos	42.6333	27.2333	4
+BG	8522	Съдиево / Sudievo	Бургас / Burgas	BGS	Айтос / Ajtos	42.6667	27.3167	4
+BG	8523	Мъглен / Muglen	Бургас / Burgas	BGS	Айтос / Ajtos	42.7333	27.3667	4
+BG	8524	Дрянковец / Drjankovec	Бургас / Burgas	BGS	Айтос / Ajtos	42.6833	27.3667	4
+BG	8525	Пещерско / Peshhersko	Бургас / Burgas	BGS	Айтос / Ajtos	42.75	27.3333	4
+BG	8527	Черна могила / Cherna mogila	Бургас / Burgas	BGS	Айтос / Ajtos	42.75	27.4	4
+BG	8528	Пирне / Pirne	Бургас / Burgas	BGS	Айтос / Ajtos	42.6833	27.2	4
+BG	8529	Чукарка / Chukarka	Бургас / Burgas	BGS	Айтос / Ajtos	42.65	27.1167	4
+BG	8532	Караново / Karanovo	Бургас / Burgas	BGS	Айтос / Ajtos	42.65	27.2	4
+BG	8543	Карагеоргиево / Karageorgievo	Бургас / Burgas	BGS	Айтос / Ajtos	42.7333	27.1833	4
+BG	8544	Поляново / Poljanovo	Бургас / Burgas	BGS	Айтос / Ajtos	42.7167	27.1833	4
+BG	8545	Черноград / Chernograd	Бургас / Burgas	BGS	Айтос / Ajtos	42.7167	27.1	4
+BG	8547	Раклиново / Raklinovo	Бургас / Burgas	BGS	Айтос / Ajtos	42.7667	27.05	4
+BG	8549	Тополица / Topolica	Бургас / Burgas	BGS	Айтос / Ajtos	42.7333	27.1167	4
+BG	8000	Бургас / Burgas	Бургас / Burgas	BGS	Бургас / Burgas	42.5	27.4667	4
+BG	8111	Братово / Bratovo	Бургас / Burgas	BGS	Бургас / Burgas	42.5	27.3	4
+BG	8112	Рудник / Rudnik	Бургас / Burgas	BGS	Бургас / Burgas	42.6167	27.4833	4
+BG	8113	Брястовец / Brjastovec	Бургас / Burgas	BGS	Бургас / Burgas	42.6667	27.4667	4
+BG	8114	Драганово / Draganovo	Бургас / Burgas	BGS	Бургас / Burgas	42.7	27.4333	4
+BG	8115	Черно море / Cherno more	Бургас / Burgas	BGS	Бургас / Burgas	42.6333	27.4833	4
+BG	8116	Изворище / Izvorishhe	Бургас / Burgas	BGS	Бургас / Burgas	42.65	27.45	4
+BG	8117	Равнец / Ravnec	Бургас / Burgas	BGS	Бургас / Burgas	42.5167	27.25	4
+BG	8125	Банево / Banevo	Бургас / Burgas	BGS	Бургас / Burgas	42.6333	27.4	4
+BG	8127	Ветрен / Vetren	Бургас / Burgas	BGS	Бургас / Burgas	42.6	27.3833	4
+BG	8520	Българово / Bulgarovo	Бургас / Burgas	BGS	Бургас / Burgas	42.6167	27.3	4
+BG	8521	Миролюбово / Miroljubovo	Бургас / Burgas	BGS	Бургас / Burgas	42.6917	27.3	
+BG	8103	Свобода / Svoboda	Бургас / Burgas	BGS	Камено / Kameno	42.5667	27.3167	4
+BG	8108	Трояново / Trojanovo	Бургас / Burgas	BGS	Камено / Kameno	42.55	27.15	4
+BG	8109	Вратица / Vratica	Бургас / Burgas	BGS	Камено / Kameno	42.5833	27.1667	4
+BG	8120	Камено / Kameno	Бургас / Burgas	BGS	Камено / Kameno	42.5667	27.3	4
+BG	8121	Кръстина / Krustina	Бургас / Burgas	BGS	Камено / Kameno	42.5833	27.2333	4
+BG	8533	Винарско / Vinarsko	Бургас / Burgas	BGS	Камено / Kameno	42.6167	27.2	4
+BG	8400	Карнобат / Karnobat	Бургас / Burgas	BGS	Карнобат / Karnobat	42.65	26.9833	4
+BG	8427	Кликач / Klikach	Бургас / Burgas	BGS	Карнобат / Karnobat	42.7	27.0667	4
+BG	8428	Зимен / Zimen	Бургас / Burgas	BGS	Карнобат / Karnobat	42.7333	27.0333	4
+BG	8429	Глумче / Glumche	Бургас / Burgas	BGS	Карнобат / Karnobat	42.7	27.0167	4
+BG	8431	Невестино / Nevestino	Бургас / Burgas	BGS	Карнобат / Karnobat	42.7333	26.95	4
+BG	8435	Соколово / Sokolovo	Бургас / Burgas	BGS	Карнобат / Karnobat	42.6667	27.0667	4
+BG	8437	Драгово / Dragovo	Бургас / Burgas	BGS	Карнобат / Karnobat	42.6333	27.1167	4
+BG	8438	Сигмен / Sigmen	Бургас / Burgas	BGS	Карнобат / Karnobat	42.7	26.9667	4
+BG	8439	Раклица / Raklica	Бургас / Burgas	BGS	Карнобат / Karnobat	42.7667	27.0167	4
+BG	8444	Мъдрино / Mudrino	Бургас / Burgas	BGS	Карнобат / Karnobat	42.7	26.9	4
+BG	8465	Аспарухово / Asparukhovo	Бургас / Burgas	BGS	Карнобат / Karnobat	42.5167	27.1167	4
+BG	8467	Огнен / Ognen	Бургас / Burgas	BGS	Карнобат / Karnobat	42.7	26.8167	4
+BG	8472	Церковски / Cerkovski	Бургас / Burgas	BGS	Карнобат / Karnobat	42.6	26.8833	4
+BG	8473	Венец / Venec	Бургас / Burgas	BGS	Карнобат / Karnobat	42.6333	26.8	4
+BG	8474	Деветинци / Devetinci	Бургас / Burgas	BGS	Карнобат / Karnobat	42.6	26.8333	4
+BG	8480	Деветак / Devetak	Бургас / Burgas	BGS	Карнобат / Karnobat	42.5667	26.8333	4
+BG	8481	Искра / Iskra	Бургас / Burgas	BGS	Карнобат / Karnobat	42.6833	26.8833	4
+BG	8482	Крушово / Krushovo	Бургас / Burgas	BGS	Карнобат / Karnobat	42.55	27.0667	4
+BG	8483	Детелина / Detelina	Бургас / Burgas	BGS	Карнобат / Karnobat	42.5667	27.0333	4
+BG	8484	Сан-Стефано / San-Stefano	Бургас / Burgas	BGS	Карнобат / Karnobat	42.5167	26.8833	4
+BG	8487	Крумово градище / Krumovo gradishhe	Бургас / Burgas	BGS	Карнобат / Karnobat	42.6167	26.9333	4
+BG	8488	Железник / Zheleznik	Бургас / Burgas	BGS	Карнобат / Karnobat	42.5667	26.9	4
+BG	8489	Драганци / Draganci	Бургас / Burgas	BGS	Карнобат / Karnobat	42.5667	26.9833	4
+BG	8490	Екзарх Антимово / Ekzarkh Antimovo	Бургас / Burgas	BGS	Карнобат / Karnobat	42.5333	26.9833	4
+BG	8491	Смолник / Smolnik	Бургас / Burgas	BGS	Карнобат / Karnobat	42.5333	26.9333	4
+BG	8492	Хаджиите / Khadzhiite	Бургас / Burgas	BGS	Карнобат / Karnobat	42.6	27.0833	4
+BG	8493	Козаре / Kozare	Бургас / Burgas	BGS	Карнобат / Karnobat	42.6	27.05	4
+BG	8219	Белодол / Belodol	Бургас / Burgas	BGS	Поморие / Pomorie	42.7167	27.45	4
+BG	8247	Страцин / Stracin	Бургас / Burgas	BGS	Поморие / Pomorie	42.7667	27.4667	4
+BG	8248	Косовец / Kosovec	Бургас / Burgas	BGS	Поморие / Pomorie	42.75	27.4333	4
+BG	8530	Ръжица / Ruzhica	Бургас / Burgas	BGS	Руен / Ruen	42.7833	27.4	4
+BG	8531	Разбойна / Razbojna	Бургас / Burgas	BGS	Руен / Ruen	42.8	27.3833	4
+BG	8534	Сини рид / Sini rid	Бургас / Burgas	BGS	Руен / Ruen	42.8167	27.4333	4
+BG	8535	Подгорец / Podgorec	Бургас / Burgas	BGS	Руен / Ruen	42.8333	27.4	4
+BG	8536	Рудина / Rudina	Бургас / Burgas	BGS	Руен / Ruen	42.85	27.4333	4
+BG	8538	Мрежичко / Mrezhichko	Бургас / Burgas	BGS	Руен / Ruen	42.8667	27.4167	4
+BG	8539	Рожден / Rozhden	Бургас / Burgas	BGS	Руен / Ruen	42.8667	27.45	4
+BG	8540	Руен / Ruen	Бургас / Burgas	BGS	Руен / Ruen	42.8	27.2833	4
+BG	8541	Преображенци / Preobrazhenci	Бургас / Burgas	BGS	Руен / Ruen	42.7833	27.3333	4
+BG	8542	Ябълчево / Jabulchevo	Бургас / Burgas	BGS	Руен / Ruen	42.7833	27.25	4
+BG	8548	Просеник / Prosenik	Бургас / Burgas	BGS	Руен / Ruen	42.8	27.45	4
+BG	8550	Трънак / Trunak	Бургас / Burgas	BGS	Руен / Ruen	42.95	27.2167	4
+BG	8551	Билка / Bilka	Бургас / Burgas	BGS	Руен / Ruen	42.9333	27.2333	4
+BG	8552	Добромир / Dobromir	Бургас / Burgas	BGS	Руен / Ruen	42.95	27.3	4
+BG	8553	Каравельово / Karavel'ovo	Бургас / Burgas	BGS	Руен / Ruen	42.9333	27.15	4
+BG	8554	Соколец / Sokolec	Бургас / Burgas	BGS	Руен / Ruen	42.9333	27.1833	4
+BG	8555	Струя / Struja	Бургас / Burgas	BGS	Руен / Ruen	42.8937	27.2021	
+BG	8557	Зайчар / Zajchar	Бургас / Burgas	BGS	Руен / Ruen	42.7833	27.1667	4
+BG	8558	Китка / Kitka	Бургас / Burgas	BGS	Руен / Ruen	42.8333	27.2	4
+BG	8559	Шиварово / Shivarovo	Бургас / Burgas	BGS	Руен / Ruen	42.8333	27.1667	4
+BG	8560	Вресово / Vresovo	Бургас / Burgas	BGS	Руен / Ruen	42.8167	27.2	4
+BG	8561	Дъскотна / Duskotna	Бургас / Burgas	BGS	Руен / Ruen	42.8833	27.2	4
+BG	8562	Вишна / Vishna	Бургас / Burgas	BGS	Руен / Ruen	42.9	27.1833	4
+BG	8563	Дропла / Dropla	Бургас / Burgas	BGS	Руен / Ruen	42.9167	27.2	4
+BG	8564	Заимчево / Zaimchevo	Бургас / Burgas	BGS	Руен / Ruen	42.9	27.3	4
+BG	8565	Планиница / Planinica	Бургас / Burgas	BGS	Руен / Ruen	42.8833	27.15	4
+BG	8567	Речица / Rechica	Бургас / Burgas	BGS	Руен / Ruen	42.8833	27.25	4
+BG	8568	Снежа / Snezha	Бургас / Burgas	BGS	Руен / Ruen	42.9	27.2667	4
+BG	8569	Ясеново / Jasenovo	Бургас / Burgas	BGS	Руен / Ruen	42.9	27.2167	4
+BG	8570	Люляково / Ljuljakovo	Бургас / Burgas	BGS	Руен / Ruen	42.8667	27.0833	4
+BG	8571	Дюля / Djulja	Бургас / Burgas	BGS	Руен / Ruen	42.9167	27.1167	4
+BG	8572	Звезда / Zvezda	Бургас / Burgas	BGS	Руен / Ruen	42.9167	27.0833	4
+BG	8573	Листец / Listec	Бургас / Burgas	BGS	Руен / Ruen	42.8667	27.1333	4
+BG	8574	Рупча / Rupcha	Бургас / Burgas	BGS	Руен / Ruen	42.8833	27.1	4
+BG	8575	Скалак / Skalak	Бургас / Burgas	BGS	Руен / Ruen	42.8	27.1	4
+BG	8577	Череша / Cheresha	Бургас / Burgas	BGS	Руен / Ruen	42.8167	27.1333	4
+BG	8578	Каменяк / Kamenjak	Бургас / Burgas	BGS	Руен / Ruen	42.8667	27.3	4
+BG	8579	Снягово / Snjagovo	Бургас / Burgas	BGS	Руен / Ruen	42.85	27.2833	4
+BG	8580	Добра поляна / Dobra poljana	Бургас / Burgas	BGS	Руен / Ruen	42.85	27.3167	4
+BG	8581	Средна махала / Sredna makhala	Бургас / Burgas	BGS	Руен / Ruen	42.85	27.3167	4
+BG	8582	Топчийско / Topchijsko	Бургас / Burgas	BGS	Руен / Ruen	42.85	27.3333	4
+BG	8430	Съединение / Suedinenie	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.8667	27.0333	4
+BG	8432	Завет / Zavet	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.8333	27.0667	4
+BG	8434	Камчия / Kamchija	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.8833	26.9667	4
+BG	8440	Лозарево / Lozarevo	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.7667	26.8833	4
+BG	8441	Костен / Kosten	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.7833	26.95	4
+BG	8442	Климаш / Klimash	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.7833	26.9	4
+BG	8443	Вълчин / Vulchin	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.7333	26.8833	4
+BG	8445	Прилеп / Prilep	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.85	26.9333	4
+BG	8446	Босилково / Bosilkovo	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.8167	27	4
+BG	8447	Ведрово / Vedrovo	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.8333	26.9833	4
+BG	8448	Бероново / Beronovo	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.8333	26.7	4
+BG	8449	Дъбовица / Dubovica	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.8167	26.6333	4
+BG	8450	Подвис / Podvis	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.8333	26.85	4
+BG	8453	Манолич / Manolich	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.8667	26.8	4
+BG	8455	Каменско / Kamensko	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.9167	26.8	4
+BG	8456	Пчелин / Pchelin	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.8833	26.7833	4
+BG	8457	Везенково / Vezenkovo	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.85	26.7	4
+BG	8458	Велислав / Velislav	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.8667	26.7667	4
+BG	8459	Есен / Esen	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.8333	26.7833	4
+BG	8460	Славянци / Slavjanci	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.7667	26.7333	4
+BG	8461	Чубра / Chubra	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.75	26.7	4
+BG	8462	Скала / Skala	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.7667	26.6833	4
+BG	8463	Садово / Sadovo	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.85	26.6333	4
+BG	8464	Грозден / Grozden	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.7167	26.75	4
+BG	8465	Терзийско / Terzijsko	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.6833	26.7667	4
+BG	8466	Лозица / Lozica	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.7333	26.8	4
+BG	8468	Черница / Chernica	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.7667	26.8167	4
+BG	8469	Горово / Gorovo	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.7333	26.8333	4
+BG	8470	Сунгурларе / Sungurlare	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.7667	26.7833	4
+BG	8471	Балабанчево / Balabanchevo	Бургас / Burgas	BGS	Сунгурларе / Sungurlare	42.7833	26.7833	4
+BG	9380	Бенковски / Benkovski	Добрич / Dobrich	DOB	Добрич / Dobrich	43.6	27.4833	4
+BG	9867	Методиево / Metodievo	Добрич / Dobrich	DOB	Добрич / Dobrich	43.1167	26.6833	4
+BG	9471	Полковник Савово / Polkovnik Savovo	Добрич / Dobrich	DOB	Тервел / Tervel	43.7167	27.4	4
+BG	9472	Бонево / Bonevo	Добрич / Dobrich	DOB	Тервел / Tervel	43.7333	27.3833	4
+BG	9473	Войниково / Vojnikovo	Добрич / Dobrich	DOB	Тервел / Tervel	43.6833	27.3667	4
+BG	9477	Кочмар / Kochmar	Добрич / Dobrich	DOB	Тервел / Tervel	43.6833	27.4667	4
+BG	9478	Попгруево / Popgruevo	Добрич / Dobrich	DOB	Тервел / Tervel	43.7333	27.4833	4
+BG	9490	Орляк / Orljak	Добрич / Dobrich	DOB	Тервел / Tervel	43.6333	27.3833	4
+BG	9491	Зърнево / Zurnevo	Добрич / Dobrich	DOB	Тервел / Tervel	43.6333	27.3333	4
+BG	9492	Жегларци / Zheglarci	Добрич / Dobrich	DOB	Тервел / Tervel	43.6667	27.4	4
+BG	9493	Нова Камена / Nova Kamena	Добрич / Dobrich	DOB	Тервел / Tervel	43.7	27.3	4
+BG	9497	Кладенци / Kladenci	Добрич / Dobrich	DOB	Тервел / Tervel	43.7167	27.25	4
+BG	9498	Градница / Gradnica	Добрич / Dobrich	DOB	Тервел / Tervel	43.7167	27.2167	4
+BG	9498	Градница / Gradnica	Габрово / Gabrovo	GAB	Севлиево / Sevlievo	43.7167	27.2167	4
+BG	8430	Меричлери / Merichleri	Хасково / Khaskovo	HKV	Димитровград / Dimitrovgrad	42.8667	27.0333	
+BG	8556	Леярово / Lejarovo	Ямбол / Jambol	JAM	Стралджа / Straldzha	42.8937	27.2021	
+BG	8680	Стралджа / Straldzha	Ямбол / Jambol	JAM	Стралджа / Straldzha	42.6	26.6833	4
+BG	8688	Лозенец / Lozenec	Ямбол / Jambol	JAM	Стралджа / Straldzha	42.6333	26.7167	4
+BG	8689	Маленово / Malenovo	Ямбол / Jambol	JAM	Стралджа / Straldzha	42.55	26.7833	4
+BG	8690	Зимница / Zimnica	Ямбол / Jambol	JAM	Стралджа / Straldzha	42.5833	26.6	4
+BG	8691	Джинот / Dzhinot	Ямбол / Jambol	JAM	Стралджа / Straldzha	42.5167	26.65	4
+BG	8692	Чарда / Charda	Ямбол / Jambol	JAM	Стралджа / Straldzha	42.55	26.6167	4
+BG	8693	Воденичане / Vodenichane	Ямбол / Jambol	JAM	Стралджа / Straldzha	42.55	26.7	4
+BG	8698	Палаузово / Palauzovo	Ямбол / Jambol	JAM	Стралджа / Straldzha	42.5333	26.7333	4
+BG	8627	Могила / Mogila	Ямбол / Jambol	JAM	Тунджа / Tundzha	42.5	26.5833	4
+BG	8629	Кабиле / Kabile	Ямбол / Jambol	JAM	Тунджа / Tundzha	42.5333	26.4833	4
+BG	8633	Завой / Zavoj	Ямбол / Jambol	JAM	Тунджа / Tundzha	42.5667	26.5167	4
+BG	8634	Дражево / Drazhevo	Ямбол / Jambol	JAM	Тунджа / Tundzha	42.55	26.45	4
+BG	8635	Хаджидимитрово / Khadzhidimitrovo	Ямбол / Jambol	JAM	Тунджа / Tundzha	42.5167	26.4	4
+BG	9828	Веселиново / Veselinovo	Ямбол / Jambol	JAM	Тунджа / Tundzha	42.9833	27.0333	4
+BG	9961	Дойранци / Dojranci	Кърджали / Kurdzhali	KRZ	Ардино / Ardino	43.625	27.1458	
+BG	8543	Клисурски манастир / Klisurski manastir	Монтана / Montana	MON	Вършец / Vurshec	42.7333	27.1833	
+BG	7260	Острово / Ostrovo	Разград / Razgrad	RAZ	Завет / Zavet	43.6833	26.6	4
+BG	7400	Исперих / Isperikh	Разград / Razgrad	RAZ	Исперих / Isperikh	43.7167	26.8333	4
+BG	7419	Драгомъж / Dragomuzh	Разград / Razgrad	RAZ	Исперих / Isperikh	43.7167	26.7833	4
+BG	7421	Райнино / Rajnino	Разград / Razgrad	RAZ	Исперих / Isperikh	43.7306	26.8667	
+BG	7425	Тодорово / Todorovo	Разград / Razgrad	RAZ	Исперих / Isperikh	43.7333	26.9333	4
+BG	7427	Делчево / Delchevo	Разград / Razgrad	RAZ	Исперих / Isperikh	43.7167	26.9667	4
+BG	7428	Печеница / Pechenica	Разград / Razgrad	RAZ	Исперих / Isperikh	43.7	26.9333	4
+BG	7429	Малък Поровец / Maluk Porovec	Разград / Razgrad	RAZ	Исперих / Isperikh	43.7167	26.7667	4
+BG	7430	Китанчево / Kitanchevo	Разград / Razgrad	RAZ	Исперих / Isperikh	43.7333	26.8833	4
+BG	7431	Подайва / Podajva	Разград / Razgrad	RAZ	Исперих / Isperikh	43.6833	26.9167	4
+BG	7432	Белинци / Belinci	Разград / Razgrad	RAZ	Исперих / Isperikh	43.65	26.9667	4
+BG	7433	Средоселци / Sredoselci	Разград / Razgrad	RAZ	Исперих / Isperikh	43.7	26.9167	4
+BG	7434	Къпиновци / Kupinovci	Разград / Razgrad	RAZ	Исперих / Isperikh	43.6833	26.9167	4
+BG	7435	Духовец / Dukhovec	Разград / Razgrad	RAZ	Исперих / Isperikh	43.6667	27.0167	4
+BG	7439	Лъвино / Luvino	Разград / Razgrad	RAZ	Исперих / Isperikh	43.6833	26.85	4
+BG	7444	Голям Поровец / Goljam Porovec	Разград / Razgrad	RAZ	Исперих / Isperikh	43.6667	26.7833	4
+BG	7445	Лудогорци / Ludogorci	Разград / Razgrad	RAZ	Исперих / Isperikh	43.65	26.7667	4
+BG	7447	Старо селище / Staro selishhe	Разград / Razgrad	RAZ	Исперих / Isperikh	43.65	26.75	4
+BG	7448	Бърдоква / Burdokva	Разград / Razgrad	RAZ	Исперих / Isperikh	43.6333	26.8	4
+BG	7450	Малко Йонково / Malko Jonkovo	Разград / Razgrad	RAZ	Исперих / Isperikh	43.6333	26.7167	
+BG	7450	Йонково / Jonkovo	Разград / Razgrad	RAZ	Исперих / Isperikh	43.6333	26.7167	4
+BG	7328	Каменово / Kamenovo	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.7167	26.4667	4
+BG	7329	Равно / Ravno	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.7	26.45	4
+BG	7239	Градина / Gradina	Разград / Razgrad	RAZ	Лозница / Loznica	43.4333	26.5667	4
+BG	7247	Каменар / Kamenar	Разград / Razgrad	RAZ	Лозница / Loznica	43.4667	26.6333	4
+BG	7278	Крояч / Krojach	Разград / Razgrad	RAZ	Лозница / Loznica	43.3833	26.6667	4
+BG	7279	Студенец / Studenec	Разград / Razgrad	RAZ	Лозница / Loznica	43.4167	26.6	4
+BG	7281	Трапище / Trapishhe	Разград / Razgrad	RAZ	Лозница / Loznica	43.3667	26.5333	4
+BG	7282	Сейдол / Sejdol	Разград / Razgrad	RAZ	Лозница / Loznica	43.4	26.5167	4
+BG	7283	Тръбач / Trubach	Разград / Razgrad	RAZ	Лозница / Loznica	43.3667	26.5	4
+BG	7284	Чудомир / Chudomir	Разград / Razgrad	RAZ	Лозница / Loznica	43.3667	26.5167	4
+BG	7284	Манастирско / Manastirsko	Разград / Razgrad	RAZ	Лозница / Loznica	43.4167	26.5333	4
+BG	7287	Синя вода / Sinja voda	Разград / Razgrad	RAZ	Лозница / Loznica	43.4	26.5667	4
+BG	7288	Гороцвет / Gorocvet	Разград / Razgrad	RAZ	Лозница / Loznica	43.4229	26.5125	
+BG	7289	Веселина / Veselina	Разград / Razgrad	RAZ	Лозница / Loznica	43.45	26.6833	4
+BG	7290	Лозница / Loznica	Разград / Razgrad	RAZ	Лозница / Loznica	43.3667	26.6	4
+BG	7291	Ловско / Lovsko	Разград / Razgrad	RAZ	Лозница / Loznica	43.4	26.6167	4
+BG	7292	Манастирци / Manastirci	Разград / Razgrad	RAZ	Лозница / Loznica	43.35	26.6333	4
+BG	7293	Бели Лом / Beli Lom	Разград / Razgrad	RAZ	Лозница / Loznica	43.4333	26.7167	4
+BG	7200	Разград / Razgrad	Разград / Razgrad	RAZ	Разград / Razgrad	43.5333	26.5167	4
+BG	7217	Стражец / Strazhec	Разград / Razgrad	RAZ	Разград / Razgrad	43.55	26.5167	4
+BG	7218	Пороище / Poroishhe	Разград / Razgrad	RAZ	Разград / Razgrad	43.4833	26.5667	4
+BG	7219	Гецово / Gecovo	Разград / Razgrad	RAZ	Разград / Razgrad	43.5167	26.5417	
+BG	7238	Островче / Ostrovche	Разград / Razgrad	RAZ	Разград / Razgrad	43.4333	26.5	4
+BG	7242	Липник / Lipnik	Разград / Razgrad	RAZ	Разград / Razgrad	43.5833	26.5333	4
+BG	7243	Киченица / Kichenica	Разград / Razgrad	RAZ	Разград / Razgrad	43.6	26.5	4
+BG	7244	Ушинци / Ushinci	Разград / Razgrad	RAZ	Разград / Razgrad	43.5	26.6	4
+BG	7245	Радинград / Radingrad	Разград / Razgrad	RAZ	Разград / Razgrad	43.5389	26.6056	
+BG	7248	Мортагоново / Mortagonovo	Разград / Razgrad	RAZ	Разград / Razgrad	43.5167	26.65	4
+BG	7250	Ясеновец / Jasenovec	Разград / Razgrad	RAZ	Разград / Razgrad	43.5833	26.6167	4
+BG	7251	Недоклан / Nedoklan	Разград / Razgrad	RAZ	Разград / Razgrad	43.55	26.6	4
+BG	7252	Черковна / Cherkovna	Разград / Razgrad	RAZ	Разград / Razgrad	43.6	26.65	4
+BG	7261	Топчии / Topchii	Разград / Razgrad	RAZ	Разград / Razgrad	43.6667	26.5	4
+BG	7262	Побит камък / Pobit kamuk	Разград / Razgrad	RAZ	Разград / Razgrad	43.6667	26.55	4
+BG	7263	Просторно / Prostorno	Разград / Razgrad	RAZ	Разград / Razgrad	43.65	26.4667	4
+BG	7264	Раковски / Rakovski	Разград / Razgrad	RAZ	Разград / Razgrad	43.6	26.4667	4
+BG	7265	Балкански / Balkanski	Разград / Razgrad	RAZ	Разград / Razgrad	43.5167	26.4	4
+BG	7267	Осенец / Osenec	Разград / Razgrad	RAZ	Разград / Razgrad	43.55	26.3833	4
+BG	7268	Дряновец / Drjanovec	Разград / Razgrad	RAZ	Разград / Razgrad	43.6	26.3833	4
+BG	7270	Дянково / Djankovo	Разград / Razgrad	RAZ	Разград / Razgrad	43.6167	26.6	4
+BG	7275	Благоево / Blagoevo	Разград / Razgrad	RAZ	Разград / Razgrad	43.45	26.4	4
+BG	7249	Голям извор / Goljam izvor	Разград / Razgrad	RAZ	Самуил / Samuil	43.5667	26.7167	4
+BG	7253	Самуил / Samuil	Разград / Razgrad	RAZ	Самуил / Samuil	43.5167	26.75	4
+BG	7255	Желязковец / Zheljazkovec	Разград / Razgrad	RAZ	Самуил / Samuil	43.5389	26.6889	
+BG	7257	Кривица / Krivica	Разград / Razgrad	RAZ	Самуил / Samuil	43.5167	26.7833	4
+BG	7258	Хума / Khuma	Разград / Razgrad	RAZ	Самуил / Samuil	43.4667	26.7333	4
+BG	7437	Здравец / Zdravec	Разград / Razgrad	RAZ	Самуил / Samuil	43.6333	26.9167	4
+BG	7438	Пчелина / Pchelina	Разград / Razgrad	RAZ	Самуил / Samuil	43.6167	26.9333	4
+BG	7440	Владимировци / Vladimirovci	Разград / Razgrad	RAZ	Самуил / Samuil	43.6333	26.8667	4
+BG	7441	Ножарово / Nozharovo	Разград / Razgrad	RAZ	Самуил / Samuil	43.6333	26.8333	4
+BG	7449	Богданци / Bogdanci	Разград / Razgrad	RAZ	Самуил / Samuil	43.6	26.8167	4
+BG	7451	Хърсово / Khursovo	Разград / Razgrad	RAZ	Самуил / Samuil	43.5667	26.7667	4
+BG	7452	Голяма вода / Goljama voda	Разград / Razgrad	RAZ	Самуил / Samuil	43.5667	26.8333	4
+BG	7453	Кара Михал / Kara Mikhal	Разград / Razgrad	RAZ	Самуил / Samuil	43.6	26.8333	4
+BG	7458	Богомилци / Bogomilci	Разград / Razgrad	RAZ	Самуил / Samuil	43.4833	26.7333	4
+BG	7274	Езерче / Ezerche	Разград / Razgrad	RAZ	Цар Калоян / Car Kalojan	43.55	26.3167	4
+BG	7280	Цар Калоян / Car Kalojan	Разград / Razgrad	RAZ	Цар Калоян / Car Kalojan	43.6167	26.25	4
+BG	7425	Ботров / Botrov	Русе / Ruse	RSE	Бяла / Bjala	43.7333	26.9333	
+BG	7080	Ветово / Vetovo	Русе / Ruse	RSE	Ветово / Vetovo	43.7	26.2667	4
+BG	7269	Кривня / Krivnja	Русе / Ruse	RSE	Ветово / Vetovo	43.65	26.3333	4
+BG	7271	Сеново / Senovo	Русе / Ruse	RSE	Ветово / Vetovo	43.65	26.3667	4
+BG	7320	Глоджево / Glodzhevo	Русе / Ruse	RSE	Ветово / Vetovo	43.7333	26.4	4
+BG	7958	Мартен / Marten	Русе / Ruse	RSE	Русе / Ruse	43.0333	26.45	
+BG	9751	Венец / Venec	Шумен / Shumen	SHU	Венец / Venec	43.55	26.9333	4
+BG	9752	Борци / Borci	Шумен / Shumen	SHU	Венец / Venec	43.5333	26.8833	4
+BG	9753	Осеновец / Osenovec	Шумен / Shumen	SHU	Венец / Venec	43.5667	26.95	4
+BG	9754	Изгрев / Izgrev	Шумен / Shumen	SHU	Венец / Venec	43.5833	27	4
+BG	9770	Капитан Петко / Kapitan Petko	Шумен / Shumen	SHU	Венец / Venec	43.5	26.8833	4
+BG	9771	Боян / Bojan	Шумен / Shumen	SHU	Венец / Venec	43.4833	26.8333	4
+BG	9772	Денница / Dennica	Шумен / Shumen	SHU	Венец / Venec	43.4667	26.85	4
+BG	9774	Страхилица / Strakhilica	Шумен / Shumen	SHU	Венец / Venec	43.4833	26.9167	4
+BG	9777	Ясенково / Jasenkovo	Шумен / Shumen	SHU	Венец / Venec	43.55	26.8333	4
+BG	9778	Черноглавци / Chernoglavci	Шумен / Shumen	SHU	Венец / Venec	43.5333	27	4
+BG	9779	Габрица / Gabrica	Шумен / Shumen	SHU	Венец / Venec	43.5	26.9667	4
+BG	9788	Дренци / Drenci	Шумен / Shumen	SHU	Венец / Venec	43.5	26.9333	4
+BG	9865	Иваново / Ivanovo	Шумен / Shumen	SHU	Върбица / Vurbica	43.1	26.7167	4
+BG	9867	Методиево / Metodievo	Шумен / Shumen	SHU	Върбица / Vurbica	43.1167	26.6833	4
+BG	9868	Сушина / Sushina	Шумен / Shumen	SHU	Върбица / Vurbica	43.0667	26.7667	4
+BG	9869	Ловец / Lovec	Шумен / Shumen	SHU	Върбица / Vurbica	43.0667	26.7167	4
+BG	9870	Върбица / Vurbica	Шумен / Shumen	SHU	Върбица / Vurbica	43	26.6333	4
+BG	9871	Маломир / Malomir	Шумен / Shumen	SHU	Върбица / Vurbica	43.0333	26.7167	4
+BG	9872	Станянци / Stanjanci	Шумен / Shumen	SHU	Върбица / Vurbica	42.9833	26.6	4
+BG	9873	Чернооково / Chernookovo	Шумен / Shumen	SHU	Върбица / Vurbica	43	26.6167	4
+BG	9874	Божурово / Bozhurovo	Шумен / Shumen	SHU	Върбица / Vurbica	43	26.6167	4
+BG	9875	Крайгорци / Krajgorci	Шумен / Shumen	SHU	Върбица / Vurbica	42.9833	26.55	4
+BG	9882	Бяла река / Bjala reka	Шумен / Shumen	SHU	Върбица / Vurbica	43	26.7667	4
+BG	9883	Нова бяла река / Nova bjala reka	Шумен / Shumen	SHU	Върбица / Vurbica	43	26.7333	4
+BG	9884	Тушовица / Tushovica	Шумен / Shumen	SHU	Върбица / Vurbica	43.05	26.7714	
+BG	9885	Менгишево / Mengishevo	Шумен / Shumen	SHU	Върбица / Vurbica	43.0333	26.6333	4
+BG	9887	Конево / Konevo	Шумен / Shumen	SHU	Върбица / Vurbica	43.05	26.6833	4
+BG	9888	Кьолмен / K'olmen	Шумен / Shumen	SHU	Върбица / Vurbica	43.0333	26.6833	4
+BG	9764	Трем / Trem	Шумен / Shumen	SHU	Хитрино / Khitrino	43.45	26.8	4
+BG	9765	Висока поляна / Visoka poljana	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4667	26.7833	4
+BG	9767	Байково / Bajkovo	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4667	26.8333	4
+BG	9768	Студеница / Studenica	Шумен / Shumen	SHU	Хитрино / Khitrino	43.45	26.75	4
+BG	9769	Тервел / Tervel	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4333	26.7667	4
+BG	9773	Черна / Cherna	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4667	26.8833	4
+BG	9780	Хитрино / Khitrino	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4333	26.9167	4
+BG	9781	Върбак / Vurbak	Шумен / Shumen	SHU	Хитрино / Khitrino	43.3833	26.9333	4
+BG	9782	Добри Войниково / Dobri Vojnikovo	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4333	26.85	4
+BG	9783	Каменяк / Kamenjak	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4	26.9667	4
+BG	9784	Сливак / Slivak	Шумен / Shumen	SHU	Хитрино / Khitrino	43.45	26.9333	4
+BG	9785	Тимарево / Timarevo	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4	26.8833	4
+BG	9787	Близнаци / Bliznaci	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4667	26.95	4
+BG	9789	Длъжко / Dluzhko	Шумен / Shumen	SHU	Хитрино / Khitrino	43.3833	26.85	4
+BG	9790	Развигорово / Razvigorovo	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4	26.8333	4
+BG	9791	Звегор / Zvegor	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4	26.8	4
+BG	9792	Единаковци / Edinakovci	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4167	26.8167	4
+BG	9794	Живково / Zhivkovo	Шумен / Shumen	SHU	Хитрино / Khitrino	43.45	27.0333	4
+BG	9795	Калино / Kalino	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4833	26.9833	4
+BG	9797	Иглика / Iglika	Шумен / Shumen	SHU	Хитрино / Khitrino	43.4667	27	4
+BG	9952	Становец / Stanovec	Шумен / Shumen	SHU	Хитрино / Khitrino	43.5	27.0333	4
+BG	9755	Наум / Naum	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.6	27.0167	4
+BG	9759	Загориче / Zagoriche	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.7	27.0833	4
+BG	9760	Браничево / Branichevo	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.6833	27.0833	4
+BG	9762	Средковец / Sredkovec	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.6833	27.0333	4
+BG	9763	Гусла / Gusla	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.6667	27.05	4
+BG	9775	Климент / Kliment	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.6167	27	4
+BG	9947	Долина / Dolina	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.5333	27.1167	4
+BG	9948	Лятно / Ljatno	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.55	27.1167	4
+BG	9949	Омарчево / Omarchevo	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.5667	27.05	4
+BG	9950	Сини вир / Sini vir	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.55	27.05	4
+BG	9952	Лиси връх / Lisi vrukh	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.5	27.0833	4
+BG	9953	Тъкач / Tukach	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.6	27.0333	4
+BG	9960	Каолиново / Kaolinovo	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.6167	27.1167	4
+BG	9964	Тодор Икономово / Todor Ikonomovo	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.6333	27.1667	4
+BG	9965	Пристое / Pristoe	Шумен / Shumen	SHU	Каолиново / Kaolinovo	43.65	27.0833	4
+BG	9758	Кюлевча / Kjulevcha	Шумен / Shumen	SHU	Каспичан / Kaspichan	43.25	27.1167	4
+BG	9920	Плиска / Pliska	Шумен / Shumen	SHU	Каспичан / Kaspichan	43.3667	27.1167	4
+BG	9930	Каспичан / Kaspichan	Шумен / Shumen	SHU	Каспичан / Kaspichan	43.3167	27.1667	4
+BG	9931	Каспичан / Kaspichan	Шумен / Shumen	SHU	Каспичан / Kaspichan	43.3167	27.1667	4
+BG	9932	Могила / Mogila	Шумен / Shumen	SHU	Каспичан / Kaspichan	43.2833	27.2	4
+BG	9943	Върбяне / Vurbjane	Шумен / Shumen	SHU	Каспичан / Kaspichan	43.4	27.0833	4
+BG	9944	Златна нива / Zlatna niva	Шумен / Shumen	SHU	Каспичан / Kaspichan	43.3833	27.0667	4
+BG	9973	Марково / Markovo	Шумен / Shumen	SHU	Каспичан / Kaspichan	43.2	27.2333	4
+BG	9974	Косово / Kosovo	Шумен / Shumen	SHU	Каспичан / Kaspichan	43.2	27.2667	4
+BG	9935	Красен дол / Krasen dol	Шумен / Shumen	SHU	Никола Козлево / Nikola Kozlevo	43.5	27.2667	4
+BG	9938	Крива река / Kriva reka	Шумен / Shumen	SHU	Никола Козлево / Nikola Kozlevo	43.5	27.1333	4
+BG	9939	Църквица / Curkvica	Шумен / Shumen	SHU	Никола Козлево / Nikola Kozlevo	43.4833	27.1833	4
+BG	9940	Пет могили / Pet mogili	Шумен / Shumen	SHU	Никола Козлево / Nikola Kozlevo	43.5667	27.35	4
+BG	9941	Векилски / Vekilski	Шумен / Shumen	SHU	Никола Козлево / Nikola Kozlevo	43.5667	27.3833	4
+BG	9942	Каравелово / Karavelovo	Шумен / Shumen	SHU	Никола Козлево / Nikola Kozlevo	43.5333	27.3	4
+BG	9954	Ружица / Ruzhica	Шумен / Shumen	SHU	Никола Козлево / Nikola Kozlevo	43.55	27.1667	4
+BG	9955	Никола Козлево / Nikola Kozlevo	Шумен / Shumen	SHU	Никола Козлево / Nikola Kozlevo	43.5667	27.2333	4
+BG	9957	Цани Гинчево / Cani Ginchevo	Шумен / Shumen	SHU	Никола Козлево / Nikola Kozlevo	43.6167	27.2833	4
+BG	9963	Вълнари / Vulnari	Шумен / Shumen	SHU	Никола Козлево / Nikola Kozlevo	43.6	27.2167	4
+BG	9900	Нови пазар / Novi pazar	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.35	27.2	4
+BG	9917	Стан / Stan	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.3333	27.25	4
+BG	9918	Зайчино ореше / Zajchino oreshe	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.3167	27.2667	4
+BG	9919	Енево / Enevo	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.3167	27.2167	4
+BG	9921	Мировци / Mirovci	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.45	27.2333	4
+BG	9922	Преселка / Preselka	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.4333	27.2833	4
+BG	9923	Сечище / Sechishhe	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.4	27.2667	4
+BG	9924	Беджене / Bedzhene	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.45	27.2667	4
+BG	9925	Тръница / Trunica	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.4667	27.3167	4
+BG	9927	Писарево / Pisarevo	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.4833	27.3167	4
+BG	9928	Стоян Михайловски / Stojan Mikhajlovski	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.4167	27.2	4
+BG	9929	Жилино / Zhilino	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.4333	27.1667	4
+BG	9934	Памукчии / Pamukchii	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.4	27.2167	4
+BG	9945	Правенци / Pravenci	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.5125	27.1833	
+BG	9958	Войвода / Vojvoda	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.45	27.1333	4
+BG	9959	Избул / Izbul	Шумен / Shumen	SHU	Нови пазар / Novi pazar	43.4333	27.1167	4
+BG	9850	Велики Преслав / Veliki Preslav	Шумен / Shumen	SHU	Велики Преслав / Veliki Preslav	43.1667	26.8167	4
+BG	9859	Миланово / Milanovo	Шумен / Shumen	SHU	Велики Преслав / Veliki Preslav	43.1833	26.8667	4
+BG	9860	Драгоево / Dragoevo	Шумен / Shumen	SHU	Велики Преслав / Veliki Preslav	43.1167	26.8667	4
+BG	9861	Мокреш / Mokresh	Шумен / Shumen	SHU	Велики Преслав / Veliki Preslav	43.1333	26.9	4
+BG	9862	Кочово / Kochovo	Шумен / Shumen	SHU	Велики Преслав / Veliki Preslav	43.2333	26.8	4
+BG	9863	Хан Крум / Khan Krum	Шумен / Shumen	SHU	Велики Преслав / Veliki Preslav	43.2	26.9	4
+BG	9864	Троица / Troica	Шумен / Shumen	SHU	Велики Преслав / Veliki Preslav	43.2167	26.8667	4
+BG	9877	Имренчево / Imrenchevo	Шумен / Shumen	SHU	Велики Преслав / Veliki Preslav	43.1833	26.75	4
+BG	9878	Мостич / Mostich	Шумен / Shumen	SHU	Велики Преслав / Veliki Preslav	43.1833	26.7667	4
+BG	9879	Осмар / Osmar	Шумен / Shumen	SHU	Велики Преслав / Veliki Preslav	43.2167	26.85	4
+BG	9880	Златар / Zlatar	Шумен / Shumen	SHU	Велики Преслав / Veliki Preslav	43.1	26.9667	4
+BG	9881	Суха река / Sukha reka	Шумен / Shumen	SHU	Велики Преслав / Veliki Preslav	43.1333	26.9333	4
+BG	9820	Смядово / Smjadovo	Шумен / Shumen	SHU	Смядово / Smjadovo	43.0667	27.0167	4
+BG	9821	Кълново / Kulnovo	Шумен / Shumen	SHU	Смядово / Smjadovo	43.1	27.05	4
+BG	9823	Янково / Jankovo	Шумен / Shumen	SHU	Смядово / Smjadovo	43.0833	27.1167	4
+BG	9824	Бял бряг / Bjal brjag	Шумен / Shumen	SHU	Смядово / Smjadovo	43.05	27.1	4
+BG	9825	Ново Янково / Novo Jankovo	Шумен / Shumen	SHU	Смядово / Smjadovo	43.0667	27.1667	4
+BG	9826	Желъд / Zhelud	Шумен / Shumen	SHU	Смядово / Smjadovo	43.05	27.1667	4
+BG	9827	Черни връх / Cherni vrukh	Шумен / Shumen	SHU	Смядово / Smjadovo	43.05	27.2	4
+BG	9828	Веселиново / Veselinovo	Шумен / Shumen	SHU	Смядово / Smjadovo	42.9833	27.0333	4
+BG	9829	Александрово / Aleksandrovo	Шумен / Shumen	SHU	Смядово / Smjadovo	42.9833	26.9667	4
+BG	9830	Риш / Rish	Шумен / Shumen	SHU	Смядово / Smjadovo	42.9833	26.9167	4
+BG	9700	Шумен / Shumen	Шумен / Shumen	SHU	Шумен / Shumen	43.2767	26.9292	4
+BG	9745	Мараш / Marash	Шумен / Shumen	SHU	Шумен / Shumen	43.2	26.95	4
+BG	9746	Лозево / Lozevo	Шумен / Shumen	SHU	Шумен / Shumen	43.3	26.8667	4
+BG	9747	Царев брод / Carev brod	Шумен / Shumen	SHU	Шумен / Shumen	43.3333	27.0167	4
+BG	9748	Коньовец / Kon'ovec	Шумен / Shumen	SHU	Шумен / Shumen	43.2778	26.9444	
+BG	9750	Мадара / Madara	Шумен / Shumen	SHU	Шумен / Shumen	43.2833	27.1	4
+BG	9793	Велино / Velino	Шумен / Shumen	SHU	Шумен / Shumen	43.4167	27.0333	4
+BG	9798	Средня / Srednja	Шумен / Shumen	SHU	Шумен / Shumen	43.3	26.8	4
+BG	9799	Черенча / Cherencha	Шумен / Shumen	SHU	Шумен / Shumen	43.3167	26.7833	4
+BG	9801	Белокопитово / Belokopitovo	Шумен / Shumen	SHU	Шумен / Shumen	43.3333	26.9	4
+BG	9802	Панайот Волово / Panajot Volovo	Шумен / Shumen	SHU	Шумен / Shumen	43.35	26.9167	4
+BG	9803	Градище / Gradishhe	Шумен / Shumen	SHU	Шумен / Shumen	43.3333	26.8333	4
+BG	9804	Струино / Struino	Шумен / Shumen	SHU	Шумен / Shumen	43.3667	26.85	4
+BG	9805	Овчарово / Ovcharovo	Шумен / Shumen	SHU	Шумен / Shumen	43.2	27.1	4
+BG	9806	Костена река / Kostena reka	Шумен / Shumen	SHU	Шумен / Shumen	43.1833	27.15	4
+BG	9807	Новосел / Novosel	Шумен / Shumen	SHU	Шумен / Shumen	43.2833	26.8167	4
+BG	9808	Радко Димитриево / Radko Dimitrievo	Шумен / Shumen	SHU	Шумен / Shumen	43.1833	27.0167	4
+BG	9809	Ветрище / Vetrishhe	Шумен / Shumen	SHU	Шумен / Shumen	43.1833	27.0333	4
+BG	9810	Ивански / Ivanski	Шумен / Shumen	SHU	Шумен / Shumen	43.1333	27.0333	4
+BG	9811	Дибич / Dibich	Шумен / Shumen	SHU	Шумен / Shumen	43.2333	27	4
+BG	9812	Благово / Blagovo	Шумен / Shumen	SHU	Шумен / Shumen	43.2167	27.05	4
+BG	9813	Илия Блъсково / Ilija Bluskovo	Шумен / Shumen	SHU	Шумен / Shumen	43.2333	27.0333	4
+BG	9814	Васил Друмев / Vasil Drumev	Шумен / Shumen	SHU	Шумен / Shumen	43.25	27.0333	4
+BG	9815	Друмево / Drumevo	Шумен / Shumen	SHU	Шумен / Shumen	43.1333	27.15	4
+BG	9816	Кладенец / Kladenec	Шумен / Shumen	SHU	Шумен / Shumen	43.15	27.1667	4
+BG	9817	Салманово / Salmanovo	Шумен / Shumen	SHU	Шумен / Shumen	43.1667	26.9667	4
+BG	9822	Вехтово / Vekhtovo	Шумен / Shumen	SHU	Шумен / Shumen	43.1667	27.0833	4
+BG	7665	Секулово / Sekulovo	Силистра / Silistra	SLS	Дулово / Dulovo	43.7	27.1667	4
+BG	7667	Скала / Skala	Силистра / Silistra	SLS	Дулово / Dulovo	43.6833	27.2	4
+BG	7668	Прохлада / Prokhlada	Силистра / Silistra	SLS	Дулово / Dulovo	43.7167	27.1333	4
+BG	7669	Грънчарово / Gruncharovo	Силистра / Silistra	SLS	Дулово / Dulovo	43.7333	27.1333	4
+BG	8884	Пъдарево / Pudarevo	Сливен / Sliven	SLV	Котел / Kotel	42.7333	26.6667	4
+BG	8886	Седларево / Sedlarevo	Сливен / Sliven	SLV	Котел / Kotel	42.6833	26.5833	4
+BG	8970	Котел / Kotel	Сливен / Sliven	SLV	Котел / Kotel	42.8833	26.45	4
+BG	8980	Тича / Ticha	Сливен / Sliven	SLV	Котел / Kotel	42.9667	26.4333	4
+BG	8981	Малко село / Malko selo	Сливен / Sliven	SLV	Котел / Kotel	42.9833	26.5	4
+BG	8982	Филаретово / Filaretovo	Сливен / Sliven	SLV	Котел / Kotel	42.9833	26.5	4
+BG	8983	Остра могила / Ostra mogila	Сливен / Sliven	SLV	Котел / Kotel	43.0167	26.4	4
+BG	8983	Братан / Bratan	Сливен / Sliven	SLV	Котел / Kotel	42.9833	26.35	4
+BG	8984	Соколарци / Sokolarci	Сливен / Sliven	SLV	Котел / Kotel	43	26.5167	4
+BG	8985	Орлово / Orlovo	Сливен / Sliven	SLV	Котел / Kotel	42.9833	26.4667	4
+BG	8986	Топузево / Topuzevo	Сливен / Sliven	SLV	Котел / Kotel	43	26.5	4
+BG	8987	Медвен / Medven	Сливен / Sliven	SLV	Котел / Kotel	42.85	26.5667	4
+BG	8988	Жеравна / Zheravna	Сливен / Sliven	SLV	Котел / Kotel	42.8333	26.4667	4
+BG	8989	Ябланово / Jablanovo	Сливен / Sliven	SLV	Котел / Kotel	42.9833	26.55	4
+BG	8990	Градец / Gradec	Сливен / Sliven	SLV	Котел / Kotel	42.7833	26.5333	4
+BG	8991	Катунище / Katunishhe	Сливен / Sliven	SLV	Котел / Kotel	42.8	26.5	4
+BG	8993	Нейково / Nejkovo	Сливен / Sliven	SLV	Котел / Kotel	42.8167	26.3833	4
+BG	8994	Мокрен / Mokren	Сливен / Sliven	SLV	Котел / Kotel	42.75	26.6333	4
+BG	8995	Стрелци / Strelci	Сливен / Sliven	SLV	Котел / Kotel	42.9667	26.25	4
+BG	8996	Дъбова / Dubova	Сливен / Sliven	SLV	Котел / Kotel	42.9667	26.25	4
+BG	8800	Сливен / Sliven	Сливен / Sliven	SLV	Сливен / Sliven	42.6858	26.3292	4
+BG	8858	Чинтулово / Chintulovo	Сливен / Sliven	SLV	Сливен / Sliven	42.65	26.25	4
+BG	8859	Сотиря / Sotirja	Сливен / Sliven	SLV	Сливен / Sliven	42.6833	26.4	4
+BG	8860	Желю войвода / Zhelju vojvoda	Сливен / Sliven	SLV	Сливен / Sliven	42.5833	26.4833	4
+BG	8865	Самуилово / Samuilovo	Сливен / Sliven	SLV	Сливен / Sliven	42.5833	26.3333	4
+BG	8866	Глуфишево / Glufishevo	Сливен / Sliven	SLV	Сливен / Sliven	42.55	26.3167	4
+BG	8867	Панаретовци / Panaretovci	Сливен / Sliven	SLV	Сливен / Sliven	42.5667	26.3	4
+BG	8868	Мечкарево / Mechkarevo	Сливен / Sliven	SLV	Сливен / Sliven	42.5833	26.2833	4
+BG	8869	Гергевец / Gergevec	Сливен / Sliven	SLV	Сливен / Sliven	42.5833	26.35	4
+BG	8870	Кермен / Kermen	Сливен / Sliven	SLV	Сливен / Sliven	42.5	26.25	4
+BG	8873	Николаево / Nikolaevo	Сливен / Sliven	SLV	Сливен / Sliven	42.5333	26.2667	4
+BG	8877	Крушаре / Krushare	Сливен / Sliven	SLV	Сливен / Sliven	42.55	26.3667	4
+BG	8878	Блатец / Blatec	Сливен / Sliven	SLV	Сливен / Sliven	42.6333	26.5333	4
+BG	8879	Глушник / Glushnik	Сливен / Sliven	SLV	Сливен / Sliven	42.6667	26.5	4
+BG	8880	Тополчане / Topolchane	Сливен / Sliven	SLV	Сливен / Sliven	42.65	26.4333	4
+BG	8881	Калояново / Kalojanovo	Сливен / Sliven	SLV	Сливен / Sliven	42.65	26.4667	4
+BG	8882	Камен / Kamen	Сливен / Sliven	SLV	Сливен / Sliven	42.6	26.4167	4
+BG	8883	Горно Александрово / Gorno Aleksandrovo	Сливен / Sliven	SLV	Сливен / Sliven	42.65	26.6333	4
+BG	8887	Чокоба / Chokoba	Сливен / Sliven	SLV	Сливен / Sliven	42.5167	26.35	4
+BG	8888	Драгоданово / Dragodanovo	Сливен / Sliven	SLV	Сливен / Sliven	42.6167	26.5667	4
+BG	8889	Трапоклово / Trapoklovo	Сливен / Sliven	SLV	Сливен / Sliven	42.65	26.6	4
+BG	8992	Ичера / Ichera	Сливен / Sliven	SLV	Сливен / Sliven	42.7667	26.45	4
+BG	8994	Раково / Rakovo	Сливен / Sliven	SLV	Сливен / Sliven	42.8	26.3	4
+BG	7950	Голямо Доляне / Goljamo Doljane	Търговище / Turgovishhe	TGV	Антоново / Antonovo	43.0167	26.25	4
+BG	7950	Изворово / Izvorovo	Търговище / Turgovishhe	TGV	Антоново / Antonovo	43.1167	26.3	4
+BG	7951	Кьосевци / K'osevci	Търговище / Turgovishhe	TGV	Антоново / Antonovo	43.1	26.25	4
+BG	7967	Манушевци / Manushevci	Търговище / Turgovishhe	TGV	Антоново / Antonovo	42.9833	26.25	4
+BG	7980	Любичево / Ljubichevo	Търговище / Turgovishhe	TGV	Антоново / Antonovo	43.1667	26.2833	4
+BG	7983	Таймище / Tajmishhe	Търговище / Turgovishhe	TGV	Антоново / Antonovo	43.0667	26.25	4
+BG	7984	Милино / Milino	Търговище / Turgovishhe	TGV	Антоново / Antonovo	43.05	26.2667	4
+BG	7985	Вельово / Vel'ovo	Търговище / Turgovishhe	TGV	Антоново / Antonovo	43.0833	26.2833	4
+BG	7992	Моравка / Moravka	Търговище / Turgovishhe	TGV	Антоново / Antonovo	43.2	26.3333	4
+BG	7993	Китино / Kitino	Търговище / Turgovishhe	TGV	Антоново / Antonovo	43.1667	26.3667	4
+BG	7994	Трескавец / Treskavec	Търговище / Turgovishhe	TGV	Антоново / Antonovo	43.15	26.3167	4
+BG	7995	Коноп / Konop	Търговище / Turgovishhe	TGV	Антоново / Antonovo	43.1833	26.3333	4
+BG	7900	Омуртаг / Omurtag	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.1	26.4167	4
+BG	7913	Горна Хубавка / Gorna Khubavka	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.1333	26.4	4
+BG	7915	Станец / Stanec	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0833	26.3833	4
+BG	7916	Великденче / Velikdenche	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0833	26.3833	4
+BG	7917	Беломорци / Belomorci	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.1333	26.4333	4
+BG	7918	Козма презвитер / Kozma prezviter	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.15	26.4667	4
+BG	7919	Тъпчилещово / Tupchileshhovo	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.1167	26.4667	4
+BG	7920	Обител / Obitel	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0667	26.5667	4
+BG	7921	Чернокапци / Chernokapci	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0714	26.519	
+BG	7922	Церовище / Cerovishhe	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.05	26.5833	4
+BG	7924	Голямо църквище / Goljamo curkvishhe	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.05	26.55	4
+BG	7925	Красноселци / Krasnoselci	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0833	26.45	4
+BG	7926	Долно Козарево / Dolno Kozarevo	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0833	26.5167	4
+BG	7927	Горно Козарево / Gorno Kozarevo	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.1	26.5167	4
+BG	7928	Паничино / Panichino	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0667	26.45	4
+BG	7929	Панайот Хитово / Panajot Khitovo	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0714	26.519	
+BG	7930	Камбурово / Kamburovo	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.1	26.3333	4
+BG	7931	Долна Хубавка / Dolna Khubavka	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.1333	26.3833	4
+BG	7932	Царевци / Carevci	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0833	26.35	4
+BG	7933	Росица / Rosica	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.1333	26.2833	4
+BG	7934	Плъстина / Plustina	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0667	26.6167	4
+BG	7935	Рътлина / Rutlina	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0833	26.6167	4
+BG	7936	Угледно / Ugledno	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0833	26.55	4
+BG	7937	Кестеново / Kestenovo	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.1	26.55	4
+BG	7938	Долно Новково / Dolno Novkovo	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0833	26.5833	4
+BG	7939	Горно Новково / Gorno Novkovo	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0833	26.5833	4
+BG	7940	Врани кон / Vrani kon	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0167	26.55	4
+BG	7941	Величка / Velichka	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0167	26.6167	4
+BG	7942	Веселец / Veselec	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0333	26.4833	4
+BG	7943	Могилец / Mogilec	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0167	26.5167	4
+BG	7944	Българаново / Bulgaranovo	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0167	26.5	4
+BG	7945	Звездица / Zvezdica	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0667	26.35	
+BG	7945	Змейно / Zmejno	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0667	26.35	4
+BG	7946	Птичево / Ptichevo	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.05	26.2833	4
+BG	7947	Горско село / Gorsko selo	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0333	26.3667	4
+BG	7948	Илийно / Ilijno	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0667	26.3167	4
+BG	7948	Железари / Zhelezari	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0667	26.3	4
+BG	7954	Зелена морава / Zelena morava	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0333	26.4	4
+BG	7955	Висок / Visok	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.05	26.4833	4
+BG	7956	Петрино / Petrino	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.05	26.4667	4
+BG	7957	Веренци / Verenci	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0667	26.45	4
+BG	7958	Първан / Purvan	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0333	26.45	4
+BG	7959	Пъдарино / Pudarino	Търговище / Turgovishhe	TGV	Омуртаг / Omurtag	43.0167	26.45	4
+BG	7830	Кардам / Kardam	Търговище / Turgovishhe	TGV	Попово / Popovo	43.3667	26.2833	4
+BG	7832	Зараево / Zaraevo	Търговище / Turgovishhe	TGV	Попово / Popovo	43.4333	26.2667	4
+BG	7833	Козица / Kozica	Търговище / Turgovishhe	TGV	Попово / Popovo	43.45	26.2833	4
+BG	7834	Дриново / Drinovo	Търговище / Turgovishhe	TGV	Попово / Popovo	43.3833	26.3333	4
+BG	7835	Тръстика / Trustika	Търговище / Turgovishhe	TGV	Попово / Popovo	43.4333	26.4167	4
+BG	7837	Еленово / Elenovo	Търговище / Turgovishhe	TGV	Попово / Popovo	43.4167	26.4	4
+BG	7838	Ломци / Lomci	Търговище / Turgovishhe	TGV	Попово / Popovo	43.4333	26.35	4
+BG	7839	Помощица / Pomoshhica	Търговище / Turgovishhe	TGV	Попово / Popovo	43.4146	26.3167	
+BG	7841	Садина / Sadina	Търговище / Turgovishhe	TGV	Попово / Popovo	43.4833	26.3	4
+BG	7864	Априлово / Aprilovo	Търговище / Turgovishhe	TGV	Попово / Popovo	43.25	26.2833	4
+BG	7867	Долна Кабда / Dolna Kabda	Търговище / Turgovishhe	TGV	Попово / Popovo	43.2333	26.3333	4
+BG	7868	Конак / Konak	Търговище / Turgovishhe	TGV	Попово / Popovo	43.2167	26.2833	4
+BG	7869	Марчино / Marchino	Търговище / Turgovishhe	TGV	Попово / Popovo	43.2667	26.3333	4
+BG	7877	Светлен / Svetlen	Търговище / Turgovishhe	TGV	Попово / Popovo	43.3167	26.2833	4
+BG	7879	Глогинка / Gloginka	Търговище / Turgovishhe	TGV	Попово / Popovo	43.2833	26.35	4
+BG	7881	Заветно / Zavetno	Търговище / Turgovishhe	TGV	Попово / Popovo	43.3333	26.3333	4
+BG	7700	Търговище / Turgovishhe	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2592	26.5892	4
+BG	7706	Момино / Momino	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2667	26.4833	4
+BG	7707	Разбойна / Razbojna	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2167	26.5667	4
+BG	7738	Стража / Strazha	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2	26.5667	4
+BG	7739	Пролаз / Prolaz	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.1667	26.5	4
+BG	7740	Надарево / Nadarevo	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2333	26.75	4
+BG	7741	Ловец / Lovec	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.25	26.7	4
+BG	7742	Дългач / Dulgach	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2167	26.7333	4
+BG	7743	Острец / Ostrec	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2667	26.7333	4
+BG	7744	Руец / Ruec	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2167	26.6167	4
+BG	7745	Баячево / Bajachevo	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2426	26.6833	
+BG	7746	Осен / Osen	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2667	26.7	4
+BG	7747	Овчарово / Ovcharovo	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.1833	26.65	4
+BG	7748	Пробуда / Probuda	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2833	26.65	4
+BG	7749	Васил Левски / Vasil Levski	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2667	26.6167	4
+BG	7750	Макариополско / Makariopolsko	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3333	26.6667	4
+BG	7751	Мировец / Mirovec	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3667	26.6833	4
+BG	7752	Алваново / Alvanovo	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3	26.6667	4
+BG	7753	Буйново / Bujnovo	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3833	26.75	4
+BG	7754	Пресяк / Presjak	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3833	26.7333	4
+BG	7755	Твърдинци / Tvurdinci	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3833	26.7833	4
+BG	7757	Буховци / Bukhovci	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3	26.7167	4
+BG	7758	Давидово / Davidovo	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2833	26.5667	4
+BG	7759	Ралица / Ralica	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3	26.5167	4
+BG	7760	Лиляк / Liljak	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2333	26.4833	4
+BG	7761	Александрово / Aleksandrovo	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2333	26.4333	4
+BG	7762	Пресиян / Presijan	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2167	26.3833	4
+BG	7763	Цветница / Cvetnica	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.1833	26.4	4
+BG	7764	Братово / Bratovo	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.1833	26.4167	4
+BG	7765	Божурка / Bozhurka	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2333	26.4833	4
+BG	7767	Пайдушко / Pajdushko	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.1833	26.45	4
+BG	7768	Подгорица / Podgorica	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3	26.4667	4
+BG	7769	Здравец / Zdravec	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2833	26.5	4
+BG	7770	Кралево / Kralevo	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.1833	26.7	4
+BG	7771	Певец / Pevec	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2167	26.6833	4
+BG	7772	Преселец / Preselec	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.1167	26.65	4
+BG	7773	Драгановец / Draganovec	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.0833	26.6667	4
+BG	7774	Търновца / Turnovca	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.1333	26.6333	4
+BG	7775	Копрец / Koprec	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.1333	26.6167	4
+BG	7777	Бистра / Bistra	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3333	26.5667	4
+BG	7778	Голямо Соколово / Goljamo Sokolovo	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3333	26.5	4
+BG	7779	Съединение / Suedinenie	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3167	26.6333	4
+BG	7780	Вардун / Vardun	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.1333	26.5333	4
+BG	7781	Черковна / Cherkovna	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.15	26.5667	4
+BG	7789	Голямо ново / Goljamo novo	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3333	26.3833	4
+BG	7865	Горна Кабда / Gorna Kabda	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2167	26.35	4
+BG	7870	Дралфа / Dralfa	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3333	26.4333	4
+BG	7871	Кошничари / Koshnichari	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.2667	26.4	4
+BG	7872	Росина / Rosina	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3	26.4167	4
+BG	7873	Маково / Makovo	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.3667	26.4667	4
+BG	7874	Кръшно / Krushno	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.35	26.4333	4
+BG	7875	Миладиновци / Miladinovci	Търговище / Turgovishhe	TGV	Търговище / Turgovishhe	43.4	26.4833	4
+BG	9875	Засмяно / Zasmjano	Варна / Varna	VAR	Аксаково / Aksakovo	42.9833	26.55	
+BG	9220	Ветрино / Vetrino	Варна / Varna	VAR	Ветрино / Vetrino	43.3167	27.4333	4
+BG	9221	Момчилово / Momchilovo	Варна / Varna	VAR	Ветрино / Vetrino	43.3667	27.4167	4
+BG	9222	Средно село / Sredno selo	Варна / Varna	VAR	Ветрино / Vetrino	43.3333	27.4167	4
+BG	9228	Млада гвардия / Mlada gvardija	Варна / Varna	VAR	Ветрино / Vetrino	43.3	27.3667	4
+BG	9229	Невша / Nevsha	Варна / Varna	VAR	Ветрино / Vetrino	43.2667	27.3	4
+BG	9230	Белоградец / Belogradec	Варна / Varna	VAR	Ветрино / Vetrino	43.35	27.3333	4
+BG	9231	Ягнило / Jagnilo	Варна / Varna	VAR	Ветрино / Vetrino	43.3833	27.3333	4
+BG	9281	Доброплодно / Dobroplodno	Варна / Varna	VAR	Ветрино / Vetrino	43.4	27.3667	4
+BG	9280	Вълчи дол / Vulchi dol	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.3792	27.4479	
+BG	9282	Добротич / Dobrotich	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.1833	27.4667	4
+BG	9284	Михалич / Mikhalich	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.4	27.4667	4
+BG	9285	Искър / Iskur	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.3833	27.4833	4
+BG	9287	Кракра / Krakra	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.4167	27.4833	4
+BG	9288	Калоян / Kalojan	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.4333	27.4	4
+BG	9289	Есеница / Esenica	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.4333	27.3833	4
+BG	9293	Стефан Караджа / Stefan Karadzha	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.4833	27.4167	4
+BG	9294	Радан войвода / Radan vojvoda	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.55	27.3833	4
+BG	9295	Генерал Колево / General Kolevo	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.4792	27.4688	
+BG	9297	Изворник / Izvornik	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.4667	27.35	4
+BG	9298	Червенци / Chervenci	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.5167	27.45	4
+BG	9299	Караманите / Karamanite	Варна / Varna	VAR	Вълчи дол / Vulchi dol	43.4833	27.4833	4
+BG	9115	Булаир / Bulair	Варна / Varna	VAR	Долни чифлик / Dolni chiflik	42.9	27.45	4
+BG	9237	Лопушна / Lopushna	Варна / Varna	VAR	Дългопол / Dulgopol	43	27.1833	4
+BG	9238	Медовец / Medovec	Варна / Varna	VAR	Дългопол / Dulgopol	43	27.1333	4
+BG	9239	Поляците / Poljacite	Варна / Varna	VAR	Дългопол / Dulgopol	42.9833	27.1167	4
+BG	9245	Партизани / Partizani	Варна / Varna	VAR	Дългопол / Dulgopol	43.0167	27.25	4
+BG	9246	Арковна / Arkovna	Варна / Varna	VAR	Дългопол / Dulgopol	43.0333	27.2	4
+BG	9250	Дългопол / Dulgopol	Варна / Varna	VAR	Дългопол / Dulgopol	43.05	27.35	4
+BG	9251	Сава / Sava	Варна / Varna	VAR	Дългопол / Dulgopol	43.0333	27.3833	4
+BG	9252	Рояк / Rojak	Варна / Varna	VAR	Дългопол / Dulgopol	43.0833	27.3833	4
+BG	9253	Камен дял / Kamen djal	Варна / Varna	VAR	Дългопол / Dulgopol	43.0333	27.25	4
+BG	9254	Комунари / Komunari	Варна / Varna	VAR	Дългопол / Dulgopol	43.0167	27.2833	4
+BG	9255	Боряна / Borjana	Варна / Varna	VAR	Дългопол / Dulgopol	43.0333	27.2667	4
+BG	9257	Сладка вода / Sladka voda	Варна / Varna	VAR	Дългопол / Dulgopol	43.05	27.2333	4
+BG	9258	Красимир / Krasimir	Варна / Varna	VAR	Дългопол / Dulgopol	43.0333	27.3	4
+BG	9260	Аспарухово / Asparukhovo	Варна / Varna	VAR	Дългопол / Dulgopol	42.9833	27.3333	4
+BG	9261	Цонево / Conevo	Варна / Varna	VAR	Дългопол / Dulgopol	43.0333	27.4333	4
+BG	9263	Величково / Velichkovo	Варна / Varna	VAR	Дългопол / Dulgopol	43.05	27.45	4
+BG	9200	Провадия / Provadija	Варна / Varna	VAR	Провадия / Provadija	43.1833	27.4333	4
+BG	9216	Добрина / Dobrina	Варна / Varna	VAR	Провадия / Provadija	43.1833	27.4667	4
+BG	9217	Кривня / Krivnja	Варна / Varna	VAR	Провадия / Provadija	43.2	27.3833	4
+BG	9218	Златина / Zlatina	Варна / Varna	VAR	Провадия / Provadija	43.2333	27.4167	4
+BG	9219	Венчан / Venchan	Варна / Varna	VAR	Провадия / Provadija	43.2333	27.4	4
+BG	9225	Петров дол / Petrov dol	Варна / Varna	VAR	Провадия / Provadija	43.2815	27.4407	
+BG	9232	Черковна / Cherkovna	Варна / Varna	VAR	Провадия / Provadija	43.2	27.3333	4
+BG	9233	Овчага / Ovchaga	Варна / Varna	VAR	Провадия / Provadija	43.1667	27.3333	4
+BG	9234	Неново / Nenovo	Варна / Varna	VAR	Провадия / Provadija	43.2167	27.2833	4
+BG	9235	Равна / Ravna	Варна / Varna	VAR	Провадия / Provadija	43.2167	27.35	4
+BG	9240	Блъсково / Bluskovo	Варна / Varna	VAR	Провадия / Provadija	43.1167	27.3333	4
+BG	9241	Китен / Kiten	Варна / Varna	VAR	Провадия / Provadija	43.0833	27.3167	4
+BG	9242	Храброво / Khrabrovo	Варна / Varna	VAR	Провадия / Provadija	43.1333	27.3833	4
+BG	9243	Градинарово / Gradinarovo	Варна / Varna	VAR	Провадия / Provadija	43.1333	27.2833	4
+BG	9244	Снежина / Snezhina	Варна / Varna	VAR	Провадия / Provadija	43.1667	27.2667	4
+BG	9247	Славейково / Slavejkovo	Варна / Varna	VAR	Провадия / Provadija	43.1167	27.2333	4
+BG	9259	Черноок / Chernook	Варна / Varna	VAR	Провадия / Provadija	43.1333	27.2167	4
+BG	9269	Комарево / Komarevo	Варна / Varna	VAR	Провадия / Provadija	43.1167	27.4	4
+BG	9273	Бозвелийско / Bozvelijsko	Варна / Varna	VAR	Провадия / Provadija	43.1	27.4667	4
+BG	9275	Тутраканци / Tutrakanci	Варна / Varna	VAR	Провадия / Provadija	43.1167	27.4333	4
+BG	9277	Чайка / Chajka	Варна / Varna	VAR	Провадия / Provadija	43.0833	27.4333	4

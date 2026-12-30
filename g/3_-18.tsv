@@ -1,0 +1,925 @@
+GT	16007	PANZOS	DEPTO DE ALTA VERAPAZ	01		15.4	-89.6667	4
+GT	16008	SENAHU	DEPTO DE ALTA VERAPAZ	01		15.4	-89.8333	4
+GT	16011	LANQUIN	DEPTO DE ALTA VERAPAZ	01		15.5667	-89.9667	4
+GT	16012	CAHABON	DEPTO DE ALTA VERAPAZ	01		15.5667	-89.8167	4
+GT	16013	CHISET	DEPTO DE ALTA VERAPAZ	01		15.5792	-89.9208	1
+GT	16014	CHAHAL	DEPTO DE ALTA VERAPAZ	01		15.75	-89.5667	4
+GT	16015	FRAY BARTOLOME DE LAS CASAS	DEPTO DE ALTA VERAPAZ	01		15.5792	-89.9208	1
+GT	16016	LA TINTA (PANZOS)	DEPTO DE ALTA VERAPAZ	01		15.5792	-89.9208	1
+GT	16017	TELEMAN (PANZOS)	DEPTO DE ALTA VERAPAZ	01		15.5792	-89.9208	1
+GT	16018	PANCAJCHE (TUCURU)	DEPTO DE ALTA VERAPAZ	01		15.5792	-89.9208	1
+GT	16019	SEBOL (FRAY BARTOLOME)	DEPTO DE ALTA VERAPAZ	01		15.5792	-89.9208	1
+GT	18000	DEPTO DE IZABAL	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18001	PUERTO BARRIOS	DEPTO DE IZABAL	09		15.7167	-88.6	4
+GT	18002	LIVINGSTON	DEPTO DE IZABAL	09		15.8333	-88.75	4
+GT	18003	EL ESTOR	DEPTO DE IZABAL	09		15.5333	-89.35	4
+GT	18004	MORALES	DEPTO DE IZABAL	09		15.4833	-88.8167	4
+GT	18005	LOS AMATES	DEPTO DE IZABAL	09		15.2667	-89.1	4
+GT	18006	PLAYITAS (MORALES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18007	EL RICO (LOS AMATES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18008	CAYUGA (MORALES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18009	QUIRIGUA (LOS AMATES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18010	EL CINCHADO (PUERTO BARRIOS)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18011	LAS QUEBRADAS (MORALES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18012	ENTRE RIOS (PUERTO BARRIOS)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18013	SANTO TOMAS DE CASTILLA (PUERTO BARRIOS)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18014	EL MITCHAL (MORALES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18015	LAS VINAS (MORALES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18016	EL REFUGIO (LOS AMATES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18017	SANTA INES (LOS AMATES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18018	TENEDORES (MORALES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18019	SAN FELIPE (LIVINGSTON)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18020	BANANERA (MORALES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18021	FRONTERAS (LIVINGSTON)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18022	MARISCOS (LOS AMATES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	18023	BUENOS AIRES (MORALES)	DEPTO DE IZABAL	09		15.5667	-88.9233	1
+GT	17000	DEPTO DE PETEN	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17001	FLORES	DEPTO DE PETEN	12		16.9333	-89.8833	4
+GT	17002	SAN JOSE	DEPTO DE PETEN	12		16.9833	-89.9	4
+GT	17003	SAN BENITO	DEPTO DE PETEN	12		16.9167	-89.9	4
+GT	17004	SAN ANDRES	DEPTO DE PETEN	12		16.9667	-89.9167	4
+GT	17006	SAN FRANCISCO	DEPTO DE PETEN	12		16.8	-89.9333	4
+GT	17007	SANTA ANA	DEPTO DE PETEN	12		16.8	-89.8333	4
+GT	17008	DOLORES	DEPTO DE PETEN	12		16.5142	-89.4158	4
+GT	17009	SAN LUIS	DEPTO DE PETEN	12		16.1989	-89.4403	4
+GT	17010	SAYAXCHE	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17011	MELCHOR DE MENCOS	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17012	POPTUN	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17013	TIKAL (FLORES)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17014	DOS LAGUNAS (FLORES)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17015	SANTO TORIBIO (DOLORES)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17016	PASO CABALLOS (SAN ANDRES)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17017	UAXACTUN (FLORES)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17018	CARMELITA (SAN ANDRES)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17019	MACHAQUILA (DOLORES)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17020	EL CHAL ( DOLORES )	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17021	MACANCHE (DOLORES)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17022	EL REMATE (FLORES)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17023	LA FELICIDAD (SAYAXCHE)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17024	EL NARANJO (LA LIBERTAD)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17025	SACPUY (SAN ANDRES)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17026	PAXCAMAN (FLORES)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17027	LAS CRUCES (LA LIBERTAD)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17028	SABANETA (DOLORES)	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	17029	SANTA ELENA	DEPTO DE PETEN	12		16.7663	-89.8155	1
+GT	19002	ESTANZUELA	DEPTO DE ZACAPA	22		15	-89.5667	4
+GT	19003	RIO HONDO	DEPTO DE ZACAPA	22		15.0667	-89.5833	4
+GT	19004	GUALAN	DEPTO DE ZACAPA	22		15.1333	-89.3667	4
+GT	19017	SAN PABLO (ZACAPA)	DEPTO DE ZACAPA	22		15.05	-89.5	4
+HN	31101	La Ceiba	Atlántida	01		15.7667	-86.8333	4
+HN	31301	Tela	Atlántida	01		15.7743	-87.4673	4
+HN	32101	Trujillo	Colon	03		15.9167	-85.9542	4
+HN	32301	Tocoa	Colon	03		15.6833	-86	4
+HN	41202	La Entrada	Copán	05		15.0638	-88.7463	4
+HN	21101	Sector N.E.	Cortés	06	San Pedro Sula	15.5326	-88.0104	1
+HN	21102	Sector N.O.	Cortés	06	San Pedro Sula	15.5677	-88.0138	1
+HN	21103	Sector S.E.	Cortés	06	San Pedro Sula	15.4839	-87.9908	1
+HN	21104	Sector S.O.	Cortés	06	San Pedro Sula	15.4902	-88.042	1
+HN	21112	Choloma	Cortés	06		15.6144	-87.953	4
+HN	21301	Puerto Cortes	Cortés	06		15.8256	-87.9297	4
+HN	34101	Roatan	Islas de la Bahía	11		16.3229	-86.5361	4
+HN	22114	Trinidad	Santa Barbara	16		15.1424	-88.2332	4
+HN	23101	Yoro	Yoro	18		15.1375	-87.1278	4
+HN	23201	El Progreso	Yoro	18		15.4	-87.8	4
+MX	24096	Lindavista C.T.M.	Campeche	04	Campeche	19.4878	-89.9944	3
+MX	24096	Los Laureles	Campeche	04	Campeche	19.4878	-89.9944	4
+MX	24570	Nueva Esperanza	Campeche	04	Campeche	19.5836	-89.9969	4
+MX	24573	Carlos Cano Cruz	Campeche	04	Campeche	19.3698	-89.8871	4
+MX	24573	San Miguel Allende	Campeche	04	Campeche	19.4628	-89.9956	4
+MX	24573	Quetzal Edzna Modulo Dos	Campeche	04	Campeche	19.4401	-89.959	3
+MX	24573	Los Laureles	Campeche	04	Campeche	19.4878	-89.9944	4
+MX	24863	Campo Menonita Chaví Número Uno	Campeche	04	Hecelchakán	19.9761	-89.9852	4
+MX	24863	Monte Bello	Campeche	04	Hecelchakán	19.9526	-89.9617	4
+MX	24600	Norte	Campeche	04	Hopelchén	19.4552	-89.802	3
+MX	24600	Santa Cruz	Campeche	04	Hopelchén	19.4552	-89.802	3
+MX	24600	San Román	Campeche	04	Hopelchén	19.4741	-89.6096	3
+MX	24600	El Tamarindo	Campeche	04	Hopelchén	19.305	-89.6868	4
+MX	24600	San Luis	Campeche	04	Hopelchén	19.6993	-89.9902	4
+MX	24600	San Martín	Campeche	04	Hopelchén	19.5024	-89.905	4
+MX	24600	San Isidro	Campeche	04	Hopelchén	19.3139	-89.6261	4
+MX	24600	Campo de Aviación	Campeche	04	Hopelchén	19.4552	-89.802	3
+MX	24600	Dolores Lanz	Campeche	04	Hopelchén	19.4552	-89.802	3
+MX	24600	Hopelchen Centro	Campeche	04	Hopelchén	19.4552	-89.802	3
+MX	24600	Magisterial	Campeche	04	Hopelchén	19.4552	-89.802	3
+MX	24603	Xcalot Akal	Campeche	04	Hopelchén	19.9387	-89.818	4
+MX	24603	Ich-Ek	Campeche	04	Hopelchén	19.7327	-89.9666	4
+MX	24603	Rancho Sosa	Campeche	04	Hopelchén	19.7589	-89.7356	4
+MX	24603	Yaxché Akal	Campeche	04	Hopelchén	19.8178	-89.7044	4
+MX	24604	El Poste	Campeche	04	Hopelchén	19.8606	-89.8284	4
+MX	24604	Crucero San Luis	Campeche	04	Hopelchén	19.6993	-89.9902	4
+MX	24604	San Isidro	Campeche	04	Hopelchén	19.3139	-89.6261	4
+MX	24604	San Juan Bautista Sahcabchén	Campeche	04	Hopelchén	19.8746	-89.9279	4
+MX	24604	Santa Fe	Campeche	04	Hopelchén	19.7569	-89.9061	4
+MX	24605	Xcupil	Campeche	04	Hopelchén	19.6659	-89.8595	4
+MX	24606	Santa Rita Becanchen	Campeche	04	Hopelchén	19.6508	-89.8711	4
+MX	24607	Komchén	Campeche	04	Hopelchén	19.5938	-89.8518	4
+MX	24609	Pakchén	Campeche	04	Hopelchén	19.5281	-89.793	4
+MX	24610	Chun-Ek	Campeche	04	Hopelchén	19.4226	-89.8074	3
+MX	24610	Chencoh	Campeche	04	Hopelchén	19.4226	-89.8074	4
+MX	24611	Dzibalchén	Campeche	04	Hopelchén	19.4585	-89.7311	4
+MX	24612	Francisco J. Mújica (Los Ucán)	Campeche	04	Hopelchén	19.3125	-89.7403	4
+MX	24612	Huechil	Campeche	04	Hopelchén	19.3093	-89.6874	3
+MX	24612	Cancabchén	Campeche	04	Hopelchén	19.3061	-89.6344	4
+MX	24613	Chunchintok	Campeche	04	Hopelchén	19.3614	-89.5822	4
+MX	24615	Ukum	Campeche	04	Hopelchén	19.242	-89.3353	4
+MX	24620	Xcanahaltún Huechil Unidos	Campeche	04	Hopelchén	19.9958	-89.8189	4
+MX	24620	Katab	Campeche	04	Hopelchén	19.9103	-89.8424	4
+MX	24622	Campo Menonita	Campeche	04	Hopelchén	19.97	-89.8027	1
+MX	24622	Chuncedro	Campeche	04	Hopelchén	19.97	-89.8027	1
+MX	24622	San Antonio Yaxché	Campeche	04	Hopelchén	19.97	-89.8027	1
+MX	24622	Chunyaxnic	Campeche	04	Hopelchén	19.97	-89.8027	1
+MX	24622	Xculoc	Campeche	04	Hopelchén	19.97	-89.8027	1
+MX	24622	Chunhuaymil	Campeche	04	Hopelchén	19.97	-89.8027	1
+MX	24660	Vicente Guerrero (Iturbide)	Campeche	04	Hopelchén	19.579	-89.6022	4
+MX	24663	Ramón Corona	Campeche	04	Hopelchén	19.4493	-89.4615	4
+MX	24665	Pachuitz	Campeche	04	Hopelchén	19.1476	-89.2486	4
+MX	24667	Chanyaxché	Campeche	04	Hopelchén	19.1006	-89.335	3
+MX	24667	X-Canhá	Campeche	04	Hopelchén	19.1006	-89.335	4
+MX	24668	Chan-Chen	Campeche	04	Hopelchén	19.209	-89.2627	4
+MX	24670	Xmabén	Campeche	04	Hopelchén	19.2353	-89.3143	4
+MX	24678	Xmejía	Campeche	04	Hopelchén	19.23	-89.375	4
+MX	24640	Bugambilias	Campeche	04	Calakmul	18.5067	-89.389	3
+MX	24640	Xpujil	Campeche	04	Calakmul	18.5076	-89.3944	4
+MX	24640	Jardines	Campeche	04	Calakmul	18.4028	-89.6616	3
+MX	24640	Bellavista	Campeche	04	Calakmul	18.4028	-89.6616	3
+MX	24640	10 de Mayo	Campeche	04	Calakmul	18.5067	-89.389	3
+MX	24640	Aviación	Campeche	04	Calakmul	18.4028	-89.6616	3
+MX	24640	Fundadores	Campeche	04	Calakmul	18.5058	-89.3836	4
+MX	24643	Becan	Campeche	04	Calakmul	18.5125	-89.4633	4
+MX	24643	Valentín Gómez Farias	Campeche	04	Calakmul	18.5127	-89.4435	4
+MX	24643	El Porvenir	Campeche	04	Calakmul	18.4903	-89.2731	4
+MX	24643	El Refugio	Campeche	04	Calakmul	18.3083	-89.3667	4
+MX	24643	Tepeyac	Campeche	04	Calakmul	18.9292	-89.3289	4
+MX	24644	Bonanza	Campeche	04	Calakmul	18.8486	-89.3634	4
+MX	24644	Nueva Vida	Campeche	04	Calakmul	18.8031	-89.3678	4
+MX	24644	Nuevo Becal	Campeche	04	Calakmul	18.61	-89.3024	4
+MX	24644	Dos Lagunas	Campeche	04	Calakmul	18.7657	-89.3446	3
+MX	24644	Zoh-laguna (alvaro Obregón)	Campeche	04	Calakmul	18.5931	-89.4171	4
+MX	24644	Bel-ha	Campeche	04	Calakmul	18.9302	-89.3234	4
+MX	24644	Santo Domingo	Campeche	04	Calakmul	18.7657	-89.3446	3
+MX	24644	Unión 20 de Junio	Campeche	04	Calakmul	18.8094	-89.2933	4
+MX	24644	Ricardo Flores Magón	Campeche	04	Calakmul	18.7657	-89.3446	3
+MX	24645	Los Ángeles	Campeche	04	Calakmul	18.1896	-89.3714	3
+MX	24645	Gustavo Diaz Ordaz	Campeche	04	Calakmul	18.4028	-89.6616	3
+MX	24645	Narciso Mendoza	Campeche	04	Calakmul	18.2296	-89.4538	4
+MX	24645	La Victoria	Campeche	04	Calakmul	18.2231	-89.3869	4
+MX	24645	Placeres	Campeche	04	Calakmul	18.1559	-89.4227	4
+MX	24645	Gral. Manuel Castilla Brito Km. 17	Campeche	04	Calakmul	18.1896	-89.3714	3
+MX	24645	Tomas Aznar Barbachano	Campeche	04	Calakmul	18.1896	-89.3714	3
+MX	24645	Nuevo Progreso 3	Campeche	04	Calakmul	18.1896	-89.3714	3
+MX	24645	21 de Mayo (Lechugal)	Campeche	04	Calakmul	18.1896	-89.3714	3
+MX	24645	Unidad y Trabajo	Campeche	04	Calakmul	18.1175	-89.4006	4
+MX	24645	El Carmen II	Campeche	04	Calakmul	18.1575	-89.4144	4
+MX	24645	La Virgencita de La Candelaria	Campeche	04	Calakmul	18.2406	-89.31	4
+MX	24645	Cristóbal Colon	Campeche	04	Calakmul	18.2213	-89.4539	4
+MX	24645	El Manantial	Campeche	04	Calakmul	18.2603	-89.3783	4
+MX	24645	Hermenegildo Galeana	Campeche	04	Calakmul	18.1761	-89.2414	4
+MX	24645	Felipe Ángeles	Campeche	04	Calakmul	18.1714	-89.2703	4
+MX	24645	ing. Ricardo Payro Jene (polo Norte)	Campeche	04	Calakmul	18.1896	-89.3714	3
+MX	24645	Caña Brava	Campeche	04	Calakmul	18.1325	-89.3531	4
+MX	24645	20 de Noviembre	Campeche	04	Calakmul	18.1896	-89.3714	3
+MX	24645	La Lucha	Campeche	04	Calakmul	18.1896	-89.3714	3
+MX	24646	Dos Aguadas	Campeche	04	Calakmul	18.4028	-89.6616	3
+MX	24646	Carlos A Madrazo	Campeche	04	Calakmul	18.0347	-89.2475	4
+MX	24646	Bella Unión de Veracruz	Campeche	04	Calakmul	18.0342	-89.2908	4
+MX	24646	Josefa Ortiz de Domínguez	Campeche	04	Calakmul	18.026	-89.3121	3
+MX	24646	El Tesoro	Campeche	04	Calakmul	18.026	-89.3121	3
+MX	24646	Justo Sierra Méndez	Campeche	04	Calakmul	17.8717	-89.2411	4
+MX	24646	5 de Mayo	Campeche	04	Calakmul	18.026	-89.3121	3
+MX	24646	Plan de Ayala (5 de Mayo)	Campeche	04	Calakmul	18.026	-89.3121	3
+MX	24646	Manuel Cresencio Rejón	Campeche	04	Calakmul	18.026	-89.3121	3
+MX	24646	Pioneros de Río-x-noha	Campeche	04	Calakmul	18.026	-89.3121	3
+MX	24646	Cerro de las Flores (Sta. Rosa)	Campeche	04	Calakmul	18.026	-89.3121	3
+MX	24646	Los Alacranes	Campeche	04	Calakmul	18.026	-89.3121	3
+MX	24646	16 de Septiembre	Campeche	04	Calakmul	18.026	-89.3121	3
+MX	24646	Lázaro Cárdenas 2 (ojo de Agua)	Campeche	04	Calakmul	17.9589	-89.2289	4
+MX	24646	Nuevo Veracruz	Campeche	04	Calakmul	18.026	-89.3121	3
+MX	24646	Quiche las Pailas	Campeche	04	Calakmul	18.0758	-89.3397	4
+MX	24646	Blasillo	Campeche	04	Calakmul	18.1112	-89.3108	4
+MX	24646	San Miguel	Campeche	04	Calakmul	18.0935	-89.4347	4
+MX	24646	Los Tambores de Emiliano Zapata	Campeche	04	Calakmul	17.9944	-89.3125	4
+MX	24646	Nuevo San José	Campeche	04	Calakmul	18.0594	-89.4031	4
+MX	24647	Ley de Fomento Agropecuario (La Misteriosa)	Campeche	04	Calakmul	18.0631	-89.42	4
+MX	24647	Dos Lagunas	Campeche	04	Calakmul	17.8733	-89.3569	4
+MX	24647	11 de Mayo	Campeche	04	Calakmul	17.9419	-89.3449	3
+MX	24647	Aguas Turbias	Campeche	04	Calakmul	17.9419	-89.3449	3
+MX	24647	Aguas Amargas	Campeche	04	Calakmul	17.9419	-89.3449	3
+MX	24647	José Ma. Morelos y Pavón	Campeche	04	Calakmul	17.9419	-89.3449	3
+MX	24647	Arroyo Negro	Campeche	04	Calakmul	17.8597	-89.2477	4
+MX	24647	Dos Naciones	Campeche	04	Calakmul	17.9716	-89.355	4
+MX	24648	La Guadalupe	Campeche	04	Calakmul	18.3314	-89.4803	4
+MX	24648	Eugenio Echeverría Castellot (El Carrizal)	Campeche	04	Calakmul	18.3986	-89.4406	4
+MX	24648	Niños Héroes	Campeche	04	Calakmul	18.1522	-89.4603	4
+MX	24648	Nuevo Campanario	Campeche	04	Calakmul	18.45	-89.4325	4
+MX	24648	Lucha	Campeche	04	Calakmul	18.4145	-89.4819	3
+MX	24648	Plan de San Luis	Campeche	04	Calakmul	18.5322	-89.565	4
+MX	24648	Heriberto Jara Corona	Campeche	04	Calakmul	18.5103	-89.4414	4
+MX	24648	El Chichonal	Campeche	04	Calakmul	18.5267	-89.5531	4
+MX	24653	Nuevo Conhuas	Campeche	04	Calakmul	18.5406	-89.9228	4
+MX	24654	E Echeverría Castellot 1	Campeche	04	Calakmul	18.5236	-89.6675	3
+MX	24654	Puebla de Morelia	Campeche	04	Calakmul	18.5236	-89.6765	4
+MX	24654	San José	Campeche	04	Calakmul	18.5192	-89.6987	4
+MX	24654	Emiliano Zapata	Campeche	04	Calakmul	18.5215	-89.6744	4
+MX	24654	Felipe Ángeles II	Campeche	04	Calakmul	18.53	-89.6205	4
+MX	24655	Hormiguero	Campeche	04	Calakmul	18.8135	-89.4197	4
+MX	24655	Chicana	Campeche	04	Calakmul	18.8135	-89.4197	3
+MX	24655	Centauro del Norte	Campeche	04	Calakmul	18.4028	-89.6616	3
+MX	24656	22 de Abril	Campeche	04	Calakmul	18.5989	-89.888	1
+MX	24656	Central Chiclera Villahermosa	Campeche	04	Calakmul	18.5989	-89.888	1
+MX	77100	Laguna Kaná	Quintana Roo	23	Felipe Carrillo Puerto	19.5029	-88.3969	4
+MX	77104	Santa María Poniente	Quintana Roo	23	Felipe Carrillo Puerto	19.3676	-88.4072	4
+MX	77104	Chan Santa Cruz	Quintana Roo	23	Felipe Carrillo Puerto	19.3681	-88.3319	4
+MX	77104	Noh-Cah	Quintana Roo	23	Felipe Carrillo Puerto	19.4206	-88.1622	4
+MX	77104	Mixtequilla	Quintana Roo	23	Felipe Carrillo Puerto	19.3861	-88.2644	4
+MX	77105	San Andrés	Quintana Roo	23	Felipe Carrillo Puerto	19.4028	-88.1322	4
+MX	77106	X-Hazil Sur	Quintana Roo	23	Felipe Carrillo Puerto	19.3917	-88.0742	4
+MX	77106	X-Konha	Quintana Roo	23	Felipe Carrillo Puerto	19.4306	-88.1019	4
+MX	77107	Betania	Quintana Roo	23	Felipe Carrillo Puerto	19.6381	-88.2881	4
+MX	77108	Chunhuás	Quintana Roo	23	Felipe Carrillo Puerto	19.6306	-88.2103	4
+MX	77110	Tuzik	Quintana Roo	23	Felipe Carrillo Puerto	19.9151	-88.1595	4
+MX	77114	San José Segundo	Quintana Roo	23	Felipe Carrillo Puerto	19.9698	-88.2271	4
+MX	77123	Dzoyola	Quintana Roo	23	Felipe Carrillo Puerto	19.9436	-88.4446	4
+MX	77125	San Francisco Aké	Quintana Roo	23	Felipe Carrillo Puerto	19.9561	-88.3457	4
+MX	77140	X-Pichil	Quintana Roo	23	Felipe Carrillo Puerto	19.7	-88.3667	4
+MX	77140	Santa Rosa Segundo	Quintana Roo	23	Felipe Carrillo Puerto	19.9778	-88.2625	4
+MX	77144	Tabi	Quintana Roo	23	Felipe Carrillo Puerto	19.7202	-88.2651	4
+MX	77145	Yaxley	Quintana Roo	23	Felipe Carrillo Puerto	19.7686	-88.1997	4
+MX	77146	Tixcacal Guardia	Quintana Roo	23	Felipe Carrillo Puerto	19.8589	-88.1751	4
+MX	77147	Kampokolché	Quintana Roo	23	Felipe Carrillo Puerto	19.6617	-88.055	4
+MX	77148	Filomeno Mata	Quintana Roo	23	Felipe Carrillo Puerto	19.8592	-88.395	4
+MX	77148	Hobompich	Quintana Roo	23	Felipe Carrillo Puerto	19.8084	-88.3509	4
+MX	77150	Señor	Quintana Roo	23	Felipe Carrillo Puerto	19.8442	-88.1352	4
+MX	77156	José María Pino Suárez	Quintana Roo	23	Felipe Carrillo Puerto	19.8047	-88.1186	4
+MX	77156	Santa Amalia	Quintana Roo	23	Felipe Carrillo Puerto	19.7647	-87.8631	4
+MX	77158	Kancabchén	Quintana Roo	23	Felipe Carrillo Puerto	19.751	-88.4518	4
+MX	77160	X-Yatil	Quintana Roo	23	Felipe Carrillo Puerto	19.6618	-88.4438	4
+MX	77160	Dzulá	Quintana Roo	23	Felipe Carrillo Puerto	19.6033	-88.4157	4
+MX	77160	Chunhuhub	Quintana Roo	23	Felipe Carrillo Puerto	19.5853	-88.5922	4
+MX	77163	Yoactún	Quintana Roo	23	Felipe Carrillo Puerto	19.4594	-88.3586	4
+MX	77169	Polyuc	Quintana Roo	23	Felipe Carrillo Puerto	19.6089	-88.5615	4
+MX	77170	Presidente Juárez	Quintana Roo	23	Felipe Carrillo Puerto	19.3284	-88.5616	4
+MX	77174	Ignacio Manuel Altamirano	Quintana Roo	23	Felipe Carrillo Puerto	19.2886	-88.5749	4
+MX	77175	Nuevo Israel	Quintana Roo	23	Felipe Carrillo Puerto	19.2412	-88.5519	4
+MX	77176	Nueva Loría	Quintana Roo	23	Felipe Carrillo Puerto	19.301	-88.5373	4
+MX	77177	Naranjal Poniente	Quintana Roo	23	Felipe Carrillo Puerto	19.3619	-88.4602	4
+MX	77178	Ramonal	Quintana Roo	23	Felipe Carrillo Puerto	19.3986	-88.6192	4
+MX	77180	Uh May	Quintana Roo	23	Felipe Carrillo Puerto	19.4167	-88.0486	4
+MX	77185	Andrés Quintana Roo	Quintana Roo	23	Felipe Carrillo Puerto	19.1626	-88.103	4
+MX	77188	Chancah Veracruz	Quintana Roo	23	Felipe Carrillo Puerto	19.4939	-87.9946	4
+MX	77189	Chancah Derrepente	Quintana Roo	23	Felipe Carrillo Puerto	19.4	-88.2297	4
+MX	77190	Noh-Bec	Quintana Roo	23	Felipe Carrillo Puerto	19.2302	-88.1793	1
+MX	77192	Cuauhtémoc	Quintana Roo	23	Felipe Carrillo Puerto	19.6617	-88.055	4
+MX	77196	Petcacab	Quintana Roo	23	Felipe Carrillo Puerto	19.2576	-88.2406	4
+MX	77197	Reforma Agraria	Quintana Roo	23	Felipe Carrillo Puerto	19.1975	-88.1164	4
+MX	77198	Kopchen	Quintana Roo	23	Felipe Carrillo Puerto	19.3326	-88.1517	4
+MX	77200	Felipe Carrillo Puerto Centro	Quintana Roo	23	Felipe Carrillo Puerto	19.5503	-88.3796	1
+MX	77210	Leona Vicario	Quintana Roo	23	Felipe Carrillo Puerto	19.6617	-88.055	1
+MX	77214	Plan de Ayala	Quintana Roo	23	Felipe Carrillo Puerto	19.3087	-88.7876	1
+MX	77215	Plan de Ayutla	Quintana Roo	23	Felipe Carrillo Puerto	19.3087	-88.7876	1
+MX	77216	Plan de Guadalupe	Quintana Roo	23	Felipe Carrillo Puerto	19.3087	-88.7876	1
+MX	77217	Plan de La Noria	Quintana Roo	23	Felipe Carrillo Puerto	19.6617	-88.055	4
+MX	77220	Jesús Martínez Ross	Quintana Roo	23	Felipe Carrillo Puerto	19.6617	-88.055	4
+MX	77229	Emiliano Zapata	Quintana Roo	23	Felipe Carrillo Puerto	19.2037	-88.5356	4
+MX	77239	Lázaro Cárdenas	Quintana Roo	23	Felipe Carrillo Puerto	19.6617	-88.055	1
+MX	77249	Constituyentes	Quintana Roo	23	Felipe Carrillo Puerto	19.6617	-88.055	1
+MX	77250	Juan Bautista Vega	Quintana Roo	23	Felipe Carrillo Puerto	19.6617	-88.055	1
+MX	77259	Javier Rojo Gómez	Quintana Roo	23	Felipe Carrillo Puerto	19.6617	-88.055	1
+MX	77000	Chetumal Centro	Quintana Roo	23	Othón P. Blanco	18.5001	-88.302	4
+MX	77008	Secretaria de Hacienda y Crédito Publico	Quintana Roo	23	Othón P. Blanco	18.5001	-88.302	1
+MX	77009	Palacio de Gobierno del Estado de Quintana Roo	Quintana Roo	23	Othón P. Blanco	18.5001	-88.302	1
+MX	77010	Adolfo López Mateos	Quintana Roo	23	Othón P. Blanco	18.5153	-88.285	4
+MX	77010	Naval	Quintana Roo	23	Othón P. Blanco	18.5183	-88.2901	4
+MX	77010	Bugambilias	Quintana Roo	23	Othón P. Blanco	18.5723	-88.4893	4
+MX	77010	Isabel Tenorio	Quintana Roo	23	Othón P. Blanco	18.5254	-88.2848	4
+MX	77010	Francisco J Mújica INFONAVIT	Quintana Roo	23	Othón P. Blanco	18.5328	-88.3373	3
+MX	77010	Del Mar I y II (Infonavit)	Quintana Roo	23	Othón P. Blanco	18.5328	-88.3373	3
+MX	77011	Centro Sct Quintana Roo	Quintana Roo	23	Othón P. Blanco	18.5408	-88.3628	1
+MX	77012	Casitas	Quintana Roo	23	Othón P. Blanco	18.5074	-88.3006	3
+MX	77012	Venustiano Carranza	Quintana Roo	23	Othón P. Blanco	18.5074	-88.3006	4
+MX	77013	David G Gutiérrez Ruiz	Quintana Roo	23	Othón P. Blanco	18.5408	-88.3628	1
+MX	77014	Infonavit Santa María	Quintana Roo	23	Othón P. Blanco	18.6062	-88.5498	3
+MX	77014	Los Arcos	Quintana Roo	23	Othón P. Blanco	18.6863	-88.5026	3
+MX	77014	Oxtankah	Quintana Roo	23	Othón P. Blanco	18.6062	-88.5498	3
+MX	77014	Villas Kinichna	Quintana Roo	23	Othón P. Blanco	18.6062	-88.5498	3
+MX	77014	Pacto Obrero Campesino	Quintana Roo	23	Othón P. Blanco	18.5478	-88.2715	4
+MX	77014	Unidad Antorchista	Quintana Roo	23	Othón P. Blanco	18.6062	-88.5498	3
+MX	77014	Centenario	Quintana Roo	23	Othón P. Blanco	18.6647	-88.8281	4
+MX	77014	Andara	Quintana Roo	23	Othón P. Blanco	18.6062	-88.5498	3
+MX	77015	Industrial	Quintana Roo	23	Othón P. Blanco	18.6863	-88.5026	3
+MX	77015	Del Sol	Quintana Roo	23	Othón P. Blanco	18.6863	-88.5026	3
+MX	77015	Constituyentes	Quintana Roo	23	Othón P. Blanco	18.5217	-88.292	4
+MX	77016	Martínez Ross	Quintana Roo	23	Othón P. Blanco	18.5408	-88.3628	1
+MX	77016	Leona Vicario	Quintana Roo	23	Othón P. Blanco	18.6863	-88.5026	1
+MX	77017	Ley Federal de Agua	Quintana Roo	23	Othón P. Blanco	18.5159	-88.2941	4
+MX	77017	SAHOP	Quintana Roo	23	Othón P. Blanco	18.5189	-88.2929	4
+MX	77018	Avancemos Juntos	Quintana Roo	23	Othón P. Blanco	18.5408	-88.3628	1
+MX	77018	5 de Abril	Quintana Roo	23	Othón P. Blanco	18.5408	-88.3628	1
+MX	77018	Reforma	Quintana Roo	23	Othón P. Blanco	18.5408	-88.3628	1
+MX	77019	Del Bosque	Quintana Roo	23	Othón P. Blanco	18.5408	-88.3628	1
+MX	77020	Carlos Riva Palacio	Quintana Roo	23	Othón P. Blanco	18.5148	-88.3266	1
+MX	77020	Gonzalo Guerrero	Quintana Roo	23	Othón P. Blanco	18.6863	-88.5026	1
+MX	77020	Rafael E Melgar FOVISSSTE	Quintana Roo	23	Othón P. Blanco	18.5148	-88.3266	1
+MX	77023	Infonavit Enrique Ramírez y Ramírez	Quintana Roo	23	Othón P. Blanco	18.5148	-88.3266	1
+MX	77023	Miraflores II	Quintana Roo	23	Othón P. Blanco	18.5148	-88.3266	1
+MX	77024	Fovissste (II Etapa)	Quintana Roo	23	Othón P. Blanco	18.5182	-88.3223	3
+MX	77024	Cedros	Quintana Roo	23	Othón P. Blanco	18.5182	-88.3223	4
+MX	77025	Los Almendros	Quintana Roo	23	Othón P. Blanco	18.5149	-88.3367	3
+MX	77025	Residencial Marsella	Quintana Roo	23	Othón P. Blanco	18.5149	-88.3367	3
+MX	77025	Sutage INFONAVIT	Quintana Roo	23	Othón P. Blanco	18.5149	-88.3367	3
+MX	77025	Guadalupe Victoria	Quintana Roo	23	Othón P. Blanco	18.5149	-88.3367	3
+MX	77025	Forjadores de Quintana Roo	Quintana Roo	23	Othón P. Blanco	18.515	-88.3338	4
+MX	77025	Milenio	Quintana Roo	23	Othón P. Blanco	18.5148	-88.3396	4
+MX	77026	Tumben Cuxtal	Quintana Roo	23	Othón P. Blanco	18.5122	-88.3253	3
+MX	77026	Fovissste  IV Etapa	Quintana Roo	23	Othón P. Blanco	18.5122	-88.3253	3
+MX	77026	Jardines	Quintana Roo	23	Othón P. Blanco	18.5122	-88.3253	4
+MX	77026	El Sol	Quintana Roo	23	Othón P. Blanco	18.5122	-88.3253	3
+MX	77027	Miraflores	Quintana Roo	23	Othón P. Blanco	18.5138	-88.3219	4
+MX	77028	8 de Octubre	Quintana Roo	23	Othón P. Blanco	18.515	-88.3166	3
+MX	77028	Plutarco Elías Calles	Quintana Roo	23	Othón P. Blanco	18.515	-88.3166	4
+MX	77029	Bosques del Lago	Quintana Roo	23	Othón P. Blanco	18.5148	-88.3266	1
+MX	77029	Los Monos	Quintana Roo	23	Othón P. Blanco	18.5148	-88.3266	1
+MX	77029	Lagunitas	Quintana Roo	23	Othón P. Blanco	18.5148	-88.3266	1
+MX	77030	Campestre	Quintana Roo	23	Othón P. Blanco	18.6863	-88.5026	1
+MX	77034	Framboyanes	Quintana Roo	23	Othón P. Blanco	18.5517	-88.3164	1
+MX	77035	Italia	Quintana Roo	23	Othón P. Blanco	18.5074	-88.3082	4
+MX	77036	Josefa Ortiz de Domínguez	Quintana Roo	23	Othón P. Blanco	18.5129	-88.3111	4
+MX	77037	Aserradero	Quintana Roo	23	Othón P. Blanco	18.5535	-88.2636	4
+MX	77037	Benito Juárez	Quintana Roo	23	Othón P. Blanco	18.6863	-88.5026	3
+MX	77037	Taxistas	Quintana Roo	23	Othón P. Blanco	18.5137	-88.3052	4
+MX	77038	20 de Noviembre	Quintana Roo	23	Othón P. Blanco	18.5517	-88.3164	1
+MX	77039	Magisterial	Quintana Roo	23	Othón P. Blanco	18.6707	-88.3938	4
+MX	77039	Residencial Mediterráneo	Quintana Roo	23	Othón P. Blanco	18.6707	-88.3938	3
+MX	77040	Santa Isabel Cereso	Quintana Roo	23	Othón P. Blanco	18.5566	-88.3849	1
+MX	77041	Cereso Chetumal	Quintana Roo	23	Othón P. Blanco	18.5566	-88.3849	1
+MX	77048	Chetumal (Internacional de Chetumal)	Quintana Roo	23	Othón P. Blanco	18.5566	-88.3849	1
+MX	77049	Estatuto Jurídico	Quintana Roo	23	Othón P. Blanco	18.5566	-88.3849	1
+MX	77049	FOVISSSTE 5a Etapa	Quintana Roo	23	Othón P. Blanco	18.5566	-88.3849	1
+MX	77050	Infonavit Hermanos Flores Magón	Quintana Roo	23	Othón P. Blanco	18.5005	-88.3261	3
+MX	77050	Infonavit Álvaro Obregón	Quintana Roo	23	Othón P. Blanco	18.5005	-88.3261	3
+MX	77050	Fovissste (I Etapa)	Quintana Roo	23	Othón P. Blanco	18.5005	-88.3261	3
+MX	77050	Cascadas II	Quintana Roo	23	Othón P. Blanco	18.5005	-88.3261	3
+MX	77050	Cascada I	Quintana Roo	23	Othón P. Blanco	18.5005	-88.3261	3
+MX	77050	Residencial la Herradura	Quintana Roo	23	Othón P. Blanco	18.5005	-88.3261	3
+MX	77050	Aeropuerto	Quintana Roo	23	Othón P. Blanco	18.5005	-88.3261	4
+MX	77053	Lomas del Caribe	Quintana Roo	23	Othón P. Blanco	18.4987	-88.3166	4
+MX	77059	Infonavit Villas Chetumal	Quintana Roo	23	Othón P. Blanco	18.4996	-88.3213	1
+MX	77060	Militar	Quintana Roo	23	Othón P. Blanco	18.5046	-88.3075	4
+MX	77060	Electricistas	Quintana Roo	23	Othón P. Blanco	18.5046	-88.3075	3
+MX	77070	Infonavit Aarón Merino Fernández	Quintana Roo	23	Othón P. Blanco	18.5728	-88.3481	1
+MX	77079	Zona de Granjas	Quintana Roo	23	Othón P. Blanco	18.5084	-88.2813	4
+MX	77079	Residencial Caribe	Quintana Roo	23	Othón P. Blanco	18.5728	-88.3481	3
+MX	77079	Bahía	Quintana Roo	23	Othón P. Blanco	18.5728	-88.3481	3
+MX	77079	Fovissste VI Etapa (Tampico)	Quintana Roo	23	Othón P. Blanco	18.5728	-88.3481	3
+MX	77079	FOVISSSTE 6a Etapa	Quintana Roo	23	Othón P. Blanco	18.5728	-88.3481	3
+MX	77079	Las Brisas	Quintana Roo	23	Othón P. Blanco	18.6372	-88.415	4
+MX	77080	Infonavit Fidel Velázquez	Quintana Roo	23	Othón P. Blanco	18.6431	-88.5557	1
+MX	77082	Jardines de Payo Obispo	Quintana Roo	23	Othón P. Blanco	18.5195	-88.3272	4
+MX	77082	Kilómetro 5	Quintana Roo	23	Othón P. Blanco	18.5195	-88.3272	3
+MX	77083	Tamalcab	Quintana Roo	23	Othón P. Blanco	18.5308	-88.3203	3
+MX	77083	Payo Obispo I y II	Quintana Roo	23	Othón P. Blanco	18.5308	-88.3203	3
+MX	77083	Residencial Chetumal IV	Quintana Roo	23	Othón P. Blanco	18.5308	-88.3203	3
+MX	77083	Nuevo Progreso	Quintana Roo	23	Othón P. Blanco	18.5308	-88.3203	4
+MX	77083	Payo Obispo IV	Quintana Roo	23	Othón P. Blanco	18.5308	-88.3203	3
+MX	77084	Infonavit Emancipación	Quintana Roo	23	Othón P. Blanco	18.8685	-88.9252	3
+MX	77084	Payo Obispo	Quintana Roo	23	Othón P. Blanco	18.8685	-88.9252	4
+MX	77084	Maya Real	Quintana Roo	23	Othón P. Blanco	18.8685	-88.9252	3
+MX	77085	Hacienda Chetumal	Quintana Roo	23	Othón P. Blanco	18.6431	-88.5557	1
+MX	77086	Proterritorio VIII	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Sian Kaan II	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Residencial del Sol	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Residencial Chetumal I y II (2004)	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Proterritorio Ampliación I	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Nueva Generación	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Infonavit 17 de Octubre	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Félix Gonzalez Canto	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Solidaridad	Quintana Roo	23	Othón P. Blanco	18.6863	-88.5026	3
+MX	77086	Bicentenario	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Comité Proterritorio	Quintana Roo	23	Othón P. Blanco	18.5298	-88.2912	4
+MX	77086	Territorio Federal de Quintana Roo	Quintana Roo	23	Othón P. Blanco	18.5159	-88.2941	4
+MX	77086	Residencial Arboledas	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Caribe	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Las Américas	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Proterritorio VII	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Las Americas II	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Las Arboledas II	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Las Arboledas I	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	Las Américas III	Quintana Roo	23	Othón P. Blanco	18.6449	-88.5714	3
+MX	77086	El Encanto	Quintana Roo	23	Othón P. Blanco	18.8147	-88.3481	4
+MX	77086	Andrés Quintana Roo	Quintana Roo	23	Othón P. Blanco	18.8403	-88.5447	4
+MX	77086	La Esperanza	Quintana Roo	23	Othón P. Blanco	18.4674	-89.0922	4
+MX	77086	Lázaro Cárdenas	Quintana Roo	23	Othón P. Blanco	18.7012	-88.8582	4
+MX	77087	Sian Kaan	Quintana Roo	23	Othón P. Blanco	18.6431	-88.5557	1
+MX	77090	Plutarco Elías Calles	Quintana Roo	23	Othón P. Blanco	18.515	-88.3166	4
+MX	77098	Barrio Bravo	Quintana Roo	23	Othón P. Blanco	18.4986	-88.2872	4
+MX	77099	Primera Legislatura	Quintana Roo	23	Othón P. Blanco	18.5033	-88.2889	4
+MX	77950	Prof. Sergio Butrón Casas	Quintana Roo	23	Othón P. Blanco	18.7912	-88.8565	1
+MX	77953	Francisco	Quintana Roo	23	Othón P. Blanco	18.6999	-88.7177	3
+MX	77953	Morocoy	Quintana Roo	23	Othón P. Blanco	18.6032	-88.811	4
+MX	77953	Jesús González Ortega	Quintana Roo	23	Othón P. Blanco	18.4874	-88.6694	4
+MX	77953	Los Lirios	Quintana Roo	23	Othón P. Blanco	19.009	-88.6728	4
+MX	77954	10 de Septiembre	Quintana Roo	23	Othón P. Blanco	18.9744	-88.7864	3
+MX	77954	Cedro	Quintana Roo	23	Othón P. Blanco	18.9744	-88.7864	3
+MX	77954	16 de Septiembre	Quintana Roo	23	Othón P. Blanco	18.9744	-88.7864	3
+MX	77954	Lázaro Cárdenas del Río	Quintana Roo	23	Othón P. Blanco	18.9744	-88.7864	4
+MX	77954	20 de Noviembre	Quintana Roo	23	Othón P. Blanco	18.9744	-88.7864	3
+MX	77955	California	Quintana Roo	23	Othón P. Blanco	18.7689	-89.0627	4
+MX	77955	Nuevo Caanán	Quintana Roo	23	Othón P. Blanco	18.8223	-89.0689	4
+MX	77955	El Cedral	Quintana Roo	23	Othón P. Blanco	18.7028	-88.9758	4
+MX	77957	Lázaro Cárdenas NCPE	Quintana Roo	23	Othón P. Blanco	18.752	-88.8637	3
+MX	77957	Limonar	Quintana Roo	23	Othón P. Blanco	18.7947	-88.8767	4
+MX	77957	San Pedro Peralta	Quintana Roo	23	Othón P. Blanco	18.7007	-88.8562	4
+MX	77957	La Libertad	Quintana Roo	23	Othón P. Blanco	18.7606	-88.8581	4
+MX	77959	Emiliano Zapata	Quintana Roo	23	Othón P. Blanco	19.0792	-88.7833	4
+MX	77960	Lázaro Cárdenas	Quintana Roo	23	Othón P. Blanco	18.7958	-88.5167	4
+MX	77960	Veracruz	Quintana Roo	23	Othón P. Blanco	18.5125	-88.2896	4
+MX	77960	La Conquista	Quintana Roo	23	Othón P. Blanco	18.6542	-88.4031	3
+MX	77960	Yucatán	Quintana Roo	23	Othón P. Blanco	18.6542	-88.4031	3
+MX	77960	Centro Calderitas	Quintana Roo	23	Othón P. Blanco	18.6542	-88.4031	3
+MX	77960	16 de Septiembre	Quintana Roo	23	Othón P. Blanco	18.6542	-88.4031	3
+MX	77962	Jesús Martínez Ross	Quintana Roo	23	Othón P. Blanco	19.0616	-88.7468	4
+MX	77963	Xul-ha	Quintana Roo	23	Othón P. Blanco	18.5511	-88.4636	4
+MX	77965	Subteniente López	Quintana Roo	23	Othón P. Blanco	18.4955	-88.3913	4
+MX	77965	Huaypix	Quintana Roo	23	Othón P. Blanco	18.4979	-88.4357	3
+MX	77965	Juan Sarabia	Quintana Roo	23	Othón P. Blanco	18.5004	-88.4801	4
+MX	77966	Laguna Guerrero	Quintana Roo	23	Othón P. Blanco	18.6897	-88.2672	4
+MX	77966	Raudales	Quintana Roo	23	Othón P. Blanco	18.71	-88.2539	4
+MX	77966	Luis Echeverría	Quintana Roo	23	Othón P. Blanco	18.6577	-88.2181	4
+MX	77970	Xcalak	Quintana Roo	23	Othón P. Blanco	18.2712	-87.8351	4
+MX	77973	Pioneros del Río Xnohá	Quintana Roo	23	Othón P. Blanco	18.4936	-87.7714	1
+MX	77976	Mahahual	Quintana Roo	23	Othón P. Blanco	18.7161	-87.7077	4
+MX	77977	Playa Uvero	Quintana Roo	23	Othón P. Blanco	18.4936	-87.7714	1
+MX	77980	Álvaro Obregón 1	Quintana Roo	23	Othón P. Blanco	18.2739	-88.6811	3
+MX	77980	Javier Rojo Gómez	Quintana Roo	23	Othón P. Blanco	18.2739	-88.6811	4
+MX	77983	Sabidos	Quintana Roo	23	Othón P. Blanco	18.3572	-88.5874	4
+MX	77983	Francisco Villa	Quintana Roo	23	Othón P. Blanco	18.4782	-88.8444	4
+MX	77983	Ingenio Álvaro Obregón	Quintana Roo	23	Othón P. Blanco	18.4177	-88.7159	3
+MX	77984	Pucte	Quintana Roo	23	Othón P. Blanco	18.2324	-88.6676	4
+MX	77984	San Antonio Soda	Quintana Roo	23	Othón P. Blanco	18.6863	-88.5026	4
+MX	77984	Hidalgo	Quintana Roo	23	Othón P. Blanco	18.1812	-88.7086	4
+MX	77984	Pedro Joaquín Coldwell	Quintana Roo	23	Othón P. Blanco	18.2556	-88.6614	4
+MX	77984	10 de Septiembre	Quintana Roo	23	Othón P. Blanco	18.2903	-88.7994	3
+MX	77984	Nicolás Bravo	Quintana Roo	23	Othón P. Blanco	18.4591	-88.928	4
+MX	77984	Cacao	Quintana Roo	23	Othón P. Blanco	18.1946	-88.6953	4
+MX	77985	Nachi-cocom	Quintana Roo	23	Othón P. Blanco	18.4828	-88.7511	4
+MX	77985	Ramonal	Quintana Roo	23	Othón P. Blanco	18.4195	-88.5326	4
+MX	77985	Allende	Quintana Roo	23	Othón P. Blanco	18.3838	-88.5552	4
+MX	77985	Carlos A Madrazo	Quintana Roo	23	Othón P. Blanco	18.5017	-88.5251	4
+MX	77985	Ucum	Quintana Roo	23	Othón P. Blanco	18.5026	-88.5184	4
+MX	77985	Palmar	Quintana Roo	23	Othón P. Blanco	18.448	-88.5301	4
+MX	77986	San José de la Montaña	Quintana Roo	23	Othón P. Blanco	18.3741	-89.0132	4
+MX	77987	Caobas	Quintana Roo	23	Othón P. Blanco	18.445	-89.105	4
+MX	77987	El Cedralito	Quintana Roo	23	Othón P. Blanco	18.4683	-89.1058	4
+MX	77990	Cocoyol	Quintana Roo	23	Othón P. Blanco	18.1645	-88.6908	4
+MX	77990	Ing. José Narciso Rovirosa	Quintana Roo	23	Othón P. Blanco	18.1645	-88.6908	3
+MX	77992	Calderón	Quintana Roo	23	Othón P. Blanco	18.0096	-88.8225	4
+MX	77992	La Unión	Quintana Roo	23	Othón P. Blanco	17.8992	-88.8809	4
+MX	77992	Revolución	Quintana Roo	23	Othón P. Blanco	17.9742	-88.8208	4
+MX	77994	Tomás Garrido	Quintana Roo	23	Othón P. Blanco	18.0378	-89.0679	4
+MX	77995	2 Aguadas	Quintana Roo	23	Othón P. Blanco	18.017	-88.8566	1
+MX	77997	3 Garantías	Quintana Roo	23	Othón P. Blanco	18.017	-88.8566	1
+MX	77800	México	Quintana Roo	23	José María Morelos	19.9968	-88.6135	3
+MX	77800	Sacalaca	Quintana Roo	23	José María Morelos	19.9968	-88.6135	3
+MX	77800	Pocito	Quintana Roo	23	José María Morelos	19.6512	-88.8122	3
+MX	77800	Guadalupana	Quintana Roo	23	José María Morelos	19.9968	-88.6135	3
+MX	77800	San Diego	Quintana Roo	23	José María Morelos	19.845	-88.7294	4
+MX	77800	Dziuche	Quintana Roo	23	José María Morelos	19.8974	-88.8095	4
+MX	77805	X-Querol	Quintana Roo	23	José María Morelos	19.9633	-88.7722	3
+MX	77805	Bulukax	Quintana Roo	23	José María Morelos	19.9633	-88.7722	4
+MX	77806	San Antonio Tuk	Quintana Roo	23	José María Morelos	19.7822	-88.5467	4
+MX	77807	La Esperanza	Quintana Roo	23	José María Morelos	19.8643	-88.5854	4
+MX	77807	Javier Rojo Gómez	Quintana Roo	23	José María Morelos	19.8873	-88.594	4
+MX	77808	Tabasco	Quintana Roo	23	José María Morelos	19.9786	-88.685	4
+MX	77809	San Felipe Oriente	Quintana Roo	23	José María Morelos	19.9761	-88.6267	4
+MX	77850	Sabana San Francisco	Quintana Roo	23	José María Morelos	19.5486	-89.0767	4
+MX	77858	Saczuquil	Quintana Roo	23	José María Morelos	19.785	-88.9781	4
+MX	77859	San Felipe Segundo	Quintana Roo	23	José María Morelos	19.8283	-88.8914	4
+MX	77870	La Presumida	Quintana Roo	23	José María Morelos	19.8008	-88.7539	4
+MX	77870	Santa Gertrudis	Quintana Roo	23	José María Morelos	19.8	-88.7722	4
+MX	77870	Kilómetro 50	Quintana Roo	23	José María Morelos	19.8004	-88.7631	3
+MX	77873	Pimienta	Quintana Roo	23	José María Morelos	19.7022	-88.8077	1
+MX	77874	El Martirio	Quintana Roo	23	José María Morelos	19.6415	-88.8353	4
+MX	77874	El Naranjal	Quintana Roo	23	José María Morelos	19.6421	-88.7843	4
+MX	77874	Kancabchén	Quintana Roo	23	José María Morelos	19.7149	-88.8621	4
+MX	77875	San Felipe Primero	Quintana Roo	23	José María Morelos	19.8128	-88.8328	4
+MX	77875	Nuevo San Marcos	Quintana Roo	23	José María Morelos	19.8422	-88.7789	4
+MX	77876	Cafetalito	Quintana Roo	23	José María Morelos	19.7265	-88.7985	4
+MX	77876	Benito Juárez	Quintana Roo	23	José María Morelos	19.7107	-88.7711	4
+MX	77878	San Isidro Poniente	Quintana Roo	23	José María Morelos	19.33	-88.888	4
+MX	77880	Kantemó	Quintana Roo	23	José María Morelos	19.929	-88.8059	4
+MX	77882	Venustiano Carranza	Quintana Roo	23	José María Morelos	19.8691	-88.8277	1
+MX	77889	Puerto Arturo	Quintana Roo	23	José María Morelos	19.6592	-89.0667	4
+MX	77890	Miraflores	Quintana Roo	23	José María Morelos	19.6512	-88.8122	3
+MX	77890	Dolores	Quintana Roo	23	José María Morelos	19.737	-88.7022	3
+MX	77890	Primavera	Quintana Roo	23	José María Morelos	19.737	-88.7022	3
+MX	77890	Guadalupe	Quintana Roo	23	José María Morelos	19.8283	-88.7084	4
+MX	77890	San Juan	Quintana Roo	23	José María Morelos	19.5056	-88.687	4
+MX	77890	Vicente Guerrero	Quintana Roo	23	José María Morelos	19.6512	-88.8122	3
+MX	77890	Javier Rojo Gómez	Quintana Roo	23	José María Morelos	19.8873	-88.594	4
+MX	77890	Mayab	Quintana Roo	23	José María Morelos	19.6512	-88.8122	3
+MX	77890	José María Morelos	Quintana Roo	23	José María Morelos	19.7489	-88.7087	4
+MX	77890	Santa Lucia	Quintana Roo	23	José María Morelos	19.7149	-88.8128	4
+MX	77893	Adolfo de la Huerta	Quintana Roo	23	José María Morelos	19.418	-88.8288	4
+MX	77893	Plan de la Noria Poniente	Quintana Roo	23	José María Morelos	19.3087	-88.7876	4
+MX	77893	Nuevo Cunduacán	Quintana Roo	23	José María Morelos	19.2708	-88.8661	4
+MX	77894	Piedras Negras	Quintana Roo	23	José María Morelos	19.4377	-88.7977	4
+MX	77895	Pozo Pirata	Quintana Roo	23	José María Morelos	19.6161	-88.8911	4
+MX	77895	Mariano Matamoros	Quintana Roo	23	José María Morelos	19.6332	-88.7518	4
+MX	77895	Adolfo López Mateos	Quintana Roo	23	José María Morelos	19.6319	-88.6881	4
+MX	77895	Insurgentes	Quintana Roo	23	José María Morelos	19.5939	-88.7851	4
+MX	77895	El Triunfo	Quintana Roo	23	José María Morelos	19.4254	-88.7646	4
+MX	77895	Lázaro Cárdenas	Quintana Roo	23	José María Morelos	19.5956	-88.7075	4
+MX	77896	Gavilanes	Quintana Roo	23	José María Morelos	19.4911	-88.7534	4
+MX	77896	Zafarrancho	Quintana Roo	23	José María Morelos	19.5126	-88.8897	4
+MX	77898	San Carlos	Quintana Roo	23	José María Morelos	19.6339	-88.9391	4
+MX	77898	Candelaria	Quintana Roo	23	José María Morelos	19.7364	-88.9586	4
+MX	77898	Othón P. Blanco	Quintana Roo	23	José María Morelos	19.6203	-89.0045	4
+MX	77899	Nueva Reforma	Quintana Roo	23	José María Morelos	19.8	-88.8575	4
+MX	77760	Tulum Centro	Quintana Roo	23	Tulum	19.9203	-87.4782	1
+MX	77760	Tumben Kaa	Quintana Roo	23	Tulum	19.9203	-87.4782	1
+MX	77760	Villas Huracanes	Quintana Roo	23	Tulum	19.9203	-87.4782	1
+MX	77760	Ejido	Quintana Roo	23	Tulum	19.9203	-87.4782	1
+MX	77762	Xul Kaa	Quintana Roo	23	Tulum	19.9203	-87.4782	1
+MX	77764	Villas Tulum	Quintana Roo	23	Tulum	19.9203	-87.4782	1
+MX	77768	Javier Rojo Gómez (Punta Allen)	Quintana Roo	23	Tulum	19.7997	-87.4764	4
+MX	77794	San Juan	Quintana Roo	23	Tulum	19.8771	-87.4351	4
+MX	77900	San Antonio	Quintana Roo	23	Bacalar	18.8139	-88.6283	4
+MX	77900	Santa Julia	Quintana Roo	23	Bacalar	18.8093	-88.5839	3
+MX	77900	Las Riendas	Quintana Roo	23	Bacalar	18.8093	-88.5839	3
+MX	77900	Laureles	Quintana Roo	23	Bacalar	18.7986	-88.5603	4
+MX	77900	El Sufrido	Quintana Roo	23	Bacalar	18.8093	-88.5839	3
+MX	77900	Ahisamac	Quintana Roo	23	Bacalar	18.8093	-88.5839	3
+MX	77900	El Danto	Quintana Roo	23	Bacalar	18.8093	-88.5839	3
+MX	77900	El Pedregal	Quintana Roo	23	Bacalar	18.7878	-88.5558	4
+MX	77900	Reforma	Quintana Roo	23	Bacalar	18.8135	-88.5723	4
+MX	77900	Las Isabelas	Quintana Roo	23	Bacalar	18.8093	-88.5839	3
+MX	77900	El Suspiro	Quintana Roo	23	Bacalar	18.7581	-88.5289	4
+MX	77900	La Primavera	Quintana Roo	23	Bacalar	19.0753	-88.7817	4
+MX	77900	Javier Sandoval	Quintana Roo	23	Bacalar	18.7742	-88.5556	4
+MX	77900	Los Socios	Quintana Roo	23	Bacalar	18.8093	-88.5839	3
+MX	77900	Año Nuevo	Quintana Roo	23	Bacalar	18.7067	-88.5417	4
+MX	77900	La Chata	Quintana Roo	23	Bacalar	18.8075	-88.5661	4
+MX	77900	Bacalar Dos	Quintana Roo	23	Bacalar	18.7578	-88.5483	4
+MX	77903	Esperanza	Quintana Roo	23	Bacalar	18.7021	-88.9889	4
+MX	77904	Xco Poh	Quintana Roo	23	Bacalar	18.8568	-88.7143	3
+MX	77904	San Román	Quintana Roo	23	Bacalar	18.7945	-88.728	4
+MX	77904	Los Laureles	Quintana Roo	23	Bacalar	18.7675	-88.7552	4
+MX	77904	San Antonio	Quintana Roo	23	Bacalar	18.8139	-88.6283	4
+MX	77904	Río Escondido	Quintana Roo	23	Bacalar	18.882	-88.7537	4
+MX	77904	Las Dos Eses	Quintana Roo	23	Bacalar	18.8568	-88.7143	3
+MX	77904	Las Orquídeas	Quintana Roo	23	Bacalar	18.8568	-88.7143	3
+MX	77904	David Gustavo Gutiérrez Ruiz	Quintana Roo	23	Bacalar	18.8966	-88.7058	4
+MX	77904	El Remolino	Quintana Roo	23	Bacalar	18.8568	-88.7143	3
+MX	77904	El Edén	Quintana Roo	23	Bacalar	18.8117	-88.7308	4
+MX	77904	Las Maravillas	Quintana Roo	23	Bacalar	18.7663	-88.8059	4
+MX	77904	División del Sur	Quintana Roo	23	Bacalar	18.8028	-88.6964	4
+MX	77904	Santa Rita	Quintana Roo	23	Bacalar	19.1765	-88.6242	4
+MX	77904	San Víctor	Quintana Roo	23	Bacalar	18.8568	-88.7143	3
+MX	77904	La Zarza	Quintana Roo	23	Bacalar	18.8568	-88.7143	3
+MX	77905	Papalipa	Quintana Roo	23	Bacalar	18.9734	-88.8158	4
+MX	77905	El Gallito	Quintana Roo	23	Bacalar	18.9853	-88.9203	4
+MX	77905	Isidro Fabela	Quintana Roo	23	Bacalar	18.9094	-88.8619	4
+MX	77905	El Higuero	Quintana Roo	23	Bacalar	18.9986	-88.8347	4
+MX	77905	Loma Bonita	Quintana Roo	23	Bacalar	19.037	-88.8685	4
+MX	77905	El Ramonal	Quintana Roo	23	Bacalar	19.3986	-88.6192	4
+MX	77905	Cuatro Ases	Quintana Roo	23	Bacalar	19.0504	-88.8201	3
+MX	77906	Huatusco	Quintana Roo	23	Bacalar	18.8724	-88.8445	4
+MX	77906	Payo Obispo	Quintana Roo	23	Bacalar	18.8685	-88.9252	4
+MX	77907	El Porvenir	Quintana Roo	23	Bacalar	18.9825	-89.0672	4
+MX	77907	Las Ilusiones	Quintana Roo	23	Bacalar	19.0095	-89.0631	4
+MX	77907	La Raya	Quintana Roo	23	Bacalar	18.905	-89.0349	3
+MX	77907	El Cuervo	Quintana Roo	23	Bacalar	18.905	-89.0349	3
+MX	77907	El Kiwi	Quintana Roo	23	Bacalar	18.905	-89.0349	3
+MX	77907	La Herradura	Quintana Roo	23	Bacalar	18.905	-89.0349	3
+MX	77907	Las Gaviotas	Quintana Roo	23	Bacalar	18.905	-89.0349	3
+MX	77907	Las Piñas	Quintana Roo	23	Bacalar	18.905	-89.0349	3
+MX	77907	Monte Verde	Quintana Roo	23	Bacalar	18.905	-89.0349	3
+MX	77907	La Petunia	Quintana Roo	23	Bacalar	18.905	-89.0349	3
+MX	77907	Cuatro Hermanos	Quintana Roo	23	Bacalar	18.9453	-89.0786	4
+MX	77907	Miguel Alemán	Quintana Roo	23	Bacalar	18.9136	-89.0933	4
+MX	77907	La Guadalupana	Quintana Roo	23	Bacalar	18.905	-89.0349	3
+MX	77907	La Esperanza	Quintana Roo	23	Bacalar	18.4822	-88.691	4
+MX	77907	Las Golondrinas	Quintana Roo	23	Bacalar	18.905	-89.0349	3
+MX	77907	Astro Rey	Quintana Roo	23	Bacalar	18.9465	-89.0812	4
+MX	77907	Rosa de Saarón	Quintana Roo	23	Bacalar	18.9164	-89.0824	4
+MX	77907	Río Verde	Quintana Roo	23	Bacalar	19.0375	-89.0387	4
+MX	77907	José Méndez	Quintana Roo	23	Bacalar	18.9113	-89.1188	4
+MX	77910	Tierra Negra	Quintana Roo	23	Bacalar	18.9383	-88.7151	4
+MX	77910	Rancho Grande	Quintana Roo	23	Bacalar	18.8249	-88.7925	3
+MX	77910	El Cedralito	Quintana Roo	23	Bacalar	18.4683	-89.1058	4
+MX	77910	El Paraíso	Quintana Roo	23	Bacalar	18.8914	-88.6781	4
+MX	77910	Altos de Sevilla	Quintana Roo	23	Bacalar	18.8518	-88.6773	4
+MX	77910	Silvino Canché	Quintana Roo	23	Bacalar	18.8249	-88.7925	3
+MX	77910	Lázaro Cárdenas del Río Tercero	Quintana Roo	23	Bacalar	18.9744	-88.7864	4
+MX	77910	Rafael Witzil Hau	Quintana Roo	23	Bacalar	18.8249	-88.7925	3
+MX	77913	Nuevo Hoctún	Quintana Roo	23	Bacalar	19.0754	-88.7213	4
+MX	77913	Zamora	Quintana Roo	23	Bacalar	19.0806	-88.7925	4
+MX	77913	El Progreso	Quintana Roo	23	Bacalar	19.0789	-88.6597	4
+MX	77913	Francisco J. Mújica	Quintana Roo	23	Bacalar	18.9856	-88.7072	4
+MX	77913	La Isla	Quintana Roo	23	Bacalar	19.1273	-88.6602	4
+MX	77913	Gabino Vázquez	Quintana Roo	23	Bacalar	19.0431	-88.7514	4
+MX	77913	La Primavera	Quintana Roo	23	Bacalar	19.0753	-88.7817	4
+MX	77913	El Coco	Quintana Roo	23	Bacalar	19.0674	-88.7365	3
+MX	77913	Dieciocho de Marzo	Quintana Roo	23	Bacalar	19.0788	-88.8076	4
+MX	77913	Jesús Martínez Ross	Quintana Roo	23	Bacalar	19.0616	-88.7468	4
+MX	77914	Margarita Maza de Juárez	Quintana Roo	23	Bacalar	18.9333	-88.6167	4
+MX	77914	La Bendición de Dios	Quintana Roo	23	Bacalar	19.0391	-88.6109	3
+MX	77914	Iturbide	Quintana Roo	23	Bacalar	19.043	-88.6353	4
+MX	77914	Gerisin	Quintana Roo	23	Bacalar	19.0391	-88.6109	3
+MX	77914	Gustavo Antonio	Quintana Roo	23	Bacalar	19.0391	-88.6109	3
+MX	77914	Guadalupe Victoria	Quintana Roo	23	Bacalar	19.1285	-88.5984	4
+MX	77914	San José los Lirios	Quintana Roo	23	Bacalar	19.009	-88.6728	4
+MX	77914	San Judas Tadeo	Quintana Roo	23	Bacalar	19.1733	-88.5717	4
+MX	77914	Nuevo Jerusalén	Quintana Roo	23	Bacalar	18.9958	-88.5697	4
+MX	77914	San Fernando	Quintana Roo	23	Bacalar	18.9903	-88.6119	4
+MX	77915	Enoc Rodríguez García	Quintana Roo	23	Bacalar	19.2108	-88.8236	3
+MX	77915	Cuatro Banderas	Quintana Roo	23	Bacalar	19.1969	-88.9944	4
+MX	77915	La Calumnia	Quintana Roo	23	Bacalar	19.2297	-88.7644	4
+MX	77915	Los Girasoles	Quintana Roo	23	Bacalar	19.1981	-88.8375	4
+MX	77915	Monte Olivo	Quintana Roo	23	Bacalar	19.1816	-88.763	4
+MX	77915	San José de la Cruz	Quintana Roo	23	Bacalar	19.2289	-88.8194	4
+MX	77915	San Isidro	Quintana Roo	23	Bacalar	19.2299	-88.7629	4
+MX	77916	Melchor Ocampo	Quintana Roo	23	Bacalar	19.0569	-88.9423	4
+MX	77916	Valentín Gómez Farías	Quintana Roo	23	Bacalar	19.1239	-88.9597	4
+MX	77916	Otilio Montaño	Quintana Roo	23	Bacalar	19.0084	-88.8331	4
+MX	77916	Francisco Villa	Quintana Roo	23	Bacalar	19.1108	-88.891	4
+MX	77916	Los Cardenales	Quintana Roo	23	Bacalar	19.0486	-88.8833	4
+MX	77916	Caanán	Quintana Roo	23	Bacalar	18.8223	-89.0689	4
+MX	77917	El Palomar	Quintana Roo	23	Bacalar	19.1194	-88.9805	4
+MX	77917	Rancho Apan	Quintana Roo	23	Bacalar	19.0617	-89.0539	4
+MX	77917	El Paso del Tigre	Quintana Roo	23	Bacalar	19.0772	-88.9733	4
+MX	77917	Nuevo Tabasco	Quintana Roo	23	Bacalar	19.1389	-89.0467	4
+MX	77917	Los Dos Hermanos	Quintana Roo	23	Bacalar	18.8061	-88.5041	4
+MX	77917	Las Tres Marías	Quintana Roo	23	Bacalar	19.0451	-89.0405	4
+MX	77917	El Molino	Quintana Roo	23	Bacalar	19.0597	-88.9839	4
+MX	77917	Santa Rosa	Quintana Roo	23	Bacalar	19.044	-88.9404	3
+MX	77917	San Pedro	Quintana Roo	23	Bacalar	19.044	-88.9404	3
+MX	77920	Limones	Quintana Roo	23	Bacalar	19.0259	-88.108	4
+MX	77923	Iván Díaz	Quintana Roo	23	Bacalar	18.8939	-88.1834	4
+MX	77923	Chula Vista	Quintana Roo	23	Bacalar	18.9597	-88.1175	4
+MX	77923	Santa Cruz Chico	Quintana Roo	23	Bacalar	18.9334	-88.1625	4
+MX	77923	La Pasadita	Quintana Roo	23	Bacalar	18.8936	-88.2336	4
+MX	77923	Los Compadres	Quintana Roo	23	Bacalar	18.9564	-88.1431	4
+MX	77923	Anastacio Valdez Huchin	Quintana Roo	23	Bacalar	19.0028	-88.1122	4
+MX	77923	Zak-Chakán	Quintana Roo	23	Bacalar	18.9559	-88.1494	4
+MX	77923	El Cafetal	Quintana Roo	23	Bacalar	18.9167	-88.2167	4
+MX	77923	Sabanitas Dos	Quintana Roo	23	Bacalar	18.9581	-88.1369	4
+MX	77923	San José	Quintana Roo	23	Bacalar	18.974	-88.0621	4
+MX	77923	San Martín	Quintana Roo	23	Bacalar	18.9106	-88.1742	4
+MX	77923	San Javier	Quintana Roo	23	Bacalar	18.9359	-88.1765	3
+MX	77923	La Piedra	Quintana Roo	23	Bacalar	18.9359	-88.1765	3
+MX	77923	Manuel Canto	Quintana Roo	23	Bacalar	18.9359	-88.1765	3
+MX	77923	San Pedro	Quintana Roo	23	Bacalar	18.9359	-88.1765	3
+MX	77923	Pedro Antonio Santos	Quintana Roo	23	Bacalar	18.95	-88.1667	4
+MX	77923	La Sabanita	Quintana Roo	23	Bacalar	18.9359	-88.1765	3
+MX	77923	El Naranjal	Quintana Roo	23	Bacalar	18.8578	-88.3675	4
+MX	77923	Buenavista	Quintana Roo	23	Bacalar	18.8822	-88.2382	4
+MX	77923	El Sinaí	Quintana Roo	23	Bacalar	18.8978	-88.2281	4
+MX	77923	El Pedregal	Quintana Roo	23	Bacalar	19.0311	-88.1314	4
+MX	77924	San Gabriel	Quintana Roo	23	Bacalar	18.9772	-88.0647	4
+MX	77924	Los Cinco Hermanos	Quintana Roo	23	Bacalar	18.9775	-88.0678	4
+MX	77924	Olivero Cambrano Álvarez	Quintana Roo	23	Bacalar	18.987	-87.9079	3
+MX	77924	Marlboro	Quintana Roo	23	Bacalar	18.987	-87.9079	3
+MX	77924	Gabriel García	Quintana Roo	23	Bacalar	18.987	-87.9079	3
+MX	77924	PROFEPA [Caseta de Vigilancia]	Quintana Roo	23	Bacalar	18.987	-87.9079	3
+MX	77924	La Casona	Quintana Roo	23	Bacalar	19.0064	-87.5911	4
+MX	77925	Los Alacranes	Quintana Roo	23	Bacalar	19.0389	-88.1097	4
+MX	77925	Punta Pulticub	Quintana Roo	23	Bacalar	19.0667	-87.5642	4
+MX	77925	Pulticub	Quintana Roo	23	Bacalar	19.0667	-87.5642	4
+MX	77925	Las Palmas	Quintana Roo	23	Bacalar	19.2603	-88.0985	4
+MX	77925	Rancho Tranquila	Quintana Roo	23	Bacalar	19.1081	-87.8341	3
+MX	77925	Rancho Mayob	Quintana Roo	23	Bacalar	19.1081	-87.8341	3
+MX	77926	Noh-Bec	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77926	Gregorio Pech	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77926	Pueblo Chiclero	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77926	Los Siete Hermanos	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77926	Manuel Raz	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77926	Corredor Frutícola	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77926	De Guadalupe	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77926	San Juan	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77926	El Cerro de la Campana	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77926	La Retranca	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77926	La Esperanza	Quintana Roo	23	Bacalar	18.851	-87.8108	4
+MX	77926	Chacchoben	Quintana Roo	23	Bacalar	19.0369	-88.1745	4
+MX	77926	San Felipe	Quintana Roo	23	Bacalar	18.8	-88.8167	4
+MX	77926	La Loma	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77926	El Esfuerzo	Quintana Roo	23	Bacalar	19.1086	-88.1644	4
+MX	77926	San Bernardo	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77926	Los Laureles	Quintana Roo	23	Bacalar	18.8281	-88.2906	4
+MX	77926	Los Alacranes	Quintana Roo	23	Bacalar	19.0389	-88.1097	4
+MX	77926	San Manuel	Quintana Roo	23	Bacalar	18.6026	-88.2262	4
+MX	77926	El Zapote	Quintana Roo	23	Bacalar	18.8951	-88.2276	3
+MX	77927	Lázaro Cárdenas	Quintana Roo	23	Bacalar	18.7012	-88.8582	4
+MX	77927	Sócrates León Pérez	Quintana Roo	23	Bacalar	18.8622	-88.411	3
+MX	77927	El Cadiraiz	Quintana Roo	23	Bacalar	18.8622	-88.411	3
+MX	77927	Isidro López Chí	Quintana Roo	23	Bacalar	18.8622	-88.411	3
+MX	77927	Ox-Pa-Ka	Quintana Roo	23	Bacalar	18.9369	-88.2058	4
+MX	77927	CECUSE	Quintana Roo	23	Bacalar	18.9162	-88.2154	4
+MX	77927	La Prosperidad (El Aserradero)	Quintana Roo	23	Bacalar	18.8622	-88.411	3
+MX	77927	Los Tres Reyes Uno	Quintana Roo	23	Bacalar	18.8622	-88.411	3
+MX	77927	Francisco Hurtado Ibarra	Quintana Roo	23	Bacalar	18.9939	-88.2294	4
+MX	77927	Serviliano Cohuó Medina	Quintana Roo	23	Bacalar	19.0014	-88.2294	4
+MX	77927	La Herradura	Quintana Roo	23	Bacalar	18.9987	-88.225	4
+MX	77927	La Laguna	Quintana Roo	23	Bacalar	18.4523	-89.0934	4
+MX	77927	Jesús, María y José	Quintana Roo	23	Bacalar	18.8971	-88.2316	4
+MX	77930	Bacalar	Quintana Roo	23	Bacalar	18.6811	-88.3933	4
+MX	77933	Sor Juana Inés de La Cruz	Quintana Roo	23	Bacalar	18.6719	-88.397	4
+MX	77933	Magisterial	Quintana Roo	23	Bacalar	18.6707	-88.3938	4
+MX	77933	Diego Rojas	Quintana Roo	23	Bacalar	18.6725	-88.4008	4
+MX	77934	Gonzalo Guerrero	Quintana Roo	23	Bacalar	18.5171	-88.3165	4
+MX	77934	Serapio Flota Mass	Quintana Roo	23	Bacalar	18.6769	-88.3959	4
+MX	77934	Salinas de Gortari	Quintana Roo	23	Bacalar	18.597	-88.3562	3
+MX	77934	Benito Juárez	Quintana Roo	23	Bacalar	18.597	-88.3562	3
+MX	77935	5 de Mayo	Quintana Roo	23	Bacalar	18.6878	-88.3903	3
+MX	77935	Luis Donaldo Colosio	Quintana Roo	23	Bacalar	18.6911	-88.3938	4
+MX	77935	Mario Villanueva	Quintana Roo	23	Bacalar	18.6845	-88.3869	4
+MX	77936	El Pedregal	Quintana Roo	23	Bacalar	18.7878	-88.5558	4
+MX	77936	El Trébol	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Jorge Alonzo Canto	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Juan Herrera	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Leyda Alpuche	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	San Juan	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	La Estancia	Quintana Roo	23	Bacalar	18.7769	-88.3694	4
+MX	77936	Cinco Hermanos	Quintana Roo	23	Bacalar	18.8215	-88.2936	4
+MX	77936	Cruz del Sur	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Los Humildes	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Rancho Encantado	Quintana Roo	23	Bacalar	18.7161	-88.3783	4
+MX	77936	Pehaltum	Quintana Roo	23	Bacalar	18.7208	-88.3719	4
+MX	77936	San Ramón	Quintana Roo	23	Bacalar	18.7172	-88.3789	4
+MX	77936	Aarón Merino [Colonia]	Quintana Roo	23	Bacalar	18.7061	-88.3886	4
+MX	77936	San Felipe Bacalar	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Puerta del Cielo	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Narciso Alpuche Rivero	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Elsa Micaela Barquet	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	El Buen Pastor	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Eduardo Puchiga	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Ecotucán	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Centro de Conservación e Investigación de la Vida	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Cayuco Maya	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Arturo Martínez Colorado	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Agua Real	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Áak Abal	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	La Cochinera	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Rancho Juanita	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	Aarón Merino	Quintana Roo	23	Bacalar	18.7686	-88.4566	4
+MX	77936	Silvia Cerecero Loyola	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77936	El Milagro	Quintana Roo	23	Bacalar	18.771	-88.4661	4
+MX	77936	Xtomoc	Quintana Roo	23	Bacalar	18.7819	-88.3045	4
+MX	77936	Villas del Sagrario	Quintana Roo	23	Bacalar	18.7568	-88.3964	3
+MX	77937	Tito Raúl García Aguilar	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	La Esmeralda	Quintana Roo	23	Bacalar	18.7303	-88.4414	4
+MX	77937	El Frutalito	Quintana Roo	23	Bacalar	18.6603	-88.4064	4
+MX	77937	Bárbara Guerrero Pérez	Quintana Roo	23	Bacalar	18.6983	-88.3869	4
+MX	77937	Ernesto Chejín	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Bacalar Kilómetro Dos	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Andrés Alamilla	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Carlos Xacur	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Alfonso Álvarez Sánchez	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Emiliano Pantín Góngora	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Cuatro Potrillos	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Cristian Chávez	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Frontera de los Julios	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Javier Palacios	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Rancho Valerio	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Ramiro González Acotzi	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Rancho Ramonal	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Manatí	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Los Ángeles	Quintana Roo	23	Bacalar	18.7693	-88.3367	4
+MX	77937	San Antonio	Quintana Roo	23	Bacalar	18.7668	-88.5002	4
+MX	77937	Sistema de Bombeo	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Colonia Colosio	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Paraíso Segundo	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Las Velas	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	La Carmelita	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Rancho Cascabel	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Ubre Blanca	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	La Nueva Esperanza	Quintana Roo	23	Bacalar	18.7467	-88.4603	4
+MX	77937	Santiago Palacios Carrillo	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Reyna	Quintana Roo	23	Bacalar	18.705	-88.426	3
+MX	77937	Zapata	Quintana Roo	23	Bacalar	18.7031	-88.3867	4
+MX	77937	Ángelo Cortez	Quintana Roo	23	Bacalar	18.6308	-88.4281	4
+MX	77937	Cámara	Quintana Roo	23	Bacalar	18.7383	-88.4511	4
+MX	77937	Las Brisas	Quintana Roo	23	Bacalar	18.6372	-88.415	4
+MX	77937	Salamanca	Quintana Roo	23	Bacalar	18.6742	-88.4728	4
+MX	77940	Las Tres Emes	Quintana Roo	23	Bacalar	18.9537	-88.4292	4
+MX	77940	Maya Balam	Quintana Roo	23	Bacalar	18.9392	-88.3997	4
+MX	77940	Kuchumatán	Quintana Roo	23	Bacalar	18.966	-88.4063	4
+MX	77940	Los Cascabeles	Quintana Roo	23	Bacalar	18.9878	-88.3856	4
+MX	77940	Los Cascos	Quintana Roo	23	Bacalar	18.9664	-88.3861	4
+MX	77940	La Candelaria	Quintana Roo	23	Bacalar	18.9074	-88.4347	4
+MX	77940	San Cosme	Quintana Roo	23	Bacalar	18.9197	-88.4336	4
+MX	77943	Santa Rita	Quintana Roo	23	Bacalar	19.1765	-88.6242	4
+MX	77943	Santa Rosa	Quintana Roo	23	Bacalar	18.8569	-88.2942	4
+MX	77943	Santa Cruz	Quintana Roo	23	Bacalar	18.8483	-88.3578	4
+MX	77943	San Isidro la Laguna	Quintana Roo	23	Bacalar	18.8114	-88.3706	4
+MX	77943	Caan Lumil	Quintana Roo	23	Bacalar	18.9048	-88.3842	4
+MX	77943	El Encanto	Quintana Roo	23	Bacalar	18.8147	-88.3481	4
+MX	77943	Xtomoc Uno	Quintana Roo	23	Bacalar	18.7906	-88.3206	4
+MX	77943	El Naranjal	Quintana Roo	23	Bacalar	18.8578	-88.3675	4
+MX	77943	Los Geralex	Quintana Roo	23	Bacalar	18.8014	-88.3117	4
+MX	77943	Fomento	Quintana Roo	23	Bacalar	18.85	-88.3606	4
+MX	77943	El Indio	Quintana Roo	23	Bacalar	18.8443	-88.353	3
+MX	77943	San Martín	Quintana Roo	23	Bacalar	18.8006	-88.3125	4
+MX	77943	Miguel Hidalgo y Costilla	Quintana Roo	23	Bacalar	18.8333	-88.3442	4
+MX	77943	El Cedral	Quintana Roo	23	Bacalar	18.6439	-88.2656	4
+MX	77943	Los Laureles	Quintana Roo	23	Bacalar	18.8281	-88.2906	4
+MX	77943	San Luis	Quintana Roo	23	Bacalar	18.8431	-88.3536	4
+MX	77943	Rancho Sur	Quintana Roo	23	Bacalar	18.8483	-88.3425	4
+MX	77944	Bacalar Uno	Quintana Roo	23	Bacalar	18.7689	-88.5281	4
+MX	77944	San Antonio	Quintana Roo	23	Bacalar	18.7668	-88.5002	4
+MX	77944	Merari Can	Quintana Roo	23	Bacalar	18.7969	-88.4841	3
+MX	77944	La Ceiba	Quintana Roo	23	Bacalar	18.7922	-88.5014	4
+MX	77944	El Encanto Segundo	Quintana Roo	23	Bacalar	18.7978	-88.4164	4
+MX	77944	Paraíso Escondido	Quintana Roo	23	Bacalar	18.7759	-88.4796	4
+MX	77944	Tito	Quintana Roo	23	Bacalar	18.8364	-88.4189	4
+MX	77944	Andrés Quintana Roo	Quintana Roo	23	Bacalar	18.8401	-88.544	4
+MX	77944	Jorge Cano	Quintana Roo	23	Bacalar	18.7969	-88.4841	3
+MX	77945	La Coruña	Quintana Roo	23	Bacalar	18.823	-88.6037	3
+MX	77945	El Bajío	Quintana Roo	23	Bacalar	18.9505	-88.5607	4
+MX	77945	Nuevos Horizontes	Quintana Roo	23	Bacalar	18.8161	-88.6042	4
+MX	77945	San Rafael	Quintana Roo	23	Bacalar	18.4861	-88.6531	4
+MX	77945	Buena Esperanza	Quintana Roo	23	Bacalar	18.9412	-88.6416	4
+MX	77945	La Central	Quintana Roo	23	Bacalar	18.8194	-88.6042	4
+MX	77945	Los Cuates	Quintana Roo	23	Bacalar	18.823	-88.6037	3
+MX	77945	Grupo Balam	Quintana Roo	23	Bacalar	18.9247	-88.5586	4
+MX	77946	El Roble	Quintana Roo	23	Bacalar	19.0135	-88.4221	4
+MX	77946	El Paraíso	Quintana Roo	23	Bacalar	18.9764	-88.4861	4
+MX	77946	San Lorenzo (Rancho Alegre)	Quintana Roo	23	Bacalar	19.1341	-88.4923	4
+MX	77946	San José (La Silvia)	Quintana Roo	23	Bacalar	19.0039	-88.4442	3
+MX	77946	Las Heliconias	Quintana Roo	23	Bacalar	19.0039	-88.4442	3
+MX	77946	El Rubí	Quintana Roo	23	Bacalar	19.0463	-88.4274	4
+MX	77946	El Edén	Quintana Roo	23	Bacalar	18.8117	-88.7308	4
+MX	77946	Las Abejas	Quintana Roo	23	Bacalar	19.0039	-88.4442	3
+MX	77946	Blanca Flor	Quintana Roo	23	Bacalar	18.9233	-88.5003	4
+MX	77946	Mil Millas al Sur	Quintana Roo	23	Bacalar	18.9486	-88.5003	4
+MX	77946	El Diamante	Quintana Roo	23	Bacalar	18.9428	-87.8973	4
+MX	77946	La Buena Fe	Quintana Roo	23	Bacalar	18.9831	-88.5075	4
+MX	77946	Los Divorciados	Quintana Roo	23	Bacalar	19.0769	-88.4565	4
+MX	77946	Las Ruinas	Quintana Roo	23	Bacalar	19.0313	-88.4414	4
+MX	77946	El Calvario	Quintana Roo	23	Bacalar	19.1224	-88.4928	4
+MX	77946	Manuel Ávila Camacho	Quintana Roo	23	Bacalar	19.0404	-88.4194	4
+MX	77947	Gustavo Díaz Ordaz	Quintana Roo	23	Bacalar	19.1775	-88.4021	4
+MX	77947	Vallehermoso	Quintana Roo	23	Bacalar	19.1852	-88.5244	4
+MX	77947	Yumpetén	Quintana Roo	23	Bacalar	19.1631	-88.4157	4
+MX	77947	Petén Tunich	Quintana Roo	23	Bacalar	19.1964	-88.4202	4
+MX	77947	San Hipólito	Quintana Roo	23	Bacalar	19.1612	-88.4476	4
+MX	77947	El Mamey	Quintana Roo	23	Bacalar	19.136	-88.4797	4
+MX	77947	La Pantera	Quintana Roo	23	Bacalar	19.1406	-88.4925	4
+MX	77947	Santa Cecilia	Quintana Roo	23	Bacalar	19.154	-88.4321	4
+MX	97934	Santa Rosa	Yucatán	31	Peto	19.9503	-88.8825	4
+MX	97936	Kambul	Yucatán	31	Peto	19.9847	-88.8864	4
+MX	97936	San Sebastián	Yucatán	31	Peto	19.9681	-88.9192	4
+MX	97937	Santa Rosa	Yucatán	31	Peto	19.9503	-88.8825	4
+MX	97937	Justicia Social	Yucatán	31	Peto	19.9308	-88.8594	4
+MX	97937	San Pedro Candelaria	Yucatán	31	Peto	19.9594	-88.9072	3
+MX	97937	Trapiche	Yucatán	31	Peto	19.9594	-88.9072	3
+MX	97937	Tobxila	Yucatán	31	Peto	19.855	-88.9172	4
+MX	97937	Uitzina	Yucatán	31	Peto	19.8675	-88.9811	4
+MX	97937	Macmay	Yucatán	31	Peto	19.9594	-88.9072	3
+MX	97970	Francisco I Madero	Yucatán	31	Tekax	19.8725	-89.2585	4
+MX	97970	Los Cedros	Yucatán	31	Tekax	19.9322	-89.3008	3
+MX	97970	Esperanza	Yucatán	31	Tekax	19.9322	-89.3008	3
+MX	97970	Ermita	Yucatán	31	Tekax	19.9322	-89.3008	4
+MX	97970	San Ignacio	Yucatán	31	Tekax	19.9322	-89.3008	3
+MX	97970	Benito Juárez	Yucatán	31	Tekax	19.9179	-89.4977	4
+MX	97975	Kantemo	Yucatán	31	Tekax	19.9989	-89.3076	4
+MX	97976	Nohcacab	Yucatán	31	Tekax	19.9322	-89.3008	4
+MX	97980	San Agustín (Salvador Alvarado)	Yucatán	31	Tekax	19.9786	-89.4883	4
+MX	97980	Benito Juárez	Yucatán	31	Tekax	19.9179	-89.4977	4
+MX	97980	San Martín Hili	Yucatán	31	Tekax	19.9037	-89.5254	4
+MX	97980	San Pedro Zula	Yucatán	31	Tekax	19.918	-89.4981	3
+MX	97980	Dzinup	Yucatán	31	Tekax	19.8719	-89.4812	4
+MX	97983	Santa Cruz Cutza	Yucatán	31	Tekax	19.8389	-89.3236	4
+MX	97983	Pocoboh	Yucatán	31	Tekax	19.8661	-89.4131	3
+MX	97983	Mac-Yan (San Isidro Mac-Yan)	Yucatán	31	Tekax	19.8322	-89.4194	4
+MX	97983	Popola Nuevo	Yucatán	31	Tekax	19.9069	-89.3864	4
+MX	97983	Chan Dzinup	Yucatán	31	Tekax	19.8719	-89.4812	4
+MX	97983	San Salvador	Yucatán	31	Tekax	19.8702	-89.4288	4
+MX	97983	San Isidro Yaxche	Yucatán	31	Tekax	19.8763	-89.4389	4
+MX	97984	San Diego Buenavista	Yucatán	31	Tekax	19.8587	-89.296	4
+MX	97984	San Gaspar	Yucatán	31	Tekax	19.9482	-89.1571	4
+MX	97984	Becanchen	Yucatán	31	Tekax	19.8333	-89.3667	4
+MX	97985	Nohalal	Yucatán	31	Tekax	19.7931	-89.3328	4
+MX	97986	Xquiritz	Yucatán	31	Tekax	19.9084	-89.371	1
+MX	97987	San Rufino	Yucatán	31	Tekax	19.7897	-89.354	4
+MX	97987	San Pedro Xtokil	Yucatán	31	Tekax	19.7766	-89.437	4
+MX	97987	Mesatunich	Yucatán	31	Tekax	19.8097	-89.4186	4
+MX	97989	Sudzal Chico	Yucatán	31	Tekax	19.7103	-89.105	4
+MX	97960	Tzucacab Centro	Yucatán	31	Tzucacab	19.9769	-89.0733	1
+MX	97960	México Primero	Yucatán	31	Tzucacab	19.9769	-89.0733	1
+MX	97964	Hobonil	Yucatán	31	Tzucacab	19.8919	-89.04	3
+MX	97964	Sacbecan	Yucatán	31	Tzucacab	19.9131	-89.0379	4
+MX	97964	Bichcopo	Yucatán	31	Tzucacab	19.8919	-89.04	3
+MX	97964	Noh-bec	Yucatán	31	Tzucacab	19.8706	-89.0422	4
+MX	97964	Polhuaczil	Yucatán	31	Tzucacab	19.8919	-89.04	3
+MX	97965	Tigre Grande	Yucatán	31	Tzucacab	19.7103	-89.105	3
+MX	97965	Ayim	Yucatán	31	Tzucacab	19.938	-89.0468	3
+MX	97965	Sudzal Chico	Yucatán	31	Tzucacab	19.938	-89.0468	4
+MX	97965	Corral	Yucatán	31	Tzucacab	19.938	-89.0468	3
+MX	97965	Blanca Flor	Yucatán	31	Tzucacab	19.938	-89.0468	3
+MX	97965	El Escondido	Yucatán	31	Tzucacab	19.7103	-89.105	3
+MX	97966	Sacpukenha	Yucatán	31	Tzucacab	19.938	-89.0468	4
+MX	97966	San Isidro	Yucatán	31	Tzucacab	19.9431	-89.0745	4
+MX	97966	Esperanza	Yucatán	31	Tzucacab	19.9185	-89.1144	3
+MX	97966	Pisteakal	Yucatán	31	Tzucacab	19.9185	-89.1144	3
+MX	97967	Alfonso Caso	Yucatán	31	Tzucacab	19.938	-89.0468	4
+MX	97969	Catmis	Yucatán	31	Tzucacab	19.9569	-88.9498	4

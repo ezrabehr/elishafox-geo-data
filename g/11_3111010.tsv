@@ -1,0 +1,988 @@
+SE	190 40	Stockholm-Arlanda	Stockholm	26		59.6352	17.9125	4
+SE	190 45	Stockholm-Arlanda	Stockholm	26		59.6352	17.9125	4
+SE	190 46	Stockholm-Arlanda	Stockholm	26		59.6352	17.9125	4
+SE	190 47	Stockholm-Arlanda	Stockholm	26		59.6352	17.9125	4
+SE	190 50	Stockholm-Arlanda	Stockholm	26		59.6352	17.9125	4
+SE	190 60	Stockholm-Arlanda	Stockholm	26		59.6352	17.9125	4
+SE	190 90	Stockholm-Arlanda	Stockholm	26		59.6352	17.9125	
+SE	186 00	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 01	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 21	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 22	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 23	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 24	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 25	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 26	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 30	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 31	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 32	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 33	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 34	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 35	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 36	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 37	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 38	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 39	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 40	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 41	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 42	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 43	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 44	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 45	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 46	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 48	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	
+SE	186 49	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 50	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 51	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 52	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 53	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 54	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 55	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 60	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 86	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 91	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 92	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 93	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 94	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 95	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	186 96	Vallentuna	Stockholm	AB	Vallentuna	59.5344	18.0776	4
+SE	183 00	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 01	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 02	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 03	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 04	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 11	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 12	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 13	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 14	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 15	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 16	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 17	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 18	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 19	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 21	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 22	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 23	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 25	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 26	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 30	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 31	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 32	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 33	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 34	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 35	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 36	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 37	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 38	Täby	Stockholm	AB	Täby	59.4439	18.0687	
+SE	183 39	Täby	Stockholm	AB	Täby	59.4439	18.0687	
+SE	183 41	Täby	Stockholm	AB	Täby	59.4439	18.0687	
+SE	183 47	Täby	Stockholm	AB	Täby	59.4439	18.0687	
+SE	183 48	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 49	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 50	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 51	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 52	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 53	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 54	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 55	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 56	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 57	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 58	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 59	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 60	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 61	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 62	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 63	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 64	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 65	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 66	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 67	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 69	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 70	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 71	Täby	Stockholm	AB	Täby	59.4439	18.0687	
+SE	183 72	Täby	Stockholm	AB	Täby	59.4439	18.0687	
+SE	183 74	Täby	Stockholm	AB	Täby	59.4439	18.0687	
+SE	183 75	Täby	Stockholm	AB	Täby	59.4439	18.0687	
+SE	183 76	Täby	Stockholm	AB	Täby	59.4439	18.0687	
+SE	183 77	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 78	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 79	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 80	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 81	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 83	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 84	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	183 85	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	187 00	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	187 05	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	187 06	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	187 10	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	187 11	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	187 12	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	187 13	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	187 14	Täby	Stockholm	AB	Täby	59.4439	18.0687	4
+SE	187 49	Täby	Stockholm	AB	Täby	59.4439	18.0687	
+SE	187 60	Täby	Stockholm	AB	Täby	59.4439	18.0687	
+SE	187 61	Täby	Stockholm	AB	Täby	59.4439	18.0687	
+SE	182 00	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 01	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 02	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 03	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 04	Enebyberg	Stockholm	AB	Danderyd	59.4333	18.05	4
+SE	182 05	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 06	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 07	Stocksund	Stockholm	AB	Danderyd	59.3833	18.0667	4
+SE	182 10	Stocksund	Stockholm	AB	Danderyd	59.3833	18.0667	4
+SE	182 11	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 12	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 14	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 15	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 16	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 17	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 30	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 31	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 32	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 33	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 34	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 35	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 36	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 37	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 38	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 39	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 45	Enebyberg	Stockholm	AB	Danderyd	59.4333	18.05	4
+SE	182 46	Enebyberg	Stockholm	AB	Danderyd	59.4333	18.05	4
+SE	182 47	Enebyberg	Stockholm	AB	Danderyd	59.4333	18.05	4
+SE	182 48	Enebyberg	Stockholm	AB	Danderyd	59.4333	18.05	4
+SE	182 49	Enebyberg	Stockholm	AB	Danderyd	59.4333	18.05	4
+SE	182 50	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 52	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 53	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 54	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 55	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 56	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 57	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 60	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 61	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 62	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 63	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 64	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 65	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 66	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 67	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 68	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 69	Djursholm	Stockholm	AB	Danderyd	59.3993	18.0562	4
+SE	182 70	Stocksund	Stockholm	AB	Danderyd	59.3833	18.0667	4
+SE	182 73	Stocksund	Stockholm	AB	Danderyd	59.3833	18.0667	4
+SE	182 74	Stocksund	Stockholm	AB	Danderyd	59.3833	18.0667	4
+SE	182 75	Stocksund	Stockholm	AB	Danderyd	59.3833	18.0667	4
+SE	182 76	Stocksund	Stockholm	AB	Danderyd	59.3833	18.0667	4
+SE	182 77	Stocksund	Stockholm	AB	Danderyd	59.3833	18.0667	4
+SE	182 78	Stocksund	Stockholm	AB	Danderyd	59.3833	18.0667	4
+SE	182 79	Stocksund	Stockholm	AB	Danderyd	59.3833	18.0667	4
+SE	182 85	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 87	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	182 91	Danderyd	Stockholm	AB	Danderyd	59.3987	18.0294	4
+SE	163 00	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 03	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 04	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 05	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 08	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 10	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 19	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	
+SE	163 21	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 29	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 40	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 41	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 42	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 43	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 44	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 45	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 46	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 47	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 49	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	
+SE	163 50	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 51	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 52	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 53	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 54	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 55	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 56	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 57	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	
+SE	163 61	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 62	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 63	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 64	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 65	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 66	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 67	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 68	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 70	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 71	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 72	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 73	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 74	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 75	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 76	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	
+SE	163 77	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	
+SE	163 80	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 85	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 89	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	163 91	Spånga	Stockholm	AB	Stockholm	59.3833	17.9167	4
+SE	164 00	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 06	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 07	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 19	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 21	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 22	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 25	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 26	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 28	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 30	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 31	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 32	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 33	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 34	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 35	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 36	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 37	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 38	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 39	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 40	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 41	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 42	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 43	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 44	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 45	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 46	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 47	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 48	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 51	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 52	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 53	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 55	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 71	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 72	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 73	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 74	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 75	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 76	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 77	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 78	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 79	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 81	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 87	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 88	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 91	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 93	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 94	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 96	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 97	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	4
+SE	164 99	Kista	Stockholm	AB	Stockholm	59.4032	17.9448	
+SE	163 20	Spånga	Stockholm	AB		59.3833	17.9167	4
+SE	163 88	Spånga	Stockholm	AB		59.3833	17.9167	4
+SE	164 20	Kista	Stockholm	AB		59.4032	17.9448	4
+SE	164 23	Kista	Stockholm	AB		59.4032	17.9448	4
+SE	164 24	Kista	Stockholm	AB		59.4032	17.9448	4
+SE	164 29	Kista	Stockholm	AB		59.4032	17.9448	4
+SE	164 95	Kista	Stockholm	AB		59.4032	17.9448	4
+SE	182 20	Danderyd	Stockholm	AB		59.3987	18.0294	4
+SE	183 10	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	183 20	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	183 68	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	186 20	Vallentuna	Stockholm	AB		59.5344	18.0776	4
+SE	186 47	Vallentuna	Stockholm	AB		59.5344	18.0776	4
+SE	186 56	Vallentuna	Stockholm	AB		59.5344	18.0776	4
+SE	187 15	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 20	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 26	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 27	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 28	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 29	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 30	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 31	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 32	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 33	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 34	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 35	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 36	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 37	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 38	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 40	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 41	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 42	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 43	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 44	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 45	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 46	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 48	Täby	Stockholm	AB		59.4439	18.0687	
+SE	187 50	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 51	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 52	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 53	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 54	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 62	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 63	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 64	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 65	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 66	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 67	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 68	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 69	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 70	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 72	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 73	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 74	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 75	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 76	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 77	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	187 80	Täby	Stockholm	AB		59.4439	18.0687	4
+SE	190 00	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 02	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 10	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 11	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 12	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 17	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 20	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 70	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 80	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 81	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 82	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 83	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 84	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	190 85	Rosersberg	Stockholm	AB		59.5833	17.8833	
+SE	191 00	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 02	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 18	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 20	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 21	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 22	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 23	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 24	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 26	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 27	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 28	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 29	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 31	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 33	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 34	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 35	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 36	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 37	Sollentuna	Stockholm	AB		59.428	17.9509	
+SE	191 38	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 39	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 40	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 41	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 42	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 43	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 44	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 45	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 46	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 47	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 48	Sollentuna	Stockholm	AB		59.428	17.9509	
+SE	191 49	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 50	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 60	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 61	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 62	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 63	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 64	Sollentuna	Stockholm	AB		59.428	17.9509	
+SE	191 65	Sollentuna	Stockholm	AB		59.428	17.9509	
+SE	191 81	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 83	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 84	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 85	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 86	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 89	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 90	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	191 97	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 00	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 05	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 06	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 07	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 08	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 10	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 20	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 21	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 30	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 32	Sollentuna	Stockholm	AB		59.428	17.9509	
+SE	192 48	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 51	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 52	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 53	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 54	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 55	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 56	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 57	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 58	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 59	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 65	Sollentuna	Stockholm	AB		59.428	17.9509	
+SE	192 66	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 67	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 68	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 69	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 70	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 71	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 72	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 73	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 74	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 75	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 76	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 77	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 78	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 79	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 80	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	192 81	Sollentuna	Stockholm	AB		59.428	17.9509	4
+SE	193 00	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 20	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 21	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 22	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 23	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 24	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 28	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 30	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 31	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 32	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 33	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 34	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 35	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 36	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 37	Sigtuna	Stockholm	AB		59.6173	17.7236	
+SE	193 40	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 41	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	193 91	Sigtuna	Stockholm	AB		59.6173	17.7236	4
+SE	194 00	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 02	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 04	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 05	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 10	Upplands Väsby	Stockholm	AB		59.5204	17.9083	
+SE	194 17	Upplands Väsby	Stockholm	AB		59.5204	17.9083	
+SE	194 18	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 19	Upplands Väsby	Stockholm	AB		59.5204	17.9083	
+SE	194 20	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 21	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 22	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 23	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 26	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 27	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 28	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 29	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 30	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 31	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 32	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 33	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 34	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 35	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 36	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 37	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 38	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 39	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 40	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 41	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 42	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 43	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 44	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 45	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 46	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 47	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 49	Upplands Väsby	Stockholm	AB		59.5204	17.9083	
+SE	194 51	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 52	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 53	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 54	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 55	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 56	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 57	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 60	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 61	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 62	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 63	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 64	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 65	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 66	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 67	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 68	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 69	Upplands Väsby	Stockholm	AB		59.5204	17.9083	
+SE	194 70	Upplands Väsby	Stockholm	AB		59.5204	17.9083	
+SE	194 71	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 72	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 73	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 74	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 75	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 76	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 77	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 78	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 79	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 80	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 81	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 82	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 83	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 84	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 86	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 87	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 88	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 89	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 91	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 92	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	194 98	Upplands Väsby	Stockholm	AB		59.5204	17.9083	4
+SE	195 00	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 02	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 03	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 04	Rosersberg	Stockholm	AB		59.5833	17.8833	4
+SE	195 06	Märsta	Stockholm	AB		59.6167	17.85	
+SE	195 10	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 18	Märsta	Stockholm	AB		59.6167	17.85	
+SE	195 19	Märsta	Stockholm	AB		59.6167	17.85	
+SE	195 20	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 21	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 22	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 23	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 24	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 25	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 30	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 31	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 32	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 33	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 34	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 35	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 36	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 40	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 41	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 42	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 43	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 44	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 45	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 46	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 47	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 50	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 51	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 52	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 53	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 54	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 55	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 56	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 57	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 58	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 59	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 70	Rosersberg	Stockholm	AB		59.5833	17.8833	4
+SE	195 71	Rosersberg	Stockholm	AB		59.5833	17.8833	4
+SE	195 72	Rosersberg	Stockholm	AB		59.5833	17.8833	4
+SE	195 80	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 81	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 82	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 83	Märsta	Stockholm	AB		59.6167	17.85	
+SE	195 85	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 91	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 92	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 93	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 94	Märsta	Stockholm	AB		59.6167	17.85	4
+SE	195 95	Rosersberg	Stockholm	AB		59.5833	17.8833	4
+SE	195 96	Rosersberg	Stockholm	AB		59.5833	17.8833	4
+SE	196 00	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 01	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 02	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 20	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 21	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 22	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 23	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 24	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 28	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 30	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 31	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 32	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 33	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 34	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 35	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 36	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 37	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 38	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 39	Kungsängen	Stockholm	AB		59.4786	17.7483	
+SE	196 40	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 41	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 80	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 81	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 85	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 91	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 92	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	196 93	Kungsängen	Stockholm	AB		59.4786	17.7483	4
+SE	197 00	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 20	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 21	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 22	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 25	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 30	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 31	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 32	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 33	Bro	Stockholm	AB		59.5167	17.6333	
+SE	197 34	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 35	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 36	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 40	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 91	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 92	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	197 93	Bro	Stockholm	AB		59.5167	17.6333	4
+SE	746 01	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 21	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 22	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 23	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 24	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 25	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 26	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 27	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 29	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 30	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 31	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 32	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 33	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 34	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 35	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 36	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 37	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 38	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 39	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 40	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 41	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 50	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 51	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 52	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 80	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 91	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 92	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 93	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 94	Bålsta	Uppsala	C	Håbo	59.5671	17.5278	4
+SE	746 95	Skokloster	Uppsala	C	Håbo	59.5671	17.5278	1
+SE	746 96	Skokloster	Uppsala	C	Håbo	59.5671	17.5278	1
+SE	741 01	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 21	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 22	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 23	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 24	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 25	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 30	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 31	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 39	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	
+SE	741 40	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 41	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 42	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 43	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 44	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 46	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	
+SE	741 47	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	
+SE	741 71	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 72	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 73	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 75	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 80	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 90	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 91	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 92	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 93	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 94	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 95	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	741 96	Knivsta	Uppsala	C	Knivsta	59.7256	17.7875	4
+SE	740 10	Almunge	Uppsala	C	Uppsala	59.8833	18.05	4
+SE	740 11	Länna	Uppsala	C	Uppsala	59.8667	17.9667	4
+SE	740 22	Bälinge	Uppsala	C	Uppsala	59.95	17.5333	4
+SE	741 51	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	741 52	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	741 74	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	741 76	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	741 77	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	741 78	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	741 97	Almunge	Uppsala	C	Uppsala	59.8833	18.05	
+SE	743 01	Storvreta	Uppsala	C	Uppsala	59.9667	17.7	4
+SE	743 05	Bälinge	Uppsala	C	Uppsala	59.95	17.5333	
+SE	743 21	Storvreta	Uppsala	C	Uppsala	59.9667	17.7	4
+SE	743 22	Storvreta	Uppsala	C	Uppsala	59.9667	17.7	4
+SE	743 30	Storvreta	Uppsala	C	Uppsala	59.9667	17.7	4
+SE	743 32	Storvreta	Uppsala	C	Uppsala	59.9667	17.7	4
+SE	743 34	Storvreta	Uppsala	C	Uppsala	59.9667	17.7	4
+SE	743 35	Storvreta	Uppsala	C	Uppsala	59.9667	17.7	4
+SE	743 40	Storvreta	Uppsala	C	Uppsala	59.9667	17.7	4
+SE	743 41	Storvreta	Uppsala	C	Uppsala	59.9667	17.7	4
+SE	743 45	Storvreta	Uppsala	C	Uppsala	59.9667	17.7	
+SE	743 81	Bälinge	Uppsala	C	Uppsala	59.95	17.5333	
+SE	743 86	Bälinge	Uppsala	C	Uppsala	59.95	17.5333	
+SE	743 87	Bälinge	Uppsala	C	Uppsala	59.95	17.5333	
+SE	743 91	Storvreta	Uppsala	C	Uppsala	59.9667	17.7	4
+SE	743 95	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	750 02	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 03	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 06	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 07	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 08	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 09	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 10	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 11	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 13	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 15	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 16	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 17	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 20	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 21	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 22	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 23	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 24	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 25	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	750 26	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 00	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 01	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 03	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 04	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 05	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 06	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 08	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 09	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 10	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 20	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 21	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 22	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 23	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 24	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 25	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 26	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 27	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 28	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 29	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 30	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 31	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 32	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 33	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 34	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 35	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 36	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 37	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 38	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 40	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 41	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 42	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 43	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 44	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 45	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 46	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 47	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 48	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 49	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 70	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 71	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 72	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 73	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 74	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 75	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	751 76	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	751 81	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 82	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 83	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 84	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 85	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 86	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 87	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 88	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	751 89	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 00	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 17	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 18	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 21	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	752 22	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 23	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 24	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 25	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 26	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 27	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 28	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 29	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 30	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 31	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 32	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 33	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 34	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 35	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	752 36	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 37	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 38	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 39	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 40	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 41	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 42	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 43	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 44	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 54	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	752 57	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	752 58	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 60	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 61	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 62	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 63	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 64	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 66	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 67	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 69	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	752 72	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 73	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	752 75	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 00	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 01	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	753 02	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	753 03	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	753 09	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 10	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 11	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 12	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 13	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 14	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 15	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 18	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 19	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 20	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 21	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 22	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 23	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 24	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 25	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 26	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 27	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 28	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 29	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 30	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 31	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 32	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 33	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 34	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 35	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 36	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 37	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 40	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	753 41	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	753 42	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	753 50	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 75	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 80	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 81	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 82	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	753 83	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 00	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 19	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 20	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 21	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 22	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 23	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 24	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 25	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 26	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 27	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 28	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 29	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 30	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 31	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 32	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 33	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 34	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 35	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 36	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 37	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 39	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 40	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 41	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 42	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 44	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	754 45	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 46	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 47	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 48	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 49	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 50	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 51	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 52	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	754 60	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	754 71	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	754 73	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	754 74	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	755 00	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	755 50	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	755 76	Vänge	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	755 77	Vänge	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	755 78	Vänge	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	755 91	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	755 92	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	755 93	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	755 94	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	755 95	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	755 96	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	755 97	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	755 98	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 00	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 43	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 44	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	756 45	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 46	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 47	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 48	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 49	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 50	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 51	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 52	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 53	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 54	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 55	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 56	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 57	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 58	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 59	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	756 60	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	
+SE	757 00	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	757 52	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	757 53	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	757 54	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	757 55	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	757 56	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	757 57	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	757 58	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	757 59	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	759 00	Uppsala	Uppsala	C	Uppsala	59.8585	17.6454	4
+SE	741 20	Knivsta	Uppsala	C		59.7256	17.7875	4
+SE	741 45	Knivsta	Uppsala	C		59.7256	17.7875	4
+SE	743 20	Storvreta	Uppsala	C		59.9667	17.7	4
+SE	746 20	Bålsta	Uppsala	C		59.5671	17.5278	4
+SE	750 04	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	752 19	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	752 20	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	752 65	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	752 68	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	752 71	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	753 08	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	753 16	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	753 17	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	754 18	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	754 43	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	754 53	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	754 54	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	756 42	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 00	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 01	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 02	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 03	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 04	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 06	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 08	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 09	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 10	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 13	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 15	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 16	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 22	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 23	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 24	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 25	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 26	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 52	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 53	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 54	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 55	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 56	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 57	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 71	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 72	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	758 73	Uppsala	Uppsala	C		59.8585	17.6454	4
+SE	195 05	Arlandastad				59.6083	17.8583	1
+SE	195 60	Arlandastad				59.6068	17.8585	1
+SE	195 61	Arlandastad				59.6068	17.8585	1
+SE	195 65	Steningehöjden				59.6083	17.8583	
+SE	196 50	Arlandastad				59.6083	17.8583	

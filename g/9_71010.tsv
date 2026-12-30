@@ -1,0 +1,832 @@
+UA	19060	Попівка	Cherkaska	01	Kanivskyi	49.3646	35.5396	4
+UA	19417	Мирошниківка	Cherkaska	01	Korsun-Shevchenkivskyi	49.7501	35.2774	4
+UA	20120	Попівка	Cherkaska	01	Mankivskyi	49.3646	35.5396	4
+UA	20720	Мале Старосілля	Cherkaska	01	Smilianskyi	49.1195	35.5865	1
+UA	20721	Балаклея	Cherkaska	01	Smilianskyi	49.1195	35.5865	1
+UA	20722	Балаклея	Cherkaska	01	Smilianskyi	49.1195	35.5865	1
+UA	20723	Теклине	Cherkaska	01	Smilianskyi	49.1195	35.5865	1
+UA	20724	Костянтинівка	Cherkaska	01	Smilianskyi	49.1195	35.5865	1
+UA	20725	Ірдинівка	Cherkaska	01	Smilianskyi	49.1195	35.5865	1
+UA	20726	Ротмістрівка	Cherkaska	01	Smilianskyi	49.1195	35.5865	1
+UA	20727	Носачів	Cherkaska	01	Smilianskyi	49.1195	35.5865	1
+UA	20728	Мельниківка	Cherkaska	01	Smilianskyi	49.1195	35.5865	1
+UA	20729	Вовківка	Cherkaska	01	Smilianskyi	49.1195	35.5865	4
+UA	20735	Попівка	Cherkaska	01	Smilianskyi	49.3646	35.5396	4
+UA	20840	Лебедівка	Cherkaska	01	Kamianskyi	49.1627	35.9586	4
+UA	51116	Деконка (Жданівська с-р)	Dnipropetrovska	04	Mahdalynivskyi	49.1748	35.1111	1
+UA	51118	Дудківка (Жданівська)	Dnipropetrovska	04	Mahdalynivskyi	49.1748	35.1111	1
+UA	51120	Бузівка	Dnipropetrovska	04	Mahdalynivskyi	49.1291	35.088	4
+UA	51121	Ковпаківка	Dnipropetrovska	04	Mahdalynivskyi	49.137	35.022	4
+UA	51122	Приорільське	Dnipropetrovska	04	Mahdalynivskyi	49.1331	35.055	1
+UA	51123	Йосипівка (Бузівська с-р)	Dnipropetrovska	04	Mahdalynivskyi	49.1331	35.055	1
+UA	51124	Запоріжжя (Олександрівська с-р)	Dnipropetrovska	04	Mahdalynivskyi	49.1331	35.055	1
+UA	51125	Зоряне (Пролетарська с-р)	Dnipropetrovska	04	Mahdalynivskyi	49.1331	35.055	1
+UA	51126	Іванівка (Приютська с-р)	Dnipropetrovska	04	Mahdalynivskyi	49.1331	35.055	1
+UA	51127	Калинівка (Поливанівської сільської ради)	Dnipropetrovska	04	Mahdalynivskyi	49.1331	35.055	1
+UA	51128	Крамарка (Жданівська)	Dnipropetrovska	04	Mahdalynivskyi	49.1331	35.055	1
+UA	51129	Краснопілля (Заплавська сільска рада)	Dnipropetrovska	04	Mahdalynivskyi	49.1331	35.055	1
+UA	51140	Личкове (Личківська с-р)	Dnipropetrovska	04	Mahdalynivskyi	48.9622	35.0643	1
+UA	51141	Мар'ївка (Мар'ївська с-р)	Dnipropetrovska	04	Mahdalynivskyi	48.9622	35.0643	1
+UA	51142	Жданівка	Dnipropetrovska	04	Mahdalynivskyi	48.9622	35.0643	4
+UA	51143	Степанівка (Котовська)	Dnipropetrovska	04	Mahdalynivskyi	48.9622	35.0643	1
+UA	51144	Тарасівка (Топчинська сільська рада)	Dnipropetrovska	04	Mahdalynivskyi	48.9622	35.0643	1
+UA	51145	Тарасівка (Почино-Софіївська сільська рада)	Dnipropetrovska	04	Mahdalynivskyi	48.9622	35.0643	1
+UA	51146	Тарасівка (Шевченківська сільська рада)	Dnipropetrovska	04	Mahdalynivskyi	48.9622	35.0643	1
+UA	51147	Тарасо-Шевченківка (Приютська сільська рада)	Dnipropetrovska	04	Mahdalynivskyi	48.9622	35.0643	1
+UA	51148	Трудолюбівка (Мар`ївська с-р)	Dnipropetrovska	04	Mahdalynivskyi	48.9622	35.0643	1
+UA	51149	Водяне (Новопетровская с-р)	Dnipropetrovska	04	Mahdalynivskyi	48.9622	35.0643	1
+UA	51150	Поливанівка	Dnipropetrovska	04	Mahdalynivskyi	48.8463	35.0081	4
+UA	51151	Почино-Софіївка	Dnipropetrovska	04	Mahdalynivskyi	48.8934	35.0596	4
+UA	51152	Січкарівка (Почино-Софіївська сільска рада)	Dnipropetrovska	04	Mahdalynivskyi	48.8455	35.0504	1
+UA	51153	Казначеївка	Dnipropetrovska	04	Mahdalynivskyi	48.7968	35.0836	4
+UA	51220	Перещепине	Dnipropetrovska	04	Novomoskovskyi	49.0181	35.3689	4
+UA	51221	Перещепине	Dnipropetrovska	04	Novomoskovskyi	49.0181	35.3689	4
+UA	51222	Воскресенівка (Голубівська с-р)	Dnipropetrovska	04	Novomoskovskyi	48.9811	35.5168	1
+UA	51223	Козирщина (Перещепинської міської ради)	Dnipropetrovska	04	Novomoskovskyi	48.9811	35.5168	1
+UA	51224	Багате	Dnipropetrovska	04	Novomoskovskyi	48.9709	35.5187	4
+UA	51225	Панасівка	Dnipropetrovska	04	Novomoskovskyi	48.9512	35.5409	4
+UA	51226	Керносівка	Dnipropetrovska	04	Novomoskovskyi	48.9569	35.6375	4
+UA	51227	Ганнівка	Dnipropetrovska	04	Novomoskovskyi	48.9714	35.6659	4
+UA	51228	Дмитрівка (Спаська с-р)	Dnipropetrovska	04	Novomoskovskyi	48.9811	35.5168	1
+UA	51229	Затишне (Миколаївська с-р)	Dnipropetrovska	04	Novomoskovskyi	48.9811	35.5168	1
+UA	51230	Голубівка (Голубівська сільська рада)	Dnipropetrovska	04	Novomoskovskyi	48.8864	35.4768	1
+UA	51231	Малокозирщина (Перещепинська м.р.)	Dnipropetrovska	04	Novomoskovskyi	48.8864	35.4768	1
+UA	51232	Миролюбівка (Голубівської сільської ради)	Dnipropetrovska	04	Novomoskovskyi	48.8864	35.4768	1
+UA	51233	Кільчень (Голубівська с-р)	Dnipropetrovska	04	Novomoskovskyi	48.8864	35.4768	1
+UA	51234	Новостепанівка (Новостепанівська с-р)	Dnipropetrovska	04	Novomoskovskyi	48.8864	35.4768	1
+UA	51235	Герасимівка (Новостепанівська сільська рада)	Dnipropetrovska	04	Novomoskovskyi	48.8864	35.4768	1
+UA	51236	Гнатівка	Dnipropetrovska	04	Novomoskovskyi	48.8864	35.4768	4
+UA	51237	Мирне (Мар'янівська с-р)	Dnipropetrovska	04	Novomoskovskyi	48.8864	35.4768	1
+UA	51238	Надеждівка (Попаснянська с-р)	Dnipropetrovska	04	Novomoskovskyi	48.8864	35.4768	1
+UA	51239	Нове (Миколаївська с-р)	Dnipropetrovska	04	Novomoskovskyi	48.8864	35.4768	1
+UA	51240	Михайлівка	Dnipropetrovska	04	Novomoskovskyi	48.8835	35.559	4
+UA	51241	Левенцівка	Dnipropetrovska	04	Novomoskovskyi	48.9135	35.6102	4
+UA	51242	Попасне	Dnipropetrovska	04	Novomoskovskyi	48.8134	35.5312	4
+UA	51243	Тарасове (Попаснянська сільська рада)	Dnipropetrovska	04	Novomoskovskyi	48.8244	35.4655	1
+UA	51244	Івано-Михайлівка	Dnipropetrovska	04	Novomoskovskyi	48.8244	35.4655	1
+UA	51246	Олександрія (Перещепінська м.р.)	Dnipropetrovska	04	Novomoskovskyi	48.8244	35.4655	1
+UA	51247	Орілька (Керносівка)	Dnipropetrovska	04	Novomoskovskyi	48.8244	35.4655	1
+UA	51248	Привільне (Попаснянська с-р)	Dnipropetrovska	04	Novomoskovskyi	48.8244	35.4655	1
+UA	51249	Рівне (Багатська сільська рада)	Dnipropetrovska	04	Novomoskovskyi	48.8244	35.4655	1
+UA	51250	Губиниха (Губинихська селищна рада)	Dnipropetrovska	04	Novomoskovskyi	48.8207	35.2461	1
+UA	51251	Губиниха (Губинихська селищна рада)	Dnipropetrovska	04	Novomoskovskyi	48.8207	35.2461	1
+UA	51252	Свічанівка (Перещепінська міська рада)	Dnipropetrovska	04	Novomoskovskyi	48.8207	35.2461	1
+UA	51253	Євецько-Миколаївка	Dnipropetrovska	04	Novomoskovskyi	48.797	35.3644	4
+UA	51254	Миколаївка (Миколаївська с-р)	Dnipropetrovska	04	Novomoskovskyi	48.8207	35.2461	1
+UA	51256	Королівка	Dnipropetrovska	04	Novomoskovskyi	48.8444	35.1279	4
+UA	51257	Скотувате (Мар`янівська с-р)	Dnipropetrovska	04	Novomoskovskyi	48.8207	35.2461	1
+UA	51258	Троїцьке (Голубівська сільська рада)	Dnipropetrovska	04	Novomoskovskyi	48.8207	35.2461	1
+UA	51274	Андріївка	Dnipropetrovska	04	Novomoskovskyi	48.7652	35.4561	4
+UA	51283	Піщанка	Dnipropetrovska	04	Novomoskovskyi	49.3926	35.4373	4
+UA	51291	Новотроїцьке (Знаменівська)	Dnipropetrovska	04	Novomoskovskyi	48.7815	35.3656	1
+UA	51300	Юр'ївка	Dnipropetrovska	04	Yurivskyi	48.7805	35.9956	1
+UA	51305	Білозерське	Dnipropetrovska	04	Yurivskyi	48.8674	35.8308	4
+UA	51306	Бразолове	Dnipropetrovska	04	Yurivskyi	48.7659	35.9972	4
+UA	51307	Варламівка	Dnipropetrovska	04	Yurivskyi	48.805	36.08	4
+UA	51310	Чернявщина	Dnipropetrovska	04	Yurivskyi	48.9406	35.8591	4
+UA	51312	Новочорноглазівське	Dnipropetrovska	04	Yurivskyi	48.9086	35.9892	4
+UA	51314	Шандрівка	Dnipropetrovska	04	Yurivskyi	48.9426	35.7626	4
+UA	51315	Преображенка	Dnipropetrovska	04	Yurivskyi	48.8635	35.8806	4
+UA	51317	Чорноглазівка	Dnipropetrovska	04	Yurivskyi	48.9514	35.8975	4
+UA	51319	Кіндратівка	Dnipropetrovska	04	Yurivskyi	48.8106	36.0618	4
+UA	51320	Олександрівка	Dnipropetrovska	04	Yurivskyi	48.8024	35.7503	4
+UA	51321	Чаплинка	Dnipropetrovska	04	Yurivskyi	48.8668	35.7754	4
+UA	51322	Сергіївка	Dnipropetrovska	04	Yurivskyi	48.7947	35.7606	4
+UA	51323	Новов'язівське	Dnipropetrovska	04	Yurivskyi	48.78	35.8332	1
+UA	51327	Жемчужне (Сільська рада с.Жемчужне)	Dnipropetrovska	04	Yurivskyi	48.78	35.8332	1
+UA	51329	Новостроївка	Dnipropetrovska	04	Yurivskyi	48.8659	35.7125	4
+UA	51330	Новомосковське	Dnipropetrovska	04	Yurivskyi	48.877	35.8941	4
+UA	51331	Голубівське	Dnipropetrovska	04	Yurivskyi	48.8541	35.7266	1
+UA	51332	Новотимофіївське	Dnipropetrovska	04	Yurivskyi	48.8835	35.9586	4
+UA	51334	Новошандрівка	Dnipropetrovska	04	Yurivskyi	48.8868	35.7963	4
+UA	51335	Роз'їзд Жемчужне (Юр'ївська сільська рада)	Dnipropetrovska	04	Yurivskyi	48.8541	35.7266	1
+UA	51338	Орлівське	Dnipropetrovska	04	Yurivskyi	48.8095	35.8831	4
+UA	51339	Первомайське	Dnipropetrovska	04	Yurivskyi	48.8541	35.7266	1
+UA	51346	Сокільське	Dnipropetrovska	04	Yurivskyi	48.9007	35.989	4
+UA	51350	Федорівське	Dnipropetrovska	04	Yurivskyi	48.9228	36.0119	4
+UA	51359	Затишне	Dnipropetrovska	04	Yurivskyi	48.8125	35.9296	4
+UA	84015	Новостепанівка	Donetska	05	Oleksandrivskyi	48.8451	35.4334	4
+UA	84429	Новомихайлівка	Donetska	05	Lymanskyi	49.226	35.967	4
+UA	84430	Шандриголове	Donetska	05	Lymanskyi	49.2862	35.7951	1
+UA	84433	Олександрівка	Donetska	05	Lymanskyi	49.0158	35.8045	4
+UA	84435	Середнє	Donetska	05	Lymanskyi	49.2862	35.7951	1
+UA	84437	Ямполівка	Donetska	05	Lymanskyi	49.2862	35.7951	1
+UA	84534	Липівка	Donetska	05	Bahmutskiy	49.1487	36.0458	4
+UA	85013	Білозерське	Donetska	05	Dobropilskyi	48.8674	35.8308	4
+UA	85160	Іванопілля (Іванопільська сільська рада)	Donetska	05	Kostiantynivskyi	48.8134	35.5312	1
+UA	85161	Предтечине (Предтеченська сільська рада)	Donetska	05	Kostiantynivskyi	48.8134	35.5312	1
+UA	85162	Диліївка (Іванопільська сільська рада)	Donetska	05	Kostiantynivskyi	48.8134	35.5312	1
+UA	85163	Червоне (Новодмитрівська сільська рада)	Donetska	05	Kostiantynivskyi	48.8134	35.5312	1
+UA	85164	Подільське (Миколаївська сільська рада)	Donetska	05	Kostiantynivskyi	48.8134	35.5312	1
+UA	85165	Молочарка (Новодмитрівська сільська рада)	Donetska	05	Kostiantynivskyi	48.8134	35.5312	1
+UA	85166	Стінки (Новодмитрівська сільська рада)	Donetska	05	Kostiantynivskyi	48.8134	35.5312	1
+UA	85167	Безім'яне (Віролюбівська сільська рада)	Donetska	05	Kostiantynivskyi	48.8134	35.5312	1
+UA	85168	Клинове (Віролюбівська сільська рада)	Donetska	05	Kostiantynivskyi	48.8134	35.5312	1
+UA	85169	Попасне	Donetska	05	Kostiantynivskyi	48.8134	35.5312	4
+UA	85293	Південне	Donetska	05	Toretsk	49.8832	36.0678	4
+UA	62019	Степове	Kharkivska	07	Krasnokutskyi	49.9031	35.1462	4
+UA	62028	Кусторівка	Kharkivska	07	Krasnokutskyi	49.9842	35.2754	4
+UA	62029	Михайлівське	Kharkivska	07	Krasnokutskyi	49.9859	35.2413	1
+UA	62034	Ковалівка	Kharkivska	07	Krasnokutskyi	49.9365	35.0173	4
+UA	62035	Слобідка	Kharkivska	07	Krasnokutskyi	49.9652	35.0478	4
+UA	62040	В'язова	Kharkivska	07	Krasnokutskyi	49.8839	35.1166	4
+UA	62041	Хутірське	Kharkivska	07	Krasnokutskyi	49.9333	35.1369	4
+UA	62042	Костянтинівка	Kharkivska	07	Krasnokutskyi	49.9498	35.1125	4
+UA	62043	Китченківка	Kharkivska	07	Krasnokutskyi	49.9622	35.2096	4
+UA	62044	Благодатне	Kharkivska	07	Krasnokutskyi	49.9559	35.1696	4
+UA	62046	Кам'яно-Хутірське	Kharkivska	07	Krasnokutskyi	49.9333	35.1369	4
+UA	62047	Ковалівське	Kharkivska	07	Krasnokutskyi	49.9117	35.0937	4
+UA	62048	Ковальчуківка	Kharkivska	07	Krasnokutskyi	49.9692	35.1625	4
+UA	62049	Коломацький Шлях	Kharkivska	07	Krasnokutskyi	49.9669	35.2124	4
+UA	62051	Олексіївка	Kharkivska	07	Krasnokutskyi	49.9211	35.3384	4
+UA	62052	Дублянка	Kharkivska	07	Krasnokutskyi	49.9511	35.3456	4
+UA	62053	Водяне	Kharkivska	07	Krasnokutskyi	49.9288	35.365	4
+UA	62054	Бідило	Kharkivska	07	Krasnokutskyi	49.9837	35.3542	4
+UA	62056	Михайлівка	Kharkivska	07	Krasnokutskyi	49.8785	35.0678	4
+UA	62057	Настеньківка	Kharkivska	07	Krasnokutskyi	49.9508	35.2344	4
+UA	62058	Одрада	Kharkivska	07	Krasnokutskyi	49.8937	35.0156	4
+UA	62060	Олійники	Kharkivska	07	Krasnokutskyi	49.8894	35.0132	4
+UA	62064	Прогрес	Kharkivska	07	Krasnokutskyi	49.9282	35.2306	4
+UA	62067	Сергіївка	Kharkivska	07	Krasnokutskyi	49.9738	35.1697	4
+UA	62069	Сонцедарівка	Kharkivska	07	Krasnokutskyi	49.9453	35.3554	4
+UA	62071	Шевченкове	Kharkivska	07	Krasnokutskyi	49.9969	35.2589	4
+UA	62160	Петропавлівка	Kharkivska	07	Bohodukhivskyi	49.87	35.1637	4
+UA	62181	Мар'їне (Шарівська сільрада)	Kharkivska	07	Bohodukhivskyi	49.9399	35.3888	1
+UA	62182	Першотравневе (Гутянська сільрада)	Kharkivska	07	Bohodukhivskyi	49.9399	35.3888	1
+UA	62183	Гавриші	Kharkivska	07	Bohodukhivskyi	49.9399	35.3888	1
+UA	62184	Зарічне	Kharkivska	07	Bohodukhivskyi	49.1832	35.0596	4
+UA	62185	Новоселівка (Забродівська сільська рада)	Kharkivska	07	Bohodukhivskyi	49.9399	35.3888	1
+UA	62227	Костянтинівка	Kharkivska	07	Zolochivskyi	49.9498	35.1125	4
+UA	62366	Сіряки	Kharkivska	07	Derhachivskyi	49.9958	36.1089	4
+UA	62368	Солоницівка	Kharkivska	07	Derhachivskyi	49.9968	36.0346	4
+UA	62369	Солоницівка	Kharkivska	07	Derhachivskyi	49.9968	36.0346	4
+UA	62370	Солоницівка	Kharkivska	07	Derhachivskyi	49.9968	36.0346	4
+UA	62371	Подвірки	Kharkivska	07	Derhachivskyi	49.9799	36.0924	4
+UA	62375	Григорівка	Kharkivska	07	Derhachivskyi	49.8641	35.1552	4
+UA	62401	Надточії	Kharkivska	07	Kharkivskyi	49.9678	36.0709	4
+UA	62402	Рай-Оленівка	Kharkivska	07	Kharkivskyi	49.9432	36.0698	4
+UA	62403	Бабаї	Kharkivska	07	Kharkivskyi	49.8962	36.1931	4
+UA	62406	Ржавець	Kharkivska	07	Kharkivskyi	49.863	36.1435	4
+UA	62426	Олешки	Kharkivska	07	Kharkivskyi	49.9394	36.0825	4
+UA	62433	Люботин	Kharkivska	07	Kharkivskyi	49.9469	35.9291	4
+UA	62434	Люботин	Kharkivska	07	Kharkivskyi	49.9469	35.9291	4
+UA	62435	Люботин	Kharkivska	07	Kharkivskyi	49.9469	35.9291	4
+UA	62436	Люботин	Kharkivska	07	Kharkivskyi	49.9469	35.9291	4
+UA	62438	Коваленки	Kharkivska	07	Kharkivskyi	49.9573	35.8738	4
+UA	62439	Байрак (м. Люботин)	Kharkivska	07	Kharkivskyi	49.9795	36.1833	1
+UA	62444	Бистре	Kharkivska	07	Kharkivskyi	49.8754	35.9469	4
+UA	62445	Гурине	Kharkivska	07	Kharkivskyi	49.9933	35.8137	4
+UA	62446	Горіхове	Kharkivska	07	Kharkivskyi	49.9997	35.8567	4
+UA	62447	Санжари	Kharkivska	07	Kharkivskyi	49.9605	35.8418	4
+UA	62447	Травневе	Kharkivska	07	Kharkivskyi	49.9562	35.8122	4
+UA	62447	Спартаси	Kharkivska	07	Kharkivskyi	49.9397	35.8161	4
+UA	62448	Манченки	Kharkivska	07	Kharkivskyi	49.9798	35.8583	4
+UA	62448	Ударне	Kharkivska	07	Kharkivskyi	49.9974	35.837	4
+UA	62450	Нестеренки	Kharkivska	07	Kharkivskyi	49.7275	35.6025	4
+UA	62451	Лелюки (Утківська селищна рада)	Kharkivska	07	Kharkivskyi	49.8628	35.9992	1
+UA	62452	Кринички	Kharkivska	07	Kharkivskyi	49.7615	35.9712	4
+UA	62453	Олександрівка (Яковлівська сільрада)	Kharkivska	07	Kharkivskyi	49.8628	35.9992	1
+UA	62454	Коротич	Kharkivska	07	Kharkivskyi	49.9474	36.0374	4
+UA	62455	Новий Коротич (Коротичанська селищна рада)	Kharkivska	07	Kharkivskyi	49.8628	35.9992	1
+UA	62456	Буди	Kharkivska	07	Kharkivskyi	49.8913	36.021	4
+UA	62457	Березівка	Kharkivska	07	Kharkivskyi	49.9067	36.0657	4
+UA	62458	Покотилівка	Kharkivska	07	Kharkivskyi	49.9134	36.1751	4
+UA	62459	Високий	Kharkivska	07	Kharkivskyi	49.8916	36.1217	4
+UA	62460	Високий	Kharkivska	07	Kharkivskyi	49.8916	36.1217	4
+UA	62461	Південне	Kharkivska	07	Kharkivskyi	49.8832	36.0678	4
+UA	62463	Південне	Kharkivska	07	Kharkivskyi	49.8832	36.0678	4
+UA	62464	Смородське	Kharkivska	07	Kharkivskyi	49.9946	35.9366	4
+UA	62465	Першотравневе	Kharkivska	07	Kharkivskyi	49.6845	36.1291	4
+UA	62466	Хорошеве	Kharkivska	07	Kharkivskyi	49.8541	36.217	4
+UA	62467	Олександрівка (Циркунівська сільрада)	Kharkivska	07	Kharkivskyi	49.8673	36.1139	1
+UA	62468	Стара Московка	Kharkivska	07	Kharkivskyi	49.9193	35.9926	4
+UA	62469	Нова Березівка	Kharkivska	07	Kharkivskyi	49.8902	36.1009	4
+UA	62470	Яковлівка	Kharkivska	07	Kharkivskyi	49.8303	36.135	4
+UA	62471	Нижня Озеряна	Kharkivska	07	Kharkivskyi	49.8157	36.011	4
+UA	62471	Утківка	Kharkivska	07	Kharkivskyi	49.7858	36.0753	4
+UA	62472	Мерефа	Kharkivska	07	Kharkivskyi	49.823	36.0507	4
+UA	62473	Мерефа	Kharkivska	07	Kharkivskyi	49.823	36.0507	4
+UA	62474	Верхня Озеряна	Kharkivska	07	Kharkivskyi	49.8307	36.0012	4
+UA	62475	Українське	Kharkivska	07	Kharkivskyi	49.8737	36.0934	1
+UA	62477	Бідряги	Kharkivska	07	Kharkivskyi	49.8795	35.9823	4
+UA	62478	Селекційне	Kharkivska	07	Kharkivskyi	49.7789	36.0256	4
+UA	62561	Зарічне	Kharkivska	07	Vovchanskyi	49.1832	35.0596	4
+UA	62573	Кирилівка	Kharkivska	07	Vovchanskyi	49.5213	35.6147	4
+UA	62576	Вишневе	Kharkivska	07	Vovchanskyi	49.6783	35.5203	4
+UA	62615	Артільне	Kharkivska	07	Velykoburlutskyi	49.059	36.1589	4
+UA	62620	Вільхуватка	Kharkivska	07	Velykoburlutskyi	49.7667	35.9333	4
+UA	63001	Валки	Kharkivska	07	Valkivskyi	49.836	35.6122	4
+UA	63002	Валки	Kharkivska	07	Valkivskyi	49.836	35.6122	4
+UA	63003	Шлях	Kharkivska	07	Valkivskyi	49.9246	35.7632	4
+UA	63004	Катричівка	Kharkivska	07	Valkivskyi	49.8216	35.6359	4
+UA	63005	Тетющине	Kharkivska	07	Valkivskyi	49.9353	35.6637	4
+UA	63006	Трохимівка	Kharkivska	07	Valkivskyi	49.901	35.587	4
+UA	63007	Тугаївка	Kharkivska	07	Valkivskyi	49.7165	35.6183	4
+UA	63008	Тупицівка	Kharkivska	07	Valkivskyi	49.7983	35.5649	4
+UA	63009	Халимонівка	Kharkivska	07	Valkivskyi	49.911	35.5913	4
+UA	63010	Новий Мерчик	Kharkivska	07	Valkivskyi	49.9733	35.637	4
+UA	63011	Золочівське (Старомерчинська сільрада)	Kharkivska	07	Valkivskyi	49.9815	35.759	3
+UA	63011	Старий Мерчик	Kharkivska	07	Valkivskyi	49.9815	35.759	4
+UA	63012	Добропілля	Kharkivska	07	Valkivskyi	49.9688	35.7109	4
+UA	63013	Привокзальне	Kharkivska	07	Valkivskyi	49.9226	35.6075	1
+UA	63016	Мізяки	Kharkivska	07	Valkivskyi	49.9126	35.6338	4
+UA	63017	Шелудькове	Kharkivska	07	Valkivskyi	49.7539	35.3436	4
+UA	63018	Коверівка	Kharkivska	07	Valkivskyi	49.8972	35.6614	4
+UA	63019	Гвоздьове	Kharkivska	07	Valkivskyi	49.8895	35.3665	4
+UA	63020	Високопілля	Kharkivska	07	Valkivskyi	49.9229	35.421	4
+UA	63021	Ков'яги	Kharkivska	07	Valkivskyi	49.9024	35.5567	4
+UA	63021	Розсохівка	Kharkivska	07	Valkivskyi	49.9024	35.5567	3
+UA	63022	Перекіп	Kharkivska	07	Valkivskyi	49.8813	35.4959	4
+UA	63024	Костів	Kharkivska	07	Valkivskyi	49.8631	35.6332	4
+UA	63024	Колодківка	Kharkivska	07	Valkivskyi	49.8747	35.6533	4
+UA	63025	Війтенки	Kharkivska	07	Valkivskyi	49.9435	35.6168	4
+UA	63026	Гринців Ріг	Kharkivska	07	Valkivskyi	49.9195	35.6134	4
+UA	63027	Гузівка	Kharkivska	07	Valkivskyi	49.88	35.6007	4
+UA	63028	Ясеневе	Kharkivska	07	Valkivskyi	49.7897	35.4727	4
+UA	63029	Золочівське (Шарівська сільрада)	Kharkivska	07	Valkivskyi	49.8586	35.7508	1
+UA	63030	Шарівка	Kharkivska	07	Valkivskyi	49.9188	35.7675	4
+UA	63031	Хворостове	Kharkivska	07	Valkivskyi	49.9169	35.6959	4
+UA	63032	Огульці	Kharkivska	07	Valkivskyi	49.9082	35.8202	4
+UA	63033	Черемушна	Kharkivska	07	Valkivskyi	49.8603	35.7622	4
+UA	63034	Бурівка	Kharkivska	07	Valkivskyi	49.916	35.7418	4
+UA	63035	Буцьківка	Kharkivska	07	Valkivskyi	49.9253	35.7868	4
+UA	63036	Шевченкове	Kharkivska	07	Valkivskyi	49.8797	35.6784	4
+UA	63038	Шийки	Kharkivska	07	Valkivskyi	49.8034	35.6829	4
+UA	63039	Водопій	Kharkivska	07	Valkivskyi	49.8247	35.5551	4
+UA	63040	Гонтів Яр	Kharkivska	07	Valkivskyi	49.8177	35.5718	4
+UA	63041	Старі Валки	Kharkivska	07	Valkivskyi	49.8611	35.5643	4
+UA	63042	Сніжків	Kharkivska	07	Valkivskyi	49.794	35.5123	4
+UA	63043	Заміське	Kharkivska	07	Valkivskyi	49.7814	35.5623	4
+UA	63044	Зайцівка	Kharkivska	07	Valkivskyi	49.7766	35.6691	4
+UA	63044	Кобзарівка	Kharkivska	07	Valkivskyi	49.7914	35.6698	4
+UA	63045	Литвинівка	Kharkivska	07	Valkivskyi	49.8419	35.6933	4
+UA	63046	Минківка	Kharkivska	07	Valkivskyi	49.7556	35.6247	4
+UA	63046	Мірошники	Kharkivska	07	Valkivskyi	49.7393	35.6568	4
+UA	63047	Бугаївка	Kharkivska	07	Valkivskyi	49.7631	35.5391	4
+UA	63048	Бурякове	Kharkivska	07	Valkivskyi	49.742	35.5571	4
+UA	63049	Велика Кадигробівка	Kharkivska	07	Valkivskyi	49.7243	35.655	4
+UA	63050	Сидоренкове	Kharkivska	07	Valkivskyi	49.7053	35.3549	4
+UA	63051	Очеретове	Kharkivska	07	Valkivskyi	49.7003	35.2889	4
+UA	63052	Благодатне	Kharkivska	07	Valkivskyi	49.6991	35.4389	4
+UA	63053	Серпневе	Kharkivska	07	Valkivskyi	49.7005	35.4703	4
+UA	63054	Олександрівка	Kharkivska	07	Valkivskyi	49.7278	35.4327	4
+UA	63055	Мельникове	Kharkivska	07	Valkivskyi	49.7126	35.4669	1
+UA	63056	Велика Губщина	Kharkivska	07	Valkivskyi	49.7166	35.5776	4
+UA	63057	Вишневе	Kharkivska	07	Valkivskyi	49.6783	35.5203	4
+UA	63058	Вільхівське	Kharkivska	07	Valkivskyi	49.7782	35.5026	4
+UA	63059	Водяна Балка	Kharkivska	07	Valkivskyi	49.7076	35.616	4
+UA	63060	Грибінники	Kharkivska	07	Valkivskyi	49.8144	35.5879	1
+UA	63061	Данильчин Кут	Kharkivska	07	Valkivskyi	49.8015	35.6464	4
+UA	63062	Довжик	Kharkivska	07	Valkivskyi	49.7887	35.6993	4
+UA	63063	Дорофіївка	Kharkivska	07	Valkivskyi	49.8144	35.5879	1
+UA	63064	Завгороднє	Kharkivska	07	Valkivskyi	49.7021	35.3199	4
+UA	63065	Піски	Kharkivska	07	Valkivskyi	49.8252	35.664	4
+UA	63066	Кантакузівка	Kharkivska	07	Valkivskyi	49.8258	35.5083	4
+UA	63067	Яблунівка	Kharkivska	07	Valkivskyi	49.8514	35.7225	4
+UA	63068	Журавлі	Kharkivska	07	Valkivskyi	49.9573	35.5681	4
+UA	63069	Корнієнкове	Kharkivska	07	Valkivskyi	49.7632	35.5746	4
+UA	63070	Корсунівка	Kharkivska	07	Valkivskyi	49.8075	35.5401	4
+UA	63071	Корсунове	Kharkivska	07	Valkivskyi	49.7243	35.4983	4
+UA	63072	Косенково	Kharkivska	07	Valkivskyi	49.7351	35.5081	1
+UA	63073	Крута Балка	Kharkivska	07	Valkivskyi	49.6728	35.4009	4
+UA	63074	Кузмівка	Kharkivska	07	Valkivskyi	49.7351	35.5081	1
+UA	63075	Ландишове	Kharkivska	07	Valkivskyi	49.685	35.4646	4
+UA	63076	Лисконоги	Kharkivska	07	Valkivskyi	49.7691	35.6406	4
+UA	63077	Майдан	Kharkivska	07	Valkivskyi	49.7123	35.2584	4
+UA	63078	Мала Кадигробівка	Kharkivska	07	Valkivskyi	49.7752	35.5919	4
+UA	63079	Манили	Kharkivska	07	Valkivskyi	49.7342	35.6698	4
+UA	63080	Михайлівка	Kharkivska	07	Valkivskyi	49.7163	35.5249	4
+UA	63081	Козаченківка	Kharkivska	07	Valkivskyi	49.7901	35.5602	1
+UA	63082	Круглик	Kharkivska	07	Valkivskyi	49.847	35.5806	4
+UA	63083	Мозолівка	Kharkivska	07	Valkivskyi	49.7321	35.3623	4
+UA	63084	Нестеренки	Kharkivska	07	Valkivskyi	49.7275	35.6025	4
+UA	63085	Новоселівка	Kharkivska	07	Valkivskyi	49.6694	35.3688	4
+UA	63086	Щербинівка	Kharkivska	07	Valkivskyi	49.793	35.5995	4
+UA	63087	Пасічне	Kharkivska	07	Valkivskyi	49.9303	35.7383	4
+UA	63088	Перепелицівка	Kharkivska	07	Valkivskyi	49.7942	35.5784	4
+UA	63089	Петренкове	Kharkivska	07	Valkivskyi	49.9012	35.6869	4
+UA	63091	Різдвяне	Kharkivska	07	Valkivskyi	49.6781	35.5625	4
+UA	63092	Рогівка	Kharkivska	07	Valkivskyi	49.9104	35.6602	4
+UA	63093	Яхременки	Kharkivska	07	Valkivskyi	49.7397	35.5819	4
+UA	63094	Рудий Байрак	Kharkivska	07	Valkivskyi	49.76	35.5829	4
+UA	63095	Свинарі	Kharkivska	07	Valkivskyi	49.9379	35.7479	4
+UA	63096	Семківка	Kharkivska	07	Valkivskyi	49.8811	35.6508	4
+UA	63097	Скельки	Kharkivska	07	Valkivskyi	49.8065	35.8167	1
+UA	63098	Соснівка	Kharkivska	07	Valkivskyi	49.7737	35.4009	4
+UA	63099	Суха Балка	Kharkivska	07	Valkivskyi	49.6576	35.555	4
+UA	63101	Коломак	Kharkivska	07	Kolomatskyi	49.8399	35.3044	4
+UA	63109	Новоівановське	Kharkivska	07	Kolomatskyi	49.8399	35.3044	1
+UA	63110	Різуненкове	Kharkivska	07	Kolomatskyi	49.7263	35.4925	1
+UA	63111	Мірошниківка	Kharkivska	07	Kolomatskyi	49.7501	35.2774	4
+UA	63112	Вдовичине	Kharkivska	07	Kolomatskyi	49.7965	35.2316	4
+UA	63113	Ганнівка	Kharkivska	07	Kolomatskyi	49.7507	35.3247	4
+UA	63114	Гришкове	Kharkivska	07	Kolomatskyi	49.7817	35.2184	4
+UA	63115	Гуртовівка	Kharkivska	07	Kolomatskyi	49.8129	35.2554	4
+UA	63116	Каленикове	Kharkivska	07	Kolomatskyi	49.7502	35.2284	4
+UA	63118	Явтухівка	Kharkivska	07	Kolomatskyi	49.7633	35.2226	4
+UA	63119	Бровкове	Kharkivska	07	Kolomatskyi	49.8538	35.4085	4
+UA	63120	Шляхове	Kharkivska	07	Kolomatskyi	49.8245	35.421	4
+UA	63121	Андрусівка	Kharkivska	07	Kolomatskyi	49.7788	35.3211	4
+UA	63122	Бондарівка	Kharkivska	07	Kolomatskyi	49.7792	35.3332	4
+UA	63123	Дмитрівка	Kharkivska	07	Kolomatskyi	49.7988	35.3859	4
+UA	63124	Кисівка	Kharkivska	07	Kolomatskyi	49.8005	35.3491	4
+UA	63125	Латишівка (Шляхівська сільська рада)	Kharkivska	07	Kolomatskyi	49.798	35.3633	1
+UA	63126	Логвинівка	Kharkivska	07	Kolomatskyi	49.8058	35.3848	4
+UA	63127	Миколаївка	Kharkivska	07	Kolomatskyi	49.8262	35.4544	4
+UA	63128	Прядківка	Kharkivska	07	Kolomatskyi	49.77	35.2569	4
+UA	63129	Сургаївка	Kharkivska	07	Kolomatskyi	49.798	35.3633	1
+UA	63130	Покровка	Kharkivska	07	Kolomatskyi	49.9134	35.2837	4
+UA	63131	Шелестове	Kharkivska	07	Kolomatskyi	49.861	35.2117	4
+UA	63133	Гладківка	Kharkivska	07	Kolomatskyi	49.8883	35.2848	4
+UA	63134	Григорівка	Kharkivska	07	Kolomatskyi	49.8641	35.1552	4
+UA	63135	Нагальне	Kharkivska	07	Kolomatskyi	49.8417	35.2088	4
+UA	63136	Панасівка	Kharkivska	07	Kolomatskyi	49.9021	35.271	4
+UA	63137	Пащенівка	Kharkivska	07	Kolomatskyi	49.8802	35.208	4
+UA	63138	Петропавлівка	Kharkivska	07	Kolomatskyi	49.87	35.1637	4
+UA	63139	Підлісне	Kharkivska	07	Kolomatskyi	49.8807	35.237	4
+UA	63140	Трудолюбівка	Kharkivska	07	Kolomatskyi	49.9019	35.2418	4
+UA	63141	Цепочкине	Kharkivska	07	Kolomatskyi	49.8878	35.2496	4
+UA	63202	Нова Водолага	Kharkivska	07	Novovodolazkyi	49.719	35.8658	4
+UA	63209	Новоселівка	Kharkivska	07	Novovodolazkyi	49.6744	35.8459	4
+UA	63210	Одринка	Kharkivska	07	Novovodolazkyi	49.8459	35.8628	4
+UA	63211	Рокитне	Kharkivska	07	Novovodolazkyi	49.8095	35.9576	4
+UA	63212	Ватутіне	Kharkivska	07	Novovodolazkyi	49.7796	35.968	4
+UA	63213	Стара Водолага	Kharkivska	07	Novovodolazkyi	49.7863	35.8411	4
+UA	63214	Знам'янка	Kharkivska	07	Novovodolazkyi	49.8105	35.8516	1
+UA	63215	Федорівка	Kharkivska	07	Novovodolazkyi	49.8056	35.7631	4
+UA	63216	Брідок	Kharkivska	07	Novovodolazkyi	49.8197	35.7162	4
+UA	63217	Вільхуватка	Kharkivska	07	Novovodolazkyi	49.7667	35.9333	4
+UA	63218	Круглянка	Kharkivska	07	Novovodolazkyi	49.8062	35.7351	4
+UA	63219	Кут	Kharkivska	07	Novovodolazkyi	49.875	35.8868	4
+UA	63220	Бірки	Kharkivska	07	Novovodolazkyi	49.686	36.0484	4
+UA	63221	Липкуватівка	Kharkivska	07	Novovodolazkyi	49.7203	35.993	4
+UA	63222	Рябухине	Kharkivska	07	Novovodolazkyi	49.6296	36.0306	4
+UA	63223	Ордівка	Kharkivska	07	Novovodolazkyi	49.6976	35.9484	4
+UA	63224	Бражники	Kharkivska	07	Novovodolazkyi	49.6576	35.8754	4
+UA	63225	Сосонівка	Kharkivska	07	Novovodolazkyi	49.6388	35.8832	4
+UA	63226	Головнівка	Kharkivska	07	Novovodolazkyi	49.6337	35.8587	4
+UA	63228	Ключеводське	Kharkivska	07	Novovodolazkyi	49.6772	36.0005	4
+UA	63229	Княжне	Kharkivska	07	Novovodolazkyi	49.6417	35.9241	4
+UA	63230	Просяне	Kharkivska	07	Novovodolazkyi	49.706	35.7967	4
+UA	63231	Дерегівка	Kharkivska	07	Novovodolazkyi	49.6435	35.7733	4
+UA	63232	Станичне	Kharkivska	07	Novovodolazkyi	49.6401	35.7272	4
+UA	63233	Винники	Kharkivska	07	Novovodolazkyi	49.6359	35.6278	4
+UA	63234	Ляшівка	Kharkivska	07	Novovodolazkyi	49.6538	35.907	1
+UA	63235	Слобожанське	Kharkivska	07	Novovodolazkyi	49.6538	35.907	1
+UA	63236	Білоусівка	Kharkivska	07	Novovodolazkyi	49.6234	35.7454	4
+UA	63238	Дегтярка	Kharkivska	07	Novovodolazkyi	49.6126	35.7112	4
+UA	63239	Новопросянське	Kharkivska	07	Novovodolazkyi	49.6538	35.907	1
+UA	63240	Караван	Kharkivska	07	Novovodolazkyi	49.602	35.8009	4
+UA	63241	Червона Поляна	Kharkivska	07	Novovodolazkyi	49.6314	35.8058	4
+UA	63242	Завадівка	Kharkivska	07	Novovodolazkyi	49.6289	35.8443	4
+UA	63243	Литовки	Kharkivska	07	Novovodolazkyi	49.6197	35.6151	4
+UA	63244	Лихове	Kharkivska	07	Novovodolazkyi	49.6616	35.7473	4
+UA	63245	Мануйлове	Kharkivska	07	Novovodolazkyi	49.765	35.6924	4
+UA	63246	Мокра Рокитна	Kharkivska	07	Novovodolazkyi	49.8513	35.9191	4
+UA	63247	Москальцівка	Kharkivska	07	Novovodolazkyi	49.6817	35.8018	1
+UA	63248	Низівка	Kharkivska	07	Novovodolazkyi	49.6426	35.8407	4
+UA	63249	Нова Мерефа	Kharkivska	07	Novovodolazkyi	49.7333	35.9503	4
+UA	63250	Павлівка	Kharkivska	07	Novovodolazkyi	49.7845	35.8871	4
+UA	63251	Старовірівка	Kharkivska	07	Novovodolazkyi	49.5497	35.7229	4
+UA	63252	Пластунівка	Kharkivska	07	Novovodolazkyi	49.8568	35.8336	4
+UA	63253	Раківка	Kharkivska	07	Novovodolazkyi	49.5655	35.6236	4
+UA	63254	Старовірівка	Kharkivska	07	Novovodolazkyi	49.5497	35.7229	4
+UA	63256	Василівське	Kharkivska	07	Novovodolazkyi	49.6081	35.7515	1
+UA	63257	Дячківка	Kharkivska	07	Novovodolazkyi	49.4602	35.6938	4
+UA	63258	Палатки	Kharkivska	07	Novovodolazkyi	49.5874	35.7135	4
+UA	63259	Муравлинка	Kharkivska	07	Novovodolazkyi	49.5112	35.8149	4
+UA	63260	Мелихівка	Kharkivska	07	Novovodolazkyi	49.6128	35.9991	4
+UA	63261	Парасковія	Kharkivska	07	Novovodolazkyi	49.5165	35.8989	4
+UA	63262	Охоче	Kharkivska	07	Novovodolazkyi	49.5575	36.029	4
+UA	63263	Бахметівка	Kharkivska	07	Novovodolazkyi	49.7973	35.8392	4
+UA	63264	Моськівка	Kharkivska	07	Novovodolazkyi	49.6263	35.8862	4
+UA	63265	Печіївка	Kharkivska	07	Novovodolazkyi	49.6135	35.7456	4
+UA	63266	Стулепівка	Kharkivska	07	Novovodolazkyi	49.6132	35.8567	4
+UA	63267	Щебетуни	Kharkivska	07	Novovodolazkyi	49.7477	35.9381	4
+UA	63301	Красноград	Kharkivska	07	Krasnohradskyi	49.3801	35.4419	4
+UA	63303	Красноград	Kharkivska	07	Krasnohradskyi	49.3801	35.4419	4
+UA	63304	Красноград	Kharkivska	07	Krasnohradskyi	49.3801	35.4419	4
+UA	63308	Дослідне	Kharkivska	07	Krasnohradskyi	49.3611	35.4119	4
+UA	63309	Куми	Kharkivska	07	Krasnohradskyi	49.3442	35.2544	4
+UA	63310	Миколо-Комишувата	Kharkivska	07	Krasnohradskyi	49.6496	35.4954	4
+UA	63311	Хрестище	Kharkivska	07	Krasnohradskyi	49.5502	35.5175	4
+UA	63312	Українка	Kharkivska	07	Krasnohradskyi	49.5803	35.5594	4
+UA	63313	Високе	Kharkivska	07	Krasnohradskyi	49.5009	35.5044	4
+UA	63314	Кобцівка	Kharkivska	07	Krasnohradskyi	49.5838	35.601	4
+UA	63315	Першотравневе	Kharkivska	07	Krasnohradskyi	49.5342	35.4574	4
+UA	63316	Світле	Kharkivska	07	Krasnohradskyi	49.5481	35.5517	4
+UA	63317	Червоне	Kharkivska	07	Krasnohradskyi	49.5207	35.5392	4
+UA	63320	Кирилівка	Kharkivska	07	Krasnohradskyi	49.5213	35.6147	4
+UA	63321	Гірчаківка	Kharkivska	07	Krasnohradskyi	49.6585	35.4571	4
+UA	63323	Берестовенька	Kharkivska	07	Krasnohradskyi	49.4832	35.5892	4
+UA	63324	Соснівка	Kharkivska	07	Krasnohradskyi	49.4222	35.653	4
+UA	63325	Березівка	Kharkivska	07	Krasnohradskyi	49.4393	35.7074	4
+UA	63327	Калинівка	Kharkivska	07	Krasnohradskyi	49.2498	35.7283	4
+UA	63328	Степове	Kharkivska	07	Krasnohradskyi	49.3433	35.3912	4
+UA	63329	Кобзівка Друга	Kharkivska	07	Krasnohradskyi	49.2074	35.6109	4
+UA	63330	Зоряне	Kharkivska	07	Krasnohradskyi	49.1987	35.2698	1
+UA	63331	Тишенківка	Kharkivska	07	Krasnohradskyi	49.4829	35.3658	4
+UA	63332	Піщанка	Kharkivska	07	Krasnohradskyi	49.3926	35.4373	4
+UA	63333	Піщанка	Kharkivska	07	Krasnohradskyi	49.3926	35.4373	4
+UA	63334	Гранове	Kharkivska	07	Krasnohradskyi	49.5062	35.6184	4
+UA	63336	Новоселівка	Kharkivska	07	Krasnohradskyi	49.291	35.1305	4
+UA	63337	Вишневе	Kharkivska	07	Krasnohradskyi	49.6783	35.5203	4
+UA	63338	Вознесенське	Kharkivska	07	Krasnohradskyi	49.3078	35.4057	4
+UA	63339	Олександрівка	Kharkivska	07	Krasnohradskyi	49.1836	35.3601	4
+UA	63340	Петрівка	Kharkivska	07	Krasnohradskyi	49.3895	35.5986	4
+UA	63341	Балки	Kharkivska	07	Krasnohradskyi	49.3668	35.5768	4
+UA	63342	Садове	Kharkivska	07	Krasnohradskyi	49.2249	35.4471	4
+UA	63343	Наталине	Kharkivska	07	Krasnohradskyi	49.3477	35.4777	4
+UA	63344	Попівка	Kharkivska	07	Krasnohradskyi	49.3646	35.5396	4
+UA	63346	Лип'янка	Kharkivska	07	Krasnohradskyi	49.7221	35.3662	1
+UA	63347	Маховик	Kharkivska	07	Krasnohradskyi	49.3882	35.5461	4
+UA	63349	Улянівка	Kharkivska	07	Krasnohradskyi	49.3642	35.5024	4
+UA	63350	Мартинівка	Kharkivska	07	Krasnohradskyi	49.3159	35.4149	4
+UA	63351	Добренька	Kharkivska	07	Krasnohradskyi	49.3108	35.4486	4
+UA	63352	Вільховий Ріг	Kharkivska	07	Krasnohradskyi	49.3009	35.477	1
+UA	63353	Гадяч	Kharkivska	07	Krasnohradskyi	49.289	35.4018	4
+UA	63354	Кам'янка	Kharkivska	07	Krasnohradskyi	49.3009	35.477	1
+UA	63355	Оленівка	Kharkivska	07	Krasnohradskyi	49.5887	35.5461	4
+UA	63356	Лукашівка	Kharkivska	07	Krasnohradskyi	49.1837	35.4777	4
+UA	63357	Варварівка	Kharkivska	07	Krasnohradskyi	49.2136	35.5007	4
+UA	63358	Володимирівка	Kharkivska	07	Krasnohradskyi	49.2369	35.4767	4
+UA	63359	Шкаврове	Kharkivska	07	Krasnohradskyi	49.2688	35.5491	4
+UA	63360	Новопавлівка	Kharkivska	07	Krasnohradskyi	49.256	35.5252	4
+UA	63361	Кобзівка	Kharkivska	07	Krasnohradskyi	49.2187	35.5724	4
+UA	63362	Ясна Поляна	Kharkivska	07	Krasnohradskyi	49.2817	35.5906	4
+UA	63363	Вільне	Kharkivska	07	Krasnohradskyi	49.2682	35.5923	4
+UA	63364	Одрадівка	Kharkivska	07	Krasnohradskyi	49.2047	35.5398	4
+UA	63365	Роздолля	Kharkivska	07	Krasnohradskyi	49.292	35.6082	4
+UA	63366	Мокрянка	Kharkivska	07	Krasnohradskyi	49.6361	35.5476	4
+UA	63413	Тимченки	Kharkivska	07	Zmiivskyi	49.7535	36.1525	4
+UA	63415	Гужвинське	Kharkivska	07	Zmiivskyi	49.7328	36.2267	1
+UA	63416	Гришківка	Kharkivska	07	Zmiivskyi	49.6654	36.1566	4
+UA	63417	Глибока Долина	Kharkivska	07	Zmiivskyi	49.7181	36.1201	4
+UA	63418	Вилівка	Kharkivska	07	Zmiivskyi	49.6761	36.1826	4
+UA	63419	Бірочок Другий	Kharkivska	07	Zmiivskyi	49.7064	36.1286	4
+UA	63420	Соколове	Kharkivska	07	Zmiivskyi	49.7137	36.1886	4
+UA	63421	Бірки	Kharkivska	07	Zmiivskyi	49.7224	36.0505	4
+UA	63422	Першотравневе	Kharkivska	07	Zmiivskyi	49.6845	36.1291	4
+UA	63423	Залізничні Бірки	Kharkivska	07	Zmiivskyi	49.716	36.14	1
+UA	63424	Джгун	Kharkivska	07	Zmiivskyi	49.6744	36.0973	4
+UA	63425	Кирюхи	Kharkivska	07	Zmiivskyi	49.7388	36.0385	4
+UA	63426	Кисле	Kharkivska	07	Zmiivskyi	49.7554	36.0245	4
+UA	63428	Кукулівка	Kharkivska	07	Zmiivskyi	49.653	36.0809	4
+UA	63444	Тросне	Kharkivska	07	Zmiivskyi	49.7813	36.1619	4
+UA	63446	Островерхівка	Kharkivska	07	Zmiivskyi	49.7974	36.1681	4
+UA	63448	Жаданівка	Kharkivska	07	Zmiivskyi	49.6564	36.2497	4
+UA	63450	Таранівка	Kharkivska	07	Zmiivskyi	49.621	36.1456	4
+UA	63452	Пасіки	Kharkivska	07	Zmiivskyi	49.5812	36.1959	4
+UA	63454	Безпалівка (Таранівська сільрада)	Kharkivska	07	Zmiivskyi	49.5731	36.2477	1
+UA	63455	Дудківка	Kharkivska	07	Zmiivskyi	49.6494	36.1985	4
+UA	63457	Западня	Kharkivska	07	Zmiivskyi	49.5216	36.2144	4
+UA	63458	Клименівка	Kharkivska	07	Zmiivskyi	49.5549	36.1919	4
+UA	63459	Козачка	Kharkivska	07	Zmiivskyi	49.5985	36.2039	4
+UA	63466	Миргороди	Kharkivska	07	Zmiivskyi	49.7414	36.1841	4
+UA	63469	Кравцове	Kharkivska	07	Zmiivskyi	49.7659	36.0954	4
+UA	63472	Реп'яхівка	Kharkivska	07	Zmiivskyi	49.736	36.2098	4
+UA	63473	Сидори	Kharkivska	07	Zmiivskyi	49.7409	36.0768	4
+UA	63474	Роздольне	Kharkivska	07	Zmiivskyi	49.5587	36.1068	4
+UA	63476	Аксютівка	Kharkivska	07	Zmiivskyi	49.8057	36.2045	4
+UA	63479	Погоріле	Kharkivska	07	Zmiivskyi	49.7557	36.0698	4
+UA	63480	Федорівка	Kharkivska	07	Zmiivskyi	49.7247	36.0612	4
+UA	63483	Колісники	Kharkivska	07	Zmiivskyi	49.7452	36.1067	4
+UA	63529	Роздольне	Kharkivska	07	Chuhuivskyi	49.5587	36.1068	4
+UA	63613	Роздольне	Kharkivska	07	Shevchenkivskyi	49.5587	36.1068	4
+UA	63811	Загризове	Kharkivska	07	Borivskyi	48.8576	35.6099	1
+UA	63813	Першотравневе	Kharkivska	07	Borivskyi	49.1307	35.4568	4
+UA	63814	Вишневе	Kharkivska	07	Borivskyi	49.6783	35.5203	4
+UA	63816	Копанки	Kharkivska	07	Borivskyi	49.1529	35.5044	4
+UA	63817	Нова Кругляківка	Kharkivska	07	Borivskyi	48.8576	35.6099	1
+UA	63826	Голубівка	Kharkivska	07	Borivskyi	48.8843	35.322	4
+UA	63840	Ізюмське	Kharkivska	07	Borivskyi	49.2575	35.3769	1
+UA	63841	Дружелюбівка	Kharkivska	07	Borivskyi	49.2575	35.3769	1
+UA	63842	Чернещина	Kharkivska	07	Borivskyi	49.2862	35.1008	4
+UA	63843	Андріївка	Kharkivska	07	Borivskyi	49.2288	35.653	4
+UA	63844	Глущенкове	Kharkivska	07	Borivskyi	49.2575	35.3769	1
+UA	64003	Кегичівка	Kharkivska	07	Kehychivskyi	49.2866	35.7615	4
+UA	64008	Крутоярівка	Kharkivska	07	Kehychivskyi	49.3128	35.6953	4
+UA	64009	Розсохувата	Kharkivska	07	Kehychivskyi	49.3466	35.7343	4
+UA	64010	Власівка	Kharkivska	07	Kehychivskyi	49.4516	35.7845	4
+UA	64012	Медведівка	Kharkivska	07	Kehychivskyi	49.4742	35.8386	4
+UA	64013	Золотухівка	Kharkivska	07	Kehychivskyi	49.4638	35.8181	4
+UA	64014	Кофанівка	Kharkivska	07	Kehychivskyi	49.4733	35.8019	4
+UA	64016	Карабущине	Kharkivska	07	Kehychivskyi	49.2003	35.72	4
+UA	64020	Слобожанське	Kharkivska	07	Kehychivskyi	49.4107	35.7302	1
+UA	64021	Високе	Kharkivska	07	Kehychivskyi	49.5009	35.5044	4
+UA	64022	Козацьке	Kharkivska	07	Kehychivskyi	49.4107	35.7302	1
+UA	64023	Парасковія	Kharkivska	07	Kehychivskyi	49.3686	35.9511	4
+UA	64024	Шляхове	Kharkivska	07	Kehychivskyi	49.8245	35.421	4
+UA	64025	Писарівка	Kharkivska	07	Kehychivskyi	49.3138	35.9127	4
+UA	64026	Коханівка	Kharkivska	07	Kehychivskyi	49.2909	35.861	4
+UA	64027	Зелена Діброва	Kharkivska	07	Kehychivskyi	49.2902	35.8076	4
+UA	64028	Дальне	Kharkivska	07	Kehychivskyi	49.4107	35.7302	1
+UA	64029	Гутирівка	Kharkivska	07	Kehychivskyi	49.2859	35.6538	4
+UA	64030	Софіївка	Kharkivska	07	Kehychivskyi	49.3028	35.633	4
+UA	64031	Андріївка	Kharkivska	07	Kehychivskyi	49.2288	35.653	4
+UA	64032	Красне	Kharkivska	07	Kehychivskyi	49.2357	35.7653	4
+UA	64033	Калинівка	Kharkivska	07	Kehychivskyi	49.2498	35.7283	4
+UA	64034	Калюжине	Kharkivska	07	Kehychivskyi	49.2937	35.9826	4
+UA	64035	Вільне	Kharkivska	07	Kehychivskyi	49.2368	35.7836	4
+UA	64036	Землянки	Kharkivska	07	Kehychivskyi	49.2014	35.6417	4
+UA	64037	Козачі Майдани	Kharkivska	07	Kehychivskyi	49.3863	35.7892	4
+UA	64038	Краснянське	Kharkivska	07	Kehychivskyi	49.1717	35.6878	4
+UA	64039	Олександрівка	Kharkivska	07	Kehychivskyi	49.2608	35.6773	4
+UA	64040	Мажарка	Kharkivska	07	Kehychivskyi	49.1608	35.5878	4
+UA	64041	Вовківка	Kharkivska	07	Kehychivskyi	49.1195	35.5865	4
+UA	64042	Серго	Kharkivska	07	Kehychivskyi	49.1222	35.5448	4
+UA	64043	Антонівка	Kharkivska	07	Kehychivskyi	49.3277	35.7979	4
+UA	64050	Павлівка	Kharkivska	07	Kehychivskyi	49.316	35.9583	4
+UA	64052	Нова Парафіївка	Kharkivska	07	Kehychivskyi	49.2528	35.9081	4
+UA	64053	Бесарабівка	Kharkivska	07	Kehychivskyi	49.2844	35.9332	1
+UA	64102	Первомайський	Kharkivska	07	Pervomaiskyi	49.3874	36.2147	4
+UA	64107	Первомайський	Kharkivska	07	Pervomaiskyi	49.3874	36.2147	4
+UA	64110	Берека	Kharkivska	07	Pervomaiskyi	49.4128	36.1772	4
+UA	64111	Трійчате	Kharkivska	07	Pervomaiskyi	49.3966	36.1153	1
+UA	64112	Єфремівка	Kharkivska	07	Pervomaiskyi	49.4532	36.0491	4
+UA	64113	Троїцьке	Kharkivska	07	Pervomaiskyi	49.3966	36.1153	1
+UA	64114	Новоберецьке	Kharkivska	07	Pervomaiskyi	49.5274	36.174	4
+UA	64115	Маслівка	Kharkivska	07	Pervomaiskyi	49.3869	36.1727	4
+UA	64116	Високе	Kharkivska	07	Pervomaiskyi	49.41	36.1983	4
+UA	64117	Калинівка	Kharkivska	07	Pervomaiskyi	49.2498	35.7283	4
+UA	64118	Нове	Kharkivska	07	Pervomaiskyi	49.4413	36.14	4
+UA	64123	Слобідське	Kharkivska	07	Pervomaiskyi	49.3936	36.2092	1
+UA	64124	Караченців	Kharkivska	07	Pervomaiskyi	49.3804	36.1337	4
+UA	64125	Задорожнє	Kharkivska	07	Pervomaiskyi	49.4202	36.1507	4
+UA	64127	Червоне	Kharkivska	07	Pervomaiskyi	49.5207	35.5392	4
+UA	64128	Тимченки	Kharkivska	07	Pervomaiskyi	49.2233	36.1419	4
+UA	64131	Грушине	Kharkivska	07	Pervomaiskyi	49.3643	36.1556	4
+UA	64132	Красне	Kharkivska	07	Pervomaiskyi	49.4033	36.1418	4
+UA	64133	Верхня Орілька	Kharkivska	07	Pervomaiskyi	49.3189	36.0384	4
+UA	64135	Ржавчик	Kharkivska	07	Pervomaiskyi	49.3104	36.2029	4
+UA	64136	Кіптівка	Kharkivska	07	Pervomaiskyi	49.2441	36.1818	4
+UA	64150	Закутнівка	Kharkivska	07	Pervomaiskyi	49.2228	36.2422	4
+UA	64153	Краснопавлівське	Kharkivska	07	Pervomaiskyi	49.1922	36.2461	4
+UA	64160	Новоєгорівка	Kharkivska	07	Pervomaiskyi	49.2058	36.1797	4
+UA	64164	Кашпурівка	Kharkivska	07	Pervomaiskyi	49.3296	36.183	4
+UA	64167	Семенівка	Kharkivska	07	Pervomaiskyi	49.4428	36.0392	4
+UA	64175	Нова Семенівка	Kharkivska	07	Pervomaiskyi	49.4223	36.0686	4
+UA	64320	Бугаївка	Kharkivska	07	Iziumskyi	49.7631	35.5391	4
+UA	64321	Олександрівка	Kharkivska	07	Iziumskyi	49.7278	35.4327	4
+UA	64324	Чистоводівка	Kharkivska	07	Iziumskyi	49.6087	36.1412	1
+UA	64325	Боголюбівка	Kharkivska	07	Iziumskyi	49.6087	36.1412	1
+UA	64326	Козютівка	Kharkivska	07	Iziumskyi	49.6087	36.1412	1
+UA	64327	Новопавлівка	Kharkivska	07	Iziumskyi	49.256	35.5252	4
+UA	64328	Підвисоке	Kharkivska	07	Iziumskyi	49.6087	36.1412	1
+UA	64336	Іванівка	Kharkivska	07	Iziumskyi	49.794	35.5123	4
+UA	64339	Миколаївка	Kharkivska	07	Iziumskyi	49.8262	35.4544	4
+UA	64341	Кам'янка	Kharkivska	07	Iziumskyi	49.8196	36.0693	1
+UA	64342	Мала Комишуваха	Kharkivska	07	Iziumskyi	49.8196	36.0693	1
+UA	64343	Донецьке	Kharkivska	07	Iziumskyi	49.8196	36.0693	1
+UA	64345	Букине	Kharkivska	07	Iziumskyi	49.8196	36.0693	1
+UA	64347	Пимонівка	Kharkivska	07	Iziumskyi	49.8196	36.0693	1
+UA	64349	Семенівка	Kharkivska	07	Iziumskyi	49.4428	36.0392	4
+UA	64364	Федорівка	Kharkivska	07	Iziumskyi	48.9977	36.1447	4
+UA	64372	Дмитрівка	Kharkivska	07	Iziumskyi	49.7988	35.3859	4
+UA	64401	Зачепилівка	Kharkivska	07	Zachepylivskyi	49.1938	35.2394	4
+UA	64408	Нагірне	Kharkivska	07	Zachepylivskyi	49.2134	35.2331	4
+UA	64409	Скалонівка	Kharkivska	07	Zachepylivskyi	49.1829	35.1934	4
+UA	64410	Чернещина	Kharkivska	07	Zachepylivskyi	49.2862	35.1008	4
+UA	64411	Новоселівка	Kharkivska	07	Zachepylivskyi	49.291	35.1305	4
+UA	64412	Рунівщина	Kharkivska	07	Zachepylivskyi	49.2356	35.0876	4
+UA	64413	Устимівка	Kharkivska	07	Zachepylivskyi	49.2474	35.1395	4
+UA	64414	Письмаківка	Kharkivska	07	Zachepylivskyi	49.2909	35.2272	4
+UA	64415	Романівка	Kharkivska	07	Zachepylivskyi	49.2657	35.1324	4
+UA	64416	Педашка Перша	Kharkivska	07	Zachepylivskyi	49.2551	35.2257	4
+UA	64417	Зарічне	Kharkivska	07	Zachepylivskyi	49.1832	35.0596	4
+UA	64418	Олянівка	Kharkivska	07	Zachepylivskyi	48.9682	35.2468	4
+UA	64419	Старе Пекельне	Kharkivska	07	Zachepylivskyi	49.2248	35.15	1
+UA	64420	Леб'яже	Kharkivska	07	Zachepylivskyi	49.1549	35.5281	1
+UA	64421	Петрівка	Kharkivska	07	Zachepylivskyi	49.3895	35.5986	4
+UA	64422	Зіньківщина	Kharkivska	07	Zachepylivskyi	49.0477	35.3815	4
+UA	64423	Миколаївка	Kharkivska	07	Zachepylivskyi	49.202	35.3025	4
+UA	64424	Абазівка	Kharkivska	07	Zachepylivskyi	49.2485	35.3356	4
+UA	64425	Нове Пекельне	Kharkivska	07	Zachepylivskyi	49.0378	35.4052	4
+UA	64426	Олександрівка	Kharkivska	07	Zachepylivskyi	49.2251	35.5009	4
+UA	64427	Забарине	Kharkivska	07	Zachepylivskyi	49.1722	35.4166	4
+UA	64429	Старе Мажарове	Kharkivska	07	Zachepylivskyi	49.0288	35.445	4
+UA	64430	Дудівка	Kharkivska	07	Zachepylivskyi	49.0666	35.5096	4
+UA	64431	Орчик	Kharkivska	07	Zachepylivskyi	49.202	35.0681	4
+UA	64432	Залінійне	Kharkivska	07	Zachepylivskyi	49.1792	35.1244	4
+UA	64433	Сомівка	Kharkivska	07	Zachepylivskyi	49.1186	35.2656	4
+UA	64434	Займанка	Kharkivska	07	Zachepylivskyi	49.1436	35.2219	4
+UA	64435	Семенівка	Kharkivska	07	Zachepylivskyi	49.0706	35.3267	4
+UA	64437	Малий Орчик	Kharkivska	07	Zachepylivskyi	49.1872	35.0826	4
+UA	64438	Кочетівка	Kharkivska	07	Zachepylivskyi	49.2224	35.2365	4
+UA	64439	Вишневе	Kharkivska	07	Zachepylivskyi	49.6783	35.5203	4
+UA	64440	Бердянка	Kharkivska	07	Zachepylivskyi	49.1028	35.4533	4
+UA	64442	Першотравневе	Kharkivska	07	Zachepylivskyi	49.6845	36.1291	4
+UA	64443	Травневе	Kharkivska	07	Zachepylivskyi	49.9562	35.8122	4
+UA	64450	Нове Мажарове	Kharkivska	07	Zachepylivskyi	49.024	35.479	4
+UA	64501	Сахновщина	Kharkivska	07	Sakhnovshchynskyi	49.1517	35.872	4
+UA	64508	Сугарівське	Kharkivska	07	Sakhnovshchynskyi	49.0861	35.7795	1
+UA	64509	Скиртяне	Kharkivska	07	Sakhnovshchynskyi	49.0205	35.687	4
+UA	64510	Олійники	Kharkivska	07	Sakhnovshchynskyi	49.8894	35.0132	4
+UA	64511	Миколаївка (Шевченківська сільрада)	Kharkivska	07	Sakhnovshchynskyi	49.6418	35.0307	1
+UA	64512	Лебедівка	Kharkivska	07	Sakhnovshchynskyi	49.1627	35.9586	4
+UA	64513	Шевченкове (Шевченківська сільрада)	Kharkivska	07	Sakhnovshchynskyi	49.6418	35.0307	1
+UA	64514	Лигівка	Kharkivska	07	Sakhnovshchynskyi	49.6418	35.0307	1
+UA	64515	Бондарівка	Kharkivska	07	Sakhnovshchynskyi	49.7792	35.3332	4
+UA	64518	Красноярка	Kharkivska	07	Sakhnovshchynskyi	49.1706	36.0461	4
+UA	64520	Дар-Надежда	Kharkivska	07	Sakhnovshchynskyi	49.154	35.7497	4
+UA	64521	Максимівка	Kharkivska	07	Sakhnovshchynskyi	49.1436	35.6599	4
+UA	64522	Гришівка	Kharkivska	07	Sakhnovshchynskyi	49.1231	35.8392	4
+UA	64523	Івано-Слиньківка	Kharkivska	07	Sakhnovshchynskyi	48.9162	35.8622	1
+UA	64524	Лесівка	Kharkivska	07	Sakhnovshchynskyi	49.0493	36.0941	4
+UA	64525	Нагірне	Kharkivska	07	Sakhnovshchynskyi	49.1549	36.0312	4
+UA	64526	Надеждине	Kharkivska	07	Sakhnovshchynskyi	49.1307	36.0353	4
+UA	64528	Нововолодимирівка	Kharkivska	07	Sakhnovshchynskyi	49.1786	36.0536	4
+UA	64529	Новомихайлівка	Kharkivska	07	Sakhnovshchynskyi	49.226	35.967	4
+UA	64530	Нова Чернещина	Kharkivska	07	Sakhnovshchynskyi	49.0681	35.6416	4
+UA	64531	Костянтинівка	Kharkivska	07	Sakhnovshchynskyi	49.0991	35.6768	4
+UA	64532	Огіївка	Kharkivska	07	Sakhnovshchynskyi	49.0839	35.763	4
+UA	64533	Гаркушине	Kharkivska	07	Sakhnovshchynskyi	49.1117	35.7862	4
+UA	64534	Загаркушине	Kharkivska	07	Sakhnovshchynskyi	49.1322	35.7322	4
+UA	64535	Калинівка	Kharkivska	07	Sakhnovshchynskyi	49.0969	35.6079	4
+UA	64536	Олексіївка	Kharkivska	07	Sakhnovshchynskyi	49.0926	36.0386	4
+UA	64537	Тарасівка	Kharkivska	07	Sakhnovshchynskyi	49.1426	36.1334	4
+UA	64538	Тернуватка	Kharkivska	07	Sakhnovshchynskyi	49.0591	35.8076	4
+UA	64539	Червона Долина	Kharkivska	07	Sakhnovshchynskyi	49.0365	36.1005	4
+UA	64540	Володимирівка	Kharkivska	07	Sakhnovshchynskyi	49.1069	36.1464	4
+UA	64541	Аполлонівка	Kharkivska	07	Sakhnovshchynskyi	49.0486	36.008	4
+UA	64542	Козирів	Kharkivska	07	Sakhnovshchynskyi	49.1061	36.2014	4
+UA	64543	Миколаївка (Аполонівська сільрада)	Kharkivska	07	Sakhnovshchynskyi	49.0908	36.1331	1
+UA	64544	Орільське	Kharkivska	07	Sakhnovshchynskyi	49.0917	36.235	4
+UA	64545	Петрівка	Kharkivska	07	Sakhnovshchynskyi	49.0828	36.016	4
+UA	64546	Староволодимирівка	Kharkivska	07	Sakhnovshchynskyi	49.0697	36.1589	4
+UA	64547	Степанівка	Kharkivska	07	Sakhnovshchynskyi	49.0737	36.0023	4
+UA	64548	Червоний Степ	Kharkivska	07	Sakhnovshchynskyi	49.1669	36.1367	4
+UA	64550	Новоолександрівка	Kharkivska	07	Sakhnovshchynskyi	48.7993	36.1986	4
+UA	64551	Новодмитрівка	Kharkivska	07	Sakhnovshchynskyi	49.0605	35.9246	4
+UA	64558	Піскувате	Kharkivska	07	Sakhnovshchynskyi	48.9784	35.9129	4
+UA	64559	Халтуріна	Kharkivska	07	Sakhnovshchynskyi	49.016	35.9404	4
+UA	64560	Багата Чернещина	Kharkivska	07	Sakhnovshchynskyi	48.9882	35.5908	4
+UA	64561	Тавежня	Kharkivska	07	Sakhnovshchynskyi	48.9995	35.716	4
+UA	64562	Великі Бучки	Kharkivska	07	Sakhnovshchynskyi	48.9823	35.6626	4
+UA	64563	Дубові Гряди	Kharkivska	07	Sakhnovshchynskyi	48.9638	35.822	4
+UA	64564	Судиха	Kharkivska	07	Sakhnovshchynskyi	49.0388	35.714	4
+UA	64565	Чорнолозка	Kharkivska	07	Sakhnovshchynskyi	49.1739	35.7836	4
+UA	64567	Шевченкове (Тавежнянська сільрада)	Kharkivska	07	Sakhnovshchynskyi	49.178	35.7679	1
+UA	64568	Андріївка	Kharkivska	07	Sakhnovshchynskyi	49.2288	35.653	4
+UA	64569	Германівка	Kharkivska	07	Sakhnovshchynskyi	49.178	35.7679	1
+UA	64570	Малі Бучки	Kharkivska	07	Sakhnovshchynskyi	49.002	35.5309	4
+UA	64571	Мар'ївка	Kharkivska	07	Sakhnovshchynskyi	49.002	35.5309	1
+UA	64617	Нестеліївка	Kharkivska	07	Lozivskyi	48.8591	36.243	4
+UA	64624	Плисове	Kharkivska	07	Lozivskyi	49.1608	36.1912	4
+UA	64630	Артільне	Kharkivska	07	Lozivskyi	49.059	36.1589	4
+UA	64635	Барабашівка	Kharkivska	07	Lozivskyi	49.0307	36.2381	4
+UA	64639	Надеждине	Kharkivska	07	Lozivskyi	49.0732	36.2083	4
+UA	64640	Орілька	Kharkivska	07	Lozivskyi	48.9749	36.0111	4
+UA	64641	Орілька	Kharkivska	07	Lozivskyi	48.9749	36.0111	4
+UA	64642	Захарівське	Kharkivska	07	Lozivskyi	48.9521	36.1192	4
+UA	64643	Петропілля	Kharkivska	07	Lozivskyi	48.9343	36.0743	4
+UA	64644	Миролюбівка (Комсомольська сільська рада)	Kharkivska	07	Lozivskyi	48.9255	36.1428	1
+UA	64645	Українське	Kharkivska	07	Lozivskyi	48.9255	36.1428	1
+UA	64646	Федорівка (Надеждівська сільрада)	Kharkivska	07	Lozivskyi	48.9255	36.1428	1
+UA	64647	Мирне	Kharkivska	07	Lozivskyi	48.991	36.2111	4
+UA	64648	Поди	Kharkivska	07	Lozivskyi	48.9035	36.044	4
+UA	64661	Царедарівка	Kharkivska	07	Lozivskyi	48.9393	36.2267	4
+UA	64667	Нове	Kharkivska	07	Lozivskyi	48.9179	36.2193	4
+UA	64668	Копані	Kharkivska	07	Lozivskyi	48.9033	36.0677	4
+UA	64670	Нова Іванівка	Kharkivska	07	Lozivskyi	48.8875	36.203	4
+UA	64671	Мальцівське	Kharkivska	07	Lozivskyi	48.8427	36.1852	4
+UA	64672	Миколаївка (Миколаївська сільрада)	Kharkivska	07	Lozivskyi	49.1054	36.223	1
+UA	64673	Литовщина	Kharkivska	07	Lozivskyi	48.8082	36.1407	4
+UA	64674	Мар'ївка	Kharkivska	07	Lozivskyi	49.1054	36.223	1
+UA	64675	Олексіївка	Kharkivska	07	Lozivskyi	49.0926	36.0386	4
+UA	64677	Шугаївка	Kharkivska	07	Lozivskyi	48.9751	36.0515	4
+UA	64678	Яблучне	Kharkivska	07	Lozivskyi	48.9667	36.1167	4
+UA	64679	Миколаївка (Артільненськака сільрада)	Kharkivska	07	Lozivskyi	49.1054	36.223	1
+UA	64696	Хижняківка	Kharkivska	07	Lozivskyi	48.9921	35.9882	4
+UA	64698	Запарівка	Kharkivska	07	Lozivskyi	48.9948	35.957	4
+UA	64723	Барабашівка	Kharkivska	07	Barvinkivskyi	49.0307	36.2381	4
+UA	64738	Високе	Kharkivska	07	Barvinkivskyi	49.41	36.1983	4
+UA	64832	Мирне	Kharkivska	07	Blyzniukivskyi	48.991	36.2111	4
+UA	64841	Верхньоводяне	Kharkivska	07	Blyzniukivskyi	48.7594	36.2156	4
+UA	64842	Новоолександрівка	Kharkivska	07	Blyzniukivskyi	48.7993	36.1986	4
+UA	64851	Берестове (Берестівська сільрада)	Kharkivska	07	Blyzniukivskyi	48.9874	36.0324	1
+UA	64852	Вишневе	Kharkivska	07	Blyzniukivskyi	49.6783	35.5203	4
+UA	64853	Андріївка	Kharkivska	07	Blyzniukivskyi	49.0257	35.9817	4
+UA	64855	Дмитрівка (Криштопівська сільрада)	Kharkivska	07	Blyzniukivskyi	48.9874	36.0324	1
+UA	64856	Берестове (Добровільська сільрада)	Kharkivska	07	Blyzniukivskyi	48.9874	36.0324	1
+UA	64857	Водяне (Лукашівська сільська рада)	Kharkivska	07	Blyzniukivskyi	48.9874	36.0324	1
+UA	64858	Слобожанське	Kharkivska	07	Blyzniukivskyi	48.9874	36.0324	1
+UA	64859	Дмитрівка (Лукашівська сільрада)	Kharkivska	07	Blyzniukivskyi	48.9874	36.0324	1
+UA	75059	Мірошниківка	Khersonska	08	Bilozerskyi	49.7501	35.2774	4
+UA	30600	Караїна	Khmelnytska	09	Teofipolskyi	49.4456	35.4286	3
+UA	30600	Ленінка	Khmelnytska	09	Teofipolskyi	49.4456	35.4286	4
+UA	30600	Медисівка	Khmelnytska	09	Teofipolskyi	49.4456	35.4286	3
+UA	30642	Олійники	Khmelnytska	09	Teofipolskyi	49.2256	36.0679	4
+UA	31305	Люботин	Khmelnytska	09	Khmelnytskyi	49.9469	35.9291	4
+UA	32038	Олександрівка	Khmelnytska	09	Horodotskyi	49.0158	35.8045	4
+UA	32246	Новостроївка	Khmelnytska	09	Derazhnianskyi	48.8659	35.7125	4
+UA	32393	Вихватнівці (Китайгородська сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	49.3447	36.0092	3
+UA	32393	Ленівка	Khmelnytska	09	Kamianets-Podilskyi	49.3447	36.0092	4
+UA	26022	Бровкове	Kirovohradska	10	Novomyrhorodskyi	49.8538	35.4085	4
+UA	26136	Шляхове	Kirovohradska	10	Novoarkhanhelskyi	49.8245	35.421	4
+UA	26138	Кіндратівка	Kirovohradska	10	Novoarkhanhelskyi	48.8106	36.0618	4
+UA	26228	Новопавлівка	Kirovohradska	10	Malovyskivskyi	49.256	35.5252	4
+UA	26244	Новомихайлівка	Kirovohradska	10	Malovyskivskyi	49.226	35.967	4
+UA	26244	Пасічне	Kirovohradska	10	Malovyskivskyi	49.9303	35.7383	4
+UA	27049	Новомихайлівка	Kirovohradska	10	Dobrovelychkivskyi	49.226	35.967	4
+UA	27129	Новопавлівка	Kirovohradska	10	Novoukrainskyi	49.256	35.5252	4
+UA	27205	Шляхове	Kirovohradska	10	Bobrynetskyi	49.8245	35.421	4
+UA	27223	Червона Долина	Kirovohradska	10	Bobrynetskyi	49.0365	36.1005	4
+UA	27234	Варламівка	Kirovohradska	10	Bobrynetskyi	48.805	36.08	4
+UA	27256	Ударне	Kirovohradska	10	Bobrynetskyi	49.9974	35.837	4
+UA	27343	Липівка	Kirovohradska	10	Oleksandrivskyi	49.1487	36.0458	4
+UA	27343	Мар'янівка	Kirovohradska	10	Oleksandrivskyi	49.1487	36.0458	3
+UA	27343	Родниківка	Kirovohradska	10	Oleksandrivskyi	49.1487	36.0458	3
+UA	27643	Карлівка	Kirovohradska	10	Kirovohradskyi	49.4572	35.1298	4
+UA	28412	Гарманівка	Kirovohradska	10	Kompaniivskyi	49.1961	35.8817	4
+UA	28538	Новомихайлівка	Kirovohradska	10	Dolynskyi	49.226	35.967	4
+UA	07734	Лебедівка	Kyivska	12	Yahotynskyi	49.1627	35.9586	4
+UA	08345	Затишне	Kyivska	12	Boryspilskyi	48.8125	35.9296	4
+UA	08460	Ташань	Kyivska	12	Pereiaslav-Khmelnytskyi	49.4163	35.9195	1
+UA	08461	Положаї	Kyivska	12	Pereiaslav-Khmelnytskyi	49.4163	35.9195	1
+UA	08463	Пологи-Вергуни	Kyivska	12	Pereiaslav-Khmelnytskyi	49.4163	35.9195	1
+UA	08465	Натягайлівка	Kyivska	12	Pereiaslav-Khmelnytskyi	49.4163	35.9195	1
+UA	08467	Чопилки	Kyivska	12	Pereiaslav-Khmelnytskyi	49.4163	35.9195	1
+UA	08653	Устимівка	Kyivska	12	Vasylkivskyi	49.2474	35.1395	4
+UA	09611	Житні Гори	Kyivska	12	Rokytnianskyi	49.7532	35.4009	1
+UA	92920	Голубівка	Luhanska	14	Kreminskyi	48.8843	35.322	4
+UA	92935	Затишне	Luhanska	14	Kreminskyi	48.8125	35.9296	4
+UA	38187	Піщанка	Poltavska	18	Zinkivskyi	49.3926	35.4373	4
+UA	38619	Марьїне	Poltavska	18	Kotelevskyi	49.9704	35.4658	4
+UA	38769	Давидівка	Poltavska	18	Poltavskyi	49.5988	35.0797	4
+UA	38800	Чутове	Poltavska	18	Chutivskyi	49.7104	35.1657	4
+UA	38802	Верхні Рівні	Poltavska	18	Chutivskyi	49.7708	35.1816	4
+UA	38803	Виноминівка	Poltavska	18	Chutivskyi	49.6697	35.0399	4
+UA	38804	Водяне	Poltavska	18	Chutivskyi	49.7123	35.0376	4
+UA	38805	Новофедорівка	Poltavska	18	Chutivskyi	49.6839	35.09	4
+UA	38806	Таверівка	Poltavska	18	Chutivskyi	49.6849	35.2264	4
+UA	38808	Дондасівка	Poltavska	18	Chutivskyi	49.4552	35.229	1
+UA	38810	Филенкове	Poltavska	18	Chutivskyi	49.8354	35.0004	4
+UA	38812	Рябківка	Poltavska	18	Chutivskyi	49.8351	35.0525	4
+UA	38814	Козаче	Poltavska	18	Chutivskyi	49.8047	35.0247	4
+UA	38816	Коханівка	Poltavska	18	Chutivskyi	49.7876	35.0443	4
+UA	38817	Левенцівка	Poltavska	18	Chutivskyi	49.6231	35.2531	4
+UA	38818	Лисича	Poltavska	18	Chutivskyi	49.6427	35.0907	4
+UA	38820	Черняківка	Poltavska	18	Chutivskyi	49.7637	35.1444	4
+UA	38821	Іскрівка	Poltavska	18	Chutivskyi	49.8247	35.1704	4
+UA	38823	Майдан	Poltavska	18	Chutivskyi	49.6873	35.0008	1
+UA	38825	Нижні Рівні	Poltavska	18	Chutivskyi	49.7573	35.1968	4
+UA	38826	Никонорівка	Poltavska	18	Chutivskyi	49.8129	35	4
+UA	38827	Ново-Грякове	Poltavska	18	Chutivskyi	49.6873	35.0008	1
+UA	38828	Ново-Кочубеївка	Poltavska	18	Chutivskyi	49.6873	35.0008	1
+UA	38829	Охоче	Poltavska	18	Chutivskyi	49.6181	35.12	4
+UA	38833	Розпашне	Poltavska	18	Chutivskyi	49.6456	35.1984	4
+UA	38836	Стінка	Poltavska	18	Chutivskyi	49.7054	35.0949	4
+UA	38838	Трудолюбівка	Poltavska	18	Chutivskyi	49.8827	35.0297	4
+UA	38840	Войнівка	Poltavska	18	Chutivskyi	49.6549	35.0188	4
+UA	38843	Смородщина	Poltavska	18	Chutivskyi	49.6132	35.0365	4
+UA	38844	Шевченківка	Poltavska	18	Chutivskyi	49.8339	35.112	4
+UA	38846	Юнаки	Poltavska	18	Chutivskyi	49.6256	35.068	4
+UA	38850	Василівка	Poltavska	18	Chutivskyi	49.6351	35.1997	4
+UA	38851	Грякове	Poltavska	18	Chutivskyi	49.6309	35.3869	4
+UA	38852	Вільхуватка	Poltavska	18	Chutivskyi	49.6229	35.333	4
+UA	38861	Лозуватка	Poltavska	18	Chutivskyi	49.6823	35.2864	4
+UA	39068	Мар'їне	Poltavska	18	Hlobynskyi	49.9704	35.4658	4
+UA	39500	Карлівка	Poltavska	18	Karlivskyi	49.4572	35.1298	4
+UA	39501	Карлівка	Poltavska	18	Karlivskyi	49.4572	35.1298	4
+UA	39504	Карлівка	Poltavska	18	Karlivskyi	49.4572	35.1298	4
+UA	39505	Вакулиха	Poltavska	18	Karlivskyi	49.5459	35.3799	4
+UA	39506	Володимирівка	Poltavska	18	Karlivskyi	49.5902	35.1756	4
+UA	39507	Давидівка	Poltavska	18	Karlivskyi	49.5988	35.0797	4
+UA	39508	Голобородьківське	Poltavska	18	Karlivskyi	49.489	35.0935	4
+UA	39509	Іванівка	Poltavska	18	Karlivskyi	49.4011	35.0472	4
+UA	39510	Максимівка	Poltavska	18	Karlivskyi	49.5779	35.0967	4
+UA	39511	Білухівка	Poltavska	18	Karlivskyi	49.5865	35.2943	4
+UA	39512	Варварівка	Poltavska	18	Karlivskyi	49.5379	35.2009	4
+UA	39513	Короленківка	Poltavska	18	Karlivskyi	49.5437	35.0994	4
+UA	39514	Красне	Poltavska	18	Karlivskyi	49.5099	35.4044	4
+UA	39515	Куми	Poltavska	18	Karlivskyi	49.3442	35.2544	4
+UA	39516	Львівське	Poltavska	18	Karlivskyi	49.3209	35.2367	4
+UA	39517	Михайлівське	Poltavska	18	Karlivskyi	49.4903	35.223	1
+UA	39518	Павлівщина	Poltavska	18	Karlivskyi	49.5997	35.1633	4
+UA	39519	Редути	Poltavska	18	Karlivskyi	49.392	35.2571	4
+UA	39521	Тишенківка	Poltavska	18	Karlivskyi	49.4829	35.3658	4
+UA	39522	Мар'янівка	Poltavska	18	Karlivskyi	49.4077	35.0448	1
+UA	39523	Попівка	Poltavska	18	Karlivskyi	49.4669	35.189	4
+UA	39524	Попівка	Poltavska	18	Karlivskyi	49.4669	35.189	4
+UA	39525	Розумівка	Poltavska	18	Karlivskyi	49.3498	35.0291	4
+UA	39526	Солона Балка	Poltavska	18	Karlivskyi	49.4225	35.0955	4
+UA	39527	Тагамлицьке	Poltavska	18	Karlivskyi	49.5184	35.0365	4
+UA	39528	Тарасівка	Poltavska	18	Karlivskyi	49.5652	35.1505	4
+UA	39529	Холодиха	Poltavska	18	Karlivskyi	49.4077	35.0448	1
+UA	39530	Лип'янка	Poltavska	18	Karlivskyi	49.4083	35.0317	1
+UA	39531	Федорівка	Poltavska	18	Karlivskyi	49.3799	35.1217	4
+UA	39532	Климівка	Poltavska	18	Karlivskyi	49.3194	35.1239	4
+UA	39533	Чалівка	Poltavska	18	Karlivskyi	49.3902	35.3353	4
+UA	39535	Шевченка	Poltavska	18	Karlivskyi	49.5041	35.4511	4
+UA	39536	Ясне	Poltavska	18	Karlivskyi	49.4064	35.0078	4
+UA	39540	Верхня Ланна	Poltavska	18	Karlivskyi	49.413	35.2947	4
+UA	39541	Ланна	Poltavska	18	Karlivskyi	49.35	35.2584	4
+UA	39542	Нижня Ланна	Poltavska	18	Karlivskyi	49.3758	35.2098	4
+UA	39543	Коржиха	Poltavska	18	Karlivskyi	49.3697	35.316	4
+UA	39743	Пащенівка	Poltavska	18	Kremenchutskyi	49.8802	35.208	4
+UA	22339	Гавришівка	Vinnytska	23	Litynskyi	49.0885	35.1134	4
+UA	22750	Розсохувата	Vinnytska	23	Illinetskyi	49.3466	35.7343	4
+UA	23038	Гавришівка	Vinnytska	23	Barskyi	49.0885	35.1134	4
+UA	24312	Буди	Vinnytska	23	Trostianetskyi	49.8913	36.021	4
+UA	71346	Шляхове	Zaporizka	26	Kamiansko-Dniprovskyi	49.8245	35.421	4

@@ -1,0 +1,681 @@
+JP	677-0031	Sumiyoshicho	Hyogo Ken	13	Nishiwaki Shi	35.0369	135.0688	
+JP	677-0032	Nakahatacho	Hyogo Ken	13	Nishiwaki Shi	35.0185	135.0445	
+JP	677-0039	Kamihiecho	Hyogo Ken	13	Nishiwaki Shi	35.014	135.0219	
+JP	666-0204	Kashihara	Hyogo Ken	13	Kawabe Gun 	35.0032	135.3043	
+JP	669-1501	Moshi	Hyogo Ken	13	Sanda Shi	35.0204	135.2155	
+JP	669-1502	Eitakuji	Hyogo Ken	13	Sanda Shi	35.0146	135.2466	
+JP	669-2101	Hatsuda	Hyogo Ken	13	Tambasasayama Shi	35.0476	135.186	
+JP	669-2102	Minamiyashiro	Hyogo Ken	13	Tambasasayama Shi	35.0428	135.1664	
+JP	669-2103	Hagano	Hyogo Ken	13	Tambasasayama Shi	35.0248	135.1645	
+JP	669-2104	Yashiroshin	Hyogo Ken	13	Tambasasayama Shi	35.0308	135.1693	
+JP	669-2105	Inukai	Hyogo Ken	13	Tambasasayama Shi	35.0451	135.175	
+JP	669-2106	Ushigase	Hyogo Ken	13	Tambasasayama Shi	35.0492	135.1783	
+JP	669-2111	Tono	Hyogo Ken	13	Tambasasayama Shi	35.0171	135.1807	
+JP	669-2112	Komori	Hyogo Ken	13	Tambasasayama Shi	35.0056	135.1652	
+JP	669-2114	Aburai	Hyogo Ken	13	Tambasasayama Shi	35.0077	135.1448	
+JP	669-2121	Miuchi	Hyogo Ken	13	Tambasasayama Shi	35.038	135.1562	
+JP	669-2122	Haganoshinden	Hyogo Ken	13	Tambasasayama Shi	35.0223	135.1581	
+JP	669-2123	Furuichi	Hyogo Ken	13	Tambasasayama Shi	35.0147	135.1576	
+JP	669-2124	Konosaka	Hyogo Ken	13	Tambasasayama Shi	35.0158	135.1453	
+JP	669-2125	Sumiyama	Hyogo Ken	13	Tambasasayama Shi	35.035	135.1408	
+JP	669-2131	Kondacho Tatsumi	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2132	Kondacho Kamionobara	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2133	Kondacho Shimonobara	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2134	Kondacho Yasumba	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2135	Kondacho Kamitachikui	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2141	Kondacho Shimotachikui	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2142	Kondacho Higashisho	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2143	Kondacho Kamaya	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2144	Kondacho Aishinden	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2145	Kondacho Kotsu	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2151	Kondacho Konda	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2152	Kondacho Oginobun	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2153	Kondacho Kondashinden	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2154	Kondacho Ichihara	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2155	Kondacho Ashiharashinden	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2156	Kondacho Sasorashinden	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2161	Kondacho Shitodani	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2162	Kondacho Kuroishi	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2163	Kondacho Honjo	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2192	丹波篠山市役所　今田支所	Hyogo Ken	13	Tambasasayama Shi	35.026	135.1626	
+JP	669-2201	Higashikosa	Hyogo Ken	13	Tambasasayama Shi	35.0748	135.1899	
+JP	669-2202	Higashibuki	Hyogo Ken	13	Tambasasayama Shi	35.0688	135.201	
+JP	669-2203	Fukishin	Hyogo Ken	13	Tambasasayama Shi	35.0641	135.1867	
+JP	669-2204	Sugi	Hyogo Ken	13	Tambasasayama Shi	35.0611	135.1809	
+JP	669-2205	Agake	Hyogo Ken	13	Tambasasayama Shi	35.0695	135.1901	
+JP	669-2206	Nishibuki	Hyogo Ken	13	Tambasasayama Shi	35.0691	135.1804	
+JP	669-2211	Ozawashin	Hyogo Ken	13	Tambasasayama Shi	35.0548	135.1842	
+JP	669-2212	Ozawa	Hyogo Ken	13	Tambasasayama Shi	35.0551	135.1719	
+JP	669-2213	Nakano	Hyogo Ken	13	Tambasasayama Shi	35.0623	135.1745	
+JP	669-2214	Ajimashin	Hyogo Ken	13	Tambasasayama Shi	35.0575	135.1652	
+JP	669-2221	Nishikosa	Hyogo Ken	13	Tambasasayama Shi	35.0741	135.1644	
+JP	669-2222	Ajimaminami	Hyogo Ken	13	Tambasasayama Shi	35.0566	135.1549	
+JP	669-2223	Ajimaoku	Hyogo Ken	13	Tambasasayama Shi	35.0585	135.1389	
+JP	669-2224	Ajimakita	Hyogo Ken	13	Tambasasayama Shi	35.0712	135.1424	
+JP	669-2231	Sumiyoshidai	Hyogo Ken	13	Tambasasayama Shi	35.0667	135.1707	
+JP	669-2292	Agake	Hyogo Ken	13	Tambasasayama Shi	35.0643	135.1731	
+JP	669-2300	Tambasasayama Shi	Hyogo Ken	13	Tambasasayama Shi	35.0897	135.2578	
+JP	669-2301	Hiuchiwan	Hyogo Ken	13	Tambasasayama Shi	35.1148	135.2644	
+JP	669-2302	Okuhata	Hyogo Ken	13	Tambasasayama Shi	35.1011	135.2553	
+JP	669-2303	Seri	Hyogo Ken	13	Tambasasayama Shi	35.0955	135.2452	
+JP	669-2304	Imadani	Hyogo Ken	13	Tambasasayama Shi	35.0924	135.2656	
+JP	669-2305	Hatamiya	Hyogo Ken	13	Tambasasayama Shi	35.0867	135.2571	
+JP	669-2306	Ogami	Hyogo Ken	13	Tambasasayama Shi	35.0828	135.2613	
+JP	669-2307	Hannyaji	Hyogo Ken	13	Tambasasayama Shi	35.0752	135.2641	
+JP	669-2308	Wada	Hyogo Ken	13	Tambasasayama Shi	35.0762	135.2538	
+JP	669-2309	Obuchi	Hyogo Ken	13	Tambasasayama Shi	35.0831	135.2538	
+JP	669-2311	Shinjo	Hyogo Ken	13	Tambasasayama Shi	35.0887	135.2402	
+JP	669-2312	Suge	Hyogo Ken	13	Tambasasayama Shi	35.0856	135.2473	
+JP	669-2313	Noma	Hyogo Ken	13	Tambasasayama Shi	35.0757	135.2443	
+JP	669-2314	Higashisawada	Hyogo Ken	13	Tambasasayama Shi	35.0758	135.2346	
+JP	669-2315	Sujiyama	Hyogo Ken	13	Tambasasayama Shi	35.0809	135.2346	
+JP	669-2316	Maesawada	Hyogo Ken	13	Tambasasayama Shi	35.0795	135.2268	
+JP	669-2317	Kitasawada	Hyogo Ken	13	Tambasasayama Shi	35.0835	135.2349	
+JP	669-2318	Okuma	Hyogo Ken	13	Tambasasayama Shi	35.0895	135.2306	
+JP	669-2321	Kuroka	Hyogo Ken	13	Tambasasayama Shi	35.0823	135.2211	
+JP	669-2322	Gofukumachi	Hyogo Ken	13	Tambasasayama Shi	35.0776	135.222	
+JP	669-2323	Tatsumachi	Hyogo Ken	13	Tambasasayama Shi	35.0754	135.2241	
+JP	669-2324	Higashishimmachi	Hyogo Ken	13	Tambasasayama Shi	35.0738	135.2216	
+JP	669-2325	Kawaramachi	Hyogo Ken	13	Tambasasayama Shi	35.0723	135.2266	
+JP	669-2326	Ogawamachi	Hyogo Ken	13	Tambasasayama Shi	35.0717	135.2227	
+JP	669-2331	Nikaimachi	Hyogo Ken	13	Tambasasayama Shi	35.077	135.2175	
+JP	669-2332	Kitashimmachi	Hyogo Ken	13	Tambasasayama Shi	35.0732	135.2176	
+JP	669-2333	Minamishimmachi	Hyogo Ken	13	Tambasasayama Shi	35.0692	135.2195	
+JP	669-2334	Nishishimmachi	Hyogo Ken	13	Tambasasayama Shi	35.0709	135.2143	
+JP	669-2335	Inuishimmachi	Hyogo Ken	13	Tambasasayama Shi	35.0784	135.2137	
+JP	669-2336	Uoyamachi	Hyogo Ken	13	Tambasasayama Shi	35.0769	135.2137	
+JP	669-2337	Yamauchicho	Hyogo Ken	13	Tambasasayama Shi	35.0786	135.216	
+JP	669-2341	Gunge	Hyogo Ken	13	Tambasasayama Shi	35.0811	135.2115	
+JP	669-2342	Nishimachi	Hyogo Ken	13	Tambasasayama Shi	35.0756	135.2115	
+JP	669-2343	Fuka	Hyogo Ken	13	Tambasasayama Shi	35.0687	135.2139	
+JP	669-2344	Fukigami	Hyogo Ken	13	Tambasasayama Shi	35.0689	135.2084	
+JP	669-2345	Higashiokaya	Hyogo Ken	13	Tambasasayama Shi	35.0736	135.2079	
+JP	669-2346	Nishiokaya	Hyogo Ken	13	Tambasasayama Shi	35.0784	135.2026	
+JP	669-2351	Higashihamadani	Hyogo Ken	13	Tambasasayama Shi	35.0935	135.208	
+JP	669-2352	Nishihamadani	Hyogo Ken	13	Tambasasayama Shi	35.0912	135.2021	
+JP	669-2353	Nojiri	Hyogo Ken	13	Tambasasayama Shi	35.0835	135.1979	
+JP	669-2354	Arii	Hyogo Ken	13	Tambasasayama Shi	35.0781	135.1948	
+JP	669-2355	Ono	Hyogo Ken	13	Tambasasayama Shi	35.09	135.1915	
+JP	669-2356	Yashiro	Hyogo Ken	13	Tambasasayama Shi	35.0981	135.1954	
+JP	669-2357	Imafuku	Hyogo Ken	13	Tambasasayama Shi	35.0918	135.1974	
+JP	669-2361	Maruyama	Hyogo Ken	13	Tambasasayama Shi	35.1144	135.2486	
+JP	669-2362	Chisoku	Hyogo Ken	13	Tambasasayama Shi	35.1138	135.2381	
+JP	669-2363	Otani	Hyogo Ken	13	Tambasasayama Shi	35.0952	135.2315	
+JP	669-2364	Washio	Hyogo Ken	13	Tambasasayama Shi	35.0992	135.2259	
+JP	669-2365	Sakura	Hyogo Ken	13	Tambasasayama Shi	35.0938	135.2214	
+JP	669-2366	Terauchi	Hyogo Ken	13	Tambasasayama Shi	35.0878	135.2196	
+JP	669-2367	Kumadani	Hyogo Ken	13	Tambasasayama Shi	35.0895	135.2147	
+JP	669-2368	Fujiokakuchi	Hyogo Ken	13	Tambasasayama Shi	35.1019	135.2148	
+JP	669-2369	Fujiokaoku	Hyogo Ken	13	Tambasasayama Shi	35.1147	135.22	
+JP	669-2397	Kitashimmachi	Hyogo Ken	13	Tambasasayama Shi	35.0852	135.2264	
+JP	669-2401	Okuagatamori	Hyogo Ken	13	Tambasasayama Shi	35.1056	135.2828	
+JP	669-2402	Agatamori	Hyogo Ken	13	Tambasasayama Shi	35.103	135.2991	
+JP	669-2403	Higashihonjo	Hyogo Ken	13	Tambasasayama Shi	35.0888	135.2993	
+JP	669-2404	Nishihonjo	Hyogo Ken	13	Tambasasayama Shi	35.0846	135.2909	
+JP	669-2405	Sanukidani	Hyogo Ken	13	Tambasasayama Shi	35.0873	135.284	
+JP	669-2406	Izumi	Hyogo Ken	13	Tambasasayama Shi	35.0755	135.2789	
+JP	669-2407	Kuratani	Hyogo Ken	13	Tambasasayama Shi	35.0811	135.2663	
+JP	669-2408	Kasugae	Hyogo Ken	13	Tambasasayama Shi	35.0906	135.2755	
+JP	669-2412	Konaka	Hyogo Ken	13	Tambasasayama Shi	35.0688	135.3044	
+JP	669-2413	Hataichi	Hyogo Ken	13	Tambasasayama Shi	35.0615	135.3008	
+JP	669-2414	Miyanomae	Hyogo Ken	13	Tambasasayama Shi	35.0714	135.2978	
+JP	669-2415	Kamijuku	Hyogo Ken	13	Tambasasayama Shi	35.0624	135.2892	
+JP	669-2416	Inoe	Hyogo Ken	13	Tambasasayama Shi	35.072	135.2936	
+JP	669-2417	Kitajima	Hyogo Ken	13	Tambasasayama Shi	35.0677	135.3005	
+JP	669-2418	Hatai	Hyogo Ken	13	Tambasasayama Shi	35.0776	135.3016	
+JP	669-2422	Shitsukawakami	Hyogo Ken	13	Tambasasayama Shi	35.0297	135.3043	
+JP	669-2423	Shitsukawanaka	Hyogo Ken	13	Tambasasayama Shi	35.0198	135.294	
+JP	669-2424	Shitsukawashimo	Hyogo Ken	13	Tambasasayama Shi	35.0258	135.2785	
+JP	669-2425	Shitsukawaoku	Hyogo Ken	13	Tambasasayama Shi	35.02	135.2625	
+JP	669-2431	Yakamishimo	Hyogo Ken	13	Tambasasayama Shi	35.0684	135.2462	
+JP	669-2432	Yakamiuchi	Hyogo Ken	13	Tambasasayama Shi	35.067	135.2531	
+JP	669-2433	Nishiyakami	Hyogo Ken	13	Tambasasayama Shi	35.0619	135.2419	
+JP	669-2434	Tonomachi	Hyogo Ken	13	Tambasasayama Shi	35.0495	135.2543	
+JP	669-2435	Otada	Hyogo Ken	13	Tambasasayama Shi	35.0508	135.236	
+JP	669-2436	Ikegami	Hyogo Ken	13	Tambasasayama Shi	35.0682	135.2272	
+JP	669-2437	Mochigatsubo	Hyogo Ken	13	Tambasasayama Shi	35.0685	135.2353	
+JP	669-2438	Kyomachi	Hyogo Ken	13	Tambasasayama Shi	35.0711	135.2351	
+JP	669-2439	Shibutani	Hyogo Ken	13	Tambasasayama Shi	35.07	135.2403	
+JP	669-2441	Hioki	Hyogo Ken	13	Tambasasayama Shi	35.0656	135.2778	
+JP	669-2442	Sojikuchi	Hyogo Ken	13	Tambasasayama Shi	35.0637	135.2825	
+JP	669-2443	Sojinaka	Hyogo Ken	13	Tambasasayama Shi	35.0496	135.2922	
+JP	669-2444	Sojioku	Hyogo Ken	13	Tambasasayama Shi	35.0389	135.2686	
+JP	669-2445	Nonogaki	Hyogo Ken	13	Tambasasayama Shi	35.0562	135.2689	
+JP	669-2446	Yakamikami	Hyogo Ken	13	Tambasasayama Shi	35.069	135.2602	
+JP	669-2447	Nishijo	Hyogo Ken	13	Tambasasayama Shi	35.0667	135.2684	
+JP	669-2451	Kita	Hyogo Ken	13	Tambasasayama Shi	35.0663	135.2252	
+JP	669-2452	Nonaka	Hyogo Ken	13	Tambasasayama Shi	35.0614	135.2229	
+JP	669-2453	Taniyama	Hyogo Ken	13	Tambasasayama Shi	35.0609	135.2125	
+JP	669-2454	Iwazaki	Hyogo Ken	13	Tambasasayama Shi	35.0576	135.2035	
+JP	669-2455	Udo	Hyogo Ken	13	Tambasasayama Shi	35.0578	135.1908	
+JP	669-2461	Komakura	Hyogo Ken	13	Tambasasayama Shi	35.0445	135.2208	
+JP	669-2462	Mananjokami	Hyogo Ken	13	Tambasasayama Shi	35.0399	135.2067	
+JP	669-2463	Mananjonaka	Hyogo Ken	13	Tambasasayama Shi	35.0354	135.1993	
+JP	669-2464	Mananjoshimo	Hyogo Ken	13	Tambasasayama Shi	35.0353	135.1892	
+JP	669-2465	Kurisuno	Hyogo Ken	13	Tambasasayama Shi	35.0316	135.1785	
+JP	669-2526	Mukai	Hyogo Ken	13	Tambasasayama Shi	35.0843	135.3097	
+JP	669-2527	Matsugahana	Hyogo Ken	13	Tambasasayama Shi	35.09	135.3082	
+JP	669-2531	Tarumi	Hyogo Ken	13	Tambasasayama Shi	35.0983	135.3119	
+JP	669-2532	Odachi	Hyogo Ken	13	Tambasasayama Shi	35.1036	135.3118	
+JP	669-2533	Yamada	Hyogo Ken	13	Tambasasayama Shi	35.111	135.3066	
+JP	669-2534	Kamisasami	Hyogo Ken	13	Tambasasayama Shi	35.1239	135.299	
+JP	669-2701	Kawasaka	Hyogo Ken	13	Tambasasayama Shi	35.1358	135.2762	
+JP	669-2702	Hongo	Hyogo Ken	13	Tambasasayama Shi	35.1518	135.2523	
+JP	669-2703	Kuwabara	Hyogo Ken	13	Tambasasayama Shi	35.1647	135.2454	
+JP	669-2704	Ochikata	Hyogo Ken	13	Tambasasayama Shi	35.1614	135.2806	
+JP	669-2711	Kurikara	Hyogo Ken	13	Tambasasayama Shi	35.1354	135.2347	
+JP	669-2712	Sakamoto	Hyogo Ken	13	Tambasasayama Shi	35.1235	135.2108	
+JP	669-2713	Kuramoto	Hyogo Ken	13	Tambasasayama Shi	35.12	135.2006	
+JP	669-2714	Kakiya	Hyogo Ken	13	Tambasasayama Shi	35.1137	135.1947	
+JP	669-2715	Uchisaka	Hyogo Ken	13	Tambasasayama Shi	35.1041	135.1846	
+JP	669-2716	Noritake	Hyogo Ken	13	Tambasasayama Shi	35.1129	135.1839	
+JP	669-2717	Takasaka	Hyogo Ken	13	Tambasasayama Shi	35.1241	135.1892	
+JP	669-2718	Ichiyama	Hyogo Ken	13	Tambasasayama Shi	35.1087	135.1758	
+JP	669-2721	Nishitani	Hyogo Ken	13	Tambasasayama Shi	35.0955	135.1824	
+JP	669-2722	Kochidai	Hyogo Ken	13	Tambasasayama Shi	35.091	135.1784	
+JP	669-2723	Kuchisakamoto	Hyogo Ken	13	Tambasasayama Shi	35.086	135.1864	
+JP	669-2724	Kawagita	Hyogo Ken	13	Tambasasayama Shi	35.0802	135.1866	
+JP	669-2725	Kawagitashinden	Hyogo Ken	13	Tambasasayama Shi	35.075	135.1776	
+JP	669-2726	Kuroda	Hyogo Ken	13	Tambasasayama Shi	35.0802	135.1757	
+JP	669-2727	Takaya	Hyogo Ken	13	Tambasasayama Shi	35.0875	135.175	
+JP	669-2728	Nishisakamoto	Hyogo Ken	13	Tambasasayama Shi	35.0884	135.1804	
+JP	669-2731	Osaka	Hyogo Ken	13	Tambasasayama Shi	35.1178	135.1674	
+JP	669-2732	Kamiitai	Hyogo Ken	13	Tambasasayama Shi	35.1026	135.1692	
+JP	669-2733	Shimoitai	Hyogo Ken	13	Tambasasayama Shi	35.0976	135.1711	
+JP	669-2734	Miyada	Hyogo Ken	13	Tambasasayama Shi	35.0937	135.1756	
+JP	669-2735	Kawanishi	Hyogo Ken	13	Tambasasayama Shi	35.0901	135.1709	
+JP	669-2736	Nishikinobe	Hyogo Ken	13	Tambasasayama Shi	35.0937	135.1623	
+JP	669-2737	Higashikinobe	Hyogo Ken	13	Tambasasayama Shi	35.0952	135.1658	
+JP	669-2801	Oire	Hyogo Ken	13	Tambasasayama Shi	35.1105	135.1192	
+JP	669-2802	Oyamamiya	Hyogo Ken	13	Tambasasayama Shi	35.1043	135.1269	
+JP	669-2803	Oyamakami	Hyogo Ken	13	Tambasasayama Shi	35.0967	135.1299	
+JP	669-2804	Arakoshinden	Hyogo Ken	13	Tambasasayama Shi	35.0906	135.1199	
+JP	669-2805	Sonodabun	Hyogo Ken	13	Tambasasayama Shi	35.1029	135.1303	
+JP	669-2811	Ishizumi	Hyogo Ken	13	Tambasasayama Shi	35.1101	135.1364	
+JP	669-2812	Takakura	Hyogo Ken	13	Tambasasayama Shi	35.1137	135.1458	
+JP	669-2813	Ichiindani	Hyogo Ken	13	Tambasasayama Shi	35.1048	135.1483	
+JP	669-2814	Choanji	Hyogo Ken	13	Tambasasayama Shi	35.0955	135.1552	
+JP	669-2815	Chonota	Hyogo Ken	13	Tambasasayama Shi	35.103	135.1557	
+JP	669-2821	Tokochi	Hyogo Ken	13	Tambasasayama Shi	35.0821	135.1698	
+JP	669-2822	Akeno	Hyogo Ken	13	Tambasasayama Shi	35.0809	135.1672	
+JP	669-2823	Oyamashimo	Hyogo Ken	13	Tambasasayama Shi	35.0845	135.1611	
+JP	669-2824	Kitano	Hyogo Ken	13	Tambasasayama Shi	35.0858	135.1386	
+JP	669-2825	Kitanoshinden	Hyogo Ken	13	Tambasasayama Shi	35.0936	135.1498	
+JP	669-2826	Tokunaga	Hyogo Ken	13	Tambasasayama Shi	35.0972	135.1438	
+JP	669-2827	Oyamashin	Hyogo Ken	13	Tambasasayama Shi	35.0965	135.1427	
+JP	669-3101	Sannancho Kamitaki	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3102	Sannancho Shimotaki	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3103	Sannancho Sasaba	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3104	Sannancho Hatauchi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3105	Sannancho Kitaoda	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3111	Sannancho Akusa	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3112	Sannancho Aoda	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3113	Sannancho Oda	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3121	Sannancho Okunono	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3122	Sannancho Tamaki	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3123	Sannancho Oka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3124	Sannancho Otani	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3125	Sannancho Ikedani	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3126	Sannancho Nagano	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3127	Sannancho Okamoto	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3128	Sannancho Kanaya	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3131	Sannancho Tanigawa	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3132	Sannancho Yamasaki	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3141	Sannancho Iwaya	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3142	Sannancho Muramori	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3143	Sannancho Ibara	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3144	Sannancho Oku	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3145	Sannancho Nosaka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3146	Sannancho Minaminaka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3147	Sannancho Shimoda	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3148	Sannancho Kiraradori	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3151	Sannancho Kusabe	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3152	Sannancho Kitawada	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3153	Sannancho Maegawa	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3154	Sannancho Kaji	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3155	Sannancho Koniya	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3156	Sannancho Kanakura	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3157	Sannancho Wada	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3158	Sannancho Ochi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3159	Sannancho Miwa	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3161	Sannancho Gogano	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3162	Sannancho Sakajiri	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3163	Sannancho Yamamoto	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3164	Sannancho Wakabayashi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3165	Sannancho Tomita	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3166	Sannancho Onojiri	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3167	Sannancho Obatake	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3168	Sannancho Nishitani	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3192	宗教法人・円応教	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3198	丹波市役所　山南支所	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3300	Tamba Shi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3301	Kaibaracho Minamitada	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3302	Kaibaracho Higashioku	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3303	Kaibaracho Minaga	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3304	Kaibaracho Kamiogura	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3305	Kaibaracho Shimogura	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3306	Kaibaracho Kitanaka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3307	Kaibaracho Ishido	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3308	Kaibaracho Kominami	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3309	Kaibaracho Kaibara	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3311	Kaibaracho Hotsubo	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3312	Kaibaracho Taji	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3313	Kaibaracho Kitayama	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3314	Kaibaracho Aguta	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3315	Kaibaracho Oniya	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3316	Kaibaracho Kamono	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3392	柏原税務署	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3394	関西電力　（株）　柏原営業所	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3395	兵庫県立　柏原病院	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3396	丹波市役所　柏原支所	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3401	Kasugacho Yamada	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3402	Kasugacho Shinsai	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3403	Kasugacho Nagao	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3404	Kasugacho Ushigawachi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3411	Kasugacho Asahi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3412	Kasugacho Sonobe	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3413	Kasugacho Ishizai	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3414	Kasugacho Utodani	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3415	Kasugacho Saka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3416	Kasugacho Noyama	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3461	Hikamicho Ichibe	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3462	Hikamicho Osaki	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3463	Hikamicho Kitano	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3464	Hikamicho Iso	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3465	Hikamicho Yokota	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3466	Hikamicho Inatsugi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3467	Hikamicho Hongo	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3495	兵庫県立丹波医療センター	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3571	Hikamicho Shingo	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3572	Hikamicho Tanimura	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3573	Hikamicho Yuri	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3574	Hikamicho Asaka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3575	Hikamicho Ono	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3581	Hikamicho Inahata	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3582	Hikamicho Sano	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3583	Hikamicho Fukuta	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3601	Hikamicho Narimatsu	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3602	Hikamicho Joraku	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3603	Hikamicho Nishinaka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3604	Hikamicho Inuoka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3605	Hikamicho Kuroda	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3606	Hikamicho Agenarimatsu	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3611	Hikamicho Kakishiba	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3612	Hikamicho Osano	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3613	Hikamicho Kamishinjo	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3614	Hikamicho Shimoshinjo	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3621	Hikamicho Otani	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3622	Hikamicho Mihara	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3623	Hikamicho Nakano	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3624	Hikamicho Mikata	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3625	Hikamicho Naka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3626	Hikamicho Kiyozumi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3631	Hikamicho Kamo	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3632	Hikamicho Inaka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3633	Hikamicho Goyu	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3634	Hikamicho Numa	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3641	Hikamicho Kinuyama	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3642	Hikamicho Kora	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3643	Hikamicho Isakuchi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3644	Hikamicho Hibiu	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3645	Hikamicho Kamochi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3646	Hikamicho Kotani	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3651	Hikamicho Hikami	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3652	Hikamicho Sajiki	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3653	Hikamicho Kitayura	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3654	Hikamicho Minamiyura	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3692	丹波市役所	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3693	中兵庫信用金庫	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3801	Aogakicho Higashiashida	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3802	Aogakicho Kurisuno	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3803	Aogakicho Nishiashida	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3804	Aogakicho Tainawa	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3811	Aogakicho Saji	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3812	Aogakicho Ogura	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3821	Aogakicho Hinokura	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3822	Aogakicho Onaza	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3823	Aogakicho Obie	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3824	Aogakicho Kobie	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3825	Aogakicho Soji	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3826	Aogakicho Fumuro	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3827	Aogakicho Inazuchi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3831	Aogakicho Ichibara	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3832	Aogakicho Tozaka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3833	Aogakicho Yamagai	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3834	Aogakicho Nakasaji	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3841	Aogakicho Kuchishioku	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3842	Aogakicho Sawano	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3843	Aogakicho Okushioku	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-3892	丹波市役所　青垣支所	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4121	Kasugacho Ikeo	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4122	Kasugacho Kodari	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4123	Kasugacho Tari	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4124	Kasugacho Nokono	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4125	Kasugacho Tada	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4131	Kasugacho Nanukaichi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4132	Kasugacho Nomura	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4133	Kasugacho Hiramatsu	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4134	Kasugacho Furukawa	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4135	Kasugacho Inazuka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4141	Kasugacho Kuroi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4192	丹波市役所　春日庁舎	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4251	Kasugacho Kamiminosho	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4252	Kasugacho Shimominosho	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4253	Kasugacho Kamba	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4261	Kasugacho Nose	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4262	Kasugacho Kayano	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4263	Kasugacho Hirose	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4264	Kasugacho Matsumori	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4265	Kasugacho Nakayama	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4271	Kasugacho Yuzu	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4272	Kasugacho Higashinaka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4273	Kasugacho Kokuryo	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4274	Kasugacho Tanabara	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4301	Ichijimacho Shimotakeda	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4302	Ichijimacho Nakatakeda	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4311	Ichijimacho Tobera	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4312	Ichijimacho Kitaoku	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4313	Ichijimacho Tari	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4314	Ichijimacho Minami	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4315	Ichijimacho Kita	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4316	Ichijimacho Iwato	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4317	Ichijimacho Uemaki	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4321	Ichijimacho Uegai	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4322	Ichijimacho Kamida	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4323	Ichijimacho Kajiwara	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4324	Ichijimacho Ichijima	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4325	Ichijimacho Kitaokamoto	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4331	Ichijimacho Higashichokushi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4332	Ichijimacho Chokushi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4333	Ichijimacho Tosaka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4334	Ichijimacho Byakugoji	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4335	Ichijimacho Yoto	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4336	Ichijimacho Otogawachi	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4337	Ichijimacho Sanase	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4341	Ichijimacho Kamitakeda	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4342	Ichijimacho Yashiro	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4343	Ichijimacho Shimokamosaka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4344	Ichijimacho Kamikamosaka	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4345	Ichijimacho Tokuo	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	669-4392	丹波市役所　市島支所	Hyogo Ken	13	Tamba Shi	35.1771	135.0497	
+JP	620-0000	Fukuchiyama Shi	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0001	Yamanokuchi	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0002	Hoji	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0003	Kisaichi	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0004	Kawagita	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0005	Innai	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0011	Hazumaki	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0012	Yasui	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0013	Ikebe	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0014	Naka	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0015	Shimoizaki	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0016	Shiroyama	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0017	Izaki	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0021	Tera	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0022	Shimoyanagi	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0023	Hishiya	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0024	Higashinagamachi	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0025	Nishinagamachi	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0026	Gofuku	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0027	Kyo	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0028	Kamishin	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0029	Shimoshin	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0031	Imoji	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0032	Shimokoya	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0033	Kamikoya	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0034	Kaji	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0035	Naiki	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0036	Nakanomachi	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0037	Higashinakanomachi	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0038	Nishinakanomachi	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0039	Nishimachi	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0041	Kitahommachiikku	Kyoto Fu	22	Fukuchiyama Shi	35.297	135.1193	
+JP	620-0042	Kitahommachiniku	Kyoto Fu	22	Fukuchiyama Shi	35.297	135.1193	
+JP	620-0043	Kitasakaemachi	Kyoto Fu	22	Fukuchiyama Shi	35.297	135.1193	
+JP	620-0044	Minamisakaemachi	Kyoto Fu	22	Fukuchiyama Shi	35.297	135.1193	
+JP	620-0045	Ekimaecho	Kyoto Fu	22	Fukuchiyama Shi	35.297	135.1193	
+JP	620-0046	Minamihommachi	Kyoto Fu	22	Fukuchiyama Shi	35.297	135.1193	
+JP	620-0047	Higashihommachi	Kyoto Fu	22	Fukuchiyama Shi	35.297	135.1193	
+JP	620-0051	Showashimmachi	Kyoto Fu	22	Fukuchiyama Shi	35.3041	135.1169	
+JP	620-0052	Showacho	Kyoto Fu	22	Fukuchiyama Shi	35.3043	135.1191	
+JP	620-0053	Nishihommachi	Kyoto Fu	22	Fukuchiyama Shi	35.3051	135.1143	
+JP	620-0054	Suehirocho	Kyoto Fu	22	Fukuchiyama Shi	35.3051	135.1143	
+JP	620-0055	Saso(Sasoshimmachi)	Kyoto Fu	22	Fukuchiyama Shi	35.3051	135.1143	
+JP	620-0055	Sasoshimmachi	Kyoto Fu	22	Fukuchiyama Shi	35.3051	135.1143	
+JP	620-0056	Atsunakamachi	Kyoto Fu	22	Fukuchiyama Shi	35.305	135.111	
+JP	620-0057	Tonyamachi	Kyoto Fu	22	Fukuchiyama Shi	35.3083	135.1104	
+JP	620-0058	Atsu	Kyoto Fu	22	Fukuchiyama Shi	35.3051	135.1143	
+JP	620-0059	Atsuhigashimachi	Kyoto Fu	22	Fukuchiyama Shi	35.3038	135.1142	
+JP	620-0061	Aragahigashimachi	Kyoto Fu	22	Fukuchiyama Shi	35.3123	135.1122	
+JP	620-0062	Wakuichicho	Kyoto Fu	22	Fukuchiyama Shi	35.3081	135.1145	
+JP	620-0063	Aragashimmachi	Kyoto Fu	22	Fukuchiyama Shi	35.3115	135.1108	
+JP	620-0064	Iwaihigashimachi	Kyoto Fu	22	Fukuchiyama Shi	35.3117	135.1083	
+JP	620-0065	Kamiaraga	Kyoto Fu	22	Fukuchiyama Shi	35.3109	135.1115	
+JP	620-0066	Shimoaraga	Kyoto Fu	22	Fukuchiyama Shi	35.3109	135.1115	
+JP	620-0067	Aragahiruzu	Kyoto Fu	22	Fukuchiyama Shi	35.3109	135.1115	
+JP	620-0071	Ichio	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0072	Shimoamazu	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0073	Chokushi	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0074	Ishimoto	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0075	Hae	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0076	Urushigahana	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0077	Oro	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0078	Kobunoki	Kyoto Fu	22	Fukuchiyama Shi	35.3044	135.1149	
+JP	620-0201	Amaza	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0211	Shimonojo	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0212	Itsumori	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0213	Nagao	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0214	Kaminojo	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0221	Kumohara	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0301	Oecho Komori	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0302	Oecho Seki	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0303	Oecho Kanaya	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0304	Oecho Ueno	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0305	Oecho Habi	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0311	Oecho Tadewara	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0312	Oecho Gujo	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0313	Oecho Hito	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0314	Oecho Owarata	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0321	Oecho Butsushoji	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0322	Oecho Kewara	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0323	Oecho Naiku	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0324	Oecho Futamata	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0325	Oecho Amadauchi	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0326	Oecho Hashidani	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0327	Oecho Kitabara	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0331	Oecho Sogo	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0332	Oecho Takatsue	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0333	Oecho Nika	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0334	Oecho Ichiwaradani	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0341	Oecho Kitaariji	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0342	Oecho Minamiariji	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0351	Oecho Sembara	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0352	Oecho Minamiyama	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0353	Oecho Natsuma	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0354	Oecho Arita	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0355	Oecho Tsunezu	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0356	Oecho Bito	Kyoto Fu	22	Fukuchiyama Shi	35.3008	135.1231	
+JP	620-0801	Toda	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0802	Oki	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0803	Kannonji	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0804	Isa	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0805	Minamitsuchinocho	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0806	Seikacho	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0807	Higashinocho	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0808	Tsuchi	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0811	Kitahiranocho	Kyoto Fu	22	Fukuchiyama Shi	35.2956	135.1726	
+JP	620-0812	Higashihiranocho	Kyoto Fu	22	Fukuchiyama Shi	35.294	135.1769	
+JP	620-0813	Minamihiranocho	Kyoto Fu	22	Fukuchiyama Shi	35.2913	135.1759	
+JP	620-0814	Nishihiranocho	Kyoto Fu	22	Fukuchiyama Shi	35.2932	135.1735	
+JP	620-0815	Nagayamacho	Kyoto Fu	22	Fukuchiyama Shi	35.2932	135.1678	
+JP	620-0816	Oikezakacho	Kyoto Fu	22	Fukuchiyama Shi	35.2933	135.166	
+JP	620-0817	Nakasakacho	Kyoto Fu	22	Fukuchiyama Shi	35.2954	135.1698	
+JP	620-0821	Mimata	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0822	Hagiwara	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0823	Ikuno	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0824	Horikoshi	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0825	Ueno	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0826	Shogoji	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0827	Sakamuro	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0828	Shosaka	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0831	Iwasaki	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0832	Ikeda	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0833	Miya	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0834	Nakachi	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0835	Goshoji	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0836	Ochi	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0837	Tano	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0838	Sasaba	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0839	Shimoji	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0841	Komabashimmachi	Kyoto Fu	22	Fukuchiyama Shi	35.2748	135.1674	
+JP	620-0842	Osadakita	Kyoto Fu	22	Fukuchiyama Shi	35.2748	135.1674	
+JP	620-0843	Osadaminami	Kyoto Fu	22	Fukuchiyama Shi	35.2748	135.1674	
+JP	620-0844	Tonoichi	Kyoto Fu	22	Fukuchiyama Shi	35.2748	135.1674	
+JP	620-0845	Uematsu	Kyoto Fu	22	Fukuchiyama Shi	35.2748	135.1674	
+JP	620-0846	Osadadan	Kyoto Fu	22	Fukuchiyama Shi	35.2748	135.1674	
+JP	620-0847	Iwama	Kyoto Fu	22	Fukuchiyama Shi	35.2748	135.1674	
+JP	620-0848	Ichinotani	Kyoto Fu	22	Fukuchiyama Shi	35.2748	135.1674	
+JP	620-0849	Sunagomachi	Kyoto Fu	22	Fukuchiyama Shi	35.2748	135.1674	
+JP	620-0851	Onoshita	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0852	Onoe	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0853	Osadanocho	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0854	Takabatake	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0855	Haze(Shimmachi)	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0856	Haze(Miyamachi)	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0857	Haze	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0858	Ono	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0859	Kikyogaoka	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0861	Akitsugaoka	Kyoto Fu	22	Fukuchiyama Shi	35.2952	135.1533	
+JP	620-0862	Higashikayanocho	Kyoto Fu	22	Fukuchiyama Shi	35.2952	135.1533	
+JP	620-0863	Komatsugaoka	Kyoto Fu	22	Fukuchiyama Shi	35.2952	135.1533	
+JP	620-0864	Minamikayanocho	Kyoto Fu	22	Fukuchiyama Shi	35.2952	135.1533	
+JP	620-0865	Nishikayanocho	Kyoto Fu	22	Fukuchiyama Shi	35.2952	135.1533	
+JP	620-0866	Maedashimmachi	Kyoto Fu	22	Fukuchiyama Shi	35.2952	135.1533	
+JP	620-0867	Maeda	Kyoto Fu	22	Fukuchiyama Shi	35.2952	135.1533	
+JP	620-0871	Okano2-Machi	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0872	Okano1-Machi	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0873	Okano3-Machi	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0874	Horiguchi	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0875	Jagahana	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0876	Mizuchi	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0877	Morigai	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0878	Hiyoshigaoka	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0879	Araki	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0881	Uchidacho	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0882	Higashibori	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0883	Hombori	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0884	Minamihombori	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0885	Minamikotanigaoka	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0886	Nishikotanigaoka	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0887	Higashikotanigaoka	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0888	Noke	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0891	Okanoemachi	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0892	Higashiokacho	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0893	Kitakotanigaoka	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0894	Marutagaoka	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0895	Midorigaokacho	Kyoto Fu	22	Fukuchiyama Shi	35.2867	135.1644	
+JP	620-0901	Kamisasaki	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0902	Kita	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0903	Hino	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0904	Joganji	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0905	Tawa	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0906	Shingu	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0907	Ichinomiya	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0908	Shimosasaki	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0909	Nakasasaki	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0911	Kamiochi	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0912	Shimoochi	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0913	Maki	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0914	Tatsuwara	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0915	Juni	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0916	Musochi	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0917	Nobana	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0918	Ebisu	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0931	Kitahago	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0931	Saso(Kitahago)	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0932	Nishihago	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0932	Saso(Nishihago)	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0933	Saso(Higashihago)	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0933	Higashihago	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0934	Minamihago	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0934	Saso(Minamihago)	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0935	Mukaino	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0936	Shomyoji	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0937	Muro	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0938	Onowaki	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0939	Ichidera	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0940	Ekinancho	Kyoto Fu	22	Fukuchiyama Shi	35.2893	135.1183	
+JP	620-0943	Kitaokacho	Kyoto Fu	22	Fukuchiyama Shi	35.2893	135.1183	
+JP	620-0944	Minamiokamachi	Kyoto Fu	22	Fukuchiyama Shi	35.2911	135.124	
+JP	620-0945	Hirominecho	Kyoto Fu	22	Fukuchiyama Shi	35.2909	135.1187	
+JP	620-0946	Minamiamadacho	Kyoto Fu	22	Fukuchiyama Shi	35.2893	135.1183	
+JP	620-0947	Asahigaoka	Kyoto Fu	22	Fukuchiyama Shi	35.2885	135.1193	
+JP	620-0948	Yuhigaoka	Kyoto Fu	22	Fukuchiyama Shi	35.2879	135.1146	
+JP	620-0948	Saso(Yuhigaoka)	Kyoto Fu	22	Fukuchiyama Shi	35.2879	135.1146	
+JP	620-0949	Tsutsujigaoka	Kyoto Fu	22	Fukuchiyama Shi	35.2893	135.1183	
+JP	620-0951	Tomioka	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0952	Daimon	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0953	Imayasu	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0954	Handa	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0955	Haishi	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0956	Sukumozuka	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0957	Yamazaki	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0958	Satsukigaoka	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0961	Ishiba	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0962	Kuchiebara	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0963	Okuebara	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0964	Amaguri	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0965	Tarumi	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0966	Tsuji	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0967	Hatakenaka	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0968	Kitayama	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0969	Kayanodai	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0971	Sageto	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0972	Komaki	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0973	Dan	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	620-0974	Hoyo	Kyoto Fu	22	Fukuchiyama Shi	35.3119	135.0887	
+JP	623-0011	Aonocho	Kyoto Fu	22	Ayabe Shi	35.3057	135.2591	
+JP	623-0012	Kawaitocho	Kyoto Fu	22	Ayabe Shi	35.3004	135.263	
+JP	623-0013	Ayanakacho	Kyoto Fu	22	Ayabe Shi	35.3012	135.2591	
+JP	623-0014	Wakatakecho	Kyoto Fu	22	Ayabe Shi	35.2987	135.2594	
+JP	623-0015	Wakamatsucho	Kyoto Fu	22	Ayabe Shi	35.3	135.2584	
+JP	623-0016	Nishimachi	Kyoto Fu	22	Ayabe Shi	35.3012	135.2598	
+JP	623-0021	Hommachi	Kyoto Fu	22	Ayabe Shi	35.2967	135.256	
+JP	623-0022	Shingucho	Kyoto Fu	22	Ayabe Shi	35.2966	135.2594	
+JP	623-0023	Shimmachi	Kyoto Fu	22	Ayabe Shi	35.2962	135.2585	
+JP	623-0024	Tamachi	Kyoto Fu	22	Ayabe Shi	35.2962	135.2567	
+JP	623-0025	Tsukimicho	Kyoto Fu	22	Ayabe Shi	35.2969	135.2551	
+JP	623-0026	Jingujicho	Kyoto Fu	22	Ayabe Shi	35.2975	135.2503	
+JP	623-0031	Mikatacho	Kyoto Fu	22	Ayabe Shi	35.2996	135.2753	
+JP	623-0032	Nodacho	Kyoto Fu	22	Ayabe Shi	35.2803	135.2699	
+JP	623-0033	Teramachi	Kyoto Fu	22	Ayabe Shi	35.2859	135.2612	
+JP	623-0034	Tanocho	Kyoto Fu	22	Ayabe Shi	35.2794	135.2533	
+JP	623-0035	Uenocho	Kyoto Fu	22	Ayabe Shi	35.2905	135.2559	
+JP	623-0036	Hongucho	Kyoto Fu	22	Ayabe Shi	35.2948	135.2619	
+JP	623-0037	Nammatsucho	Kyoto Fu	22	Ayabe Shi	35.2954	135.2634	
+JP	623-0041	Nobucho	Kyoto Fu	22	Ayabe Shi	35.306	135.2366	
+JP	623-0042	Okacho	Kyoto Fu	22	Ayabe Shi	35.299	135.2388	
+JP	623-0043	Uwanobucho	Kyoto Fu	22	Ayabe Shi	35.2949	135.2336	
+JP	623-0044	Yasubacho	Kyoto Fu	22	Ayabe Shi	35.2789	135.2375	
+JP	623-0045	Takatsucho	Kyoto Fu	22	Ayabe Shi	35.2914	135.2116	
+JP	623-0046	Oshimacho	Kyoto Fu	22	Ayabe Shi	35.2981	135.225	
+JP	623-0051	Inokurashimmachi	Kyoto Fu	22	Ayabe Shi	35.3055	135.2502	
+JP	623-0052	Saiwaidori	Kyoto Fu	22	Ayabe Shi	35.3026	135.2456	
+JP	623-0053	Miyashirocho	Kyoto Fu	22	Ayabe Shi	35.3004	135.2448	
+JP	623-0054	Inokuracho	Kyoto Fu	22	Ayabe Shi	35.3019	135.2419	
+JP	623-0061	Tenjincho	Kyoto Fu	22	Ayabe Shi	35.3013	135.2549	
+JP	623-0062	Aioicho	Kyoto Fu	22	Ayabe Shi	35.3002	135.2547	
+JP	623-0063	Hirokoji	Kyoto Fu	22	Ayabe Shi	35.3007	135.2543	
+JP	623-0064	Nakanocho	Kyoto Fu	22	Ayabe Shi	35.3007	135.2543	
+JP	623-0065	Nishishimmachi	Kyoto Fu	22	Ayabe Shi	35.3004	135.2532	
+JP	623-0066	Ekimaedori	Kyoto Fu	22	Ayabe Shi	35.3007	135.2543	
+JP	623-0116	Shimoyatacho	Kyoto Fu	22	Ayabe Shi	35.309	135.2832	
+JP	623-0225	Ogaicho	Kyoto Fu	22	Ayabe Shi	35.3098	135.2026	
+JP	629-1263	Takanosucho	Kyoto Fu	22	Ayabe Shi	35.2991	135.3081	
+JP	629-1264	Nishibaracho	Kyoto Fu	22	Ayabe Shi	35.2941	135.2879	
+JP	629-1273	Shimobaracho	Kyoto Fu	22	Ayabe Shi	35.2805	135.3117	
+JP	629-1274	Wagicho	Kyoto Fu	22	Ayabe Shi	35.2772	135.2922	
+JP	622-0304	Inohana	Kyoto Fu	22	Funai Gun 	35.2247	135.3095	
+JP	622-0445	Kamadanioku	Kyoto Fu	22	Funai Gun 	35.1545	135.2987	
+JP	622-0451	Shimookubo	Kyoto Fu	22	Funai Gun 	35.1826	135.2953	
+JP	622-0452	Kamiokubo	Kyoto Fu	22	Funai Gun 	35.1874	135.307	

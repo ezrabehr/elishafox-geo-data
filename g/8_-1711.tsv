@@ -1,0 +1,103 @@
+CA	N3P	Brantford Northeast	Ontario	ON	Brant	43.1818	-80.2367	1
+CA	N3R	Brantford Central	Ontario	ON	Brant	43.1692	-80.2684	1
+CA	N3S	Brantford Southeast	Ontario	ON	Brant	43.1394	-80.2357	1
+CA	N3T	Brantford Southwest	Ontario	ON	Brant	43.131	-80.3254	5
+CA	N3V	Brantford Northwest	Ontario	ON	Brant	43.1734	-80.298	1
+CA	L0N	Dufferin County (Shelburne)	Ontario	ON	Dufferin County	44.0317	-80.2068	6
+CA	L8N	Hamilton (Stinson / Corktown)	Ontario	ON	Hamilton	43.4017	-80.017	5
+CA	L0M	Georgian Bay South Shore (Angus)	Ontario	ON		44.3269	-80.0333	6
+CA	L7J	Acton	Ontario	ON		43.6297	-80.0415	4
+CA	L9V	Orangeville North	Ontario	ON	Orangeville	43.9597	-80.1079	4
+CA	L9W	Orangeville South	Ontario	ON	Orangeville	43.9702	-80.016	5
+CA	L9Y	Collingwood	Ontario	ON		44.4834	-80.2164	4
+CA	L9Z	Wasaga Beach	Ontario	ON		44.5168	-80.0164	4
+CA	N0B	Wellington (Elora)	Ontario	ON		43.5569	-80.4414	6
+CA	N0C	Georgian Bay Southwest Shore (Dundalk)	Ontario	ON		44.2561	-80.5029	6
+CA	N0E	Brant and Norfolk (Waterford)	Ontario	ON		42.6618	-80.5572	5
+CA	N0G	Huron (Wingham)	Ontario	ON		44.0024	-81.0676	6
+CA	N0H	Bruce Peninsula (Wiarton)	Ontario	ON		44.6941	-81.0962	6
+CA	N0J	Oxford (Norwich)	Ontario	ON		42.9775	-80.7057	5
+CA	N0K	Perth (Mitchell)	Ontario	ON		43.5067	-81.1582	6
+CA	N0L	Elgin (Dorchester)	Ontario	ON		42.7557	-81.4533	6
+CA	N0M	Middlesex (Clinton)	Ontario	ON		43.2788	-81.5442	6
+CA	N0N	Lambton (Forest)	Ontario	ON		42.9062	-82.11	6
+CA	N1C	Guelph South	Ontario	ON	Guelph	43.4921	-80.2267	1
+CA	N1E	Guelph North	Ontario	ON	Guelph	43.5677	-80.2418	1
+CA	N1G	Guelph Central	Ontario	ON	Guelph	43.5184	-80.2257	1
+CA	N1H	Guelph Northwest	Ontario	ON	Guelph	43.5588	-80.3004	5
+CA	N1K	Guelph West	Ontario	ON	Guelph	43.526	-80.3051	5
+CA	N1L	Guelph East	Ontario	ON	Guelph	43.516	-80.19	1
+CA	N1M	Fergus	Ontario	ON		43.7001	-80.3664	4
+CA	N1P	Cambridge South	Ontario	ON	Cambridge	43.3398	-80.2955	1
+CA	N1R	Cambridge Central	Ontario	ON	Cambridge	43.3666	-80.2239	5
+CA	N1S	Cambridge Southwest	Ontario	ON	Cambridge	43.3592	-80.3347	1
+CA	N1T	Cambridge East	Ontario	ON	Cambridge	43.3849	-80.2833	1
+CA	N2A	Kitchener East	Ontario	ON	Kitchener	43.4413	-80.4246	1
+CA	N2B	Kitchener Northeast	Ontario	ON	Kitchener	43.4646	-80.4467	1
+CA	N2C	Kitchener South Central	Ontario	ON	Kitchener	43.4182	-80.4451	1
+CA	N2E	Kitchener Southwest	Ontario	ON	Kitchener	43.4106	-80.5011	1
+CA	N2G	Kitchener Central	Ontario	ON	Kitchener	43.4443	-80.4891	1
+CA	N2H	Kitchener North Central	Ontario	ON	Kitchener	43.4581	-80.4818	1
+CA	N2J	Waterloo Southeast	Ontario	ON	Waterloo	43.504	-80.5366	1
+CA	N2K	Kitchener North	Ontario	ON	Kitchener	43.4961	-80.4936	4
+CA	N2L	Waterloo South	Ontario	ON	Waterloo	43.4715	-80.5454	1
+CA	N2M	Kitchener Northwest	Ontario	ON	Kitchener	43.4363	-80.5093	1
+CA	N2N	Kitchener West	Ontario	ON	Kitchener	43.426	-80.5438	1
+CA	N2P	Kitchener Southeast	Ontario	ON	Kitchener	43.3878	-80.4296	1
+CA	N2R	Kitchener South	Ontario	ON	Kitchener	43.3849	-80.487	1
+CA	N2T	Waterloo Southwest	Ontario	ON	Waterloo	43.453	-80.5692	1
+CA	N2V	Waterloo Northwest	Ontario	ON	Waterloo	43.4764	-80.5842	1
+CA	N2Z	Kincardine	Ontario	ON		44.1664	-81.601	4
+CA	N3A	Baden	Ontario	ON		43.4001	-80.6497	4
+CA	N3B	Elmira	Ontario	ON		43.6001	-80.5497	4
+CA	N3C	Cambridge Northeast	Ontario	ON	Cambridge	43.4389	-80.2649	1
+CA	N3E	Cambridge Northwest	Ontario	ON	Cambridge	43.4193	-80.3505	1
+CA	N3H	Cambridge West	Ontario	ON	Cambridge	43.4267	-80.3699	1
+CA	N3L	Paris	Ontario	ON		43.2	-80.3833	4
+CA	N3Y	Simcoe	Ontario	ON		42.8334	-80.2997	4
+CA	N4B	Delhi	Ontario	ON		42.8501	-80.4997	4
+CA	N4G	Tillsonburg	Ontario	ON		42.8599	-80.7262	4
+CA	N4K	Owen Sound	Ontario	ON		44.5672	-80.9435	4
+CA	N4L	Meaford	Ontario	ON		44.6001	-80.583	4
+CA	N4N	Hanover	Ontario	ON		44.1501	-81.033	4
+CA	N4S	Woodstock Central	Ontario	ON	Woodstock	43.1432	-80.7338	1
+CA	N4T	Woodstock North	Ontario	ON	Woodstock	43.1485	-80.7319	4
+CA	N4V	Woodstock South	Ontario	ON	Woodstock	43.115	-80.743	1
+CA	N4W	Listowel	Ontario	ON		43.7334	-80.9497	4
+CA	N4X	St. Mary's	Ontario	ON		43.2655	-81.1687	1
+CA	N4Z	Stratford South	Ontario	ON		43.3634	-81.0069	5
+CA	N5A	Stratford North	Ontario	ON		43.3668	-80.9497	4
+CA	N5C	Ingersoll	Ontario	ON		43.0334	-80.883	4
+CA	N5H	Aylmer	Ontario	ON		42.7668	-80.983	4
+CA	N5L	Port Stanley	Ontario	ON		42.6668	-81.2164	4
+CA	N5P	St. Thomas North	Ontario	ON	St. Thomas 	42.7779	-81.1769	4
+CA	N5R	St. Thomas South	Ontario	ON	St. Thomas 	42.7597	-81.1762	1
+CA	N5V	London (YXU / North and East Argyle / East Huron Heights)	Ontario	ON	London	43.0233	-81.1643	1
+CA	N5W	London East (SW Argyle / Hamilton Road)	Ontario	ON	London	42.9856	-81.1821	1
+CA	N5X	London (Fanshawe / Stoneybrook / Stoney Creek / Uplands / East Masonville)	Ontario	ON	London	43.0443	-81.2391	1
+CA	N5Y	London (West Huron Heights / Carling)	Ontario	ON	London	43.0123	-81.2307	1
+CA	N5Z	London (Glen Cairn)	Ontario	ON	London	42.966	-81.2053	1
+CA	N6A	London North (UWO)	Ontario	ON	London	42.9976	-81.2563	6
+CA	N6B	London Central	Ontario	ON	London	42.9835	-81.2386	6
+CA	N6C	London South (East Highland / North White Oaks / North Westminster)	Ontario	ON	London	42.9582	-81.238	6
+CA	N6E	London (South White Oaks / Central Westminster / East Longwoods / West Brockley)	Ontario	ON	London	42.9185	-81.2244	6
+CA	N6G	London (Sunningdale / West Masonville / Medway / NE Hyde Park / East Fox Hollow)	Ontario	ON	London	43.0147	-81.3049	6
+CA	N6H	London West (Central Hyde Park / Oakridge)	Ontario	ON	London	42.9915	-81.3402	6
+CA	N6J	London (Southcrest / East Westmount / West Highland)	Ontario	ON	London	42.9546	-81.2735	6
+CA	N6K	London (Riverbend / Woodhull / North Sharon Creek / Byron / West Westmount)	Ontario	ON	London	42.9536	-81.3418	6
+CA	N6L	London (East Tempo)	Ontario	ON	London	42.8719	-81.2472	6
+CA	N6M	London (Jackson / Old Victoria / Bradley / North Highbury)	Ontario	ON	London	42.9632	-81.1392	6
+CA	N6N	London (South Highbury / Glanworth / East Brockley / SE Westminster)	Ontario	ON	London	42.8997	-81.1592	6
+CA	N6P	London (Talbot / Lambeth / West Tempo / South Sharon Creek)	Ontario	ON	London	42.8909	-81.3236	6
+CA	N7A	Goderich	Ontario	ON		43.7501	-81.7165	4
+CA	N7G	Strathroy	Ontario	ON		42.9551	-81.6223	4
+CA	N7S	Sarnia Central	Ontario	ON	Sarnia	42.9888	-82.3592	1
+CA	N7T	Sarnia Southwest	Ontario	ON	Sarnia	42.9578	-82.2777	5
+CA	N7V	Sarnia Northwest	Ontario	ON	Sarnia	42.9998	-82.3926	1
+CA	N7W	Sarnia Southeast	Ontario	ON	Sarnia	42.9644	-82.3259	1
+CA	N7X	Sarnia Northeast	Ontario	ON	Sarnia	43.0214	-82.3212	1
+CA	N8A	Wallaceburg	Ontario	ON		42.593	-82.3885	4
+US	48040	Marysville	Michigan	MI	St. Clair	42.9135	-82.4813	4
+US	48059	Fort Gratiot	Michigan	MI	St. Clair	43.0888	-82.4905	1
+US	48060	Port Huron	Michigan	MI	St. Clair	42.9958	-82.4599	4
+US	48061	Port Huron	Michigan	MI	St. Clair	42.9709	-82.4249	4

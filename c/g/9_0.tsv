@@ -1,0 +1,805 @@
+2967166	Yzeure		46.56596	3.35446	PPL	FR	84	13435	239	Europe/Paris	Isodrus|Izer|Izjor|yi ze er
+2967189	Yvetot		49.61744	0.75814	PPL	FR	28	11232	148	Europe/Paris	Iveto|Yvetot-la-Montagne|ywtwt
+2967203	Yssingeaux		45.14282	4.12372	PPLA3	FR	84	7286	864	Europe/Paris	Issenzho|Issingeaux|Sinjau|aysynzhw|issanjo|yi sang ruo
+2967245	Yerres		48.71785	2.49338	PPL	FR	11	28897	73	Europe/Paris	Jer
+2967745	Voisins-le-Bretonneux		48.75793	2.05137	PPL	FR	11	13486	164	Europe/Paris	Voisins|Vuazen-Le-Bretonne|Vuazen-le-Bretonne
+2967849	Vitry-sur-Seine		48.78716	2.40332	PPL	FR	11	81001	32	Europe/Paris	Port-de-Marat|Vitri na Seni|Vitri sjur Sen|Vitri-sjur-Sen|Vitry|biteuliswileusen|fytry swr syn|sai na he pan wei ti|vuitori=shuru=senu|wytry swr sn|wytry-swr-sn
+2967856	Vitry-le-François	Vitry-le-Francois	48.72472	4.58439	PPLA3	FR	44	17250	102	Europe/Paris	Vitri-le-Fransua|Vitry-sur-Marne|wei te li lei fu lang suo wa
+2967917	Viry-Châtillon	Viry-Chatillon	48.67211	2.39318	PPL	FR	11	31131	38	Europe/Paris	Viri Shatijon|Viri-Shatijon|Viri-Shatillon|Viry|bilisyatiyong|vuiri=shatiyon|wei li sha di long|wyry shtywn
+2967934	Viroflay		48.80078	2.16181	PPL	FR	11	16137	110	Europe/Paris	Virofle|vuirofure
+2968035	Vineuil		47.5838	1.37601	PPL	FR	24	6950	84	Europe/Paris	
+2968054	Vincennes		48.8486	2.43769	PPL	FR	11	45923	57	Europe/Paris	Vensen|Vensenas|Vensenn|Vilcenia|baengsen|fansan|vuansen'nu|wan sai ne|wnsn|wsn
+2968142	Villiers-sur-Marne		48.831	2.54844	PPL	FR	11	30252	97	Europe/Paris	Vil'e-sjur-Marn|Vilije sir Marn|Villiers|billieswileumaleun|ma en he pan wei li ye er|vuirie=shuru=marunu|wyh swr mrn|wylyh-swr-mrn
+2968176	Villiers-le-Bel		49.00875	2.39819	PPL	FR	11	27028	90	Europe/Paris	Vil'e-le-Bel'|Vilije le Bel|Villiers|billieleubel|vuirie=ru=beru|wei li ye er lei bo|wyr lw bl
+2968254	Villeurbanne		45.76601	4.8795	PPL	FR	84	131445	177	Europe/Paris	Vijjorban|Vijorban|Vilerban|Vilerbana|Vilerbanas|Viljurban|Villerbann|billoeleuban|fylwrban|vilerbani|vuiruruban'nu|wei lei ban|wei lei he peng na|wywrbn
+2968275	Villetaneuse		48.95833	2.34167	PPL	FR	11	12025	40	Europe/Paris	Vil'tanez|wei er ta na si
+2968348	Villers-Saint-Paul		49.28885	2.48968	PPL	FR	32	6216	37	Europe/Paris	Viller-Sen-Pol'|Villers|wei lai er sheng bo
+2968405	Villers-Cotterêts	Villers-Cotterets	49.25311	3.09003	PPL	FR	32	10068	132	Europe/Paris	Vijer Kotre|Villare ad Collum Retiae|Viller-Kotre|wei lai ke te lei
+2968475	Villepreux		48.82815	1.9976	PPL	FR	11	9895	113	Europe/Paris	Vil'pre
+2968482	Villepinte		48.96203	2.53253	PPL	FR	11	37114	57	Europe/Paris	
+2968496	Villeparisis		48.94208	2.61463	PPL	FR	11	23931	64	Europe/Paris	Vil'parizi
+2968507	Villennes-sur-Seine		48.94137	1.99137	PPL	FR	11	5070	111	Europe/Paris	Villenn-Sjur-Sen|Villenn-sjur-Sen|Villennes
+2968511	Villeneuve-sur-Yonne		48.08247	3.29688	PPL	FR	27	5627	80	Europe/Paris	Vil'nev-Sjur-Ionn|Vil'nev-sjur-Ionn|Villeneuve|Villeneuve-le-Roi|yue ne he pan wei er na wo
+2968529	Villeneuve-Saint-Georges		48.73219	2.44925	PPL	FR	11	30881	35	Europe/Paris	Vil'nev-Sen-Zhorzh|Vil'njov-Sen-Zhorzh|Villeneuve|Villeneuve-la-Montagne|Vilnev Sen Zhorzh|bilnoebeusaengjoleuju|fylnwf san jwrj|vuirunuvu=san=joruju|wylnww-sn-zhrzh|wynw sn zhwrzh|xin cheng sheng qiao zhi
+2968546	Villeneuve-le-Roi		48.73684	2.40081	PPL	FR	11	17575	86	Europe/Paris	Vil'nev-Le-Rua|Vil'nev-le-Rua|Villeneuve|Villeneuve-sur-Seine|vuirunuvu=ru=rowa|xin cheng lei lu wa
+2968555	Villeneuve-la-Garenne		48.93935	2.31478	PPL	FR	11	22036	28	Europe/Paris	Vil'nev-la-Garenn|Villeneuve|Vilnev la Garan|bilnoebeulagalen|vuirunuvu=ra=garen'nu|wynyw lgrn|xin cheng-la jia lun
+2968653	Villemomble		48.88333	2.5	PPL	FR	11	28001	69	Europe/Paris	Vil'mombl'|Vilemombl|Villemonble|bilmongbeul|vuirumonburu|wei lei meng bu lei|wyamwmb|wylmwmbl
+2968655	Villemoisson-sur-Orge		48.66632	2.33657	PPL	FR	11	7250	42	Europe/Paris	Vil'muasson-Sjur-Orzh|Vil'muasson-sjur-Orzh|Villemoisson|ao er ri he pan wei lai mu wa song
+2968682	Villemandeur		47.98701	2.71802	PPL	FR	24	6498	93	Europe/Paris	Vil'mander|wei lai mang de
+2968705	Villejuif		48.7939	2.35992	PPL	FR	11	48048	110	Europe/Paris	Vil'zhjuif|Vil'zhuif|Vilzhif|Vilzhuif|biljwipeu|fyljwyf|vuirujuifu|wylzhwyyf|wywzhwyyf|you tai cheng
+2968748	Villefranche-sur-Saône	Villefranche-sur-Saone	45.98967	4.71961	PPLA3	FR	84	32994	188	Europe/Paris	Commune-Franche|VFC|Velafranche|Vil'fransh-sjur-Son|Vilfransh na Soni|Ville-Libre-sur-Saone|Villefranche|Villefranche sobre Saona|XVF|bilpeulangsyuswileuson|vuirufuranshu=shuru=sonu|wyywfransh swr sywn
+2968819	Ville-d'Avray		48.82358	2.19311	PPL	FR	11	11431	115	Europe/Paris	
+2968823	Villecresnes		48.72002	2.5394	PPL	FR	11	8978	64	Europe/Paris	Vil'kren|wei lai ke lei na
+2968861	Villebon-sur-Yvette		48.70594	2.24019	PPL	FR	11	9983	65	Europe/Paris	Vil'bon-Sjur-Ivett|Vil'bon-sjur-Ivett|Villebon|yi fu te he pan wei lei bang
+2968935	Villars		45.46785	4.35539	PPL	FR	84	8709	472	Europe/Paris	
+2969058	Villabé	Villabe	48.58949	2.45096	PPL	FR	11	5090	84	Europe/Paris	wei la bei
+2969109	Vigneux-sur-Seine		48.70291	2.41357	PPL	FR	11	26692	33	Europe/Paris	Vigneux|Vin'e-Sjur-Sen|Vin'e-sjur-Sen|Vine sir Sen|binoeswileusen|sai na he pan wei ni e|vuinyu=shuru=senu|wynywswrsn
+2969257	Vierzon		47.22186	2.0684	PPLA3	FR	24	29876	103	Europe/Paris	V'erzon|Verzon|Vierzon-Ville|Vjerzon|XVZ|bieleujong|vuieruzon|wei ye er zong|wyrzwn
+2969284	Vienne		45.52569	4.87484	PPLA3	FR	84	32293	175	Europe/Paris	V'enn|VYN|Viana|Viena|Viena del Delfinat|Vienne-la-Patriote|XVI
+2969392	Vichy		46.12709	3.42577	PPLA3	FR	84	27019	266	Europe/Paris	VHY|Vichei|Vippiacum|Vishi|Vishy|Visi|Visy|bisi|fyshy|vishi|vuishi|wei qi|wshy|wwysy|wyshy|wysy
+2969608	Vert-Saint-Denis		48.56818	2.62007	PPL	FR	11	8275	80	Europe/Paris	Ver-Sen-Deni
+2969679	Versailles		48.80359	2.13424	PPLA2	FR	11	85416	140	Europe/Paris	Berceau-de-la-Liberte|Bersallies|Versaj|Versajlo|Versal'|Versalhes|Versalia|Versaliae|Versalis|Versalles|Wersal|XVE|beleusayu|vuerusaiyu
+2969692	Verrières-le-Buisson	Verrieres-le-Buisson	48.74565	2.26796	PPL	FR	11	16789	85	Europe/Paris	Verr'er-Le-Bjuisson|Verr'er-le-Bjuisson|Verrer-le-Bjuisson|Verrieres|fu er li ai lei bi yi song
+2969751	Vernouillet		48.97146	1.98082	PPL	FR	11	9965	52	Europe/Paris	
+2969752	Vernouillet		48.7209	1.36951	PPL	FR	24	11783	129	Europe/Paris	
+2969766	Vernon		49.09292	1.46332	PPL	FR	28	26037	29	Europe/Paris	
+2969796	Verneuil-sur-Seine		48.97388	1.9648	PPL	FR	11	16790	60	Europe/Paris	Vernej-Sjur-Sen|Vernej-sjur-Sen|Verneuil|wrnwyl swr syn
+2969799	Verneuil-sur-Avre		48.73949	0.92731	PPL	FR	28	7229	176	Europe/Paris	Verneig-syr-Avr|Vernej-sjur-Avr|Verneuil|Vernjoj-sjur-Avr|Vernolium in Pertico|a fu er he pan wei er ne yi|wrnwyl swr awr
+2970072	Vénissieux	Venissieux	45.69706	4.88593	PPL	FR	84	57584	194	Europe/Paris	Venis'e|Venis'jo|Venisje|Venissioex|benisioe|vuenishu|wei ni xi e|wnysyw
+2970080	Veneux-les-Sablons		48.37872	2.79499	PPL	FR	11	5091	78	Europe/Paris	Vene-Le-Sablon|Vene-le-Sablon|Veneux|Veneux-Les Sablons|wnwks las sblns
+2970110	Vendôme	Vendome	47.79292	1.06556	PPLA3	FR	24	19226	85	Europe/Paris	Vandom|Vantom|Vendome-Regenere|Vindocinum|vuandomu|wang duo mu|wndm
+2970203	Vélizy-Villacoublay	Velizy-Villacoublay	48.78198	2.19395	PPL	FR	11	21741	180	Europe/Paris	Velizi Vilakuble|Velizi-Villakuble|Velizy|Villacoublay|bellijibillakubeulle|vueriji=vuirakubure|wlyzy wyykwblh
+2970237	Veigné	Veigne	47.28556	0.74079	PPL	FR	24	5771	73	Europe/Paris	Ven'e|wei nie
+2970275	Veauche		45.56326	4.29192	PPL	FR	84	8189	386	Europe/Paris	Vosh|wo ke|wywch
+2970338	Vaux-le-Pénil	Vaux-le-Penil	48.52803	2.69165	PPL	FR	11	11758	69	Europe/Paris	Vaux|Vo-Le-Penij|Vo-le-Penij|wawks lh pnyl
+2970432	Vauréal	Vaureal	49.03333	2.03333	PPL	FR	11	20699	41	Europe/Paris	Lieux|Voreal'|wo lei a
+2970456	Vaulx-en-Velin		45.78693	4.9251	PPL	FR	84	37489	175	Europe/Paris	Vaulx|Vo-an-Velen|Vol an Velen|boangbellaeng|vuo=an=vuran|ww an wwln
+2970469	Vaujours		48.93022	2.5711	PPL	FR	11	5922	86	Europe/Paris	
+2970479	Paris 15 Vaugirard		48.8412	2.3003	PPL	FR	11	229713	47	Europe/Paris	15e Arrondissement|15eme Arr|Arrondissement de Vaugirard|Paris 15e|Paris 15e Arrondissement|Parizh 15 Vozhirar|Vaugirard|XVe
+2970540	Vaucresson		48.84078	2.15652	PPL	FR	11	8693	160	Europe/Paris	Vallis Crisonis|Vokresson|vuokureson|wawkrsn|wo ke lei song
+2970761	Vanves		48.82345	2.29025	PPL	FR	11	26068	64	Europe/Paris	Vanv|Vanve|vuan'vu|wang fu|wanw
+2971027	Valenton		48.74527	2.46467	PPL	FR	11	11969	52	Europe/Paris	Valanton|wa lang tong
+2971157	Vaires-sur-Marne		48.87649	2.63982	PPL	FR	11	12547	48	Europe/Paris	Vaires|Ver-Sjur-Marn|Ver-sjur-Marn
+2971298	Ussel		45.54804	2.30917	PPLA3	FR	75	11384	639	Europe/Paris	
+2971377	Unieux		45.40395	4.27094	PPL	FR	84	8456	484	Europe/Paris	Jun'e|Unieux-Firminy|yu ni e
+2971482	Tulle		45.26582	1.77233	PPLA2	FR	75	16969	242	Europe/Paris	Byen Tulle|Til|Tjul'|Tula|Tutela|Tyll|XTU|churu|di lei|twil
+2971549	Troyes		48.30073	4.08524	PPLA2	FR	44	60785	106	Europe/Paris	QYR|Trecae|Troa|Troias|Troua|Trua|te lu wa|teulua|thraw|torowa|trwa|trwa  fransh
+2971555	Trouville-sur-Mer		49.36595	0.08004	PPL	FR	28	5751	5	Europe/Paris	Deauville-Trouville|Trouville|Truvil'-Sjur-Mer|Truvil'-sjur-Mer|bin hai te lu wei er|toruvuiru=shuru=meru|trwbyl
+2971673	Trilport		48.95685	2.95076	PPL	FR	11	5080	57	Europe/Paris	Trijpor
+2971689	Triel-sur-Seine		48.97818	2.00743	PPL	FR	11	12574	51	Europe/Paris	Triel|Triel'-Sjur-Sen|Triel'-sjur-Sen|toriru=shuru=senu
+2971722	Trévoux	Trevoux	45.94281	4.77143	PPL	FR	84	6957	208	Europe/Paris	Trevu|Trivurtium|te lai wu|trwwks|tryfw
+2971874	Tremblay-en-France		48.94956	2.5684	PPL	FR	11	35591	64	Europe/Paris	Tramble an Frans|Tramble-an-Frans|Tremblay-sans-Culottes|fu lang si de qu te lang bu lai|teulangbeulleangpeulangseu|toranbure=an=furansu|tramblh anfrans
+2971890	Trélissac	Trelissac	45.19619	0.78256	PPL	FR	75	6867	95	Europe/Paris	Trelhissac|Trelissak|te lei li sa ke|trlyask
+2972049	Trappes		48.77413	2.01781	PPL	FR	11	28367	173	Europe/Paris	Trap|Trapp|te la pu|teulapeu|tkhp|torappu|trp
+2972191	Tours		47.39484	0.70398	PPLA2	FR	24	141621	52	Europe/Paris	Augusta-Turonum|La Reunion-du-Nord|TUF|Teurgn|Tors|Tour|Tur|Tura|Turas|Turones|touru|tu er|tuleu|tura|twr
+2972203	Tournus		46.56758	4.90574	PPL	FR	27	6071	193	Europe/Paris	Tinortium|Tournus-Lacrost|Turniu|Turnju|tourunyu
+2972214	Tournon-sur-Rhône	Tournon-sur-Rhone	45.06667	4.83333	PPLA3	FR	84	10571	130	Europe/Paris	Tornon|Turnon na Roni|Turnon-sjur-Ron|Turnonium|luo ne he pan tu er nong|tourunon=shuru=ronu
+2972253	Tournan-en-Brie		48.74146	2.772	PPL	FR	11	8309	100	Europe/Paris	Tournan|Tournan-l'Union|Turnan-An-Bri|Turnan-an-Bri
+2972444	Torcy		48.85064	2.65078	PPLA3	FR	11	24386	100	Europe/Paris	
+2972467	Tonnerre		47.85628	3.97369	PPL	FR	27	5352	145	Europe/Paris	
+2972546	Tinqueux		49.25	3.98333	PPL	FR	44	10197	90	Europe/Paris	Tenke|tan qu e
+2972684	Thourotte		49.47591	2.8821	PPL	FR	32	5581	35	Europe/Paris	Turott|tu luo te
+2972711	Thorigny-sur-Marne		48.88689	2.71806	PPL	FR	11	9887	72	Europe/Paris	Thorigny
+2972857	Thiers		45.85654	3.54758	PPLA3	FR	84	13739	432	Europe/Paris	Tiern
+2972893	Thiais		48.76496	2.3961	PPL	FR	11	29724	51	Europe/Paris	T'e|Tje|di ai|tie|tyh|tyh  fransh
+2973108	Terrasson-Lavilledieu		45.13011	1.30136	PPL	FR	75	6371	87	Europe/Paris	Terrasson|Terrasson e La Vila Dieu|Terrasson-Lavil'd'e|tai er la song la wei lai di e
+2973146	Tergnier		49.65607	3.30107	PPL	FR	32	15475	55	Europe/Paris	Tern'e|tai er ni ye
+2973189	Paris 03 Temple		48.8637	2.3615	PPL	FR	11	32179	43	Europe/Paris	3e Arrondissement|3eme Arr|Arrondissement du Temple|IIIe|Paris 3e|Temple
+2973258	Taverny		49.02542	2.21691	PPL	FR	11	27271	82	Europe/Paris	Taverni|ta fu er ni|tabeleuni|tavueruni|twrny
+2973317	Tassin-la-Demi-Lune		45.75499	4.78812	PPL	FR	84	16920	262	Europe/Paris	Tassen-la-Demi-Ljun|Tassin|Tassin la Demi Lena|Tassin-la-Lune
+2973394	Tarare		45.89614	4.433	PPL	FR	84	10806	390	Europe/Paris	
+2973531	Tain-l'Hermitage		45.06672	4.8559	PPL	FR	84	5923	122	Europe/Paris	Tain
+2973639	Sury-le-Comtal		45.53735	4.18573	PPL	FR	84	5046	377	Europe/Paris	Sjuri-le-Kontal'|Sury|Sury-la-Chaux|xu li lai kong ta
+2973675	Suresnes		48.87143	2.22929	PPL	FR	11	44697	35	Europe/Paris	Siren|Sjuren|Surisna|shuren'nu|swilen|swrzn|syrn|xu lei ne
+2973703	Sully-sur-Loire		47.76372	2.37238	PPL	FR	24	6285	116	Europe/Paris	Sjulli-sjur-Luar|Soliacum|Sully|luo ya er he pan xu li|shuri=shuru=rowaru
+2973745	Sucy-en-Brie		48.76872	2.53474	PPL	FR	11	25014	97	Europe/Paris	Sisi an Bri|Sjusi-an-Bri|Sucy|bu li de qu xu xi|shushi=an=buri|swisiangbeuli|swsyan bry
+2973841	Stains		48.95	2.38333	PPL	FR	11	32601	39	Europe/Paris	Sten|astn  fransh|seutaeng|si tan|sutan
+2973882	Soyaux		45.64052	0.19752	PPL	FR	75	11220	138	Europe/Paris	Suajo|su wa ao
+2973963	Souppes-sur-Loing		48.18297	2.73521	PPL	FR	11	6002	69	Europe/Paris	Souppes|Supp-Sjur-Luen|Supp-sjur-Luen
+2974153	Sotteville-lès-Rouen	Sotteville-les-Rouen	49.40972	1.09005	PPL	FR	28	30619	16	Europe/Paris	Sottevil'-le-Ruan|Sotteville|Sottvil'-le-Ruan|Sottville-les-Rouen|Sotvil le Ruan|soteubilleuluang|sottovuiru=re=ruan|swtwwy lrwan
+2974215	Sorbiers		45.49111	4.44163	PPL	FR	84	7549	540	Europe/Paris	Sorbier
+2974383	Soisy-sur-Seine		48.64875	2.45223	PPL	FR	11	7552	59	Europe/Paris	Soisy|Suazi-Sjur-Sen|Suazi-sjur-Sen|sai na he pan su wa xi
+2974385	Soisy-sous-Montmorency		48.98813	2.30156	PPL	FR	11	17436	49	Europe/Paris	Emile|Mont-Emile|Soisy|Suazi-su-Monmoransi|su wa xi su meng te mo lang xi
+2974389	Soissons		49.38167	3.32361	PPLA3	FR	32	31100	50	Europe/Paris	Soason|Suason|Suasonas|Suasson|Suessonae|XSS|sowason|su wa song|suasong|swaswn
+2974640	Sézanne	Sezanne	48.72047	3.72339	PPL	FR	44	5748	130	Europe/Paris	Sezann|sai zha ne
+2974678	Sèvres	Sevres	48.82292	2.21757	PPL	FR	11	23724	92	Europe/Paris	Separa|Seur|Sevr|sai fu er|sebeuleu|sevuru|swr
+2974681	Sevran		48.94472	2.52746	PPL	FR	11	47334	55	Europe/Paris	sai fu lang|sebeulang|suvuran|swran|swran  fransh|syfrwn
+2975050	Sens		48.19738	3.28328	PPLA3	FR	27	28700	78	Europe/Paris	Agedincum|Sens-sur-Yonne|XSF
+2975088	Senlis		49.20724	2.58661	PPLA3	FR	32	19160	79	Europe/Paris	XSV
+2975143	Semur-en-Auxois		47.48333	4.33333	PPL	FR	27	5124	264	Europe/Paris	Semur|Sinemurum
+2975349	Sedan		49.70187	4.94028	PPLA3	FR	44	20620	156	Europe/Paris	XSW|sudan
+2975469	Sceaux		48.77644	2.29026	PPL	FR	11	21511	93	Europe/Paris	Sceaux-l'Unite
+2975525	Savigny-sur-Orge		48.67677	2.34835	PPL	FR	11	39698	71	Europe/Paris	Savigny|Savin'i-sjur-Orzh|Savini na Orzhu|ao er ri he pan sa wei ni|sabiniswileuoleuju|savuini=shuru=oruju|swynyy swr awrzh
+2975536	Savigny-le-Temple		48.57409	2.58287	PPL	FR	11	25925	75	Europe/Paris	Savigny|Savigny-le-Port|Savigny-sur-Balory|Savin'i-le-Tampl'|Savin'i-le-khram|Savini le Templ|sabinileutangpeul|savuini=ru=tanpuru|swynyy lw tam
+2975785	Saulx-les-Chartreux		48.69062	2.26727	PPL	FR	11	5241	72	Europe/Paris	Saulx|Saulx-le-Rocher|So-le-Shartre|Sol'-le-Shartre|suo er lai sha er te lei
+2975921	Sartrouville		48.9482	2.19169	PPL	FR	11	53980	58	Europe/Paris	Sartruvil|Sartruvil'|sa te lu wei er|saleuteulubil|sartrwfyl|sartrwwyl|sarutoruvuiru|srtrwwyl
+2976043	Sarcelles		48.99739	2.37821	PPLA3	FR	11	57979	62	Europe/Paris	Sarcelles-Lochere|Sarsel|Sarsel'|sa er sai lei|saleusel|sarsl|sarsyl|saruseru|srsl
+2976050	Saran		47.95013	1.87601	PPL	FR	24	16243	121	Europe/Paris	
+2976179	Sannois		48.96667	2.25	PPL	FR	11	26869	107	Europe/Paris	Sannua|Sanoa|sa nu wa|sanowa|sanua|snwa
+2976490	Salbris		47.4242	2.05124	PPL	FR	24	5810	108	Europe/Paris	Sal'bri|sa er bu li
+2976542	Saint-Yrieix-sur-Charente		45.67521	0.12706	PPL	FR	75	6832	64	Europe/Paris	Saint Yrieix sobre Charenta|Saint-Yrieix|San Yrieix sobre Charenta|Sent-Ir'eks-sjur-Sharant|Sent-Ire-sjur-Sharant|sha lang te he pan sheng yi li ye yi
+2976546	Saint-Yrieix-la-Perche		45.5145	1.20329	PPL	FR	75	7895	351	Europe/Paris	Saint-Yrieix|Sent Irieg de Glandon|Sent Iries|Sent-Ir'e-La-Persh|Sent-Ir'e-la-Persh|Sent-Ire-la-Persh|Yrieix-la-Montagne|sheng yi li ye yi la pei er shen
+2976697	Saint-Vallier		46.64107	4.37107	PPL	FR	27	9670	332	Europe/Paris	Vallier-les-Bois
+2976703	Saint-Valery-en-Caux		49.86667	0.73333	PPL	FR	28	5017	68	Europe/Paris	Port-le-Pelletier|Saint-Valery|Saint-Vallery-en-Caux|Sen-Valeri-an-Ko
+2976780	Saint-Thibault-des-Vignes		48.87111	2.68041	PPL	FR	11	6545	42	Europe/Paris	La Cote-des-Vignes|Saint-Thibault|Sen-Tibo-de-Vin'
+2977103	Saintry-sur-Seine		48.5964	2.49515	PPL	FR	11	5308	60	Europe/Paris	Saintry|Sentri-Sjur-Sen|Sentri-sjur-Sen|Stry-sur-Seine|sai na he pan sang te li
+2977197	Saint-Rémy-lès-Chevreuse	Saint-Remy-les-Chevreuse	48.70708	2.07692	PPL	FR	11	8072	84	Europe/Paris	Saint-Remy|Sen-Remi-le-Shevrez|san=remi=re=shuvuruzu
+2977229	Saint-Rémy	Saint-Remy	46.76334	4.83928	PPL	FR	27	6046	185	Europe/Paris	Bellevue-sur-Saone|Chene-Libre
+2977295	Saint-Quentin		49.84889	3.28757	PPLA3	FR	32	55407	106	Europe/Paris	Egalite-sur-Somme|Linon-sur-Somme|Somme-Libre
+2977308	Saint-Pryvé-Saint-Mesmin	Saint-Pryve-Saint-Mesmin	47.88177	1.8695	PPL	FR	24	5382	93	Europe/Paris	Saint-Pryve|Sen-Prive-Sen-Memen|sheng pu li wei sheng mei si man
+2977317	Saint-Prix		49.01667	2.26667	PPL	FR	11	7226	132	Europe/Paris	
+2977350	Saint-Priest-en-Jarez		45.4739	4.37678	PPL	FR	84	5924	517	Europe/Paris	Saint-Priest|Sen-Prie-an-Zhare|ya lei de qu sheng pu li ye si
+2977356	Saint-Priest		45.69651	4.94385	PPL	FR	84	41641	226	Europe/Paris	Beau-Priest|Zele-Patriote
+2977365	Saint-Pourçain-sur-Sioule	Saint-Pourcain-sur-Sioule	46.30748	3.28931	PPL	FR	84	5480	250	Europe/Paris	Mont-sur-Sioule|Saint-Pourcain|Sanctus Portianus|Sant Porcanh de Siula|Sen-Pursen-sjur-S'jul'|Sen-Pursen-sjur-Siul'|san=purusan=shuru=shiuru|xi wu lei he pan sheng pu er sang
+2977425	Saint-Pierre-lès-Nemours	Saint-Pierre-les-Nemours	48.26733	2.67966	PPL	FR	11	6435	76	Europe/Paris	Saint-Pierre|Sen-P'err-Le-Nemur|Sen-P'err-le-Nemur|Sen-Perr-le-Nemur|syn-pyry-lys-nmwrs
+2977428	Saint-Pierre-lès-Elbeuf	Saint-Pierre-les-Elbeuf	49.27901	1.04305	PPL	FR	28	8602	13	Europe/Paris	Saint-Pierre
+2977458	Saint-Pierre-du-Perray		48.61064	2.49429	PPL	FR	11	6140	80	Europe/Paris	Saint-Pierre|Sen-P'err-Dju-Perre|Sen-P'err-dju-Perre|Sen-Perr-dju-Perre|sheng pi ye er lei di pei er lai
+2977491	Saint-Pierre-des-Corps		47.38623	0.74849	PPL	FR	24	15284	50	Europe/Paris	La Clarte-Republicaine|Saint-Pierre|Sen-Perr-de-Kor|sheng pi ye er dai ke er pu
+2977709	Saint-Pathus		49.07136	2.79886	PPL	FR	11	5296	101	Europe/Paris	Sen-Patjus
+2977800	Saint-Ouen-l'Aumône	Saint-Ouen-l'Aumone	49.04353	2.12134	PPL	FR	11	22977	30	Europe/Paris	L'Aumone-la-Montagne|Montagne-sur-Oise|Sent-Uan-l'Omon|san=touan=romonu|sheng wu ang luo mo na|sn awan lwmwn
+2977824	Saint-Ouen		48.90654	2.33339	PPL	FR	11	39353	35	Europe/Paris	Bain-sur-Seine|Saint-Ouen-sur-Seine|Sankt-Ouehn|Sen Ven na Seni
+2977952	Saint-Michel-sur-Orge		48.63479	2.30831	PPL	FR	11	20824	66	Europe/Paris	Saint-Michel|Sen Mishel sir Orzh|Sen-Mishel'-sjur-Orzh|ao er ri he pan sheng mi she|saengmisyelswileuoleuju|san=misheru=shuru=oruju|sn myshl swr awrzh
+2978056	Saint-Memmie		48.95247	4.38409	PPL	FR	44	5833	89	Europe/Paris	Brutus
+2978170	Saint-Maurice		48.82182	2.42716	PPL	FR	11	14282	60	Europe/Paris	Charenton-Saint-Maurice
+2978179	Saint-Maur-des-Fossés	Saint-Maur-des-Fosses	48.79395	2.49323	PPL	FR	11	75402	38	Europe/Paris	Saint-Maur|Saint-Maur-les-Fosses|Sen Mor de Fose|Sen-Mor-de-Fosse|Vivant-sur-Marne|saengmoleudepose|san mwr dyh fwsyh|san=moru=de=fosse|sheng mo dai fu sai|sn mwr dfwsh|sn-mr-d-fwsh
+2978586	Saint-Marcel		49.1	1.45	PPL	FR	28	5288	28	Europe/Paris	
+2978621	Saint-Mandé	Saint-Mande	48.83864	2.41579	PPL	FR	11	21261	57	Europe/Paris	Sanctus Mandetus|Sankt-Mande|Sant Manden|Sen Mande|Sen-Mande|saengmangde|san=mande|sheng mang dai|sn mandh|sn-mandh|st Mande|st mande
+2978768	Saint-Leu-la-Forêt	Saint-Leu-la-Foret	49.01667	2.25	PPL	FR	11	16075	81	Europe/Paris	Claire-Fontaine|Saint-Leu|Sen-Le-la-Fore|Sen-Ljo-la-Fore|sheng lei la fu lei
+2978771	Saint-Leu		46.7306	4.50083	PPL	FR	27	29278	366	Europe/Paris	
+2978997	Saint-Just-Saint-Rambert		45.49973	4.24141	PPL	FR	84	14313	392	Europe/Paris	Saint-Just-sur-Loire|Sen-Zhu-Sen-Ramber|sheng rui si sheng lang bei er
+2979010	Saint-Just-en-Chaussée	Saint-Just-en-Chaussee	49.50503	2.43285	PPL	FR	32	5756	99	Europe/Paris	Saint-Just|Saint-Just-in-Coeuchie|Sen-Zhju-an-Shosse|Sen-Zhust-an-Shosse|shao sai ai de qu sheng rui si
+2979036	Saint-Junien		45.88746	0.90158	PPL	FR	75	11553	228	Europe/Paris	Junien-la-Montagne|Sen-Zhun'jan|Sent Junian|Sent Junian de Chalhac|san jwnyan|sheng rui ni an
+2979052	Saint-Julien-les-Villas		48.27127	4.09901	PPL	FR	44	6542	110	Europe/Paris	Saint-Julien
+2979226	Saint-Jean-le-Blanc		47.89327	1.9154	PPL	FR	24	9025	96	Europe/Paris	
+2979316	Saint-Jean-de-la-Ruelle		47.91127	1.86483	PPL	FR	24	17522	110	Europe/Paris	Saint-Jean|Sen-Zhan-De-La-Rjuel'|Sen-Zhan-de-la-Rjuel'|sheng rang de la-lu ai er
+2979341	Saint-Jean-de-Braye		47.91303	1.97705	PPL	FR	24	19874	109	Europe/Paris	Sen-Zhan-de-Bre|sheng rang de bu lai ai
+2979371	Saint-Jean-Bonnefonds		45.45609	4.44223	PPL	FR	84	6076	608	Europe/Paris	Sen-Zhan-Bonnfon|sheng rang bo nei feng de
+2979627	Saint-Gratien		48.9735	2.28729	PPL	FR	11	19737	45	Europe/Paris	
+2979752	Saint-Germain-lès-Corbeil	Saint-Germain-les-Corbeil	48.62211	2.48775	PPL	FR	11	7481	78	Europe/Paris	Saint-Germain|Sen-Zhermen-Le-Korbej|Sen-Zhermen-le-Korbej|Vieux-Corbeil|sheng re er man lai ke er bei
+2979755	Saint-Germain-lès-Arpajon	Saint-Germain-les-Arpajon	48.59733	2.26481	PPL	FR	11	8695	48	Europe/Paris	Franc-Val|Germain-les-Chatres|Germinal-sur-Orge|Saint-Germain|Sen-Zhermen-Lez-Arpazhon|Sen-Zhermen-lez-Arpazhon|sheng re er man lai a er pa rong
+2979783	Saint-Germain-en-Laye		48.89643	2.0904	PPLA3	FR	11	41142	98	Europe/Paris	Montagne-du-Bon-Air|Saint Germain en Laye|Saint-Germain|Sanctus Germanus in Laya|Sen Zhermen an Le|Sen-Zhermen-an-Le|saengjeleumaeng-angle|san=jeruman=an=re|sheng ri er man ang lai|sn jrmn an lh|sn zhrmn an lh
+2979790	Saint-Germain-du-Puy		47.1	2.48333	PPL	FR	24	5057	151	Europe/Paris	La Montagne-du-Puy|Saint Germain|Sen-Zhermen-dju-Pjui|sheng ri er man di pi yi
+2979984	Saint-Genis-les-Ollières	Saint-Genis-les-Ollieres	45.7571	4.72625	PPL	FR	84	5029	291	Europe/Paris	Ollieres|Saint Genis
+2979985	Saint-Genis-Laval		45.69542	4.79316	PPL	FR	84	20883	240	Europe/Paris	Genis-le-Patriote|Saint Genis|Sen Zheni Laval|Sen-Zheni-Laval'|St. Genis Laval
+2980012	Saint-Genest-Lerpt		45.44347	4.33968	PPL	FR	84	5792	593	Europe/Paris	Saint-Genet-Lerpt|Sen-Zhene-Ler|sheng re nei si lai er pu
+2980052	Saint-Galmier		45.59787	4.31086	PPL	FR	84	5485	393	Europe/Paris	Commune-Fond-Fort|Sen-Gal'me|Ville-Fontfort|sheng jia er mi ye
+2980080	Saint-François	Saint-Francois	46.41537	3.90542	PPL	FR	84	13577	290	Europe/Paris	
+2980097	Saint-Fons		45.70875	4.85325	PPL	FR	84	16053	175	Europe/Paris	Sen-Fon|sheng-feng
+2980104	Saint-Flour		45.03374	3.09297	PPLA3	FR	84	7499	889	Europe/Paris	Fort-Cantal|Fort-Libre|Mont-Flour
+2980107	Saint-Florent-sur-Cher		46.99552	2.25076	PPL	FR	24	7083	145	Europe/Paris	Saint-Florent|Sen-Floran-sjur-Sher|xie he pan sheng fu luo lang
+2980111	Saint-Florentin		48.00057	3.72489	PPL	FR	27	5994	129	Europe/Paris	Mont-Armance|Pont-Civique
+2980169	Saint-Fargeau-Ponthierry		48.55713	2.5284	PPL	FR	11	12097	84	Europe/Paris	Saint-Fargeau-sur-Seine|Sen-Farzho-Pont'erri
+2980236	Saint-Étienne-du-Rouvray	Saint-Etienne-du-Rouvray	49.37794	1.10467	PPL	FR	28	28953	14	Europe/Paris	Saint-Etienne|Sent Etjen di Ruvre|Sent-Eht'en-dju-Ruvreh|Sent-Et'enn-dju-Ruvre|saengtetiendwilubeule|san=tetien'nu=deyu=ruvure|snt atyn dw rwwrh
+2980291	Saint-Étienne	Saint-Etienne	45.43389	4.39	PPLA2	FR	84	176280	529	Europe/Paris	Armes-Ville|Canton-d'Armes|Commune-d'Armes|EBU|Libre-Ville|Lungsod ng Saint-Etienne|Saint-Etien|Sainte|Sanctus Stephanus de Furano|Sankta-Etjeno|Sankta-Stefano|Sant Esteve|Sant-Etieve|Sent Etien|Sent Etjen|Sent Etjenas|Sent-Ehc'en|Sent-Eht'en|Sent-Et'en|Sent-Etyen|Sentetjena|St Etienne|saengtetien|san=techien'nu|san=tetien'nu|sant atyan|senta-etyena|sheng ai di an|sn-atyn|snt atyn
+2980328	Sainte-Sigolène	Sainte-Sigolene	45.24329	4.23343	PPL	FR	84	5734	818	Europe/Paris	Santa Sigolena|Segolaine-les-Bois|Sent-Sigolen|Sigolaine|Sigolene|santo=shigorenu|sheng xi ge lai en
+2980335	Sainte-Savine		48.29637	4.04642	PPL	FR	44	11172	112	Europe/Paris	Sent-Savin|sheng sa wan
+2980400	Sainte-Menehould		49.09008	4.89733	PPLA3	FR	44	5237	163	Europe/Paris	Montagne-sur-Aisne|Sancta Manechildis|Sent-Menu|santo=munu|sheng mei nei wu er de
+2980558	Sainte-Geneviève-des-Bois	Sainte-Genevieve-des-Bois	48.64682	2.31965	PPL	FR	11	33689	79	Europe/Paris	Colbert-la-Reunion|Sainte-Genevieve|Sent-Zhenev'ev-de-Bua|Ste-Genevieve-des-Bois
+2980586	Sainte-Foy-lès-Lyon	Sainte-Foy-les-Lyon	45.73375	4.80259	PPL	FR	84	21893	296	Europe/Paris	Beauvais-l'Isle-Barbe|Bonnefey|Canton-Chalier|Canton-Egalite|Canton-de-Marat|Canton-de-la-Convention|Canton-de-la-Federation|Canton-de-la-Liberte|Canton-de-la-Montagne|Canton-de-la-Raison|Canton-le-Peletier|Canton-sans-Culotte|Commune-Affranchie|Commune-Chalier|Mont-Chalier|Quartier-de-la-Montagne|Saint-Foy|Sainte-Foy|Sainte-Foy-lez-Lyon|Sent Foa le Lion|Sent-Fua-le-Lion|saengteupualeliong|santo=fowa=re=riyon|snt fwa llywn
+2980795	Sainte-Adresse		49.5089	0.08446	PPL	FR	28	7004	43	Europe/Paris	Cap-d'Antifer|Cap-de-la-Heve|Sent-Adress
+2980801	Saint-Doulchard		47.10371	2.352	PPL	FR	24	9433	138	Europe/Paris	Unite-sur-Yevre
+2980816	Saint-Dizier		48.63773	4.94892	PPLA3	FR	44	31918	147	Europe/Paris	Sanctus Desiderius|Sankt-Diz'e|Sen Dizje|Sen-Diz'e|saengdijie|san=dijie|sheng di ji ye|sn dyzyh
+2980885	Saint-Denis-en-Val		47.87321	1.96601	PPL	FR	24	7632	94	Europe/Paris	Saint-Denis|Sen-Deniz-an-Val'|wa de qu sheng de ni
+2980916	Saint-Denis		48.93564	2.35387	PPLA3	FR	11	96128	34	Europe/Paris	Kamuna Sen-Dehni|Sain-Nteni|Sanctus Dionysius|Sen Deni|Sen-Deni|Sendeni|saengdeuni|san dwny|san=doni|senta denisa|senta-denisa|sheng dan ni|sn-dny
+2980935	Saint-Cyr-sur-Loire		47.4	0.66667	PPL	FR	24	17337	83	Europe/Paris	Belle-Cote|Saint-Cyr
+2980942	Saint-Cyr-l'École	Saint-Cyr-l'Ecole	48.79865	2.06814	PPL	FR	11	16365	153	Europe/Paris	Libreval|Saint-Cyr|Sen-Sir-Lekol'|Sen-Sir-l'Ekol'|Val-Libre|sant syr akwl
+2981041	Saint-Cloud		48.84598	2.20289	PPL	FR	11	28839	126	Europe/Paris	La Montagne-Cherie|Pont-la-Montagne|Sanctus Clodoaldus|Sen Klu|Sen-Klu|Senklu|san klw|san=kuru|sheng ke lu|sn klw
+2981206	Saint-Chamond		45.4759	4.51294	PPL	FR	84	38014	372	Europe/Paris	Mont-Rousseau|SXC|Saint Chamond|Sen-Shamon|Sensamona|Val-Rousseau|Vallee-Roussean|san=shamon|sheng shang weng|sn shmwn|sn-shamwn
+2981283	Saint-Brice-sous-Forêt	Saint-Brice-sous-Foret	49.00132	2.35361	PPL	FR	11	13606	84	Europe/Paris	Saint-Brice|Sen-Bris-su-Fore|sheng bu li si su fu lei|sn-bry-sws-pwrt
+2981408	Saint-Benoît	Saint-Benoit	46.55025	0.34177	PPL	FR	75	7598	83	Europe/Paris	Quincay-les-Plaisirs
+2981512	Saint-Avertin		47.36357	0.73993	PPL	FR	24	16007	87	Europe/Paris	Sent-Averten|Vancay|Vansay|sheng a wei er tan
+2981547	Saint-Aubin-lès-Elbeuf	Saint-Aubin-les-Elbeuf	49.3036	1.01056	PPL	FR	28	8486	13	Europe/Paris	Saint-Aubin
+2981629	Saint-Arnoult-en-Yvelines		48.57111	1.9395	PPL	FR	11	5698	118	Europe/Paris	La Mejeanne|Montagne-sur-Remarde|Saint-Arnoult|Sent-Arnu-an-Ivelin|Sent-Arnu-an-Ivlin
+2981716	Saint-André-les-Vergers	Saint-Andre-les-Vergers	48.28527	4.0521	PPL	FR	44	11203	105	Europe/Paris	Saint-Andre
+2981837	Saint-Amand-Montrond		46.72284	2.50494	PPLA3	FR	24	11976	159	Europe/Paris	Libreval|Mons Rotundus|Saint Amand|Saint Amano|Saint-Amand-Mont-Rond|Sant Amand Montrond|Sent-Aman-Monron|Sent-Aman-Montron|san=taman=monron|sheng a mang meng te long
+2982146	Rungis		48.74607	2.35275	PPL	FR	11	5583	86	Europe/Paris	Marche de Rungis|Renzhi|Renzhis|lan ji|ranjisu
+2982231	Ruelle-sur-Touvre		45.67976	0.22925	PPL	FR	75	7597	44	Europe/Paris	Rjuehl'-sjur-Tuvr|Rjuel'-sjur-Tuvr|Ruelle|tu fu er he pan lu ai er
+2982235	Rueil-Malmaison		48.8765	2.18967	PPL	FR	11	76616	64	Europe/Paris	Rijej Malmezon|Rjuehj-Mal'mezon|Rjuej Malmezon|Rjuej-Mal'mezon|Rodolium|Rueil|lu ai ma er mei song|lwieyumalmejong|rwy mlmzwn|rwy-malmyzwn|ryueiyu=marumezon
+2982330	Roye		49.70038	2.78959	PPL	FR	32	6655	87	Europe/Paris	
+2982454	Roussillon		45.37388	4.81496	PPL	FR	84	8082	217	Europe/Paris	
+2982652	Rouen		49.44313	1.09932	PPLA	FR	28	116331	21	Europe/Paris	Erruan|Roan|Rodem|Roeaan|Rothomagus|Rouan|Rovan|Ruan|Ruana|Ruanas|Ruano|Ruao|Ruduborg|Rueno|URO|lu ang|luang|ro'am|ru x xng|ru'am|ruan|ruani|rwan|rwn
+2982757	Rosny-sous-Bois		48.87017	2.4991	PPL	FR	11	41627	83	Europe/Paris	Redomatum|Rodoniacum|Roni|Roni su Boa|Roni-su-Bua|Rosny|lonisubua|luo ni cong lin|roni=su=bowa|rwzny sw bwa
+2982967	Romorantin-Lanthenay		47.36667	1.75	PPLA3	FR	24	19953	95	Europe/Paris	Romarantin|Romoranten-Lantene|Romorantin|luo mo lang tan lang te nai|romorantan=rantone
+2982972	Romilly-sur-Seine		48.51085	3.72634	PPL	FR	44	14566	74	Europe/Paris	Romii-sjur-Sen|Romiji-sjur-Sen|Romilly|Romilly-Voltaire|Rumiliacum ad Sequanam|sai na he pan luo mi li
+2983026	Romainville		48.8854	2.43482	PPL	FR	11	24772	121	Europe/Paris	Romenvil|Romenvil'|lomaengbil|luo man wei er|roman'vuiru|rwmn wyl|rwmynfyl
+2983050	Romagnat		45.72955	3.10061	PPL	FR	84	8771	475	Europe/Paris	Roman'ja|Romanhac|Romanhat|luo ma ni ya
+2983074	Roissy-en-Brie		48.79159	2.64747	PPL	FR	11	20933	101	Europe/Paris	Roasi an Bri|Roissy|Roissy-les-Friches|Ruassi-an-Bri|luasiangbeuli|rowashi=an=buri|rwasyan bry
+2983251	Roche-la-Molière	Roche-la-Moliere	45.43088	4.3282	PPL	FR	84	10372	554	Europe/Paris	Rosh-la-Mol'er|luo ke la mo li ai
+2983362	Roanne		46.03624	4.06802	PPLA3	FR	84	39840	285	Europe/Paris	RNE|Roan|Roana|Roann|Rodumna|Rouana|loan|luo a ne|roan'nu|rwan
+2983408	Rive-de-Gier		45.52755	4.61589	PPL	FR	84	14852	249	Europe/Paris	Riv-de-Zhe|Vers-de-Gier|li fu de bi ye
+2983440	Ris-Orangis		48.6511	2.41406	PPL	FR	11	25082	73	Europe/Paris	Brutus|Ris|Ris-Oranzhis|Riz Oranzhis|li ao lang ji|lijolangjiseu|ri=zoranjisu|ry awranzhy
+2983482	Riorges		46.04378	4.04255	PPL	FR	84	10763	306	Europe/Paris	Riorzh|li ao er re
+2983489	Riom		45.89362	3.11264	PPLA3	FR	84	20142	362	Europe/Paris	R'om|Riam|Ricomagus|Rion|XRI|li yong|liong|rion|rywm
+2983536	Rillieux-la-Pape		45.81667	4.9	PPL	FR	84	28076	287	Europe/Paris	Rije le Pap|Rije-la-Pap|Rilliehuks-la-Pap|lillioelapapeu|riryu=ra=papu|ryw lpp
+2983806	Revin		49.94039	4.63503	PPL	FR	44	7960	146	Europe/Paris	Reven|lei wan|rwyn
+2983854	Paris 12 Reuilly		48.8412	2.3876	PPL	FR	11	138024	46	Europe/Paris	12e Arrondissement|12eme Arr|12eme arrondissement|Arrondissement de Reuilly|Paris 12e|Parizh 12 Reji|Reuilly|XIIe
+2983891	Rethel		49.50979	4.3674	PPLA3	FR	44	8505	88	Europe/Paris	Rehtehl'|Retel'|lei tai lei|ruteru
+2984114	Reims		49.26526	4.02853	PPLA3	FR	44	196565	88	Europe/Paris	Durocortorum|RHE|Rehjms|Reimsa|Reimsas|Reimso|Rejms|Remes|Rems|Rens|Reyms|Rheims|laengseu|lan si|rans|ransu|rayym|reimsi|rensa|rms|rns|ryyms
+2984513	Rambouillet		48.64374	1.82992	PPLA3	FR	11	26674	159	Europe/Paris	Rambolitum|Rambouillet-forhandlingerne|Rambue|Rambuje|XRT|lang bu yi ai|langbuye|rambwyyyh|ranbuie
+2984677	Quincy-Voisins		48.90114	2.87559	PPL	FR	11	5018	130	Europe/Paris	Kensi-Vuazen|Quincy|Quincy-Segy
+2984678	Quincy-sous-Sénart	Quincy-sous-Senart	48.67294	2.53419	PPL	FR	11	7808	85	Europe/Paris	Kensi-su-Senar|Quincy|qu an xi su sai na er
+2985034	Puteaux		48.88341	2.23894	PPL	FR	11	40646	33	Europe/Paris	Pito|Pjuto|Puteolus|Puteux|pi tuo|pwito|pwtw|pyuto
+2985229	Provins		48.55897	3.29939	PPLA3	FR	11	12685	90	Europe/Paris	Byen Provins|Provehn|Proven|Pruvinum|XPS|peulobaeng|pu luo wan|purovuan
+2986082	Paris 11 Popincourt		48.8574	2.3795	PPL	FR	11	138170	43	Europe/Paris	11e Arrondissement|11eme Arr|Arrondissement de Popincourt|Paris 11e|Parizh 11 Popenkur|Popincourt|XIe
+2986110	Pont-Sainte-Maxence		49.30168	2.60467	PPL	FR	32	13732	37	Europe/Paris	Pon-Sent-Maksans|Pont|Pont-la-Montagne|Pont-sur-Oise|peng sheng ma ke sang ke
+2986111	Pont-Sainte-Marie		48.31848	4.09447	PPL	FR	44	5161	104	Europe/Paris	Pont
+2986140	Pontoise		49.05	2.1	PPLA2	FR	11	30290	46	Europe/Paris	POX|Pontisara|Pontoaz|Pontuaz|peng tu wa ci|pngtws|pongtuajeu|pontowazu|pwntwaz
+2986178	Ponthierry		48.53366	2.54419	PPL	FR	11	12158	45	Europe/Paris	
+2986191	Pont-Évêque	Pont-Eveque	45.53217	4.90922	PPL	FR	84	5479	199	Europe/Paris	
+2986219	Pont-du-Château	Pont-du-Chateau	45.7983	3.24839	PPL	FR	84	9474	357	Europe/Paris	Pon-Dju-Shato|Pon-dju-Shato|Pont dau Chastel|Pont-sur-Allier|peng di sha tuo|pon=deyu=shato
+2986294	Pont-Audemer		49.35	0.51667	PPL	FR	28	9666	8	Europe/Paris	Pont Audemer|Pont-Odeme|peng ao dai mei
+2986495	Poitiers		46.58261	0.34348	PPLA2	FR	75	85960	118	Europe/Paris	PIS|Peitieus|Pictavium|Piteus|Poatie|Poatje|Pouatie|Pouetiers|Puac'e|Puat'e|Puatie|Puatje|bwatyyh|paw tiye|po'iti|powachie|pu wa jie|puatie|pwatyh
+2986501	Poissy		48.92902	2.04952	PPL	FR	11	36431	31	Europe/Paris	Pinciacum|Poasi|Puassi|powashi|pu wa xi|puasi|pwasy
+2986930	Plaisir		48.82319	1.9541	PPL	FR	11	36121	120	Europe/Paris	
+2987003	Pithiviers		48.17185	2.25185	PPLA3	FR	24	9659	121	Europe/Paris	Pitiv'e|Pitive|pi di wei ye|pitivuie
+2987256	Pierrelaye		49.0211	2.15481	PPL	FR	11	7295	44	Europe/Paris	
+2987271	Pierrefitte-sur-Seine		48.96691	2.36104	PPL	FR	11	27914	60	Europe/Paris	P'errfitt-Sjur-Sen|P'errfitt-sjur-Sen|Perrfitt-sjur-Sen|Petraficta ad Sequanam|Pierrefitte|Pjerfit sir Sen|pieleupiteuswileusen|pierufitto=shuru=senu|pyrwfyt swr sn
+2987314	Pierre-Bénite	Pierre-Benite	45.70359	4.82424	PPL	FR	84	9971	166	Europe/Paris	Perr-Benit
+2987847	Persan		49.15335	2.27218	PPL	FR	11	9314	27	Europe/Paris	
+2987928	Péronne	Peronne	49.93218	2.9363	PPLA3	FR	32	9011	52	Europe/Paris	
+2987967	Périgueux	Perigueux	45.18691	0.71439	PPLA2	FR	75	34770	101	Europe/Paris	PGX|Perige|Perigjo|Perigueers|Periguers|Periguex|Perigus|Perygjo|Petrocorium|pei li ge|peligoe|peri kex|perigu|prygw
+2988305	Pavilly		49.56703	0.95445	PPL	FR	28	6251	56	Europe/Paris	
+2988394	Paris 16 Passy		48.8637	2.2769	PPL	FR	11	159386	67	Europe/Paris	16e Arrondissement|16eme Arr|16eme arrondissement|Arrondissement de Passy|Paris 16|Paris 16e|Paris 16e Arrondissement|Passi|Passy|Sablono:TabelKapoLauCarta|XVIe
+2988490	Parmain		49.11247	2.21487	PPL	FR	11	5629	29	Europe/Paris	Parmen|pa er man
+2988507	Paris		48.85341	2.3488	PPLC	FR	11	2138551	42	Europe/Paris	Baariis|Bahliz|Baris|Bariz|Lungsod ng Paris|Lutece|Lutetia|Lutetia Parisorum|PAR|Pa-ri|Paarys|Palika|Paname|Pantruche|Paraeis|Paras|Pari|Paries|Parigge|Pariggi|Parighji|Parigi|Pariis|Pariisi|Pariizu|Parij|Parijs|Parisi|Parixe|Pariz|Parize|Parizh|Parizh osh|Parizh'|Parizo|Parizs|Parys|Paryz|Paryzh|Paryzius
+2988589	Paray-Vieille-Poste		48.71402	2.36283	PPL	FR	11	7559	86	Europe/Paris	Paray|Paray-Vielly|Pare-V'ej-Post|Pare-Vej-Post|pa lai wei ye yi lei bo si te
+2988592	Paray-le-Monial		46.45457	4.11584	PPL	FR	27	9840	244	Europe/Paris	Paray|Pare-Le-Mon'jal'|Pare-le-Mon'jal'
+2988621	Pantin		48.89437	2.40935	PPL	FR	11	52922	55	Europe/Paris	Panten|bantan|pang tan|pangtaeng|pantan|pantn
+2988623	Paris 05 Panthéon	Paris 05 Pantheon	48.8448	2.3471	PPL	FR	11	55252	62	Europe/Paris	5e Arrondissement|5eme Arr|Arrondissement du Pantheon|Pantheon|Paris 5e|Ve
+2988657	Panazol		45.83871	1.30995	PPL	FR	75	10055	302	Europe/Paris	Panasou|Panazol'|pa na zuo
+2988758	Palaiseau		48.71828	2.2498	PPLA3	FR	11	31987	92	Europe/Paris	Palezo|Paliseau|balyzw|pa lai suo|pallejo|parezo|plzw
+2988760	Paris 07 Palais-Bourbon		48.8565	2.321	PPL	FR	11	48015	46	Europe/Paris	7e Arrondissement|7eme Arr|Arrondissement du Palais-Bourbon|Palais-Bourbon|Paris 7e|VIIe
+2988848	Pacy-sur-Eure		49.01667	1.38333	PPL	FR	28	5201	51	Europe/Paris	Pacy
+2988867	Ozoir-la-Ferrière	Ozoir-la-Ferriere	48.76699	2.66871	PPL	FR	11	22530	108	Europe/Paris	Ozoar la Ferje|Ozoir|Ozoir-la-Raison|Ozuar-La-Ferr'er|Ozuar-la-Ferr'er|Ozuar-la-Ferrer|awzwar lfryyr|awzwar-la-fryyr|ojualeulapelieleu|ozowaru=ra=ferieru
+2988998	Oullins		45.71404	4.80755	PPL	FR	84	25592	190	Europe/Paris	Ulen|Ullen|awln|awlynz|ullaeng|uran
+2989088	Othis		49.07387	2.67502	PPL	FR	11	7084	111	Europe/Paris	Oti
+2989130	Osny		49.0701	2.06277	PPL	FR	11	16545	91	Europe/Paris	Oni|ao ni
+2989204	Orsay		48.69572	2.18727	PPL	FR	11	17817	88	Europe/Paris	Orse|ao sai|oruse
+2989271	Ormesson-sur-Marne		48.7863	2.54471	PPL	FR	11	9922	97	Europe/Paris	Ormesson|Ormesson-Sjur-Marn|Ormesson-sjur-Marn|ma en he pan ao er mei song
+2989297	Orly		48.74792	2.39253	PPL	FR	11	20528	81	Europe/Paris	Orli|ao li|awrly|oleulli|oruri
+2989317	Orléans	Orleans	47.90248	1.90407	PPLA	FR	24	116344	115	Europe/Paris	Arlean|Aurelianum|ORE|Orleaes|Orlean|Orleana|Orleanas|Orleani|Orleano|Orliens|ao er liang|awrlyan|awrlynz|oleulleang|orleani|orleyom|orurean|xxr lex xng
+2989372	Orgeval		48.92162	1.9779	PPL	FR	11	5081	100	Europe/Paris	
+2989487	Paris 09 Opéra	Paris 09 Opera	48.8718	2.3399	PPL	FR	11	57271	48	Europe/Paris	9eme Arr|Arrondissement de l'Opera|IXe|Opera|Paris 9e
+2989611	Olivet		47.86219	1.8991	PPL	FR	24	22604	105	Europe/Paris	Oliva
+2989646	Oissel-sur-Seine		49.33309	1.09413	PPL	FR	28	11495	4	Europe/Paris	Oissel|Uassel'
+2989781	Paris 14 Observatoire		48.8331	2.3264	PPL	FR	11	136455	70	Europe/Paris	14e Arrondissement|14eme Arr|Arrondissement de l'Observatoire|Observatoire|Paris 14e|Paris 14e Arrondissement|Parizh 14 Observatuar|XIVe
+2989837	Nuits-Saint-Georges		47.13683	4.949	PPL	FR	27	5300	242	Europe/Paris	Njui-Sen-Zhorzh|Nuits|ni yi te sheng ruo er re|nwyy-sn-zhrzh|nyui=san=joruju
+2989877	Noyon		49.58333	3	PPL	FR	32	15138	52	Europe/Paris	Noajon|Noeyon|Noviomum|Nuajon|Nyon|nowaiyon|nu wa yong
+2989943	Nouzonville		49.81369	4.74736	PPL	FR	44	6817	153	Europe/Paris	Nouzon|Nuzonvil'|nu zong wei er
+2990056	Notre-Dame-de-Gravenchon		49.4894	0.57188	PPL	FR	28	8839	22	Europe/Paris	Notr-Dam-De-Gravanshon|Notr-Dam-de-Gravanshon
+2990064	Notre-Dame-de-Bondeville		49.48333	1.05	PPL	FR	28	7817	26	Europe/Paris	Notre-Dame
+2990187	Noisy-le-Sec		48.89148	2.46451	PPL	FR	11	38955	64	Europe/Paris	Noazi|Noisy|Nuazi-le-Sek|Shumnaja-le-Sek|nowaji=ru=sekku|nuajileusekeu|nuo wa xi lei sai ke|nwazy lw sk
+2990188	Noisy-le-Roi		48.84445	2.06345	PPL	FR	11	8218	148	Europe/Paris	Noisy|Nuazi-le-Rua|nowaji=ru=rowa
+2990189	Noisy-le-Grand		48.84979	2.56266	PPL	FR	11	62420	81	Europe/Paris	Noazi le Gran|Noisy|Nuazi-le-Gran|Shumnaja-le-Gran|da nuo wa xi|nowaji=ru=guran|nwazy lw ghran|nwazy-lw-grand
+2990192	Noisiel		48.84868	2.62435	PPL	FR	11	15362	77	Europe/Paris	Nuaz'el'
+2990263	Nogent-sur-Seine		48.49372	3.50262	PPLA3	FR	44	6071	72	Europe/Paris	Nogent|Novigentum ad Sequanam|Nozhan-sjur-Sen|nojan=shuru=senu|sai na he pan nuo rang
+2990264	Nogent-sur-Oise		49.27158	2.47074	PPL	FR	32	19690	31	Europe/Paris	Nogent|Nozhan-sjur-Uaz|wa si he pan nuo rang
+2990265	Nogent-sur-Marne		48.83669	2.48255	PPLA3	FR	11	31236	81	Europe/Paris	Nogent|Nozhan sir Marn|Nozhan-sjur-Marn|ma en he pan nuo rang|nojan=shuru=marunu|nwzhan swr mrn|nwzhan-swr-mrn
+2990272	Nogent-le-Rotrou		48.32157	0.82177	PPLA3	FR	24	13128	120	Europe/Paris	Nazhan-le-Ratru|Nogent|Nogent-le-Republicain|Novigentum Rotroudi|Nozhan-le-Rotru|Nozhen le Rotru|nuo rang lai luo te lu|nwzhan-lw-rwtrw
+2990474	Nevers		46.98956	3.159	PPLA2	FR	27	43988	192	Europe/Paris	NVS|Never|Neveras|Neverso|Niverns|Nivernum|ne wei er|neubeleu|nuvueru|nwrs
+2990516	Neuville-sur-Saône	Neuville-sur-Saone	45.87615	4.84099	PPL	FR	84	7453	178	Europe/Paris	Marat-sur-Saone|Neuville|Nevil na Soni|Nevil'-sjur-Son
+2990611	Neuilly-sur-Seine		48.8846	2.26965	PPL	FR	11	61300	40	Europe/Paris	Kamuna Njoi-sjur-Sen|N'oj sjur Sen|Neigi-syr-Sen|Neiji pie Senas|Neji na Seni|Neji-sjur-Sen|Neuilly|Neuilly sur Seine|Njoji-sjur-Sen|Noeyi-suer-Sen|Noviliacum ad Sequanam|QNL|noeiswileusen|nuii=shuru=senu|nwy-swr-sn|nwyy-swr-syn|nyy-syr-sn|sai na he pan na yi|sai na he pan ne yi
+2990612	Neuilly-sur-Marne		48.85373	2.54903	PPL	FR	11	34465	38	Europe/Paris	Nei-sjur-Marn|Neji na Marni|Neji-sjur-Marn|Neuilly|Njoji-sjur-Marn|ma en he pan ne yi|nuii=shuru=marunu|nwy swr mrn|nywyly swr marny
+2990616	Neuilly-Plaisance		48.86342	2.506	PPL	FR	11	18725	59	Europe/Paris	Nei-Plezans|Neji Plezans|ne yi-pu lai sang si|nuii=purezansu
+2990680	Neufchâtel-en-Bray	Neufchatel-en-Bray	49.73315	1.43956	PPL	FR	28	5416	88	Europe/Paris	Nefshatel'-an-Bre|Neufchatel|Njoshatehl'-an-Breh|Njoshatel'-an-Bre
+2990793	Nemours		48.27511	2.69078	PPL	FR	11	13933	57	Europe/Paris	Nemur|nei mu er|nmwr|numuru
+2990957	Nanteuil-lès-Meaux	Nanteuil-les-Meaux	48.9294	2.89594	PPL	FR	11	5499	93	Europe/Paris	Nanteuil
+2990970	Nanterre		48.89198	2.20675	PPLA2	FR	11	86719	50	Europe/Paris	Nantehr|Nanter|Nanteras|Nanterr|Nemetodurum|nan tai er|nangteleu|nanteru|nantr|nantyr
+2990992	Nangis		48.55535	3.01306	PPL	FR	11	8271	129	Europe/Paris	
+2990995	Nandy		48.58301	2.56292	PPL	FR	11	6741	82	Europe/Paris	
+2991036	Naintré	Naintre	46.76285	0.48303	PPL	FR	75	5644	63	Europe/Paris	Nentre|nan te lei
+2991297	Mouy		49.31535	2.31954	PPL	FR	32	5588	44	Europe/Paris	Mui|mu yi
+2991413	Mourmelon-le-Grand		49.13256	4.3642	PPL	FR	44	5829	119	Europe/Paris	Mourmelon
+2991481	Moulins		46.56459	3.33243	PPLA2	FR	84	23095	219	Europe/Paris	Molins|Mulin|muran
+2991719	Morsang-sur-Orge		48.66181	2.35338	PPL	FR	11	19917	76	Europe/Paris	Morsan sir Orzh|Morsan-sjur-Orzh|Morsang|ao er ri he pan mo er sang|moleusangswileuoleuju|morusan=shuru=oruju|mwrsan swr awrzh
+2991743	Mornant		45.61885	4.67231	PPL	FR	84	5055	367	Europe/Paris	Mornan
+2991891	Morangis		48.70383	2.33908	PPL	FR	11	11369	82	Europe/Paris	
+2992003	Mont-Saint-Aignan		49.46307	1.09364	PPL	FR	28	23078	128	Europe/Paris	Le Mont-Libre|Mon Sent Enan|Mon-Sent-En'jan|mon=santenyan|mongsaengtenyang|mw sntnyan
+2992008	Monts		47.27723	0.62473	PPL	FR	24	7054	57	Europe/Paris	
+2992017	Montrouge		48.8162	2.31393	PPL	FR	11	38708	71	Europe/Paris	Monruzh|meng lu ri|mongluju|monruju|mwntrwzh
+2992090	Montreuil		48.86415	2.44322	PPL	FR	11	111240	79	Europe/Paris	Montrej|Montreuil-sous-Bois
+2992132	Montpon-Ménestérol	Montpon-Menesterol	45.00961	0.15921	PPL	FR	75	5658	45	Europe/Paris	Monpon-Menesterol'|Monpont|Mont Paun e Menestairou|Montpaun e Menestairou|Montpon|Montpon-sur-l'Isle|meng te peng mei nei si tai luo
+2992225	Montmorillon		46.42645	0.86963	PPLA3	FR	75	7960	94	Europe/Paris	Monmorijon|Mons Morillonis|meng te mo li long|monmoriyon
+2992229	Montmorency		48.98826	2.3434	PPL	FR	11	21156	68	Europe/Paris	Monmoransi
+2992287	Montmagny		48.97338	2.34688	PPL	FR	11	14708	50	Europe/Paris	
+2992292	Montluçon	Montlucon	46.34015	2.60254	PPLA3	FR	84	44960	208	Europe/Paris	MCU|Monlison|Monljuson|Mons Luzonis|meng lu song|monglwisong|monryuson|mwnlwswn
+2992293	Montlouis-sur-Loire		47.38845	0.83208	PPL	FR	24	10137	80	Europe/Paris	Monlui-sjur-Luar|Mont-Loire|Montlouis|Montoire|lu wa er he pan meng te lu yi|monrui=shuru=rowaru
+2992309	Montlhéry	Montlhery	48.64004	2.27465	PPL	FR	11	6351	83	Europe/Paris	Monleri|Mons Lehericus|meng li rui
+2992367	Montivilliers		49.54518	0.18769	PPL	FR	28	16706	14	Europe/Paris	Brutus-Villiers|Montivil'e
+2992404	Montigny-lès-Cormeilles	Montigny-les-Cormeilles	48.98201	2.20035	PPL	FR	11	17910	164	Europe/Paris	Montigny|Montin'i-le-Kormej|meng di ni lai ke er mei ye
+2992415	Montigny-le-Bretonneux		48.76636	2.03405	PPL	FR	11	39063	162	Europe/Paris	Montaniacum|Montigny|Montin'i-le-Bretonne|Montin'i-le-Bretonnjo|Montini le Bretone|mongtinileubeuleutonoe|montini=ru=buruton'nu|mwntynyh lw brwtwnw
+2992536	Montgeron		48.70543	2.45039	PPL	FR	11	22843	77	Europe/Paris	Monzheron|Monzherone|meng te re long|mongjulong|monjuron|mwnzhwrwn
+2992616	Montfermeil		48.8982	2.57913	PPL	FR	11	23829	105	Europe/Paris	Monfermej|meng fei mei yi|monferumeiyu|mongpeleumeyu|mwnfrmay|mwnfrmy
+2992650	Montesson		48.90924	2.13754	PPL	FR	11	15256	37	Europe/Paris	
+2992671	Montereau-Fault-Yonne		48.38333	2.95	PPL	FR	11	16993	50	Europe/Paris	Monasteriolum Senonum|Montereau|Montero-Fo-Ionn|Montro-Fot-Jon|meng te luo
+2992760	Montdidier		49.648	2.56991	PPLA3	FR	32	6556	98	Europe/Paris	
+2992838	Montchanin		46.74964	4.4707	PPL	FR	27	5612	323	Europe/Paris	Montchanin-les-Mines
+2992863	Montceau-les-Mines		46.66667	4.36667	PPL	FR	27	20221	312	Europe/Paris	Mon'ko-le-Min|Monke-le-Mine|Monso le Men|Monso le Min|Monso le Minas|Monso-le-Min|Montceau
+2992890	Montbrison		45.60752	4.06525	PPLA3	FR	84	16164	394	Europe/Paris	Montbrise
+2992953	Montbard		47.62294	4.337	PPLA3	FR	27	5737	226	Europe/Paris	Monbar|meng ba er|monbaru
+2993004	Montataire		49.259	2.43777	PPL	FR	32	12031	75	Europe/Paris	Montater|meng ta tai er
+2993024	Montargis		47.99696	2.73261	PPLA3	FR	24	17457	90	Europe/Paris	Mons Argii|Mont-Coulounies|Montarzhi|meng ta ri|montaruji|mwntarghys
+2993277	Monistrol-sur-Loire		45.29263	4.17233	PPL	FR	84	8049	602	Europe/Paris	Monistrol|Monistrol de Leir|Monistrol'-Sjur-Luar|Monistrol'-sjur-Luar|Monistrou de Velai|lu wa er he pan mo ni si te luo
+2993316	Monéteau	Moneteau	47.84923	3.58178	PPL	FR	27	5225	107	Europe/Paris	
+2993572	Moissy-Cramayel		48.62605	2.60125	PPL	FR	11	16259	91	Europe/Paris	Mois-la-Plaine|Moissy|Moissy-Gramayel|Muassi-Kramael'|Muassi-Kramajel'
+2993679	Mitry-Mory		48.98333	2.61667	PPL	FR	11	18562	71	Europe/Paris	Mitri-Mori
+2993712	Miribel		45.8258	4.9544	PPL	FR	84	9282	187	Europe/Paris	Miribel'|mi li bei er|myrybyl
+2993780	Mions		45.66302	4.95292	PPL	FR	84	11424	221	Europe/Paris	Mjon
+2993918	Migné	Migne	46.62756	0.31483	PPL	FR	75	6164	100	Europe/Paris	Migne-Auxances|Min'e-Oksans|mi ge ao ke sang se
+2993928	Migennes		47.96548	3.51787	PPL	FR	27	8637	86	Europe/Paris	
+2994126	Meung-sur-Loire		47.83124	1.69582	PPL	FR	24	6659	93	Europe/Paris	Magdunum ad Ligerim|Men-Sjur-Luar|Men-sjur-Luar|Meung|lu wa er he pan mo en
+2994139	Meulan-en-Yvelines		49.00768	1.90602	PPL	FR	11	8829	28	Europe/Paris	Melan|Melan-an-Ivlin|Meulan
+2994144	Meudon		48.81381	2.235	PPL	FR	11	44652	111	Europe/Paris	Medon|Mjodon|Moldonium|Rabelais|mo dong|moedong|mudon|mwdwn|mydwn
+2994283	Méry-sur-Oise	Mery-sur-Oise	49.05876	2.19113	PPL	FR	11	9490	67	Europe/Paris	Meri-sjur-Uaz|Mery|wa ci he pan mei li
+2994306	Méru	Meru	49.23333	2.13333	PPL	FR	32	13528	99	Europe/Paris	Merju|mei lu
+2994481	Mer		47.70555	1.50621	PPL	FR	24	5830	95	Europe/Paris	
+2994494	Menucourt		49.02841	1.98046	PPL	FR	11	5382	102	Europe/Paris	Menjukur|mei ni ku er
+2994534	Mennecy		48.56903	2.44384	PPL	FR	11	14646	82	Europe/Paris	Mennesi|mei nei xi
+2994540	Paris 20 Ménilmontant	Paris 20 Menilmontant	48.8646	2.3984	PPL	FR	11	185140	96	Europe/Paris	20e Arrondissement|20eme Arr|Arrondissement de Menilmontant|Menil'montan|Menilmontant|Paris 20e|Paris 20e Arrondissement|XXe
+2994651	Melun		48.5457	2.65356	PPLA2	FR	11	38953	73	Europe/Paris	Melen|Meljon|Meljun|Melodunum|meulloeng|mo lun|muran|mwln
+2994756	Mehun-sur-Yèvre	Mehun-sur-Yevre	47.13782	2.21105	PPL	FR	24	7257	123	Europe/Paris	Magdunum|Meehn-sjur-Jevr|Meen-sjur-Evr|Mehun|Mehun-sur-Yevres|yi ai fu er he pan mo en
+2994798	Meaux		48.96014	2.87885	PPLA3	FR	11	53811	61	Europe/Paris	Meldis|Mo|mo|mo cheng|mw|mw  fransh
+2995041	Maurepas		48.76486	1.92923	PPL	FR	11	19009	172	Europe/Paris	
+2995110	Maule		48.91056	1.85264	PPL	FR	11	6272	34	Europe/Paris	
+2995206	Massy		48.72692	2.28301	PPL	FR	11	38768	84	Europe/Paris	Massi
+2995489	Marsannay-la-Côte	Marsannay-la-Cote	47.27095	4.98895	PPL	FR	27	5181	276	Europe/Paris	Marsannay|Marsanne-la-Kot|ma er sa nai la ke te|marsany-la-kt|marusane=ra=koto
+2995563	Maromme		49.47925	1.02375	PPL	FR	28	12412	126	Europe/Paris	Maromm
+2995652	Marly-le-Roi		48.86667	2.08333	PPL	FR	11	17404	166	Europe/Paris	Marli le Roa|Marli-le-Rua|Marly|Marly-la-Machine|maruri=ru=rowa
+2995653	Marly-la-Ville		49.08201	2.50347	PPL	FR	11	6034	133	Europe/Paris	Marli-la-Vil'|Marly|ma er li cheng
+2995790	Margny-lès-Compiègne	Margny-les-Compiegne	49.42559	2.81806	PPL	FR	32	7011	33	Europe/Paris	Margny|Marn'i-le-Komp'en'|Marn'i-le-Kompen'|ma er ni lai kong pi ye ni
+2995916	Marcoussis		48.64026	2.23858	PPL	FR	11	7756	78	Europe/Paris	Markussi|ma er ku xi
+2996146	Mantes-la-Ville		48.97374	1.70253	PPL	FR	11	19947	80	Europe/Paris	Mant-La-Vil'|Mant-la-Vil'|manto=ra=vuiru
+2996148	Mantes-la-Jolie		48.99048	1.7167	PPLA3	FR	11	44263	41	Europe/Paris	Madante|Mant la Zholi|Mant-la-Zholi|Mant-lja-Zholi|Mantes|Mantes-Gassicourt|Mantes-Sur-Seine|Medanta|mangteulajolli|mant-azhwly|manto=ra=jori
+2996291	Mamers		48.35043	0.36935	PPLA3	FR	52	6575	132	Europe/Paris	Mame|mameru
+2996444	Malesherbes		48.29566	2.40935	PPL	FR	24	6335	111	Europe/Paris	
+2996448	Malemort-sur-Corrèze	Malemort-sur-Correze	45.17075	1.56393	PPL	FR	75	7124	117	Europe/Paris	Malemort
+2996492	Malaunay		49.5271	1.04292	PPL	FR	28	5943	40	Europe/Paris	
+2996514	Malakoff		48.81999	2.29998	PPL	FR	11	29420	68	Europe/Paris	
+2996564	Maisons-Laffitte		48.95264	2.14521	PPL	FR	11	22772	42	Europe/Paris	Mezon Lafit|Mezon-Laffit|Mezon-Laffitt|Mezon-Lafit|mejonglapiteu|mezon=rafitto|mzwn lfyt
+2996568	Maisons-Alfort		48.81171	2.43945	PPL	FR	11	53964	40	Europe/Paris	Mezon Alfor|Mezon-Al'for|Mezonz-Al'for|mai song a er fu|mejong-alpoleu|mezon=aruforu|myzwn alfwr|mzwn alfwr|mzwn-alfwr
+2996645	Mainvilliers		48.45003	1.45607	PPL	FR	24	10505	161	Europe/Paris	
+2996752	Magny-les-Hameaux		48.74345	2.06154	PPL	FR	11	9203	154	Europe/Paris	Magneio|Magny|Magny-l'Essart|Malliacum|Man'i-le-Amo|Port-de-la-Montagne
+2996764	Magny-en-Vexin		49.15515	1.78669	PPL	FR	11	5444	82	Europe/Paris	Magny|Man'i-an-Veksen|fu ke sang de qu ma ni
+2996802	Magnanville		48.96798	1.67842	PPL	FR	11	5539	140	Europe/Paris	Man'janvil'
+2996882	Mâcon	Macon	46.31407	4.82823	PPLA2	FR	27	35484	208	Europe/Paris	Grosne-les-Macon|MKD|Makon|Makonas|Matisco|QNX|ma gang|ma kng|ma kong|makn|makon|makong|mkn|mykwn
+2996921	Mably		46.06484	4.06014	PPL	FR	84	7830	295	Europe/Paris	
+2996944	Lyon		45.74906	4.84789	PPLA	FR	84	520774	173	Europe/Paris	LYS|Leon do Roine|Lijon|Lio|Lion|Liona|Lionas|Lione|Lioni|Liono|Liun|Liyon|Lugdunum|Lyons|li ang|li yng|li'om|li'ona|lion|liong|lioni|liyon|lyom|lywn|riyon
+2996986	Luynes		47.38441	0.5547	PPL	FR	24	5045	49	Europe/Paris	Maille|Roche-sur-Loire
+2997000	Paris 06 Luxembourg		48.8493	2.33	PPL	FR	11	40389	47	Europe/Paris	6e Arrondissement|6eme Arr|6eme arrondissement|Arrondissement du Luxembourg|Chiesa di Saint Sulpice|Luxembourg|Paris  6e|Paris 06|Paris 06 Saint Sulpice|Saint-Sulpice|St. Sulpice|VI Saint-Sulpice|VIe|knsyyt sn-swlpys|sheng xu er bi si jiao tang
+2997148	Luisant		48.4295	1.47383	PPL	FR	24	7049	152	Europe/Paris	
+2997246	Lucé	Luce	48.43689	1.46359	PPL	FR	24	17780	159	Europe/Paris	
+2997317	Louvres		49.0446	2.50479	PPL	FR	11	9323	108	Europe/Paris	Luvr|lu fu er
+2997336	Louviers		49.21667	1.16667	PPL	FR	28	19220	23	Europe/Paris	Luv'e|Luve|lu wei ai
+2997351	Louveciennes		48.86115	2.11463	PPL	FR	11	7523	130	Europe/Paris	Luves'en|Luves'enn|ruvushien'nu
+2997457	Loudun		47.00788	0.08296	PPL	FR	75	8510	95	Europe/Paris	Laudun|Lodunum|Luden|Ludjon|lu dan
+2997681	Longueau		49.87226	2.3588	PPL	FR	32	5180	39	Europe/Paris	Londjeu|Longo|long ge
+2997698	Longpont-sur-Orge		48.64171	2.29278	PPL	FR	11	6149	59	Europe/Paris	Longpont|Longpont sur Orge|Lonpon na Orzhu|Lonpon-sjur-Orzh|ao er ri he pan long ge peng
+2997712	Longjumeau		48.69307	2.29431	PPL	FR	11	20771	45	Europe/Paris	Lonzhimo|Lonzhjumo|Lonzhumo|long ge rui mo|longjwimo|lwngzhwmw|lwnzhwmw|ronjumo
+2997904	Lognes		48.83541	2.62998	PPL	FR	11	15519	92	Europe/Paris	Lon'|XLG
+2997996	Loches		47.12858	0.99522	PPLA3	FR	24	7132	78	Europe/Paris	Losh|Shato d'o Losh|luo shen|roshu
+2998056	Livry-Gargan		48.9193	2.54305	PPL	FR	11	39518	76	Europe/Paris	Livri Gargan|Livri-Gargan|Livry|Livry-en-Aulnoye|Livry-en-Launois|li fu li-jia er gang|libeuligaleugang|lywry-grgan|rivuri=garugan
+2998105	Lisses		48.60222	2.42245	PPL	FR	11	7601	82	Europe/Paris	Liss|li sai
+2998140	L'Isle-Adam		49.10744	2.22818	PPL	FR	11	11160	56	Europe/Paris	L Ile Adam
+2998150	Lisieux		49.1466	0.22925	PPLA3	FR	28	24473	65	Europe/Paris	Lexovium|Liz'e|Liz'jo|Lizje|XLX|li xue|lijioe|lyzyw|riju
+2998251	Linas		48.63041	2.26266	PPL	FR	11	6050	74	Europe/Paris	
+2998269	Limours		48.64625	2.07688	PPL	FR	11	6414	136	Europe/Paris	Limours-en-Hurepoix|Limur|li mu er
+2998286	Limoges		45.83362	1.24759	PPLA2	FR	75	141176	309	Europe/Paris	Archaia Ismaros|Augustoritum|LIG|Lemojez|Lemotges|Limages|Limogo|Limotges|Limoz|Limoza|Limozas|Limozh|Llemotges|li meng|li mo ri|limoja|limoju|limozhi|lymwj|lymwz|lymwzh|rimoju
+2998305	Limeil-Brévannes	Limeil-Brevannes	48.7448	2.48705	PPL	FR	11	19104	67	Europe/Paris	Limeil|Limeil-Breyannes|Limej-Brevann|li mei bu lei wa na
+2998311	Limay		48.99553	1.74081	PPL	FR	11	18559	52	Europe/Paris	
+2998322	Lillebonne		49.5203	0.53617	PPL	FR	28	9797	15	Europe/Paris	Lill'bonn
+2998329	L'Île-Saint-Denis	L'Ile-Saint-Denis	48.93666	2.33944	PPL	FR	11	7061	29	Europe/Paris	Isle-Franciade
+2998439	Lieusaint		48.63476	2.54806	PPL	FR	11	7018	88	Europe/Paris	
+2998532	Liancourt		49.33034	2.46595	PPL	FR	32	6758	61	Europe/Paris	L'Unite-de-l'Oise|L'jankur|Liancourt-sous-Clermont|Liankur|Unite-sur-Oise|li ang ku er|lyankwrt
+2998632	L'Haÿ-les-Roses	L'Hay-les-Roses	48.77935	2.33729	PPLA3	FR	11	29703	94	Europe/Paris	L'Hay
+2998639	Lezoux		45.82689	3.37924	PPL	FR	84	5170	360	Europe/Paris	Ledos|Lesos|Lezu|lei zu|ruzu
+2998854	Le Vésinet	Le Vesinet	48.89281	2.13308	PPL	FR	11	16740	41	Europe/Paris	Le-Vezine|leubejine
+2998975	Levallois-Perret		48.89389	2.28864	PPL	FR	11	62178	38	Europe/Paris	Levallois|Levallua Pere|Levallua-Perre|Levaloa Pere|QBH|lei wa lu wa-pei lei|leuballuapele|lwalwa-prh|lwfalwa-byry|lwwlwa-prh|ruvuarowa=pere
+2999126	Le Trait		49.46895	0.81634	PPL	FR	28	5506	22	Europe/Paris	Le-Tre
+3000060	Les Pavillons-sous-Bois		48.90683	2.50648	PPL	FR	11	19730	55	Europe/Paris	Le Pavijon su Boa|Le-Pavijon-su-Bua|Pavillons|Pavillons-sous-Bois|cong lin ge|lepabiyongsubua|les Pavillons|spwywn sw bwa
+3000192	Les Mureaux		48.99173	1.90972	PPL	FR	11	32134	25	Europe/Paris	Le Miro|Le-Mjuro|lemwilo|lmwrw|miao luo
+3000491	Les Lilas		48.88	2.416	PPL	FR	11	21124	117	Europe/Paris	Le Lilas|Le-Lila|ding xiang zhen|lelilla|llyla
+3000602	Lésigny	Lesigny	48.74374	2.61518	PPL	FR	11	8421	96	Europe/Paris	
+3001126	Les Essarts-le-Roi		48.71673	1.90089	PPL	FR	11	6213	175	Europe/Paris	Esart le Roa|Essarts-le-Roi|Les Essarts|Les Essarts-la-Montagne|Les Essarts-les-Bois|Lez-Essar-le-Rua|Montagne-des-Essarts
+3001402	Les Clayes-sous-Bois		48.82206	1.98677	PPL	FR	11	17776	132	Europe/Paris	Clayes-sous-Bois|Klej su Boa|Le-Kle-su-Bua|Les Clayes
+3002172	Les Andelys		49.24557	1.41168	PPLA3	FR	28	9655	18	Europe/Paris	Andeliacum|Lez Andeli|Lez-Andeli|lai sang dai li|re=zandori
+3002401	Le Raincy		48.89916	2.52298	PPLA3	FR	11	13246	86	Europe/Paris	Le-Rensi|rnsy
+3002465	Le Puy-en-Velay		45.04366	3.88523	PPLA2	FR	84	22718	640	Europe/Paris	Anicium Vellavorum|LPY|Le Pij an Vele|Le Piui en Veli|Le Puy|Le-Pjui|Le-Pjui-an-Vele|Lo Puei de Velai|Pjui-an-Vele|Puy-en-Velay|fu lai gu|lei pi|leupwiangbeolle
+3002499	Le Pré-Saint-Gervais	Le Pre-Saint-Gervais	48.88549	2.40422	PPL	FR	11	17786	65	Europe/Paris	Le-Pre-Sen-Zherve|Les Pres-le-Peletier|Pre Saint Gervais|Pre-Saint-Gervais
+3002626	Le Poinçonnet	Le Poinconnet	46.7641	1.7179	PPL	FR	24	5120	165	Europe/Paris	Le-Puehnsone|Le-Puensonne|Poinconnet|lei pu an suo nei
+3002647	Le Plessis-Trévise	Le Plessis-Trevise	48.81074	2.57363	PPL	FR	11	18618	105	Europe/Paris	Le-Plessi-Treviz|Plessis-Trevise|lai pu lai xi te lei wei si
+3002650	Le Plessis-Robinson		48.78889	2.27078	PPL	FR	11	22510	159	Europe/Paris	Le Plesi Robenson|Le-Plessi-Robenson|Le-Plessi-Robinson|Plessis-Robinson|lei pu lai xi luo ban song|leupeullesilobaengsong|lw plsy rwbnswn
+3002679	Le Plessis-Bouchard		49	2.23333	PPL	FR	11	7420	63	Europe/Paris	Le-Plessi-Bushar|Plessis-Bouchard|lei pu lai xi bu sha er
+3002880	Le Petit-Quevilly		49.41338	1.06155	PPL	FR	28	22691	29	Europe/Paris	Le Peti Keviji|Le Pti Keviji|Le-Peti-Kevilli|Petit-Quevilly|Quevilly le Petit|leupeutikebi|lw pwty kwwyyy
+3002918	Petit-Couronne		49.38333	1.01667	PPL	FR	28	8761	7	Europe/Paris	La Fraternite
+3002965	Le Perreux-sur-Marne		48.85	2.5	PPL	FR	11	32015	57	Europe/Paris	Le Pere sir Marn|Le-Perre-sjur-Marn|Perreux-Sur-Marne|le Perreux|leupeloeswileumaleun|lw prw-swr-mrn|lw pwrw swr mrn|ma en he pan lai pei er lei
+3002967	Le Perray-en-Yvelines		48.69441	1.85643	PPL	FR	11	6206	175	Europe/Paris	Le Perray|Le-Perre-An-Ivelin|Le-Perre-an-Ivelin|Le-Perre-an-Ivlin
+3002984	Le Pecq		48.89317	2.10371	PPL	FR	11	16534	34	Europe/Paris	Le Pecq-sur-Seine|Le-Pek|Pecq
+3002988	Le Péage-de-Roussillon	Le Peage-de-Roussillon	45.3738	4.79727	PPL	FR	84	6869	158	Europe/Paris	Franc-Passage|Franc-Peage|Le Peage
+3003044	Le Palais-sur-Vienne		45.8639	1.32313	PPL	FR	75	5944	257	Europe/Paris	Le Palais|Lu Palaic
+3003074	Lentilly		45.81873	4.66304	PPL	FR	84	5079	326	Europe/Paris	Lantii
+3003163	Lempdes		45.77097	3.19356	PPL	FR	84	8315	342	Europe/Paris	Lamd|Lende|Lende e Marmilhac|lang pu dai
+3003359	Le Mesnil-Saint-Denis		48.74485	1.95594	PPL	FR	11	6915	174	Europe/Paris	Le-Menij-Sen-Deni
+3003375	Le Mesnil-le-Roi		48.93825	2.12554	PPL	FR	11	6515	60	Europe/Paris	Le Mesnil|Le-Menij-Le-Rua|Le-Menij-le-Rua|Mesnil-Carrieres
+3003391	Le Mesnil-Esnard		49.41319	1.14521	PPL	FR	28	6380	153	Europe/Paris	Le-Menij-Enar|Mesnil-Esnard
+3003481	Le Mée-sur-Seine	Le Mee-sur-Seine	48.53157	2.62829	PPL	FR	11	22058	71	Europe/Paris	Le Me sir Sen|Le Mee|Le-Me-sjur-Sen|Mee-sur-Seine|leumeswileusen|lwmh swr sn
+3003603	Le Mans		48.0021	0.20251	PPLA2	FR	52	144515	65	Europe/Paris	Ar Mans|Cenomanum|L'Unite-sur-Sarthe|L'o Man|LME|Le Man|Le Manas|Le-Man|Lemana|Lo Mans|le mam|le-mani|lei mang|leumang|lw man|lwman|ly mans|lya mamsa
+3003737	Le Kremlin-Bicêtre	Le Kremlin-Bicetre	48.81471	2.36073	PPL	FR	11	27867	66	Europe/Paris	Kremlin-Bicetre|La Kremlen Bisetr|Le-Kremlen-Bisetr|lai ke lang lan bi sai te er|leukeulemeullaengbiseteuleu|lw krmln-bystr|lw krwln-bystr
+3003796	Le Havre		49.49346	0.10785	PPLA3	FR	28	185972	5	Europe/Paris	An Havr Nevez|An Havr-Nevez|Avr|Chabre|El Havre|Franciscopolis|Gaur|Gavr|Grasville-Lheure|Havr|Havra|Havras|Havre|Havro|Hawr|Khavur|LEH|La Havro|Le port de Grace|O Havre|Saint-Jean-sur-Mer|havri|la avra|le avar|lei a fu er|leuabeuleu|lex xafwr|lh hbr|lw awr|lw hafr|xia hua
+3003952	Le Grand-Quevilly		49.40076	1.04582	PPL	FR	28	26522	47	Europe/Paris	Gran-Kevilli|Grand-Quevilly|Le Gran Keviji|Le-Gran-Kevilli|Quevilly le Grand|leugeulangkebi|lw grand kwyy
+3004078	Gond-Pontouvre		45.68333	0.16667	PPL	FR	75	6218	68	Europe/Paris	Gon Pontuvr|Gon-Pontuvr|Gond-Pontuvr|Le Gond|gong peng tu fu er
+3004427	Le Creusot		46.80714	4.41632	PPL	FR	27	25590	367	Europe/Paris	Creusot|Kryozo|Le Krezo|Le-Krezo|Le-Krjozo|lei ke lei zuo|leukeuloejo|lw krwzw
+3004492	Le Coteau		46.01919	4.0923	PPL	FR	84	7571	278	Europe/Paris	Le-Koto|l kwtaw|lei ke tuo|lwkwtw
+3004630	Le Chesnay		48.8222	2.12213	PPL	FR	11	29154	122	Europe/Paris	Le Chesney|Le Shene|Le-Shene|lei xie nai|leusyene|lw shznh
+3004775	Le Chambon-Feugerolles		45.39145	4.32149	PPL	FR	84	13371	518	Europe/Paris	Chambon-Feugerolles|Le Chambon|Le-Shambon-Fezherol'|Shambon Fezherol|lei shang bang fu re luo lai
+3004811	Le Cendre		45.7224	3.18711	PPL	FR	84	5072	346	Europe/Paris	Au Sandre|Cendre|Le-Sandr|Sandr|lei sang de er
+3005082	Le Bourget		48.93405	2.43584	PPL	FR	11	12690	38	Europe/Paris	Bourget
+3005269	Le Blanc-Mesnil		48.93872	2.46138	PPL	FR	11	48077	48	Europe/Paris	Le Blan Menil|Le-Blan-Menij|Le-Blan-Menil'|lei bu lang-mei ni er|lw blan mznyl|lw blan-mnyl
+3005270	Le Blanc		46.63371	1.06272	PPLA3	FR	24	7026	82	Europe/Paris	Blanc
+3005524	La Ville-du-Bois		48.65521	2.26833	PPL	FR	11	6224	95	Europe/Paris	La-Vil'-Dju-Bua|La-Vil'-dju-Bua|Ville-du-Bois|la wei er di bu wa|la wyl-dw-bwyy
+3005639	La Verrière	La Verriere	48.752	1.94649	PPL	FR	11	6427	173	Europe/Paris	La-Verr'er|La-Verrer|Verriere
+3006320	La Talaudière	La Talaudiere	45.47603	4.42607	PPL	FR	84	6791	482	Europe/Paris	La-Talod'er|la ta luo di ai
+3006387	La Souterraine		46.23791	1.48597	PPL	FR	75	5311	384	Europe/Paris	La Sostrana|La Sotarrana|La-Suterren|la su tai er lan
+3006928	La Riche		47.38996	0.67072	PPL	FR	24	8934	51	Europe/Paris	La Riche-Extra|La-Rish|la li shen
+3006930	La Ricamarie		45.40536	4.36944	PPL	FR	84	7997	579	Europe/Paris	La Ricamene|La Ricamerie|La-Rikamari|Ricamarie|la li ka ma li ye|la rykamary
+3007053	L'Arbresle		45.83556	4.61694	PPL	FR	84	6398	234	Europe/Paris	LArbresle
+3007102	La Queue-en-Brie		48.7852	2.58112	PPL	FR	11	11826	90	Europe/Paris	La Queue|La Queue-le-Peletier|La-Ke-an-Bri|bu li ye de qu la ke|la kyw-ayn-bry
+3007477	Laon		49.5631	3.62714	PPLA2	FR	32	28688	180	Europe/Paris	Lan|Lana|Laudunum|XLN|l xng|la ang|laawn|lang|lawn|ran
+3007963	La Mulatière	La Mulatiere	45.72818	4.81213	PPL	FR	84	7185	221	Europe/Paris	La-Mjulat'er
+3008074	Lamorlaye		49.16246	2.44687	PPL	FR	32	8540	60	Europe/Paris	Lamorle|la mo er lai ai|lamwrlay
+3009015	La Grand-Croix		45.50383	4.55915	PPL	FR	84	5045	334	Europe/Paris	
+3009071	Lagny-sur-Marne		48.86667	2.71667	PPL	FR	11	20649	108	Europe/Paris	Lan'i-Sjur-Marn|Lan'i-sjur-Marn|Lani na Marna|Lani sir Marn|lagny-swr-marny|laniswileumaleun|lnyy swr mrn|rani=shuru=marunu
+3009169	La Garenne-Colombes		48.90472	2.2469	PPL	FR	11	26385	42	Europe/Paris	Garenna Columbae|La Garan Kolomb|La Garenne|La-Garenn-Kolomb|la garyny-kwlwmbys|la jia lei ne bai ge cheng|lagalenkollongbeu|lgrn kwlmb
+3009481	La Ferté-sous-Jouarre	La Ferte-sous-Jouarre	48.9514	3.12724	PPL	FR	11	9443	72	Europe/Paris	Jouarre-la-Montagne|La Ferte|La Ferte-sur-Marne|La-Ferte-Su-Zhuarr|La-Ferte-su-Zhuarr|la fei tai su ru wa er
+3009484	La Ferté-Saint-Aubin	La Ferte-Saint-Aubin	47.71695	1.93904	PPL	FR	24	7178	107	Europe/Paris	Ferte-Saint-Aubin|La Ferte-Cosson|La-Ferte-Sent-Oben|la fu er tai sheng ao ban
+3009494	La Ferté-Bernard	La Ferte-Bernard	48.18723	0.65247	PPL	FR	52	10201	87	Europe/Paris	La Ferte-les-Pres|La Ferte-sur-Huisne|La-Ferte-Bernar
+3009822	La Couronne		45.61128	0.09948	PPL	FR	75	7590	47	Europe/Paris	La Palud
+3009824	La Courneuve		48.92805	2.39627	PPL	FR	11	37287	38	Europe/Paris	La Kurnev|La-Kurnev|La-Kurnjov|la kwrnywwy|lakuleunoebeu|lkwrnw|xin ting
+3010201	La Charité-sur-Loire	La Charite-sur-Loire	47.18333	3.01667	PPL	FR	27	5460	187	Europe/Paris	La Charite|La-Sharite-sjur-Luar|Lja-Sharite-sjur-Luar|Sharite na Loari|lu wa er he pan la sha li tai
+3010265	La Chapelle-Saint-Mesmin		47.88648	1.8345	PPL	FR	24	9532	102	Europe/Paris	Chapelle-Saint-Mesmin|La Chapelle|La-Shapel'-Sen-Memen|Shapel-Sen-Mezmin|la sha pei lei sheng mei si man|la shapyl-syn-mysmyn
+3010271	La Chapelle-Saint-Luc		48.31734	4.03988	PPL	FR	44	14623	107	Europe/Paris	Chapelle-Saint-Luc|La Chapelle|La-Shapel'-Sen-Ljuk|Shapel Sen Lik|la sha pei lei sheng lu ke|la shapyl-syn-lywk|syapelsaenglwikeu
+3010529	La Celle-Saint-Cloud		48.85029	2.14523	PPL	FR	11	21539	158	Europe/Paris	La Celle|La Celle Saint-Cloud|La Celle-les-Bruyeres|La Sel Sen Klu|La-Sel'-Sen-Klu|laselsaengkeullu|lsl sn klw
+3011988	Juvisy-sur-Orge		48.68333	2.38333	PPL	FR	11	12376	38	Europe/Paris	Juvisy|Zhuvizi-sjur-Orzh|ao er ri he pan yu wei xi
+3012162	Jouy-le-Moutier		49.01068	2.04028	PPL	FR	11	19087	88	Europe/Paris	Jouy|Zhui-le-Mut'e|ru yi lei mu di ye
+3012165	Jouy-en-Josas		48.75909	2.16966	PPL	FR	11	8383	147	Europe/Paris	Jouy|Jouy-le-Peuple|Zhui-an-Zhozas
+3012219	Joué-lès-Tours	Joue-les-Tours	47.34907	0.66513	PPL	FR	24	37466	81	Europe/Paris	Joue|Zhu-le-Tur
+3012234	Jouars-Pontchartrain		48.78888	1.89898	PPL	FR	11	5012	100	Europe/Paris	Jouars|Zhuar-Ponshartren
+3012313	Joinville-le-Pont		48.82538	2.47458	PPL	FR	11	18154	40	Europe/Paris	Joinville|La Branche-du-Pont-de-Saint-Maur|Zhoanvil l'o Pon|Zhuenvil'-le-Pon|joan'vuiru=ru=pon|qiao lian cheng
+3012319	Joigny		47.98288	3.40096	PPL	FR	27	11527	107	Europe/Paris	Ioviniacum|Zhuan'i|jowani|ru wa ni
+3012417	Jaunay-Clan		46.68503	0.37179	PPL	FR	75	6097	74	Europe/Paris	Jaunay|Zhone-Klan|ruo nai ke lang
+3012444	Jassans-Riottier		45.98134	4.7614	PPL	FR	84	5839	209	Europe/Paris	Jassans|Zasan Riotie|Zhassan-Riot'e|jasan-ghywtyyr|ya sang-li ao di ye
+3012621	Ivry-sur-Seine		48.81568	2.38487	PPL	FR	11	57897	36	Europe/Paris	Ivri na Seni|Ivri sjur Sen|Ivri-sjur-Sen|Ivry|Ivry sobre Sena|ayfry swr syn|aywry swr sn|aywry-swr-sn|ibeuliswileusen|ivuri=shuru=senu|sai na he pan yi fu li
+3012638	Itteville		48.51536	2.34377	PPL	FR	11	5650	73	Europe/Paris	Ittvil'|yi te wei er
+3012649	Issy-les-Moulineaux		48.82104	2.27718	PPL	FR	11	61447	70	Europe/Paris	Isi le Mulino|Issi-le-Mulino|Issy|Issy-les-Moulineau|L'Union|aysy-lh-mwlynw|aysy-lmwlynw|ishi=re=murino|isilemollino|yi xi lai mu li nuo
+3012655	Issoudun		46.94848	1.99362	PPLA3	FR	24	14385	146	Europe/Paris	Essaudun|Exoldunum|Issuden|Isudjon|Uxellodunum|ayswdn|isudan|yi su dan
+3012664	Issoire		45.54422	3.24901	PPLA3	FR	84	15984	393	Europe/Paris	Iciodurum|Issuar|Soire|isowaru|xisawr|yi su wa er
+3012709	Isle		45.80461	1.22621	PPL	FR	75	8085	278	Europe/Paris	Isla
+3012742	Irigny		45.67313	4.82243	PPL	FR	84	8869	238	Europe/Paris	Irin'i|L'Union-sur-Rhone
+3012780	Ingré	Ingre	47.91995	1.82778	PPL	FR	24	8001	119	Europe/Paris	Engre|an ge lei
+3012889	Igny		48.74437	2.22428	PPL	FR	11	9968	93	Europe/Paris	
+3013097	Houilles		48.92161	2.19263	PPL	FR	11	31121	30	Europe/Paris	Uj|awy|awy  aywlyn|u-il|uiyu
+3013131	Paris 04 Hôtel-de-Ville	Paris 04 Hotel-de-Ville	48.8601	2.3507	PPL	FR	11	27332	44	Europe/Paris	4e Arrondissement|4eme Arr|4eme arrondissement|Arrondissement de l'Hotel-de-Ville|Hotel-de-Ville|IVe|Paris  4e|Urbdomo de Parizo
+3013173	Honfleur		49.41985	0.23294	PPL	FR	28	8148	6	Europe/Paris	Anfljor|Honnefluctus|Onfler|Onfljor|awnflwr|onfururu|ongpeulloeleu|weng fu lei
+3013258	Hirson		49.92262	4.08259	PPL	FR	32	11133	173	Europe/Paris	Irson|Urchon|yi er song
+3013477	Herblay-sur-Seine		48.98994	2.1699	PPL	FR	11	25153	68	Europe/Paris	Ehrble|Erble|Herblay|ai er bu lai|arblh|eleubeulle|erubure
+3013922	Harfleur		49.5066	0.19827	PPL	FR	28	8286	4	Europe/Paris	Arfler|Arfljor|Port de Harfleur|harflwr
+3014029	Ham		49.74721	3.07301	PPL	FR	32	5698	67	Europe/Paris	Sparte
+3014143	Guyancourt		48.77334	2.07393	PPL	FR	11	31989	161	Europe/Paris	Gijankur|Gjujankur|giangkuleu|gwyankwr|gyuiyankuru|ji yang gu er
+3014195	Guise		49.90055	3.62801	PPL	FR	32	6033	98	Europe/Paris	Beaupre|Giz|Gjuiz|Guisa|Reunion-sur-Oise|ji si
+3014334	Gueugnon		46.60357	4.06286	PPL	FR	27	8486	243	Europe/Paris	Gen'on|Genjonas
+3014383	Guéret	Gueret	46.17185	1.87166	PPLA2	FR	75	15853	447	Europe/Paris	Garait|Gere|Gueretum|gai lei|gele|gere|ghwyryt|grh|zhwyr
+3014540	Groslay		48.98561	2.34736	PPL	FR	11	7902	69	Europe/Paris	Grole|Grosle|ge luo si lai
+3014646	Grigny		48.65412	2.39343	PPL	FR	11	24940	85	Europe/Paris	
+3014647	Grigny-sur-Rhône	Grigny-sur-Rhone	45.60843	4.78976	PPL	FR	84	8331	185	Europe/Paris	Grigny|Grin'i
+3014697	Gretz-Armainvilliers		48.7412	2.73105	PPL	FR	11	7831	107	Europe/Paris	Gretz
+3015267	Grand-Couronne		49.35563	1.00647	PPL	FR	28	9569	17	Europe/Paris	La Reunion
+3015460	Gouvieux		49.18705	2.41439	PPL	FR	32	9526	32	Europe/Paris	Guv'jo|Guve|gu wei e
+3015490	Goussainville		49.01367	2.46595	PPL	FR	11	30047	73	Europe/Paris	
+3015507	Gournay-sur-Marne		48.86223	2.58452	PPL	FR	11	6073	40	Europe/Paris	Gournay|Gurne-Sjur-Marn|Gurne-sjur-Marn|ma en he pan gu er nai
+3015509	Gournay-en-Bray		49.48285	1.72471	PPL	FR	28	6449	99	Europe/Paris	Consolation|Gournay|Gurne-An-Bre|Gurne-an-Bre
+3015689	Gonesse		48.98693	2.44892	PPL	FR	11	26758	50	Europe/Paris	Gones|Goness|ge nei si|goneseu|gonesu|gwns
+3015772	Paris 13 Gobelins		48.8322	2.3561	PPL	FR	11	181271	63	Europe/Paris	13e Arrondissement|13eme Arr|13eme Arrondissement|Arrondissement des Gobelins|Gobelins|Paris 13e|Parizh 13 Gobelen|XIIIe
+3015823	Gleizé	Gleize	45.98916	4.69708	PPL	FR	84	8749	236	Europe/Paris	
+3015902	Givors		45.59063	4.76878	PPL	FR	84	18198	160	Europe/Paris	Zhivor|ghyfwrz|ji hua he|zhywwr
+3015926	Gisors		49.28178	1.7801	PPL	FR	28	12363	52	Europe/Paris	Gisortium|Zhizor|ji suo er|jyzwr
+3016078	Gif-sur-Yvette		48.68333	2.13333	PPL	FR	11	23541	147	Europe/Paris	Gif|Zhif sir Ivet|Zhif-sjur-Ivett|Zifa pie Ivetas|jifu=shuru=ivuetto|jipeuswileu-ibeteu|yi wei te he pan ji fu|zhyf swr aywt
+3016097	Gien		47.69332	2.63094	PPL	FR	24	15966	153	Europe/Paris	Zhian|Zhijan|Zhjen|jian|ran zhen
+3016177	Gerzat		45.82581	3.14473	PPL	FR	84	9382	327	Europe/Paris	Gerzac|Zherza|re er zha
+3016292	Gentilly		48.81294	2.3417	PPL	FR	11	15939	66	Europe/Paris	
+3016321	Gennevilliers		48.93333	2.3	PPL	FR	11	42294	31	Europe/Paris	Genneville|Gennevillers|Zhanvilije|Zhennvil'e|Zhenvil'e|jenbillie|junuvuirie|re ne wei ye|zhnwylyh
+3016524	Gauchy		49.82765	3.27371	PPL	FR	32	5676	76	Europe/Paris	
+3016621	Garges-lès-Gonesse	Garges-les-Gonesse	48.96791	2.39781	PPL	FR	11	39847	64	Europe/Paris	Garges|Garzh le Gones|Garzh-le-Goness|galeujulegoneseu|garuju=re=gonesu|grzh lgwns|jia er re lai ge nei sai
+3016622	Gargenville		48.98802	1.81176	PPL	FR	11	6952	57	Europe/Paris	Garzhanvil'
+3016675	Garches		48.84226	2.18232	PPL	FR	11	18930	134	Europe/Paris	Garsh|Garziachus|gyarushu|jia er she
+3016711	Gannat		46.09987	3.19842	PPL	FR	84	6096	345	Europe/Paris	Gana|Ganna|Gatnac|Gatnat
+3016807	Gaillon		49.16104	1.34016	PPL	FR	28	6818	17	Europe/Paris	Gajon|gai long
+3016830	Gagny		48.88333	2.53333	PPL	FR	11	38134	60	Europe/Paris	Gan'i|Gani|gani|gny|gnyy|jia ni
+3017178	Fresnes		48.75568	2.32241	PPL	FR	11	24803	68	Europe/Paris	Fren
+3017341	Franconville		48.98333	2.23333	PPL	FR	11	34284	71	Europe/Paris	Franconville-la-Garenne|Franconville-la-Libre
+3017363	Francheville		45.73637	4.76358	PPL	FR	84	12053	251	Europe/Paris	Franche-Commune
+3017660	Fosses		49.09808	2.50957	PPL	FR	11	10543	117	Europe/Paris	Fos|Foss|fu sai
+3017902	Fontenay-Trésigny	Fontenay-Tresigny	48.70647	2.87047	PPL	FR	11	5047	103	Europe/Paris	Fontene-Trezin'i|Fontne Trezini
+3017910	Fontenay-sous-Bois		48.85442	2.48268	PPL	FR	11	52075	71	Europe/Paris	Fontenay|Fontene su Bua|Fontene-su-Bua|Fontne su Boa|fontone=su=bowa|fwntnh-sw-bwa|fwntny sw bwa|fwntwny sw bwa|lin pan feng te nai|pongteunesubua
+3017919	Fontenay-le-Fleury		48.81253	2.04863	PPL	FR	11	12611	122	Europe/Paris	Fontenay|Fontene-le-Fleri|Fontne le Fleri
+3017924	Fontenay-aux-Roses		48.79325	2.29275	PPL	FR	11	24680	100	Europe/Paris	Fontenay|Fontene-o-Roz|Fontne o Roz|feng te nai-mei gui|fontone=o=rozu|fwntnh-aw-rz|fwntny aw rwz|pongteune-olojeu
+3017994	Fontaines-sur-Saône	Fontaines-sur-Saone	45.83572	4.8449	PPL	FR	84	7129	180	Europe/Paris	Fontaine|Fontaines|Fonten na Soni|Fonten-sjur-Son
+3018074	Fontainebleau		48.40908	2.70177	PPLA3	FR	11	19717	84	Europe/Paris	Fons Bleaudi|Fontaine-la-Montagne|Fontaine-le-Vallon|Fontainemplo|Fontenblo|XFB|feng dan bai lu|fontenuburo|pongtenbeullo
+3018124	Fondettes		47.4035	0.59686	PPL	FR	24	9684	80	Europe/Paris	Fondett|feng dai tai
+3018279	Fleury-Mérogis	Fleury-Merogis	48.6373	2.36378	PPL	FR	11	9241	80	Europe/Paris	Fleri-Merozhi|Fleri-Merozhis|fu lei li mei luo ji
+3018280	Fleury-les-Aubrais		47.93328	1.91811	PPL	FR	24	21085	120	Europe/Paris	Fleri lez Obre|Fleri-lez-Obre|Les Aubrais|flwry lzwbrh|fu lei li lai ao bu lai|fururi=rezobure|peulloelile-obeule
+3018453	Fismes		49.30773	3.68607	PPL	FR	44	5395	74	Europe/Paris	Fim|fei si mei
+3018455	Firminy		45.38956	4.2886	PPL	FR	84	17902	477	Europe/Paris	Firmini|fei er mi ni
+3018544	Feyzin		45.67287	4.85894	PPL	FR	84	9539	228	Europe/Paris	Fejzen|fyzn
+3018545	Feytiat		45.81004	1.33107	PPL	FR	75	5437	344	Europe/Paris	Fejt'ja|Festiac|fei di a
+3018560	Feurs		45.73337	4.22755	PPL	FR	84	7901	342	Europe/Paris	Fer|Ferus|Forum Segusiavorum|fu er
+3018794	Fécamp	Fecamp	49.75787	0.37457	PPL	FR	28	22003	17	Europe/Paris	Fecan|Fekam|Fekan|Fiscamnum|Secamp|fei kang|fekan|pekang
+3019175	Ézanville	Ezanville	49.02794	2.36787	PPL	FR	11	8950	81	Europe/Paris	Ehzanvil'|Ezanvil|Ezanvil'|ai cang wei er
+3019256	Évry	Evry	48.6328	2.44049	PPLA2	FR	11	51900	81	Europe/Paris	Evry-Petit-Bourg|evuri
+3019265	Évreux	Evreux	49.02414	1.15082	PPLA2	FR	28	57795	71	Europe/Paris	Aebura|EVX|Ebroicum|Eburovici|Ehvrjo|Evre|Evreaux|Evreus|Evreux-le-Coudray|Evrieis|afrw|ai fu lei|awrw|ebeuloe|evuru|xe wer x
+3019372	Étréchy	Etrechy	48.49465	2.19489	PPL	FR	11	6461	79	Europe/Paris	Etrechy-la-Montagne
+3019459	Étampes	Etampes	48.43507	2.16233	PPLA3	FR	11	23012	78	Europe/Paris	Ehtamp|Etamp|Etan|Stampae|ai tang pu|atamp|etanpu
+3019854	Esbly		48.9052	2.81235	PPL	FR	11	5609	56	Europe/Paris	Ebli|ai si bu li
+3019897	Ermont		48.99004	2.25804	PPL	FR	11	28117	54	Europe/Paris	Ehrmon|Ermon|ai er meng|armwn|eleumong|erumon
+3019952	Éragny	Eragny	49.01667	2.1	PPL	FR	11	15385	54	Europe/Paris	
+3019985	Épône	Epone	48.95476	1.82233	PPL	FR	11	6770	36	Europe/Paris	Epon
+3020020	Épinay-sur-Seine	Epinay-sur-Seine	48.9535	2.31514	PPL	FR	11	46145	37	Europe/Paris	Ehpine-sjur-Sen|Epinay|Epine na Seni|Epine sjur Sen|Epine-sjur-Sen|abyny-swr-syn|apynh swr sn|apynh-swr-sn|epine=shuru=senu|sai na he pan ai pi nai
+3020021	Épinay-sur-Orge	Epinay-sur-Orge	48.67338	2.31074	PPL	FR	11	9507	86	Europe/Paris	Epinay|Epine na Orzhu|Epine-sjur-Orzh|Spinetum ad Urbiam|ao er ri he pan ai pi nai
+3020024	Épinay-sous-Sénart	Epinay-sous-Senart	48.6897	2.51186	PPL	FR	11	12826	80	Europe/Paris	Epinay|Epine-Su-Senar|Epine-su-Senar|ai pi nai su sai na er
+3020057	Épernon	Epernon	48.61031	1.67218	PPL	FR	24	5266	118	Europe/Paris	ai pei er nong
+3020062	Épernay	Epernay	49.04	3.95922	PPLA3	FR	44	27082	92	Europe/Paris	Ehperne|Eperne|ai pei er nai|aprnh|eperune
+3020188	Enghien-les-Bains		48.96667	2.31667	PPL	FR	11	10951	43	Europe/Paris	Ang'jan-le-Ben|Angen-le-Ben|Angjan-le-Ben|Angjen le Ben|Enghien|ang ji an lai ban|angyan=re=ban
+3020216	Paris 10 Entrepôt	Paris 10 Entrepot	48.8709	2.3561	PPL	FR	11	83873	48	Europe/Paris	10e Arrondissement|Arrondissement de l'Enclos-Saint-Laurent|Enclos-Saint-Laurent|Paris 10e|Xe
+3020247	Émerainville	Emerainville	48.81276	2.62139	PPL	FR	11	7002	107	Europe/Paris	
+3020270	Paris 08 Élysée	Paris 08 Elysee	48.8763	2.3183	PPL	FR	11	35317	49	Europe/Paris	8e Arrondissement|8eme Arr|Arrondissement de l'Elysee|Elysee|Paris  8e|VIIIe
+3020307	Elbeuf		49.28669	1.00288	PPL	FR	28	17231	22	Europe/Paris	Ehl'bjof|El'bef|Elbovium
+3020310	Élancourt	Elancourt	48.78421	1.9552	PPL	FR	11	30831	133	Europe/Paris	Elankur|alankwr|ellangkuleu|erankuru
+3020346	Égly	Egly	48.57828	2.22417	PPL	FR	11	5259	85	Europe/Paris	Egli|ai ge li
+3020358	Égletons	Egletons	45.40637	2.04518	PPL	FR	75	5316	651	Europe/Paris	
+3020392	Écully	Ecully	45.77437	4.77758	PPL	FR	84	19437	245	Europe/Paris	
+3020440	Écouen	Ecouen	49.02062	2.38309	PPL	FR	11	7583	107	Europe/Paris	Ehkuan|Ekuan|ai ku ang
+3020601	Eaubonne		48.99712	2.28249	PPL	FR	11	24096	55	Europe/Paris	Obon|Obonn|ao bo ne|awbwn|obon|obon'nu
+3020712	Dugny		48.95371	2.41734	PPL	FR	11	10709	44	Europe/Paris	Djun'i|di ni|dwgny
+3020810	Dreux		48.73649	1.36566	PPLA3	FR	24	31058	96	Europe/Paris	Dre|Drjo|Drocae|XDR|de lei|deuloe|doru|drw|drw  fransh
+3020832	Draveil		48.68466	2.41418	PPL	FR	11	29316	56	Europe/Paris	Dravej|de la wei yi|deulabei|doravueiyu|drwy
+3020839	Drancy		48.92578	2.44533	PPL	FR	11	62488	47	Europe/Paris	Dransi|de lang xi|deulangsi|doranshi|dr xng si|dransy
+3020925	Dourdan		48.52772	2.01113	PPL	FR	11	10261	95	Europe/Paris	Durdan|du er dang
+3021150	Domont		49.02782	2.32638	PPL	FR	11	16684	138	Europe/Paris	Domon|duo meng
+3021209	Domérat	Domerat	46.36036	2.53455	PPL	FR	84	9015	243	Europe/Paris	
+3021377	Digoin		46.48124	3.97946	PPL	FR	27	8941	236	Europe/Paris	Digoan|Diguehn|Diguen|di gu an|digowan
+3021411	Dieppe		49.9216	1.07772	PPLA3	FR	28	35707	9	Europe/Paris	D'ep|DPE|Dgieppe|Diep|Dieppi|Dijep|Djep|di ye pu|diepeu|dieppu|dyyb|dyyp|dyyp  snh mrytym|tiyap
+3021484	Déville-lès-Rouen	Deville-les-Rouen	49.46942	1.05214	PPL	FR	28	10548	38	Europe/Paris	Deville
+3021516	Deuil-la-Barre		48.97674	2.32722	PPL	FR	11	21560	54	Europe/Paris	Dej la Bar|Dej-la-Barr|Deuil|Deuil-La Barre|Djoj-la-Barr|de yi-la ba er|doeilabaleu|douiyu=ra=baru|dwy lbr
+3021570	Déols	Deols	46.82934	1.70428	PPL	FR	24	8635	149	Europe/Paris	Cereale|Deol'|dai ao er
+3021661	Decize		46.82852	3.46192	PPL	FR	27	6605	207	Europe/Paris	Decetia|Decize-le-Rocher|Desiz|Rocher-la-Montagne|dai xi ci
+3021662	Décines-Charpieu	Decines-Charpieu	45.76873	4.95883	PPL	FR	84	24674	189	Europe/Paris	Decines|Desen Sharpje|Desin-Sharpe|deshinu=sharupyu|desinsyaleupioe|dsyn sharpyw|dysyn-sharbyw
+3021717	Darnétal	Darnetal	49.44533	1.15144	PPL	FR	28	9064	37	Europe/Paris	Darnetal'
+3021729	Dardilly		45.80558	4.75319	PPL	FR	84	8612	329	Europe/Paris	Dardii|Dardiji|dardyly
+3021848	Dammartin-en-Goële	Dammartin-en-Goele	49.05423	2.67777	PPL	FR	11	8552	171	Europe/Paris	Damarten an Goel|Dammarten-an-Goel'|Dammartin|damartan awn ghwyl|damarutan=an=goeru
+3021852	Dammarie-les-Lys		48.51667	2.65	PPL	FR	11	21066	61	Europe/Paris	Dammarie|Dammarie-les-Fontaines
+3021993	Cusset		46.13452	3.45639	PPL	FR	84	14562	276	Europe/Paris	Cucet|Cussetium|Kise|Kjusse|qu sai
+3022301	Crosne		48.71921	2.45728	PPL	FR	11	8592	39	Europe/Paris	Crosnes
+3022380	Croissy-sur-Seine		48.87925	2.13836	PPL	FR	11	10751	32	Europe/Paris	Croissy|Kroasi na Seni|Kruassi-sjur-Sen
+3022530	Créteil	Creteil	48.79266	2.46569	PPLA2	FR	11	84833	49	Europe/Paris	Kretej|Kretejus|ke lei tai yi|keuleteyu|krty|krytay|kureteiyu|qrtyy
+3022569	Crépy-en-Valois	Crepy-en-Valois	49.23359	2.88807	PPL	FR	32	15694	98	Europe/Paris	Bouillant-Germinal|Crepy|Krepi an Valoa|Krepi-an-Valua|wa lu wa de qu ke lei pi
+3022610	Creil		49.25672	2.48477	PPL	FR	32	31863	73	Europe/Paris	CSF|Krej|ke lei yi|keuleyu|kkhyy|kry|kureiyu
+3022683	Craponne		45.74526	4.72322	PPL	FR	84	8460	283	Europe/Paris	
+3022751	Couzeix		45.87645	1.23842	PPL	FR	75	6942	374	Europe/Paris	Coses|Kuze|Kuzej|ku ze
+3022868	Courtry		48.91906	2.60431	PPL	FR	11	6610	80	Europe/Paris	Kurtri
+3022988	Cournon-d'Auvergne		45.74123	3.19643	PPL	FR	84	18848	390	Europe/Paris	Cournon|ku er nong duo wei er ni
+3023044	Courdimanche		49.03513	2.00096	PPL	FR	11	6256	156	Europe/Paris	Kurdimansh|ku er di mang shen|kurudimanshu
+3023056	Courcouronnes		48.61429	2.40762	PPL	FR	11	14856	80	Europe/Paris	Kurkuron|Kurkuronn|ku er ku luo na|kwrkwrwn
+3023141	Courbevoie		48.89672	2.25666	PPL	FR	11	85158	49	Europe/Paris	Curbavia|Kurb'ovoa|Kurbevua|Kurbvoa|QEV|ku er bu wa|kuleubeubua|kurubuvuoa|kwrbfwa|kwrbwa
+3023214	Coulounieix-Chamiers		45.15774	0.68798	PPL	FR	75	9103	214	Europe/Paris	Colonhes e Champs Niers|Colonhes e Champsniers|Coulounieix|Kulun'e-Sham'e|Kulun'e-Shame|ku lu nie yi sha mi ye er
+3023240	Coulommiers		48.81451	3.08498	PPL	FR	11	15274	79	Europe/Paris	
+3023291	Coulaines		48.02409	0.20411	PPL	FR	52	7912	55	Europe/Paris	Kulen
+3023476	Cosne-Cours-sur-Loire		47.41101	2.92528	PPLA3	FR	27	11613	149	Europe/Paris	Cosne-sur-Loire|Cours|Kon Kur na Loari|Kon-Kur-sjur-Luar|konu=kuru=shuru=rowaru|lu wa er he pan ke si nei-ku er
+3023628	Cormontreuil		49.21667	4.05	PPL	FR	44	6479	91	Europe/Paris	Kormonrej|Kormontrej|ke er meng te lei yi
+3023645	Cormeilles-en-Parisis		48.97111	2.20491	PPL	FR	11	21973	79	Europe/Paris	Cormeilles|Kormej an Parizi|Kormej-an-Parizi|koleumeyujangpaliji|korumeiyu=zan=pariji|kwrmy an pryzys|kwrmy-an-pryzy|pa li xi de qu ke er mei ye
+3023742	Corbie		49.90672	2.50682	PPL	FR	32	6486	32	Europe/Paris	Abadia de Corbie|Corbeu|Korbi|ke er bi
+3023763	Corbeil-Essonnes		48.60603	2.48757	PPL	FR	11	40527	36	Europe/Paris	Corbeil|Corbeil-la-Montagne|Korbej Eson|Korbej-Ehson|Korbej-Ehsson|Korbej-Ehssonna|Korbej-Essonn|ke er bei ai suo na|koleubeyueson|korubeiyu=eson'nu|kwrby aswn
+3023771	Corbas		45.66798	4.90198	PPL	FR	84	9753	196	Europe/Paris	Korba
+3023924	Conflans-Sainte-Honorine		49.00158	2.09694	PPL	FR	11	36358	48	Europe/Paris	Conflans|Confluent-de-Seine-et-Oise|Konflan Sent Onoren|Konflan-Sent-Onorin|knflan-snt-awnwryn|konfuran=santonorinu|kong fu lang-sheng ao nuo li ne|kongpeullangsaengtonolin|kwnflan snt awnwryn
+3024066	Compiègne	Compiegne	49.41794	2.82606	PPLA3	FR	32	44243	42	Europe/Paris	Compendium|Compenha|Compiene|Komp'en'|Kompen'|Kompien|Kompjen|Kompjene|Marat-sur-Oise|gong bi nie|kongpienyu|konpienyu|kwmbyyn|kwmpyn|kwmpyny
+3024090	Commentry		46.28876	2.74163	PPL	FR	84	7461	385	Europe/Paris	Comentriac|Komantri|Kommantri|ke mang te li
+3024107	Combs-la-Ville		48.66497	2.56957	PPL	FR	11	22322	81	Europe/Paris	Combs|Komb la Vil|Kon-la-Vil'|km lwyl|kon=ra=vuiru|konglabil
+3024195	Pontault-Combault		48.79813	2.60676	PPL	FR	11	34798	107	Europe/Paris	Ponto Kombo|Ponto-Kombo|pongtokongbo|ponto=konbo|pwntw kwmbw|pwntwlt kwmbw
+3024266	Colombes		48.91882	2.25404	PPL	FR	11	82300	40	Europe/Paris	Columbae|Kolomb|Kolombas|bai ge cheng|klwmb|kollongbeu|koronbu|kwlwmb  aw dw syn|qwlwmb
+3024596	Clichy-sous-Bois		48.9102	2.55323	PPL	FR	11	29062	115	Europe/Paris	Clichy|Klishi su Boa|Klishi-su-Bua|ke li xi cong lin|keullisisubua|klyshy sw bwa|kurishi=su=bowa
+3024597	Clichy		48.90018	2.30952	PPL	FR	11	57467	35	Europe/Paris	Clichy-la-Garenne|Clichy-sur-Seine|Clicy|Klishi
+3024635	Clermont-Ferrand		45.77969	3.08682	PPLA2	FR	84	147865	406	Europe/Paris	Augustonemetum|CFE|Clarmont|Clarmont dAlvernia|Clarmont-Ferrand|Clermont|Cllarmont-Ferrand|Klermon Feran|Klermon-Feran|Klermon-Ferran|Klermonas-Feranas|Klermonferana|ke lai meng fei lang|keulleleumongpelang|kleramam feram|kleramam-pheram|klrmwn fran|klrmwn-fran|klymwn-fyrand|klyrmwn fyran|kurerumon=feran
+3024643	Clermont		49.37897	2.41258	PPLA3	FR	32	11025	73	Europe/Paris	Clermont-en-Beauvaisis
+3024669	Cléon	Cleon	49.31235	1.0295	PPL	FR	28	6164	13	Europe/Paris	
+3024701	Claye-Souilly		48.94492	2.68566	PPL	FR	11	11069	52	Europe/Paris	Claye|Kle Suji|Kle-Sui
+3024783	Clamart		48.80299	2.26692	PPL	FR	11	51400	101	Europe/Paris	Clemartium|Klamar|Le Vignoble|ke la ma|keullamaleu|klamar|klmr|kuramaru
+3024865	Varennes-Vauzelles		47.01678	3.14037	PPL	FR	27	10464	220	Europe/Paris	Varenn-Vozel'|Vauzelles|wa lei nei wo ze lai|warn wwzl
+3025055	Choisy-le-Roi		48.76846	2.41874	PPL	FR	11	35590	34	Europe/Paris	Choisy|Choisy-sur-Seine|Shoazi le Roa|Shuazi-le-Rua|showaji=ru=rowa|shu wa xi lei lu wa|shwazy lw rwa|shwazy-lw-rwa|syuasileulua
+3025132	Chinon		47.16701	0.24284	PPLA3	FR	24	9405	40	Europe/Paris	Chinon-sur-Vienne|Chinonium|Shinon|shinon|synwn|xi nong
+3025144	Chilly-Mazarin		48.71489	2.31638	PPL	FR	11	18870	83	Europe/Paris	
+3025294	Chevreuse		48.70662	2.03329	PPL	FR	11	5687	92	Europe/Paris	Caprosia|Shevrez|Shevrjoz|shuvuruzu|syubeuleujeu
+3025314	Chevilly-Larue		48.76476	2.3503	PPL	FR	11	20125	89	Europe/Paris	Chevilly|Shevii-Larju|Sheviji Lari|Shevil'i-Larju|xie wei li la lu e
+3025509	Chennevières-sur-Marne	Chennevieres-sur-Marne	48.79702	2.54046	PPL	FR	11	18314	104	Europe/Paris	Chennevieres|Shanvjer si Marn|Shennv'er-Sjur-Marn|Shennv'er-sjur-Marn|Shennver-sjur-Marn|ma en he pan xie nei wei ai
+3025622	Chelles		48.88109	2.59295	PPL	FR	11	46947	44	Europe/Paris	
+3025650	Chécy	Checy	47.89402	2.02304	PPL	FR	24	7655	105	Europe/Paris	Checy-lez-Orleans|Shesi|xie xi
+3025715	Chaville		48.80565	2.18864	PPL	FR	11	18735	102	Europe/Paris	Cativilla|Shavil|Shavil'|sha wei er|shavuiru
+3025809	Chauvigny		46.56979	0.64346	PPL	FR	75	7526	67	Europe/Paris	Calviniacum|Shovin'i|Shovini|shao wei ni
+3025860	Chauny		49.61514	3.21857	PPL	FR	32	13176	49	Europe/Paris	Shoni|shao ni
+3026033	Chatou		48.8898	2.15863	PPL	FR	11	30091	36	Europe/Paris	Shatu|shatou|shtw|syatu
+3026046	Châtillon-sur-Seine	Chatillon-sur-Seine	47.85851	4.57375	PPL	FR	27	6939	220	Europe/Paris	Castillonum ad Sequanam|Chatillon|Shatijon na Seni|Shatijon-sjur-Sen|sai na he pan sha di long|shatiyon=shuru=senu
+3026083	Châtillon	Chatillon	48.8024	2.29346	PPL	FR	11	32383	104	Europe/Paris	Chatillon-sous-Bagneux|Fort Chatillon|Montagne-l'Union
+3026094	Châtenoy-le-Royal	Chatenoy-le-Royal	46.79797	4.8119	PPL	FR	27	6058	191	Europe/Paris	Chatenoy|Chatenoy-le-National|Shatenua-Le-Ruajal'|Shatenua-le-Ruajal'|Shatnoa le Roajal
+3026108	Châtenay-Malabry	Chatenay-Malabry	48.76507	2.26655	PPL	FR	11	32715	116	Europe/Paris	Chatenay|Chatenay-la-Montagne|Chatenay-les-Bagneux|Shatne Malabri|Shatne-Malabri|sha te nai ma la bu li|shatnh-mlbry|shatone=maraburi|shtwny mlbry|syateunemallabeuli
+3026141	Châtellerault	Chatellerault	46.81705	0.54518	PPLA3	FR	75	37210	60	Europe/Paris	Castrum Heraldi|Shatel'ro|Shatelro|sha tai lei luo|shateruro|shth lwrw|syatello
+3026145	Châtel-Guyon	Chatel-Guyon	45.92258	3.06423	PPL	FR	84	5681	432	Europe/Paris	Chatel Guyon|Chatel-Guyon les Bains|Chatelguyon
+3026194	Château-Thierry	Chateau-Thierry	49.04636	3.40304	PPLA3	FR	32	15938	88	Europe/Paris	Castrum Theodorici|Chateau-Egalite|Egalite-sur-Marne|Faubourg-du-Puits-d'Amour|Puits-d'Amour|Shato Tieri|Shato Tjeri|Shato-T'erri|chataw-thyry|di ye li bao|shato=tieri|syatotieli
+3026204	Châteauroux	Chateauroux	46.81248	1.69362	PPLA2	FR	24	53301	160	Europe/Paris	CHR|Castrum Radulphi|Indrelibre|Indreville|Satoru|Shataru|Shatoru|sha tuo lu|shatoru|shatwrw|shtwrw|syatolu
+3026208	Château-Renault	Chateau-Renault	47.59188	0.91143	PPL	FR	24	5789	94	Europe/Paris	Mont-Braine
+3026222	Châteauneuf-sur-Loire	Chateauneuf-sur-Loire	47.86575	2.21903	PPL	FR	24	7446	122	Europe/Paris	Chateauneuf|Shatonef na Loari|Shatonef-sjur-Luar|lu wa er he pan xin bao
+3026285	Châteaudun	Chateaudun	48.07086	1.33783	PPLA3	FR	24	16006	141	Europe/Paris	Castrodunum|Dun-sur-Loir|Shatoden|Shatodjon|sha tuo dan|shatodan|syatodeong
+3026286	Château-du-Loir	Chateau-du-Loir	47.69409	0.41829	PPL	FR	52	5567	59	Europe/Paris	Castrum ad Iaedum|Mont-du-Loir|Mont-sur-Loir|Shato di Loar|Shato-dju-Luar|Vau-du-Loir
+3026374	Chassieu		45.74584	4.97088	PPL	FR	84	9412	236	Europe/Paris	Shas'e|Shasje
+3026384	Chasse-sur-Rhône	Chasse-sur-Rhone	45.5785	4.80985	PPL	FR	84	5229	182	Europe/Paris	Chasse|Chasse sobre Rodano|Shas sir Ron|Shas-sjur-Ron|Shass-sjur-Ron|luo ne he pan sha si
+3026467	Chartres		48.44685	1.48925	PPLA2	FR	24	43838	158	Europe/Paris	Carnotes|Chartrez|QTJ|Sartr|Sartra|Sartras|Shartr|Shartur|cha thr|sha te er|shartr|sharutoru|syaleuteuleu
+3026534	Charnay-lès-Mâcon	Charnay-les-Macon	46.30751	4.78479	PPL	FR	27	7019	257	Europe/Paris	Charnay|Sharne le Makon|Sharne-le-Makon
+3026613	Charleville-Mézières	Charleville-Mezieres	49.7685	4.72487	PPLA2	FR	44	52415	151	Europe/Paris	Caroli Villa|Charleville|Libreville|Mezieres|Sarlevil Mezyer|Sarlevilis-Mezjeras|Sarlvil-Mezier|Sarlvill-Mezyer|Sharlevil Mezjer|Sharlevil'-Mez'er|Sharlvil Mezjer|sarlavhila-mejhi'eya|sha lei wei er-mei ji ye er|sharlwyl-mzyr|sharuruvuiru=mejieru|shrlwyl-mzyh|srlwwyl-mzyyr|syaleulleubilmejieleu
+3026637	Charenton-le-Pont		48.82209	2.41217	PPL	FR	11	30910	53	Europe/Paris	Carentonium|Charenton|Charenton-Republicain|Le Republicain|Sharanton le Pon|Sharanton-le-Pon|Sharonton-l-Pon|sha lang tong lei peng|sharanton=ru=pon|shrantwn-lw-pwn|shrntwn lw pwn|syalangtongleupong
+3026757	Chaponost		45.7102	4.74221	PPL	FR	84	8286	312	Europe/Paris	Shapono
+3026827	Chantilly		49.19461	2.47124	PPL	FR	32	11085	53	Europe/Paris	Champ-Libre|XCV
+3026862	Chanteloup-les-Vignes		48.97614	2.03261	PPL	FR	11	9521	76	Europe/Paris	Chanteloup|Shantelu-Le-Vin'|Shantelu-le-Vin'|Shantelup le Vin
+3026941	Changé	Change	47.98714	0.28275	PPL	FR	52	5546	61	Europe/Paris	
+3027014	Champs-sur-Marne		48.85	2.6	PPL	FR	11	27776	74	Europe/Paris	Champs|Sham-sjur-Marn|Shan na Marni|Shan-sjur-Marn|sham swr mrn|shan=shuru=marunu|syangswileumaleun
+3027105	Champigny-sur-Marne		48.81642	2.49366	PPL	FR	11	76726	42	Europe/Paris	Campinio-ce-Marno|Champigny|Shampin'i-sjur-Marn|Shampini na Marni|Shampini sjur Marn|ma en he pan shang pi ni|shambyny swr marn|shampayn swr mrn|shampyny-swr-mrn|shanpini=shuru=marunu|syangpiniswileumaleun
+3027242	Champagne-sur-Seine		48.39794	2.79785	PPL	FR	11	6608	52	Europe/Paris	Champagne|Shampan na Seni|Shampan'-Sjur-Sen|Shampan'-sjur-Sen
+3027255	Champagne-au-Mont-d'Or		45.79475	4.79079	PPL	FR	84	5681	277	Europe/Paris	Champagne|Champagne au Mont D'Or
+3027343	Chambray-lès-Tours	Chambray-les-Tours	47.33537	0.70286	PPL	FR	24	10910	89	Europe/Paris	Chambray|Shambre le Tur|Shambre-le-Tur|shang bu lai lai tu er
+3027351	Chambourcy		48.90655	2.041	PPL	FR	11	5372	91	Europe/Paris	Camburciacum|Shambursi
+3027397	Chambly		49.16667	2.25	PPL	FR	32	9506	37	Europe/Paris	
+3027453	Chamalières	Chamalieres	45.77364	3.06703	PPL	FR	84	20298	421	Europe/Paris	Chamaleira|Chamaleiras|Shamal'er|Shamalijer|sha ma li ai|shamarieru
+3027484	Chalon-sur-Saône	Chalon-sur-Saone	46.78112	4.85372	PPLA3	FR	27	47251	179	Europe/Paris	Cabillonum|Chalon|Chalons|Chalons sur Saone|Come-la-Montagne|La Montagne|Montagne-les-Chalon|Port-la-Montagne|Rochefort-des-Vignes|Rochefort-la-Vigne|Shalon na Soni|Shalon-sjur-Son|sharon=shuru=sonu|shlwn swr sywn|shlwn-swr-swn|suo en he pan sha long|syallongswileuson
+3027487	Châlons-en-Champagne	Chalons-en-Champagne	48.95393	4.36724	PPLA2	FR	44	51257	85	Europe/Paris	Chalons|Chalons-sur-Marne|Durocatalaunum|Salon an Sampayn|Sampanes Salonas|Shalon an Shampan|Shalon-an-Shampan'|XCR|cha lng-x xng-ch xng pay|salo-am-sampena|shalwn-an-shampany|sharon=an=shanpanyu|shlwnzan shampayn|shylwnz ayn shympayn|syallong-angsyangpanyu|xiang bin sha long
+3027531	Châlette-sur-Loing	Chalette-sur-Loing	48.01337	2.73587	PPL	FR	24	14268	85	Europe/Paris	Chalette|Shalet sir Loan|Shalett-sjur-Luen|lu wan he pan sha lai te
+3027642	Chagny		46.90953	4.7519	PPL	FR	27	5684	210	Europe/Paris	
+3027746	Ceyrat		45.73265	3.06323	PPL	FR	84	5880	568	Europe/Paris	Ceirac|Ceirat|Sejra|Sera|sai la
+3027768	Cesson		48.56204	2.60816	PPL	FR	11	7557	82	Europe/Paris	Seson|Sesson
+3027883	Cergy		49.03645	2.07613	PPL	FR	11	57576	47	Europe/Paris	Cergeium|Serzhi|sai er ji|seleuji|seruji|sexr ci|srzhy|syrjy
+3028028	Cébazat	Cebazat	45.8314	3.09992	PPL	FR	84	8114	352	Europe/Paris	Cebasac|Sebaza|sai ba zha
+3028214	Caudebec-lès-Elbeuf	Caudebec-les-Elbeuf	49.28082	1.02195	PPL	FR	28	10104	12	Europe/Paris	Caudebec|Kodbek lez Elbef|Kodbek-lez-El'bef
+3028520	Carrières-sur-Seine	Carrieres-sur-Seine	48.90687	2.1792	PPL	FR	11	12829	41	Europe/Paris	Carrieres|Karjer na Seni|Karr'er-Sjur-Sen|Karr'er-sjur-Sen|Karrer-sjur-Sen
+3028521	Carrières-sous-Poissy	Carrieres-sous-Poissy	48.94952	2.04068	PPL	FR	11	15465	35	Europe/Paris	Carrieres|Carrieres sur Poissy|Karjer su Poasi|Karr'er-su-Puassi|Karrer-su-Puassi
+3028779	Canteleu		49.44065	1.02459	PPL	FR	28	15742	115	Europe/Paris	Kantele
+3029096	Caluire-et-Cuire		45.79462	4.8464	PPL	FR	84	42763	263	Europe/Paris	Caluire|Caluire et Cuire|Kalir e Kir|Kaljuir-e-Kjuir|Scevola|kallileuekileu|karyuiru=e=kyuiru|klwyyr akwyyr
+3029276	Cachan		48.79632	2.33661	PPL	FR	11	26540	47	Europe/Paris	Cachon|Caticantus|Kashan|ka shang|kashan|kasyang|kshan
+3029365	Buxerolles		46.61667	0.48333	PPL	FR	75	9415	123	Europe/Paris	
+3029372	Paris 19 Buttes-Chaumont		48.8817	2.3822	PPL	FR	11	178691	60	Europe/Paris	19e Arrondissement|19eme Arr|Arrondissement des Buttes-Chaumont|Buttes-Chaumont|Paris 19e|Paris 19e Arrondissement|Parizh 19 Bjut-Shomon|XIXe
+3029374	Paris 18 Buttes-Montmartre		48.8925	2.3444	PPL	FR	11	183127	66	Europe/Paris	18eme Arr|18eme arrondissement|Arrondissement de la Butte-Montmartre|Butte-Montmartre|Monmartr|Monmartre|Montmartre|Paris 18e|Paris 18e Arrondissement|XVIIIe|meng ma te|monmarutoru
+3029392	Bussy-Saint-Georges		48.84099	2.70165	PPL	FR	11	10043	112	Europe/Paris	Bisi Sen Zhorzh|Bjussi-Sen-Zhorzh|Bussi Sen Zorz|bi xi sheng qiao zhi
+3029522	Bures-sur-Yvette		48.69981	2.17064	PPL	FR	11	10411	62	Europe/Paris	Bir sir Ivet|Bjur-sjur-Ivett|Bures|Bures-Orsay|yi wei te he pan bi er
+3029695	Buc		48.77627	2.12577	PPL	FR	11	6120	122	Europe/Paris	
+3029706	Bry-sur-Marne		48.83811	2.52488	PPL	FR	11	16226	54	Europe/Paris	Bri na Marni|Bri-sjur-Marn|Bry|ma en he pan bu li
+3029748	Brunoy		48.6942	2.49223	PPL	FR	11	24096	81	Europe/Paris	Brinoa|Brinoj|Brjunua|beulwinua|brwnwa|bu lu nu wa|buryunowa
+3029931	Bron		45.73865	4.91303	PPL	FR	84	37825	205	Europe/Paris	beulong|brwn|buron
+3029974	Brive-la-Gaillarde		45.1589	1.53326	PPLA3	FR	75	53466	119	Europe/Paris	BVE|Briv la Gajar|Briv-la-Gajard|Briva|Brive|beulibeulagayaleudeu|bryw lgyrd|bryw-la-gyard|bu li fu la gai ya er de|burivu=ra=gaiyarudo
+3029995	Brioude		45.29419	3.38423	PPLA3	FR	84	7451	440	Europe/Paris	Brijud|Briud|Briude|Brivas|bu li wu de|buriudo
+3030063	Brignais		45.67383	4.75418	PPL	FR	84	12427	208	Europe/Paris	Brin'e|Brine|Brinhai
+3030101	Brie-Comte-Robert		48.69247	2.6109	PPL	FR	11	15892	81	Europe/Paris	Bri Kont Rober|Bri-Kont-Rober|Brie-Libre|Brie-la-Ville|Brie-sur-Hieres
+3030132	Briare		47.63343	2.7438	PPL	FR	24	6455	140	Europe/Paris	Briar|Brijar|bu li a er
+3030203	Breuillet		48.57064	2.17424	PPL	FR	11	7755	92	Europe/Paris	
+3030257	Brétigny-sur-Orge	Bretigny-sur-Orge	48.61135	2.30593	PPL	FR	11	24317	69	Europe/Paris	Bretigny|Bretin'i-Sjur-Orzh|Bretin'i-sjur-Orzh|Bretini sir Orz|ao er ri he pan bu lei di ni|beuletiniswileuoleuju|brtyny-swr-arzh|brwtny swr awrzh|buretini=shuru=oruju
+3030787	Boussy-Saint-Antoine		48.69101	2.5306	PPL	FR	11	6786	58	Europe/Paris	Boussy-sous-Senart|Busi Sent Antoan|Bussi-Sent-Antuan|bu xi sheng ang tu wa en
+3030864	Paris 02 Bourse		48.8655	2.3426	PPL	FR	11	19847	49	Europe/Paris	2e Arrondissement|2eme Arr|Arrondissement de la Bourse|Bourse|IIe|Paris   2e
+3030990	Bourg-la-Reine		48.77888	2.31781	PPL	FR	11	18870	55	Europe/Paris	Bourg la Reine|Bourg-Egalite|Bourge la Reine|Bur la Ren|Bur-la-Ren|buru=ra=renu|bwr-lh-rn|huang hou zhen
+3031005	Bourges		47.08333	2.4	PPLA2	FR	24	67987	144	Europe/Paris	Avaricum Biturigum|BOU|Borges|Bourz|Burza|Burzas|Burzh|bu er ri|buleuju|buruju|bwrjyz|bwrz|bwrzh
+3031090	Bourbon-Lancy		46.62214	3.76953	PPL	FR	27	5484	254	Europe/Paris	Bellevue-les-Bains|Burbo Ancelli|Burbon Lansi|Burbon-Lansi|bwrbwn-lansy
+3031137	Boulogne-Billancourt		48.83545	2.24128	PPLA3	FR	11	108782	35	Europe/Paris	Billancourt|Bononia ad Sequanam|Boulogne|Boulogne e Billancourt|Boulogne-sur-Seine|Bulon Bijankur|Bulon'-Bijankur|Bulona-Bijankura|Bulone-Bijankuras|XBT|bu luo nie-bi yang gu|bullonyubiyangkuleu|buronyu=biyankuru|bwlwn-blankwr|bwlwn-byankwr|bwlwny byankwr|bwlwny-byankwr
+3031277	Bougival		48.86223	2.14148	PPL	FR	11	8895	87	Europe/Paris	Bougivais|Burgivallis|Buzhival|Buzhival'|bujivuaru
+3031294	Bouffémont	Bouffemont	49.04377	2.29796	PPL	FR	11	5652	121	Europe/Paris	Bufemon|Buffemon|bu fei meng
+3031709	Bonneuil-sur-Marne		48.7695	2.4793	PPL	FR	11	18723	48	Europe/Paris	Bonneuil
+3031815	Bondy		48.9018	2.48931	PPL	FR	11	48268	51	Europe/Paris	Bondi|bang di|bondi|bongdi|bwndy
+3031818	Bondoufle		48.61294	2.37775	PPL	FR	11	9619	80	Europe/Paris	Bondufl|Bondufl'|bang du fu er
+3031871	Bolbec		49.57321	0.47339	PPL	FR	28	13133	54	Europe/Paris	Bol'bek|Bolbek
+3031898	Boissy-Saint-Léger	Boissy-Saint-Leger	48.75149	2.51163	PPL	FR	11	15877	89	Europe/Paris	Boissy|Boissy-la-Montagne
+3032008	Bois-le-Roi		48.47348	2.70464	PPL	FR	11	5903	60	Europe/Paris	Bois-la-Nation
+3032025	Bois-Guillaume		49.4602	1.12219	PPL	FR	28	13711	160	Europe/Paris	Boa Gijom|Bua-Gijom
+3032064	Bois-d'Arcy		48.79966	2.02325	PPL	FR	11	13475	167	Europe/Paris	
+3032070	Bois-Colombes		48.91936	2.27485	PPL	FR	11	24300	30	Europe/Paris	Boa Kolomb|Boa Kolon|Bua-Kolomb|bai ge lin|bowa=koronbu|buakollongbeu|bwa kwlmb|bwa-klmb
+3032127	Bohain-en-Vermandois		49.9873	3.453	PPL	FR	32	6299	139	Europe/Paris	Boehn-an-Vermandua|Boen an Vermandoa|Boen an Vermandua|Boen-an-Vermandua|Bohain|Bohain-in-Vermindos|bo an ang wei er mang duo wa
+3032179	Bobigny		48.90982	2.45012	PPLA2	FR	11	44962	51	Europe/Paris	Bobin'i|Bobinhy|Bobini|bo bi ni|bobini|bwbyny
+3032213	Blois		47.59432	1.32912	PPLA2	FR	24	53660	109	Europe/Paris	Bleaz|Bles|Blesae|Bloa|Bloua|Blua|XBQ|beullua|blaw|blwa|bu lu wa|burowa
+3032326	Blanzy		46.70012	4.38833	PPL	FR	27	7312	298	Europe/Paris	Blanzi|Blanzy-sur-Bourbince
+3032662	Bihorel		49.45468	1.1223	PPL	FR	28	8589	152	Europe/Paris	Biorel|Biorel'
+3032824	Bezons		48.92426	2.2128	PPL	FR	11	27570	27	Europe/Paris	Bezon|bei zong|beujong|buzon|bzwn
+3032869	Beynost		45.83569	4.9991	PPL	FR	84	5198	183	Europe/Paris	
+3032872	Beynes		48.85626	1.87261	PPL	FR	11	7914	54	Europe/Paris	
+3033014	Bétheny	Betheny	49.28498	4.05495	PPL	FR	44	6002	91	Europe/Paris	
+3033098	Bessancourt		49.03765	2.20936	PPL	FR	11	8026	81	Europe/Paris	Besankur|Bessankur|bei sang ku er
+3033308	Bernay		49.08888	0.59858	PPLA3	FR	28	12399	113	Europe/Paris	Bernay-de-l'Eure
+3033636	Belleville		46.10867	4.7492	PPL	FR	84	6299	178	Europe/Paris	Bel'vil'|Belleville sobre Saona|Belleville-sur-Saone|Belvil|bylyfyl
+3033666	Bellerive-sur-Allier		46.11652	3.40406	PPL	FR	84	8841	273	Europe/Paris	Bel'riv-sjur-Al'e|Bellerive|Belriv sir Alije|Vaissa|a li ye he pan bei lei li fu
+3034006	Beauvais		49.43333	2.08333	PPLA2	FR	32	53393	71	Europe/Paris	Bellovacum|Bieuvais|Bove|Bovoa|Duthil-la-Montagne|La Chaussee-de-la-Montagne|bo wei|bobe|bovue|bwwh
+3034126	Beaune		47.02413	4.83887	PPLA3	FR	27	24162	221	Europe/Paris	Belna|Bon|Bonas|bo ne|bon|bonu|bu meng|bwn
+3034141	Beaumont-sur-Oise		49.14232	2.28705	PPL	FR	11	9011	49	Europe/Paris	Beaumont|Bomon sir Oaz|Bomon-sjur-Uaz|wa ci he pan bo meng
+3034198	Beaumont		45.75165	3.08294	PPL	FR	84	12295	443	Europe/Paris	Bourg-Montagne
+3034297	Beaugency		47.78019	1.62705	PPL	FR	24	7659	101	Europe/Paris	Balgentiacum|Bozhansi|bo rang xi
+3034369	Beauchamp		49.01667	2.2	PPL	FR	11	9532	69	Europe/Paris	
+3034610	Paris 17 Batignolles-Monceau		48.8835	2.3219	PPL	FR	11	159212	61	Europe/Paris	17e Arrondissement|17eme Arr|Arrondissement des Batignolles-Monceau|Batignolles|Batignolles-Monceau|Batin'ol' (kvartal)|Paris 17|Paris 17e|Paris 17e Arrondissement|XVIIe
+3034802	Bar-sur-Aube		48.23315	4.7064	PPLA3	FR	44	5387	170	Europe/Paris	Aebura|Bar|Bar sir Ob|Bar-sjur-Ob|Barium ad Albam|ao bu he pan ba er|baru=shuru=obu
+3034951	Barentin		49.54533	0.95515	PPL	FR	28	13441	44	Europe/Paris	Baranten
+3035226	Ballan-Miré	Ballan-Mire	47.34057	0.61466	PPL	FR	24	7398	92	Europe/Paris	Balan Mire|Ballan|ba lang mi lei
+3035228	Ballancourt-sur-Essonne		48.52525	2.38604	PPL	FR	11	7001	67	Europe/Paris	Balankur sir Eson|Ballankur-sjur-Ehssonna|Ballankur-sjur-Essonn|ai song he pan ba lang ku er
+3035403	Bagnolet		48.86667	2.41667	PPL	FR	11	33504	82	Europe/Paris	Ban'ole|Banole|ba ni ao lei|banyolle|banyore|bnywlh
+3035409	Bagneux		48.79565	2.30796	PPL	FR	11	38900	111	Europe/Paris	Bano
+3035654	Avon		48.40219	2.72022	PPL	FR	11	15009	81	Europe/Paris	
+3035768	Avallon		47.49002	3.90832	PPLA3	FR	27	8740	259	Europe/Paris	Aballo|Avalon|Avalun|a wa long|aballong|avuaron
+3035843	Auxerre		47.7996	3.57033	PPLA2	FR	27	41516	120	Europe/Paris	AUF|Antissiodorum|Aser|Ausserra|Okser|Oksera|Oser|Oseras|agzr|awksar|oseleu|oseru|ou sai er
+3035864	Auvers-sur-Oise		49.07158	2.16978	PPL	FR	11	6972	31	Europe/Paris	Auvers|Over sir Oaz|Over syur Owaz|Over-sjur-Uaz|awr swr awaz|ovueru=shuru=owazu|wa ci he pan ou wei
+3035883	Autun		46.95104	4.29869	PPLA3	FR	27	18283	325	Europe/Paris	Augustodunum|Bibracte|Ciutat dAutun|Oten|Otjon|awtn|otan|ou tan|xo teing
+3036054	Aurec-sur-Loire		45.36908	4.20161	PPL	FR	84	5226	450	Europe/Paris	Aurec|Aurec de Leir|Orek na Loari|Orek-sjur-Luar|lu wa er he pan ao lei ke
+3036145	Aulnay-sous-Bois		48.93814	2.49402	PPL	FR	11	80615	45	Europe/Paris	Aulnay|Ol'ne-su-Bua|Olne su Boa|One-su-Bua|ao nai cong lin|awlnh sw bwa|awlnyh sw bwa|olne su boa|olnesubua|orune=su=bowa
+3036326	Aubigny-sur-Nère	Aubigny-sur-Nere	47.48819	2.43895	PPL	FR	24	5984	186	Europe/Paris	Aubigny|Aubigny-Ville|Obin'i-sjur-Ner|Obini sir Ner|nei er he pan ao bi ni|obini=shuru=neru
+3036364	Aubière	Aubiere	45.75082	3.11078	PPL	FR	84	11054	382	Europe/Paris	Aubeira|Aubiera|Ober|Obijer|ao bi ai
+3036386	Aubervilliers		48.91667	2.38333	PPL	FR	11	70914	38	Europe/Paris	Aubervilles|Obervil'e|Obervilije|ao bei wei ai|awbarfylyyh|awbrwyh|awbrwylyh|obeleubillie|oberuvuirie
+3036402	Aubergenville		48.95996	1.85467	PPL	FR	11	11934	46	Europe/Paris	Oberzhanvil'|Uberzhenvij|oberujan'vuiru
+3036460	Athis-Mons		48.70522	2.39147	PPL	FR	11	31225	33	Europe/Paris	Athis|Ati Mon|Atis-Mons|a di si meng si|atiseumongseu|atisu=monsu|aty mwn
+3036572	Asnières-sur-Seine	Asnieres-sur-Seine	48.91667	2.28333	PPL	FR	11	86742	35	Europe/Paris	An'er-sjur-Sen|Anier sjur Sen|Anijer na Seni|Asinariae|Asnieres|Asnieres sur Seine|anieleuswileusen|anieru=shuru=senu|anyar swr syn|anyyr-swr-sn|aznyr swr sn|sai na he pan a nie lei
+3036823	Arpajon		48.58875	2.24672	PPL	FR	11	9742	50	Europe/Paris	Arpaionum|Arpazhon|a er pa rong
+3036843	Arnouville		48.98333	2.41667	PPL	FR	11	12783	69	Europe/Paris	Arnouville-les-Gonesse|Arnuvil|Arnuvil'|a nu wei er
+3036876	Arnage		47.92619	0.18726	PPL	FR	52	5991	42	Europe/Paris	
+3037018	Argenton-sur-Creuse		46.58997	1.51981	PPL	FR	24	5335	112	Europe/Paris	Argentomagus|Argenton|Arzhanton sir Krez|Arzhanton-sjur-Krez|Arzhanton-sjur-Krjoz|ke lei si he pan a er rang tong
+3037044	Argenteuil		48.94788	2.24744	PPLA3	FR	11	101475	37	Europe/Paris	Arzhantej|Arzhentoj|arujantouiyu
+3037157	Arcueil		48.79993	2.33256	PPL	FR	11	17308	45	Europe/Paris	Arkej|aleukei|arukuiyu|ya jie
+3037423	Antony		48.75329	2.29668	PPLA3	FR	11	59845	66	Europe/Paris	Ontoni
+3037489	Anse		45.93553	4.71933	PPL	FR	84	5099	178	Europe/Paris	
+3037514	Annonay		45.23992	4.6707	PPL	FR	84	18423	340	Europe/Paris	Annone|Anonai|Anone|a nuo nai|anwny
+3037598	Angoulême	Angouleme	45.64997	0.15345	PPLA2	FR	75	49468	105	Europe/Paris	ANG|An'nkoulem|Angulem|Angulema|Angulemas|Angulemo|Engoleime|Engolesme|Engolisma|Montagne-Charente|Ongulem|ang gu lai mu|ang-gullem|anghwlym|anguremu|angwlm
+3037689	Andrézieux-Bouthéon	Andrezieux-Boutheon	45.52625	4.26021	PPL	FR	84	9452	387	Europe/Paris	Andrez'e-Buteon|Andrezieux|Andrezje-Buteon|ang de lei qi e bu tai weng
+3037692	Andrésy	Andresy	48.98235	2.05687	PPL	FR	11	12929	62	Europe/Paris	Andrezi|Ondrezi
+3037818	Amplepuis		45.9726	4.3303	PPL	FR	84	5261	435	Europe/Paris	Amplepi|Amplepjui|amplypwyy|amplypwyys
+3037846	Amilly		47.97281	2.77186	PPL	FR	24	13106	115	Europe/Paris	
+3037854	Amiens		49.9	2.3	PPLA2	FR	32	143086	28	Europe/Paris	Am'en|Amen|Amian|Amians|Amien|Amijen|Amjen|Amjena|Amjenas|Amjenso|Amyen|Anmyin|QAM|Samarobriva|amiaeng|amian|amieni|amiyam|amyan|xa meiyng|ya mian
+3037902	Amboise		47.41249	0.98266	PPL	FR	24	12685	61	Europe/Paris	Ambacia|Amboaz|Ambosa|Ambuaz|Ambuazas|Saint-Denis-Hors|XAM|ambwz|anbowazu|ang bu wa si
+3037937	Ambert		45.54944	3.74164	PPLA3	FR	84	7901	542	Europe/Paris	Amber|Amberta|Embert|ambrt|anberu|ang bei er
+3037954	Ambazac		45.95733	1.39975	PPL	FR	75	5004	375	Europe/Paris	Ambazak|Embasac|ambazak|ang ba zha ke|x xng ba sak
+3038086	Allonnes		47.96744	0.16023	PPL	FR	52	11949	53	Europe/Paris	Allones
+3038213	Alfortville		48.80575	2.4204	PPL	FR	11	37290	36	Europe/Paris	Al'forvil'|Alfortvij|Alforvil|Alforvilis|Alforvill|a er fu wei er|alfwrwyl|alpoleubil|aruforuvuiru
+3038230	Alençon	Alencon	48.43476	0.09311	PPLA2	FR	28	30786	147	Europe/Paris	Alanson|Alansonas|Alenconium|Alenson|Alenzon|XAN|a lang song|alanswn|allangsong|alnswn|aranson|xa l xngsng
+3038352	Aixe-sur-Vienne		45.79663	1.13581	PPL	FR	75	5661	225	Europe/Paris	Aissa|Aixe|Aixe-sur-Vienna|Ehks-sjur-V'en|Eks sir Vijen|Eks-sjur-V'enn|Eks-sjur-Venn|ayksh-sw-wyyn|wei ai na he pan ai ke si
+3038712	Achères	Acheres	48.96115	2.06882	PPL	FR	11	21660	29	Europe/Paris	
+3038754	Ablon-sur-Seine		48.72732	2.42686	PPL	FR	11	5906	34	Europe/Paris	Ablon|Ablon na Seni|Ablon-sjur-Sen|ablwn-sw-syyn|sai na he pan a bu long
+6269531	Paris 01 Louvre		48.8592	2.3417	PPL	FR	11	15114	50	Europe/Paris	1er Arr|1er arrondissement|Arrondissement du Louvre|Ier|Louvre|Paris 01|Paris 01er Louvre|Paris 1er
+6543968	Lyon 02		45.75423	4.83089	PPLX	FR	84	31303	180	Europe/Paris	2eme|Lyon 2|Lyon 2e|Lyon 2eme
+6543969	Lyon 03		45.76124	4.85184	PPLX	FR	84	102725	171	Europe/Paris	3eme|Lyon 3|Lyon 3e|Lyon 3eme
+6543970	Lyon 04		45.77507	4.82712	PPLX	FR	84	36064	259	Europe/Paris	Lyon 4|Lyon 4e|Lyon 4eme
+6543971	Lyon 05		45.76106	4.82677	PPLX	FR	84	49664	179	Europe/Paris	5eme|Lyon 5|Lyon 5e|Lyon 5eme
+6543972	Lyon 06		45.76788	4.85064	PPLX	FR	84	52862	173	Europe/Paris	6eme|Lyon 6|Lyon 6e|Lyon 6eme
+6543973	Lyon 07		45.74525	4.84197	PPLX	FR	84	82573	170	Europe/Paris	Lyon 7|Lyon 7e|Lyon 7eme
+6543974	Lyon 08		45.73626	4.86866	PPLX	FR	84	86154	178	Europe/Paris	8eme|Lyon 8|Lyon 8e|Lyon 8eme
+6543975	Lyon 09		45.77255	4.80326	PPLX	FR	84	51983	173	Europe/Paris	9eme|Lyon 9|Lyon 9e|Lyon 9eme
+6545266	Bercy		48.83828	2.38167	PPLX	FR	11	14427	42	Europe/Paris	Bersi|Kvartalo de Bercy|Quartier de Bercy
+6615536	Les Ulis		48.68167	2.16944	PPL	FR	11	25785	87	Europe/Paris	Lez Ili|Lez-Julis|le suw lis|lewilliseu|lzwly|yu li si
+6619659	Val-de-Reuil		49.27385	1.21021	PPL	FR	28	13824	13	Europe/Paris	Le Vaudreuil-Ville Nouvelle|Val'-de-Rej|Val'-de-Rjoj|wa de lei yi
+6949674	Lyon 01		45.76758	4.8345	PPLX	FR	84	29641	180	Europe/Paris	Lyon 1|Lyon 1er
+8504417	La Defense		48.89198	2.23881	PPLX	FR	11	20000	53	Europe/Paris	Lja Defans|Paris La Defense
+8533870	Saint-Quentin-en-Yvelines		48.77186	2.01891	PPL	FR	11	146598	166	Europe/Paris	Communaute d'agglomeration de Saint-Quentin-en-Yvelines|Sen-Kanten-an-Ivelin
+8555643	Cergy-Pontoise		49.03894	2.07805	PPLL	FR	11	183430	54	Europe/Paris	Serzhi-Pontuaz
+12278193	Marne La Vallée	Marne La Vallee	48.83584	2.64241	PPL	FR	11	318325	96	Europe/Paris	
+12306362	Quinze-Vingts		48.84656	2.37439	PPL	FR	11	26265	42	Europe/Paris	Les Quinze-Vingts
+12547038	Picpus		48.84258	2.40014	PPLX	FR	11	61920	50	Europe/Paris	
+12808647	Plaine 2		48.91543	2.36405	PPLX	FR	11	8115	37	Europe/Paris	
+12808648	Pleyel		48.91964	2.34327	PPLX	FR	11	6232	40	Europe/Paris	
+12808649	Plaine 3		48.90523	2.36312	PPLX	FR	11	6149	41	Europe/Paris	
+12808652	Chêne Feuillu	Chene Feuillu	48.95042	2.06803	PPLX	FR	11	5097	32	Europe/Paris	
+12808653	Paris 10e Arrondissement		48.87668	2.35904	PPLX	FR	11	83459	53	Europe/Paris	
+12808654	Hôpital Saint-Louis	Hopital Saint-Louis	48.8772	2.36689	PPLX	FR	11	26926	73	Europe/Paris	
+12808655	Porte Saint-Denis		48.87363	2.35197	PPLX	FR	11	15063	35	Europe/Paris	
+12808656	Porte Saint-Martin		48.87153	2.36015	PPLX	FR	11	21154	43	Europe/Paris	
+12808657	Saint-Vincent de Paul		48.88075	2.35513	PPLX	FR	11	20336	49	Europe/Paris	
+12808658	Paris 11e Arrondissement		48.85834	2.37952	PPLX	FR	11	144292	56	Europe/Paris	Parizh  11-j okrug
+12808659	Folie Méricourt	Folie Mericourt	48.86625	2.37142	PPLX	FR	11	31299	43	Europe/Paris	
+12808660	Roquette		48.858	2.38147	PPLX	FR	11	45842	42	Europe/Paris	
+12808661	Saint-Ambroise		48.86174	2.37538	PPLX	FR	11	30802	56	Europe/Paris	
+12808662	Sainte-Marguerite		48.85232	2.38932	PPLX	FR	11	36345	55	Europe/Paris	
+12808663	Paris 12e Arrondissement		48.83523	2.43505	PPLX	FR	11	140311	50	Europe/Paris	Parizh  12-j okrug
+12808664	Bel-Air		48.84169	2.40489	PPLX	FR	11	36279	50	Europe/Paris	
+12808673	Paris 13e Arrondissement		48.8262	2.35986	PPLX	FR	11	177833	48	Europe/Paris	Parizh  13-j okrug
+12808674	Croulebarbe		48.81003	2.35403	PPL	FR	11	20062	65	Europe/Paris	
+12808675	Gare		48.83337	2.37513	PPL	FR	11	75580	37	Europe/Paris	
+12808676	Maison Blanche		48.82586	2.3508	PPL	FR	11	64302	52	Europe/Paris	
+12808677	Salpêtrière	Salpetriere	48.83732	2.35823	PPL	FR	11	17708	43	Europe/Paris	

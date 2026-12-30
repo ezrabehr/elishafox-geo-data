@@ -1,0 +1,618 @@
+DZ	03000	Laghouat Rp	L.Aghouat	03		33.9164	2.5379	1
+DZ	03000	Laghouat Air	L.Aghouat	03		33.9164	2.5379	1
+DZ	03000	Bouchakeur	L.Aghouat	03		33.9164	2.5379	1
+DZ	03000	Dekhla	L.Aghouat	03		33.9164	2.5379	1
+DZ	03000	Laghouat Dca	L.Aghouat	03		33.9164	2.5379	1
+DZ	03000	El Fetha	L.Aghouat	03		33.9164	2.5379	1
+DZ	03000	Kheneg El Heimer	L.Aghouat	03		33.9164	2.5379	1
+DZ	03000	Mekhareg	L.Aghouat	03		33.9164	2.5379	1
+DZ	03000	Seridja	L.Aghouat	03		33.9164	2.5379	1
+DZ	03001	Bouzertala	L.Aghouat	03		34.1128	2.1023	3
+DZ	03001	Tadmama	L.Aghouat	03		34.1128	2.1023	3
+DZ	03001	Hassi Labiodh	L.Aghouat	03		34.1128	2.1023	3
+DZ	03001	Ain Mansour	L.Aghouat	03		34.1128	2.1023	3
+DZ	03001	Haouch Bahmas	L.Aghouat	03		34.1128	2.1023	3
+DZ	03001	Aflou	L.Aghouat	03		34.1128	2.1023	4
+DZ	03002	Laghouat Maamoura	L.Aghouat	03		33.9164	2.5379	1
+DZ	03003	Menas	L.Aghouat	03		33.8114	3.1643	3
+DZ	03003	Reg Taounza	L.Aghouat	03		33.8114	3.1643	3
+DZ	03003	Hadjadj	L.Aghouat	03		33.8114	3.1643	3
+DZ	03003	Ksar El Hirane	L.Aghouat	03		33.7915	3.1448	4
+DZ	03003	Kabeg	L.Aghouat	03		33.8313	3.1839	4
+DZ	03004	Tilgemt	L.Aghouat	03		33.9164	2.5379	1
+DZ	03004	Hassi R'Mel	L.Aghouat	03		33.9164	2.5379	1
+DZ	03005	Keslan	L.Aghouat	03		33.9693	1.7372	3
+DZ	03005	Tkiste	L.Aghouat	03		33.9693	1.7372	3
+DZ	03005	Tamelaket	L.Aghouat	03		33.9693	1.7372	3
+DZ	03005	Sidi Hamza	L.Aghouat	03		33.9693	1.7372	3
+DZ	03005	Lashaou	L.Aghouat	03		33.9693	1.7372	3
+DZ	03005	Fekairine	L.Aghouat	03		33.9693	1.7372	3
+DZ	03005	Brida	L.Aghouat	03		33.9693	1.7372	4
+DZ	03006	Laghouat El Makam	L.Aghouat	03		33.9164	2.5379	1
+DZ	03007	El Maya	L.Aghouat	03		33.8773	2.5211	3
+DZ	03007	El Hadjab	L.Aghouat	03		33.8773	2.5211	3
+DZ	03007	El Adjeub	L.Aghouat	03		33.8773	2.5211	3
+DZ	03007	El Hetiba	L.Aghouat	03		33.8773	2.5211	3
+DZ	03007	Tadjemout	L.Aghouat	03		33.8773	2.5211	4
+DZ	03008	Bellil	L.Aghouat	03		33.9164	2.5379	1
+DZ	03009	Hassi R'Mel 1er Nov	L.Aghouat	03		33.9164	2.5379	1
+DZ	03010	El Kheneg	L.Aghouat	03		33.7467	2.7951	4
+DZ	03011	Foum El Malah	L.Aghouat	03		33.5021	2.103	3
+DZ	03011	Zargoun	L.Aghouat	03		33.5021	2.103	3
+DZ	03011	M'Higuene	L.Aghouat	03		33.5021	2.103	3
+DZ	03011	Gandourat Eddoum	L.Aghouat	03		33.5021	2.103	3
+DZ	03011	Tadjerouna	L.Aghouat	03		33.5021	2.103	4
+DZ	03012	El Ain	L.Aghouat	03		33.8227	2.3227	3
+DZ	03012	M'Hat Soultane	L.Aghouat	03		33.8227	2.3227	3
+DZ	03012	Ain Madhi	L.Aghouat	03		33.7956	2.3052	4
+DZ	03012	Kourdane	L.Aghouat	03		33.8498	2.3403	4
+DZ	03013	Beidha	L.Aghouat	03		33.8083	2.5913	1
+DZ	03014	El Assafia	L.Aghouat	03		33.8264	2.9899	4
+DZ	03014	Bouguenifid	L.Aghouat	03		33.8264	2.9899	3
+DZ	03015	Laghouat Essadikia	L.Aghouat	03		33.8083	2.5913	1
+DZ	03016	Laghouat Cite Nord	L.Aghouat	03		33.8083	2.5913	1
+DZ	03017	Laghouat 1er Novembre	L.Aghouat	03		33.8083	2.5913	1
+DZ	03018	Laghouat Gare Routiere	L.Aghouat	03		33.8083	2.5913	1
+DZ	03019	Bekhedache	L.Aghouat	03		34.1294	3.0144	3
+DZ	03019	Nethela	L.Aghouat	03		34.1294	3.0144	3
+DZ	03019	Moharma	L.Aghouat	03		34.1294	3.0144	3
+DZ	03019	Hemia	L.Aghouat	03		34.1294	3.0144	3
+DZ	03019	Sidi Makhlouf	L.Aghouat	03		34.1294	3.0144	4
+DZ	03020	Aflou Hay El Gaada	L.Aghouat	03		34.0661	2.0698	1
+DZ	03021	Aflou Hai Med Boudiaf	L.Aghouat	03		34.0661	2.0698	1
+DZ	03022	Hassi Dalaa	L.Aghouat	03		34.0661	2.0698	1
+DZ	03023	Chouabir	L.Aghouat	03		33.9316	2.1435	3
+DZ	03023	Traifia	L.Aghouat	03		33.9316	2.1435	3
+DZ	03023	El Medhbouha	L.Aghouat	03		33.9316	2.1435	3
+DZ	03023	Echaab	L.Aghouat	03		33.9316	2.1435	3
+DZ	03023	Hadjar El Houm	L.Aghouat	03		33.9316	2.1435	3
+DZ	03023	Zerari	L.Aghouat	03		33.9316	2.1435	3
+DZ	03023	El Ghicha	L.Aghouat	03		33.9316	2.1435	4
+DZ	03024	Sidi Bouzid	L.Aghouat	03		34.0661	2.0698	1
+DZ	03025	Bouguetaif	L.Aghouat	03		34.2961	1.9462	3
+DZ	03025	Dhaiet Menad	L.Aghouat	03		34.2961	1.9462	3
+DZ	03025	Merara	L.Aghouat	03		34.2961	1.9462	3
+DZ	03025	Sidi Lahcene	L.Aghouat	03		34.2961	1.9462	3
+DZ	03025	Hadjarel Hibel	L.Aghouat	03		34.2961	1.9462	3
+DZ	03025	Hassian Lahrar	L.Aghouat	03		34.2961	1.9462	3
+DZ	03025	Kheneg El Ham	L.Aghouat	03		34.2961	1.9462	3
+DZ	03025	Lahs El Oud	L.Aghouat	03		34.2961	1.9462	3
+DZ	03025	Gueltat Sidi Saad	L.Aghouat	03		34.2961	1.9462	4
+DZ	03026	Taouiala	L.Aghouat	03		33.8719	1.8654	4
+DZ	03026	Khadra	L.Aghouat	03		33.8719	1.8654	3
+DZ	03027	Djedar	L.Aghouat	03		34.1651	2.3241	3
+DZ	03027	Oued Morra	L.Aghouat	03		34.1651	2.3241	4
+DZ	03028	Djerboua	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Zeraib	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Tabkhoura	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Ressaf	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Remilat	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Melaab	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Mehairef	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Kef Labiodh	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Chebkha	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Ain Sidi Ali	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Ain Rich	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Harchaia	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Ghedir Lahmar	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Haouch Bendoumi	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Haouch Benaich	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Guennar	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Dhaiet Freha	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Haouch Kaid Slimane	L.Aghouat	03		34.0661	2.0698	1
+DZ	03028	Dhaiet Moulay Ali	L.Aghouat	03		34.0661	2.0698	1
+DZ	03029	Ain Bekkai	L.Aghouat	03		34.0661	2.0698	1
+DZ	03030	Ain Skhouna	L.Aghouat	03		33.9131	2.4344	1
+DZ	03031	Chekkala	L.Aghouat	03		33.9131	2.4344	1
+DZ	03032	Bordj Senouci	L.Aghouat	03		33.9131	2.4344	1
+DZ	03033	Benacer Ben Chohra	L.Aghouat	03		33.9131	2.4344	1
+DZ	03034	Sebgag	L.Aghouat	03		33.9131	2.4344	1
+DZ	03035	Terghalel	L.Aghouat	03		33.9131	2.4344	1
+DZ	03036	Laghouat Djamiaa	L.Aghouat	03		33.9131	2.4344	1
+DZ	03037	Anfous	L.Aghouat	03		33.9131	2.4344	1
+DZ	03038	Agueb	L.Aghouat	03		33.9131	2.4344	1
+DZ	03038	Hadj Mecheri	L.Aghouat	03		33.9131	2.4344	1
+DZ	03038	Sidi Naceur	L.Aghouat	03		33.9131	2.4344	1
+DZ	03039	Madna	L.Aghouat	03		33.9131	2.4344	1
+DZ	03040	El Houita	L.Aghouat	03		33.9131	2.4344	1
+DZ	03041	Oued M'Zi	L.Aghouat	03		33.9131	2.4344	1
+DZ	03042	Lalmaya	L.Aghouat	03		33.9131	2.4344	1
+DZ	03043	Oued Touil	L.Aghouat	03		33.9131	2.4344	1
+DZ	03044	Tourbi	L.Aghouat	03		33.9131	2.4344	1
+DZ	03044	Hassian Dhib	L.Aghouat	03		33.9131	2.4344	1
+DZ	03045	Bennana	L.Aghouat	03		33.9131	2.4344	1
+DZ	03046	Hassi R'Mel	L.Aghouat	03		33.9131	2.4344	1
+DZ	07004	Lehouimel	Biskra	07		34.387	4.9878	3
+DZ	07004	Sabone	Biskra	07		34.387	4.9878	3
+DZ	07004	Sidi Khaled	Biskra	07		34.387	4.9878	4
+DZ	07044	Ouled Harkat	Biskra	07		34.1448	4.9932	3
+DZ	07044	Besbes	Biskra	07		34.1448	4.9932	4
+DZ	14007	Ain El Kercha	Tiaret	14		34.9498	1.5275	3
+DZ	14007	Matrounia	Tiaret	14		34.9498	1.5275	3
+DZ	14007	Ouled Azziz	Tiaret	14		34.9498	1.5275	3
+DZ	14007	Meguissa	Tiaret	14		34.9498	1.5275	3
+DZ	14007	Sidi Khalfallah	Tiaret	14		34.9498	1.5275	3
+DZ	14007	Ain Deheb	Tiaret	14		34.8422	1.547	4
+DZ	14009	Dehalsa	Tiaret	14		34.8874	1.0505	4
+DZ	14009	Bir El Kef	Tiaret	14		34.8988	1.0797	3
+DZ	14009	Ain M'Ziraa	Tiaret	14		34.8988	1.0797	3
+DZ	14009	Hassi Bahbah	Tiaret	14		34.8988	1.0797	3
+DZ	14009	Ghaoudi	Tiaret	14		34.8988	1.0797	3
+DZ	14009	Ain Kermes	Tiaret	14		34.9102	1.1088	4
+DZ	14013	Medrissa	Tiaret	14		34.8959	1.2407	4
+DZ	14013	Djedid	Tiaret	14		34.8959	1.2407	3
+DZ	14013	Safsaf	Tiaret	14		34.8959	1.2407	3
+DZ	14013	Meribal	Tiaret	14		34.8959	1.2407	3
+DZ	14013	Mekmal	Tiaret	14		34.8959	1.2407	3
+DZ	14038	Touazi	Tiaret	14		34.954	2.3362	4
+DZ	14061	Djebilet Rosfa	Tiaret	14		34.8637	0.835	4
+DZ	14061	Rosfa	Tiaret	14		34.8637	0.835	4
+DZ	17000	Djelfa El Wiam	Djelfa	17		34.9468	3.2441	1
+DZ	17000	Djelfa Terre	Djelfa	17		34.9468	3.2441	1
+DZ	17000	Djelfa Achour Ziane	Djelfa	17		34.9468	3.2441	1
+DZ	17000	Djelfa Rp	Djelfa	17		34.9468	3.2441	1
+DZ	17000	Zina	Djelfa	17		34.9468	3.2441	1
+DZ	17003	Haniet Ouled Salem	Djelfa	17		34.1543	3.5031	3
+DZ	17003	Tamdit	Djelfa	17		34.1543	3.5031	3
+DZ	17003	Tahiri Mohamed	Djelfa	17		34.1543	3.5031	3
+DZ	17003	Reguiba	Djelfa	17		34.1543	3.5031	3
+DZ	17003	Demed	Djelfa	17		34.1543	3.5031	3
+DZ	17003	Messaad	Djelfa	17		34.1543	3.5031	4
+DZ	17004	Ain Ouessera Slimani Slimane	Djelfa	17		34.9468	3.2441	1
+DZ	17005	Ain Ouessera Zighout Youcef	Djelfa	17		34.9468	3.2441	1
+DZ	17006	Dar Chioukh	Djelfa	17		34.8964	3.4854	4
+DZ	17006	El Merdja	Djelfa	17		34.95	3.5167	4
+DZ	17007	Djelfa 5 Juillet	Djelfa	17		34.9468	3.2441	1
+DZ	17007	Mergueb Ben Haffaf	Djelfa	17		34.9468	3.2441	1
+DZ	17008	Djelfa Daya	Djelfa	17		34.9468	3.2441	1
+DZ	17009	Djelfa Sidi Nail	Djelfa	17		34.9468	3.2441	1
+DZ	17010	Hassi Bahbah Djaaroun Said	Djelfa	17		34.8241	3.0159	1
+DZ	17011	Oued Sdeur	Djelfa	17		34.3438	3.2248	3
+DZ	17011	Takerzine	Djelfa	17		34.3438	3.2248	3
+DZ	17011	Timekhmiket	Djelfa	17		34.3438	3.2248	3
+DZ	17011	Traifia	Djelfa	17		34.3438	3.2248	3
+DZ	17011	Daiet El Mhala	Djelfa	17		34.3438	3.2248	3
+DZ	17011	Bab Ain Messaoud	Djelfa	17		34.3438	3.2248	3
+DZ	17011	Dzera	Djelfa	17		34.3438	3.2248	3
+DZ	17011	Metiriha	Djelfa	17		34.3438	3.2248	3
+DZ	17011	Misila	Djelfa	17		34.3438	3.2248	3
+DZ	17011	Ain Roumia	Djelfa	17		34.3438	3.2248	3
+DZ	17011	Morhma	Djelfa	17		34.3438	3.2248	3
+DZ	17011	M'Ziguida	Djelfa	17		34.3438	3.2248	3
+DZ	17011	Ain El Ibel	Djelfa	17		34.3438	3.2248	4
+DZ	17012	Ain Ouessera Abane Ramdane	Djelfa	17		34.8241	3.0159	1
+DZ	17013	Ain Oussera Guarada Belgacem	Djelfa	17		34.8241	3.0159	1
+DZ	17015	Charef	Djelfa	17		34.621	2.795	4
+DZ	17015	Touazi	Djelfa	17		34.6966	2.8187	4
+DZ	17015	Kalane	Djelfa	17		34.6588	2.8069	3
+DZ	17015	Boulilou	Djelfa	17		34.6588	2.8069	3
+DZ	17015	Fritissa	Djelfa	17		34.6588	2.8069	3
+DZ	17015	Tazarouguet	Djelfa	17		34.6588	2.8069	3
+DZ	17015	Medjoune	Djelfa	17		34.6588	2.8069	3
+DZ	17015	Regada	Djelfa	17		34.6588	2.8069	3
+DZ	17016	Djelfa Hassen Abdelkader	Djelfa	17		34.8241	3.0159	1
+DZ	17017	Djelfa Berrebih	Djelfa	17		34.8241	3.0159	1
+DZ	17018	Djelfa Boutrifis	Djelfa	17		34.8241	3.0159	1
+DZ	17019	Ain Botna	Djelfa	17		34.8241	3.0159	1
+DZ	17019	El Guedid	Djelfa	17		34.8241	3.0159	1
+DZ	17020	Zahaf	Djelfa	17		34.4454	2.5275	3
+DZ	17020	Diar Mohamed Ben Baizid	Djelfa	17		34.4454	2.5275	3
+DZ	17020	El Idrissia 11 Dec 1960	Djelfa	17		34.4454	2.5275	3
+DZ	17020	Ain El Hadjar	Djelfa	17		34.4454	2.5275	3
+DZ	17020	El Idrissia	Djelfa	17		34.4454	2.5275	4
+DZ	17021	Feid El Botma	Djelfa	17		34.7651	2.9531	1
+DZ	17021	Melaga	Djelfa	17		34.7651	2.9531	1
+DZ	17021	Bordj Abidi	Djelfa	17		34.7651	2.9531	1
+DZ	17021	Ain Ouled Zid	Djelfa	17		34.7651	2.9531	1
+DZ	17023	Hassi Bahbah Chettouh Kheiredine	Djelfa	17		34.7651	2.9531	1
+DZ	17024	Sidi Laadjel	Djelfa	17		34.7651	2.9531	1
+DZ	17025	Karmounia	Djelfa	17		34.8	3.1333	3
+DZ	17025	Hadjer El Melh (Rocher Sel)	Djelfa	17		34.8	3.1333	3
+DZ	17025	Zaouia	Djelfa	17		34.8	3.1333	3
+DZ	17025	Z'Mila	Djelfa	17		34.8	3.1333	3
+DZ	17025	Ain Maabed	Djelfa	17		34.8	3.1333	4
+DZ	17026	Ben Yacoub	Djelfa	17		34.4644	2.7862	4
+DZ	17026	Djourane	Djelfa	17		34.4644	2.7862	3
+DZ	17026	Tramia	Djelfa	17		34.4644	2.7862	3
+DZ	17027	Birine Kadi Tahar	Djelfa	17		34.7651	2.9531	1
+DZ	17027	Horabat	Djelfa	17		34.7651	2.9531	1
+DZ	17028	Djelfa Ain Chih	Djelfa	17		34.7651	2.9531	1
+DZ	17029	Djelfa Zahaf	Djelfa	17		34.7651	2.9531	1
+DZ	17030	Ben Hamed	Djelfa	17		34.7602	3.4808	1
+DZ	17030	Bouchkioua	Djelfa	17		34.7602	3.4808	1
+DZ	17030	Douis	Djelfa	17		34.7602	3.4808	1
+DZ	17030	Foursse	Djelfa	17		34.7602	3.4808	1
+DZ	17031	Hassi Bahbah 5 Juillet	Djelfa	17		34.7602	3.4808	1
+DZ	17032	Hassi El Euch	Djelfa	17		34.7602	3.4808	1
+DZ	17033	Messaad El Quods	Djelfa	17		34.7602	3.4808	1
+DZ	17034	Messaad Demed	Djelfa	17		34.7602	3.4808	1
+DZ	17035	Messaad Emir Abdelkader	Djelfa	17		34.7602	3.4808	1
+DZ	17036	Mouilah	Djelfa	17		34.7602	3.4808	4
+DZ	17037	Taadmit	Djelfa	17		34.7602	3.4808	1
+DZ	17038	Dekima	Djelfa	17		34.7602	3.4808	1
+DZ	17038	Zaafrane	Djelfa	17		34.7602	3.4808	1
+DZ	17038	Boussoir	Djelfa	17		34.7602	3.4808	1
+DZ	17039	Ain Chouhada	Djelfa	17		34.7602	3.4808	1
+DZ	17040	Ain Fekka	Djelfa	17		34.8466	3.186	1
+DZ	17041	Amera	Djelfa	17		34.8466	3.186	1
+DZ	17042	Amourah	Djelfa	17		34.8466	3.186	1
+DZ	17042	Abdelmadjid	Djelfa	17		34.8466	3.186	1
+DZ	17043	Benhar	Djelfa	17		34.8466	3.186	1
+DZ	17044	Bouirat Lahdeb	Djelfa	17		34.8466	3.186	1
+DZ	17045	Daiet El Bkhour	Djelfa	17		34.8466	3.186	1
+DZ	17046	Gorita	Djelfa	17		34.8466	3.186	1
+DZ	17046	Deldoul	Djelfa	17		34.8466	3.186	1
+DZ	17047	Draa Souary	Djelfa	17		34.8466	3.186	1
+DZ	17048	El Ouldja	Djelfa	17		34.8466	3.186	1
+DZ	17048	Oum El Guerad	Djelfa	17		34.8466	3.186	1
+DZ	17048	El Gahra	Djelfa	17		34.8466	3.186	1
+DZ	17049	El Hamam	Djelfa	17		34.8466	3.186	1
+DZ	17050	El Hiouhi	Djelfa	17		34.9801	3.4811	1
+DZ	17051	El Khemis	Djelfa	17		34.9801	3.4811	1
+DZ	17052	El Oguila	Djelfa	17		34.9801	3.4811	1
+DZ	17053	Ain Ouled Fatma	Djelfa	17		34.9801	3.4811	3
+DZ	17053	Guendouza	Djelfa	17		34.9801	3.4811	3
+DZ	17053	Ain Rous	Djelfa	17		34.9801	3.4811	4
+DZ	17054	Guernini	Djelfa	17		34.9801	3.4811	1
+DZ	17055	Guettara	Djelfa	17		34.9801	3.4811	1
+DZ	17056	Abdesslam Hocine	Djelfa	17		34.9801	3.4811	1
+DZ	17056	Hassi Fedoul	Djelfa	17		34.9801	3.4811	1
+DZ	17057	M'Liliha	Djelfa	17		34.9801	3.4811	1
+DZ	17058	Moudjebara	Djelfa	17		34.9801	3.4811	1
+DZ	17058	Ain Dine	Djelfa	17		34.9801	3.4811	1
+DZ	17058	El Ayoun	Djelfa	17		34.9801	3.4811	1
+DZ	17058	Ain Mita	Djelfa	17		34.9801	3.4811	1
+DZ	17058	El Arrares	Djelfa	17		34.9801	3.4811	1
+DZ	17059	N'Thila	Djelfa	17		34.9801	3.4811	1
+DZ	17060	Oum Chegag	Djelfa	17		34.7693	3.4106	1
+DZ	17061	Oum Laadham	Djelfa	17		34.7693	3.4106	1
+DZ	17062	Sed Rahal	Djelfa	17		34.7693	3.4106	1
+DZ	17063	Selmana	Djelfa	17		34.1719	3.5998	4
+DZ	17063	Ain Naga	Djelfa	17		34.9406	3.4544	3
+DZ	17064	Sidi Baizid	Djelfa	17		34.7693	3.4106	1
+DZ	17064	Djaima	Djelfa	17		34.7693	3.4106	1
+DZ	17064	Chioucha	Djelfa	17		34.7693	3.4106	1
+DZ	17064	Besbessa	Djelfa	17		34.7693	3.4106	1
+DZ	17065	Zaccar	Djelfa	17		34.4265	3.323	4
+DZ	19067	Retba	Setif	19		34.7516	4.6203	4
+DZ	20000	Saida Soummam	Saida	20		34.9181	0.1339	1
+DZ	20000	Ouled Bouziane	Saida	20		34.9181	0.1339	1
+DZ	20000	Saida Rp	Saida	20		34.9181	0.1339	1
+DZ	20000	Saida 8 Mai 1945	Saida	20		34.9181	0.1339	1
+DZ	20001	Douar Kherrarcha	Saida	20		34.7585	0.1453	3
+DZ	20001	Domaine Meknaci	Saida	20		34.7585	0.1453	3
+DZ	20001	Ouled Hachemi	Saida	20		34.7585	0.1453	3
+DZ	20001	Ain Menaa Fougania	Saida	20		34.7585	0.1453	3
+DZ	20001	Douar Maata	Saida	20		34.7585	0.1453	3
+DZ	20001	Bourached	Saida	20		34.7585	0.1453	3
+DZ	20001	Ouled Maachou	Saida	20		34.7585	0.1453	3
+DZ	20001	Naar Kerroum	Saida	20		34.7585	0.1453	3
+DZ	20001	Maalif	Saida	20		34.7585	0.1453	3
+DZ	20001	Ain Menaa Tahtania	Saida	20		34.7585	0.1453	3
+DZ	20001	Ouled Berrezoug	Saida	20		34.7585	0.1453	3
+DZ	20001	Ain El Hadjar	Saida	20		34.7585	0.1453	4
+DZ	20002	Balloul	Saida	20		34.9894	0.4773	4
+DZ	20002	Ouled Brahim	Saida	20		34.9894	0.4773	3
+DZ	20002	Souig	Saida	20		34.9894	0.4773	3
+DZ	20002	Touag	Saida	20		34.9894	0.4773	3
+DZ	20002	El Gtouta	Saida	20		34.9894	0.4773	3
+DZ	20002	El Abid	Saida	20		34.9894	0.4773	3
+DZ	20002	Oucit	Saida	20		34.9894	0.4773	3
+DZ	20002	Ouled Khalfa	Saida	20		34.9894	0.4773	3
+DZ	20002	Ras Guercif	Saida	20		34.9894	0.4773	3
+DZ	20002	Ayoun Branis	Saida	20		34.9894	0.4773	3
+DZ	20002	Ouled Youcef	Saida	20		34.9894	0.4773	3
+DZ	20003	Bentrif	Saida	20		34.9181	0.1339	1
+DZ	20003	El Hassasna	Saida	20		34.9181	0.1339	1
+DZ	20003	Hammar El Has	Saida	20		34.9181	0.1339	1
+DZ	20003	Hassi Ghouti	Saida	20		34.9181	0.1339	1
+DZ	20003	Jida	Saida	20		34.9181	0.1339	1
+DZ	20004	Mekhebba	Saida	20		34.9043	0.166	3
+DZ	20004	Ferme Traverse	Saida	20		34.9043	0.166	3
+DZ	20004	Cooperative Avicole	Saida	20		34.9043	0.166	3
+DZ	20004	Brimou	Saida	20		34.9043	0.166	3
+DZ	20004	Abid Belaabane	Saida	20		34.9043	0.166	3
+DZ	20004	Guerraridj	Saida	20		34.9043	0.166	3
+DZ	20004	Belhadj Benfekha	Saida	20		34.9043	0.166	3
+DZ	20004	El Aioune	Saida	20		34.9043	0.166	3
+DZ	20004	Ain Kerma	Saida	20		34.9043	0.166	3
+DZ	20004	Methnia	Saida	20		34.9043	0.166	3
+DZ	20004	Ouled Khaled	Saida	20		34.9327	0.1792	4
+DZ	20004	Rebahia	Saida	20		34.8759	0.1528	4
+DZ	20005	Ouled Kerroum	Saida	20		34.9181	0.1339	1
+DZ	20005	Saida Boukhors	Saida	20		34.9181	0.1339	1
+DZ	20006	Saida En Nasr	Saida	20		34.9181	0.1339	1
+DZ	20009	Douar Hdahda	Saida	20		34.9181	0.1339	1
+DZ	20009	Ain Sekhouna	Saida	20		34.9181	0.1339	1
+DZ	20010	Boukhors	Saida	20		34.8	0.1378	1
+DZ	20011	Hammam Rabi	Saida	20		34.8	0.1378	1
+DZ	20011	Domaine Mejdoub	Saida	20		34.8	0.1378	1
+DZ	20012	Bourached	Saida	20		34.5498	0.2583	3
+DZ	20012	Morghad	Saida	20		34.5498	0.2583	3
+DZ	20012	Sfid	Saida	20		34.5498	0.2583	3
+DZ	20012	Timetlas	Saida	20		34.5498	0.2583	3
+DZ	20012	Sidi Ahmed	Saida	20		34.5498	0.2583	3
+DZ	20012	Ouled Bouanani	Saida	20		34.5498	0.2583	3
+DZ	20012	Khalfallah	Saida	20		34.5498	0.2583	4
+DZ	20013	Omar	Saida	20		34.8	0.1378	1
+DZ	20013	Sidi Youce	Saida	20		34.8	0.1378	1
+DZ	20013	Maamora	Saida	20		34.8	0.1378	1
+DZ	20014	Yagoubi Senouci	Saida	20		34.6492	0.0159	3
+DZ	20014	El Gaada	Saida	20		34.6492	0.0159	3
+DZ	20014	Oum Doud	Saida	20		34.6492	0.0159	3
+DZ	20014	Oued Falette	Saida	20		34.6492	0.0159	3
+DZ	20014	Moulay Larbi	Saida	20		34.6492	0.0159	4
+DZ	20015	Saida Cdt Mejdoub	Saida	20		34.8	0.1378	1
+DZ	20016	Saida Cite Eriadh	Saida	20		34.8	0.1378	1
+DZ	20017	Saida Daoudi	Saida	20		34.8	0.1378	1
+DZ	20017	El Bordj (Ex Sas)	Saida	20		34.8	0.1378	1
+DZ	20018	Saida Khater	Saida	20		34.8	0.1378	1
+DZ	20019	Douaha	Saida	20		34.9772	0.169	4
+DZ	28004	Touiza	M'Sila	28		34.8415	4.1638	3
+DZ	28004	Athmane	M'Sila	28		34.8415	4.1638	3
+DZ	28004	Les Jardins	M'Sila	28		34.8415	4.1638	3
+DZ	28004	Negb	M'Sila	28		34.8415	4.1638	3
+DZ	28004	Regba	M'Sila	28		34.8415	4.1638	3
+DZ	28004	Ouarir	M'Sila	28		34.8415	4.1638	3
+DZ	28004	Ain El Melh	M'Sila	28		34.8415	4.1638	4
+DZ	28024	Smara	M'Sila	28		34.9698	4.1217	4
+DZ	28024	Ain Oghrab	M'Sila	28		34.9698	4.1217	3
+DZ	28024	Beddiab	M'Sila	28		34.9698	4.1217	3
+DZ	28024	Djebel Messaad	M'Sila	28		34.9698	4.1217	3
+DZ	28024	Taouab	M'Sila	28		34.9698	4.1217	3
+DZ	28037	Ain Meguernez	M'Sila	28		34.892	3.7336	3
+DZ	28037	Kaf	M'Sila	28		34.892	3.7336	3
+DZ	28037	Etiour	M'Sila	28		34.892	3.7336	3
+DZ	28037	Slim	M'Sila	28		34.892	3.7336	4
+DZ	28043	Bir Fodda	M'Sila	28		34.8164	3.756	4
+DZ	32000	Bougtob Hai Nasr	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	Draa Lahmar	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	El Bayadh Rp	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	El Bayadh Laamari Med	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	El Mouilah	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	Haoud	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	Mechria Sghira	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	Ouled Omrane	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	Mekther	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	Meriresse	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	Ouafeg	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	Ouled Moumen	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	Thenia	El-Bayadh	32		33.4156	0.8799	1
+DZ	32000	Laguermi	El-Bayadh	32		33.4156	0.8799	1
+DZ	32001	Sayada	El-Bayadh	32		33.9532	0.2052	3
+DZ	32001	Bogtab Hay Nasr	El-Bayadh	32		33.9532	0.2052	3
+DZ	32001	Lotissement Rural Sud	El-Bayadh	32		33.9532	0.2052	3
+DZ	32001	Village Sidi Hadj Bahous	El-Bayadh	32		33.9532	0.2052	3
+DZ	32001	Sidi Belaid	El-Bayadh	32		33.9532	0.2052	3
+DZ	32001	Pk8	El-Bayadh	32		33.9532	0.2052	3
+DZ	32001	Institut De Dvpt Ovin	El-Bayadh	32		33.9532	0.2052	3
+DZ	32001	Hiadh El Houkkam	El-Bayadh	32		33.9532	0.2052	3
+DZ	32001	Guarat Lahlib	El-Bayadh	32		33.9532	0.2052	3
+DZ	32001	El Heireche	El-Bayadh	32		33.9532	0.2052	3
+DZ	32001	Bougtob Hai Nasr	El-Bayadh	32		33.9532	0.2052	3
+DZ	32001	Bedrous	El-Bayadh	32		33.9532	0.2052	3
+DZ	32001	Bougtob	El-Bayadh	32		34.0415	0.0895	4
+DZ	32001	Alfaville	El-Bayadh	32		33.8649	0.321	4
+DZ	32002	Sidi Hadj Dine	El-Bayadh	32		32.9067	1.2272	4
+DZ	32002	Ain Laamara	El-Bayadh	32		33.0028	1.244	3
+DZ	32002	Hassi Bendella	El-Bayadh	32		33.0028	1.244	3
+DZ	32002	Khelaf	El-Bayadh	32		33.0028	1.244	3
+DZ	32002	Khouchiam	El-Bayadh	32		33.0028	1.244	3
+DZ	32002	Guouiret El Hbar	El-Bayadh	32		33.0028	1.244	3
+DZ	32002	Sadaka	El-Bayadh	32		33.0028	1.244	3
+DZ	32002	El Gasba	El-Bayadh	32		33.0028	1.244	3
+DZ	32002	El Feraa	El-Bayadh	32		33.0028	1.244	3
+DZ	32002	Brezina	El-Bayadh	32		33.0989	1.2608	4
+DZ	32003	El Abiodh Sidi Cheikh	El-Bayadh	32		32.893	0.5484	4
+DZ	32004	El Bayadh Toumi Mohamed	El-Bayadh	32		33.4156	0.8799	1
+DZ	32005	Arbaouat	El-Bayadh	32		33.0881	0.5803	4
+DZ	32006	Sfissifa	El-Bayadh	32		33.7026	1.4771	4
+DZ	32006	Boualem	El-Bayadh	32		33.729	1.5348	4
+DZ	32006	Oum Djerabia	El-Bayadh	32		33.7158	1.5059	3
+DZ	32006	El Oudienne	El-Bayadh	32		33.7158	1.5059	3
+DZ	32006	Sidi Ahmed Ben Aissa	El-Bayadh	32		33.7158	1.5059	3
+DZ	32006	Sidi Ahmed Bel Abbes	El-Bayadh	32		33.7158	1.5059	3
+DZ	32007	El Abiodh Sidi Cheikh Belmabrouk	El-Bayadh	32		33.4156	0.8799	1
+DZ	32008	El Bayadh Ait Amiri	El-Bayadh	32		33.4156	0.8799	1
+DZ	32009	El Bayadh Hamidi Boulenouar	El-Bayadh	32		33.4156	0.8799	1
+DZ	32010	Route Rogassa	El-Bayadh	32		33.1714	0.5044	1
+DZ	32010	El Bayadh Hasnaoui  Said	El-Bayadh	32		33.1714	0.5044	1
+DZ	32011	El Kheither	El-Bayadh	32		33.1714	0.5044	1
+DZ	32011	Ksar Sidi Khelifa	El-Bayadh	32		33.1714	0.5044	1
+DZ	32012	Hossein Ibn Ali	El-Bayadh	32		33.1714	0.5044	1
+DZ	32013	Kef El Ahmar	El-Bayadh	32		33.1714	0.5044	1
+DZ	32013	Benhattab	El-Bayadh	32		33.1714	0.5044	1
+DZ	32013	Megrane	El-Bayadh	32		33.1714	0.5044	1
+DZ	32014	Boussemghoun	El-Bayadh	32		32.8643	0.0201	4
+DZ	32015	Chellala Dahrania	El-Bayadh	32		33.0339	0.0561	4
+DZ	32016	El Bayadh Kadichou Mohamed	El-Bayadh	32		33.1714	0.5044	1
+DZ	32017	Bouslah	El-Bayadh	32		33.3772	1.2027	3
+DZ	32017	Toualil	El-Bayadh	32		33.3772	1.2027	3
+DZ	32017	Ghassoul	El-Bayadh	32		33.3772	1.2027	4
+DZ	32017	Lekhchim	El-Bayadh	32		33.3772	1.2027	3
+DZ	32017	Chahid M'Hamed Boukhobza	El-Bayadh	32		33.3772	1.2027	3
+DZ	32017	Mahdjouba	El-Bayadh	32		33.3772	1.2027	3
+DZ	32018	Draa El Quast	El-Bayadh	32		33.1714	0.5044	1
+DZ	32018	El Mouahdi	El-Bayadh	32		33.1714	0.5044	1
+DZ	32018	Hemeimat	El-Bayadh	32		33.1714	0.5044	1
+DZ	32018	Oued Defilia	El-Bayadh	32		33.1714	0.5044	1
+DZ	32018	Dhait Echih	El-Bayadh	32		33.1714	0.5044	1
+DZ	32018	Bendjrad	El-Bayadh	32		33.1714	0.5044	1
+DZ	32018	Boukhait	El-Bayadh	32		33.1714	0.5044	1
+DZ	32018	Chebika	El-Bayadh	32		33.1714	0.5044	1
+DZ	32018	Rogassa	El-Bayadh	32		33.1714	0.5044	1
+DZ	32018	Ain Sfa	El-Bayadh	32		33.1714	0.5044	1
+DZ	32018	Oued El Mouilha	El-Bayadh	32		33.1714	0.5044	1
+DZ	32019	Rouissa	El-Bayadh	32		33.4102	0.7385	3
+DZ	32019	Ksar Lahmar	El-Bayadh	32		33.4102	0.7385	3
+DZ	32019	Sidi El Hadj Benameur	El-Bayadh	32		33.4102	0.7385	3
+DZ	32019	Saguia	El-Bayadh	32		33.4102	0.7385	3
+DZ	32019	Sbaihi	El-Bayadh	32		33.4102	0.7385	3
+DZ	32019	Oum Zelfane	El-Bayadh	32		33.4102	0.7385	3
+DZ	32019	Ain El Orak	El-Bayadh	32		33.4102	0.7385	4
+DZ	32020	Arba Fougani	El-Bayadh	32		33.0132	0.1084	1
+DZ	32021	Bordj El May	El-Bayadh	32		33.0132	0.1084	1
+DZ	32022	Cheguig	El-Bayadh	32		33.0132	0.1084	1
+DZ	32022	Sidi Naceur	El-Bayadh	32		33.0132	0.1084	1
+DZ	32022	Bouzouleil	El-Bayadh	32		33.0132	0.1084	1
+DZ	32022	Sidi Abid	El-Bayadh	32		33.0132	0.1084	1
+DZ	32022	Sefira	El-Bayadh	32		33.0132	0.1084	1
+DZ	32022	Medsous	El-Bayadh	32		33.0132	0.1084	1
+DZ	32022	Oued El Kiad	El-Bayadh	32		33.0132	0.1084	1
+DZ	32022	Boughrara	El-Bayadh	32		33.0132	0.1084	1
+DZ	32022	Rahab	El-Bayadh	32		33.0132	0.1084	1
+DZ	32023	Maider	El-Bayadh	32		33.0132	0.1084	3
+DZ	32023	Ain Hachifa	El-Bayadh	32		33.0132	0.1084	3
+DZ	32023	Chellala El Gueblia	El-Bayadh	32		33.0132	0.1084	4
+DZ	32023	Hassi Belhachemi	El-Bayadh	32		33.0132	0.1084	3
+DZ	32024	Deghem	El-Bayadh	32		33.0132	0.1084	1
+DZ	32024	Deghima	El-Bayadh	32		33.0132	0.1084	1
+DZ	32025	Zaouiat Hadj Bahous	El-Bayadh	32		33.0132	0.1084	1
+DZ	32025	El Bnoud	El-Bayadh	32		33.0132	0.1084	1
+DZ	32026	Khodhor	El-Bayadh	32		33.0132	0.1084	1
+DZ	32026	El Mehara	El-Bayadh	32		33.0132	0.1084	1
+DZ	32026	Hassi Ben Hadjam	El-Bayadh	32		33.0132	0.1084	1
+DZ	32027	El Meghsel	El-Bayadh	32		33.0132	0.1084	1
+DZ	32027	Vieux Ksar	El-Bayadh	32		33.0132	0.1084	1
+DZ	32027	Souas	El-Bayadh	32		33.0132	0.1084	1
+DZ	32027	Krakda	El-Bayadh	32		33.0132	0.1084	1
+DZ	32028	Mosbah	El-Bayadh	32		33.0132	0.1084	1
+DZ	32029	Sidi Amar	El-Bayadh	32		33.0132	0.1084	1
+DZ	32029	Timendert	El-Bayadh	32		33.0132	0.1084	1
+DZ	32029	Ain Djedida	El-Bayadh	32		33.0132	0.1084	1
+DZ	32029	El Farch	El-Bayadh	32		33.0132	0.1084	1
+DZ	32029	El Messaid	El-Bayadh	32		33.0132	0.1084	1
+DZ	32030	Sidi Khelifa	El-Bayadh	32		33.7409	1.2372	1
+DZ	32031	Sidi Slimane	El-Bayadh	32		33.8333	1.7298	4
+DZ	32032	Sidi Tifour	El-Bayadh	32		33.7213	1.6866	4
+DZ	32032	Dir El Hassiane	El-Bayadh	32		33.7213	1.6866	3
+DZ	32033	Mehirtha	El-Bayadh	32		33.7569	1.2237	3
+DZ	32033	Massine	El-Bayadh	32		33.7569	1.2237	3
+DZ	32033	Oudei El Hgel	El-Bayadh	32		33.7569	1.2237	3
+DZ	32033	Bounadji	El-Bayadh	32		33.7569	1.2237	3
+DZ	32033	Chaaba El Bidah	El-Bayadh	32		33.7569	1.2237	3
+DZ	32033	Batane	El-Bayadh	32		33.7569	1.2237	3
+DZ	32033	Chahid Slimani Miloud	El-Bayadh	32		33.7569	1.2237	3
+DZ	32033	Hassi Regab	El-Bayadh	32		33.7569	1.2237	3
+DZ	32033	Kharouaa	El-Bayadh	32		33.7569	1.2237	3
+DZ	32033	Lighen	El-Bayadh	32		33.7569	1.2237	3
+DZ	32033	Lourakis	El-Bayadh	32		33.7569	1.2237	3
+DZ	32033	Tigazmine	El-Bayadh	32		33.7569	1.2237	3
+DZ	32033	Stitten	El-Bayadh	32		33.7569	1.2237	4
+DZ	32034	Tousmouline	El-Bayadh	32		33.6519	0.3086	4
+DZ	47000	Ourighnou	Ghardaia	47		32.5041	3.9099	1
+DZ	47000	Ghardaia Rp	Ghardaia	47		32.5041	3.9099	1
+DZ	47000	Sid El Hadj Messaoud	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Vieux Ksar	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Ouled Zid	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Belaid	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Hadab Bani	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	El Meniaa	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Ain Berrezouga	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Zouitel	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Badriane	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Timbouzid	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Ksar Belkacem	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Talhaia	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Taghit	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Ouled Aicha	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Hadeb Ben Arfa	Ghardaia	47		32.5041	3.9099	1
+DZ	47001	Ouled Fredj	Ghardaia	47		32.5041	3.9099	1
+DZ	47002	Merabtine	Ghardaia	47		32.2667	3.6333	3
+DZ	47002	Metlili El Djedida	Ghardaia	47		32.2667	3.6333	3
+DZ	47002	Chaabet Sid Cheikh	Ghardaia	47		32.2667	3.6333	3
+DZ	47002	Hassi El Abiodh	Ghardaia	47		32.2667	3.6333	3
+DZ	47002	Ouled Amar Ben Moussa	Ghardaia	47		32.2667	3.6333	3
+DZ	47002	Batha	Ghardaia	47		32.2667	3.6333	3
+DZ	47002	Metlili Chaamba	Ghardaia	47		32.2667	3.6333	4
+DZ	47003	Berriane	Ghardaia	47		32.8265	3.7669	4
+DZ	47003	Settafa	Ghardaia	47		32.8265	3.7669	3
+DZ	47003	Boudouaia	Ghardaia	47		32.8265	3.7669	3
+DZ	47003	Baba Saad	Ghardaia	47		32.8265	3.7669	3
+DZ	47003	Soudane	Ghardaia	47		32.8265	3.7669	3
+DZ	47003	Hamliat	Ghardaia	47		32.8265	3.7669	3
+DZ	47003	El Kebch	Ghardaia	47		32.8265	3.7669	3
+DZ	47004	Chaabet El Hamra	Ghardaia	47		32.5294	4.0664	3
+DZ	47004	Aghzou	Ghardaia	47		32.5294	4.0664	3
+DZ	47004	Saguiet El Ain	Ghardaia	47		32.5294	4.0664	3
+DZ	47004	Sidi Belkheir	Ghardaia	47		32.5294	4.0664	3
+DZ	47004	Saguiet Djennaya	Ghardaia	47		32.5294	4.0664	3
+DZ	47004	Ouled Zid	Ghardaia	47		32.5294	4.0664	3
+DZ	47004	Ouled Si M'Hamed	Ghardaia	47		32.5294	4.0664	3
+DZ	47004	Ouled Sidi Aissa	Ghardaia	47		32.5294	4.0664	3
+DZ	47004	Ouled Nail	Ghardaia	47		32.5294	4.0664	3
+DZ	47004	El Amiede	Ghardaia	47		32.5294	4.0664	3
+DZ	47004	Mermed	Ghardaia	47		32.5294	4.0664	3
+DZ	47004	Chaamba	Ghardaia	47		32.2667	3.6333	4
+DZ	47004	Guerrara	Ghardaia	47		32.7921	4.4995	4
+DZ	47005	Beni Isguen	Ghardaia	47		32.4748	3.7011	4
+DZ	47005	Tirichine	Ghardaia	47		32.4748	3.7011	3
+DZ	47005	N'Tissa	Ghardaia	47		32.4748	3.7011	3
+DZ	47005	Moumou	Ghardaia	47		32.4748	3.7011	3
+DZ	47005	Tafilalet	Ghardaia	47		32.4748	3.7011	3
+DZ	47005	Oudjoudjen	Ghardaia	47		32.4748	3.7011	3
+DZ	47005	Teriaki	Ghardaia	47		32.4748	3.7011	3
+DZ	47005	Chaaba	Ghardaia	47		32.4748	3.7011	3
+DZ	47005	Cite Ider	Ghardaia	47		32.4748	3.7011	3
+DZ	47005	Belvedere	Ghardaia	47		32.4748	3.7011	3
+DZ	47006	Ain Beida	Ghardaia	47		32.5041	3.9099	1
+DZ	47006	Nebka	Ghardaia	47		32.5041	3.9099	1
+DZ	47006	Hassi El Gara	Ghardaia	47		32.5041	3.9099	1
+DZ	47006	Saidat	Ghardaia	47		32.5041	3.9099	1
+DZ	47006	El Ouadja	Ghardaia	47		32.5041	3.9099	1
+DZ	47007	Gouifla	Ghardaia	47		32.3978	4.2254	3
+DZ	47007	Oued Noumer	Ghardaia	47		32.3978	4.2254	3
+DZ	47007	Hassi Nord	Ghardaia	47		32.3978	4.2254	3
+DZ	47007	Zelfana	Ghardaia	47		32.3978	4.2254	4
+DZ	47008	Bel Bachir	Ghardaia	47		32.5041	3.9099	1
+DZ	47008	Hafret El Abbes	Ghardaia	47		32.5041	3.9099	1
+DZ	47009	Chaabet Ennichene	Ghardaia	47		32.5041	3.9099	1
+DZ	47009	Bindjebline	Ghardaia	47		32.5041	3.9099	1
+DZ	47009	Bouchemdjane	Ghardaia	47		32.5041	3.9099	1
+DZ	47009	Benghanem	Ghardaia	47		32.5041	3.9099	1
+DZ	47009	Touzouz	Ghardaia	47		32.5041	3.9099	1
+DZ	47009	Lechbour	Ghardaia	47		32.5041	3.9099	1
+DZ	47009	Laadira	Ghardaia	47		32.5041	3.9099	1
+DZ	47010	Zouil	Ghardaia	47		32.3655	3.8285	1
+DZ	47010	Bounoura	Ghardaia	47		32.3655	3.8285	1
+DZ	47011	Daia Ben Dahoua	Ghardaia	47		32.3655	3.8285	1
+DZ	47012	Rezzag	Ghardaia	47		32.3655	3.8285	1
+DZ	47012	Ami Hamou	Ghardaia	47		32.3655	3.8285	1
+DZ	47012	El Atteuf	Ghardaia	47		32.3655	3.8285	1
+DZ	47012	Ksar Tahamrait	Ghardaia	47		32.3655	3.8285	1
+DZ	47012	Asedjelef	Ghardaia	47		32.3655	3.8285	1
+DZ	47012	Hai Smaoui Smail	Ghardaia	47		32.3655	3.8285	1
+DZ	47012	El Argoub	Ghardaia	47		32.3655	3.8285	1
+DZ	47013	El Hadika	Ghardaia	47		32.3655	3.8285	1
+DZ	47013	El Hariga	Ghardaia	47		32.3655	3.8285	1
+DZ	47014	Garat Ettaam	Ghardaia	47		32.3655	3.8285	3
+DZ	47014	Noumerat	Ghardaia	47		32.3655	3.8285	4
+DZ	47015	Guemgouma	Ghardaia	47		32.3655	3.8285	1
+DZ	47016	Sidi Abbaz 20 Aout 55	Ghardaia	47		32.3655	3.8285	1
+DZ	47017	Ben Smara	Ghardaia	47		32.3655	3.8285	1
+DZ	47017	Chaabet Bellaghmane	Ghardaia	47		32.3655	3.8285	1
+DZ	47017	Sidi Bougdema	Ghardaia	47		32.3655	3.8285	1
+DZ	47018	Guerrara 5 Juillet	Ghardaia	47		32.3655	3.8285	1
+DZ	47019	Guerrara Zone Industrielle	Ghardaia	47		32.3655	3.8285	1
+DZ	47020	El Madagh	Ghardaia	47		32.4889	3.6786	1
+DZ	47020	Hai El Moudjahdine	Ghardaia	47		32.4889	3.6786	1
+DZ	47021	Hassi F'Hel	Ghardaia	47		32.4889	3.6786	1
+DZ	47022	Kef Hammouda	Ghardaia	47		32.4889	3.6786	1
+DZ	47023	Mansoura	Ghardaia	47		32.4889	3.6786	1
+DZ	47023	Ain Loussig	Ghardaia	47		32.4889	3.6786	1
+DZ	47023	Hassi Etouil	Ghardaia	47		32.4889	3.6786	1
+DZ	47023	Mansoura Nouvelle	Ghardaia	47		32.4889	3.6786	1
+DZ	47023	Chouikhet	Ghardaia	47		32.4889	3.6786	1
+DZ	47024	Tichrihine	Ghardaia	47		32.4889	3.6786	3
+DZ	47024	Melika	Ghardaia	47		32.4889	3.6786	4
+DZ	47024	Ioumed	Ghardaia	47		32.4889	3.6786	3
+DZ	47025	Seb Seb	Ghardaia	47		32.4889	3.6786	1
+DZ	47026	Sidi M'Hamed	Ghardaia	47		32.4889	3.6786	1
+DZ	47027	Souareg	Ghardaia	47		32.4889	3.6786	1
+DZ	47028	Ghardaia 1er Nov 54	Ghardaia	47		32.4889	3.6786	1
+DZ	47028	Teniet El Makhzen	Ghardaia	47		32.4889	3.6786	1
+DZ	47029	Ghardaia Baissa Oualouane	Ghardaia	47		32.4889	3.6786	1
+DZ	47030	Gharadaia Colonel Lotfi	Ghardaia	47		32.4849	3.8708	1
+DZ	47031	Guerrara S'Hen	Ghardaia	47		32.4849	3.8708	1
+DZ	47800	Ghardaia Ctr	Ghardaia	47		32.4849	3.8708	1
+DZ	47801	Ghardaia Centre Cheques Postaux	Ghardaia	47		32.4849	3.8708	1

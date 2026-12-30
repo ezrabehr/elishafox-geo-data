@@ -1,0 +1,844 @@
+CA	V5K	Vancouver (North Hastings-Sunrise)	British Columbia	BC	Vancouver	49.2807	-123.0397	6
+CA	V5L	Vancouver (North Grandview-Woodlands)	British Columbia	BC	Vancouver	49.2795	-123.0667	6
+CA	V5M	Vancouver (South Hastings-Sunrise / North Renfrew-Collingwood)	British Columbia	BC	Vancouver	49.26	-123.0398	6
+CA	V5N	Vancouver (South Grandview-Woodlands / NE Kensington)	British Columbia	BC	Vancouver	49.2551	-123.0667	6
+CA	V5P	Vancouver (SE Kensington / Victoria-Fraserview)	British Columbia	BC	Vancouver	49.222	-123.0683	6
+CA	V5R	Vancouver (South Renfrew-Collingwood)	British Columbia	BC	Vancouver	49.2397	-123.0407	6
+CA	V5S	Vancouver (Killarney)	British Columbia	BC	Vancouver	49.2175	-123.038	6
+CA	V5T	Vancouver (East Mount Pleasant)	British Columbia	BC	Vancouver	49.262	-123.0923	6
+CA	V5V	Vancouver (West Kensington / NE Riley Park-Little Mountain)	British Columbia	BC	Vancouver	49.248	-123.0913	6
+CA	V5W	Vancouver (SE Riley Park-Little Mountain / SW Kensington / NE Oakridge / North Sunset)	British Columbia	BC	Vancouver	49.2327	-123.0917	6
+CA	V5X	Vancouver (SE Oakridge / East Marpole / South Sunset)	British Columbia	BC	Vancouver	49.2156	-123.0979	6
+CA	V5Y	Vancouver (West Mount Pleasant / West Riley Park-Little Mountain)	British Columbia	BC	Vancouver	49.2492	-123.1104	6
+CA	V5Z	Vancouver (East Fairview / South Cambie)	British Columbia	BC	Vancouver	49.2475	-123.121	6
+CA	V6A	Vancouver (Strathcona / Chinatown / Downtown Eastside)	British Columbia	BC	Vancouver	49.2779	-123.0908	1
+CA	V6B	Vancouver (NE Downtown / Harbour Centre / Gastown / Yaletown)	British Columbia	BC	Vancouver	49.2788	-123.1139	1
+CA	V6C	Vancouver (Waterfront / Coal Harbour / Canada Place)	British Columbia	BC	Vancouver	49.2866	-123.1158	5
+CA	V6E	Vancouver (South West End)	British Columbia	BC	Vancouver	49.2833	-123.1298	1
+CA	V6G	Vancouver (North West End / Stanley Park)	British Columbia	BC	Vancouver	49.299	-123.1408	1
+CA	V6H	Vancouver (West Fairview / Granville Island / NE Shaughnessy)	British Columbia	BC	Vancouver	49.2559	-123.1322	1
+CA	V6J	Vancouver (NW Shaughnessy / East Kitsilano / Quilchena)	British Columbia	BC	Vancouver	49.2603	-123.146	1
+CA	V6K	Vancouver (Central Kitsilano)	British Columbia	BC	Vancouver	49.2646	-123.1648	1
+CA	V6L	Vancouver (NW Arbutus Ridge)	British Columbia	BC	Vancouver	49.2497	-123.166	1
+CA	V6M	Vancouver (South Shaughnessy / NW Oakridge / NE Kerrisdale / SE Arbutus Ridge)	British Columbia	BC	Vancouver	49.2344	-123.1451	1
+CA	V6N	Vancouver (Dunbar-Southlands / Musqueam)	British Columbia	BC	Vancouver	49.2302	-123.189	1
+CA	V6P	Vancouver (SE Kerrisdale / SW Oakridge / West Marpole)	British Columbia	BC	Vancouver	49.2151	-123.1396	1
+CA	V6R	Vancouver (West Kitsilano / Jericho)	British Columbia	BC	Vancouver	49.2666	-123.1976	1
+CA	V6S	Vancouver (Chaldecutt / South University Endowment Lands)	British Columbia	BC	Vancouver	49.2491	-123.2088	1
+CA	V6T	Vancouver (UBC)	British Columbia	BC	Vancouver	49.4635	-122.822	1
+CA	V6Z	Vancouver (SW Downtown)	British Columbia	BC	Vancouver	49.2767	-123.13	5
+CA	V7G	North Vancouver Outer East	British Columbia	BC	Vancouver	49.3678	-122.9278	6
+CA	V7H	North Vancouver Inner East	British Columbia	BC	Vancouver	49.3551	-122.9802	6
+CA	V7J	North Vancouver East Central	British Columbia	BC	Vancouver	49.3622	-123.0178	6
+CA	V7K	North Vancouver North Central	British Columbia	BC	Vancouver	49.3597	-123.0377	6
+CA	V7L	North Vancouver South Central	British Columbia	BC	Vancouver	49.316	-123.0576	6
+CA	V7M	North Vancouver Southwest Central	British Columbia	BC	Vancouver	49.3222	-123.0834	6
+CA	V7N	North Vancouver Northwest Central	British Columbia	BC	Vancouver	49.35	-123.0679	6
+CA	V7P	North Vancouver Southwest	British Columbia	BC	Vancouver	49.322	-123.1149	6
+CA	V7R	North Vancouver Northwest	British Columbia	BC	Vancouver	49.3775	-123.0862	6
+CA	V7S	West Vancouver North	British Columbia	BC	Vancouver	49.3745	-123.1864	6
+CA	V7T	West Vancouver Southeast	British Columbia	BC	Vancouver	49.3322	-123.1417	6
+CA	V7V	West Vancouver South	British Columbia	BC	Vancouver	49.3397	-123.1912	6
+CA	V7W	West Vancouver West	British Columbia	BC	Vancouver	49.3615	-123.2627	6
+CA	V7X	Vancouver (Bentall Centre)	British Columbia	BC	Vancouver	49.2935	-123.1162	
+CA	V7Y	Vancouver (Pacific Centre)	British Columbia	BC	Vancouver	49.2819	-123.119	6
+CA	V0M	Harrison Lake Region (Agassiz)	British Columbia	BC		49.6346	-122.038	6
+CA	V0R	Central Island (Chemainus)	British Columbia	BC		49.027	-124.8461	6
+CA	V0S	Juan de Fuca Shore (Sooke)	British Columbia	BC		48.5432	-123.672	5
+CA	V0X	Similkameen (Hope)	British Columbia	BC		49.3688	-120.6569	6
+CA	V1M	Langley Township North	British Columbia	BC		49.1661	-122.5792	4
+CA	V2P	Chilliwack Central	British Columbia	BC	Chilliwack	49.1838	-121.9046	1
+CA	V2R	Chilliwack West	British Columbia	BC	Chilliwack	49.076	-121.9883	1
+CA	V2S	Abbotsford Southeast	British Columbia	BC	Abbotsford	49.0423	-122.2835	1
+CA	V2T	Abbotsford Southwest	British Columbia	BC	Abbotsford	49.0384	-122.3485	1
+CA	V2V	Mission East	British Columbia	BC		49.6463	-122.5047	1
+CA	V2W	Maple Ridge East	British Columbia	BC	Maple Ridge 	49.2068	-122.4851	1
+CA	V2X	Maple Ridge West	British Columbia	BC	Maple Ridge 	49.2196	-122.6164	1
+CA	V2Y	Langley Township Northwest	British Columbia	BC	Langley Township 	49.1285	-122.6236	1
+CA	V2Z	Langley Township Southwest	British Columbia	BC	Langley Township 	49.0483	-122.5997	1
+CA	V3A	Langley City	British Columbia	BC		49.0997	-122.6526	4
+CA	V3B	Port Coquitlam Central	British Columbia	BC	Port Coquitlam 	49.274	-122.7649	1
+CA	V3C	Port Coquitlam South	British Columbia	BC	Port Coquitlam 	49.2436	-122.7865	1
+CA	V3E	Port Coquitlam North	British Columbia	BC	Port Coquitlam 	49.3167	-122.7384	4
+CA	V3G	Abbotsford East	British Columbia	BC		49.0754	-122.178	1
+CA	V3H	Port Moody	British Columbia	BC		49.3231	-122.8626	4
+CA	V3J	Coquitlam North	British Columbia	BC	Coquitlam	49.265	-122.8716	1
+CA	V3K	Coquitlam South	British Columbia	BC	Coquitlam	49.2366	-122.8521	1
+CA	V3L	New Westminster Northeast	British Columbia	BC	New Westminster 	49.2201	-122.8998	1
+CA	V3M	New Westminster Southwest (Includes Annacis Island)	British Columbia	BC	New Westminster 	49.1886	-122.9384	1
+CA	V3N	Burnaby (East Big Bend / Stride Avenue / Edmonds / Cariboo-Armstrong)	British Columbia	BC		49.2275	-122.9301	1
+CA	V3R	Surrey North	British Columbia	BC	Surrey	49.1948	-122.8131	4
+CA	V3S	Surrey East	British Columbia	BC	Surrey	49.0791	-122.7553	1
+CA	V3T	Surrey Inner Northwest	British Columbia	BC	Surrey	49.1894	-122.8454	1
+CA	V3V	Surrey Outer Northwest	British Columbia	BC	Surrey	49.1889	-122.873	1
+CA	V3W	Surrey Upper West	British Columbia	BC	Surrey	49.141	-122.8569	1
+CA	V3X	Surrey Lower West	British Columbia	BC	Surrey	49.1067	-122.8576	1
+CA	V3Y	Pitt Meadows	British Columbia	BC		49.2212	-122.6896	4
+CA	V3Y 0H2	Pitt Meadows	British Columbia	BC		49.2213	-122.6936	
+CA	V3Z	Surrey	British Columbia	BC		49.1064	-122.8251	4
+CA	V4A	Surrey Southwest	British Columbia	BC	Surrey	49.0374	-122.8299	1
+CA	V4B	White Rock	British Columbia	BC		49.0259	-122.8058	4
+CA	V4C	Delta Northeast	British Columbia	BC	Delta	49.1551	-122.9124	1
+CA	V4E	Delta East	British Columbia	BC	Delta	49.1197	-122.9056	1
+CA	V4G	Delta East Central	British Columbia	BC	Delta	49.1464	-123.0137	5
+CA	V4K	Delta Central	British Columbia	BC	Delta	49.0986	-123.0318	1
+CA	V4L	Delta Southeast	British Columbia	BC	Delta	49.0418	-123.0591	5
+CA	V4M	Delta Southwest	British Columbia	BC	Delta	49.0331	-123.0877	1
+CA	V4N	Surrey Northeast	British Columbia	BC	Surrey	49.1707	-122.7326	1
+CA	V4P	Surrey South	British Columbia	BC	Surrey	49.0561	-122.8302	1
+CA	V4R	Maple Ridge Northwest	British Columbia	BC		49.2903	-122.5169	1
+CA	V4S	Mission West	British Columbia	BC		49.2528	-122.3574	1
+CA	V4W	Langley Township East	British Columbia	BC		49.0713	-122.4977	1
+CA	V4X	Abbotsford West	British Columbia	BC		49.0861	-122.4026	1
+CA	V4Z	Chilliwack East	British Columbia	BC		49.0787	-121.6098	1
+CA	V5A	Burnaby (Government Road / Lake City / SFU / Burnaby Mountain)	British Columbia	BC	Burnaby	49.264	-122.9369	6
+CA	V5B	Burnaby (Parkcrest-Aubrey / Ardingley-Sprott)	British Columbia	BC	Burnaby	49.2769	-122.9761	6
+CA	V5C	Burnaby (Burnaby Heights / Willingdon Heights / West Central Valley)	British Columbia	BC	Burnaby	49.274	-123.0074	6
+CA	V5E	Burnaby (Lakeview-Mayfield / Richmond Park / Kingsway-Beresford)	British Columbia	BC	Burnaby	49.2272	-122.9574	6
+CA	V5G	Burnaby (Cascade-Schou / Douglas-Gilpin)	British Columbia	BC	Burnaby	49.2478	-122.9938	6
+CA	V5H	Burnaby (Maywood / Marlborough / Oakalla / Windsor)	British Columbia	BC	Burnaby	49.2302	-122.9952	6
+CA	V5J	Burnaby (Suncrest / Sussex-Nelson / Clinton-Glenwood / West Big Bend)	British Columbia	BC	Burnaby	49.2038	-122.9921	6
+CA	V6V	Richmond Northeast	British Columbia	BC	Richmond	49.1853	-123.0386	1
+CA	V6W	Richmond Southeast	British Columbia	BC	Richmond	49.1534	-123.048	1
+CA	V6X	Richmond North	British Columbia	BC	Richmond	49.1836	-123.1168	4
+CA	V6Y	Richmond Central	British Columbia	BC	Richmond	49.17	-123.1368	1
+CA	V7A	Richmond South	British Columbia	BC	Richmond	49.1205	-123.1171	6
+CA	V7B	Richmond (Sea Island / YVR)	British Columbia	BC	Richmond	49.1988	-123.1799	6
+CA	V7C	Richmond West	British Columbia	BC	Richmond	49.1626	-123.1721	6
+CA	V7E	Richmond Southwest	British Columbia	BC	Richmond	49.1323	-123.1705	6
+CA	V8B	Squamish	British Columbia	BC		49.7002	-123.156	4
+CA	V8K	Saltspring Island	British Columbia	BC		48.8138	-123.4973	1
+CA	V8L	Sidney	British Columbia	BC		48.6496	-123.4026	4
+CA	V8M	Central Saanich	British Columbia	BC		48.5663	-123.4193	4
+CA	V8N	Saanich East	British Columbia	BC	Saanich	48.4765	-123.3145	1
+CA	V8P	Saanich Southeast	British Columbia	BC	Saanich	48.4583	-123.3325	1
+CA	V8R	Oak Bay North	British Columbia	BC	Oak Bay 	48.4496	-123.3026	4
+CA	V8S	Oak Bay South	British Columbia	BC	Oak Bay 	48.42	-123.3047	1
+CA	V8T	Victoria North	British Columbia	BC	Victoria	48.4392	-123.3566	4
+CA	V8V	Victoria South	British Columbia	BC	Victoria	48.4167	-123.365	1
+CA	V8W	Victoria Central British Columbia Provincial Government	British Columbia	BC	Victoria	48.4267	-123.3655	1
+CA	V8X	Saanich South	British Columbia	BC	Saanich	48.4777	-123.3658	1
+CA	V8Y	Saanich North	British Columbia	BC	Saanich	48.5247	-123.3745	1
+CA	V8Z	Saanich Central	British Columbia	BC	Saanich	48.4993	-123.4003	4
+CA	V9A	Esquimalt	British Columbia	BC		48.4496	-123.4193	4
+CA	V9B	Highlands	British Columbia	BC		48.4793	-123.5271	4
+CA	V9C	Metchosin	British Columbia	BC		48.3829	-123.5359	4
+CA	V9E	Saanich West	British Columbia	BC		48.5219	-123.453	1
+CA	V9G	Ladysmith	British Columbia	BC		48.9829	-123.8194	4
+CA	V9K	Qualicum Beach	British Columbia	BC		49.3468	-124.4361	4
+CA	V9L	Duncan	British Columbia	BC		48.7829	-123.7027	4
+CA	V9M	Comox	British Columbia	BC		49.6829	-124.9361	4
+CA	V9N	Courtenay Central	British Columbia	BC	Courtenay	49.6585	-124.9835	1
+CA	V9P	Parksville	British Columbia	BC		49.3163	-124.3194	4
+CA	V9R	Nanaimo South	British Columbia	BC	Nanaimo	49.1609	-123.9825	1
+CA	V9S	Nanaimo Central	British Columbia	BC	Nanaimo	49.1886	-123.963	1
+CA	V9T	Nanaimo North	British Columbia	BC	Nanaimo	49.2146	-124.02	4
+CA	V9V	Nanaimo Northwest	British Columbia	BC	Nanaimo	49.2391	-124.0227	1
+CA	V9X	Cedar	British Columbia	BC		49.0419	-123.979	1
+CA	V9Y	Port Alberni	British Columbia	BC		49.2413	-124.8028	4
+CA	V9Z	Sooke	British Columbia	BC		48.3746	-123.7276	4
+US	97004	Beavercreek	Oregon	OR	Clackamas	45.2597	-122.4751	4
+US	97009	Boring	Oregon	OR	Clackamas	45.4297	-122.3807	4
+US	97011	Brightwood	Oregon	OR	Clackamas	45.3652	-122.0036	4
+US	97013	Canby	Oregon	OR	Clackamas	45.2514	-122.6832	4
+US	97015	Clackamas	Oregon	OR	Clackamas	45.415	-122.52	4
+US	97017	Colton	Oregon	OR	Clackamas	45.1573	-122.4248	4
+US	97022	Eagle Creek	Oregon	OR	Clackamas	45.3582	-122.3381	4
+US	97023	Estacada	Oregon	OR	Clackamas	45.2872	-122.3259	4
+US	97027	Gladstone	Oregon	OR	Clackamas	45.3899	-122.5902	4
+US	97028	Government Camp	Oregon	OR	Clackamas	45.2972	-121.739	4
+US	97034	Lake Oswego	Oregon	OR	Clackamas	45.4093	-122.6847	4
+US	97035	Lake Oswego	Oregon	OR	Clackamas	45.4147	-122.7227	4
+US	97036	Marylhurst	Oregon	OR	Clackamas	45.4012	-122.6512	4
+US	97038	Molalla	Oregon	OR	Clackamas	45.1223	-122.5756	4
+US	97042	Mulino	Oregon	OR	Clackamas	45.213	-122.5351	4
+US	97045	Oregon City	Oregon	OR	Clackamas	45.3377	-122.57	4
+US	97049	Rhododendron	Oregon	OR	Clackamas	45.3465	-121.9151	4
+US	97055	Sandy	Oregon	OR	Clackamas	45.379	-122.223	4
+US	97067	Welches	Oregon	OR	Clackamas	45.3399	-121.9598	4
+US	97068	West Linn	Oregon	OR	Clackamas	45.3669	-122.648	4
+US	97070	Wilsonville	Oregon	OR	Clackamas	45.2986	-122.7699	4
+US	97089	Damascus	Oregon	OR	Clackamas	45.4176	-122.459	4
+US	97222	Portland	Oregon	OR	Clackamas	45.4373	-122.6147	4
+US	97267	Portland	Oregon	OR	Clackamas	45.4021	-122.6144	4
+US	97268	Portland	Oregon	OR	Clackamas	45.5235	-122.6762	4
+US	97269	Portland	Oregon	OR	Clackamas	45.5235	-122.6762	4
+US	97102	Arch Cape	Oregon	OR	Clatsop	45.8109	-123.963	4
+US	97103	Astoria	Oregon	OR	Clatsop	46.1558	-123.798	4
+US	97110	Cannon Beach	Oregon	OR	Clatsop	45.8918	-123.9615	4
+US	97121	Hammond	Oregon	OR	Clatsop	46.198	-123.9527	4
+US	97138	Seaside	Oregon	OR	Clatsop	45.9932	-123.9226	4
+US	97145	Tolovana Park	Oregon	OR	Clatsop	45.8663	-123.9595	4
+US	97146	Warrenton	Oregon	OR	Clatsop	46.145	-123.9254	4
+US	97016	Clatskanie	Oregon	OR	Columbia	46.0665	-123.2059	4
+US	97018	Columbia City	Oregon	OR	Columbia	45.8925	-122.8122	4
+US	97048	Rainier	Oregon	OR	Columbia	46.0646	-122.9671	4
+US	97051	Saint Helens	Oregon	OR	Columbia	45.8608	-122.8282	4
+US	97053	Warren	Oregon	OR	Columbia	45.826	-122.8634	4
+US	97054	Deer Island	Oregon	OR	Columbia	45.9356	-122.8985	4
+US	97056	Scappoose	Oregon	OR	Columbia	45.7655	-122.8928	4
+US	97064	Vernonia	Oregon	OR	Columbia	45.8573	-123.1967	4
+US	97812	Arlington	Oregon	OR	Gilliam	45.6664	-120.1971	4
+US	97823	Condon	Oregon	OR	Gilliam	45.2306	-120.1898	4
+US	97861	Mikkalo	Oregon	OR	Gilliam	45.4388	-120.2067	4
+US	97014	Cascade Locks	Oregon	OR	Hood River	45.671	-121.8686	4
+US	97031	Hood River	Oregon	OR	Hood River	45.6711	-121.5391	4
+US	97041	Mount Hood Parkdale	Oregon	OR	Hood River	45.4929	-121.5983	1
+US	97044	Odell	Oregon	OR	Hood River	45.6437	-121.5367	4
+US	97368	Otis	Oregon	OR	Lincoln	45.0138	-123.9332	4
+US	97002	Aurora	Oregon	OR	Marion	45.2284	-122.8039	4
+US	97020	Donald	Oregon	OR	Marion	45.2199	-122.8405	4
+US	97026	Gervais	Oregon	OR	Marion	45.1086	-122.8962	4
+US	97032	Hubbard	Oregon	OR	Marion	45.1823	-122.8079	4
+US	97071	Woodburn	Oregon	OR	Marion	45.1446	-122.8583	4
+US	97137	Saint Paul	Oregon	OR	Marion	45.196	-122.9674	4
+US	97362	Mount Angel	Oregon	OR	Marion	45.0737	-122.7856	4
+US	97010	Bridal Veil	Oregon	OR	Multnomah	45.583	-122.1011	4
+US	97019	Corbett	Oregon	OR	Multnomah	45.5221	-122.2417	4
+US	97024	Fairview	Oregon	OR	Multnomah	45.5473	-122.4414	4
+US	97030	Gresham	Oregon	OR	Multnomah	45.5154	-122.4203	4
+US	97060	Troutdale	Oregon	OR	Multnomah	45.5254	-122.3739	4
+US	97080	Gresham	Oregon	OR	Multnomah	45.4817	-122.4156	4
+US	97086	Happy Valley	Oregon	OR	Multnomah	45.4446	-122.5372	4
+US	97201	Portland	Oregon	OR	Multnomah	45.5078	-122.6897	4
+US	97202	Portland	Oregon	OR	Multnomah	45.484	-122.6365	4
+US	97203	Portland	Oregon	OR	Multnomah	45.5889	-122.7347	4
+US	97204	Portland	Oregon	OR	Multnomah	45.5181	-122.6745	4
+US	97205	Portland	Oregon	OR	Multnomah	45.5207	-122.6888	4
+US	97206	Portland	Oregon	OR	Multnomah	45.484	-122.5973	4
+US	97207	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97208	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97209	Portland	Oregon	OR	Multnomah	45.527	-122.6854	4
+US	97210	Portland	Oregon	OR	Multnomah	45.5303	-122.7033	4
+US	97211	Portland	Oregon	OR	Multnomah	45.5653	-122.6448	4
+US	97212	Portland	Oregon	OR	Multnomah	45.5441	-122.6423	4
+US	97213	Portland	Oregon	OR	Multnomah	45.5373	-122.5987	4
+US	97214	Portland	Oregon	OR	Multnomah	45.5142	-122.6364	4
+US	97215	Portland	Oregon	OR	Multnomah	45.5143	-122.599	4
+US	97216	Portland	Oregon	OR	Multnomah	45.5137	-122.5569	4
+US	97217	Portland	Oregon	OR	Multnomah	45.5742	-122.6842	4
+US	97218	Portland	Oregon	OR	Multnomah	45.56	-122.6001	4
+US	97219	Portland	Oregon	OR	Multnomah	45.458	-122.7074	4
+US	97220	Portland	Oregon	OR	Multnomah	45.5411	-122.5566	4
+US	97221	Portland	Oregon	OR	Multnomah	45.4918	-122.7267	4
+US	97227	Portland	Oregon	OR	Multnomah	45.5496	-122.6743	4
+US	97228	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97230	Portland	Oregon	OR	Multnomah	45.5472	-122.5001	4
+US	97231	Portland	Oregon	OR	Multnomah	45.6401	-122.838	4
+US	97232	Portland	Oregon	OR	Multnomah	45.5287	-122.6363	4
+US	97233	Portland	Oregon	OR	Multnomah	45.5142	-122.4985	4
+US	97236	Portland	Oregon	OR	Multnomah	45.4887	-122.5091	4
+US	97238	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97239	Portland	Oregon	OR	Multnomah	45.4983	-122.6913	4
+US	97240	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97242	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97250	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97251	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97252	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97253	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97254	Portland	Oregon	OR	Multnomah	45.5967	-122.5942	4
+US	97256	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97258	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97266	Portland	Oregon	OR	Multnomah	45.4762	-122.5596	4
+US	97280	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97282	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97283	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97286	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97290	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97292	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97293	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97294	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97296	Portland	Oregon	OR	Multnomah	45.5235	-122.6762	4
+US	97347	Grand Ronde	Oregon	OR	Polk	45.075	-123.6335	4
+US	97371	Rickreall	Oregon	OR	Polk	45.02	-123.2064	4
+US	97029	Grass Valley	Oregon	OR	Sherman	45.3013	-120.7478	4
+US	97033	Kent	Oregon	OR	Sherman	45.0838	-120.6649	4
+US	97039	Moro	Oregon	OR	Sherman	45.4853	-120.6957	4
+US	97050	Rufus	Oregon	OR	Sherman	45.6948	-120.7359	4
+US	97065	Wasco	Oregon	OR	Sherman	45.5974	-120.7304	4
+US	97107	Bay City	Oregon	OR	Tillamook	45.5197	-123.8761	4
+US	97108	Beaver	Oregon	OR	Tillamook	45.2767	-123.8234	4
+US	97112	Cloverdale	Oregon	OR	Tillamook	45.2858	-123.8356	4
+US	97118	Garibaldi	Oregon	OR	Tillamook	45.5626	-123.9001	4
+US	97122	Hebo	Oregon	OR	Tillamook	45.1768	-123.846	4
+US	97130	Manzanita	Oregon	OR	Tillamook	45.7184	-123.9351	4
+US	97131	Nehalem	Oregon	OR	Tillamook	45.7216	-123.9049	4
+US	97134	Oceanside	Oregon	OR	Tillamook	45.4549	-123.965	4
+US	97135	Pacific City	Oregon	OR	Tillamook	45.205	-123.959	4
+US	97136	Rockaway Beach	Oregon	OR	Tillamook	45.6134	-123.9429	4
+US	97141	Tillamook	Oregon	OR	Tillamook	45.4492	-123.8189	4
+US	97143	Netarts	Oregon	OR	Tillamook	45.434	-123.9458	4
+US	97147	Wheeler	Oregon	OR	Tillamook	45.6888	-123.8816	4
+US	97149	Neskowin	Oregon	OR	Tillamook	45.097	-123.9434	4
+US	97021	Dufur	Oregon	OR	Wasco	45.3913	-121.1432	4
+US	97037	Maupin	Oregon	OR	Wasco	45.0742	-121.2282	4
+US	97040	Mosier	Oregon	OR	Wasco	45.6508	-121.379	4
+US	97057	Shaniko	Oregon	OR	Wasco	45.0027	-120.75	4
+US	97058	The Dalles	Oregon	OR	Wasco	45.5995	-121.1905	4
+US	97063	Tygh Valley	Oregon	OR	Wasco	45.2229	-121.2927	4
+US	97003	Beaverton	Oregon	OR	Washington	45.5201	-122.8604	4
+US	97005	Beaverton	Oregon	OR	Washington	45.4963	-122.8001	4
+US	97006	Beaverton	Oregon	OR	Washington	45.5201	-122.8604	4
+US	97007	Beaverton	Oregon	OR	Washington	45.4505	-122.8652	4
+US	97008	Beaverton	Oregon	OR	Washington	45.456	-122.7996	4
+US	97062	Tualatin	Oregon	OR	Washington	45.3727	-122.7631	4
+US	97075	Beaverton	Oregon	OR	Washington	45.4871	-122.8037	4
+US	97076	Beaverton	Oregon	OR	Washington	45.4871	-122.8037	4
+US	97077	Beaverton	Oregon	OR	Washington	45.4871	-122.8037	4
+US	97078	Beaverton	Oregon	OR	Washington	45.452	-122.7893	4
+US	97079	Beaverton	Oregon	OR	Washington	45.452	-122.7893	4
+US	97106	Banks	Oregon	OR	Washington	45.6535	-123.121	4
+US	97109	Buxton	Oregon	OR	Washington	45.737	-123.2146	4
+US	97113	Cornelius	Oregon	OR	Washington	45.529	-123.0415	4
+US	97116	Forest Grove	Oregon	OR	Washington	45.5981	-123.1818	4
+US	97117	Gales Creek	Oregon	OR	Washington	45.5957	-123.234	4
+US	97119	Gaston	Oregon	OR	Washington	45.4427	-123.1666	4
+US	97123	Hillsboro	Oregon	OR	Washington	45.4984	-122.957	4
+US	97124	Hillsboro	Oregon	OR	Washington	45.5387	-122.9636	4
+US	97125	Manning	Oregon	OR	Washington	45.6648	-123.1637	4
+US	97129	Hillsboro	Oregon	OR	Washington	45.5387	-122.9636	4
+US	97133	North Plains	Oregon	OR	Washington	45.6686	-123.0281	4
+US	97140	Sherwood	Oregon	OR	Washington	45.3514	-122.8567	4
+US	97144	Timber	Oregon	OR	Washington	45.727	-123.3119	4
+US	97223	Portland	Oregon	OR	Washington	45.4403	-122.7793	4
+US	97224	Portland	Oregon	OR	Washington	45.4094	-122.8014	4
+US	97225	Portland	Oregon	OR	Washington	45.4985	-122.7787	4
+US	97229	Portland	Oregon	OR	Washington	45.5483	-122.8276	4
+US	97281	Portland	Oregon	OR	Washington	45.5235	-122.6762	4
+US	97291	Portland	Oregon	OR	Washington	45.5235	-122.6762	4
+US	97298	Portland	Oregon	OR	Washington	45.5235	-122.6762	4
+US	97101	Amity	Oregon	OR	Yamhill	45.1157	-123.1744	4
+US	97111	Carlton	Oregon	OR	Yamhill	45.2859	-123.1523	4
+US	97114	Dayton	Oregon	OR	Yamhill	45.1977	-123.0753	4
+US	97115	Dundee	Oregon	OR	Yamhill	45.2776	-123.0152	4
+US	97127	Lafayette	Oregon	OR	Yamhill	45.2466	-123.1114	4
+US	97128	Mcminnville	Oregon	OR	Yamhill	45.2097	-123.2043	4
+US	97132	Newberg	Oregon	OR	Yamhill	45.3099	-122.9685	4
+US	97148	Yamhill	Oregon	OR	Yamhill	45.335	-123.2036	4
+US	97378	Sheridan	Oregon	OR	Yamhill	45.0897	-123.4003	4
+US	97396	Willamina	Oregon	OR	Yamhill	45.0826	-123.5047	4
+US	98801	Wenatchee	Washington	WA	Chelan	47.4253	-120.3273	4
+US	98807	Wenatchee	Washington	WA	Chelan	47.4235	-120.3103	4
+US	98811	Ardenvoir	Washington	WA	Chelan	47.7373	-120.369	4
+US	98815	Cashmere	Washington	WA	Chelan	47.5173	-120.5033	4
+US	98816	Chelan	Washington	WA	Chelan	47.8483	-120.0273	4
+US	98821	Dryden	Washington	WA	Chelan	47.5412	-120.5609	4
+US	98822	Entiat	Washington	WA	Chelan	47.7057	-120.276	4
+US	98826	Leavenworth	Washington	WA	Chelan	47.6438	-120.6748	4
+US	98828	Malaga	Washington	WA	Chelan	47.3553	-120.2086	4
+US	98831	Manson	Washington	WA	Chelan	47.8958	-120.149	4
+US	98836	Monitor	Washington	WA	Chelan	47.4852	-120.4158	4
+US	98847	Peshastin	Washington	WA	Chelan	47.5458	-120.5961	4
+US	98852	Stehekin	Washington	WA	Chelan	48.3093	-120.6565	4
+US	98305	Beaver	Washington	WA	Clallam	48.0673	-124.3054	4
+US	98324	Carlsborg	Washington	WA	Clallam	48.0906	-123.1721	4
+US	98326	Clallam Bay	Washington	WA	Clallam	48.2255	-124.2015	4
+US	98331	Forks	Washington	WA	Clallam	47.9287	-124.3989	4
+US	98343	Joyce	Washington	WA	Clallam	48.1362	-123.7354	4
+US	98350	La Push	Washington	WA	Clallam	47.9052	-124.6261	4
+US	98357	Neah Bay	Washington	WA	Clallam	48.328	-124.6151	4
+US	98362	Port Angeles	Washington	WA	Clallam	48.1065	-123.4384	4
+US	98363	Port Angeles	Washington	WA	Clallam	48.0557	-123.9178	4
+US	98381	Sekiu	Washington	WA	Clallam	48.3032	-124.4685	4
+US	98382	Sequim	Washington	WA	Clallam	48.0881	-123.1198	4
+US	98601	Amboy	Washington	WA	Clark	45.9195	-122.4574	4
+US	98604	Battle Ground	Washington	WA	Clark	45.7907	-122.5318	4
+US	98606	Brush Prairie	Washington	WA	Clark	45.7304	-122.4843	4
+US	98607	Camas	Washington	WA	Clark	45.6058	-122.4142	4
+US	98622	Heisson	Washington	WA	Clark	45.8248	-122.4912	4
+US	98629	La Center	Washington	WA	Clark	45.8806	-122.624	4
+US	98642	Ridgefield	Washington	WA	Clark	45.7846	-122.6934	4
+US	98660	Vancouver	Washington	WA	Clark	45.6418	-122.6801	4
+US	98661	Vancouver	Washington	WA	Clark	45.6418	-122.6251	4
+US	98662	Vancouver	Washington	WA	Clark	45.6914	-122.5805	4
+US	98663	Vancouver	Washington	WA	Clark	45.6514	-122.6604	4
+US	98664	Vancouver	Washington	WA	Clark	45.6231	-122.5767	4
+US	98665	Vancouver	Washington	WA	Clark	45.6892	-122.6616	4
+US	98666	Vancouver	Washington	WA	Clark	45.6387	-122.6615	4
+US	98668	Vancouver	Washington	WA	Clark	45.6387	-122.6615	4
+US	98671	Washougal	Washington	WA	Clark	45.5959	-122.3104	4
+US	98675	Yacolt	Washington	WA	Clark	45.8622	-122.4275	4
+US	98682	Vancouver	Washington	WA	Clark	45.6644	-122.5212	4
+US	98683	Vancouver	Washington	WA	Clark	45.6032	-122.5133	4
+US	98684	Vancouver	Washington	WA	Clark	45.6359	-122.5155	4
+US	98685	Vancouver	Washington	WA	Clark	45.7162	-122.6899	4
+US	98686	Vancouver	Washington	WA	Clark	45.712	-122.6322	4
+US	98687	Vancouver	Washington	WA	Clark	45.6387	-122.6615	4
+US	98581	Ryderwood	Washington	WA	Cowlitz	46.3752	-123.0431	4
+US	98603	Ariel	Washington	WA	Cowlitz	45.9952	-122.4677	4
+US	98609	Carrolls	Washington	WA	Cowlitz	46.0715	-122.8648	4
+US	98611	Castle Rock	Washington	WA	Cowlitz	46.2783	-122.9139	4
+US	98616	Cougar	Washington	WA	Cowlitz	46.0515	-122.2995	4
+US	98625	Kalama	Washington	WA	Cowlitz	46.0112	-122.8166	4
+US	98626	Kelso	Washington	WA	Cowlitz	46.1485	-122.887	4
+US	98632	Longview	Washington	WA	Cowlitz	46.1514	-122.9634	4
+US	98645	Silverlake	Washington	WA	Cowlitz	46.3163	-122.7649	1
+US	98649	Toutle	Washington	WA	Cowlitz	46.2956	-122.6477	4
+US	98674	Woodland	Washington	WA	Cowlitz	45.9219	-122.7126	4
+US	98802	East Wenatchee	Washington	WA	Douglas	47.4186	-120.2731	4
+US	98843	Orondo	Washington	WA	Douglas	47.6969	-120.1721	4
+US	98850	Rock Island	Washington	WA	Douglas	47.3706	-120.1378	4
+US	98520	Aberdeen	Washington	WA	Grays Harbor	46.9843	-123.7963	4
+US	98526	Amanda Park	Washington	WA	Grays Harbor	47.4859	-123.9206	4
+US	98535	Copalis Beach	Washington	WA	Grays Harbor	47.1126	-124.1738	4
+US	98536	Copalis Crossing	Washington	WA	Grays Harbor	47.1591	-124.1352	4
+US	98537	Cosmopolis	Washington	WA	Grays Harbor	46.9538	-123.7739	4
+US	98541	Elma	Washington	WA	Grays Harbor	47.0058	-123.3997	4
+US	98547	Grayland	Washington	WA	Grays Harbor	46.8264	-124.094	4
+US	98550	Hoquiam	Washington	WA	Grays Harbor	46.9823	-123.8842	4
+US	98552	Humptulips	Washington	WA	Grays Harbor	47.3429	-123.9291	4
+US	98557	Mccleary	Washington	WA	Grays Harbor	47.0297	-123.273	4
+US	98559	Malone	Washington	WA	Grays Harbor	46.9589	-123.3268	4
+US	98562	Moclips	Washington	WA	Grays Harbor	47.2387	-124.2039	4
+US	98563	Montesano	Washington	WA	Grays Harbor	47.0901	-123.5006	4
+US	98566	Neilton	Washington	WA	Grays Harbor	47.3877	-123.8903	4
+US	98568	Oakville	Washington	WA	Grays Harbor	46.8434	-123.2493	4
+US	98569	Ocean Shores	Washington	WA	Grays Harbor	46.9737	-124.1563	4
+US	98571	Pacific Beach	Washington	WA	Grays Harbor	47.2195	-124.1915	4
+US	98575	Quinault	Washington	WA	Grays Harbor	47.4603	-123.8307	4
+US	98583	Satsop	Washington	WA	Grays Harbor	47.0022	-123.4836	4
+US	98587	Taholah	Washington	WA	Grays Harbor	47.3407	-124.2827	4
+US	98595	Westport	Washington	WA	Grays Harbor	46.8836	-124.1061	4
+US	98236	Clinton	Washington	WA	Island	47.9508	-122.3916	4
+US	98239	Coupeville	Washington	WA	Island	48.2189	-122.6823	4
+US	98249	Freeland	Washington	WA	Island	48.0342	-122.5641	4
+US	98253	Greenbank	Washington	WA	Island	48.1004	-122.5761	4
+US	98260	Langley	Washington	WA	Island	48.0187	-122.453	4
+US	98277	Oak Harbor	Washington	WA	Island	48.3151	-122.6374	4
+US	98278	Oak Harbor	Washington	WA	Island	48.3402	-122.6695	4
+US	98320	Brinnon	Washington	WA	Jefferson	47.6776	-122.9375	4
+US	98325	Chimacum	Washington	WA	Jefferson	47.9861	-122.7883	4
+US	98339	Port Hadlock	Washington	WA	Jefferson	48.0345	-122.7682	4
+US	98358	Nordland	Washington	WA	Jefferson	48.0432	-122.6926	4
+US	98365	Port Ludlow	Washington	WA	Jefferson	47.9222	-122.6896	4
+US	98368	Port Townsend	Washington	WA	Jefferson	48.104	-122.7945	4
+US	98376	Quilcene	Washington	WA	Jefferson	47.8324	-122.8583	4
+US	98001	Auburn	Washington	WA	King	47.3099	-122.2653	4
+US	98002	Auburn	Washington	WA	King	47.305	-122.2067	4
+US	98003	Federal Way	Washington	WA	King	47.3203	-122.3117	4
+US	98004	Bellevue	Washington	WA	King	47.6155	-122.2072	4
+US	98005	Bellevue	Washington	WA	King	47.615	-122.1663	4
+US	98006	Bellevue	Washington	WA	King	47.5614	-122.1552	4
+US	98007	Bellevue	Washington	WA	King	47.6174	-122.1426	4
+US	98008	Bellevue	Washington	WA	King	47.6115	-122.1162	4
+US	98009	Bellevue	Washington	WA	King	47.6104	-122.2007	4
+US	98010	Black Diamond	Washington	WA	King	47.3114	-122.0053	4
+US	98011	Bothell	Washington	WA	King	47.7497	-122.2159	4
+US	98013	Burton	Washington	WA	King	47.389	-122.4607	4
+US	98014	Carnation	Washington	WA	King	47.638	-121.9111	4
+US	98015	Bellevue	Washington	WA	King	47.6104	-122.2007	4
+US	98019	Duvall	Washington	WA	King	47.725	-121.9369	4
+US	98022	Enumclaw	Washington	WA	King	47.2665	-122.0314	4
+US	98023	Federal Way	Washington	WA	King	47.3104	-122.3612	4
+US	98024	Fall City	Washington	WA	King	47.5682	-121.8896	4
+US	98025	Hobart	Washington	WA	King	47.4218	-121.9729	4
+US	98027	Issaquah	Washington	WA	King	47.4974	-122.0107	4
+US	98028	Kenmore	Washington	WA	King	47.7542	-122.2475	4
+US	98029	Issaquah	Washington	WA	King	47.5585	-122.0055	4
+US	98030	Kent	Washington	WA	King	47.3866	-122.2109	4
+US	98031	Kent	Washington	WA	King	47.388	-122.1932	4
+US	98032	Kent	Washington	WA	King	47.3776	-122.2854	4
+US	98033	Kirkland	Washington	WA	King	47.6786	-122.1894	4
+US	98034	Kirkland	Washington	WA	King	47.7188	-122.1966	4
+US	98035	Kent	Washington	WA	King	47.3809	-122.2348	4
+US	98038	Maple Valley	Washington	WA	King	47.3845	-122.0574	4
+US	98039	Medina	Washington	WA	King	47.6269	-122.2314	4
+US	98040	Mercer Island	Washington	WA	King	47.5603	-122.2281	4
+US	98041	Bothell	Washington	WA	King	47.7623	-122.2054	4
+US	98042	Kent	Washington	WA	King	47.368	-122.1206	4
+US	98045	North Bend	Washington	WA	King	47.4755	-121.7571	4
+US	98047	Pacific	Washington	WA	King	47.2666	-122.2435	4
+US	98050	Preston	Washington	WA	King	47.536	-121.9312	4
+US	98051	Ravensdale	Washington	WA	King	47.3407	-121.8874	4
+US	98052	Redmond	Washington	WA	King	47.6718	-122.1232	4
+US	98053	Redmond	Washington	WA	King	47.6462	-122.0386	4
+US	98055	Renton	Washington	WA	King	47.4648	-122.2075	4
+US	98056	Renton	Washington	WA	King	47.5073	-122.1819	4
+US	98057	Renton	Washington	WA	King	47.4714	-122.2203	4
+US	98058	Renton	Washington	WA	King	47.4465	-122.1216	4
+US	98059	Renton	Washington	WA	King	47.5058	-122.1157	4
+US	98062	Seahurst	Washington	WA	King	47.4693	-122.3621	4
+US	98063	Federal Way	Washington	WA	King	47.3223	-122.3126	4
+US	98064	Kent	Washington	WA	King	47.3809	-122.2348	4
+US	98065	Snoqualmie	Washington	WA	King	47.5293	-121.8225	4
+US	98068	Snoqualmie Pass	Washington	WA	King	47.4452	-121.431	4
+US	98070	Vashon	Washington	WA	King	47.4259	-122.4644	4
+US	98071	Auburn	Washington	WA	King	47.3073	-122.2285	4
+US	98072	Woodinville	Washington	WA	King	47.7684	-122.1271	4
+US	98073	Redmond	Washington	WA	King	47.674	-122.1215	4
+US	98074	Sammamish	Washington	WA	King	47.6254	-122.0462	4
+US	98075	Sammamish	Washington	WA	King	47.5857	-122.0345	4
+US	98083	Kirkland	Washington	WA	King	47.6815	-122.2087	4
+US	98089	Kent	Washington	WA	King	47.3871	-122.2023	4
+US	98092	Auburn	Washington	WA	King	47.2884	-122.098	4
+US	98093	Federal Way	Washington	WA	King	47.311	-122.1138	4
+US	98101	Seattle	Washington	WA	King	47.6114	-122.3305	4
+US	98102	Seattle	Washington	WA	King	47.6302	-122.321	4
+US	98103	Seattle	Washington	WA	King	47.6733	-122.3426	4
+US	98104	Seattle	Washington	WA	King	47.6036	-122.3256	4
+US	98105	Seattle	Washington	WA	King	47.6633	-122.3022	4
+US	98106	Seattle	Washington	WA	King	47.5344	-122.3547	4
+US	98107	Seattle	Washington	WA	King	47.6701	-122.3763	4
+US	98108	Seattle	Washington	WA	King	47.5413	-122.3129	4
+US	98109	Seattle	Washington	WA	King	47.6339	-122.3476	4
+US	98111	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98112	Seattle	Washington	WA	King	47.6301	-122.2972	4
+US	98113	Seattle	Washington	WA	King	47.6716	-122.3411	4
+US	98114	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98115	Seattle	Washington	WA	King	47.6849	-122.2968	4
+US	98116	Seattle	Washington	WA	King	47.5746	-122.3934	4
+US	98117	Seattle	Washington	WA	King	47.6873	-122.3772	4
+US	98118	Seattle	Washington	WA	King	47.5412	-122.275	4
+US	98119	Seattle	Washington	WA	King	47.6379	-122.3643	4
+US	98121	Seattle	Washington	WA	King	47.6151	-122.3447	4
+US	98122	Seattle	Washington	WA	King	47.6116	-122.3056	4
+US	98124	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98125	Seattle	Washington	WA	King	47.717	-122.3015	4
+US	98126	Seattle	Washington	WA	King	47.5444	-122.3735	4
+US	98127	Seattle	Washington	WA	King	47.6063	-122.3308	4
+US	98129	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98131	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98133	Seattle	Washington	WA	King	47.7377	-122.3431	4
+US	98134	Seattle	Washington	WA	King	47.5903	-122.3263	4
+US	98136	Seattle	Washington	WA	King	47.5398	-122.3878	4
+US	98138	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98139	Seattle	Washington	WA	King	47.6473	-122.3999	4
+US	98141	Seattle	Washington	WA	King	47.6157	-122.3445	4
+US	98144	Seattle	Washington	WA	King	47.5846	-122.3005	4
+US	98145	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98146	Seattle	Washington	WA	King	47.4995	-122.3603	4
+US	98148	Seattle	Washington	WA	King	47.4441	-122.3249	4
+US	98154	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98155	Seattle	Washington	WA	King	47.7559	-122.3003	4
+US	98158	Seattle	Washington	WA	King	47.4497	-122.3076	4
+US	98160	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98161	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98164	Seattle	Washington	WA	King	47.606	-122.332	4
+US	98165	Seattle	Washington	WA	King	47.7161	-122.3004	4
+US	98166	Seattle	Washington	WA	King	47.4511	-122.353	4
+US	98168	Seattle	Washington	WA	King	47.4889	-122.3012	4
+US	98170	Seattle	Washington	WA	King	47.6096	-122.3317	4
+US	98174	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98175	Seattle	Washington	WA	King	47.7161	-122.3004	4
+US	98177	Seattle	Washington	WA	King	47.7467	-122.3686	4
+US	98178	Seattle	Washington	WA	King	47.4924	-122.2359	4
+US	98181	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98185	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98188	Seattle	Washington	WA	King	47.4483	-122.2731	4
+US	98190	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98191	Seattle	Washington	WA	King	47.6062	-122.3321	4
+US	98194	Seattle	Washington	WA	King	47.6024	-122.326	4
+US	98195	Seattle	Washington	WA	King	47.6564	-122.3048	4
+US	98198	Seattle	Washington	WA	King	47.3929	-122.3129	4
+US	98199	Seattle	Washington	WA	King	47.6488	-122.3964	4
+US	98224	Baring	Washington	WA	King	47.7671	-121.4814	4
+US	98288	Skykomish	Washington	WA	King	47.6922	-121.3713	4
+US	98061	Rollingbay	Washington	WA	Kitsap	47.6808	-122.5762	4
+US	98110	Bainbridge Island	Washington	WA	Kitsap	47.6478	-122.538	4
+US	98310	Bremerton	Washington	WA	Kitsap	47.6019	-122.6299	4
+US	98311	Bremerton	Washington	WA	Kitsap	47.6271	-122.6373	4
+US	98312	Bremerton	Washington	WA	Kitsap	47.5754	-122.6958	4
+US	98314	Bremerton	Washington	WA	Kitsap	47.5593	-122.6492	4
+US	98315	Silverdale	Washington	WA	Kitsap	47.692	-122.7161	4
+US	98322	Burley	Washington	WA	Kitsap	47.4179	-122.631	4
+US	98337	Bremerton	Washington	WA	Kitsap	47.5686	-122.6373	4
+US	98340	Hansville	Washington	WA	Kitsap	47.9061	-122.5655	4
+US	98342	Indianola	Washington	WA	Kitsap	47.7514	-122.5196	4
+US	98345	Keyport	Washington	WA	Kitsap	47.698	-122.6255	4
+US	98346	Kingston	Washington	WA	Kitsap	47.8108	-122.5255	4
+US	98353	Manchester	Washington	WA	Kitsap	47.5952	-122.6225	4
+US	98359	Olalla	Washington	WA	Kitsap	47.4241	-122.5745	4
+US	98364	Port Gamble	Washington	WA	Kitsap	47.8543	-122.5838	4
+US	98366	Port Orchard	Washington	WA	Kitsap	47.5427	-122.5871	4
+US	98367	Port Orchard	Washington	WA	Kitsap	47.4707	-122.651	4
+US	98370	Poulsbo	Washington	WA	Kitsap	47.7423	-122.6277	4
+US	98378	Retsil	Washington	WA	Kitsap	47.5459	-122.6112	4
+US	98380	Seabeck	Washington	WA	Kitsap	47.5913	-122.8686	4
+US	98383	Silverdale	Washington	WA	Kitsap	47.6621	-122.6981	4
+US	98384	South Colby	Washington	WA	Kitsap	47.5218	-122.5396	4
+US	98386	Southworth	Washington	WA	Kitsap	47.5104	-122.4991	4
+US	98392	Suquamish	Washington	WA	Kitsap	47.7343	-122.5573	4
+US	98393	Tracyton	Washington	WA	Kitsap	47.6267	-122.65	4
+US	98922	Cle Elum	Washington	WA	Kittitas	47.2063	-120.9685	4
+US	98925	Easton	Washington	WA	Kittitas	47.233	-121.1772	4
+US	98926	Ellensburg	Washington	WA	Kittitas	46.9996	-120.5163	4
+US	98934	Kittitas	Washington	WA	Kittitas	46.9806	-120.4163	4
+US	98940	Ronald	Washington	WA	Kittitas	47.2503	-121.0456	4
+US	98941	Roslyn	Washington	WA	Kittitas	47.2233	-121.0025	4
+US	98943	South Cle Elum	Washington	WA	Kittitas	47.1886	-120.9537	4
+US	98946	Thorp	Washington	WA	Kittitas	47.0679	-120.6712	4
+US	98602	Appleton	Washington	WA	Klickitat	45.8504	-121.3129	4
+US	98605	Bingen	Washington	WA	Klickitat	45.7751	-121.6328	4
+US	98613	Centerville	Washington	WA	Klickitat	45.7032	-120.946	1
+US	98617	Dallesport	Washington	WA	Klickitat	45.6327	-121.1717	4
+US	98619	Glenwood	Washington	WA	Klickitat	46.0071	-121.2885	4
+US	98620	Goldendale	Washington	WA	Klickitat	45.832	-120.813	4
+US	98623	Husum	Washington	WA	Klickitat	45.8076	-121.4877	4
+US	98628	Klickitat	Washington	WA	Klickitat	45.8171	-121.1526	4
+US	98635	Lyle	Washington	WA	Klickitat	45.745	-121.2501	4
+US	98650	Trout Lake	Washington	WA	Klickitat	45.9828	-121.5163	4
+US	98670	Wahkiacus	Washington	WA	Klickitat	45.859	-121.1409	4
+US	98672	White Salmon	Washington	WA	Klickitat	45.7551	-121.4795	4
+US	98673	Wishram	Washington	WA	Klickitat	45.6573	-120.9667	4
+US	99322	Bickleton	Washington	WA	Klickitat	45.9597	-120.1042	4
+US	99356	Roosevelt	Washington	WA	Klickitat	45.8514	-120.3543	4
+US	98336	Glenoma	Washington	WA	Lewis	46.5283	-122.099	4
+US	98355	Mineral	Washington	WA	Lewis	46.7096	-122.1861	4
+US	98356	Morton	Washington	WA	Lewis	46.5581	-122.2496	4
+US	98361	Packwood	Washington	WA	Lewis	46.65	-121.6553	4
+US	98377	Randle	Washington	WA	Lewis	46.5492	-121.8555	4
+US	98522	Adna	Washington	WA	Lewis	46.629	-123.0612	4
+US	98531	Centralia	Washington	WA	Lewis	46.7246	-122.9671	4
+US	98532	Chehalis	Washington	WA	Lewis	46.6382	-122.9658	4
+US	98533	Cinebar	Washington	WA	Lewis	46.5793	-122.5687	4
+US	98538	Curtis	Washington	WA	Lewis	46.4956	-123.1468	4
+US	98539	Doty	Washington	WA	Lewis	46.6378	-123.2804	4
+US	98542	Ethel	Washington	WA	Lewis	46.5321	-122.7404	4
+US	98544	Galvin	Washington	WA	Lewis	46.7423	-123.0271	4
+US	98564	Mossyrock	Washington	WA	Lewis	46.5131	-122.4789	4
+US	98565	Napavine	Washington	WA	Lewis	46.5745	-122.9082	4
+US	98570	Onalaska	Washington	WA	Lewis	46.573	-122.7075	4
+US	98572	Pe Ell	Washington	WA	Lewis	46.5829	-123.3147	4
+US	98582	Salkum	Washington	WA	Lewis	46.5321	-122.6259	4
+US	98585	Silver Creek	Washington	WA	Lewis	46.5491	-122.4757	4
+US	98591	Toledo	Washington	WA	Lewis	46.4396	-122.8266	4
+US	98593	Vader	Washington	WA	Lewis	46.3985	-122.9585	4
+US	98596	Winlock	Washington	WA	Lewis	46.494	-122.9158	4
+US	98524	Allyn	Washington	WA	Mason	47.3571	-122.8587	4
+US	98528	Belfair	Washington	WA	Mason	47.4325	-122.9289	4
+US	98546	Grapeview	Washington	WA	Mason	47.3273	-122.9163	4
+US	98548	Hoodsport	Washington	WA	Mason	47.4235	-123.1739	4
+US	98555	Lilliwaup	Washington	WA	Mason	47.5128	-123.0631	4
+US	98560	Matlock	Washington	WA	Mason	47.2636	-123.4412	4
+US	98584	Shelton	Washington	WA	Mason	47.2151	-123.1007	4
+US	98588	Tahuya	Washington	WA	Mason	47.4446	-123.0232	4
+US	98592	Union	Washington	WA	Mason	47.3368	-123.075	4
+US	98814	Carlton	Washington	WA	Okanogan	48.2526	-120.1055	4
+US	98833	Mazama	Washington	WA	Okanogan	48.5977	-120.388	4
+US	98834	Methow	Washington	WA	Okanogan	48.1171	-120.0891	4
+US	98856	Twisp	Washington	WA	Okanogan	48.3632	-120.135	4
+US	98862	Winthrop	Washington	WA	Okanogan	48.4756	-120.1805	4
+US	98527	Bay Center	Washington	WA	Pacific	46.6315	-123.9549	4
+US	98554	Lebam	Washington	WA	Pacific	46.5614	-123.5479	4
+US	98561	Menlo	Washington	WA	Pacific	46.6215	-123.6471	4
+US	98577	Raymond	Washington	WA	Pacific	46.671	-123.6929	4
+US	98586	South Bend	Washington	WA	Pacific	46.6544	-123.8203	4
+US	98590	Tokeland	Washington	WA	Pacific	46.7065	-123.9818	4
+US	98614	Chinook	Washington	WA	Pacific	46.2729	-123.9454	4
+US	98624	Ilwaco	Washington	WA	Pacific	46.3142	-124.0282	4
+US	98631	Long Beach	Washington	WA	Pacific	46.3774	-124.047	4
+US	98637	Nahcotta	Washington	WA	Pacific	46.4984	-124.0335	4
+US	98638	Naselle	Washington	WA	Pacific	46.3528	-123.8044	4
+US	98640	Ocean Park	Washington	WA	Pacific	46.5029	-124.0436	4
+US	98641	Oysterville	Washington	WA	Pacific	46.549	-124.0282	4
+US	98644	Seaview	Washington	WA	Pacific	46.3308	-124.0455	4
+US	98303	Anderson Island	Washington	WA	Pierce	47.1563	-122.7067	1
+US	98304	Ashford	Washington	WA	Pierce	46.7531	-121.9898	4
+US	98321	Buckley	Washington	WA	Pierce	47.1524	-122.0621	4
+US	98323	Carbonado	Washington	WA	Pierce	47.0802	-122.0513	4
+US	98327	Dupont	Washington	WA	Pierce	47.0968	-122.6312	4
+US	98328	Eatonville	Washington	WA	Pierce	46.8708	-122.2696	4
+US	98329	Gig Harbor	Washington	WA	Pierce	47.3786	-122.7	4
+US	98330	Elbe	Washington	WA	Pierce	46.7777	-122.2023	4
+US	98332	Gig Harbor	Washington	WA	Pierce	47.3607	-122.6001	4
+US	98333	Fox Island	Washington	WA	Pierce	47.248	-122.629	4
+US	98335	Gig Harbor	Washington	WA	Pierce	47.3002	-122.6084	4
+US	98338	Graham	Washington	WA	Pierce	47.0246	-122.2936	4
+US	98344	Kapowsin	Washington	WA	Pierce	46.9899	-122.2226	4
+US	98348	La Grande	Washington	WA	Pierce	46.8343	-122.3187	4
+US	98349	Lakebay	Washington	WA	Pierce	47.2886	-122.7776	4
+US	98351	Longbranch	Washington	WA	Pierce	47.2007	-122.7561	4
+US	98352	Sumner	Washington	WA	Pierce	47.0662	-122.1132	4
+US	98354	Milton	Washington	WA	Pierce	47.2483	-122.3155	4
+US	98360	Orting	Washington	WA	Pierce	47.0822	-122.186	4
+US	98371	Puyallup	Washington	WA	Pierce	47.1991	-122.3151	4
+US	98372	Puyallup	Washington	WA	Pierce	47.2042	-122.2734	4
+US	98373	Puyallup	Washington	WA	Pierce	47.1284	-122.3219	4
+US	98374	Puyallup	Washington	WA	Pierce	47.1424	-122.2652	4
+US	98375	Puyallup	Washington	WA	Pierce	47.1037	-122.3235	4
+US	98385	South Prairie	Washington	WA	Pierce	47.1383	-122.0968	4
+US	98387	Spanaway	Washington	WA	Pierce	47.0732	-122.3943	4
+US	98388	Steilacoom	Washington	WA	Pierce	47.1704	-122.5888	4
+US	98390	Sumner	Washington	WA	Pierce	47.2099	-122.228	4
+US	98391	Bonney Lake	Washington	WA	Pierce	47.143	-122.1644	4
+US	98394	Vaughn	Washington	WA	Pierce	47.3309	-122.7736	4
+US	98395	Wauna	Washington	WA	Pierce	47.379	-122.6426	4
+US	98396	Wilkeson	Washington	WA	Pierce	47.1095	-122.037	4
+US	98397	Longmire	Washington	WA	Pierce	46.7498	-121.8126	4
+US	98398	Paradise Inn	Washington	WA	Pierce	47.0662	-122.1132	1
+US	98401	Tacoma	Washington	WA	Pierce	47.2537	-122.4443	4
+US	98402	Tacoma	Washington	WA	Pierce	47.2545	-122.4405	4
+US	98403	Tacoma	Washington	WA	Pierce	47.2643	-122.4575	4
+US	98404	Tacoma	Washington	WA	Pierce	47.2113	-122.4126	4
+US	98405	Tacoma	Washington	WA	Pierce	47.2484	-122.4643	4
+US	98406	Tacoma	Washington	WA	Pierce	47.2632	-122.4993	4
+US	98407	Tacoma	Washington	WA	Pierce	47.2825	-122.5039	4
+US	98408	Tacoma	Washington	WA	Pierce	47.2073	-122.4444	4
+US	98409	Tacoma	Washington	WA	Pierce	47.2038	-122.4825	4
+US	98411	Tacoma	Washington	WA	Pierce	47.2529	-122.4443	4
+US	98412	Tacoma	Washington	WA	Pierce	47.2529	-122.4443	4
+US	98413	Tacoma	Washington	WA	Pierce	47.2529	-122.4443	4
+US	98415	Tacoma	Washington	WA	Pierce	47.2529	-122.4443	4
+US	98416	Tacoma	Washington	WA	Pierce	47.2646	-122.4821	4
+US	98417	Tacoma	Washington	WA	Pierce	47.2061	-122.4822	4
+US	98418	Tacoma	Washington	WA	Pierce	47.2232	-122.4465	4
+US	98419	Tacoma	Washington	WA	Pierce	47.2061	-122.4822	4
+US	98421	Tacoma	Washington	WA	Pierce	47.2664	-122.4015	4
+US	98422	Tacoma	Washington	WA	Pierce	47.2948	-122.3983	4
+US	98424	Tacoma	Washington	WA	Pierce	47.2325	-122.3594	4
+US	98430	Camp Murray	Washington	WA	Pierce	47.0662	-122.1132	1
+US	98431	Tacoma	Washington	WA	Pierce	47.2529	-122.4443	4
+US	98433	Tacoma	Washington	WA	Pierce	47.1125	-122.5891	4
+US	98438	Mcchord Afb	Washington	WA	Pierce	47.2258	-122.469	1
+US	98439	Lakewood	Washington	WA	Pierce	47.1287	-122.5103	4
+US	98443	Tacoma	Washington	WA	Pierce	47.2044	-122.3728	4
+US	98444	Tacoma	Washington	WA	Pierce	47.1464	-122.4572	4
+US	98445	Tacoma	Washington	WA	Pierce	47.1291	-122.4094	4
+US	98446	Tacoma	Washington	WA	Pierce	47.1285	-122.3736	4
+US	98447	Tacoma	Washington	WA	Pierce	47.1441	-122.4434	4
+US	98448	Tacoma	Washington	WA	Pierce	47.2061	-122.4822	4
+US	98464	Tacoma	Washington	WA	Pierce	47.2529	-122.4443	4
+US	98465	Tacoma	Washington	WA	Pierce	47.2491	-122.5273	4
+US	98466	Tacoma	Washington	WA	Pierce	47.228	-122.5396	4
+US	98467	University Place	Washington	WA	Pierce	47.2033	-122.5688	4
+US	98471	Tacoma	Washington	WA	Pierce	47.2529	-122.4443	4
+US	98481	Tacoma	Washington	WA	Pierce	47.2529	-122.4443	4
+US	98490	Tacoma	Washington	WA	Pierce	47.2061	-122.4822	4
+US	98493	Tacoma	Washington	WA	Pierce	47.2529	-122.4443	4
+US	98496	Lakewood	Washington	WA	Pierce	47.1666	-122.5089	4
+US	98497	Lakewood	Washington	WA	Pierce	47.1718	-122.5185	4
+US	98498	Lakewood	Washington	WA	Pierce	47.1591	-122.5485	4
+US	98499	Lakewood	Washington	WA	Pierce	47.1677	-122.5024	4
+US	98558	Mckenna	Washington	WA	Pierce	46.9348	-122.5565	4
+US	98580	Roy	Washington	WA	Pierce	46.956	-122.4483	4
+US	98222	Blakely Island	Washington	WA	San Juan	48.5618	-122.812	1
+US	98243	Deer Harbor	Washington	WA	San Juan	48.6201	-122.9999	4
+US	98245	Eastsound	Washington	WA	San Juan	48.6968	-122.9055	4
+US	98250	Friday Harbor	Washington	WA	San Juan	48.5454	-123.0947	4
+US	98261	Lopez Island	Washington	WA	San Juan	48.4988	-122.8743	1
+US	98279	Olga	Washington	WA	San Juan	48.6195	-122.8355	4
+US	98280	Orcas	Washington	WA	San Juan	48.5979	-122.9446	4
+US	98286	Shaw Island	Washington	WA	San Juan	48.5578	-122.9837	4
+US	98297	Waldron	Washington	WA	San Juan	48.6876	-123.0369	4
+US	98221	Anacortes	Washington	WA	Skagit	48.5004	-122.6309	4
+US	98232	Bow	Washington	WA	Skagit	48.562	-122.4134	4
+US	98233	Burlington	Washington	WA	Skagit	48.4786	-122.3345	4
+US	98235	Clearlake	Washington	WA	Skagit	48.4701	-122.2388	1
+US	98237	Concrete	Washington	WA	Skagit	48.531	-121.6643	4
+US	98238	Conway	Washington	WA	Skagit	48.34	-122.3456	4
+US	98255	Hamilton	Washington	WA	Skagit	48.5255	-121.9887	4
+US	98257	La Conner	Washington	WA	Skagit	48.4093	-122.5313	4
+US	98263	Lyman	Washington	WA	Skagit	48.5345	-122.0586	4
+US	98267	Marblemount	Washington	WA	Skagit	48.4435	-121.3163	4
+US	98273	Mount Vernon	Washington	WA	Skagit	48.4352	-122.2082	4
+US	98274	Mount Vernon	Washington	WA	Skagit	48.3643	-122.1403	4
+US	98283	Rockport	Washington	WA	Skagit	48.4704	-121.5554	4
+US	98284	Sedro Woolley	Washington	WA	Skagit	48.5274	-122.2329	4
+US	98610	Carson	Washington	WA	Skamania	45.7493	-121.8351	4
+US	98639	North Bonneville	Washington	WA	Skamania	45.6373	-121.9712	4
+US	98648	Stevenson	Washington	WA	Skamania	45.6882	-121.9093	4
+US	98651	Underwood	Washington	WA	Skamania	45.7409	-121.5974	4
+US	98012	Bothell	Washington	WA	Snohomish	47.8401	-122.1972	1
+US	98020	Edmonds	Washington	WA	Snohomish	47.8061	-122.3724	4
+US	98021	Bothell	Washington	WA	Snohomish	47.7918	-122.2243	1
+US	98026	Edmonds	Washington	WA	Snohomish	47.8353	-122.327	4
+US	98036	Lynnwood	Washington	WA	Snohomish	47.8049	-122.2855	4
+US	98037	Lynnwood	Washington	WA	Snohomish	47.8392	-122.2855	4
+US	98043	Mountlake Terrace	Washington	WA	Snohomish	47.7933	-122.3076	4
+US	98046	Lynnwood	Washington	WA	Snohomish	47.8209	-122.3151	4
+US	98077	Woodinville	Washington	WA	Snohomish	47.7529	-122.0582	4
+US	98082	Mill Creek	Washington	WA	Snohomish	47.8601	-122.2043	4
+US	98087	Lynnwood	Washington	WA	Snohomish	47.862	-122.2532	4
+US	98201	Everett	Washington	WA	Snohomish	47.9884	-122.2006	4
+US	98203	Everett	Washington	WA	Snohomish	47.9419	-122.2218	4
+US	98204	Everett	Washington	WA	Snohomish	47.9017	-122.2472	4
+US	98206	Everett	Washington	WA	Snohomish	47.8599	-122.2848	4
+US	98207	Everett	Washington	WA	Snohomish	47.979	-122.2021	4
+US	98208	Everett	Washington	WA	Snohomish	47.8948	-122.1987	4
+US	98213	Everett	Washington	WA	Snohomish	47.9451	-122.2269	4
+US	98223	Arlington	Washington	WA	Snohomish	48.1829	-122.1121	4
+US	98241	Darrington	Washington	WA	Snohomish	48.2395	-121.5892	4
+US	98251	Gold Bar	Washington	WA	Snohomish	47.8331	-121.6365	4
+US	98252	Granite Falls	Washington	WA	Snohomish	48.079	-121.9428	4
+US	98256	Index	Washington	WA	Snohomish	47.8118	-121.5497	4
+US	98258	Lake Stevens	Washington	WA	Snohomish	48.0171	-122.0672	4
+US	98259	North Lakewood	Washington	WA	Snohomish	48.152	-122.2074	4
+US	98270	Marysville	Washington	WA	Snohomish	48.0656	-122.1562	4
+US	98271	Marysville	Washington	WA	Snohomish	48.0966	-122.198	4
+US	98272	Monroe	Washington	WA	Snohomish	47.8585	-121.9474	4
+US	98275	Mukilteo	Washington	WA	Snohomish	47.9199	-122.3019	4
+US	98282	Camano Island	Washington	WA	Snohomish	48.1761	-122.521	1
+US	98287	Silvana	Washington	WA	Snohomish	48.2023	-122.2538	4
+US	98290	Snohomish	Washington	WA	Snohomish	47.8954	-122.0716	4
+US	98291	Snohomish	Washington	WA	Snohomish	47.9095	-122.0501	4
+US	98292	Stanwood	Washington	WA	Snohomish	48.2011	-122.378	4
+US	98293	Startup	Washington	WA	Snohomish	47.8703	-121.7685	4
+US	98294	Sultan	Washington	WA	Snohomish	47.8589	-121.7369	4
+US	98296	Snohomish	Washington	WA	Snohomish	47.8579	-122.092	4
+US	98501	Olympia	Washington	WA	Thurston	47.0129	-122.8763	4
+US	98502	Olympia	Washington	WA	Thurston	47.1043	-123.0552	4
+US	98503	Lacey	Washington	WA	Thurston	47.024	-122.7827	4
+US	98504	Olympia	Washington	WA	Thurston	47.0379	-122.9007	4
+US	98505	Olympia	Washington	WA	Thurston	47.0654	-122.9762	4
+US	98506	Olympia	Washington	WA	Thurston	47.1042	-122.87	4
+US	98507	Olympia	Washington	WA	Thurston	47.0379	-122.9007	4
+US	98508	Olympia	Washington	WA	Thurston	47.0379	-122.9007	4
+US	98509	Lacey	Washington	WA	Thurston	46.9781	-122.7024	4
+US	98511	Tumwater	Washington	WA	Thurston	46.9616	-123.0283	4
+US	98512	Olympia	Washington	WA	Thurston	46.9498	-123.0212	4
+US	98513	Olympia	Washington	WA	Thurston	46.9939	-122.743	4
+US	98516	Olympia	Washington	WA	Thurston	47.1126	-122.7794	4
+US	98530	Bucoda	Washington	WA	Thurston	46.7982	-122.8718	4
+US	98540	East Olympia	Washington	WA	Thurston	46.9781	-122.7024	4
+US	98556	Littlerock	Washington	WA	Thurston	46.9024	-123.017	4
+US	98576	Rainier	Washington	WA	Thurston	46.8829	-122.6795	4
+US	98579	Rochester	Washington	WA	Thurston	46.8193	-123.0406	4
+US	98589	Tenino	Washington	WA	Thurston	46.8641	-122.8493	4
+US	98597	Yelm	Washington	WA	Thurston	46.9206	-122.588	4
+US	98599	Olympia	Washington	WA	Thurston	47.0379	-122.9007	4
+US	98612	Cathlamet	Washington	WA	Wahkiakum	46.1954	-123.3627	4
+US	98621	Grays River	Washington	WA	Wahkiakum	46.3535	-123.5888	4
+US	98643	Rosburg	Washington	WA	Wahkiakum	46.3071	-123.6571	4
+US	98647	Skamokawa	Washington	WA	Wahkiakum	46.2952	-123.4332	4
+US	98220	Acme	Washington	WA	Whatcom	48.6752	-122.1914	4
+US	98225	Bellingham	Washington	WA	Whatcom	48.749	-122.4887	4
+US	98226	Bellingham	Washington	WA	Whatcom	48.7974	-122.4448	4
+US	98227	Bellingham	Washington	WA	Whatcom	48.7596	-122.4882	4
+US	98228	Bellingham	Washington	WA	Whatcom	48.7596	-122.4882	4
+US	98229	Bellingham	Washington	WA	Whatcom	48.6952	-122.4124	4
+US	98230	Blaine	Washington	WA	Whatcom	48.9636	-122.7323	4
+US	98231	Blaine	Washington	WA	Whatcom	48.9937	-122.7471	4
+US	98240	Custer	Washington	WA	Whatcom	48.9374	-122.6226	4
+US	98244	Deming	Washington	WA	Whatcom	48.8018	-122.0918	4
+US	98247	Everson	Washington	WA	Whatcom	48.9045	-122.3325	4
+US	98248	Ferndale	Washington	WA	Whatcom	48.8625	-122.5953	4
+US	98262	Lummi Island	Washington	WA	Whatcom	48.7128	-122.6823	4
+US	98264	Lynden	Washington	WA	Whatcom	48.9372	-122.4592	4
+US	98266	Maple Falls	Washington	WA	Whatcom	48.9533	-122.1283	4
+US	98276	Nooksack	Washington	WA	Whatcom	48.9276	-122.3215	4
+US	98281	Point Roberts	Washington	WA	Whatcom	48.9879	-123.0555	4
+US	98295	Sumas	Washington	WA	Whatcom	48.9708	-122.2074	4
+US	98901	Yakima	Washington	WA	Yakima	46.6021	-120.5059	4
+US	98902	Yakima	Washington	WA	Yakima	46.5934	-120.5311	4
+US	98903	Yakima	Washington	WA	Yakima	46.5445	-120.7444	4
+US	98904	Yakima	Washington	WA	Yakima	46.5645	-120.6947	4
+US	98907	Yakima	Washington	WA	Yakima	46.6288	-120.574	4
+US	98908	Yakima	Washington	WA	Yakima	46.6165	-120.7094	4
+US	98909	Yakima	Washington	WA	Yakima	46.6021	-120.5059	4
+US	98920	Brownstown	Washington	WA	Yakima	46.4043	-120.607	4
+US	98921	Buena	Washington	WA	Yakima	46.4287	-120.3134	4
+US	98923	Cowiche	Washington	WA	Yakima	46.6661	-120.7149	4
+US	98932	Granger	Washington	WA	Yakima	46.348	-120.1818	4
+US	98933	Harrah	Washington	WA	Yakima	46.4104	-120.5736	4
+US	98935	Mabton	Washington	WA	Yakima	46.2121	-120.0151	4
+US	98936	Moxee	Washington	WA	Yakima	46.5542	-120.3685	4
+US	98937	Naches	Washington	WA	Yakima	46.8058	-120.9921	4
+US	98938	Outlook	Washington	WA	Yakima	46.3525	-120.097	4
+US	98939	Parker	Washington	WA	Yakima	46.501	-120.4653	4
+US	98942	Selah	Washington	WA	Yakima	46.6767	-120.5408	4
+US	98944	Sunnyside	Washington	WA	Yakima	46.3213	-120.0126	4
+US	98947	Tieton	Washington	WA	Yakima	46.7063	-120.7473	4
+US	98948	Toppenish	Washington	WA	Yakima	46.3751	-120.3305	4
+US	98951	Wapato	Washington	WA	Yakima	46.4507	-120.4265	4
+US	98952	White Swan	Washington	WA	Yakima	46.3716	-120.7453	4
+US	98953	Zillah	Washington	WA	Yakima	46.4158	-120.2662	4

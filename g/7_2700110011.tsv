@@ -1,0 +1,828 @@
+JP	920-0000	Kanazawa Shi	Ishikawa Ken	15	Kanazawa Shi	36.5815	136.6396	
+JP	920-0001	Segimachi	Ishikawa Ken	15	Kanazawa Shi	36.6118	136.6707	
+JP	920-0002	Segi	Ishikawa Ken	15	Kanazawa Shi	36.5815	136.6396	
+JP	920-0003	Hikida	Ishikawa Ken	15	Kanazawa Shi	36.5815	136.6396	
+JP	920-0004	Hikidamachi	Ishikawa Ken	15	Kanazawa Shi	36.6034	136.676	
+JP	920-0005	Takayanagimachi	Ishikawa Ken	15	Kanazawa Shi	36.595	136.665	
+JP	920-0006	Miyabomachi	Ishikawa Ken	15	Kanazawa Shi	36.6048	136.6671	
+JP	920-0007	Tanakamachi	Ishikawa Ken	15	Kanazawa Shi	36.6044	136.6625	
+JP	920-0008	Imashomachi	Ishikawa Ken	15	Kanazawa Shi	36.6099	136.6646	
+JP	920-0011	Matsuderamachi	Ishikawa Ken	15	Kanazawa Shi	36.6064	136.6536	
+JP	920-0012	Isobemachi	Ishikawa Ken	15	Kanazawa Shi	36.597	136.6546	
+JP	920-0013	Okimachi	Ishikawa Ken	15	Kanazawa Shi	36.5915	136.655	
+JP	920-0014	Moroemachi	Ishikawa Ken	15	Kanazawa Shi	36.5974	136.6456	
+JP	920-0015	Moroemachi(Kamicho)	Ishikawa Ken	15	Kanazawa Shi	36.5914	136.6431	
+JP	920-0016	Moroemachi(Nakacho)	Ishikawa Ken	15	Kanazawa Shi	36.5914	136.6431	
+JP	920-0017	Moroemachi(Shimocho)	Ishikawa Ken	15	Kanazawa Shi	36.5914	136.6431	
+JP	920-0018	Mitsukuchimachi	Ishikawa Ken	15	Kanazawa Shi	36.608	136.6436	
+JP	920-0021	Nanatsuyamachi	Ishikawa Ken	15	Kanazawa Shi	36.5863	136.6516	
+JP	920-0022	Kitayasue	Ishikawa Ken	15	Kanazawa Shi	36.5858	136.6476	
+JP	920-0023	Kitayasuecho	Ishikawa Ken	15	Kanazawa Shi	36.5771	136.6471	
+JP	920-0024	Sainen	Ishikawa Ken	15	Kanazawa Shi	36.5866	136.6382	
+JP	920-0025	Ekinishihommachi	Ishikawa Ken	15	Kanazawa Shi	36.5828	136.6344	
+JP	920-0026	Sainemmachi	Ishikawa Ken	15	Kanazawa Shi	36.5916	136.631	
+JP	920-0027	Ekinishishimmachi	Ishikawa Ken	15	Kanazawa Shi	36.5921	136.6383	
+JP	920-0031	Hiroka	Ishikawa Ken	15	Kanazawa Shi	36.5789	136.6448	
+JP	920-0032	Hirokamachi	Ishikawa Ken	15	Kanazawa Shi	36.5758	136.646	
+JP	920-0033	Hiyoshimachi	Ishikawa Ken	15	Kanazawa Shi	36.5764	136.6464	
+JP	920-0034	Samegaicho	Ishikawa Ken	15	Kanazawa Shi	36.577	136.6431	
+JP	920-0035	Nakabashimachi	Ishikawa Ken	15	Kanazawa Shi	36.5753	136.6438	
+JP	920-0036	Motogikucho	Ishikawa Ken	15	Kanazawa Shi	36.5722	136.6421	
+JP	920-0041	Nagatahommachi	Ishikawa Ken	15	Kanazawa Shi	36.574	136.6387	
+JP	920-0042	Nagatamachi	Ishikawa Ken	15	Kanazawa Shi	36.5769	136.642	
+JP	920-0043	Nagata	Ishikawa Ken	15	Kanazawa Shi	36.5764	136.6395	
+JP	920-0044	Minamihirokamachi	Ishikawa Ken	15	Kanazawa Shi	36.572	136.6399	
+JP	920-0045	Mukonakamachi	Ishikawa Ken	15	Kanazawa Shi	36.5717	136.6395	
+JP	920-0046	Daiwamachi	Ishikawa Ken	15	Kanazawa Shi	36.5694	136.639	
+JP	920-0047	Mamedahommachi(Sonota)	Ishikawa Ken	15	Kanazawa Shi	36.5745	136.6403	
+JP	920-0051	Futakuchimachi	Ishikawa Ken	15	Kanazawa Shi	36.5767	136.6349	
+JP	920-0052	Yakushidomachi	Ishikawa Ken	15	Kanazawa Shi	36.5781	136.6292	
+JP	920-0053	Wakamiyamachi	Ishikawa Ken	15	Kanazawa Shi	36.5789	136.6321	
+JP	920-0054	Wakamiya	Ishikawa Ken	15	Kanazawa Shi	36.5815	136.6396	
+JP	920-0055	Kitamachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.6278	
+JP	920-0056	Izumomachi	Ishikawa Ken	15	Kanazawa Shi	36.5756	136.6257	
+JP	920-0057	Sakuradamachi	Ishikawa Ken	15	Kanazawa Shi	36.5755	136.6203	
+JP	920-0058	Shimenonakamachi	Ishikawa Ken	15	Kanazawa Shi	36.575	136.6168	
+JP	920-0059	Shimenomachi	Ishikawa Ken	15	Kanazawa Shi	36.5793	136.6114	
+JP	920-0061	Toiyamachi	Ishikawa Ken	15	Kanazawa Shi	36.5875	136.6291	
+JP	920-0062	Waridashimachi	Ishikawa Ken	15	Kanazawa Shi	36.6007	136.6404	
+JP	920-0063	Miuramachi	Ishikawa Ken	15	Kanazawa Shi	36.5977	136.6402	
+JP	920-0064	Minamishimbomachi	Ishikawa Ken	15	Kanazawa Shi	36.5974	136.6359	
+JP	920-0065	Futatsuyamachi	Ishikawa Ken	15	Kanazawa Shi	36.5888	136.629	
+JP	920-0067	Ninomiyamachi	Ishikawa Ken	15	Kanazawa Shi	36.5866	136.6288	
+JP	920-0068	Toita	Ishikawa Ken	15	Kanazawa Shi	36.5875	136.6291	
+JP	920-0069	Toitanishi	Ishikawa Ken	15	Kanazawa Shi	36.5875	136.6291	
+JP	920-0101	Togiyamachi	Ishikawa Ken	15	Kanazawa Shi	36.6437	136.7187	
+JP	920-0102	Kishigawamachi	Ishikawa Ken	15	Kanazawa Shi	36.6397	136.7117	
+JP	920-0103	Hanazonoyawatamachi	Ishikawa Ken	15	Kanazawa Shi	36.6319	136.7171	
+JP	920-0104	Shibomachi	Ishikawa Ken	15	Kanazawa Shi	36.6264	136.7175	
+JP	920-0104	Shibotakasakamachi	Ishikawa Ken	15	Kanazawa Shi	36.6264	136.7175	
+JP	920-0105	Tsukikagemachi	Ishikawa Ken	15	Kanazawa Shi	36.6292	136.714	
+JP	920-0106	Imamachi	Ishikawa Ken	15	Kanazawa Shi	36.6315	136.7052	
+JP	920-0107	Futsukaichimachi	Ishikawa Ken	15	Kanazawa Shi	36.6325	136.725	
+JP	920-0111	Asaokamachi	Ishikawa Ken	15	Kanazawa Shi	36.6384	136.7407	
+JP	920-0112	Enokiomachi	Ishikawa Ken	15	Kanazawa Shi	36.6333	136.7481	
+JP	920-0113	Tarawaramachi	Ishikawa Ken	15	Kanazawa Shi	36.6332	136.7596	
+JP	920-0114	Kagaasahimachi	Ishikawa Ken	15	Kanazawa Shi	36.6221	136.7556	
+JP	920-0115	Sennosugimachi	Ishikawa Ken	15	Kanazawa Shi	36.6269	136.7495	
+JP	920-0116	Jidaimachi	Ishikawa Ken	15	Kanazawa Shi	36.6239	136.7395	
+JP	920-0121	Kotomachi	Ishikawa Ken	15	Kanazawa Shi	36.6308	136.775	
+JP	920-0122	Uwadairamachi	Ishikawa Ken	15	Kanazawa Shi	36.6284	136.7779	
+JP	920-0123	Takishitamachi	Ishikawa Ken	15	Kanazawa Shi	36.6241	136.7809	
+JP	920-0124	Nakaomachi	Ishikawa Ken	15	Kanazawa Shi	36.6214	136.7771	
+JP	920-0125	Imaizumimachi	Ishikawa Ken	15	Kanazawa Shi	36.6186	136.7662	
+JP	920-0126	Asahimakimachi	Ishikawa Ken	15	Kanazawa Shi	36.6154	136.7582	
+JP	920-0127	Minamisengokumachi	Ishikawa Ken	15	Kanazawa Shi	36.6234	136.7699	
+JP	920-0128	Kitasengokumachi	Ishikawa Ken	15	Kanazawa Shi	36.6293	136.768	
+JP	920-0129	Kotosakamachi	Ishikawa Ken	15	Kanazawa Shi	36.6324	136.7678	
+JP	920-0131	Higashiharamachi	Ishikawa Ken	15	Kanazawa Shi	36.59	136.7844	
+JP	920-0132	Shimizudanimachi	Ishikawa Ken	15	Kanazawa Shi	36.5953	136.765	
+JP	920-0133	Horikirimachi	Ishikawa Ken	15	Kanazawa Shi	36.6043	136.76	
+JP	920-0134	Mageshiharamachi	Ishikawa Ken	15	Kanazawa Shi	36.6092	136.7621	
+JP	920-0135	Tsuchikoharamachi	Ishikawa Ken	15	Kanazawa Shi	36.6107	136.7696	
+JP	920-0136	Matsunemachi	Ishikawa Ken	15	Kanazawa Shi	36.616	136.7758	
+JP	920-0137	Takematamachi	Ishikawa Ken	15	Kanazawa Shi	36.6039	136.7785	
+JP	920-0141	Naoenomachi	Ishikawa Ken	15	Kanazawa Shi	36.5881	136.7595	
+JP	920-0142	Nonemmachi	Ishikawa Ken	15	Kanazawa Shi	36.5843	136.7542	
+JP	920-0143	Kitagatamachi	Ishikawa Ken	15	Kanazawa Shi	36.5841	136.7646	
+JP	920-0144	Kominemachi	Ishikawa Ken	15	Kanazawa Shi	36.5779	136.7601	
+JP	920-0145	Ichinosemachi	Ishikawa Ken	15	Kanazawa Shi	36.5762	136.7723	
+JP	920-0146	Yunokimachi	Ishikawa Ken	15	Kanazawa Shi	36.5677	136.7576	
+JP	920-0147	Fumuromachi	Ishikawa Ken	15	Kanazawa Shi	36.5704	136.7471	
+JP	920-0148	Makiyamamachi	Ishikawa Ken	15	Kanazawa Shi	36.5792	136.7486	
+JP	920-0151	Nashinokimachi	Ishikawa Ken	15	Kanazawa Shi	36.6026	136.7232	
+JP	920-0152	Narasemotomachi	Ishikawa Ken	15	Kanazawa Shi	36.6027	136.7283	
+JP	920-0153	Miyanomachi	Ishikawa Ken	15	Kanazawa Shi	36.5993	136.7439	
+JP	920-0154	Shobumachi	Ishikawa Ken	15	Kanazawa Shi	36.5931	136.7347	
+JP	920-0155	Takasakamachi	Ishikawa Ken	15	Kanazawa Shi	36.5955	136.7424	
+JP	920-0156	Furuyadanimachi	Ishikawa Ken	15	Kanazawa Shi	36.5908	136.7508	
+JP	920-0157	Kurumamachi	Ishikawa Ken	15	Kanazawa Shi	36.5854	136.7426	
+JP	920-0161	Tsuzumidomachi	Ishikawa Ken	15	Kanazawa Shi	36.6208	136.7468	
+JP	920-0162	Oikemachi	Ishikawa Ken	15	Kanazawa Shi	36.6111	136.7451	
+JP	920-0163	Kiriyamamachi	Ishikawa Ken	15	Kanazawa Shi	36.606	136.7359	
+JP	920-0164	Katatamachi	Ishikawa Ken	15	Kanazawa Shi	36.6095	136.7033	
+JP	920-0165	Fukatanimachi	Ishikawa Ken	15	Kanazawa Shi	36.6139	136.7156	
+JP	920-0166	Shiojimachi	Ishikawa Ken	15	Kanazawa Shi	36.6195	136.7224	
+JP	920-0167	Fukubatakemachi	Ishikawa Ken	15	Kanazawa Shi	36.617	136.7305	
+JP	920-0168	Konomachi	Ishikawa Ken	15	Kanazawa Shi	36.6139	136.7367	
+JP	920-0171	Iwademachi	Ishikawa Ken	15	Kanazawa Shi	36.6136	136.7025	
+JP	920-0172	Kawaraichimachi	Ishikawa Ken	15	Kanazawa Shi	36.6049	136.7083	
+JP	920-0173	Fudojimachi	Ishikawa Ken	15	Kanazawa Shi	36.607	136.7167	
+JP	920-0174	Yakushimachi	Ishikawa Ken	15	Kanazawa Shi	36.5889	136.7308	
+JP	920-0175	Kamiwakunamimachi	Ishikawa Ken	15	Kanazawa Shi	36.5846	136.7242	
+JP	920-0176	Shimowakunamimachi	Ishikawa Ken	15	Kanazawa Shi	36.5923	136.7113	
+JP	920-0177	Hokuyodai	Ishikawa Ken	15	Kanazawa Shi	36.5992	136.7135	
+JP	920-0178	Tsukiuramachi	Ishikawa Ken	15	Kanazawa Shi	36.6031	136.7007	
+JP	920-0192	Iwademachi	Ishikawa Ken	15	Kanazawa Shi	36.6098	136.7431	
+JP	920-0201	Mizuki	Ishikawa Ken	15	Kanazawa Shi	36.621	136.6496	
+JP	920-0201	Kigoshimachi(Mizukidanchi)	Ishikawa Ken	15	Kanazawa Shi	36.621	136.6496	
+JP	920-0202	Kigoshi	Ishikawa Ken	15	Kanazawa Shi	36.621	136.6496	
+JP	920-0203	Kigoshimachi(Sonota)	Ishikawa Ken	15	Kanazawa Shi	36.621	136.6496	
+JP	920-0204	Sendamachi	Ishikawa Ken	15	Kanazawa Shi	36.613	136.6591	
+JP	920-0205	Ouramachi	Ishikawa Ken	15	Kanazawa Shi	36.62	136.6542	
+JP	920-0206	Kitaderamachi	Ishikawa Ken	15	Kanazawa Shi	36.6124	136.6482	
+JP	920-0207	Suzakimachi	Ishikawa Ken	15	Kanazawa Shi	36.6248	136.6418	
+JP	920-0208	Kagatsumemachi	Ishikawa Ken	15	Kanazawa Shi	36.6281	136.6455	
+JP	920-0209	Higashikagatsumemachi	Ishikawa Ken	15	Kanazawa Shi	36.6275	136.6486	
+JP	920-0210	Okobatanishi	Ishikawa Ken	15	Kanazawa Shi	36.6185	136.6412	
+JP	920-0211	Minato	Ishikawa Ken	15	Kanazawa Shi	36.6185	136.6412	
+JP	920-0212	Kitamamachi	Ishikawa Ken	15	Kanazawa Shi	36.6239	136.6383	
+JP	920-0213	Okobatamachi	Ishikawa Ken	15	Kanazawa Shi	36.617	136.6412	
+JP	920-0214	Mitsuyamachi	Ishikawa Ken	15	Kanazawa Shi	36.6108	136.644	
+JP	920-0215	Yumitorimachi	Ishikawa Ken	15	Kanazawa Shi	36.611	136.6401	
+JP	920-0219	Katatsu	Ishikawa Ken	15	Kanazawa Shi	36.6299	136.6426	
+JP	920-0223	Tomizumachi	Ishikawa Ken	15	Kanazawa Shi	36.6085	136.62	
+JP	920-0224	Gorojimamachi	Ishikawa Ken	15	Kanazawa Shi	36.6175	136.6172	
+JP	920-0225	Onomachishimmachi	Ishikawa Ken	15	Kanazawa Shi	36.6288	136.6082	
+JP	920-0226	Awagasakimachi	Ishikawa Ken	15	Kanazawa Shi	36.6207	136.6253	
+JP	920-0227	Awagasakihamamachi	Ishikawa Ken	15	Kanazawa Shi	36.6344	136.6135	
+JP	920-0231	Onomachi(So.Ta.Nu.Yo.Re)	Ishikawa Ken	15	Kanazawa Shi	36.6204	136.6399	
+JP	920-0295	Ouramachi	Ishikawa Ken	15	Kanazawa Shi	36.6204	136.6399	
+JP	920-0311	Kanaiwa Kamihamamachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0312	Kanaiwa Matsumaemachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0313	Kanaiwa Hamamachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0314	Kanaiwa Ofunemachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0315	Kanaiwa Shimoderamachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0316	Kanaiwa Torimachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0317	Kanaiwa Shimohommachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0318	Kanaiwa Misoyacho	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0321	Kanaiwa Kaizenjimachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0322	Kanaiwa Imamachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0330	Kanaiwa Shincho	Ishikawa Ken	15	Kanazawa Shi	36.6047	136.6087	
+JP	920-0331	Onomachi(Sonota)	Ishikawa Ken	15	Kanazawa Shi	36.6047	136.6087	
+JP	920-0332	Muryojimachi	Ishikawa Ken	15	Kanazawa Shi	36.6044	136.6133	
+JP	920-0333	Muryoji	Ishikawa Ken	15	Kanazawa Shi	36.6047	136.6087	
+JP	920-0334	Katsuramachi	Ishikawa Ken	15	Kanazawa Shi	36.605	136.604	
+JP	920-0335	Kanaiwa Higashi	Ishikawa Ken	15	Kanazawa Shi	36.6047	136.6087	
+JP	920-0336	Kanaiwa Hommachi	Ishikawa Ken	15	Kanazawa Shi	36.6047	136.6087	
+JP	920-0337	Kanaiwa Nishi	Ishikawa Ken	15	Kanazawa Shi	36.6047	136.6087	
+JP	920-0338	Kanaiwa Kita	Ishikawa Ken	15	Kanazawa Shi	36.6047	136.6087	
+JP	920-0339	Kibikino	Ishikawa Ken	15	Kanazawa Shi	36.6047	136.6087	
+JP	920-0341	Jichumachi	Ishikawa Ken	15	Kanazawa Shi	36.5974	136.6027	
+JP	920-0342	Unedamachi	Ishikawa Ken	15	Kanazawa Shi	36.5931	136.6057	
+JP	920-0342	Unedanishi	Ishikawa Ken	15	Kanazawa Shi	36.5931	136.6057	
+JP	920-0343	Unedanaka	Ishikawa Ken	15	Kanazawa Shi	36.5934	136.6077	
+JP	920-0344	Unedahigashi	Ishikawa Ken	15	Kanazawa Shi	36.5934	136.6077	
+JP	920-0345	Fujie Kita	Ishikawa Ken	15	Kanazawa Shi	36.5934	136.6077	
+JP	920-0346	Fujie Minami	Ishikawa Ken	15	Kanazawa Shi	36.5934	136.6077	
+JP	920-0347	Matsumuramachi	Ishikawa Ken	15	Kanazawa Shi	36.5901	136.6165	
+JP	920-0348	Matsumura	Ishikawa Ken	15	Kanazawa Shi	36.5934	136.6077	
+JP	920-0351	Fushojimachi	Ishikawa Ken	15	Kanazawa Shi	36.5947	136.59	
+JP	920-0352	Kannondomachi	Ishikawa Ken	15	Kanazawa Shi	36.5903	136.6007	
+JP	920-0353	Akatsuchimachi	Ishikawa Ken	15	Kanazawa Shi	36.5834	136.5966	
+JP	920-0354	Futatsuderamachi	Ishikawa Ken	15	Kanazawa Shi	36.5831	136.6029	
+JP	920-0355	Wakahinomachi	Ishikawa Ken	15	Kanazawa Shi	36.5771	136.5982	
+JP	920-0356	Senkojimachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.585	
+JP	920-0357	Sakimorimachi	Ishikawa Ken	15	Kanazawa Shi	36.5879	136.5858	
+JP	920-0361	Fukurobatakemachi	Ishikawa Ken	15	Kanazawa Shi	36.5781	136.6046	
+JP	920-0362	Kobumachi	Ishikawa Ken	15	Kanazawa Shi	36.5715	136.6033	
+JP	920-0362	Kobumachi(Nishi)	Ishikawa Ken	15	Kanazawa Shi	36.5715	136.6033	
+JP	920-0362	Kobu	Ishikawa Ken	15	Kanazawa Shi	36.5715	136.6033	
+JP	920-0363	Kobumachi(Minami)	Ishikawa Ken	15	Kanazawa Shi	36.5704	136.6007	
+JP	920-0364	Matsushima	Ishikawa Ken	15	Kanazawa Shi	36.5693	136.6013	
+JP	920-0364	Matsushimamachi	Ishikawa Ken	15	Kanazawa Shi	36.5693	136.6013	
+JP	920-0365	Kaminomachi	Ishikawa Ken	15	Kanazawa Shi	36.5633	136.5979	
+JP	920-0366	Minamizukamachi	Ishikawa Ken	15	Kanazawa Shi	36.5675	136.5948	
+JP	920-0367	Kitazukamachi	Ishikawa Ken	15	Kanazawa Shi	36.5719	136.5964	
+JP	920-0368	Kamino	Ishikawa Ken	15	Kanazawa Shi	36.5704	136.6007	
+JP	920-0370	Kamiyasuhara	Ishikawa Ken	15	Kanazawa Shi	36.5636	136.5833	
+JP	920-0371	Shimoyasuharamachi	Ishikawa Ken	15	Kanazawa Shi	36.5769	136.5754	
+JP	920-0372	Toyohomachi	Ishikawa Ken	15	Kanazawa Shi	36.5739	136.5889	
+JP	920-0373	Midori	Ishikawa Ken	15	Kanazawa Shi	36.5636	136.5833	
+JP	920-0377	Utsugimachi	Ishikawa Ken	15	Kanazawa Shi	36.5676	136.5666	
+JP	920-0378	Inaho	Ishikawa Ken	15	Kanazawa Shi	36.5636	136.5833	
+JP	920-0381	Nakaya	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0383	Kobu	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0385	Matsushima	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0386	Kobu	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0387	Kannondomachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0388	Kannondomachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0392	Muryojimachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0393	Matsushima	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0395	Jinnocho	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0396	日成ビルド工業　株式会社	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0398	Muryojimachi	Ishikawa Ken	15	Kanazawa Shi	36.5825	136.5987	
+JP	920-0801	Kamiyachimachi	Ishikawa Ken	15	Kanazawa Shi	36.592	136.6956	
+JP	920-0802	Miikemachi	Ishikawa Ken	15	Kanazawa Shi	36.5935	136.6729	
+JP	920-0803	Jingujimachi	Ishikawa Ken	15	Kanazawa Shi	36.5887	136.6697	
+JP	920-0804	Naruwa	Ishikawa Ken	15	Kanazawa Shi	36.5864	136.6728	
+JP	920-0805	Koganemachi	Ishikawa Ken	15	Kanazawa Shi	36.5827	136.6712	
+JP	920-0806	Jinguji	Ishikawa Ken	15	Kanazawa Shi	36.5853	136.6677	
+JP	920-0807	Otomarumachi	Ishikawa Ken	15	Kanazawa Shi	36.5872	136.664	
+JP	920-0808	Miikeshimmachi	Ishikawa Ken	15	Kanazawa Shi	36.5988	136.6705	
+JP	920-0809	Miikesakaemachi	Ishikawa Ken	15	Kanazawa Shi	36.5964	136.671	
+JP	920-0811	Kosakamachi	Ishikawa Ken	15	Kanazawa Shi	36.5902	136.6782	
+JP	920-0812	Minamigoshomachi	Ishikawa Ken	15	Kanazawa Shi	36.5808	136.6818	
+JP	920-0813	Goshomachi	Ishikawa Ken	15	Kanazawa Shi	36.5843	136.6989	
+JP	920-0814	Naruwamachi	Ishikawa Ken	15	Kanazawa Shi	36.5815	136.6761	
+JP	920-0815	Naruwadai	Ishikawa Ken	15	Kanazawa Shi	36.5789	136.6799	
+JP	920-0816	Yamanoemachi	Ishikawa Ken	15	Kanazawa Shi	36.5781	136.6718	
+JP	920-0817	Kasugamachi	Ishikawa Ken	15	Kanazawa Shi	36.5831	136.6733	
+JP	920-0818	Ohimachi	Ishikawa Ken	15	Kanazawa Shi	36.5862	136.6763	
+JP	920-0821	Sannomachi	Ishikawa Ken	15	Kanazawa Shi	36.5767	136.6575	
+JP	920-0822	Higashinagaemachi	Ishikawa Ken	15	Kanazawa Shi	36.5681	136.6986	
+JP	920-0823	Yuhideramachi	Ishikawa Ken	15	Kanazawa Shi	36.5761	136.7167	
+JP	920-0824	Dendojimachi	Ishikawa Ken	15	Kanazawa Shi	36.5687	136.7172	
+JP	920-0825	Tsurubemachi	Ishikawa Ken	15	Kanazawa Shi	36.5675	136.7345	
+JP	920-0831	Higashiyama	Ishikawa Ken	15	Kanazawa Shi	36.574	136.6667	
+JP	920-0832	Utatsumachi	Ishikawa Ken	15	Kanazawa Shi	36.5735	136.6735	
+JP	920-0833	Suehiromachi	Ishikawa Ken	15	Kanazawa Shi	36.5711	136.6789	
+JP	920-0834	Tokiwamachi	Ishikawa Ken	15	Kanazawa Shi	36.5664	136.6744	
+JP	920-0835	Higashimikagemachi	Ishikawa Ken	15	Kanazawa Shi	36.5685	136.6758	
+JP	920-0836	Koraimachi	Ishikawa Ken	15	Kanazawa Shi	36.5717	136.6703	
+JP	920-0837	Uguisumachi	Ishikawa Ken	15	Kanazawa Shi	36.5733	136.6698	
+JP	920-0838	Kannommachi	Ishikawa Ken	15	Kanazawa Shi	36.574	136.6667	
+JP	920-0841	Asanohommachi	Ishikawa Ken	15	Kanazawa Shi	36.5865	136.6569	
+JP	920-0842	Motomachi	Ishikawa Ken	15	Kanazawa Shi	36.5806	136.6656	
+JP	920-0843	Moriyama	Ishikawa Ken	15	Kanazawa Shi	36.5782	136.6674	
+JP	920-0844	Kobashimachi	Ishikawa Ken	15	Kanazawa Shi	36.5784	136.6625	
+JP	920-0845	Hyotammachi	Ishikawa Ken	15	Kanazawa Shi	36.5776	136.6585	
+JP	920-0846	Shoeimachi	Ishikawa Ken	15	Kanazawa Shi	36.5795	136.6592	
+JP	920-0847	Horikawamachi	Ishikawa Ken	15	Kanazawa Shi	36.5806	136.6535	
+JP	920-0848	Kyomachi	Ishikawa Ken	15	Kanazawa Shi	36.5824	136.6566	
+JP	920-0849	Horikawashimmachi	Ishikawa Ken	15	Kanazawa Shi	36.5806	136.6508	
+JP	920-0851	Kasaichimachi	Ishikawa Ken	15	Kanazawa Shi	36.578	136.6551	
+JP	920-0852	Konohanamachi	Ishikawa Ken	15	Kanazawa Shi	36.5777	136.6517	
+JP	920-0853	Hommachi	Ishikawa Ken	15	Kanazawa Shi	36.5751	136.6508	
+JP	920-0854	Yasuecho	Ishikawa Ken	15	Kanazawa Shi	36.5743	136.655	
+JP	920-0855	Musashimachi	Ishikawa Ken	15	Kanazawa Shi	36.5718	136.6541	
+JP	920-0856	Showamachi	Ishikawa Ken	15	Kanazawa Shi	36.5749	136.647	
+JP	920-0857	Sujikaimachi	Ishikawa Ken	15	Kanazawa Shi	36.576	136.6463	
+JP	920-0858	Kinoshimbomachi	Ishikawa Ken	15	Kanazawa Shi	36.5783	136.6486	
+JP	920-0861	Sanjamachi	Ishikawa Ken	15	Kanazawa Shi	36.5712	136.6445	
+JP	920-0862	Hosai	Ishikawa Ken	15	Kanazawa Shi	36.5713	136.6484	
+JP	920-0863	Tamagawacho	Ishikawa Ken	15	Kanazawa Shi	36.5707	136.6513	
+JP	920-0864	Takaokamachi	Ishikawa Ken	15	Kanazawa Shi	36.5684	136.6527	
+JP	920-0865	Nagamachi	Ishikawa Ken	15	Kanazawa Shi	36.5654	136.649	
+JP	920-0866	Chuodorimachi	Ishikawa Ken	15	Kanazawa Shi	36.5634	136.6468	
+JP	920-0867	Nagadohe	Ishikawa Ken	15	Kanazawa Shi	36.5679	136.6445	
+JP	920-0868	Rokumaimachi	Ishikawa Ken	15	Kanazawa Shi	36.5735	136.6477	
+JP	920-0869	Kamitsutsumicho	Ishikawa Ken	15	Kanazawa Shi	36.5688	136.6545	
+JP	920-0901	Hikosomachi	Ishikawa Ken	15	Kanazawa Shi	36.5743	136.659	
+JP	920-0902	Owaricho	Ishikawa Ken	15	Kanazawa Shi	36.5713	136.6611	
+JP	920-0903	Bakuromachi	Ishikawa Ken	15	Kanazawa Shi	36.5711	136.6585	
+JP	920-0904	Shimoumicho	Ishikawa Ken	15	Kanazawa Shi	36.5716	136.6574	
+JP	920-0905	Kamiomicho	Ishikawa Ken	15	Kanazawa Shi	36.5711	136.6573	
+JP	920-0906	Jitsukemmachi	Ishikawa Ken	15	Kanazawa Shi	36.5704	136.6572	
+JP	920-0907	Aokusamachi	Ishikawa Ken	15	Kanazawa Shi	36.5715	136.6561	
+JP	920-0908	Kazuemachi	Ishikawa Ken	15	Kanazawa Shi	36.5723	136.6636	
+JP	920-0909	Fukuromachi	Ishikawa Ken	15	Kanazawa Shi	36.5724	136.6573	
+JP	920-0910	Shimoshincho	Ishikawa Ken	15	Kanazawa Shi	36.5718	136.6626	
+JP	920-0911	Hashibacho	Ishikawa Ken	15	Kanazawa Shi	36.5701	136.6652	
+JP	920-0912	Otemachi	Ishikawa Ken	15	Kanazawa Shi	36.5686	136.6625	
+JP	920-0913	Nishicho 3-Bancho	Ishikawa Ken	15	Kanazawa Shi	36.568	136.6592	
+JP	920-0914	Nishicho 4-Bancho	Ishikawa Ken	15	Kanazawa Shi	36.568	136.6592	
+JP	920-0915	Nishicho Yabunochidori	Ishikawa Ken	15	Kanazawa Shi	36.568	136.6592	
+JP	920-0916	Shimomatsubaracho	Ishikawa Ken	15	Kanazawa Shi	36.57	136.6555	
+JP	920-0917	Shimotsutsumicho	Ishikawa Ken	15	Kanazawa Shi	36.5709	136.6555	
+JP	920-0918	Oyamamachi	Ishikawa Ken	15	Kanazawa Shi	36.5674	136.6555	
+JP	920-0919	Minamicho	Ishikawa Ken	15	Kanazawa Shi	36.5664	136.6537	
+JP	920-0921	Zaimokucho	Ishikawa Ken	15	Kanazawa Shi	36.5676	136.669	
+JP	920-0922	Yokoyamamachi	Ishikawa Ken	15	Kanazawa Shi	36.5647	136.6705	
+JP	920-0923	Sakuramachi	Ishikawa Ken	15	Kanazawa Shi	36.5631	136.6761	
+JP	920-0926	Akatsukimachi	Ishikawa Ken	15	Kanazawa Shi	36.5629	136.6722	
+JP	920-0928	Namikimachi	Ishikawa Ken	15	Kanazawa Shi	36.5706	136.6662	
+JP	920-0931	Kenrokumotomachi	Ishikawa Ken	15	Kanazawa Shi	36.5662	136.6653	
+JP	920-0932	Koshomachi	Ishikawa Ken	15	Kanazawa Shi	36.564	136.6654	
+JP	920-0936	Kenrokumachi	Ishikawa Ken	15	Kanazawa Shi	36.563	136.6623	
+JP	920-0937	Marunochi	Ishikawa Ken	15	Kanazawa Shi	36.5661	136.6594	
+JP	920-0961	Korimbo	Ishikawa Ken	15	Kanazawa Shi	36.5642	136.6529	
+JP	920-1105	Tomuro Shimbo	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1118	Yuwaku Kawachimachi	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1119	Yuwaku Magarimachi	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1122	Yuwaku Arayamachi	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1124	Yuwaku Tagojimamachi	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1152	Tagami	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1154	Taiyogaoka	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1156	Tagaminosato	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1157	Tagamisakura	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1158	Asagiridai	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1161	Suzumidai	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1162	Suzumimachi	Ishikawa Ken	15	Kanazawa Shi	36.5625	136.6905	
+JP	920-1167	Morinosato	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1180	Taiyogaoka	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1181	Kanagawamachi	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1182	Tagamimachi	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1184	Morinosato	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1185	Tagamihommachi	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-1192	Kakumamachi	Ishikawa Ken	15	Kanazawa Shi	36.5639	136.6845	
+JP	920-3101	Saidamachi	Ishikawa Ken	15	Kanazawa Shi	36.6434	136.6882	
+JP	920-3102	Tadanawamachi	Ishikawa Ken	15	Kanazawa Shi	36.6306	136.6945	
+JP	920-3103	Koyo	Ishikawa Ken	15	Kanazawa Shi	36.6432	136.6859	
+JP	920-3104	Hattamachi Higashi	Ishikawa Ken	15	Kanazawa Shi	36.6432	136.6859	
+JP	920-3105	Hattamachi Nishi	Ishikawa Ken	15	Kanazawa Shi	36.6432	136.6859	
+JP	920-3106	Hattamachi	Ishikawa Ken	15	Kanazawa Shi	36.6357	136.6764	
+JP	920-3107	Konammachi	Ishikawa Ken	15	Kanazawa Shi	36.6632	136.6845	
+JP	920-3111	Umedamachi	Ishikawa Ken	15	Kanazawa Shi	36.624	136.7082	
+JP	920-3112	Kampojimachi	Ishikawa Ken	15	Kanazawa Shi	36.619	136.7044	
+JP	920-3113	Tsukazakimachi	Ishikawa Ken	15	Kanazawa Shi	36.6087	136.6969	
+JP	920-3114	Yoshiwaramachi	Ishikawa Ken	15	Kanazawa Shi	36.6076	136.6927	
+JP	920-3115	Mirokumachi	Ishikawa Ken	15	Kanazawa Shi	36.6139	136.6893	
+JP	920-3116	Minamimorimotomachi	Ishikawa Ken	15	Kanazawa Shi	36.6195	136.6935	
+JP	920-3117	Kitamorimotomachi	Ishikawa Ken	15	Kanazawa Shi	36.6248	136.697	
+JP	920-3121	Obamachi	Ishikawa Ken	15	Kanazawa Shi	36.6274	136.6767	
+JP	920-3122	Fukuhisamachi	Ishikawa Ken	15	Kanazawa Shi	36.6153	136.6778	
+JP	920-3123	Fukuhisahigashi	Ishikawa Ken	15	Kanazawa Shi	36.6191	136.6801	
+JP	920-3124	Araya	Ishikawa Ken	15	Kanazawa Shi	36.6191	136.6801	
+JP	920-3125	Arayamachi	Ishikawa Ken	15	Kanazawa Shi	36.6146	136.6857	
+JP	920-3126	Fukuhisa	Ishikawa Ken	15	Kanazawa Shi	36.6191	136.6801	
+JP	920-3131	Momosakamachi	Ishikawa Ken	15	Kanazawa Shi	36.6077	136.6863	
+JP	920-3132	Hokojimachi	Ishikawa Ken	15	Kanazawa Shi	36.6012	136.69	
+JP	920-3133	Yanagibashimachi	Ishikawa Ken	15	Kanazawa Shi	36.6012	136.6835	
+JP	920-3134	Kanaichimachi	Ishikawa Ken	15	Kanazawa Shi	36.6101	136.6815	
+JP	920-3135	Yokomakuramachi	Ishikawa Ken	15	Kanazawa Shi	36.6075	136.6786	
+JP	920-3198	Saidamachi	Ishikawa Ken	15	Kanazawa Shi	36.6225	136.6874	
+JP	920-8201	Kuratsukihigashi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8202	Seito	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8203	Kuratsuki	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8204	Tomizu	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8205	Otomo	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8213	Naoehigashi	Ishikawa Ken	15	Kanazawa Shi	36.6079	136.6324	
+JP	920-8214	Naoeminami	Ishikawa Ken	15	Kanazawa Shi	36.6079	136.6324	
+JP	920-8215	Naoenishi	Ishikawa Ken	15	Kanazawa Shi	36.6079	136.6324	
+JP	920-8216	Naoemachi	Ishikawa Ken	15	Kanazawa Shi	36.6051	136.6339	
+JP	920-8217	Chikaokamachi	Ishikawa Ken	15	Kanazawa Shi	36.6108	136.6309	
+JP	920-8218	Naoekita	Ishikawa Ken	15	Kanazawa Shi	36.6079	136.6324	
+JP	920-8221	Gokudemmachi	Ishikawa Ken	15	Kanazawa Shi	36.6064	136.6259	
+JP	920-8222	Otomomachi	Ishikawa Ken	15	Kanazawa Shi	36.6045	136.6272	
+JP	920-8501	Nakabashimachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8502	Toiyacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8503	Toiyacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8504	Toiyacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8505	Sainen	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8507	Sainen	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8508	Waridashimachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8509	Hirosaka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8510	Toiyacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8511	Odecho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8512	Sakuradamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8513	Sakuradamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8515	Toiyacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8516	Horikawashimmachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8517	Motogikucho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8518	Showamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8520	Kitayasue	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8521	Moroemachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8522	Seito	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8525	Wakamiyacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8530	Kuratsukihigashi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8531	Sainen	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8533	Sainen	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8535	Kitayasue	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8536	Hiroka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8537	Toiyacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8538	Hiroka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8539	Toiyacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8540	Sainen	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8541	Yamatomachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8543	Toiyacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8544	Sainen	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8550	Korimbo	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8551	Nagamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8552	Hosai	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8553	Kuratsuki	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8554	Takaokamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8555	Saiwaimachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8556	Hondamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8557	Hondamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8558	Korimbo	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8560	Hondamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8563	Tobiumecho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8565	Katamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8566	Hirosaka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8567	Tamagawacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8568	Chuodorimachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8570	Tamagawacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8573	Ekinishihommachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8575	Kuratsuki	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8577	Hirosaka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8580	Kuratsuki	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8583	Musashimachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8585	Saiwaimachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8586	Hirosaka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8587	Hommachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8588	Korimbo	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8601	Asanohommachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8602	Konohanamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8605	Hikosomachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8606	Asanohommachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8607	Jinguji	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8609	Naruwa	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8610	Okicho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8611	Asanohommachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8612	Naruwa	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8613	Shimenonakamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8614	Naoemachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8615	Yanagibashimachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8616	Kyomachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8619	Hikosomachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8620	Goshomachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8621	Kosakamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8622	Koganecho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8623	Asanohommachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8625	Kyomachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8626	Hiroka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8628	Toiyacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8630	Odecho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8631	Oyamacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8632	Kamitsutsumicho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8633	Minamimachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8637	Hiroka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8638	Ishibiki	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8639	Oyamacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8640	Takaramachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8641	Takaramachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8642	Takaokamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8644	Hiroka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8648	Sainen	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8650	Shimoishibikimachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8654	Ishibiki	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8655	Marunochi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8655	Marunochi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8655	Marunochi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8655	Marunochi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8655	Marunochi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8656	Kodateno	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8657	Naoemachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8658	Naoemachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8660	Kuratsukihigashi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8661	Hommachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8665	Kenrokumotomachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8666	Hiroka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8670	Hiroka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8671	Hondamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8674	Tamagawacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8676	Showamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8677	Hiroka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8678	Korimbo	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8681	澁谷工業　株式会社	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8685	Tamagawacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8686	Oyamacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8688	Takaokamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8701	Takaokamachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8707	Hiroka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8710	Minamimachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8711	Shimenomachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8718	Kamitsutsumicho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8719	Sainen	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8721	Hiroka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8728	Hikosomachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8729	Owaricho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8730	Kamitsutsumicho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8767	Minamimachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8777	Bakuromachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8777	Bakuromachi	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8793	Kamitsutsumicho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8794	Oyamacho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8795	Hirosaka	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8796	Kamitsutsumicho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8797	Kamitsutsumicho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8797	Kamitsutsumicho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	920-8797	Kamitsutsumicho	Ishikawa Ken	15	Kanazawa Shi	36.6073	136.6309	
+JP	921-8003	Tamabokomachi	Ishikawa Ken	15	Kanazawa Shi	36.5692	136.6217	
+JP	921-8004	Yonemarumachi	Ishikawa Ken	15	Kanazawa Shi	36.5688	136.6196	
+JP	921-8005	Magiramachi	Ishikawa Ken	15	Kanazawa Shi	36.5658	136.6103	
+JP	921-8006	Shinwamachi	Ishikawa Ken	15	Kanazawa Shi	36.5671	136.6119	
+JP	921-8011	Irie	Ishikawa Ken	15	Kanazawa Shi	36.5651	136.6336	
+JP	921-8012	Motoecho	Ishikawa Ken	15	Kanazawa Shi	36.5679	136.635	
+JP	921-8013	Shinkanda	Ishikawa Ken	15	Kanazawa Shi	36.5628	136.6316	
+JP	921-8014	Itoda	Ishikawa Ken	15	Kanazawa Shi	36.5651	136.6336	
+JP	921-8015	Toriki	Ishikawa Ken	15	Kanazawa Shi	36.5651	136.6336	
+JP	921-8016	Torikimachi	Ishikawa Ken	15	Kanazawa Shi	36.5633	136.6195	
+JP	921-8021	Mikagemachi	Ishikawa Ken	15	Kanazawa Shi	36.5641	136.6404	
+JP	920-0200	Uchinada Machi	Ishikawa Ken	15	Kahoku Gun 	36.621	136.6496	
+JP	920-0261	Muro	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	4
+JP	920-0262	Nishiaraya	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0263	Kosei	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0264	Miyasaka	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0265	Daigaku	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0266	Onebu	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	4
+JP	920-0267	Taiseidai	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0268	Hamanasu	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0269	Shirahodai	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0271	Tsurugaoka	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0272	Koyodai	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0273	Akashia	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0274	Mukaiawagasaki	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	4
+JP	920-0275	Asahigaoka	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0276	Midoridai	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0277	Chidoridai	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0292	内灘町役場	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	920-0293	金沢医科大学	Ishikawa Ken	15	Kahoku Gun 	36.6204	136.6399	
+JP	925-0044	Shimbomachi	Ishikawa Ken	15	Hakui Shi	36.8697	136.7715	
+JP	929-1300	Hodatsushimizu Cho	Ishikawa Ken	15	Hakui Gun 	36.8182	136.7876	
+JP	929-1301	Hodatsu	Ishikawa Ken	15	Hakui Gun 	36.7976	136.8164	4
+JP	929-1302	Yamazaki	Ishikawa Ken	15	Hakui Gun 	36.8119	136.7869	
+JP	929-1303	Kawara	Ishikawa Ken	15	Hakui Gun 	36.8181	136.7745	
+JP	929-1304	Minamiyoshita	Ishikawa Ken	15	Hakui Gun 	36.8255	136.7805	
+JP	929-1305	Takono	Ishikawa Ken	15	Hakui Gun 	36.8377	136.7799	
+JP	929-1311	Monzen	Ishikawa Ken	15	Hakui Gun 	36.8151	136.7682	
+JP	929-1312	Uwada	Ishikawa Ken	15	Hakui Gun 	36.81	136.7736	
+JP	929-1313	Azuma	Ishikawa Ken	15	Hakui Gun 	36.7913	136.7781	4
+JP	929-1314	Konyamachi	Ishikawa Ken	15	Hakui Gun 	36.7955	136.7691	
+JP	929-1315	Higashino	Ishikawa Ken	15	Hakui Gun 	36.7989	136.7774	
+JP	929-1316	Nakano	Ishikawa Ken	15	Hakui Gun 	36.8028	136.7737	
+JP	929-1321	Uwadade	Ishikawa Ken	15	Hakui Gun 	36.8102	136.76	
+JP	929-1322	Mikkamachi	Ishikawa Ken	15	Hakui Gun 	36.8029	136.7714	
+JP	929-1323	Otachi	Ishikawa Ken	15	Hakui Gun 	36.8045	136.7598	
+JP	929-1324	Masatomo	Ishikawa Ken	15	Hakui Gun 	36.7998	136.7606	
+JP	929-1325	Tsuboyama	Ishikawa Ken	15	Hakui Gun 	36.7917	136.7626	
+JP	929-1326	Fuyuno	Ishikawa Ken	15	Hakui Gun 	36.7962	136.7554	
+JP	929-1327	Morimoto	Ishikawa Ken	15	Hakui Gun 	36.7887	136.7562	
+JP	929-1331	Komedashi	Ishikawa Ken	15	Hakui Gun 	36.8156	136.7472	
+JP	929-1332	Kitakawashiri	Ishikawa Ken	15	Hakui Gun 	36.8054	136.7488	4
+JP	929-1333	Menden	Ishikawa Ken	15	Hakui Gun 	36.7946	136.7388	
+JP	929-1341	Shuku	Ishikawa Ken	15	Hakui Gun 	36.8399	136.7609	4
+JP	929-1342	Mugiu	Ishikawa Ken	15	Hakui Gun 	36.8323	136.7564	4
+JP	929-1343	Ogawa	Ishikawa Ken	15	Hakui Gun 	36.8211	136.7592	4
+JP	929-1344	Imahama	Ishikawa Ken	15	Hakui Gun 	36.8265	136.7531	4
+JP	929-1345	Imahamashin	Ishikawa Ken	15	Hakui Gun 	36.8301	136.7483	
+JP	929-1392	Ogawa	Ishikawa Ken	15	Hakui Gun 	36.8104	136.7668	
+JP	929-1393	Komedashi	Ishikawa Ken	15	Hakui Gun 	36.8104	136.7668	
+JP	929-1394	Imahama	Ishikawa Ken	15	Hakui Gun 	36.8104	136.7668	
+JP	929-1395	Shuku	Ishikawa Ken	15	Hakui Gun 	36.8104	136.7668	
+JP	929-1396	Shuku	Ishikawa Ken	15	Hakui Gun 	36.8104	136.7668	
+JP	929-1397	Ogawa	Ishikawa Ken	15	Hakui Gun 	36.8104	136.7668	
+JP	929-1401	Mukose	Ishikawa Ken	15	Hakui Gun 	36.8639	136.8332	4
+JP	929-1402	Hashiri	Ishikawa Ken	15	Hakui Gun 	36.8638	136.8677	
+JP	929-1402	Misago	Ishikawa Ken	15	Hakui Gun 	36.8638	136.8677	
+JP	929-1402	Shimizubara	Ishikawa Ken	15	Hakui Gun 	36.8638	136.8677	
+JP	929-1403	Shoshihara	Ishikawa Ken	15	Hakui Gun 	36.8366	136.8442	
+JP	929-1404	Hara	Ishikawa Ken	15	Hakui Gun 	36.8119	136.8334	4
+JP	929-1404	Shingu	Ishikawa Ken	15	Hakui Gun 	36.8119	136.8334	
+JP	929-1404	Tonokuma	Ishikawa Ken	15	Hakui Gun 	36.8119	136.8334	
+JP	929-1405	Hiratoko	Ishikawa Ken	15	Hakui Gun 	36.82	136.8059	
+JP	929-1405	Hijirikawa	Ishikawa Ken	15	Hakui Gun 	36.82	136.8059	
+JP	929-1405	Ebisaka	Ishikawa Ken	15	Hakui Gun 	36.82	136.8059	
+JP	929-1405	Hariyama	Ishikawa Ken	15	Hakui Gun 	36.82	136.8059	
+JP	929-1406	Ishisaka	Ishikawa Ken	15	Hakui Gun 	36.8497	136.827	
+JP	929-1406	Sanden	Ishikawa Ken	15	Hakui Gun 	36.8497	136.827	
+JP	929-1406	Sagarishi	Ishikawa Ken	15	Hakui Gun 	36.8497	136.827	
+JP	929-1411	Yanase	Ishikawa Ken	15	Hakui Gun 	36.8606	136.7746	
+JP	929-1412	Oginoshima	Ishikawa Ken	15	Hakui Gun 	36.856	136.7808	
+JP	929-1413	Oginoyachi	Ishikawa Ken	15	Hakui Gun 	36.8508	136.7904	
+JP	929-1414	Shikinami	Ishikawa Ken	15	Hakui Gun 	36.8536	136.7753	4
+JP	929-1415	Shikinami	Ishikawa Ken	15	Hakui Gun 	36.8457	136.7782	4
+JP	929-1416	Dehama	Ishikawa Ken	15	Hakui Gun 	36.8575	136.7587	
+JP	929-1423	Sugahara	Ishikawa Ken	15	Hakui Gun 	36.8743	136.8034	
+JP	929-1424	Yoshinoya	Ishikawa Ken	15	Hakui Gun 	36.8644	136.8078	
+JP	929-1425	Shio	Ishikawa Ken	15	Hakui Gun 	36.8632	136.7956	4
+JP	929-1426	Ogichi	Ishikawa Ken	15	Hakui Gun 	36.862	136.7884	
+JP	929-1492	Kora	Ishikawa Ken	15	Hakui Gun 	36.8484	136.8133	
+JP	929-1493	Suginoya	Ishikawa Ken	15	Hakui Gun 	36.8484	136.8133	
+JP	929-1494	Shikinami	Ishikawa Ken	15	Hakui Gun 	36.8484	136.8133	
+JP	939-0171	Sogo	Ishikawa Ken	15	Hakui Gun 	36.7693	136.8427	
+JP	929-1100	Kahoku Shi	Ishikawa Ken	15	Kahoku Shi	36.7436	136.7348	
+JP	929-1101	Yochi	Ishikawa Ken	15	Kahoku Shi	36.7483	136.7495	
+JP	929-1102	Uwadana	Ishikawa Ken	15	Kahoku Shi	36.7375	136.7461	
+JP	929-1103	Tani	Ishikawa Ken	15	Kahoku Shi	36.7387	136.728	
+JP	929-1104	Kasashima	Ishikawa Ken	15	Kahoku Shi	36.75	136.7312	
+JP	929-1105	Yokoyama	Ishikawa Ken	15	Kahoku Shi	36.7438	136.719	
+JP	929-1111	Kiya	Ishikawa Ken	15	Kahoku Shi	36.7215	136.7381	
+JP	929-1112	Tada	Ishikawa Ken	15	Kahoku Shi	36.7062	136.7319	
+JP	929-1113	Sashie	Ishikawa Ken	15	Kahoku Shi	36.7052	136.7196	
+JP	929-1114	Karugano	Ishikawa Ken	15	Kahoku Shi	36.7088	136.7133	
+JP	929-1115	Kamiyamada	Ishikawa Ken	15	Kahoku Shi	36.7135	136.7249	
+JP	929-1116	Shimoyamada	Ishikawa Ken	15	Kahoku Shi	36.7187	136.7244	
+JP	929-1117	Hachibuse	Ishikawa Ken	15	Kahoku Shi	36.7269	136.724	
+JP	929-1121	Uke	Ishikawa Ken	15	Kahoku Shi	36.7362	136.7136	
+JP	929-1122	Nanakubo	Ishikawa Ken	15	Kahoku Shi	36.7279	136.711	
+JP	929-1123	Mori	Ishikawa Ken	15	Kahoku Shi	36.7151	136.709	
+JP	929-1125	Unoke	Ishikawa Ken	15	Kahoku Shi	36.7197	136.7034	
+JP	929-1126	Uchihisumi	Ishikawa Ken	15	Kahoku Shi	36.706	136.7005	
+JP	929-1127	Osaki	Ishikawa Ken	15	Kahoku Shi	36.7037	136.6819	
+JP	929-1171	Kizu	Ishikawa Ken	15	Kahoku Shi	36.7479	136.7073	
+JP	929-1172	Matsuhama	Ishikawa Ken	15	Kahoku Shi	36.7434	136.7037	
+JP	929-1173	Tozuka	Ishikawa Ken	15	Kahoku Shi	36.7376	136.7	
+JP	929-1174	Hamakita	Ishikawa Ken	15	Kahoku Shi	36.7324	136.6974	
+JP	929-1175	Akihama	Ishikawa Ken	15	Kahoku Shi	36.729	136.6961	
+JP	929-1176	Sotohisumi	Ishikawa Ken	15	Kahoku Shi	36.725	136.694	
+JP	929-1177	Shiro	Ishikawa Ken	15	Kahoku Shi	36.7169	136.6881	
+JP	929-1192	Unoke	Ishikawa Ken	15	Kahoku Shi	36.7271	136.715	
+JP	929-1193	Hamakita	Ishikawa Ken	15	Kahoku Shi	36.7271	136.715	
+JP	929-1195	Unoke	Ishikawa Ken	15	Kahoku Shi	36.7271	136.715	
+JP	929-1196	Kasashima	Ishikawa Ken	15	Kahoku Shi	36.7271	136.715	
+JP	929-1198	Uchihisumi	Ishikawa Ken	15	Kahoku Shi	36.7271	136.715	
+JP	929-1201	Nodera	Ishikawa Ken	15	Kahoku Shi	36.7837	136.7725	
+JP	929-1202	Hachino	Ishikawa Ken	15	Kahoku Shi	36.7752	136.7844	
+JP	929-1203	Kurogawa	Ishikawa Ken	15	Kahoku Shi	36.7715	136.7651	
+JP	929-1204	Miuchi	Ishikawa Ken	15	Kahoku Shi	36.7615	136.7698	
+JP	929-1205	Wakamidori	Ishikawa Ken	15	Kahoku Shi	36.7608	136.7536	
+JP	929-1206	Gannyo	Ishikawa Ken	15	Kahoku Shi	36.7675	136.7904	
+JP	929-1207	Natsuguri	Ishikawa Ken	15	Kahoku Shi	36.7745	136.7512	
+JP	929-1208	Setomachi	Ishikawa Ken	15	Kahoku Shi	36.7807	136.7542	
+JP	929-1210	Gakuendai	Ishikawa Ken	15	Kahoku Shi	36.7743	136.7335	
+JP	929-1211	Futatsuya	Ishikawa Ken	15	Kahoku Shi	36.7876	136.7359	
+JP	929-1212	Nakanuma	Ishikawa Ken	15	Kahoku Shi	36.7816	136.7354	
+JP	929-1213	Nagaramachi	Ishikawa Ken	15	Kahoku Shi	36.7724	136.7412	
+JP	929-1214	Uchitakamatsu	Ishikawa Ken	15	Kahoku Shi	36.763	136.7362	
+JP	929-1215	Takamatsu	Ishikawa Ken	15	Kahoku Shi	36.7669	136.7188	
+JP	929-1287	Takamatsu	Ishikawa Ken	15	Kahoku Shi	36.773	136.753	
+JP	929-1292	Takamatsu	Ishikawa Ken	15	Kahoku Shi	36.773	136.753	
+JP	929-1293	Uchitakamatsu	Ishikawa Ken	15	Kahoku Shi	36.773	136.753	
+JP	939-0101	Fukuokamachi Akamaru	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0102	Fukuokamachi Mikkaichi	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0103	Fukuokamachi Nishi	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0104	Fukuokamachi Kamo	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0105	Fukuokamachi Bamba	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0106	Fukuokamachi Mainoya	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0111	Fukuokamachi Fukuokashin(Asahimachi	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0111	Fukuokamachi Fukuokashin(Okuracho)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0111	Fukuokamachi Fukuoka(Okuracho)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0111	Fukuokamachi Fukuokashin(Shimizucho	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0111	Fukuokamachi Fukuoka	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0111	Fukuokamachi Fukuoka(Asahimachi)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0111	Fukuokamachi Fukuoka(Shimizucho)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0111	Fukuokamachi Fukuoka(Nakamachi)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0112	Fukuokamachi Arayashiki(Chuodori)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0112	Fukuokamachi Fukuoka(Omotemotomachi	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0112	Fukuokamachi Arayashiki(Omotemotoma	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0112	Fukuokamachi Otaki(Omotemotomachi)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0112	Fukuokamachi Shimominoshin(Omotemot	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0112	Fukuokamachi Fukuokashin(Chuodori)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0113	Fukuokamachi Kamimino(Suehirocho)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0113	Fukuokamachi Shimomino(Nakajimamach	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0113	Fukuokamachi Shimomino(Motomachi)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0113	Fukuokamachi Shimominoshin(Suehiroc	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0113	Fukuokamachi Shimomino(Suehirocho)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0113	Fukuokamachi Fukuoka(Nakajimamachi)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0115	Fukuokamachi Shimominoshin(Shinsaka	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0115	Fukuokamachi Fukuokashin(Shinsakaem	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0115	Fukuokamachi Shimominoshin	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0115	Fukuokamachi Shimomino(Shinsakaemac	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0116	Fukuokamachi Shimomino	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0117	Fukuokamachi Fukuokashin	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0117	Fukuokamachi Ono(Sakuragicho)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0117	Fukuokamachi Ono(Wasedamachi)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0117	Fukuokamachi Fukuokashin(Sakuragich	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0117	Fukuokamachi Fukuokashin(Wasedamach	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0117	Fukuokamachi Fukuokashin(Nishihoshi	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0118	Fukuokamachi Ono	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0119	Fukuokamachi Fukuokashin(Horikawach	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0119	Fukuokamachi Fukuokashin(Nishicho)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0119	Fukuokamachi Fukuokashin(Hashigamic	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0119	Fukuokamachi Fukuoka(Nishicho)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0119	Fukuokamachi Fukuoka(Horikawacho)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0119	Fukuokamachi Otaki(Hashigamicho)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0121	Fukuokamachi Shimoigo	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0122	Fukuokamachi Ichibunibu	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0123	Fukuokamachi Nishikawarajima	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0124	Fukuokamachi Koiseryo	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0125	Fukuokamachi Yabe	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0126	Fukuokamachi Minojima	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0127	Fukuokamachi Kamimino	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0128	Fukuokamachi Ejiri	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0131	Fukuokamachi Arayashiki	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0132	Fukuokamachi Otaki(Kibuneshin)	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0132	Fukuokamachi Otaki	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0133	Fukuokamachi Kaihotsu	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0134	Fukuokamachi Kibune	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0135	Fukuokamachi Honryo	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0141	Fukuokamachi Torikura	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0142	Fukuokamachi Tsuchiya	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0143	Fukuokamachi Shimomukuta	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0144	Fukuokamachi Kamimukuta	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0145	Fukuokamachi Uwano	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0151	Fukuokamachi Sogo	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0152	Fukuokamachi Goi	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0153	Fukuokamachi Hanao	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0154	Fukuokamachi Tochioka	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0155	Fukuokamachi Saimyoji	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0156	Fukuokamachi Kono	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	939-0192	高岡市役所　福岡庁舎	Toyama Ken	42	Takaoka Shi	36.7693	136.8427	
+JP	932-0000	Oyabe Shi	Toyama Ken	42	Oyabe Shi	36.6769	136.8704	
+JP	932-0001	Kurisu	Toyama Ken	42	Oyabe Shi	36.7335	136.8324	
+JP	932-0002	Moriya	Toyama Ken	42	Oyabe Shi	36.7272	136.8427	
+JP	932-0003	Kitayashiki	Toyama Ken	42	Oyabe Shi	36.7217	136.8478	
+JP	932-0004	Ninotaki	Toyama Ken	42	Oyabe Shi	36.7176	136.8476	
+JP	932-0005	Shimoyashiki	Toyama Ken	42	Oyabe Shi	36.7244	136.8547	
+JP	932-0006	Takasaka	Toyama Ken	42	Oyabe Shi	36.7142	136.852	
+JP	932-0007	Myogadaki	Toyama Ken	42	Oyabe Shi	36.7166	136.8344	
+JP	932-0008	Sugahara	Toyama Ken	42	Oyabe Shi	36.7214	136.8362	
+JP	932-0011	Haramaki	Toyama Ken	42	Oyabe Shi	36.7128	136.8605	
+JP	932-0012	Mine	Toyama Ken	42	Oyabe Shi	36.704	136.8613	
+JP	932-0013	Kiyohara	Toyama Ken	42	Oyabe Shi	36.7061	136.8558	
+JP	932-0014	Iwasaki	Toyama Ken	42	Oyabe Shi	36.6997	136.8553	
+JP	932-0015	Yanami	Toyama Ken	42	Oyabe Shi	36.6953	136.8488	
+JP	932-0016	Nukagojima	Toyama Ken	42	Oyabe Shi	36.6994	136.8476	
+JP	932-0017	Ryowa	Toyama Ken	42	Oyabe Shi	36.7071	136.8416	
+JP	932-0018	Besshodaki	Toyama Ken	42	Oyabe Shi	36.7078	136.851	
+JP	932-0022	Sakuramachi	Toyama Ken	42	Oyabe Shi	36.6867	136.862	
+JP	932-0023	Yokodani	Toyama Ken	42	Oyabe Shi	36.6916	136.8641	
+JP	932-0024	Yanamimaki	Toyama Ken	42	Oyabe Shi	36.6909	136.8487	
+JP	932-0025	Miyanaka	Toyama Ken	42	Oyabe Shi	36.6931	136.8587	
+JP	932-0026	Miyasu	Toyama Ken	42	Oyabe Shi	36.6961	136.8636	
+JP	932-0027	Horakuji	Toyama Ken	42	Oyabe Shi	36.7	136.8679	
+JP	932-0028	Hatakenaka	Toyama Ken	42	Oyabe Shi	36.6769	136.8704	
+JP	932-0043	Hatakenakamachi	Toyama Ken	42	Oyabe Shi	36.6802	136.873	
+JP	932-0044	Shintomimachi	Toyama Ken	42	Oyabe Shi	36.6773	136.8717	
+JP	932-0045	Chuomachi	Toyama Ken	42	Oyabe Shi	36.6768	136.8674	
+JP	932-0046	Kannommachi	Toyama Ken	42	Oyabe Shi	36.6778	136.8636	
+JP	932-0047	Shiroyamamachi	Toyama Ken	42	Oyabe Shi	36.6819	136.8607	
+JP	932-0048	Yatsuwamachi	Toyama Ken	42	Oyabe Shi	36.6817	136.8684	
+JP	932-0051	Imaisurugimachi	Toyama Ken	42	Oyabe Shi	36.678	136.86	
+JP	932-0052	Izumicho	Toyama Ken	42	Oyabe Shi	36.6727	136.8705	
+JP	932-0053	Isurugimachi	Toyama Ken	42	Oyabe Shi	36.673	136.8641	
+JP	932-0054	Uwanohon	Toyama Ken	42	Oyabe Shi	36.6758	136.8581	
+JP	932-0055	Nishicho	Toyama Ken	42	Oyabe Shi	36.6753	136.8626	
+JP	932-0056	Oyabe	Toyama Ken	42	Oyabe Shi	36.6746	136.869	
+JP	932-0057	Hommachi	Toyama Ken	42	Oyabe Shi	36.6744	136.8683	
+JP	932-0058	Oyabemachi	Toyama Ken	42	Oyabe Shi	36.6758	136.8719	
+JP	932-0061	Dotsubono	Toyama Ken	42	Oyabe Shi	36.6849	136.8344	
+JP	932-0062	Anrakuji	Toyama Ken	42	Oyabe Shi	36.6735	136.8403	
+JP	932-0063	Minetsubono	Toyama Ken	42	Oyabe Shi	36.6769	136.8704	
+JP	932-0064	Tanitsubono	Toyama Ken	42	Oyabe Shi	36.6935	136.8209	
+JP	932-0065	Ronden	Toyama Ken	42	Oyabe Shi	36.6996	136.8274	
+JP	932-0071	Arama	Toyama Ken	42	Oyabe Shi	36.713	136.8219	
+JP	932-0072	Toge	Toyama Ken	42	Oyabe Shi	36.7082	136.83	
+JP	932-0073	Iwaodaki	Toyama Ken	42	Oyabe Shi	36.7014	136.8204	
+JP	932-0074	Sengoku	Toyama Ken	42	Oyabe Shi	36.7096	136.8061	
+JP	932-0075	Kareidani	Toyama Ken	42	Oyabe Shi	36.7201	136.805	
+JP	932-0121	Yasuicho	Toyama Ken	42	Oyabe Shi	36.6553	136.8667	
+JP	932-0122	Asaji	Toyama Ken	42	Oyabe Shi	36.6357	136.8747	
+JP	932-0128	Tohisa	Toyama Ken	42	Oyabe Shi	36.6155	136.8634	
+JP	932-0129	Anyoji	Toyama Ken	42	Oyabe Shi	36.6313	136.8694	
+JP	932-0131	Nabata	Toyama Ken	42	Oyabe Shi	36.6354	136.8619	
+JP	932-0132	Sunnaichi	Toyama Ken	42	Oyabe Shi	36.6146	136.8545	
+JP	932-0133	Komoridani	Toyama Ken	42	Oyabe Shi	36.6163	136.8463	
+JP	932-0134	Hirazakura	Toyama Ken	42	Oyabe Shi	36.6284	136.8458	
+JP	932-0135	Fujinomori	Toyama Ken	42	Oyabe Shi	36.6341	136.856	
+JP	932-0136	Hirata	Toyama Ken	42	Oyabe Shi	36.6398	136.8497	
+JP	932-0137	Shibue	Toyama Ken	42	Oyabe Shi	36.641	136.8596	
+JP	932-0816	Fukuhisa	Toyama Ken	42	Oyabe Shi	36.6708	136.8735	
+JP	932-0824	Shimojima	Toyama Ken	42	Oyabe Shi	36.6531	136.8749	
+JP	932-0825	Shima	Toyama Ken	42	Oyabe Shi	36.6596	136.8735	
+JP	932-0826	Nasujima	Toyama Ken	42	Oyabe Shi	36.6666	136.8726	
+JP	932-0831	Ushirodani	Toyama Ken	42	Oyabe Shi	36.6764	136.8538	
+JP	932-0832	Nobana	Toyama Ken	42	Oyabe Shi	36.6708	136.8569	
+JP	932-0833	Ayako	Toyama Ken	42	Oyabe Shi	36.6663	136.8633	
+JP	932-0834	Hasunuma	Toyama Ken	42	Oyabe Shi	36.6559	136.8576	
+JP	932-0835	Ishisaka	Toyama Ken	42	Oyabe Shi	36.6576	136.8468	
+JP	932-0836	Hanyu	Toyama Ken	42	Oyabe Shi	36.6665	136.8388	
+JP	932-0837	Yoshiwadai	Toyama Ken	42	Oyabe Shi	36.6649	136.8523	
+JP	932-0838	Meruhenrando	Toyama Ken	42	Oyabe Shi	36.6608	136.8488	
+JP	932-0841	Dorinji	Toyama Ken	42	Oyabe Shi	36.6493	136.8504	
+JP	932-0842	Cho	Toyama Ken	42	Oyabe Shi	36.6474	136.8562	
+JP	932-0843	Tanada	Toyama Ken	42	Oyabe Shi	36.6384	136.8427	
+JP	932-0844	Kitaichi	Toyama Ken	42	Oyabe Shi	36.6414	136.8299	
+JP	932-0845	Matsuo	Toyama Ken	42	Oyabe Shi	36.6464	136.837	
+JP	932-0846	Matsunaga	Toyama Ken	42	Oyabe Shi	36.6543	136.8372	
+JP	932-0851	Suetomo	Toyama Ken	42	Oyabe Shi	36.6183	136.8348	
+JP	932-0852	Anyojishin	Toyama Ken	42	Oyabe Shi	36.6212	136.8248	
+JP	932-0853	Usutani	Toyama Ken	42	Oyabe Shi	36.6117	136.8216	
+JP	932-0854	Suezawashin	Toyama Ken	42	Oyabe Shi	36.6247	136.8226	
+JP	932-0855	Kawabirakishin	Toyama Ken	42	Oyabe Shi	36.6239	136.8247	
+JP	932-0856	Furonteiapaku	Toyama Ken	42	Oyabe Shi	36.6276	136.8203	
+JP	932-0861	Hakkoden	Toyama Ken	42	Oyabe Shi	36.6394	136.8132	
+JP	932-0862	Goromaru	Toyama Ken	42	Oyabe Shi	36.6304	136.8139	
+JP	932-0863	Uchiyama	Toyama Ken	42	Oyabe Shi	36.6178	136.7917	
+JP	932-0864	Hachibuse	Toyama Ken	42	Oyabe Shi	36.6451	136.8046	
+JP	932-8501	Hakkoden	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8502	Oko	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8503	Nodera	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8505	Matsunaga	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8508	Ayako	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8510	Wasawa	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8511	Shima	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8512	Hommachi	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8515	Shima	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8518	Shima	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8520	Gosha	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8522	Hasunuma	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8525	Hatanakacho	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8528	Suetomo	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8533	Ushirodani	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8538	Nishinakano	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8540	Nishimachi	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8550	Washigashima	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8551	Wasawa	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8555	Akakura	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8558	Ayako	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8567	Habu	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8575	Serikawa	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8585	Izumicho	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8588	Habu	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	932-8611	Hommachi	Toyama Ken	42	Oyabe Shi	36.6635	136.855	
+JP	935-0261	Mio	Toyama Ken	42	Himi Shi	36.8609	136.8749	
+JP	935-0268	Kuzuba	Toyama Ken	42	Himi Shi	36.8423	136.8677	
+JP	935-0269	Tokonabe	Toyama Ken	42	Himi Shi	36.8464	136.8734	
+JP	935-0271	Oidani	Toyama Ken	42	Himi Shi	36.8353	136.863	
+JP	935-0272	Iwagase	Toyama Ken	42	Himi Shi	36.8246	136.8694	
+JP	935-0275	Tsuchikura	Toyama Ken	42	Himi Shi	36.8133	136.8711	
+JP	935-0276	Tsuboike	Toyama Ken	42	Himi Shi	36.7993	136.863	
+JP	935-0277	Tanagake	Toyama Ken	42	Himi Shi	36.8123	136.8626	
+JP	935-0278	Ichinoshima	Toyama Ken	42	Himi Shi	36.8133	136.8711	
+JP	939-1600	Nanto Shi	Toyama Ken	42	Nanto Shi	36.5868	136.8041	
+JP	939-1601	Hitobu	Toyama Ken	42	Nanto Shi	36.6084	136.8051	
+JP	939-1602	Takakubo	Toyama Ken	42	Nanto Shi	36.5976	136.7951	
+JP	939-1603	Sunagodani	Toyama Ken	42	Nanto Shi	36.5948	136.8103	
+JP	939-1604	Doyama	Toyama Ken	42	Nanto Shi	36.5811	136.8025	
+JP	939-1605	Omata	Toyama Ken	42	Nanto Shi	36.5653	136.8149	
+JP	939-1606	Nomi	Toyama Ken	42	Nanto Shi	36.5733	136.7967	
+JP	939-1612	Iwaki	Toyama Ken	42	Nanto Shi	36.5859	136.8722	
+JP	939-1613	Kawanishi	Toyama Ken	42	Nanto Shi	36.5772	136.8596	
+JP	939-1614	Kurahara	Toyama Ken	42	Nanto Shi	36.5857	136.834	
+JP	939-1615	Yudani	Toyama Ken	42	Nanto Shi	36.5781	136.8209	
+JP	939-1623	Matsunoki	Toyama Ken	42	Nanto Shi	36.5703	136.8744	
+JP	939-1625	Nakanogo	Toyama Ken	42	Nanto Shi	36.566	136.864	
+JP	939-1626	Horinji	Toyama Ken	42	Nanto Shi	36.5696	136.8431	

@@ -1,0 +1,925 @@
+1279471	Zhefang		24.26667	98.28333	PPLA4	CN	29	51477	847	Asia/Shanghai	Che-fang|Lu-hsi|Lu-hsi-she-chih-chu|Mang-che-pan
+1279501	Zepu		38.18867	77.27075	PPLA3	CN	13	51691	1273	Asia/Urumqi	Po-ssu-ch'ia-mu|Po-ssu-k'an|Posgam|Poskam|Pozgham-bazar|Tse-p'u|Tse-p'u-hsien|Tsehpu|pwskam|ze pu
+1279681	Quxu		29.3554	90.73214	PPLA2	CN	14	41851	3599	Asia/Shanghai	Ch'u-shui|Chhushu|Chu-shul|Chushul Dzong|Qushui|Qushui Xian|qu shui
+1279708	Mengka		22.75	99.48333	PPL	CN	29	14096	1164	Asia/Shanghai	Hsi-meng|Hsi-meng-wa-tsu-tzu-chih-hsien|Meng-ka|Monghka|Ximeng|meng ka|meng ka zhen
+1279891	Tengyue		24.99492	98.51276	PPLA3	CN	29	127133	1639	Asia/Shanghai	Momein|T'eng-ch'ung-hsien|Tehnchun|Tengchong|Tengyueh|teng yue
+1279945	Jiuquan		39.74318	98.51736	PPLA2	CN	15	428346	1464	Asia/Shanghai	Chiu-ch'uan|Chiu-ch'uan-hsien|Chiu-ch'uan-shih|Chiu-choan-chhi|Ciu-ciong|Czjucjuan'|Gan'sju|Jiuquan Shi|Kiuchoan|Kiuchuan|Kiuchuan-hsien|Su-chou|Suchow|Suchzhou|Suzhou|Tiou-cchuean|Tsin-tsuan-tsiun|Tuu Tuyen|Zhjuchuan'|jiu quan|jiu quan shi|juchwian si|jywchwan|su zhou
+1280023	Shangyun		23.05191	99.82838	PPL	CN	29	44918	909	Asia/Shanghai	
+1280122	Ruoqiang		39.0197	88.16629	PPLA3	CN	13	9872	876	Asia/Shanghai	Ch'o-ch'iang|Ch'o-ch'iang-hsien|Chaklik|Chakliq|Chaqiliq|Charkhik|Charkhlig|Charkhlik|Charkhliq|Charkhlok|Charkhlyk|Charklig|Charklik|Charkliq|Charklyk|Charlik|Charlyk|Charrlik|Chohchiang|Chohkiang|Er-ch'iang|Erh-ch'iang|Erh-ch'iang hsien|Ertsyan|Jo-ch'iang|Jo-ch'iang-ch'eng|Jo-ch'ien|K'a-k'o-li-k'o|Qakilik|Qarkilik|RQA|Rechiang|Ruoqiang Zhen|Tcharghalyk|Tjarchlik|Tscharklik|Zhotszyan'|chaqylyq|ruo qiang|ruo qiang zhen
+1280281	Qamdo		31.1304	97.17982	PPLA2	CN	14	86280	3235	Asia/Shanghai	BPX|Camdo|Ch'a-mu-to|Ch'ang-tu|Ch'ang-tu-hsien|Ch'ang-tu-tsung|Chamdo|Chamudo|Changdu|Chhamdo|Csamdo|chamudo shi|chang dou|chang dou shi|kalosi
+1280425	Luobuqiongzi		29.16667	89.25	PPLA3	CN	14	42551	3970	Asia/Shanghai	Bailang Xian|Bainang|Chiao-cho|Chiao-lo|Norbukyungze|P'ei-na-mu-tsung|P'ing-nan|Pa-lang|Pai-lang|Pai-lang-tsung|Pal-lam|Pelam|Pen-nang Dzong|Pen-nang-dsong|Pena Dzong|Penam Dzong|Pennang|bai lang xian|luo bu qiong zi
+1280623	Mangshi		24.45329	98.57037	PPLA4	CN	29	46353	885	Asia/Shanghai	LUM|Lu-hsi|Lu-hsi-hsien|Luxi|Mang City|Mang-shih|Mang-shih-chieh|Monghkwan|mang shi
+1280737	Lhasa		29.65	91.1	PPLA	CN	14	867900	3651	Asia/Shanghai	LXA|La-sa-shih|Lasa|Lasao|Lassa|Lhas|Lhasa Shi|Lhasa-chhi|Lhasa-su|Lhassa|Lhasza|Lkhas|Lkhasa|Lkhasa shaary|Lkhasae|Lkhase|l'hasa|la sa|la sa shi|laca|lasa|lassa si|lhasa|lhsh|rasa|rasa shi
+1280797	Maizhokunggar		29.83774	91.72889	PPL	CN	14	49511	3818	Asia/Shanghai	Gongka|Kung-k'a|Kungga|Meda Kongkar Dzong|Medrogungkhar|Medu Kongkar Dzong|Medu Kongkar-dsong|Medugonkar|Metrokongkar|Metu Kongkar Dzong|Mo-chu-kung-ch'ia|Mo-chu-kung-k'a|Mozhugongka Xian|gong ka
+1281019	Gujangbagh		37.10927	79.93433	PPLA3	CN	13	408894	1366	Asia/Shanghai	Chotan|Ciudad de Jotan|Gujiangbage|HTN|Hetian|Hetianshi Gujiang Bage Jiedao|Ho-t'ien|Ho-t'ien-chen|Ho-tien-hsien|Hotan|Hotanas|Hoten|Khotan|Xotan|Xoten|gu jiang ba ge|he tian|he tian shi|he tian shi gu jiang ba ge jie dao|heotyen si|hotan shi|khotana|khtn
+1281157	Gudong		25.34165	98.48297	PPL	CN	29	45528	1679	Asia/Shanghai	Ka-Tung-Chieh|Ku-tung|Ku-tung-chieh|Ku-tung-kai
+1281622	Langgar		36.7	81.5	PPLA4	CN	13	19524	1602	Asia/Urumqi	Langan|lan gan
+1281673	Baoshan		25.11626	99.16366	PPLA2	CN	29	935618	1680	Asia/Shanghai	BSD|Bao Son|Baoshan Shi|Baoshan'|Bo-sang|Pao-san|Pao-shan|Pao-shan-hsien|Po-san-chhi|Yungchang|Yungchang-fu|bao shan|bao shan shi|baosan si|bawshan  ywnnan|pea san
+1281736	Aqqan		36.46667	81.96667	PPLA4	CN	13	8494	2428	Asia/Urumqi	A-ch'i-ch'iang|A-ch'i-wen|A-ch'iang|A-t'e-ch'iang|Achan|Achchan|Aqiang|Aqiang Xiang|Atchan|Atqan|a qiang|a qiang xiang|yatchan
+1346629	Layka		37.07694	79.73167	PPLA4	CN	13	29032	1421	Asia/Urumqi	Layika|Layike Xiang|Layka Xiang|Layqa|la yi ka|la yi ka xiang|layqa
+1346644	Arix		36.75541	81.60765	PPLA4	CN	13	17941	1495	Asia/Urumqi	Arish|Arix Xiang|Arixi|a ri xi|yarysh
+1529167	Tacheng		46.74535	82.95847	PPLA2	CN	13	161037	546	Asia/Shanghai	Ch'ukuchak|Chochek|Chuguchak|Chuguchalk|Chuguchuk|Qoqek|T'a-ch'eng-chen|T'a-ch'eng-hsien|T'a-erh-pa-ha|T'a-erh-pa-ha-t'ai|TCG|Tachen|Tacheng Xiang|Tachzn|Tahcheng|Tancheng|Tarbagatai|Tchougoutchak|Tchuruchak|ta cheng|ta cheng shi|ta cheng xiang
+1529239	Sandaohezi		44.32597	85.62009	PPLA3	CN	13	60129	528	Asia/Urumqi	San-tao-ho|San-tao-ho-tzu|San-tao-ho-tzu-chen|San-tao-ho-tzu-hsiang|San-tu-ho-tzu|Sandaohezi Zhen|Sandukhoza|san dao he zi|san dao he zi zhen
+1529245	Qongkur		48.12222	87.1125	PPL	CN	13	11850	674	Asia/Urumqi	Ch'iung-k'u-erh|Chonghu'er|Chongqur
+1529359	Kürti	Kuerti	47.20003	89.30531	PPLA4	CN	13	10093	1003	Asia/Urumqi	Ku'er Te|Ku'erte|Ku'erte Xiang|Kurti|ku er te|ku er te xiang
+1529377	Qarasu		44.20276	80.41639	PPLA3	CN	13	71446	789	Asia/Urumqi	Chorgos|Gorgos|Ho-ch'eng|Ho-ch'eng-chen|Ho-ch'eng-hsien|Ho-erh-kuo-ssu|Hoerkwosze|Horgos|Huo'er Guosi|Huo-ch'eng|Huo-erh-kuo-ssu|Kalasu|Khorges|Khorgos|Korgas|Kung-ch'en|Kung-ch'en-ch'eng|Kurgash|Qorghas|huo er guo si|ka la su|qwrghas
+1529401	Karamay		45.58473	84.88724	PPLA2	CN	13	261445	366	Asia/Shanghai	Hei-yu-shan|K'o-la-ma-i|K'o-la-ma-i-shih|K'o-na-ma-i|KRY|Karamai|Karamaj|Karamaj khot|Karamajus|Karamay-chhi|Kelamayi|Kramaj|karamai shi|karamay|ke la ma yi|ke la ma yi shi|keolamai si|kha ra mey
+1529452	Hoxtolgay		46.51872	86.00214	PPLA4	CN	13	22000	804	Asia/Urumqi	Chia-shih-t'o-lo-kai|Heshituoluogai|Heshituoluogai Zhen|Ho-feng|Ho-feng-hsien|Ho-shih-t'o-lo-kai|Ho-ssu-t'o-lo-kai|Hosh Tologoy|Khoshtologai hsien|Khoshutologoy|Kosh-tologoy|he shen tuo luo gai|he shen tuo luo gai zhen
+1529569	Changji		44.00782	87.30461	PPLA2	CN	13	198776	581	Asia/Shanghai	Ch'ang-chi|Ch'ang-chi-chen|Ch'ang-chi-hsien|Chanczi|Changji Shi|Changki|Chanki|Chantszi|Ning-pien-i|Sandzhi|Sanji|Sanji Shehiri|Yan'an Beilu|chang ji|chang ji shi|sanjy|yan an bei lu
+1529584	Bohu		41.97875	86.63179	PPLA3	CN	13	22283	1041	Asia/Urumqi	Baghrash|Bagrash|Bagrax|Bohu Zhen|Boron Sum|Pao-la-su-mu|Po-hu|baghrash|bo hu|bo hu zhen
+1529626	Baijiantan		45.69298	85.13942	PPL	CN	13	50825	291	Asia/Urumqi	Baijiantan Zhen|Pai-chien-t'an|bai jian tan|bai jian tan zhen
+1529641	Ālā'ĕr	Ala'er	40.54184	81.26566	PPLA3	CN	13	126259	1014	Asia/Urumqi	A-la-erh|ACF|Ala'er Shi|Aral|Aral'skoe|a la er|a la er shi|yaral
+1538338	Oymak		47.87809	86.98955	PPLA4	CN	13	15187	521	Asia/Urumqi	Oymak Xiang|Oymaq|Woyimoke|Woyimoke Xiang|wo yi mo ke|wo yi mo ke xiang|wymaqy avyly|ywymaq
+1538371	Yengitam		43.74583	81.65694	PPLA4	CN	13	24761	708	Asia/Urumqi	Yengitam Xiang|Yingtamu|Yingtamu Xiang|ying ta mu|ying ta mu xiang
+1538374	Kipekyüzi	Kipekyuezi	43.94973	81.38951	PPLA4	CN	13	6972	697	Asia/Urumqi	Kebokeyuzi|Kepekyuzi|Kipekyuzi|Kipekyuzi Xiang
+1538377	Yuqunweng		43.87444	81.62056	PPLA4	CN	13	46759	709	Asia/Urumqi	Uqon|Uqon Huizu Xiang|Yuqunweng Huizu Xiang|yu qun weng|yu qun weng hui zu xiang
+1549360	Liangji		33.96389	117.96944	PPL	CN	04	52048	28	Asia/Shanghai	
+1549510	Hegou		34.40833	118.12222	PPL	CN	04	44747	28	Asia/Shanghai	
+1549651	Yitang		34.25833	117.88889	PPL	CN	04	28002	21	Asia/Shanghai	
+1549660	Xuzhuang		34.29614	117.45798	PPL	CN	04	56099	30	Asia/Shanghai	
+1549693	Zizhuang		34.36152	117.48816	PPL	CN	04	52063	34	Asia/Shanghai	
+1549696	Liuji		34.35833	117.05278	PPL	CN	04	54785	36	Asia/Shanghai	
+1549741	Daizhuang		34.51389	117.85278	PPL	CN	04	42410	29	Asia/Shanghai	
+1549747	Xinglou		34.56667	117.82778	PPL	CN	04	49653	27	Asia/Shanghai	
+1549750	Huzhai		34.66944	117.00833	PPL	CN	04	32231	37	Asia/Shanghai	
+1549756	Fanlou		34.48091	116.85248	PPL	CN	04	62859	38	Asia/Shanghai	
+1549771	Hekou		34.57778	116.81389	PPL	CN	04	47281	41	Asia/Shanghai	
+1549774	Songlou		34.57231	116.60239	PPL	CN	04	79763	40	Asia/Shanghai	
+1549795	Sunlou		34.66667	116.58333	PPL	CN	04	46941	40	Asia/Shanghai	
+1549804	Zhuzhai		34.76111	116.81389	PPL	CN	04	56908	40	Asia/Shanghai	
+1549810	Zhaozhuang		34.73889	116.45556	PPL	CN	04	53193	41	Asia/Shanghai	
+1549819	Shizhai		34.80556	116.63889	PPL	CN	04	62956	37	Asia/Shanghai	
+1783621	Zunyi		27.68667	106.90722	PPLA2	CN	18	2037775	867	Asia/Shanghai	Chun-gi-chhi|Cong-ngie|Cuenji|Cun-i|Cunji|Czun'i|Dzuni|Gunji|Tsun-i|Tsun-i-ch'eng|Tsun-i-hsien|Tsun-i-shih|Tsunyi|Tsunyi-hsien|Tuan Nghia|ZYI|Zunji|jjun-i si|zun yi|zun yi shi|zwnyay|zwnyy|zwnyyy
+1783633	Zoucheng		35.40056	116.96556	PPL	CN	25	1116692	76	Asia/Shanghai	Chou-hsien|Czouchehn|Czouchen|Trau Thanh|Tsou|Tsou-hsien|Tsowhsien|Zouxian|jjeoucheong si|zou cheng shi
+1783666	Nima		34.00065	102.07127	PPLA3	CN	15	17820	3480	Asia/Shanghai	Cho-ko-ni-ma|Ma-ch'u|Maqu|Maqu Xian|Matsyuy|Nima Zhen|Nyinma|Zoige'nyinma|ma qu|ma qu xian|ni ma|ni ma zhen
+1783771	Zhuyuan		31.30216	109.25806	PPLA4	CN	33	39338	859	Asia/Shanghai	Zhuyuan Zhen|Zhuyuanping|zhu yuan|zhu yuan ping|zhu yuan zhen
+1783858	Zhuoshui		29.30309	108.7702	PPLA4	CN	33	20386	419	Asia/Shanghai	Cho-shui|Zhuoshui Zhen|zhuo shui|zhuo shui zhen
+1783873	Zhumadian		32.98385	114.02586	PPLA2	CN	09	721670	82	Asia/Shanghai	Chu-ma-tien|Chu-ma-tien-chen|Chu-ma-tien-shih|Chzhumadjan'|Hsin-chuang|zhu ma dian|zhu ma dian shi
+1783903	Zhujing		30.901	121.15966	PPLA4	CN	23	120084	6	Asia/Shanghai	Chin-shan|Chin-shan-hsien|Chu-ching|Chu-ching-chen|Chuking|Jinshan|Kinshan|Zhuczin|Zhujing Zhen|zhu jing|zhu jing zhen
+1784074	Zhouzhuang		31.11788	120.84427	PPLA4	CN	04	22000	6	Asia/Shanghai	Chou-chuang|Chou-chuang-chen|Chzhouchzhuan|Zhouzhuang Zhen|zhou zhuang|zhou zhuang zhen
+1784089	Zhouxi		26.48333	107.91667	PPL	CN	18	16859	759	Asia/Shanghai	
+1784185	Yuxi		24.355	102.54222	PPLA3	CN	29	103829	1638	Asia/Shanghai	Giok-khe-chhi|Hongta|Hongta Qu|Hsin-hsing|Jue-si|Jujsi|Ngoc Khe|Nguk-ka|Sinhing|Sinhingchow|Yu-ch'i|Yu-ch'i-hsien|Yu-hsi|Yuki|Yuki-hsien|Zhoucheng|hong ta|hong ta qu|wisi si|ygzy|yu si|yu xi|yu xi shi
+1784272	Zhongxin		26.61667	101.27154	PPLA3	CN	29	51866	1226	Asia/Shanghai	Chiu-hua-p'ing|Chung-hsin-chen|Hua-p'ing-chiu-chih|Hua-p'ing-hsien|Hua-p'ing-ku-chih|Huaping|Kiuyaping|zhong xin
+1784452	Zhongchao		26.1375	109.22	PPL	CN	18	22129	461	Asia/Shanghai	Chung-ch'ao|Chung-ch'ao-so
+1784527	Zhigou		35.91667	119.21667	PPL	CN	25	43152	79	Asia/Shanghai	Chih-kou|Chih-kou-chen|Chu-pei
+1784554	Zhicheng		30.29556	111.50472	PPLA4	CN	12	159383	51	Asia/Shanghai	Chi-Kiang|Chih-ch'eng|Chih-chiang|Chih-chiang-chen|Chih-chiang-hsien|Chihkiang|Chihkianghsien|Zhichehn|Zhicheng Zhen|zhi cheng|zhi cheng zhen
+1784617	Zhenping		33.03457	112.22763	PPLA3	CN	09	181528	196	Asia/Shanghai	Chen-p'ing|Chen-p'ing-hsien|Chengguan Zhen|Zhenpin|Zhenping Chengguanzhen|zhen ping|zhen ping cheng guan zhen
+1784647	Zhaobaoshan		29.9695	121.68753	PPLA3	CN	02	61979	3	Asia/Shanghai	Chen-hai|Chen-hai-hsien|Chen-hai-hsien-ch'eng|Chinhai|Zhaobaoshan Jiedao|Zhenhai|Zhenhai Qu|zhao bao shan|zhao bao shan jie dao|zhen hai|zhen hai qu
+1784818	Yongji		34.86611	110.44028	PPL	CN	24	452000	359	Asia/Shanghai	Chao-i|Chao-i-chen|Chao-i-ts'un|Junczi|Yongji Shi|Yung-chi|Yung-chi-hsien|Zhaoyi|yong ji|yong ji shi|zhao yi
+1784929	Zhaogezhuang		39.76538	118.41191	PPL	CN	10	86555	61	Asia/Shanghai	Chao-chia-chuang|Chao-ko-chuang|Chaokochwang|zhao ge zhuang
+1784953	Zhaoyuan		37.36497	120.40997	PPLA3	CN	25	120000	74	Asia/Shanghai	Chao-yuan|Chao-yuan-hsien|Chzhaojuan'|Luofeng|Zhaocheng|Zhaoyuan Shi|luo feng|zhao yuan shi
+1785022	Zhangzhai		34.61667	116.95	PPL	CN	04	74433	34	Asia/Shanghai	Chang-chai|Ta-chang-chai
+1785286	Zibo		36.79056	118.06333	PPL	CN	25	4704138	51	Asia/Shanghai	C-po|Chang-chou-shih|Chang-tien|Chang-tien-shih|Chu-phok-chhi|Cu-bauk|Czybo|Dzubo|Truy Bac|Tzu-po|Zhangdian|jjeubo si|shi bo shi|zaybw|zi bo|zi bo shi|zibo|zybw
+1785412	Zhabei		31.25861	121.45972	PPLX	CN	23	840000	10	Asia/Shanghai	Cha-pei|zha bei
+1785577	Yuxi		30.32392	105.77743	PPLA4	CN	33	16463	264	Asia/Shanghai	Yu-hsi|Yuxi Zhen|yu xi|yu xi zhen
+1785616	Yushan		29.53284	108.42504	PPLA4	CN	33	30981	308	Asia/Shanghai	Yu-shan-chen|Yushan Zhen|yu shan|yu shan zhen
+1785655	Yunyang		33.44743	112.71422	PPL	CN	09	73922	202	Asia/Shanghai	Chiu-nan-chao|Jiunanzhao|Nan-chao|Nan-chao Old City|Nan-chao-chiu-chiu|Nan-chao-hsien|Nan-chao-ku-chih|yun yang
+1785685	Yuntai		30.13894	107.20487	PPLA4	CN	33	40328	390	Asia/Shanghai	Yuntai Zhen|yun tai|yun tai zhen
+1785688	Yunshan		34.76063	105.79252	PPLA4	CN	15	16220	1723	Asia/Shanghai	Yun-shan-chen|Yunshanzhen|yun shan
+1785781	Yulin		22.6305	110.14686	PPLA3	CN	16	1056743	87	Asia/Shanghai	Giok-lim-chhi|Jue-lin|Jujlin'|Ngiuk-lim-su|Ngoc Lam|Nguk-ling|Watlam|Watlam-hsien|YLX|Yo-ling|Yoglinz|Yu-lin-chen|Yu-lin-hsien|wilin si|yu lin|yu lin shi|ywlayn|ywln|ywln  gwangshy
+1785805	Wulingyuan		29.34936	110.54407	PPLA3	CN	11	52712	327	Asia/Shanghai	Jundiping|Wulingyuan Qu|Yujiazui|jun de ping|wu ling yuan|wu ling yuan qu|yu jia ju
+1785916	Yuepu		31.42694	121.42139	PPL	CN	23	139328	8	Asia/Shanghai	Juepu|Yueh-p'u|Yueh-p'u-chen|yue pu
+1785964	Yudong		29.385	106.51944	PPL	CN	33	81408	212	Asia/Shanghai	Baxian|Chi-chia-t'o|Jujdun|Pa|Pa-hsien|Yu-tung-ch'i|Yu-tung-chen|Yu-tung-hsi|Yudongxi
+1786042	Huaiyang		37.76145	114.51703	PPLA3	CN	10	81861	70	Asia/Shanghai	Huaiyang Zhen|Yuan-shih|Yuan-shih-ch'eng-kuan|Yuan-shih-hsien|Yuanshi|huai yang
+1786060	Yuanping		38.71528	112.7575	PPL	CN	24	526000	797	Asia/Shanghai	Juan'pin|Yuanping Shi|yuan ping|yuan ping shi
+1786150	Youting		29.43128	105.73757	PPLA4	CN	33	44363	402	Asia/Shanghai	Youting Zhen|Yu-t'ing-p'u|you ting|you ting zhen
+1786249	Yongxin		28.96667	106.53333	PPLA4	CN	33	49951	695	Asia/Shanghai	Yongxin Zhen|Yongxinchang|Yung-hsin|yong xin|yong xin zhen
+1786288	Yongning		33.83956	106.18865	PPLA4	CN	15	9999	849	Asia/Shanghai	yong ning
+1786291	Yongning		27.83333	100.66667	PPL	CN	29	20852	2770	Asia/Shanghai	Ta-lan|Yung-ning
+1786330	Yongjia		29.5719	106.00134	PPLA4	CN	33	22377	340	Asia/Shanghai	Yongjia Zhen|Yung-chia|yong jia|yong jia zhen
+1786357	Yongfeng		27.45493	112.16943	PPLA3	CN	11	70783	111	Asia/Shanghai	Shuangfeng|Yung-feng|Yung-feng-chen|Yung-feng-shih|Yungfengsze|yong feng
+1786378	Yongchuan		29.35376	105.89392	PPLA3	CN	33	192954	326	Asia/Shanghai	Jongchuan'|Jungchunghsien|Yongchang|Yung-ch'uan|Yung-ch'uan-hsien|Yungchwan|Yungchwan-hsien|yong chuan|yong chuan qu
+1786408	Yizhuang		34.15651	117.59367	PPL	CN	04	34968	26	Asia/Shanghai	
+1786546	Zhongxiang		31.16611	112.58306	PPL	CN	12	439394	50	Asia/Shanghai	An-lu|Anlu|Anlufu|Chung-hsiang|Chung-hsiang-hsien|Chungsiang|Chzhunsjan|Yingzhong
+1786657	Yinchuan		38.46806	106.27306	PPLA	CN	21	2859074	1117	Asia/Shanghai	Gin-chhoan-chhi|Ho-lan|INC|In'chuan'|Inchuan|Incuanas|Jin-cchuan|Jinchuan|Jincuan|Ngan Xuyen|Ngung-chiong|Ning-hsia|Ningsia|Ningsia-hsien|Ningsiafu|Thanh pho Ngan Xuyen|Yin-ch'uan-shih|Yinchuan Shi|Yinzconh|inacuyana|inchwan si|mdynt ynshwan|yin chuan|yin chuan shi|yinacu'ana|yinicuwani|yn chwan|ynchwan|yynchwan
+1786720	Yigou		35.81139	114.31667	PPL	CN	09	59073	90	Asia/Shanghai	I-kou|I-kou-chen|I-kou-i|Igoui
+1786759	Yicheng		31.70472	112.25611	PPLA3	CN	12	61027	63	Asia/Shanghai	Hsuan-ch'eng|I-ch'eng|I-ch'eng-hsien|Tzu-chung|Tzu-chung-hsien|Yicheng Jiedao|yan cheng|yan cheng jie dao
+1786783	Yeyuan		36.41667	118.5	PPL	CN	25	97936	123	Asia/Shanghai	Chih-yuan|Yeh-yuan
+1786855	Yatou		37.1566	122.43762	PPLA3	CN	25	91517	12	Asia/Shanghai	Jung-ch'eng|Jung-ch'eng-hsien|Rongcheng|Rongcheng Shi|Yai-t'ou|Yai-t'ou-chi|Yatou Jiedao|Zhunchehn|rong cheng|rong cheng shi|ya tou|ya tou jie dao
+1786867	Yashan		22.1975	109.94194	PPL	CN	16	56629	64	Asia/Shanghai	
+1786969	Yaoji		34.06667	117.81667	PPL	CN	04	65897	25	Asia/Shanghai	Yao-chi
+1787188	Yanjia		29.82758	106.99734	PPL	CN	33	100000	275	Asia/Shanghai	Janczia|Yanjia Jiedao|Yen-chia|yan jia|yan jia jie dao
+1787227	Yangzhou		32.39722	119.43583	PPL	CN	04	4559797	14	Asia/Shanghai	Chiang-tu|Chiang-tu-hsien|Duong Chau|Han-chiang|Inciue|Iong-chiu-chhi|Iong-ciu|Janchzhou|Jancjou|Jandzhou|Jang-cou|Jangdzou|Jangdzov|Kiangtu|YTY|Yang-chou|Yang-chou-shih|Yang-chow-fu|Yangchow|Yangjo shehiri|Yangtsjou|yang zhou|yang zhou shi|yanghtshw|yangjeou si|yangzhw
+1787266	Yangzhou		33.22192	107.54267	PPLA3	CN	26	64349	474	Asia/Shanghai	Janchzhou|Yang|Yang Xian|Yang-hsian|Yang-hsien|Yangxian|Yangzhou Zhen|Yansyan'|yang xian|yang zhou|yang zhou zhen
+1787323	Yangshuo		24.78081	110.48967	PPLS	CN	16	300000	116	Asia/Shanghai	Jansho|Yang-shuo-chen|Yang-shuo-hsien|Yangso|Yangso-hsien|yang shuo
+1787437	Yangliuqing		39.1375	116.99972	PPL	CN	28	76387	8	Asia/Shanghai	Yang-liu-ch'ing|Yang-liu-ch'ing-chen|yang liu qing
+1787443	Yangliujie		26.36667	107.5	PPL	CN	18	10057	911	Asia/Shanghai	Yang-liu-chieh
+1787503	Yangjiaying		39.48055	111.69301	PPL	CN	24	17624	1164	Asia/Shanghai	Yang-chia-ying|yang jia ying
+1787587	Yanghe		38.27852	106.24776	PPLA3	CN	21	67901	1123	Asia/Shanghai	Yang-ho|Yang-ho-pao|Yongning|Yongning Xian|Yung-ning|Yung-ning-hsien|yang he|yong ning xian
+1787719	Yandong		26.09861	108.96639	PPL	CN	18	10506	724	Asia/Shanghai	
+1787746	Yancheng		33.3575	120.1573	PPLA2	CN	04	1615717	3	Asia/Shanghai	Diem Thanh|Jan'chehn|Jancengo|Jancheng|Jen-ccheng|Jenchun|Sieng-siang|YNZ|Yancheng City|Yen-ch'eng|Yen-ch'eng-chen|Yen-ch'eng-hsien|yan cheng|yan cheng shi|yanchng|yencheong si|ynchyng
+1787824	Tongshan		34.18045	117.15707	PPLA3	CN	04	329661	37	Asia/Shanghai	Hsu-chou|Hsu-chou-shih|Sjujchzhou|Suchow|Suchow-fu|T'ung-shan|Xuzhou|swijeou si|xu zhou|xu zhou shi
+1788046	Xuchang		34.03189	113.86299	PPLA2	CN	09	1265536	71	Asia/Shanghai	Hsu-ch'ang|Hsu-ch'ang-hsien|Hsu-ch'ang-shih|Hsu-chou|Hsuchow|Jiangguanchi|Sjujchan|Syuychan|jiang guan chi|xu chang shi
+1788061	Xuantan		29.20856	105.56974	PPL	CN	32	69250	382	Asia/Shanghai	Hsuan-t'an|xuan tan
+1788268	Xiulin		29.71667	112.4	PPL	CN	12	240082	36	Asia/Shanghai	Shi-shau|Shih-shou|Shih-shou-hsien|Shih-show-hsien|Shishou|Shishow|Siulin
+1788406	Huayuan		28.28635	117.20656	PPLA3	CN	03	73732	29	Asia/Shanghai	Guixi|Guixi Shi|Kuei-ch'i|Kuei-ch'i-hsien|Kuei-ch'i-hsien-ch'eng|Kuei-hsi|Kweiki|Kweikihsien|Xiongshi|gui xi|gui xi shi|hua yuan
+1788493	Xinzhai		33.64387	104.68386	PPLA4	CN	15	11242	1588	Asia/Shanghai	xin zhai
+1788508	Xinyu		27.80429	114.93335	PPLA2	CN	03	839488	68	Asia/Shanghai	Hsin-yu|Hsin-yu-chen|Hsin-yu-hsien|Hsin-yu-hsien-ch'eng|Hsin-yu-shih|Sin'juj|Sin-jue|Sin-u-chhi|Sin-yi-su|Sing-u|Sinyu-hsien|Tan Du|Xinyu Shi|shynyw|sin-wi si|xin yu|xin yu shi
+1788988	Xinglong		29.25841	109.03714	PPLA4	CN	33	11543	670	Asia/Shanghai	Xinglong Zhen|xing long|xing long zhen
+1789030	Xingguo		34.85861	105.66861	PPLA3	CN	15	95211	1219	Asia/Shanghai	Ch'in-an|Ch'in-an-hsien|Ch'ing-ang|Qin'an|Qin'an Xian|Tsin'an'|Tsinanhsien|qin an xian|xing guo
+1789198	Xinshi		29.95996	107.10408	PPLA4	CN	33	21578	353	Asia/Shanghai	Hsin-ch'ang|Xinshi Zhen|xin shi|xin shi zhen
+1789273	Sanshui		23.15486	112.89161	PPL	CN	30	153714	16	Asia/Shanghai	Hsi-man|Hsi-nan-chen|Hsin-nan|Sainam|Sainan|San'shuj|Xinan|san shui
+1789462	Xihe		31.68635	113.46585	PPLA4	CN	12	90422	64	Asia/Shanghai	Hsi-ho|Hsi-ho-chen|Sihochen|Xihe Zhen|xi he|xi he zhen
+1789546	Xiema		29.77415	106.3688	PPLA4	CN	33	60933	248	Asia/Shanghai	Hsieh-ma-ch'ang|Xiema Zhen|Xiemachang|xie ma|xie ma zhen
+1789597	Xiditou		39.25375	117.34814	PPLA4	CN	28	5407	6	Asia/Shanghai	Hai-ti-t'ou|Hsi-ti-t'ou|Xiditou Zhen|xi di tou|xi di tou zhen
+1789693	Xiazhuang		34.91611	118.63889	PPL	CN	25	63285	62	Asia/Shanghai	Hsia-chuang|Hsia-chuang-chen|Linshu
+1789699	Xiazhuang		25.4	100.83333	PPL	CN	29	53954	2228	Asia/Shanghai	
+1789897	Gongyi		34.75534	113.01137	PPLA3	CN	09	56033	223	Asia/Shanghai	Hsiao-i|Hsiao-i-chen|Kung-hsien|Xiaoyi|Zijinglu|zi jing lu
+1789945	Xiaoweizhai		26.19028	107.5125	PPL	CN	18	58913	757	Asia/Shanghai	
+1790059	Xiaomian		30.12268	106.53435	PPLA4	CN	33	27154	227	Asia/Shanghai	Hsiao-mien-ch'i|Xiaomian Zhen|xiao mian|xiao mian zhen
+1790251	Jinfeng		28.2385	116.60054	PPLA3	CN	03	127076	40	Asia/Shanghai	Czinfehn|Dongxiang|Tung-hsiang|Tung-hsiang-hsien|Tungsiang|Tungsianghsien|Xiaogang|jin feng
+1790254	Xiaogan		30.92689	113.92221	PPLA2	CN	12	908266	35	Asia/Shanghai	Hau-gang|Hau-kam-chhi|Hieu Cam|Hsiao-kan|Hsiao-kan-hsien|Siao-kan|Siaokan|Siaokanhsien|Sjaogan'|XJW|shyawgan|syaogan si|xiao gan|xiao gan shi
+1790272	Xiaodian		39.25412	117.22747	PPLA4	CN	28	5086	6	Asia/Shanghai	Hsiao-tien-chuang|Xiaodian Zhen|Xiaodianzhuang|xiao dian|xiao dian zhen
+1790296	Xiaochuan		33.6806	105.56156	PPLA4	CN	15	18098	1261	Asia/Shanghai	Hsiao-ch'uan|Hsiao-ch'uan-chen|Xiaochuan Zhen|xiao chuan|xiao chuan zhen
+1790353	Xianyang		34.33778	108.70261	PPLA3	CN	26	1034081	387	Asia/Shanghai	Ham Duong|Ham-iong-chhi|Hang-iong|Hsien-yang|Hsien-yang-hsien|Hsien-yang-shih|Hszienjang|San'jan|Sianjangas|Sien-jang|Sienjan|Sienyanghsien|Sjan'jan|Sjanjang|Sjanjango|Syanyan|Xianyang Shi|seiy n hyang|shyanyang|syen-yang si|xian yang|xian yang shi
+1790371	Xiantao		30.3708	113.44294	PPL	CN	12	239406	31	Asia/Shanghai	Hsien-t'ao-chen|Mianyang|Mien-yang|Mien-yang Hsien|Sientaochen|Sjan'tao|XTQ|Xiantaozhen
+1790392	Xiannü	Xiannue	32.42806	119.56048	PPLA3	CN	04	83936	13	Asia/Shanghai	Chiang-tu|Hsien-nu-chen|Hsien-nu-miao|Hsien-nu-miao-chen|Jiangdu Shi|Siennumiao|Xiannu|Xiannumiao|jiang dou shi|xian nu
+1790413	Xianju		28.8547	120.73168	PPL	CN	02	61532	60	Asia/Shanghai	Hsien-chu|Hsien-chu-hsien|Hsien-chu-hsien-ch'eng|Sienku|Sienkuhsien|xian ju
+1790434	Xiangzhou		36.16444	119.41889	PPL	CN	25	61748	49	Asia/Shanghai	Hsiang-chou|Hsiang-chou-chen|Hsiangchouchi
+1790437	Zhuhai		22.27694	113.56778	PPLA2	CN	30	2207090	35	Asia/Shanghai	Chau Hai|Chu Hai|Chu Hoi|Chu-hai|Chu-hai-chhi|Chu-hoi-su|Chyu Hoy|Chzhukhaj|Cio-hai|Cu-chaj|Dzhukhaj|Dzukhaj|Guhaj|Heung chau|Hsiang-chou|Hsiang-chou-chen|Hsiang-chou-fou|Huengchow|Juxey shehiri|Xiangzhou|ZUH|Zyu Hoi|juhai si|jwhay|zhu hai|zhu hai shi|zwhay
+1790497	Xiangshui		30.655	108.193	PPLA4	CN	33	16889	520	Asia/Shanghai	Xiangshui Zhen|xiang shui|xiang shui zhen
+1790587	Xiangyang		32.0422	112.14479	PPLA2	CN	12	1294733	71	Asia/Shanghai	Fancheng|Fancheng Zhen|Hsiang-fan|Hsiang-yang|Hsiang-yang-hsien|Hsziangjang|Siang-jang|Siangfan|Siangyang|Siangyang-hsien|Sjan'jan|Sjangjang|Sjanujan|Tuong Duong|XFN|Xiangfan|Xiangfan Shi|Xiangyang Shi|Xiangyangfu|fan cheng|fan cheng zhen|syang-yangsi|xiang fan|xiang fan shi|xiang yang|xiang yang fu|xiang yang shi
+1790707	Xiahu		26.61056	119.94833	PPL	CN	07	5070	26	Asia/Shanghai	Hsia-hu
+1790842	Wuzhong		37.9867	106.201	PPLA2	CN	21	7202654	1133	Asia/Shanghai	Uchzhun|Uchzhunpu|Wu-chung|Wu-chung-p'u|Wu-chung-pao|Wu-chung-shih|Wuzhong Xian|Wuzhong Zhen|wu zhong|wu zhong shi|wu zhong zhen
+1790848	Wuzhen		30.74536	120.4851	PPLA4	CN	02	60000	8	Asia/Shanghai	T'ung-hsiang|Wu-chen|Wuzhen Zhen|wu zhen|wu zhen zhen
+1790920	Wushan		31.07749	109.87639	PPLA3	CN	33	117873	291	Asia/Shanghai	Ushan'|WSK|wu shan xian|wu xia|wu xia zhen
+1790923	Wuxi		31.56887	120.28857	PPLA2	CN	04	4396835	10	Asia/Shanghai	Bu-sek-chhi|U-sek|Usi|Usis|Vo Tich|Vuhszi|Vusi|Vusio|Vuzsiz|WUX|Wu-hsi|Wu-hsi-hsien|Wu-hsi-shih|Wu-si|Wusih|Wusih-hsien|Wusihsien|Wuxi Shi|usi si|vukasi|wu xi|wu xi shi|wwshy|wwsy|xu si
+1790938	Wutongshu		38.18333	106.28333	PPL	CN	21	20506	1116	Asia/Shanghai	
+1791007	Wushan		34.72083	104.88583	PPLA4	CN	15	68643	1496	Asia/Shanghai	Nin'yuan'|Ning-yuan|Ning-yuan-hien|Ushan|Wu-shan-hsien|wu shan
+1791079	Wuma		33.0635	105.44253	PPLA4	CN	15	6743	1225	Asia/Shanghai	wu ma
+1791121	Changde		29.03205	111.69844	PPLA3	CN	11	1457419	38	Asia/Shanghai	CGD|Cangde|Cchang-te|Ch'ang-te|Ch'ang-te-ch'eng|Ch'ang-te-hsien|Ch'ang-te-shih|Chandeh|Changde Shi|Changteh|Changteh-hsien|Siong-daik|Siong-tek-chhi|Song-tet-su|Thuong GJuc|Wuling|chang de|chang de shi|changda|changdeo si|changdy
+1791214	Wujia		21.76667	109.03333	PPL	CN	16	15549	28	Asia/Shanghai	Wu-chia
+1791247	Wuhan		30.58333	114.26667	PPLA	CN	12	13739000	20	Asia/Shanghai	Bu-han-chhi|Gouchan|Owhan|U-hang|Uhan|Uhana|Uhanas|Ukhan|Ukhan'|Uxan|Vu Han|Vu-hon-su|Vuhan|Vuhani|Vuhano|Vujhan|Vukhan|WUH|Wu-chan|Wu-han-shih|Wuhan Shi|uhan si|uhana|ukhani|uuxan|vuhana|vukan|vukhana|whan|wu han|wu han shi|wwhan|xu han
+1791325	Wuda		39.49944	106.71167	PPL	CN	20	122696	1129	Asia/Shanghai	Bayinsai|Ud|Uda|Wu-ta|Wu-ta-shih|Wuda Qu|ba yin sai|wu da|wu da qu
+1791388	Wenzhou		27.99942	120.66682	PPLA3	CN	02	2650000	10	Asia/Shanghai	On Chau|Un-chiu-chhi|Ung-ciu|Uundzhou|Vehn'chzhou|Ven'chzhou|Vencsou|Vendzou|Vengou|Vun-chu-su|WNZ|Wen-chou|Wen-chou-shih|Wen-cou|Wenchow|Wenchow-fu|Wenju shehiri|Wentsjou|Wenzhou Shi|Whenzou|Yongjia|Yung-chia|Yung-chia-hsien|Yungkai|Yungkia|Yungkia-hsien|wen zhou|wen zhou shi|wntshw|wnzhw|wonjeou si
+1791406	Wenxian Chengguanzhen		32.94712	104.68139	PPLA3	CN	15	31339	1000	Asia/Shanghai	Chengguan Zhen|Wen|Wen-hsien|Wenxian|cheng guan zhen|wen xian|wen xian cheng guan zhen
+1791439	Wenquan		31.35911	108.52224	PPLA4	CN	33	39402	277	Asia/Shanghai	Wen-ch'uan|Wenquan Zhen|wen quan|wen quan zhen
+1791484	Wenjiang		28.38812	104.56339	PPL	CN	32	68433	522	Asia/Shanghai	Gaoxian|Kao|Kao-hsien|wen jiang
+1791493	Wenheng		25.66742	116.75429	PPLA4	CN	07	20542	383	Asia/Shanghai	Wenheng Xiang|wen heng|wen heng xiang
+1791544	Wenchang		19.55158	110.80279	PPLA3	CN	31	560894	17	Asia/Shanghai	Bun-chhiong-chhi|Mencheong|Mencheonghsien|Van Xuong|Vehn'chan|Vun Sio|WEC|Wen-ch'ang-hsien|Wen-ch'eng-chen|Wen-chiang|Wenchang Shi|Wencheng|Wencheng Zhen|wen chang|wen chang shi|wen cheng|wen cheng zhen|wonchang si|wynchang
+1791673	Weihai		37.50914	122.11356	PPLA2	CN	25	844310	14	Asia/Shanghai	Ui-hai|Ui-hai-chhi|Uy Hai|Vehjkhaj|Veihai|WEH|Wei-hai-shih|Wei-hai-wei|Wei-hai-wei-shih|Weihai Shi|Wej-chaj|wei hai|wei hai shi|weihai si|wey hi|wihae|wyhay
+1791706	Wayaobu		37.13611	109.65972	PPLA3	CN	26	113698	1110	Asia/Shanghai	An-ting|An-ting-hsien|Tzu-ch'ang|Vajaobu|Vayaopu|Wa-yao-pao|Wang-yao-pao|Wayaopu|Zichang
+1791748	Wanxian		30.81601	108.37407	PPLA3	CN	33	859662	232	Asia/Shanghai	Gaosuntang|Vansjan'|Wan|Wan-Hsien|Wan-hsien-shih|Wanshien|wan zhou
+1791760	Wanshun		30.04006	106.97159	PPLA4	CN	33	22256	315	Asia/Shanghai	Wanshun Zhen|wan shun|wan shun zhen
+1791925	Wangpu		35.05712	105.43585	PPLA4	CN	15	23414	1916	Asia/Shanghai	wang pu
+1792087	Yinzhu		35.87861	119.97528	PPLA3	CN	25	75656	8	Asia/Shanghai	Chiao-nan|Wang-ko-chuang|Wanggezhuang|yin zhu
+1792105	Wangfen		36.55	118.38333	PPL	CN	25	48052	360	Asia/Shanghai	
+1792516	Loushanguan		28.1368	106.822	PPLA3	CN	18	80344	935	Asia/Shanghai	Loushanguan Zhen|T'ung-tzu|T'ung-tzu-ch'eng|T'ung-tzu-hsien|Tongzi|Tongzi Xian|Tungtze|Tungtze-hsien|lou shan guan|lou shan guan zhen|tong zi|tong zi xian
+1792585	Fuding		27.32734	120.21399	PPLA3	CN	07	192352	13	Asia/Shanghai	Fu-ting|Fu-ting-hsien|Fudin|Tongshan|fu ding
+1792621	Tongling		30.95	117.78333	PPLA3	CN	01	402062	7	Asia/Shanghai	T'ung-ling|T'ung-ling-hsien|Tunlin|Wusong|Yuan-hsien-ch'eng|tong ling|tong ling shi|wu song
+1792636	Tongjing		29.85653	106.8448	PPLA4	CN	33	30673	198	Asia/Shanghai	T'ung-ching-chen|Tongjing Zhen|tong jing|tong jing zhen
+1792795	Tiefu		34.53333	118.03333	PPL	CN	04	87689	29	Asia/Shanghai	T'ieh-fo-ssu|Tiefosi
+1792834	Tianzhuang		36.79583	119.73667	PPLA4	CN	25	64957	21	Asia/Shanghai	tian zhuang
+1792936	Tianliu		37	118.78333	PPL	CN	25	67165	7	Asia/Shanghai	T'ien-liu
+1793089	Taozhuang		34.85	117.33333	PPL	CN	25	60137	53	Asia/Shanghai	T'ao-chuang|ZZH
+1793092	Taozhou		30.90641	119.40865	PPLA3	CN	01	146610	49	Asia/Shanghai	Guangde|Kuang-te|Kuang-te-hsien|Kwangteh|Kwangteh-hsien|Kwangtenchow|Lang-kuang|Taozhou Zhen|guang de|tao zhou|tao zhou zhen
+1793230	Tantou		26.03033	119.59739	PPLA4	CN	07	69050	10	Asia/Shanghai	Tantou Zhen|tan tou|tan tou zhen
+1793419	Tanghe		32.68545	112.83234	PPLA3	CN	09	278055	105	Asia/Shanghai	Binhe|Pi-yuan|T'ang-ho|T'ang-ho-hsien|Tankhe|bin he|tang he
+1793533	Taixing		32.16667	120.01361	PPLA3	CN	04	79655	9	Asia/Shanghai	T'ai-hsing|T'ai-hsing-ch'eng|T'ai-hsing-chen|T'ai-hsing-hsien|Taihing|Taishing|Taixing Shi|Taixing Zhen|tai xing|tai xing shi|tai xing zhen
+1793599	Taipingchang		29.44861	106.97417	PPLA4	CN	33	10208	481	Asia/Shanghai	Taipingchang Zhen|tai ping chang|tai ping chang zhen
+1793614	Taiping		30.26204	107.29287	PPLA4	CN	33	24393	421	Asia/Shanghai	T'ai-p'ing-chen|Taiping Zhen|tai ping|tai ping zhen
+1793674	Shanghe		30.16036	105.93403	PPLA4	CN	33	20654	247	Asia/Shanghai	Shanghe Zhen|Taihe|shang he|shang he zhen|tai he
+1793725	Tai’an	Tai'an	30.06603	105.80934	PPLA4	CN	33	24258	259	Asia/Shanghai	T'ai-an-ch'ang|Tai'an Zhen|tai an|tai an zhen
+1793743	Suzhou		33.63611	116.97889	PPLA2	CN	01	1647642	34	Asia/Shanghai	Su-hsien|Suchow|Suchzhou|Suxian|su zhou shi
+1793899	Suicheng		33.8963	117.93307	PPLA3	CN	04	256665	22	Asia/Shanghai	Sui-ch'eng-chen|Sui-ning-ch'eng|Sui-ning-hsien|Suining|Sujchehn
+1794067	Songbai		31.75685	110.67252	PPLA3	CN	12	31207	1166	Asia/Shanghai	Shen-nung-chia|Shennongjia|Sung-hsiang-p'ing|song bai
+1794103	Shangsi		22.15627	107.97953	PPLA3	CN	16	71468	188	Asia/Shanghai	Shang-ssu|Shang-ssu-hsien|Shangsze|Shangsze-hsien|Siyang|shang si|si yang
+1794328	Shuozhou		39.31583	112.4225	PPLA2	CN	24	433700	1098	Asia/Shanghai	SZH|Shochzhou|Shohchow|Shohsien|Shosyan'|Shou-hsien|Shuo|Shuo-hsien|Shuoxian|shuo zhou|shuo zhou shi
+1794478	Shuijiang		29.2476	107.28443	PPLA4	CN	33	50918	573	Asia/Shanghai	Shui-chiang|Shui-chiang-shih|Shuijiang Zhen|shui jiang|shui jiang zhen
+1794592	Shuangshi		29.40031	105.83781	PPLA4	CN	33	24315	315	Asia/Shanghai	Shuang-shih-ch'iao|Shuangshi Zhen|Shuangshiqiao|shuang shi|shuang shi zhen
+1794682	Shuangjiang		30.21754	105.7452	PPLA4	CN	33	33771	263	Asia/Shanghai	Shuang-chiang|Shuang-chiang-chen|Shuangjiang Zhen|Shuantszyanchzhen'|Xiangjiaba|shuang jiang|shuang jiang zhen|xiang jia ba
+1794685	Shuangjiang		26.15467	109.7138	PPLA3	CN	11	8320	525	Asia/Shanghai	Shuang-chiang|Shuang-chiang-k'ou|T'ung-tao|T'ung-tao-t'ung-tsu-tzu-chih-hsien|Tongdao|shuang jiang
+1794700	Shuanghe		29.32074	105.56942	PPLA4	CN	33	49411	320	Asia/Shanghai	Shuang-ho-ch'ang|Shuanghe Zhen|Shuanghechang|shuang he|shuang he zhen
+1794721	Shuanghe		29.54932	107.71841	PPLA4	CN	33	9826	1350	Asia/Shanghai	Lanbazi|Shuanghe Xiang|lan ba zi|shuang he|shuang he xiang
+1794886	Shiye		28.38168	109.05747	PPLA4	CN	33	9069	379	Asia/Shanghai	Shi-yasi|Shih-yeh|Shih-yeh-ssu|Shiye Zhen|shi ye|shi ye zhen
+1794949	Shituo		29.71613	107.13564	PPLA4	CN	33	26144	194	Asia/Shanghai	Shituo Zhen|shi tuo|shi tuo zhen
+1795060	Shiqi		22.51682	113.38521	PPLX	CN	30	257472	8	Asia/Shanghai	Chung-shan|Chung-shan-ku-chih|Heungschan|Heungshan|Hsiang-shan|Shekki|Shici|Shih-ch'i|Shih-ch'i-chen|Shiqi Jiedao|Shiqizhen|Zhongshan|shi qi|shi qi jie dao
+1795270	Shijiazhuang		38.04139	114.47861	PPLA	CN	10	5758403	77	Asia/Shanghai	Chen-t'ou|Chentow|Chioh-ka-chng-chhi|S'-tia-cuang|SJW|Shicziyajuan|Shiczjachzhuan|Shih-chia-chuang|Shih-chia-chuang-shih|Shih-chuang-shih|Shih-men|Shih-men-shih|Shihjiazhuang|Shihkiachwan|Shihkiachwang|Shijiazhuang Shi|Shitszyachzhuan|Shizhjazhuan|Shudzjadzhuan|Siciyajuang|Sicsiacsuang|Sidziadzuangas|Sidzjadzuana|Sidzjadzuang|Sigjaguango|Sioh-ga-cong|Sitziazouank|Swzgyahcuengh|Thach Gia Trang|chux ceiy cwng|sa-cyacvanga|seujajwang si|shi jia zhuang|shi jia zhuang shi|shidziajuani|shyjyatshwangh|shyjyazhwang|sijiyajhu'anga|sijiyajhuyam|sizi'azu'anga
+1795330	Shihui		29.57177	108.61017	PPLA4	CN	33	15205	464	Asia/Shanghai	Shih-hui|Shihui Zhen|shi hui|shi hui zhen
+1795411	Shidui		36.39333	119.30861	PPL	CN	25	35367	78	Asia/Shanghai	
+1795579	Yanta		36.24111	115.66722	PPLA3	CN	25	79196	41	Asia/Shanghai	Hsin|Hsin-hsien|Hsin-hsien-ch'eng|Shen-hsien|Shenxian|Sinhsien|yan ta
+1795708	Shekou		22.49359	113.9156	PPLA4	CN	30	18730	30	Asia/Shanghai	Shekou Jiedao|ZYK|she kou|she kou jie dao
+1795855	Shaoxing		30.00237	120.57864	PPLA3	CN	02	2300000	21	Asia/Shanghai	RNX|Sao-sing|Saosing|Shao-hsing|Shaohing|Shaohingfu|Shaosin|Shaosing|Shaoxing City|Shawshin shehiri|Siau-heng-chhi|Sieu-hing|Sjaoxing|Thieu Hung|saosing si|shao xing|shao xing shi|shawksynj|shawshng|shawshyng|soheung
+1795909	Shanyang		26.67019	119.20509	PPLA4	CN	07	6810	642	Asia/Shanghai	Shanyang Zhen|shan yang|shan yang zhen
+1795993	Shanji		34.20472	117.59556	PPL	CN	04	50617	29	Asia/Shanghai	Danji|Shan-chi
+1796068	Shangluo		33.86667	109.93056	PPLA2	CN	26	531696	702	Asia/Shanghai	DFA|Shanchzhou|Shang|Shang-hsien|Shangchow|Shangxian|Shangzhou|Shanlo|Shansyan|shang luo shi
+1796134	Shangqiu		34.4143	115.65613	PPLA2	CN	09	1859723	52	Asia/Shanghai	Kuei-te|Kweiteh|Shanciu|Shang-ch'in|Shang-ch'iu|Shang-ch'iu-hsien|Shangkiu|Shangkiuhsien|shang qiu|shang qiu shi
+1796209	Shanghuang		31.32047	109.48416	PPLA4	CN	33	25648	721	Asia/Shanghai	Shanghuang Zhen|Shanghuangkkong|Shanghuangqian|shang huang|shang huang kong|shang huang zhen
+1796236	Shanghai		31.22222	121.45806	PPLA	CN	23	24874500	12	Asia/Shanghai	Gaa Ding|Ka Ting|SHA|San'nkae|Sanchajus|Sangaj|Sangay|Sanghaj|Sanghay|Sanhaja|Sanhajo|Sanxay|Schanghai|Seung hoi|Shang-hai|Shang-hai-shih|Shangai|Shangaj|Shanghai City|Shankhaj|Shanxay|Sheung Hoi|Sjanghae|Sjanghai|Szanghaj|Thuong Hai|Xangai|cankay|hu|sagha'i|sangha'i|sanghae|sanghai|seiynghi|shang hai|shang hai shi|shanghay|shanghhay|shanhai|shnghay
+1796356	Shaliuhe		37.326	100.13439	PPLA3	CN	06	12964	3302	Asia/Shanghai	Gangca|Gangcha Xian|Kang-ch'a|Sha-liu-ho|gang cha xian|sha liu he
+1796449	Shagang		21.66667	109.03333	PPL	CN	16	30710	4	Asia/Shanghai	
+1796506	Sanzhuang		35.50333	119.17167	PPL	CN	25	52214	77	Asia/Shanghai	San-chuang
+1796743	Sanjiaocheng		36.89083	100.99972	PPLA3	CN	06	11196	3002	Asia/Shanghai	Hai-yen|Haiyan|Haiyan Xian|Hsing-lung-chuang|San-chiao-ch'eng|hai yan xian|san jiao cheng
+1796755	Sanjiao		29.05028	106.73639	PPLA4	CN	33	35486	274	Asia/Shanghai	San-chiao|San-chiao-chen|Sanjiao Zhen|san jiao|san jiao zhen
+1796797	Sanhui		30.08167	106.5912	PPLA4	CN	33	51413	266	Asia/Shanghai	San-hui-pa|Sanhui Zhen|Sanhuiba|san hui|san hui zhen
+1796824	Sanhe		33.29927	105.16692	PPLA4	CN	15	11916	1105	Asia/Shanghai	san he
+1796989	Changsha		22.38124	112.68492	PPLA3	CN	30	688242	6	Asia/Shanghai	Ch'ang-sha-chen|Changsha Jiedao|Chansha|K'ai-p'ing-hsien|Kaiping|San-pu|San-pu-chen|Sanbu|kai ping|zhang sha|zhang sha jie dao
+1797091	Tongren		35.51483	102.016	PPLA2	CN	06	103700	2506	Asia/Shanghai	Longwu Zhen|Lung-wu|Lung-wu-chen|Lung-wu-ssu|Rongwo|T'ung-jen|T'ung-jen-hsien|Tongren Xian|Tunren|Tunzhen'|long wu|long wu zhen|tong ren|tong ren shi|tong ren xian
+1797100	Ronglong		29.43589	105.44865	PPLA4	CN	33	32983	403	Asia/Shanghai	Jung-lung-ch'ang|Ronglong Zhen|Ronglongchang|rong long|rong long zhen
+1797106	Rongjiang		26.55	101.25	PPLA4	CN	29	32291	1180	Asia/Shanghai	
+1797121	Jieyang		23.5418	116.36581	PPLA2	CN	30	1899394	7	Asia/Shanghai	Chieh-yang|Chieh-yang-hsien|Chieh-yung|Chien Yang|Czejan|Giek-iong|Kiat-iong-chhi|Kiehyang|Kityang|Kityang-hsien|Rongcheng|SWA|Tie-jang|Yet Duong|jie yang|jie yang shi|jieyang si|jy yang|jyyyang
+1797172	Renxian		30.66092	107.67895	PPLA4	CN	33	21499	450	Asia/Shanghai	Jen-hsien|Renxian Zhen|Shahepu|ren xian|ren xian zhen|sha he pu
+1797181	Renqiu		38.70941	116.10086	PPLA3	CN	10	98569	17	Asia/Shanghai	Jen-ch'iu|Jen-ch'iu-ch'eng-kuan|Jen-ch'iu-hsien|Jenkiu|Jenkiuhsien|Zhen'tsyu|ren qiu|ren qiu shi
+1797313	Qihama		33.38132	101.98551	PPLA4	CN	15	5658	3460	Asia/Shanghai	Qihama Xiang|Qukama|qi ha ma|qi ha ma xiang
+1797505	Qishan		34.63333	116.8	PPL	CN	04	51750	39	Asia/Shanghai	Ch'i-shan|Hsi-shan
+1797514	Qisha		21.57503	108.47898	PPL	CN	16	44561	-9999	Asia/Shanghai	Ch'i-sha|Ch'i-sha-hsu
+1797535	Qiongshan		20.00864	110.35384	PPL	CN	31	87657	20	Asia/Shanghai	Ch'iung-chou|Ch'iung-shan|Ch'iung-shan-hsien|Hoihow|Kiung chow fu|Kiungchow|Kiungshan|Kiungshan-hsien|Qiongshan Qu|Qiongzhou|qiong shan|qiong shan qu
+1797595	Qinhuangdao		39.94104	119.58936	PPLA2	CN	10	759718	2	Asia/Shanghai	BPE|Cchin-chuang-tao|Ch'in-huang-tao|Ch'in-huang-tao-shih|Chin-hong-to-chhi|Ching Wang Tao|Chinwangtao|Chinxuangdaw shehiri|Cin'khuandao|Cing-huong-do|Cinhuangdao|Cinhuangdauo|Cinkhuandao|Cinkhuangdao|Cjinhuandao|SHP|Tan Hoang GJao|chinhwangdao si|kynghwangdaw|qin huang dao|qin huang dao shi|tshnhwanghdaw
+1797658	Jinjiang		24.81978	118.57415	PPLA3	CN	07	1416151	33	Asia/Shanghai	Ceng-gong|Ch'ing-yang|Ch'ing-yang-chen|Chin-chiang|Chin-kang-chhi|Czin'czjan|JJN|Jinjiang Shi|Qingyang|Qingyang Zhen|Tan Giang|Tsin-kong-su|jin jiang|jin jiang shi|jinjang si|jnjyang|jnjyang  fwjyan|jynjyang|qing yang|qing yang zhen
+1797715	Qingshuping		27.38083	112.02056	PPL	CN	11	62800	134	Asia/Shanghai	Ch'ing-shu-p'ing|Tsingshuping
+1797766	Qingshanquan		34.41639	117.36306	PPL	CN	04	44314	36	Asia/Shanghai	Ch'ing-shan-ch'uan|Ch'ing-shan-ch'uan-chi
+1797793	Qingquan		30.45113	115.25593	PPLA3	CN	12	76154	35	Asia/Shanghai	Ch'i-shui|Ch'i-shui-hsien-ch'eng|Cincjuan'|Hsi-shui|Hsi-shui-hsien|Kishui-hsien|Qingshui Zhen|Sishui|Xishui|Xishui Xian|qing quan|qing quan zhen|xi shui xian
+1798078	Qidu		26.76528	119.54722	PPL	CN	07	7770	14	Asia/Shanghai	Ch'i-tu
+1798408	Puzi		29.63292	108.32825	PPLA4	CN	33	18133	579	Asia/Shanghai	Puzi Zhen|Puziba|pu zi|pu zi zhen
+1798462	Puji		36.13194	119.72111	PPLA4	CN	25	52563	57	Asia/Shanghai	P'u-chi|Pushang
+1798480	Yongning		22.76101	108.48359	PPLA3	CN	16	61690	82	Asia/Shanghai	P'u-ching|P'u-ching-chen|P'u-ching-hsu|P'u-maio|P'u-miao-chen|P'u-miao-hsu|Pu chi|Pumiao|Pumiao Zhen|Yung-ning|Yung-ning-hsien|pu miao|pu miao zhen|yong ning
+1798537	Pu’an	Pu'an	32.03728	105.46686	PPLA4	CN	32	42577	480	Asia/Shanghai	Chien-chou|Chien-ke|Chien-ko|Chien-ko-hsien|Jiange|Jiange Xian|Kienchow Peh|Kienko|Kienko-hsien|Pu'an Zhen|Tszyan'ge|jian ge xian|pu an|pu an zhen
+1798636	Gutao		37.2025	112.17806	PPLA3	CN	24	42000	763	Asia/Shanghai	Gutao Zhen|P'ing-yao-hsien|Pin'yao|Pingyao|Pingyao County|Pingyao Xian|Pinujao|Xian de Pingyao|gu tao|gu tao zhen|ping yao xian
+1798654	Pingxiang		27.61672	113.85353	PPLA2	CN	03	893550	167	Asia/Shanghai	Bing-hiong|Binh Huong|Dingsiang|P'ing-hsiang|P'ing-hsiang-chen|P'ing-hsiang-hsien|P'ing-hsiang-hsien-ch'eng|P'ing-hsiang-shih|PXG|Pching-siang|Pheng-hiong-chhi|Phin-hiong-su|Pingsiang|Pingsiang-hsien|Pingsjang|Pingxiang Shi|Pinsjan|ping xiang|ping xiang shi|pingsyang si|pngshyang|pyngshyang
+1798684	Pingtan		29.84594	105.87782	PPLA4	CN	33	30816	264	Asia/Shanghai	Pingtan Zhen|ping tan|ping tan zhen
+1798858	Pingba		31.99823	108.51737	PPLA4	CN	33	10342	581	Asia/Shanghai	Pingba Zhen|ping ba|ping ba zhen
+1798900	Pengze		29.89885	116.54572	PPLA3	CN	03	350000	51	Asia/Shanghai	P'eng-tse|P'eng-tse-hsien|P'eng-tse-hsien-ch'eng|Pang-tsis Hien|Pehnczeh|Pengtsch|Pengtseh|Pengtseh-hsien
+1798972	Peicheng		34.73611	116.92472	PPLA3	CN	04	195363	40	Asia/Shanghai	P'ei|P'ei-ch'eng-chen|P'ei-hsien|Pehjsjan'|Peixian
+1799194	Guang’an	Guang'an	30.47413	106.63696	PPLA2	CN	32	858159	244	Asia/Shanghai	Guanuan'|Kuang-an|Kuang-an-hsien|Kwang-an-hsien|Kwangan|Kwanganchow|Nonghui|guang an shi
+1799206	Niyang		33.81944	105.82139	PPLA4	CN	15	13284	1087	Asia/Shanghai	Niyang Zhen|Niyangzhen|ni yang|ni yang zhen
+1799362	Hanyuan		32.834	106.25035	PPLA3	CN	26	50440	797	Asia/Shanghai	Ch'iang-chou|Hanyuan Zhen|Ning-ch'iang|Ning-ch'iang-hsien|Ningkiang|Ningkiang-hsien|Ningkiangchow|Ningqiang|Ningqiang Xian|Nintsyan|han yuan|han yuan zhen|ning qiang|ning qiang xian
+1799383	Ninghai		37.38422	121.60859	PPLA4	CN	25	56937	12	Asia/Shanghai	Mou-p'ing|Mou-p'ing-hsien|Mowping|Muping|Ning-hai|Ninghai Jiedao|Ninghaichow|ning hai|ning hai jie dao
+1799389	Ning’er	Ning'er	23.04053	101.03683	PPLA3	CN	29	162711	1380	Asia/Shanghai	Niner|Ning-erh|Ning-erh-chen|Ning-erh-hsien|P'u-erh|Pu'er|Pu-erh-pu|Puerhfu|ning er
+1799473	Oula		34.07654	101.72183	PPLA4	CN	15	5142	3402	Asia/Shanghai	Ngura|Ogura|Ou-la|Oula Xiang|ou la|ou la xiang
+1799491	Neijiang		29.58354	105.06216	PPLA3	CN	32	1251095	349	Asia/Shanghai	Lai-kang-chhi|NJB|Nehjczjan|Nei-chiang|Nei-chiang-hsien|Nei-chiang-shih|Neikiang|Neikianghsien|Nej-tiang|Nejgjan|Noi Giang|Noi-geng|Nui-kong-su|nayjyang|nei jiang|nei jiang shi|neijang si
+1799629	Nanyang		33.00524	112.54659	PPLA2	CN	09	1811812	126	Asia/Shanghai	Lam-iong-chhi|NNY|Nam Duong|Nan'jan|Nan-jang|Nan-yang-shih|Nang-iong|Nanjang|Nanyan|Nanyang i Henan|Nenyang shehiri|nan yang|nan yang shi|nan-yang si
+1799686	Nanxi		28.84209	104.97958	PPLA3	CN	32	96061	274	Asia/Shanghai	Nan-ch'i|Nan-ch'i-hsien|Nan-hsi|Nanki|Nanki-hsien|nan xi
+1799722	Nantong		32.03028	120.87472	PPLA2	CN	04	2273326	6	Asia/Shanghai	Lam-thong-chhi|NTG|Nam Thong|Nan'tun|Nan-t'ung|Nan-t'ung-hsien|Nan-t'ung-shih|Nan-tchung|Nang-tung|Nantun|Nantung|Nentung shehiri|T'ung-chou|Tunchow|Tungchow|hna nthng|nan tong|nan tong shi|nantang|nantung si|nantwng
+1799749	Nanshu		37.02014	120.33731	PPLA4	CN	25	40188	111	Asia/Shanghai	Nanshu Zhen|nan shu|nan shu zhen
+1799845	Nanping		29.08639	106.98722	PPLA4	CN	33	32888	655	Asia/Shanghai	Nanping Zhen|nan ping|nan ping zhen
+1799869	Nanning		22.81667	108.31667	PPLA	CN	16	5977185	91	Asia/Shanghai	Lam-leng-chhi|NNG|Nam Ninh|Nam-nen-su|Namzningz|Nan'nin|Nan-ning|Nan-ning-shih|Nang-ning|Nanin|Naning|Naningas|Naningo|Nannin|Nannina|Nanning Shi|Nanninq|Yung-ning|Yung-ning-hsien|hnan hning|nan ning|nan ning shi|nananinga|naniga|nanim|nanning si|nannyng|nanyng|nanyngh
+1799908	Nanlong		31.35333	106.06309	PPLA3	CN	32	63405	352	Asia/Shanghai	Nan-pu|Nan-pu-hsien|Nanbu|nan long
+1799962	Nanjing		32.06167	118.77778	PPLA	CN	04	9314685	22	Asia/Shanghai	NKG|Nam Kinh|Nam-kin-su|Namkin|Nan'czin|Nan'zhin|Nan-ching|Nan-ching-shih|Nanchino|Nanchinum|Nandzing|Nandzjina|Nang-ging|Nanjing Shi|Nankijn|Nankin|Nankinas|Nanking|Nankingo|Nanquim|Nanquin|Nantsin'nk|Nanzging|hnan cing|namgyeong|nan jing|nan jing shi|nanajiga|nanajim|nanajinga|nancin|nanjina|nanjing|nanjing si|nanjinga|nanjng|nanjyng|nanjyngh|nnjng
+1799986	Nanjian		25.04493	100.51437	PPLA3	CN	29	50083	1401	Asia/Shanghai	Nan-chien|Nan-chien-chen|Nan-chien-i-tsu-tzu-chih-hsien|Nankien|nan jian
+1800088	Nanfeng		23.72695	111.79723	PPLA4	CN	30	86129	39	Asia/Shanghai	Hoikin|Hoikin-hsien|K'ai-chien|K'ai-chien-hsien|Nan-feng-chen|Nanfeng Zhen|nan feng|nan feng zhen
+1800130	Nancun		36.53278	120.13389	PPLA4	CN	25	124210	18	Asia/Shanghai	Nan-ts'un|Nan-ts'un-chen|Nankun|nan cun
+1800163	Nanchang		28.68396	115.85306	PPLA	CN	03	2357839	20	Asia/Shanghai	KHN|Lam-chhiong-chhi|Nam Xuong|Nam-chhong-su|Nan'chan|Nan-cchang|Nan-ch'ang-hsien|Nan-ch'ang-shih|Nancan|Nancana|Nancang|Nancangas|Nancano|Nanchan|Nanchang-fu|Nancianga|Nancsang|Nang-chiong|Nanzcangh|nan chang|nan chang shi|nanacanga|nanacham|nanachanna|nanchang|nanchang si|nantshangh|nnchang
+1800175	Nanbin		29.9994	108.10913	PPLA3	CN	33	118597	549	Asia/Shanghai	Nanbin Zhen|Shih-chu|Shih-chu-hsien|Shizhu Tujiazu Zizhixian|nan bin|nan bin zhen|shi zhu tu jia zu zi zhi xian
+1800217	Naliang		21.66667	107.86667	PPL	CN	16	41577	58	Asia/Shanghai	Na-liang-hsu|Nach'ang|Naleung
+1800334	Mudong		29.57334	106.83928	PPLA4	CN	33	36704	201	Asia/Shanghai	Mu-tung|Mu-tung-ch'ang|Mu-tung-chen|Mudong Zhen|mu dong|mu dong zhen
+1800430	Miyang		24.40417	103.44278	PPLA3	CN	29	72485	1433	Asia/Shanghai	Mi-lo|Mi-lo-hsien|Mi-lo-hsien-i-tsu-tzu-chih-ch'u|Mile|Mile Xian|mi lei|mi lei xian|mi yang
+1800490	Mingyu		29.3069	107.11792	PPLA4	CN	33	11934	493	Asia/Shanghai	Ming-yu-chen|Mingyu Zhen|ming yu|ming yu zhen
+1800544	Micheng		25.34294	100.48725	PPLA3	CN	29	89144	1671	Asia/Shanghai	Mi-ch'eng-chen|Mi-tu|Mi-tu-chen|Mi-tu-chieh|Mi-tu-hsien|Midu|mi cheng
+1800688	Mengwang		22.45	101.38333	PPL	CN	29	13255	1503	Asia/Shanghai	Pan-na-meng-wang|meng wang|meng wang xiang
+1800829	Wuchuan		21.45713	110.76591	PPL	CN	30	907354	8	Asia/Shanghai	Hai-lu|Mei-lu-shih|Mei-mao|Meilu|Muiluk|Uchuan'|wu chuan
+1800982	Mawang		28.89331	108.95114	PPLA4	CN	33	33456	352	Asia/Shanghai	Ma-wang-ch'ang|Mawang Zhen|ma wang|ma wang zhen
+1801180	Maoming		21.66625	110.91364	PPLA2	CN	30	1307802	31	Asia/Shanghai	Bo-beng-chhi|Chaozhou|Hsin-p'o|Maiu-ming|Mao-ming|Mao-ming-shih|Maomin|Mau Danh|Meu-miang-su|mao ming|mao ming shi|maoming si|mawmng|mawmyng
+1801243	Maocun		34.37667	117.25056	PPL	CN	04	57649	57	Asia/Shanghai	Mao-ts'un|Mao-ts'un-chen|Maotsuntsi
+1801582	Macheng		31.18013	115.02213	PPL	CN	12	435076	57	Asia/Shanghai	HBM|Ma-ch'eng-hsien|Machehn|ma cheng|ma cheng shi|macheong si
+1801615	Maba		24.68413	113.59839	PPLA3	CN	30	113609	68	Asia/Shanghai	Ch'u-chiang|Ma-pa|Ma-pa-hsu|Qujiang|ma ba
+1801633	Ma’ai	Ma'ai	34.594	102.478	PPLA3	CN	15	10988	3118	Asia/Shanghai	Ma'nge|ma ai
+1801792	Luoyang		34.67345	112.43684	PPLA2	CN	09	1390581	128	Asia/Shanghai	Honan|Honanfu|LYA|Lac Duong|Lajan|Lo-yand|Lo-yang|Lo-yang-hsien|Lo-yang-shih|Lojan|Lojan shaary|Lojang|Lok-iong|Lok-iong-chhi|Louogian'nk|Luo-jang|Luojan|Luojang|Luojangas|Luojango|he nan fu|lk xei yng|loiani|lu'oyanga|luo yang|luo yang shi|lwoyang si|lwwyang|lwyangh|lwywyang
+1801876	Luomen		34.75417	105.02472	PPLA4	CN	15	89998	1413	Asia/Shanghai	Lo-men|Lo-men-chen|luo men
+1801885	Luolong		28.80557	104.89906	PPL	CN	32	40612	292	Asia/Shanghai	Lo-lung|luo long
+1801909	Luojiang		31.30497	104.50484	PPLA3	CN	32	212186	509	Asia/Shanghai	Lo-chiang|Lo-chiang-chen|Lo-chiang-hsien|Lokiang|Lokiang-hsien|Lotszyan|Luoczjan|luo jiang
+1801969	Luodian		31.41556	121.33444	PPL	CN	23	118323	6	Asia/Shanghai	Lo-tien|Lo-tien-chen|Luodjan'|luo dian
+1802020	Lulou		34.71667	116.76667	PPL	CN	04	63704	40	Asia/Shanghai	
+1802065	Lujiao		29.13436	108.28523	PPLA4	CN	33	9519	329	Asia/Shanghai	Lujiao Zhen|Lujiaotuo|lu jiao|lu jiao zhen
+1802068	Lucheng		31.23357	117.28057	PPLA3	CN	01	89119	15	Asia/Shanghai	Lu-chiang|Lu-chiang-hsien|Lujiang|Lujiang Xian|Lukiang|Lukiang-hsien|lu cheng|lu jiang xian
+1802206	Lu’an	Lu'an	31.73561	116.51688	PPLA2	CN	01	1644344	81	Asia/Shanghai	LLQ|Liu-an|Liu-an-hsien|Liuanchow|Lu'an Shi|Luan'|liu an|liu an shi
+1802296	Longxing		29.70199	106.7911	PPLA4	CN	33	36297	273	Asia/Shanghai	Longxing Zhen|Lung-hsing|long xing|long xing zhen
+1802407	Longtan		29.44631	107.10217	PPLA4	CN	33	36511	694	Asia/Shanghai	Longtan Zhen|Longtanba|Lung-t'an|long tan|long tan zhen
+1802476	Longquan		24.67193	102.1613	PPLA3	CN	29	91534	1591	Asia/Shanghai	I-men|I-men-hsien|Longquan Zhen|Luncjuan'|Yimen|Yimen Xian|long quan|yi men|yi men xian
+1802563	Longju		30.6109	108.63518	PPLA4	CN	33	31982	375	Asia/Shanghai	Longju Zhen|Lung-chu-pa|long ju|long ju zhen
+1802656	Longgang		22.72289	114.26326	PPLA4	CN	30	215273	34	Asia/Shanghai	District de Longgang|Liung-kong-khi|Long Cuong|Longgang Barrutia|Longgang District|Longgang Jiedao|Lun-kong|Lung-kang|Lung-kang-hsu|Lungan|Lungkonghu|langang|long gang|long gang jie dao|long gang qu|lung-gang gu
+1802659	Longfeng		30.38793	109.50706	PPLA4	CN	12	61862	448	Asia/Shanghai	Longfengba|Longfengba Zhen|Lung-feng-pa|long feng ba|long feng ba zhen
+1802665	Long’e	Long'e	25.80722	109.2125	PPLA4	CN	18	16928	210	Asia/Shanghai	
+1802686	Longcheng		35.00096	105.97339	PPLA4	CN	15	25055	1497	Asia/Shanghai	long cheng
+1802695	Longchang		26.66667	107.91667	PPL	CN	18	18563	999	Asia/Shanghai	
+1802788	Licheng		31.42813	119.48353	PPLA3	CN	04	72276	9	Asia/Shanghai	Li-ch'eng-chen|Li-yang-ch'eng|Li-yang-hsien|Licheng Zhen|Liyang|Liyang Shi|li cheng|li cheng zhen|li yang shi
+1802875	Guankou		28.15861	113.62709	PPLA3	CN	11	1380000	79	Asia/Shanghai	Liu-yang-hsien|Liujang|Liuyang|Liuyang Shi|guan kou|liu yang|liu yang shi
+1803010	Liukuaizhuang		39.24789	117.33941	PPL	CN	28	5384	5	Asia/Shanghai	liu kuai zhuang
+1803331	Linxia Chengguanzhen		35.60028	103.20639	PPLA3	CN	15	274466	1893	Asia/Shanghai	Ho-chou|Khechzhou|Lin'sja|Lin'sya|Lin-hsia|Lin-hsia-hsien|Lin-hsia-shih|Lin-hsin|Linsia|Linxia|Linxia Shi|lin xia cheng guan zhen|lin xia shi
+1803334	Linxi		39.71183	118.44954	PPL	CN	10	100316	46	Asia/Shanghai	Lin-hsi|Lin-hsi-chuang|Linsi|lin xi
+1803352	Linshui		36.42472	114.20472	PPL	CN	10	109955	138	Asia/Shanghai	Linshuj
+1803364	Linqu		36.51556	118.53972	PPL	CN	25	299646	97	Asia/Shanghai	Lin-ch'u|Lin-ch'u-hsien|Linku
+1803367	Qingnian		36.84092	115.71087	PPLA3	CN	25	110046	38	Asia/Shanghai	Lin'cin|Lin-ch'ing|Lin-ch'ing-hsien|Lin-ch'ing-shih|Linqing|Lintsing|Lintsingchow|lin qing|qing nian
+1803397	Linjiang		31.09956	108.21964	PPLA4	CN	33	71149	193	Asia/Shanghai	Lin-chiang|Lin-chiang-shih|Lin-chiang-ssu|Linjiang Zhen|lin jiang|lin jiang zhen
+1803448	Lingwu Nongchang		38.13333	106.3	PPLF	CN	21	9949	1118	Asia/Shanghai	
+1803616	Xishan		27.66667	113.5	PPLA3	CN	11	98162	69	Asia/Shanghai	Li-ling-ch'eng|Li-ling-hsien|Lilin|Liling|Liling Shi|li ling|li ling shi|xi shan
+1803793	Licha		36.05722	119.78333	PPLA4	CN	25	55140	80	Asia/Shanghai	li cha
+1803841	Lianzhou		24.78186	112.3712	PPLA3	CN	30	92827	99	Asia/Shanghai	Lianxian|Lianzhou Zhen|Lien|Lien-chou|Lien-chou-chen|Lien-chou-ko-tsu-tzu-chih-hsien|Lien-hsien|Lien-yang|Linchow|Linhsien|lian zhou|lian zhou zhen
+1803886	Anning		24.92271	102.48496	PPLA3	CN	29	106795	1836	Asia/Shanghai	Annin|Anning Shi|Anning-chow|an ning|an ning shi|lian ran|lian ran zhen
+1803940	Liangzhai		34.5	116.75	PPL	CN	04	54742	44	Asia/Shanghai	Liang-chai
+1803979	Liangshui		33.43177	104.80909	PPLA4	CN	15	27281	1054	Asia/Shanghai	Liangshui Zhen|liang shui|liang shui zhen
+1804039	Lianghekou		33.6904	104.488	PPL	CN	15	11653	1237	Asia/Shanghai	Liang-ho-k'ou|Lyankhekou|liang he kou
+1804081	Liangdang Chengguanzhen		33.90972	106.30222	PPLA3	CN	15	11477	965	Asia/Shanghai	Chengguanzhen|Liang-tang|Liang-tang-hsien|Liangdang|Liangdang Xian|Lyandan|liang dang|liang dang cheng guan zhen|liang dang xian
+1804120	Lianjiang		21.64673	110.28172	PPL	CN	30	1363470	46	Asia/Shanghai	Lei-pei|Liancheng|Lien-chiang|Lien-chiang-hsien|Limkong|Limkong-hsien|Ljan'czjan|Lunkong|Shih-ch'eng|lian jiang
+1804153	Leshan		29.56227	103.76386	PPL	CN	32	662814	375	Asia/Shanghai	Chia-ting|Kiating|Kiatingfu|LSG|Lac Son|Le-san|Lehshan'|Lo-shan|Lo-shan-hsien|Lok-san-chhi|Lok-sang|le shan|le shan shi|leosan si|lyshan
+1804162	Lengshuitan		26.4111	111.59559	PPL	CN	11	88935	101	Asia/Shanghai	Leng-shui-t'an-shih|Leng-shui-t'ang|Lengshuitanqu|leng shui tan
+1804174	Lengshuiguan		29.38155	107.14378	PPLA4	CN	33	7345	931	Asia/Shanghai	Lengshui|Lengshuiguan Xiang|leng shui guan|leng shui guan xiang
+1804252	Lecheng		25.128	113.35041	PPLA3	CN	30	124268	109	Asia/Shanghai	Lechang|Lechehn|Lecheng Jiedao|Lo-ch'ang|Lo-ch'ang-hsien|Loh Ch'ang|Lohchong-hsien|Lokcheon|Lokchong|le cheng|le cheng jie dao
+1804525	Langmusi		34.08778	102.62806	PPLA4	CN	15	5054	3373	Asia/Shanghai	Dagcanglhamo|Lang-mu-ssu|Lang-mu-su|Lhamogoinba|Se-ch'ih-ssu
+1804540	Langfang		39.52079	116.71471	PPLA2	CN	10	868066	19	Asia/Shanghai	An-tz'u|Anci|LFA|Lanfan|Lang-fang-chen|lang fang|lang fang shi
+1804591	Laiwu		36.19278	117.65694	PPLA3	CN	25	989535	182	Asia/Shanghai	Chiu-lai-wu|Lai Vu|Lai-bu-chhi|Lai-wu-hsien|Laj-wu|Laju|lai wu|lai wu shi|laiu si|layww
+1804609	Laibin		23.74743	109.22222	PPLA2	CN	16	910282	72	Asia/Shanghai	Lai Tan|Lai-bing|Lai-pin|Lai-pin-chen|Lai-pin-chhi|Lai-pin-hsien|Laiping|Laj-pin|Lajbin'|Leizbingz|Loi-pin-su|lai bin|lai bin shi|laibin si|laybn|laybyn|layybn
+1804618	Labuleng		35.20125	102.52117	PPLA3	CN	15	22970	2926	Asia/Shanghai	Hsia-ho|Hsia-ho-hsien|La-pu-leng|Labran|Labrang|Labuleng Zhen|Lapulengsze|Lorang Trashikhyil|Syakhe|Te-wu-lu|Te-wu-lu-shih|Xiahe|Xiahe Xian|la bo leng|la bo leng zhen|xia he xian
+1804645	Kunyang		27.66583	120.56583	PPL	CN	02	65009	146	Asia/Shanghai	P'ing-yang-hsien|P'ing-yang-hsien-ch'eng|Pingyang
+1804651	Kunming		25.03889	102.71833	PPLA	CN	29	5950578	1895	Asia/Shanghai	Con Minh|Gvwnhmingz|K'un-ming-hsien|K'un-ming-shih|KMG|Kchun-ming|Khun-beng-chhi|Kong-ming|Kounmink|Kuenming|Kun'min|Kun'min shaary|Kun'min'|Kunmin|Kunmina|Kunming Shi|Kunmingas|Kunmingo|Kunminq|Yun-nan|Yunnanfu|kanamiga|khunh ming|kn ming|kun ming|kun ming shi|kunamim|kunaminga|kunming si|kunminga|kwnmng|kwnmyng|kwnmyngh|qwnmyng
+1804687	Kuangshi		38.0725	114.04611	PPL	CN	10	27836	302	Asia/Shanghai	Kuangshizhen
+1804879	Kaifeng		34.7986	114.30742	PPL	CN	09	1451741	76	Asia/Shanghai	K'ai-feng-hsien|K'ai-feng-shih|Kai Feng|Kai-feng Fu|Kai-hung|Kajfehn|Kajfen|Kajfeng|Kajfyn|Kayfin|Kchaj-feng|Keyfeng shehiri|Khai Phong|Khai-hong-chhi|kai feng|kai feng shi|kaipeong si|kayfng|kayfngh|kayfyng|khi feing
+1804930	Aikou		28.32943	108.80271	PPLA4	CN	33	14956	477	Asia/Shanghai	Aikou Zhen|Junling|ai kou|ai kou zhen|jun ling
+1804996	Liulin		34.58972	103.50417	PPLA3	CN	15	17731	2539	Asia/Shanghai	Cho-ni|Cho-ni-she-chih-chu|Chone|Chzhoni|Jone|Knyazya Dzhoni|Liulin Zhen|Zhuoni|Zhuoni Xian|liu lin|liu lin zhen|zhuo ni|zhuo ni xian
+1805029	Jizhou		37.55054	115.56871	PPLA3	CN	10	362013	22	Asia/Shanghai	Chi|Chi-chou|Chi-hsien|Chi-hsien-ch'eng-kuan|Czichzhou|Jixian|Kichownan|Kihsien|ji zhou
+1805179	Jiujiang		29.70475	116.00206	PPLA2	CN	03	1164268	41	Asia/Shanghai	Chiu-chiang|Chiu-chiang-hsien|Chiu-chiang-shih|Ciuciang|Cuu Giang|Czjuczjan|Dzjudzjan|JIU|Kiukiang|Kiukiang-hsien|Te-hua|Tiou-tiang|jiu jiang|jiu jiang shi|jujang si
+1805419	Jinqiao		31.27092	121.59331	PPL	CN	23	28000	9	Asia/Shanghai	jin qiao
+1805482	Jinjing		24.575	118.59722	PPL	CN	07	6990	14	Asia/Shanghai	Chin-ching|Kintsing
+1805515	Jinji		23.22806	110.82611	PPL	CN	16	56816	42	Asia/Shanghai	Chin-chi|Chin-chi-hsu
+1805518	Jining		35.405	116.58139	PPL	CN	25	1241012	43	Asia/Shanghai	Ca-ning|Che-leng-chhi|Chi-ning|Chi-ning-hsien|Chi-ning-shih|Csining|Czinin|Dzining|Gjining|JNG|Te Ninh|Ti-ning|Tsi-ning-hsien|Tsining|gynyng|ji ning|ji ning shi|jining si|jnyng|jynyng
+1805563	Tianchang		37.99806	114.01556	PPL	CN	10	61292	281	Asia/Shanghai	Ching-ching|Ching-hsing|Ching-hsing-hsien|Ching-nan|Chiu-ching-hsing|Jingnan|Jingxing|Jiujingxing|Tianchang Zhen|Tsingsinghsien
+1805611	Jingmen		31.03361	112.20472	PPLA2	CN	12	632954	94	Asia/Shanghai	Ching-men|Ching-men-hsien|Czinmehn'|Ging-muong|JJL|Keng-bun-chhi|King monn|King-men-chow|Kingmen|Kingmen-hsien|Kinh Mon|Ting-men|jing men|jing men shi|jingmeon si|jngmyn
+1805680	Jingdezhen		29.2947	117.20789	PPLA2	CN	03	473561	48	Asia/Shanghai	Ching-te-chen|Ching-te-chen-shih|Czindehchzhehn'|Fou-liang|Fou-liang-hsien|Fowliang|Fowliang-hsien|JDZ|Jingdezhen Shi|Kingtechen|Kingteh|Kingtehchen|Kingtehchin|jing de zhen|jing de zhen shi
+1805701	Jing’an	Jing'an	31.22	121.41583	PPLX	CN	23	936500	32	Asia/Shanghai	Ching-an|Czinan|jing an
+1805704	Jing’an	Jing'an	22.21072	113.29218	PPLA3	CN	30	186000	15	Asia/Shanghai	Ching-an|Doumehn'|Doumen|Jing'an Zhen|Tou-men|Tou-men-hsu|Tou-men-t'u-ch'eng|Towmoon|jing an|jing an zhen
+1805833	Jiexiu		37.02444	111.9125	PPL	CN	24	222100	756	Asia/Shanghai	Chieh-hsien|Chieh-hsiu|Chieh-hsiu-hsien|Czesju|Gioi Huu|Jiexiu Shi|Kiehsiu|Kiehsuihsien|jesyu si|jie xiu|jie xiu shi|jyyshyw
+1805857	Jieshi		22.81027	115.83058	PPLA4	CN	30	137444	9	Asia/Shanghai	Chieh-shih|Chieh-shih-ch'eng|Czieshi|Jieshi Zhen|Kitchioh|jie shi|jie shi zhen
+1805884	Jiehu		35.54278	118.455	PPL	CN	25	69245	117	Asia/Shanghai	Chieh-hu|Chieh-hu-chi|I-nan|Yinan
+1805935	Jiazi		22.87932	116.07318	PPLA4	CN	30	130298	7	Asia/Shanghai	Chia-tzu|Cziazi|Jiazi Zhen|Kapchi|Kapohi|jia zi|jia zi zhen
+1805947	Jiayue		36.02361	119.17611	PPL	CN	25	93228	89	Asia/Shanghai	Chia-yueh
+1805953	Jiaxing		30.7522	120.75	PPLA2	CN	02	1180000	8	Asia/Shanghai	Chia-hsing|Chia-hsing-hsien|Chia-hsing-hsien-ch'eng|Chiahsing-Fu|Czjasin|Dziasingas|Dzjasin|Ga-hing|Gia Hung|JXS|Ka-heng-chhi|Ka-shing-fu|Kashing|Kashing-hsien|Tia-sing|jasing si|jia xing|jia xing shi|jyashng|jyshang
+1805962	Jiawang		34.43278	117.44194	PPLA3	CN	04	133861	31	Asia/Shanghai	Chia-chia-wang|Chia-wang|Cziavan|Kuwang
+1806079	Jiaogong		33.56547	104.64637	PPLA4	CN	15	19083	1196	Asia/Shanghai	jiao gong
+1806097	Ningde		26.66167	119.52278	PPLA2	CN	07	429260	20	Asia/Shanghai	Jiaocheng|Nindeh|Ning-te|Ning-te-hsien|Ningteh|Ningtehhsien|ning de|ning de shi
+1806271	Jiangshan		36.67806	120.52917	PPLA4	CN	25	86642	37	Asia/Shanghai	Chiang-shan|Chiang-shan-chen|Jiangshanzhen|jiang shan
+1806316	Jiangkou		29.23964	107.87876	PPLA4	CN	33	20829	218	Asia/Shanghai	Jiangkou Zhen|Kiangkowchen|jiang kou|jiang kou zhen
+1806439	Jianchang		27.55831	116.63978	PPLA3	CN	03	109108	78	Asia/Shanghai	Chien-ch'ang|Jianchang Zhen|Kienchang|Kienchangfu|Nan'chehn|Nan-ch'eng-hsien|Nancheng|Nancheng Xian|jian chang|jian chang zhen|nan cheng xian
+1806445	Ji’an	Ji'an	27.11716	114.97927	PPLA2	CN	03	538699	72	Asia/Shanghai	Chi-an|Chi-an-shih|Czian'|JGS|Ji'an Shi|Kian|Kian-hsien|Kianfu|Luling|ji an|ji an shi
+1806466	Guangyuan		32.44201	105.823	PPLA2	CN	32	516424	525	Asia/Shanghai	GYS|Guangjuen|Guanujuan'|Guong-nguong|Jialing|Kong-goan-chhi|Kuan-yuan|Kuang-juean|Kuang-yuan|Kuang-yuan-hsien|Kwangyuan|Kwangyuanhsien|Quang Nguyen|guang yuan|guang yuan shi|gwang-wian si|gwangywan
+1806508	Jiading		31.38575	121.24465	PPLA4	CN	23	1886100	9	Asia/Shanghai	Chia-tang|Chia-ting|Chia-ting-hsien|Czjadin|Jiadingzhen|Jiadingzhen Jiedao|Kiating|Kiating Ku|jia ding|jia ding zhen|jia ding zhen jie dao
+1806535	Huzhou		30.8703	120.0933	PPLA2	CN	02	1015937	6	Asia/Shanghai	HZC|Hu-chou|Hu-chou-shih|Huchow|Huchowfu|Huhinghsien|Huzhou City|Huzhou Shi|Khuchzhou|Wu-hsing|Wu-hsing-hsien|Wu-hsing-hsien-ch'eng|Wuhing|Wuxing|Wuxing Qu|hu zhou|hu zhou shi|wu xing|wu xing qu
+1806880	Huicheng		29.86925	118.43364	PPLA3	CN	01	74349	133	Asia/Shanghai	Hsi-hsien|Hui-ch'eng-chen|Hui-chou|Huicheng Zhen|Hweichow|Hweichow Sihsen|She|She Xian|She-hsien|She-hsin|Sihsien|hui cheng|hui cheng zhen|she xian
+1806988	Huayin		34.56528	110.06639	PPL	CN	26	263352	348	Asia/Shanghai	Hua-yin-hsien|Hua-yin-hsien-ch'eng|Hwayinhsien|Khuain'|Khuayanchuan
+1807090	Huankou		34.87	116.66972	PPL	CN	04	77758	38	Asia/Shanghai	Luan-k'ou|Luan-k'ou-chen
+1807234	Huangshi		30.24706	115.04814	PPLA2	CN	12	688090	22	Asia/Shanghai	Chuang-s|HSD|Hoang Thach|Huan-shi|Huan-shih|Huang-shih|Huang-shih-shih|Huangshi Shi|Huangsi|Huangsji|Hwangshih|Khuangshi|Khuanshi|Khuanshu|Ng-chioh-chhi|Shi hui yao|Shi-hu-yao|Shihhweiyao|Shihpao|Shikhoyya|Uong-sioh|huang shi|huang shi shi|hwangseu si|hwangshy
+1807339	Huangmei		30.19235	116.02496	PPLA3	CN	12	77633	48	Asia/Shanghai	Huang-mei-hsien|Hwangmei|Hwangmei-hsien|huang mei
+1807645	Huaiyuan Chengguanzhen		32.95893	117.16566	PPLA3	CN	01	65530	19	Asia/Shanghai	Huai-yuan-hsien|Huaiyuan|Hwaiyuan|Hwaiyuanhsien|huai yuan cheng guan zhen
+1807681	Huainan		32.62639	116.99694	PPL	CN	01	3033528	47	Asia/Shanghai	Khuajnan'|huai nan shi
+1807687	Huaicheng		23.91952	112.17629	PPLA3	CN	30	89294	59	Asia/Shanghai	Huai-ch'eng-chen|Huai-chi|Huai-chi-hsien|Huaicheng Zhen|Huaiji|Waitsap|Waitsap-hsien|huai cheng|huai cheng zhen
+1807738	Huacheng		24.06703	115.61309	PPLA4	CN	30	101165	124	Asia/Shanghai	Ch'ang-lo|Changlok|Chonglok|Huacheng Zhen|Khuachehn|Ngfah|Nghwa|Ngwa|Wu-hua|hua cheng|hua cheng zhen
+1808176	Hong’an	Hong'an	28.50228	109.26661	PPLA4	CN	33	18235	325	Asia/Shanghai	Hong'an Zhen|hong an|hong an zhen
+1808212	Hechuan		29.99228	106.26461	PPL	CN	33	377213	217	Asia/Shanghai	Heyang|Ho-ch'uan|Ho-ch'uan-hsien|Ho-ch'uan-shih|Ho-chou|Hochow|Hochwan|Hochwan-hsien|Khehchuan'|he chuan
+1808392	Hengshui		37.73908	115.68348	PPLA2	CN	10	522147	22	Asia/Shanghai	Cheng-suej|Hanh Thuy|Heng-chui-chhi|Heng-cui|Heng-shui-ch'eng-kuan|Heng-shui-hsien|Khehnshuj|Khengshuej|Khenshuy|heng shui|heng shui shi|heongsu-i si|hngshwy
+1808722	Hefei		31.86389	117.28083	PPLA	CN	01	9465881	24	Asia/Shanghai	Che-fej|Chefei|HFE|Hak-bui|Hap-pui-chhi|Hefei Shi|Hefej|Hefejo|Hefejus|Hefey|Heyfey|Ho-fei|Ho-fei-hsien|Ho-fei-shih|Hofej|Hop Phi|Hozfeiz|Khefej|Khehfehj|Khufej|Lu-chou|Luchow|Luchowfu|Lunchow|haphai|he fei|he fei shi|hefe'i|heopei si|hephe'i|hexfey|hfyy|khfy
+1808770	Hebi		35.73231	114.28616	PPLA2	CN	09	634721	84	Asia/Shanghai	Che-pi|Hac Bich|Hao-pi|Hao-pi-chen|Hao-pi-chi|Hao-pi-shih|Ho-pi|Ho-pi-shih|Hok-biah|Hok-piah-chhi|Hopitsi|Khebi|Khehbi|he bi|he bi shi|heobi si
+1808857	Hanzhong		33.07507	107.02214	PPLA2	CN	26	1006557	517	Asia/Shanghai	Chan-cung|HZG|Han Trung|Han-chung|Han-chung-fu|Han-chung-shih|Han-tiong-chhi|Hang-dung|Hantai|Hantai Qu|Hanzhong Shi|Khan'chzhun|Nan'chzhen|Nan-cheng|Nan-cheng-hsien|han tai|han tai qu|han zhong|han zhong shi|hanjung si
+1808863	Hanyin Chengguanzhen		32.89139	108.50472	PPLA3	CN	26	66926	361	Asia/Shanghai	Han-yang|Han-yin-hsien|Han-yin-hsien-ch'eng|Hanyin|Hanyin Xian|Hanyintang|han yin cheng guan zhen|han yin xian
+1808872	Fu’an	Fu'an	27.09131	119.64446	PPLA3	CN	07	154439	20	Asia/Shanghai	Chengyang|Chengyang Xiang|Fu'an Shi|Fu-an-hsien|Fuanja|Hanyang|cheng yang|cheng yang xiang|fu an|fu an shi
+1808899	Hanjiashu		39.1875	117.07306	PPL	CN	28	7533	7	Asia/Shanghai	Han-chia-shu|Hanliushu|han jia shu
+1808926	Hangzhou		30.29365	120.16142	PPLA	CN	02	11936010	12	Asia/Shanghai	Chan'nktsoou|Chang-cou|HGH|Hancheum|Hanchow-fu|Hanczou|Handzou|Hang|Hang Chau|Hang-chiu-chhi|Hang-chou|Hang-chou-shih|Hang-hsien|Hangchow|Hangcsou|Hangdzou|Hanggouo|Hangtsjou|Hangzcouh|Hangzhou City|Hangzhou Shi|Hong-chu-su|Hong-ciu|Khanchzhou|Khandzhou|Khangdzou|Khangzhou|Khanzhou|Xanchjou|Xangzhou|hang cow|hang zhou|hang zhou shi|hangacau|hangajho'u|hanghtshw|hangjeou|hangjeou si|hangju|hangzhw
+1808950	Hanfeng		31.16946	108.4031	PPLA3	CN	33	196528	182	Asia/Shanghai	Hanfeng Jiedao|K'ai|K'ai-hsien|Kai Xian|Khanfehn|han feng|han feng jie dao|kai xian
+1808956	Changzhi		36.18389	113.10528	PPLA2	CN	24	1214940	937	Asia/Shanghai	CIH|Cangdzi|Cangi|Cchang-c|Ch'ang-chih|Ch'ang-chih-hsien|Ch'ang-chih-shih|Chanchzhi|Chandzhu|Chang-chi|Changdzi|Changzhi Shi|Diong-de|Handian|Lu'an|Lu'anfu|Tiong-ti-chhi|Truong Tri|changjeu si|changjy|changzhy|lu an|lu an fu|zhang zhi|zhang zhi shi
+1808977	Hanchuan		30.65	113.76667	PPL	CN	12	87737	25	Asia/Shanghai	Han-ch'uan-hsien|Hanchwan|Hanchwanhsien
+1809034	Haitou		19.50563	108.95054	PPLA4	CN	31	34648	10	Asia/Shanghai	Hai-t'ou-chiang|Hai-t'ou-shih|Haitou Zhen|Hoita|Hoitou|Hoitow|hai tou|hai tou zhen
+1809061	Jiaojiang		28.69844	121.47331	PPLX	CN	02	826100	10	Asia/Shanghai	Czjaoczjan|Hai-men-chen|Haimen|Jiaojiangcun|jiao jiang cun
+1809178	Guxian		36.7341	120.22558	PPLA4	CN	25	44533	42	Asia/Shanghai	Ku-ch'eng|Ku-hsien|P'ing-tung|gu xian
+1809193	Guxi		30.33026	105.87208	PPLA4	CN	33	34633	290	Asia/Shanghai	Guxi Zhen|Ku-hsi|gu xi|gu xi zhen
+1809250	Gupi		34.11389	117.88278	PPL	CN	04	48748	26	Asia/Shanghai	Gubei|Gupei|Kiupichow|Ku-p'ei|Ku-p'ei-chen|Ku-p'ei-chou
+1809412	Guli		28.88162	120.03308	PPL	CN	02	964203	121	Asia/Shanghai	Yongkang|Yung-k'ang|Yung-k'ang-hsien
+1809532	Guigang		23.11603	109.59472	PPLA2	CN	16	1086327	40	Asia/Shanghai	Goi-geng|Guicheng|Guixian|Gujgan|Gveigangj|Kuei|Kuei-hsien|Kuej-kang|Kui-kang-chhi|Kui-kong-su|Kweihsien|Quy Cang|gu-igang si|gui gang|gui gang shi|gwygang|gwyygang
+1809571	Gucun		31.34933	121.39341	PPL	CN	23	240185	7	Asia/Shanghai	Gukun|Ku-chia-chen|gu cun
+1809610	Gucheng Chengguanzhen		32.26604	111.63476	PPLA3	CN	12	74038	88	Asia/Shanghai	Gucheng|Ku-ch'eng|Ku-ch'eng-hsien|gu cheng cheng guan zhen
+1809646	Guanzhuang		36.26333	119.19389	PPL	CN	25	50826	76	Asia/Shanghai	Kuan-chuang|Kung-chuang
+1809877	Guangshun		29.37483	105.52653	PPLA4	CN	33	49388	311	Asia/Shanghai	Guangshun Jiedao|Guangshunchang|Kuang-shun-ch'ang|guang shun|guang shun jie dao
+1810159	Gongba		33.48459	104.52861	PPLA4	CN	15	5563	1745	Asia/Shanghai	gong ba
+1810240	Gejiu		23.36085	103.15372	PPLA3	CN	29	136135	1708	Asia/Shanghai	Gehczju|Ko-chiu|Ko-chiu-hsien|Ko-chiu-shih|Kokiu|Kokiu-hsien|Kokiuchang|Ku-chiu|ge jiu shi|xi cheng
+1810279	Gaozuo		33.90306	118.03972	PPL	CN	04	43419	20	Asia/Shanghai	Kao-tso
+1810309	Gaoyou		32.78933	119.44182	PPLA3	CN	04	90911	6	Asia/Shanghai	Gaoyou Shi|Gaoyou Zhen|Kao-yu|Kao-yu-ch'eng|Kao-yu-hsien|Kaoyuchow|gao you|gao you shi|gao you zhen
+1810552	Gaogu		29.39557	108.06579	PPLA4	CN	33	15522	240	Asia/Shanghai	Gaogu Zhen|Gaoguqiao|gao gu|gao gu qiao|gao gu zhen
+1810672	Gantang		26.71556	109.76889	PPL	CN	11	24000	321	Asia/Shanghai	Gantang Zhen|Gantang'ao|Kan-t'ang
+1810705	Ganjia		35.40124	102.5164	PPLA4	CN	15	7334	2954	Asia/Shanghai	Ganjia Xiang|gan jia|gan jia xiang
+1810822	Fujia		33.81889	105.95361	PPLA4	CN	15	23660	1010	Asia/Shanghai	Fujia Zhen|Fuzhen|fu jia|fu jia zhen
+1810846	Fuyang		30.05333	119.95194	PPLA3	CN	02	70183	22	Asia/Shanghai	Fu-yang-hsien|Fujan'|Fuyang Shi|Puyang|fu yang|fu yang shi
+1810870	Wofo		29.90825	105.78706	PPLA4	CN	33	24209	261	Asia/Shanghai	Fu-hsing|Fuxing|Fuxingchang|Wofo Zhen|fu xing chang|wo fu|wo fu zhen
+1810963	Fulu		30.65422	107.96832	PPLA4	CN	33	20225	265	Asia/Shanghai	Fulu Zhen|fu lu|fu lu zhen
+1811140	Fenshui		30.7197	108.08333	PPLA4	CN	33	60308	484	Asia/Shanghai	Fen-shui-ling|Fenshui Zhen|Fenshuichang|fen shui|fen shui zhen
+1811200	Fengcheng		34.70388	116.58717	PPLA3	CN	04	161850	40	Asia/Shanghai	Fehnchehn|Feng|Feng-hsien|Fengxian
+1811224	Fengtai		39.55806	117.74917	PPL	CN	28	7230	5	Asia/Shanghai	Fengtaizhen
+1811260	Fengrun		39.82664	118.13822	PPLA3	CN	10	65150	25	Asia/Shanghai	Chiu-feng-jun|Feng-jun|Feng-jun-ch'eng-kuan|Feng-jun-hsien|feng run
+1811305	Fengkou		30.08268	113.33346	PPLA4	CN	12	67139	28	Asia/Shanghai	Fengkou Zhen|Fengkow|feng kou|feng kou zhen
+1811374	Fenggao		29.42685	105.67506	PPLA4	CN	33	31859	366	Asia/Shanghai	Feng-kao-p'u|Fenggao Zhen|Fenggaopu|feng gao|feng gao zhen
+1811440	Feicheng		35.26056	117.9675	PPL	CN	25	80929	114	Asia/Shanghai	Chiu-fei-hsien|Fei|Fei-hsien|Fei-hsien-ch'eng|Feixian|Pi-hsien
+1811542	Fangshan		39.68699	115.99658	PPL	CN	22	97026	42	Asia/Shanghai	Chou-k'ou-tien-ch'u|Fang-shan-hsien|Ta-fang-shan|fang shan
+1811737	Eman		19.85723	109.26271	PPLA4	CN	31	17317	11	Asia/Shanghai	Eman Zhen|e man|e man zhen
+1811746	Ehen Hudag		39.21074	101.66898	PPLA3	CN	20	16798	1504	Asia/Shanghai	A-la-shan-yu-ch'i|Alashanyou Qi|Alxa Youqi|Ekenhu Duge Zhen|O-k'en-hu-tu-ko|a la shan you qi|e ken hu dou ge|e ken hu dou ge zhen
+1811758	Duzhou		29.87848	107.0784	PPLA4	CN	33	51888	320	Asia/Shanghai	Duzhou Zhen|Tu-chou|du zhou|du zhou zhen
+1811764	Duyun		26.26667	107.51667	PPL	CN	18	198516	821	Asia/Shanghai	Dujun|OCD|Pingchowhsien|Tu-yun|Tu-yun-ch'eng|Tu-yun-hsien|Tu-yun-shih|dou yun|dou yun shi
+1811794	Dushan		25.83333	107.53333	PPL	CN	18	80045	1008	Asia/Shanghai	Baiquan|Tu-shan|Tu-shan-ch'eng|Tu-shan-hsien|Tuhshan
+1811929	Ducheng		23.24212	111.5284	PPLA3	CN	30	95525	23	Asia/Shanghai	Dosing|Ducheng Zhen|Tu-ch'eng|Tu-ch'eng-hsu|Yunan|dou cheng|dou cheng zhen
+1812025	Douba		33.25711	105.46812	PPLA4	CN	15	5694	1437	Asia/Shanghai	dou ba
+1812091	Dongyuan		24.91738	118.75236	PPL	CN	07	6100	14	Asia/Shanghai	Tung-yuan|dong yuan
+1812256	Dongsheng		39.81609	109.97763	PPL	CN	20	574242	1439	Asia/Shanghai	DSN|Dongsheng Qu|Dunshehn|Dunshen|Tung-sheng|Tung-sheng-hsien|dong sheng|dong sheng qu
+1812427	Dongkan		33.99972	119.83083	PPL	CN	04	72789	6	Asia/Shanghai	Binhai|Pin-hai|Tung-k'an|Tung-k'an-chen
+1812613	Dongdai		26.24366	119.61566	PPLA4	CN	07	8240	13	Asia/Shanghai	Dongdai Zhen|Tung-tai|dong dai|dong dai zhen
+1812754	Dingtao		35.07436	115.56582	PPLA3	CN	25	58206	53	Asia/Shanghai	Ting-t'ao|Ting-t'ao-hsien|ding tao
+1812760	Dingshi		28.77549	108.54646	PPLA4	CN	33	19543	561	Asia/Shanghai	Dingshi Zhen|ding shi|ding shi zhen
+1812805	Dinghaicun		26.28022	119.78964	PPL	CN	07	7620	14	Asia/Shanghai	Dinghai|Ting-tiai|ding hai|ding hai cun
+1812955	Dezhou		37.44661	116.36706	PPLA2	CN	25	679535	25	Asia/Shanghai	Daik-ciu|Dedzou|Degou|Dehchzhou|Detsjou|GJuc Chau|Te|Te-chou|Te-chou-shih|Te-cou|Te-hsien|Techow|Teh-hsien|Tehchow|Tehetsouen|Tek-chiu-chhi|de zhou|de zhou shi|deojeou si|dyzhww|dzhw
+1812961	Deyang		31.13019	104.38198	PPLA2	CN	32	735070	501	Asia/Shanghai	DEY|Daik-iong|Dehjan|Deyan|GJuc Duong|Te-jang|Te-yang|Te-yang-hsien|Tehyang|Tehyang-hsien|Tek-iong-chhi|de yang|de yang shi|deoyang si|dyyang
+1812988	Dengzhou		37.80822	120.75908	PPLA3	CN	25	85279	23	Asia/Shanghai	Dengzhou Jiedao|P'eng-lai-hsien|PNJ|Pehnlaj|Penglai|Penglai Shi|Teng-Chow-Fu|Teng-chou|Tengchow|Tengchowfu|deng zhou|deng zhou jie dao|peng lai|peng lai shi
+1813033	Liping		26.23111	109.13139	PPL	CN	18	82710	563	Asia/Shanghai	Defeng|Defeng Zhen|K'ai-t'ai|Kinpinghsien|Li-p'ing-hsien|Lipingfu|Te-feng
+1813078	Dazhou		30.87887	108.49841	PPLA4	CN	33	12184	189	Asia/Shanghai	Dazhou Zhen|da zhou|da zhou zhen
+1813171	Zhangjiajie		29.12944	110.47833	PPLA2	CN	11	441804	174	Asia/Shanghai	Cang-tia-tie|Chong-ka-kie-su|Chzhanczjacze|DYG|Dayong|Diong-ga-gai|Ta-yung|Ta-yung-hsien|Truong Gia Gioi|Yongding|Yongding Qu|Yung-ting|Yung-ting-chen|Zhangjiajie Shi|jangjaje si|yong ding|yong ding qu|zanghjyajy|zhang jia jie|zhang jia jie shi
+1813315	Daxie		30.07292	108.11027	PPLA4	CN	33	15466	699	Asia/Shanghai	Daxie Xiang|da xie|da xie xiang
+1813591	Dashan		23.00238	100.11489	PPL	CN	29	15980	1618	Asia/Shanghai	
+1813828	Danjiangkou		32.54278	111.50861	PPL	CN	12	92008	108	Asia/Shanghai	Chun-hsien|Dan'czjankou|Junxian|Junxian Danjiang|Sha-t'o-ying|Shatoin|Tan-chiang|Tan-chiang-k'ou
+1813927	Damiao		34.26411	117.36379	PPL	CN	04	77179	36	Asia/Shanghai	T'ung-shan|Ta-miao
+1814161	Dajin		31.50955	108.44579	PPLA4	CN	33	32213	326	Asia/Shanghai	Dajin Zhen|Dajinchang|da jin|da jin zhen
+1814272	Dahuangshan		34.29341	117.34436	PPL	CN	04	44771	34	Asia/Shanghai	Huang-shan-chi|Ta-huang-shan
+1814545	Dachang		31.26861	109.8021	PPLA4	CN	33	36217	151	Asia/Shanghai	Dachang Zhen|Ta-ch'ang|Ta-ch'ang-chen|da chang|da chang zhen
+1814950	Chiwan		22.48209	113.88503	PPL	CN	30	6203	5	Asia/Shanghai	Chiwancun|chi wan
+1815022	Chiba		33.64657	104.78224	PPLA4	CN	15	5230	2546	Asia/Shanghai	chi ba
+1815184	Chengyang		35.57944	118.83278	PPL	CN	25	66588	112	Asia/Shanghai	Chu|Chu-hsien|Chuchow|Juxian
+1815193	Chengxi		30.20921	107.2589	PPLA4	CN	33	41321	408	Asia/Shanghai	Ch'eng-hsi|Chengxi Zhen|cheng xi|cheng xi zhen
+1815286	Chengdu		30.66667	104.06667	PPLA	CN	32	20937757	499	Asia/Shanghai	CTU|Ccheng-tu|Cendu|Cengdu|Cengduo|Ch'eng-tu|Ch'eng-tu-hsien|Ch'eng-tu-shih|Chehndu|Chendu|Chengdu Shi|Chundu|Csengtu|Cwngzduh|Hua-yang|Sang-tu-su|Seng-to-chhi|Sing-du|Thanh Do|Tianfu|Tin fu|Tsen'nkntou|Txengdu|cendu|cengadu|centu|chantu|cheing tu|cheng dou|cheng dou shi|cheongdu si|chng dw|chngdw|chyngdw|tian fu|tshnghdw|zngdw
+1815427	Chaohu		31.6	117.86667	PPL	CN	01	138463	20	Asia/Shanghai	Ch'ao|Ch'ao-hsien|Chaokhu|Chaoxian|Sao Ho|Ts'ao-chen|chao hu shi
+1815463	Changzhi		35.20889	111.73861	PPL	CN	24	699514	381	Asia/Shanghai	Ch'ang-chih|Chanchzhi|Shih-t'ou-ko-t'a|Shitougeta
+1815577	Changsha		28.19874	112.97087	PPLA	CN	11	3093980	67	Asia/Shanghai	CSX|Cangsa|Cangzsah|Cansa|Cchang-sa|Ch'ang-sha-hsien|Ch'ang-sha-shih|Changsha City|Changsja|Chansha|Chhong-sa-su|Csangsa|Diong-sa|Tng-soa-chhi|Truong Sa|Tsan'nksa|cangasa|cansa|chang cha|chang sha|changsa|changsa si|changsha|channasa|tshanghsha|zhang sha|zhang sha shi
+1815667	Changleng		28.7	115.81667	PPL	CN	03	56429	38	Asia/Shanghai	Ch'ang-ling-chen|Ch'ang-t'ou-ling|Hsin-chien|Xinjian
+1815847	Chaigou		36.24889	119.62417	PPL	CN	25	79043	36	Asia/Shanghai	Ch'ai-kou|Chaikouchi
+1815856	Chahe		34.53333	117.88333	PPL	CN	04	30094	26	Asia/Shanghai	Ch'a-ho|Ch'a-ho-chen
+1815904	Cairima		33.36146	102.09684	PPLA4	CN	15	5463	3451	Asia/Shanghai	Cairima Xiang|Ceruma|cai ri ma|cai ri ma xiang
+1816096	Cangling		29.00159	108.59957	PPLA4	CN	33	12723	776	Asia/Shanghai	Cangling Zhen|cang ling|cang ling zhen
+1816162	Caijia		28.90889	106.3404	PPLA4	CN	33	43922	330	Asia/Shanghai	Caijia Zhen|Caijiachang|Ts'ai-chia-ch'ang|Ts'ai-chia-kang|cai jia|cai jia zhen
+1816234	Bozhou		33.87722	115.77028	PPLA2	CN	01	1409436	40	Asia/Shanghai	BZJ|Bac Chau|Bochzhou|Bok-ciu|Boxian|Po|Po-cou|Po-hsien|Pochow|Pok-chiu-chhi|bo zhou|bo zhou shi|bojeou si|bwjwa|bwzhw|bwzhww
+1816336	Binzhou		37.36667	118.01667	PPLA2	CN	25	682717	14	Asia/Shanghai	Beizhen|Bin'chzhou|Bindzhou|Bing-ciu|Bintsjou|CBZ|Hui-min|Pei-chen|Pin-chiu-chhi|Pin-cou|Pin-hsien|Tan Chau|bang zhou shi|bin zhou|bin zhou shi|binjeou si|bnzhww|bynzhw
+1816369	Bikou		32.74583	105.24139	PPLA4	CN	15	16247	658	Asia/Shanghai	Pi-k'ou|Pi-k'ou-tschon
+1816693	Beihuaidian		39.25854	117.56378	PPLA4	CN	28	8520	6	Asia/Shanghai	Beihuaidian Xiang|Pei-huai-tien|Pei-huai-yu-tien|bei huai dian|bei huai dian xiang
+1816705	Beihai		21.48349	109.11549	PPLA2	CN	16	525329	-9999	Asia/Shanghai	BHY|Bac Hai|Baek-hai|Baekhaij|Behjkhaj|Beihai i Guangxi|Beihajus|Bejkhaj|Beyhay|Pak-hai-chhi|Pakhoi|Pei-hai|Pei-hai-shih|Pej-chaj|Pet-hoi-su|bei hai|bei hai shi|beihai si|byhay
+1816810	Bazhai		26.21028	108.94528	PPL	CN	18	9599	712	Asia/Shanghai	
+1816813	Bayiji		34.26667	117.68333	PPL	CN	04	65830	27	Asia/Shanghai	Caobaji|Pa-i-chi|Ts'ao-pa-chi
+1816858	Basuo		19.10267	108.66565	PPLA3	CN	31	444458	17	Asia/Shanghai	Basuo Zhen|Dongfang|Dongfang Shi|Dunfan|Pa-so|Pa-so-chen|Pasuo|Tung-fang|ba suo|ba suo zhen|dong fang shi
+1816924	Langzhong		31.55037	105.99381	PPLA3	CN	32	60542	362	Asia/Shanghai	Baoning|LZG|Lang-chung|Lang-chung-hsien|Pao-ning-fu|Paoning|lang zhong
+1816942	Baojia		29.43869	108.31324	PPLA4	CN	33	39738	311	Asia/Shanghai	Baojia Zhen|Pao-chia-lou|Paochialo|bao jia|bao jia zhen
+1817038	Banqiao		29.51302	105.95341	PPLA4	CN	33	22725	300	Asia/Shanghai	Banqiao Zhen|Banqiaochang|Pan-ch'iao|ban qiao|ban qiao zhen
+1817137	Balu		34.18868	117.91265	PPL	CN	04	38894	23	Asia/Shanghai	
+1817440	Baisha		29.37222	106.92583	PPLA4	CN	33	6412	656	Asia/Shanghai	Baisha Zhen|Pai-sha|bai sha|bai sha zhen
+1817566	Bailu		31.61295	109.67397	PPLA4	CN	33	14870	395	Asia/Shanghai	Bailu Zhen|bai lu|bai lu zhen
+1817701	Baihecun		22.11321	107.23592	PPL	CN	16	63629	131	Asia/Shanghai	Baihe|bai he|bai he cun
+1817848	Bachuan		29.84863	106.05046	PPLA3	CN	33	208520	279	Asia/Shanghai	Bachuan Jiedao|Bachuan'|T'ung-liang|T'ung-liang-hsien|Tongliang Xian|ba chuan|ba chuan jie dao|tong liang xian
+1817884	Aoxi		27.42589	115.83643	PPLA3	CN	03	82717	173	Asia/Shanghai	Aoxi Zhen|Le'an Xian|Lo-an|Lo-an-hsien|Lo-an-hsien-ch'eng|ao xi|ao xi zhen|le an xian
+1817932	Anyuan		34.88083	105.27639	PPL	CN	15	40828	1362	Asia/Shanghai	An-yuan-chen|An-yuan-tschon
+1817968	Anshun		26.25	105.93333	PPLA2	CN	18	765313	1374	Asia/Shanghai	AVA|An Thuan|An'shun'|An-shun-hsien|An-shun-hsien-ch'eng|An-shun-shih|An-sun|An-sun-chhi|Ang-song|Anshunfu|Ansunas|P'u-ting|an shun|an shun shi|anshwn|ansun si
+1818004	Mabai		23.01279	104.45081	PPLA3	CN	29	63569	1501	Asia/Shanghai	Anping|Ma-kuan|Ma-kuan-hsien|Ma-pai-kuan|Maguan|Makwan|Makwan-hsien|Mapai|ma bai
+1818016	Anlu		31.2575	113.67833	PPLA3	CN	12	71198	49	Asia/Shanghai	An-lu-hsien|Te-an|Tean-fu|Teian|Teianfu|an lu
+1818019	Anlong		25.1	105.51667	PPLA3	CN	18	86416	1479	Asia/Shanghai	An-lung|An-lung-hsien|An-lung-pu-i-tsu-miao-tsu-tzu-chih-hsien|Hingi|Hsing-i|Nan-lung|Yu-i|Yuyi
+1818082	Anfu		29.35937	105.46742	PPLA4	CN	33	40268	320	Asia/Shanghai	An-fu-chen|Anbei|Anfu Zhen|an bei|an fu|an fu zhen
+1893316	Nalong		22.03697	112.20886	PPLA4	CN	30	29615	10	Asia/Shanghai	Na-lung|Nalong Zhen|Nalongxu|na long|na long zhen
+1893595	Dacheng		19.50927	109.39275	PPLA4	CN	31	84620	133	Asia/Shanghai	Dacheng Zhen|Ta-ch'eng|da cheng|da cheng zhen
+1898359	Mudu		31.25597	120.51857	PPLA4	CN	04	61902	9	Asia/Shanghai	Mu-tu|Mu-tu-chen|Mudu Zhen|mu du|mu du zhen
+1898494	Songling		31.1933	120.71758	PPLA3	CN	04	77566	5	Asia/Shanghai	Songlingzhen|Sunlin|Wu-chiang|Wukiang|song ling
+1899334	Xipo		33.84772	106.43039	PPLA4	CN	15	5075	1027	Asia/Shanghai	xi po
+1899373	Bashan		32.11162	108.46732	PPLA4	CN	33	10820	560	Asia/Shanghai	Bashan Zhen|Ranjiaba|ba shan|ba shan zhen|ran jia ba
+1904026	Xinsheng		29.95673	105.75092	PPLA4	CN	33	15743	275	Asia/Shanghai	Xinsheng Zhen|xin sheng|xin sheng zhen
+1904044	Guoliang		29.76569	105.92205	PPLA4	CN	33	11392	282	Asia/Shanghai	Guoliang Zhen|Yunluchang|guo liang|guo liang zhen|yun lu chang
+1904047	Shiyu		29.77161	106.09342	PPLA4	CN	33	14050	313	Asia/Shanghai	Shiyu Zhen|shi yu|shi yu zhen
+1904050	Caijiagang		29.74248	106.47508	PPLA4	CN	33	35564	356	Asia/Shanghai	Caijiachang|Caijiagang Zhen|cai jia chang|cai jia gang|cai jia gang zhen
+1904056	Gaosheng		29.7178	105.57833	PPLA4	CN	33	13995	387	Asia/Shanghai	Gaosheng Zhen|gao sheng|gao sheng zhen
+1904068	Guansheng		29.57779	105.43754	PPLA4	CN	33	13103	347	Asia/Shanghai	Guansheng Zhen|guan sheng|guan sheng zhen
+1904071	Hebao		29.56617	105.54338	PPLA4	CN	33	27597	384	Asia/Shanghai	Hebao Zhen|he bao|he bao zhen
+1904077	Fulu		29.60831	106.13454	PPLA4	CN	33	13586	309	Asia/Shanghai	Fulu Zhen|fu lu|fu lu zhen
+1904080	Daxing		29.55605	106.16002	PPLA4	CN	33	40068	342	Asia/Shanghai	Daxing Zhen|Xinglongchang|da xing|da xing zhen|xing long chang
+1904155	Baofeng		29.28065	105.70568	PPLA4	CN	33	14007	424	Asia/Shanghai	Baofeng Zhen|bao feng|bao feng zhen
+1904188	Ji’an	Ji'an	29.15897	105.74703	PPLA4	CN	33	20978	440	Asia/Shanghai	Ji'an Zhen|ji an|ji an zhen
+1907959	Anfu		34.97278	105.63028	PPLA4	CN	15	32146	1301	Asia/Shanghai	
+1907965	Dashi		34.8975	105.18639	PPLA4	CN	15	27474	1495	Asia/Shanghai	
+1907968	Gucheng		34.48111	105.16528	PPL	CN	15	11096	1954	Asia/Shanghai	
+1907971	Gupo		34.625	105.27861	PPLA4	CN	15	8661	1765	Asia/Shanghai	
+1907974	Jiangkou		34.05846	105.09996	PPLA4	CN	15	8363	1371	Asia/Shanghai	jiang kou
+1907977	Kuanchuan		34.16639	105.54111	PPL	CN	15	27438	1698	Asia/Shanghai	
+1907998	Tumen		34.76639	105.87833	PPLA4	CN	15	13487	1619	Asia/Shanghai	tu men
+1908001	Wangyin		34.83389	105.76167	PPLA4	CN	15	22131	1556	Asia/Shanghai	wang yin
+1908004	Wenquan		34.65193	105.05352	PPLA4	CN	15	18314	1797	Asia/Shanghai	wen quan
+1908010	Xinglong		34.03821	105.34422	PPLA4	CN	15	19803	1640	Asia/Shanghai	xing long
+1908016	Yongping		34.28994	105.27225	PPL	CN	15	18279	1538	Asia/Shanghai	
+1912420	Yunshan		36.82417	120.22611	PPLA4	CN	25	52249	53	Asia/Shanghai	yun shan
+1913179	Gushu		22.59398	113.83911	PPL	CN	30	12495	8	Asia/Shanghai	gu shu
+1914235	Conglin		29.03028	106.97028	PPLA4	CN	33	17053	729	Asia/Shanghai	Conglin Zhen|cong lin|cong lin zhen
+1914250	Shilong		29.28222	106.89806	PPLA4	CN	33	20431	565	Asia/Shanghai	Shilong Zhen|shi long|shi long zhen
+1914256	Ersheng		29.46583	106.77083	PPLA4	CN	33	16461	287	Asia/Shanghai	
+1914265	Yufengshan		29.71975	106.72342	PPLA4	CN	33	23917	568	Asia/Shanghai	Shiping|Yufengshan Zhen|shi ping|yu feng shan|yu feng shan zhen
+1914268	Fuguo		29.69947	106.04721	PPLA4	CN	33	12161	332	Asia/Shanghai	Fuguo Zhen|fu guo|fu guo zhen
+1914274	Dasheng		29.89029	106.89727	PPLA4	CN	33	21850	203	Asia/Shanghai	Dasheng Zhen|da sheng|da sheng zhen
+1914280	Honghu		30.00043	106.95204	PPLA4	CN	33	30426	283	Asia/Shanghai	Honghu Zhen|hong hu|hong hu zhen
+1914952	Dongcheng		19.70868	109.4561	PPLA4	CN	31	49252	32	Asia/Shanghai	Dongcheng Zhen|dong cheng|dong cheng zhen
+1919014	Lianghu		29.99152	120.89845	PPLA4	CN	02	155000	22	Asia/Shanghai	Lianghu Zhen|Ljankhu|liang hu|liang hu zhen
+1920772	Zhoucheng		35.91222	116.31167	PPL	CN	25	72070	41	Asia/Shanghai	
+1921372	Dalianwan		39.02861	121.695	PPL	CN	19	55841	24	Asia/Shanghai	
+1921495	Xiaochangshan		39.23583	122.72361	PPLA4	CN	19	16071	37	Asia/Shanghai	Xiaochangshan Dao Zhen|xiao zhang shan|xiao zhang shan dao zhen
+1921498	Zhangzi		39.03005	122.72916	PPLA4	CN	19	13808	48	Asia/Shanghai	Zhangzi Dao Zhen|zhang zi|zhang zi dao zhen
+1922014	Wuyishan		27.75995	118.03066	PPLA3	CN	07	137133	224	Asia/Shanghai	Ciudad de Wuyishan|U-i-sang-che|Uishan'|Vu Di Son|Vu-yi-san-su|WUS|Wuyishan City|u-isan si|wayshan|wu yi shan|wu yi shan shi|wwyyshan|wwyyshan  fwjyan
+1927558	Leifeng		28.2	112.84611	PPL	CN	11	28014	66	Asia/Shanghai	
+1927639	Yueyang		29.37455	113.09481	PPL	CN	11	991465	43	Asia/Shanghai	Juee-jang|Juehjan|Juejang|Ngok-yong-su|Nhac Duong|YUG|YYA|Yochau|Yochow|Youchou|Youchow|weyang si|yue yang shi
+1942261	Daxi		29.09405	109.14797	PPLA4	CN	33	13323	391	Asia/Shanghai	Daxi Zhen|da xi|da xi zhen
+1948720	Lixi		28.53126	108.611	PPLA4	CN	33	24429	547	Asia/Shanghai	Lixi Zhen|Yangjiaba|li xi|li xi zhen|yang jia ba
+2033128	Zhenlai		45.84963	123.19791	PPLA3	CN	05	67760	139	Asia/Shanghai	Ch'a-kan-nao|Ch'a-kan-shao|Chen-lai|Chen-lai-chen|Chen-tung|Chen-tung-hsien|Chzhendun|zhen lai
+2033149	Zhaoyuan		45.51971	125.07633	PPLA3	CN	08	93505	129	Asia/Shanghai	Chao-chou|Chao-yuan|Chao-yuan-chen|Chao-yuan-hsien|Chaochow|Chzhaochzhou|Chzhaoyuan'|Chzhaoyuan'gay|Gokhoutsi|Kuo-erh-lo-ssu-hou-ch'i|Kuo-hou-ch'i|zhao yuan
+2033242	Yushu		44.82751	126.54063	PPLA3	CN	05	124736	196	Asia/Shanghai	Jujshu|Ku-yu-shu|Yu-shu-chen|Yu-shu-hsien|yu shu
+2033413	Yichun		47.72143	128.87529	PPL	CN	08	155762	225	Asia/Shanghai	I-cchun|I-chhun-chhi|I-chung|Ichun'|LDS|Y Xuan|Yichun i Heilongjiang|ichun si|ichuni|yaychan|yi chun|yi chun shi
+2033449	Yantongshan		43.29194	126.00944	PPL	CN	05	57515	250	Asia/Shanghai	Yen-t'ung-shan
+2033467	Yanji		42.88825	129.50241	PPLA2	CN	05	326957	183	Asia/Shanghai	Chu-tzu-chieh|Chu-tzu-kai|Dien Cat|Jan'czi|YNJ|Yang-chi-t'eng|Yen-chi|Yen-chi-shih|yan ji|yan ji shi|yangzhy|yanjy|yenji si|yeongil
+2033536	Yakeshi		49.28333	120.73333	PPLA3	CN	20	116284	661	Asia/Shanghai	Hsi-kuei-t'u|Jakehshi|Shih-k'o-ya|Xingong Jiedao|Xuguit Qi|Ya-k'o-shih|Yakeshi Shi|xi gui tu qi|xin gong jie dao|ya ke shi|ya ke shi shi
+2033602	Xiuyan		40.29278	123.27444	PPL	CN	19	71614	82	Asia/Shanghai	Hsiu-yen|Hsiu-yen-chen|Hsiu-yen-hsien|Hsiujen|Siuyen|Yu-yen|xiu yan
+2033824	Xilin Hot		43.96667	116.03333	PPL	CN	20	213000	982	Asia/Shanghai	A-pa-ha-na-erh-ch'i|A-pa-ha-na-erh-tso-i-ch'i|A-pa-ha-na-erh-yu-i-ch'i|A-pa-k'a-pei-tzu-fu|Abaga Pei-tzu-fu|Abagnar Qi|Hsi-lin-hao-t'e|Hsi-lin-kuo-ch'in|Pei-tzu-fu|Pei-tzu-miao|Peitzemiao|Shilin-Khoto|Silinghot|XIL|Xilinhaote Shi|Xilinhot|a ba ha na er qi|xi lin hao te|xi lin hao te shi
+2033866	Xifeng		42.73722	124.72222	PPL	CN	19	61087	197	Asia/Shanghai	Hsi-feng|Hsi-feng-chen|Hsi-feng-hsien|Sifeng|T'ao-lu
+2034226	Hepingjie		42.05972	126.91583	PPLA4	CN	05	65298	730	Asia/Shanghai	Wan-kou|Wangou|Wangou Zhen|he ping jie|wan gou|wan gou zhen
+2034325	Tuqiang		52.9	122.76667	PPL	CN	08	20056	536	Asia/Shanghai	
+2034340	Tumen		42.96562	129.84199	PPLA3	CN	05	78719	98	Asia/Shanghai	T'u-men-chan|T'u-men-shih|Tjumenskij|tu men
+2034400	Tongliao		43.6125	122.26528	PPLA2	CN	20	261110	182	Asia/Shanghai	Bayan Tala|Horqin Qu|Ke'erqin Qu|Pa-lin-ai-hsin|Pai-an-ta-la|Pai-yin-t'ai-lai|Payintala|T'ung-liao|T'ung-liao-hsien|T'ung-liao-shih|TGO|Thong Lieu|Thong-liau-chhi|Thung-liau-su|Tongliao Shi|Tonljao khot|Tung-lieu|Tunglao|Tungliaochen|Tunljao|ba yan ta la|ke er qin qu|tong liao|tong liao shi|tunglyao si|twnglyaw
+2034439	Tieling		42.29306	123.84139	PPL	CN	19	459985	64	Asia/Shanghai	T'e-ling|T'ieh-ling|T'ieh-ling-hsien|TTV|Telin|tie ling|tie ling shi|tyeling si|zhi ling shi
+2034655	Suihua		46.64814	126.96656	PPLA2	CN	08	252245	179	Asia/Shanghai	Chui-hua|Pei-lin-tzu|Pei-t'uan-lin-tzu|Suej-chua|Suejkhua|Sui-hoa-chhi|Sui-hua-chen|Sui-hua-hsien|Sui-hwa|Suihua Shi|Sujkhua|Tuy Hoa|sayhwa|ssu-ihwa si|sui hua|sui hua shi
+2034691	Songjianghe		42.1859	127.47895	PPLA4	CN	05	67672	737	Asia/Shanghai	Songjianghe Zhen|Sung-chiang-ho|song jiang he|song jiang he zhen
+2034754	Shunyi		40.12175	116.64783	PPL	CN	22	117623	45	Asia/Shanghai	Shun'i|Shun-i|Shun-i-ch'u|Shun-i-hsien|shun yi
+2034937	Shenyang		41.79222	123.43278	PPLA	CN	19	9070093	53	Asia/Shanghai	Feng-t'ien|Moukden|Mukden|SHE|Sen'gian'nk|Sen-jang|Senjana|Senjang|Senjangas|Senjango|Senyanq|Shehn'jan|Shehn'jan khot|Shen'jan|Shen-yang-hsien|Shen-yang-shih|Shengking|Shenjang|Shenyan|Shenyang Shi|Shunjan|Sim-iong-chhi|Sing-iong|Sjenyang|Swnjyangh|Tham Duong|cenyan|chen yang|chen yang shi|san'yanga|sein hyang|sen'yan|sena'iyam|senayanga|seon-yang|seon-yang si|shen yang|shen yang shi|shnyang|shnyangh
+2035225	Fendou		46.64142	124.86283	PPLX	CN	08	226298	147	Asia/Shanghai	Fendou Jiedao|Jang-hu-lu|Ranghulu|Ranghulu Qu|Ya-hu-lu-p'ao|fen dou|fen dou jie dao|rang hu lu|rang hu lu qu
+2035261	Qitaihe		45.768	130.9953	PPLA2	CN	08	345033	212	Asia/Shanghai	Ch'i-ho-ho|Ch'i-t'ai-ho|Citajkheh|Taihe|Taihecun|qi tai he|qi tai he shi|tai he|tai he cun
+2035399	Songyuan		45.12902	124.82769	PPLA2	CN	05	113611	134	Asia/Shanghai	Sunujuan'|YSQ|sangywan|song yuan|song yuan shi|ssung-wian si
+2035453	Pingzhuang		42.03722	119.28889	PPLA3	CN	20	67273	514	Asia/Shanghai	P'ing-chuang|Pingzhuang Zhen|Yuanbaoshan Qu|ping zhuang|ping zhuang zhen|yuan bao shan qu
+2035513	Panshan		41.18806	122.04944	PPL	CN	19	625040	9	Asia/Shanghai	P'an-shan-chen|P'an-shan-hsien|Shuang-t'ai-tzu
+2035669	Lianhe		47.13333	129.27426	PPLA3	CN	08	121367	173	Asia/Shanghai	Lianhe Jiedao|Ljan'khe|Nan-ch'a-t'un|Nancha|Nancha Qu|lian he|lian he jie dao|nan cha|nan cha qu
+2035801	Meihekou		42.52869	125.67876	PPLA3	CN	05	99419	319	Asia/Shanghai	Hai-lung|Hai-lung-hsien|Hailong|Mei-ho-k'ou|Mei-ho-k'ou-chen|Mei-ho-kow|mei he kou
+2035966	Longjing		42.77131	129.42307	PPLA3	CN	05	117185	245	Asia/Shanghai	Liu-tao-kou|Lunczin|Lung-ching|Lung-ching-chen|Lung-ching-chieh|Lung-ching-shih|Lung-ching-ts'un|Luntszintsun|Ryuseison|Yanji|Yen-chi-hsien|Yonjontsuon|long jing
+2036062	Linxi		43.51667	118.03333	PPLA3	CN	20	25878	858	Asia/Shanghai	Lin-hsi|Lin-hsi-hsien|Linsi|Linxi Zhen|xi lin|xi lin zhen
+2036113	Liaoyang		41.27194	123.17306	PPL	CN	19	687890	33	Asia/Shanghai	LQQ|Liao-jang|Liao-yang-hsien|Liao-yang-shih|Liaojangas|Liau-iong-chhi|Lieu Duong|Lieu-iong|Ljaojan|Ljaojang|liao yang|liao yang shi|lyaoyang si|lyawyang
+2036266	E’erguna	E'erguna	50.22362	120.17092	PPLA3	CN	20	42435	576	Asia/Shanghai	E'erguna Shi|Ergun|Ergun Shi|Ergun Youqi|La-pu-ta-jen|Lablarin|Labu Dalin|Labudalin'|Na-pu-ta-lin|O-erh-ku-na-yu-ch'i|O-yu-ch'i|Rabudarin|e er gu na|e er gu na shi|e er gu na you qi|la bu da lin
+2036338	Kaitong		44.80913	123.08108	PPLA3	CN	05	62537	149	Asia/Shanghai	Ch'i-ching-tsa|Ch'i-ching-tzu|K'ai-t'ung|K'ai-t'ung-chen|K'ai-t'ung-hsien|Kaibung|Kaitun|T'ung-yu|Tongyu|kai tong
+2036389	Jixi		45.29322	130.96217	PPLA2	CN	08	403759	222	Asia/Shanghai	Chi-hsi|Chi-hsi-shih|Chi-ning|Chi-ning-chieh|Czisi|Dzisi|Gie-sa|JXA|Jixi Shi|Ke Tay|Ke-se-chhi|Kisi|Ti-si|ji xi|ji xi shi|jisi si|jyshy
+2036401	Jiutai		44.15127	125.82975	PPLA3	CN	05	175115	170	Asia/Shanghai	Chiu-t'ai|Chiu-t'ai-chen|Chiu-t'ai-hsien|Czjutaj|Hsia-chiu-t'ai|Shachutai|Siakiutai|T'eu-t'ai|Teutay|Teymau|jiu tai
+2036434	Lianshan		40.76432	120.85327	PPLA3	CN	19	313247	17	Asia/Shanghai	Chin-hsi|Chin-hsi-chen|Chinshi|Chinsi|Jinxi|Leinshan|Lianshan Qu|Lien-shan|Ljan'shan|lian shan|lian shan qu
+2036458	Jining		41.0275	113.10583	PPL	CN	20	258757	1409	Asia/Shanghai	Chi-ning|Chi-ning-hsien|Chi-ning-shih|Czinin|Jining Qu|P'ing-ti-ch'uan|P'ing-ti-ch'uan-chen|Tsining|Tszinin|ji ning|ji ning qu|ping de quan zhen
+2036536	Jiaohe		43.72133	127.33473	PPLA3	CN	05	123018	279	Asia/Shanghai	Chiacho|Chiao-ho|Chiao-ho-chen|Chiao-ho-hsien|Czjaokheh|Kiaoho|Minzhu|O-mu-hsien|Omu|Ta-chiao-ho|Tachiaho|Takiaoho|jiao he|min zhu
+2036581	Jiamusi		46.79711	130.31118	PPLA2	CN	08	549549	66	Asia/Shanghai	Ch'a-mu-ssu|Chia-mu-ssu|Chia-mu-ssu-shih|Chieh-mu-ssu|Czjamusy|Dziamusi|Ga-muk-su|Giai Moc Tu|Gjamusi|Hua-ch'uan-hsien|Hua-chuan|Hwachwan|JMU|Jiamusi Shi|Ka-bok-su-chhi|Kiamusas|Kiamusze|Tia-mu-s'|jamusseu si|jamusu|jamusu shi|jia mu si|jia mu si shi|jyamwsy
+2036653	Hunchun		42.86736	130.35689	PPLA3	CN	05	77028	42	Asia/Shanghai	Hui-ch'un|Hun-ch'un-chen|Hun-ch'un-hsien|Hun-ch'ung|Hunchun Shi|Hungtschung|Khun'chun'|hui chun|hui chun shi
+2036662	Huludao		40.75243	120.83552	PPLA2	CN	19	944495	17	Asia/Shanghai	Hu-lu-tao|Hu-lu-tao-hsien|Khuludao|Koroto|hu lu dao|hu lu dao shi
+2036671	Hulan		45.89326	126.57836	PPLA3	CN	08	109104	132	Asia/Shanghai	Chu-lan-tschong|Hu-lan-chen|Hu-lan-hsien|Hu-lang-ch'eng|Khulan|hu lan
+2036713	Huanren		41.26472	125.36667	PPL	CN	19	229953	269	Asia/Shanghai	Chiu-huai-jen|Huai-jen|Huan-jen|Huan-jen-chen|Huan-jen-hsien|Hwanjen|Khuan'zhehn'-Man'chzhurskij avtonomnyj uezd|Yuan Jen
+2036734	Huangnihe		43.55833	128.02389	PPL	CN	05	54959	490	Asia/Shanghai	Huang-ni-ho|Huang-ni-ho-tzu
+2036776	Huadian		42.97213	126.74107	PPLA3	CN	05	139047	264	Asia/Shanghai	Hua-tien|Hua-tien-chen|Hua-tien-hsien|Huen-tien|Hwatien|K'uang-kai|Khuadjan'|Koangai|Kuan-chieh|hua dian
+2036920	Hengshan		45.20837	130.89808	PPLA3	CN	08	164844	260	Asia/Shanghai	Fendou|Hengshan Qu|Khehnshan|fen dou|heng shan|heng shan qu
+2036959	Heishan		41.68917	122.11278	PPL	CN	19	68603	26	Asia/Shanghai	Chen-an|He Shan|Hei-shan-chen|Hei-shan-hsien
+2036986	Hegang		47.34727	130.29033	PPLA2	CN	08	743307	190	Asia/Shanghai	Che-kang|Hac Cuong|Hao-kang|Hao-kang-shih|Hegang Shi|Hegangas|Hingshanchen|Hinshanchen|Ho-kang|Hok-gong|Hok-kong-chhi|Hsian-yuan-t'un|Hsiangyuantun|Hsing-shan|Hsing-shan-chen|Hsing-shan-chieh|Hsinganchen|Khegan|Khegang|Khehgan|Khugan|Sinshan Chzhen|he gang|he gang shi|heogang si|hngang|hyghangh
+2037013	Harbin		45.75	126.65	PPLA	CN	08	10009854	140	Asia/Shanghai	Cap Nhi Tan|Charbin|Charbinas|Charmpin|HRB|Ha'erbin|Ha-erh-pin|Ha-erh-pin-shih|Harbin Shi|Harbin-chhi|Harbina|Harbino|Harbinq|Kharbin|Lungsod ng Harbin|Pin-chiang|Pin-chiang-hsien|Pinkiang|Xarbin|ha er bin|ha er bin shi|ha-eolbin si|har bin|harabina|harbn|harbyn|haribini|harpina|harubin|harubin shi|hrbyn|kharbini
+2037334	Fuyu		47.79494	124.45773	PPLA3	CN	08	75147	146	Asia/Shanghai	Fu-yu-chen|Fuyu Xian|Fuyu Zhen|Fuyuy|Ning-nien|Ning-nien Chan|Yantszyatun'|fu yu|fu yu xian|fu yu zhen
+2037346	Fuxin		42.01556	121.65889	PPL	CN	19	689050	142	Asia/Shanghai	FFF|Fou-hsin|Fou-hsin-shih|Fu-hsin|Fu-sin|Fusin|Fusin'|Fusinas|Hu-sin-chhi|Paiu-sing|Phu Tan|faksyn|fu xin|fu xin shi|fwshn|pusin si
+2037355	Fushun		41.88669	123.94363	PPLA2	CN	19	1400646	85	Asia/Shanghai	Bu-sun-chhi|Chiu-fu-shun|FUS|Fu-shan|Fu-shun-hsien|Fu-shun-shih|Fu-sun|Fushun'|Fushuncheng|Fusjun|Fusun|Fusunas|Fusuno|Phu Thuan|U-song|fu shun|fu shun shi|fusuna|fwshwn|pusun si|pwswn
+2037370	Jixian		46.72594	131.13308	PPLA3	CN	08	59160	105	Asia/Shanghai	Chi-hsien|Fu-li-chen|Fuli|Fulitun|ji xian
+2037391	Beichengqu		40.43944	113.15361	PPLA3	CN	20	72444	1196	Asia/Shanghai	Beichengqu Jiedao|Feng-chen|Feng-chen-hsien|Fengzhen|Fengzhen Shi|bei cheng qu|bei cheng qu jie dao|feng zhen|feng zhen shi|li zhen|li zhen shi
+2037643	Donghe		40.56611	110.01972	PPLX	CN	20	484218	1017	Asia/Shanghai	BAV|Dunkheh|dong he
+2037658	Dongfeng		42.67387	125.52885	PPLA3	CN	05	67820	330	Asia/Shanghai	Dongfengcun|Ta-tu-ch'uan|Tung-feng|Tung-feng-chen|Tung-feng-hsien|Tung-p'ing-hsien|dong feng|dong feng cun
+2037685	Didao		45.34725	130.83693	PPLA3	CN	08	109561	198	Asia/Shanghai	Didao Qu|Dongxing|Ti-tao|di dao|di dao qu|dong xing
+2037712	Dehui		44.53674	125.69427	PPLA3	CN	05	108818	174	Asia/Shanghai	Chang-chia-wan|Dehkhuehj|Te-hui|Te-hui-chen|Tszhantszyavan'|Yao-men|de hui
+2037799	Datong		40.09361	113.29139	PPL	CN	24	3105591	1054	Asia/Shanghai	DAT|Dagu|Daido|Datong City|Datongas|Datongo|Datun|Datung|GJai GJong|Ta-jen|Ta-jen-hsien|Ta-ku|Ta-t'ung|Ta-t'ung-hsien|Ta-t'ung-shih|Ta-tchung|da tong shi|datung si|datwng
+2037820	Dashitou		43.30667	128.51139	PPL	CN	05	65683	524	Asia/Shanghai	Ta-shih-t'ou|Ta-shih-t'ou-ho-tzu|Tashitou
+2037823	Dashiqiao		40.63732	122.50251	PPLA3	CN	19	80223	16	Asia/Shanghai	Dashiqiao Shi|Ta-shih-ch'iao|Ta-shih-ch'iao-chen|Tashihkiao|Yingkou|da shi qiao|da shi qiao shi
+2037886	Dandong		40.12917	124.39472	PPL	CN	19	815858	10	Asia/Shanghai	An-tung-hsien|An-tung-shih|Andong|Antung|DDG|Dan'dun|Dandong - dan dong|Dandong Shi|Dandun|Dandung|Dang-dung|GJan GJong|Sha-ho-ch'en|Sha-ho-tzu|Tan-tong-chhi|Tan-tung|Tan-tung-shih|dan dong|dan dong shi|dandung si|dandwng|dandwngh|dandwnj|tan tng
+2037913	Linghai		41.16528	121.36667	PPL	CN	19	56176	27	Asia/Shanghai	Chin|Chin-hsien|Dalinghe|Jinxian|Linghai Shi|Ta-ling-ho|Ta-ling-ho-chen|Ta-ling-ho-tien|Ta-ling-ho-tien-tzu
+2038087	Chengde		40.9519	117.95883	PPL	CN	10	920395	318	Asia/Shanghai	CDE|Ccheng-te|Cengde|Ch'eng-te|Ch'eng-te-hsien|Ch'eng-te-shih|Chehndeh|Chengteh|Je-ho|Jehoi|Jehol|Jo-ho|Seng-tek-chhi|Sing-daik|Thua GJuc|Tschongto|cheng de|cheng de shi|cheongdeo si|chngdh
+2038120	Chaoyang		41.57028	120.45861	PPLA2	CN	19	410005	162	Asia/Shanghai	CHG|Ch'ao-yang-chen|Ch'ao-yang-hsien|Ch'ao-yang-shih|Chaiyang|Chaojan|San-tso-t'a|chao yang shi|chaoyang si|chawyang
+2038180	Changchun		43.88	125.32278	PPLA	CN	05	5691024	206	Asia/Shanghai	CGQ|Cancun|Cancuna|Cangcun|Cangcunas|Cangcuno|Cangzcenh|Cchang-cchun|Ch'ang-ch'un-hsien|Ch'ang-ch'un-shih|Chanchun|Chanchun'|Changchuen|Changchun Shi|Chhong-chhun-su|Csangcsun|Diong-chung|Hsin-chin|Hsin-ching|Hsinking|K'ua-ch'eng-tzu|Kwan-cheng-tze|Tiong-chhun-chhi|Truong Xuan|Tschangtung|cancuna|cangacuna|chang chwn|changachuna|changchun si|changchwn|jangchun|tshanghtshwn|zhang chun|zhang chun shi
+2038198	Chaihe		44.7598	129.67826	PPLA4	CN	08	67963	229	Asia/Shanghai	Ch'ai-ho|Chaihe Zhen|chai he|chai he zhen
+2038300	Benxi		41.28861	123.765	PPL	CN	19	865215	212	Asia/Shanghai	BYE|Ban Khe|Behn'si|Ben'si|Bensi|Bunsi|Pen Shi|Pen-ch'i|Pen-ch'i-hsien|Pen-ch'i-hu|Pen-ch'i-shih|Pen-hsi|Pen-hsi-shih|Pen-si|Penki|Penkihu|Pun-khe-chhi|ben xi|ben xi shi|beonsi si|bnshy|bnsy|bynshy
+2038342	Beipiao		41.79194	120.77917	PPL	CN	19	190315	266	Asia/Shanghai	Behjpjao|Pehpiao|Pei-p'iao|Pei-p'iao-chen|Pei-p'iao-hsien
+2038432	Baotou		40.6516	109.84389	PPL	CN	20	2761700	1064	Asia/Shanghai	BAV|Baatou|Bao GJau|Baotou shaary|Bau-tau|Bautouo|Bugat khot|Pao-t'ou|Pao-tchou|Pao-tow|Paotou|Pau-thau-chhi|Pau-theu-su|ba'otu|bao tou|bao tou shi|baoteou si|baywtw
+2038438	Baoshan		46.57472	131.39318	PPLA3	CN	08	123791	192	Asia/Shanghai	Baoshan'|Pao-shan|bao shan
+2047837	Songlingcun		40.29394	118.27143	PPL	CN	10	52277	128	Asia/Shanghai	Songling|Sung-ling|song ling|song ling cun
+6310891	Kangping		30.97841	109.24458	PPLA4	CN	33	8481	583	Asia/Shanghai	Kangping Xiang|Xiaowan|kang ping|kang ping xiang|xiao wan
+6310897	Yanshan		30.55435	108.30908	PPLA4	CN	33	9845	321	Asia/Shanghai	Xiaxingchang|Yanshan Xiang|xia xing chang|yan shan|yan shan xiang
+6642286	E’zhou	E'zhou	30.39607	114.88655	PPLA2	CN	12	668727	29	Asia/Shanghai	E'zhou Shi|Ezhou|Wuchang|e zhou|e zhou shi
+6825277	Shilin		24.81878	103.33237	PPLA4	CN	29	55000	1786	Asia/Shanghai	Kamennyj les|Shilin Zhen|shi lin|shi lin zhen
+6958513	Benggang		22.75388	113.8459	PPL	CN	30	10928	7	Asia/Shanghai	bang gang
+6958786	Tangwei		22.7038	113.80372	PPL	CN	30	5982	18	Asia/Shanghai	tang wei
+6958792	Sanjianzai		22.72911	113.77576	PPL	CN	30	21000	1	Asia/Shanghai	san jian zi
+6958795	Zaoxia		22.68833	113.80095	PPL	CN	30	8918	4	Asia/Shanghai	zao xia
+6986104	Zhongshan		22.52306	113.37912	PPLA2	CN	30	3841873	9	Asia/Shanghai	Chung-san-su|Chzhunshan'|Cung-san|Dzungshan|HHS|Jongshen shehiri|Trung Son|Xiangshan|Zhongshan Shi|Zongsan|jungsan si|zhong shan|zhong shan shi
+7001299	Shazui		22.51938	114.03265	PPL	CN	30	5092	11	Asia/Shanghai	sha ju
+7001398	Nanshan Residential		22.53334	113.92978	PPLX	CN	30	7320	33	Asia/Shanghai	District de Nanshan|Distrito de Nanshan|Nam Son|Nam-san-khi|Nanshan|Nanshan Barrutia|Nanshan District|nan shan|nan shan qu|nansan gu|nanshan
+7283386	Changshu		31.64615	120.74221	PPLA3	CN	04	1677050	9	Asia/Shanghai	Chanshu
+7290013	Shixing		24.94824	114.06572	PPL	CN	30	72996	106	Asia/Shanghai	
+7304020	Fenghuang		27.93557	109.59961	PPL	CN	11	370000	449	Asia/Shanghai	Fenkhuan'
+7326271	Luoda		33.98619	103.98081	PPLA4	CN	15	6078	1704	Asia/Shanghai	luo da
+7326307	Jiahe		34.09187	104.37974	PPLA4	CN	15	8258	2197	Asia/Shanghai	gu he
+7326316	Chela		34.06897	104.46189	PPLA4	CN	15	11045	2150	Asia/Shanghai	che la
+7326325	Xinghua		34.08026	104.58402	PPLA4	CN	15	10342	2138	Asia/Shanghai	xing hua
+7326331	Ganjiangtou		33.92723	104.52223	PPLA4	CN	15	6835	1674	Asia/Shanghai	gan jiang tou
+7328899	Dengbu		28.2084	116.81717	PPLA3	CN	03	63814	43	Asia/Shanghai	Yujiangxian|deng bu|yu jiang xian
+7329883	Tanping		33.81122	104.97543	PPLA4	CN	15	11199	1671	Asia/Shanghai	tan ping
+7330663	Dachuan		33.7162	104.4362	PPLA4	CN	15	5723	1273	Asia/Shanghai	da chuan
+7330675	Wuping		33.62859	104.33624	PPLA4	CN	15	5656	2188	Asia/Shanghai	wu ping
+7335145	Koutouba		32.93999	104.94224	PPLA4	CN	15	6808	860	Asia/Shanghai	kou tou ba
+7338250	Maying		33.59645	104.84617	PPLA4	CN	15	16121	2418	Asia/Shanghai	ma ying
+7340452	Longfeng		33.39584	105.04572	PPLA4	CN	15	10207	1687	Asia/Shanghai	long feng
+7343131	Mu’er	Mu'er	34.56612	103.58545	PPLA4	CN	15	9430	2512	Asia/Shanghai	Mu'er Xiang|mu er|mu er xiang
+7343287	Lexiu		34.74136	103.09018	PPLA4	CN	15	9057	2936	Asia/Shanghai	lei xiu
+7343419	Zangbawa		34.87725	103.8617	PPLA4	CN	15	8063	2216	Asia/Shanghai	Cangbawa|cang ba wa
+7343467	Zuogaimanma		34.99744	103.04864	PPLA4	CN	15	5879	3127	Asia/Shanghai	Zuogaimanmaxiang|zuo gai man ma|zuo gai man ma xiang
+7347727	Dongjiang		33.37923	104.95066	PPLA4	CN	15	16816	1016	Asia/Shanghai	Dongjiang Zhen|dong jiang|dong jiang zhen
+7348210	Shajin		33.98836	104.81239	PPL	CN	15	7558	1975	Asia/Shanghai	sha jin
+7348465	Lianhua		35.0616	105.79108	PPLA4	CN	15	34447	1415	Asia/Shanghai	lian hua
+7348537	Weidian		35.10243	105.5656	PPLA4	CN	15	26896	1577	Asia/Shanghai	Weidianxiang|wei dian xiang
+7352509	Shibao		34.10786	105.31585	PPLA4	CN	15	22621	1550	Asia/Shanghai	shi bao
+7372558	Sanheba		33.14188	105.68298	PPLA4	CN	15	5841	871	Asia/Shanghai	san he ba
+7372585	Pipa		33.16635	105.31344	PPLA4	CN	15	14053	1429	Asia/Shanghai	pi pa
+7372786	Wangba		33.34313	105.69458	PPL	CN	15	7752	1242	Asia/Shanghai	wang ba
+7372888	Foya		33.4378	105.27333	PPLA4	CN	15	12155	1340	Asia/Shanghai	fu ya
+7372894	Ganquan		33.44178	105.15978	PPLA4	CN	15	9372	1657	Asia/Shanghai	gan quan
+7372945	Sitai		33.48641	105.61	PPLA4	CN	15	5798	998	Asia/Shanghai	si tai
+7373023	Miba		33.54272	105.7819	PPLA4	CN	15	5175	1017	Asia/Shanghai	mi ba
+7373083	Huangchen		33.58312	105.60159	PPLA4	CN	15	10635	1306	Asia/Shanghai	huang chen
+7373101	Longxing		33.59864	105.1929	PPLA4	CN	15	8410	1642	Asia/Shanghai	long xing
+7373227	Suyuan		33.67348	105.45274	PPLA4	CN	15	7295	1280	Asia/Shanghai	su yuan
+7373299	Paosha		33.72353	105.67572	PPLA4	CN	15	21907	986	Asia/Shanghai	Paosha Zhen|pao sha|pao sha zhen
+7373302	Zhifang		33.72598	105.48358	PPLA4	CN	15	11799	1254	Asia/Shanghai	Zhifang Zhen|zhi fang|zhi fang zhen
+7373329	Xigaoshan		33.73475	105.38817	PPLA4	CN	15	16550	1484	Asia/Shanghai	xi gao shan
+7373359	Diancun		33.77105	105.81809	PPLA4	CN	15	14852	1119	Asia/Shanghai	dian cun
+7373371	Haolin		33.76791	105.21345	PPLA4	CN	15	9531	1114	Asia/Shanghai	hao lin
+7373419	Liuxiang		33.79937	105.44447	PPLA4	CN	15	5655	1329	Asia/Shanghai	liu xiang
+7373617	Huangzhu		33.96755	105.68266	PPLA4	CN	15	9186	1179	Asia/Shanghai	Huangzhu Zhen|huang zhu|huang zhu zhen
+7373656	Jiangxi		33.99934	105.19994	PPLA4	CN	15	27098	1716	Asia/Shanghai	jiang xi
+7407706	Jialing		33.69927	106.19629	PPLA4	CN	15	9957	807	Asia/Shanghai	Jialing Zhen|jia ling|jia ling zhen
+7407799	Liulin		33.87437	106.1696	PPLA4	CN	15	9540	854	Asia/Shanghai	Liulin Zhen|liu lin|liu lin zhen
+7413703	Madang		35.32442	102.7854	PPLA4	CN	15	5662	2390	Asia/Shanghai	ma dang
+7446277	Nalang		34.5154	103.70052	PPLA4	CN	15	7275	2489	Asia/Shanghai	Nalangxiang|na lang|na lang xiang
+7446328	Liushun		34.6492	103.54139	PPLA4	CN	15	8876	2718	Asia/Shanghai	liu shun
+7516804	Hadapu Zhen		34.23132	104.22301	PPLA4	CN	15	28292	2234	Asia/Shanghai	ha da pu zhen
+7516858	Bali		34.30613	104.36915	PPLA4	CN	15	7101	2401	Asia/Shanghai	Balixiang|ba li xiang
+7517227	Longtai		34.59885	104.89626	PPL	CN	15	11063	1964	Asia/Shanghai	Longtaixiang|long tai|long tai xiang
+7517266	Tange		34.62764	104.84062	PPLA4	CN	15	37074	1767	Asia/Shanghai	Tange Zhen|tan ge zhen
+7517497	Yuanyang		34.78768	104.77531	PPLA4	CN	15	26352	1555	Asia/Shanghai	Yuanyang Zhen|yuan yang zhen
+7517557	Hualin		34.82559	104.75198	PPL	CN	15	16103	1588	Asia/Shanghai	Hualinxiang|hua lin|hua lin xiang
+7602670	Zhu Cheng City		35.99502	119.40259	PPLA3	CN	25	1000000	67	Asia/Shanghai	Chzhuchehn
+7735165	Xingqiao		30.39943	120.25171	PPLA4	CN	02	52400	10	Asia/Shanghai	Xingqiao Jiedao|Xingqiao Zhen|xing qiao|xing qiao jie dao|xing qiao zhen
+7843633	Gaojing		31.32225	121.4751	PPL	CN	23	127512	8	Asia/Shanghai	Gaoczin|gao jing
+7910932	Shangri-La		27.82511	99.70779	PPLA2	CN	29	186400	3283	Asia/Shanghai	Shangelila|xiang ge li la|xiang ge li la shi
+8054542	Tongyangdao		41.77031	109.96987	PPLA3	CN	20	22681	1603	Asia/Shanghai	Baiyun'ebo Kuangqu|Bayan Obo|Tongyangdao Jiedao|bai yun e bo|bai yun e bo kuang qu|tong yang dao|tong yang dao jie dao
+8307082	Huajing		31.122	121.44925	PPL	CN	23	67415	6	Asia/Shanghai	hua jing
+8397562	Gaoyan		31.93566	108.6199	PPLA4	CN	33	11655	805	Asia/Shanghai	Dayuan|Gaoyan Xiang|da yuan|gao yan|gao yan xiang
+8397862	Xujia		31.64476	109.6713	PPLA4	CN	33	13461	411	Asia/Shanghai	Xujia Zhen|xu jia|xu jia zhen
+8397865	Tucheng		31.63407	109.22624	PPLA4	CN	33	6245	674	Asia/Shanghai	Tangjiaba|Tucheng Xiang|tang jia ba|tu cheng|tu cheng xiang
+8397868	Fenghuang		31.40168	109.51377	PPLA4	CN	33	14574	239	Asia/Shanghai	Fenghuang Zhen|feng huang|feng huang zhen
+8397874	Tianba		31.40108	108.86312	PPLA4	CN	33	9568	316	Asia/Shanghai	Gaolu|Tianba Xiang|gao lu|tian ba|tian ba xiang
+8397877	Pulian		31.30082	109.56035	PPLA4	CN	33	9443	510	Asia/Shanghai	Pulian Xiang|Tanjiaping|pu lian|pu lian xiang|tan jia ping
+8397880	Tongcheng		31.39733	109.73506	PPLA4	CN	33	11741	941	Asia/Shanghai	Gaobazi|Tongcheng Xiang|gao ba zi|tong cheng|tong cheng xiang
+8398264	Duping		30.93117	110.1041	PPLA4	CN	33	14965	1141	Asia/Shanghai	Duping Xiang|du ping|du ping xiang
+8398669	Dangyang		31.4056	109.97781	PPLA4	CN	33	5160	784	Asia/Shanghai	Dangyang Xiang|Reshuiba|dang yang|dang yang xiang|re shui ba
+8398672	Sanxi		31.13202	110.09403	PPLA4	CN	33	18961	349	Asia/Shanghai	Sanxi Xiang|san xi|san xi xiang
+8398675	Pinghe		31.25999	109.94767	PPLA4	CN	33	9990	195	Asia/Shanghai	Pinghe Xiang|Yanchibang|ping he|ping he xiang|yan chi bang
+8399035	Ping’an	Ping'an	31.34962	109.15589	PPLA4	CN	33	13161	808	Asia/Shanghai	Ping'an Xiang|ping an|ping an xiang
+8399038	Hongtu		31.12464	109.09742	PPLA4	CN	33	14483	548	Asia/Shanghai	Hongtu Xiang|hong tu|hong tu xiang
+8399041	Fenhe		31.13723	109.52206	PPLA4	CN	33	32059	382	Asia/Shanghai	Fenhe Zhen|fen he|fen he zhen
+8399044	Yongle		31.01048	109.50479	PPLA4	CN	33	22434	594	Asia/Shanghai	Yongle Zhen|yong le|yong le zhen
+8399047	Taihe		30.64154	109.26175	PPLA4	CN	33	9784	1349	Asia/Shanghai	Taihe Tujiazu Xiang|tai he|tai he tu jia zu xiang
+8399050	Wuma		30.85405	109.37645	PPLA4	CN	33	25919	345	Asia/Shanghai	Wuma Xiang|wu ma|wu ma xiang
+8399053	Chang’an	Chang'an	30.83085	109.55812	PPLA4	CN	33	11976	519	Asia/Shanghai	Chang'an Tujiazu Xiang|zhang an|zhang an tu jia zu xiang
+8400049	Baiquan		31.59445	108.78316	PPLA4	CN	33	8229	901	Asia/Shanghai	Baiquan Xiang|Xuebaoshan|Xuebaoshan Zhen|bai quan|bai quan xiang|xue bao shan|xue bao shan zhen
+8400052	Heqian		31.41497	108.46973	PPLA4	CN	33	20632	235	Asia/Shanghai	Heqian Zhen|he qian|he qian zhen
+8400055	Baiqiao		31.28192	108.59375	PPLA4	CN	33	13796	861	Asia/Shanghai	Baiqiao Xiang|Yaodianzi|bai qiao|bai qiao xiang|yao dian zi
+8400058	Dunhao		31.33301	108.3582	PPLA4	CN	33	36863	427	Asia/Shanghai	Dunhao Zhen|Luwu|dui hao|dui hao zhen|lu wu
+8400061	Sanhuikou		31.25507	108.10025	PPLA4	CN	33	13190	596	Asia/Shanghai	Dashibao|Sanhuikou Xiang|da shi bao|san hui kou|san hui kou xiang
+8400139	Zhen’an	Zhen'an	31.15226	108.31675	PPLA4	CN	33	15452	198	Asia/Shanghai	Zhen'an Zhen|zhen an|zhen an zhen
+8400142	Zhendong		31.18517	108.39544	PPLA4	CN	33	18819	170	Asia/Shanghai	Zhendong Jiedao|zhen dong|zhen dong jie dao
+8400145	Qukou		31.13804	108.47907	PPLA4	CN	33	14437	196	Asia/Shanghai	Qukou Zhen|qu kou|qu kou zhen
+8400148	Wutong		30.88962	108.05658	PPLA4	CN	33	5530	237	Asia/Shanghai	Wutong Xiang|wu tong|wu tong xiang
+8400151	Zhuxi		31.12443	108.29065	PPLA4	CN	33	22900	183	Asia/Shanghai	Zhuxi Zhen|zhu xi|zhu xi zhen
+8400694	Taizhou		28.66266	121.43312	PPLA2	CN	02	1485502	15	Asia/Shanghai	Tai-chiu-chhi|Taitsjou|Taizhou Shi|Taizhou i Zhejiang|Tajchzhou|Tchaj-cou|Thai Chau|Thoi-chu-su|tai zhou|tai zhou shi|taijeou si
+8403607	Lihe		30.81609	108.26216	PPLA4	CN	33	23264	210	Asia/Shanghai	Lihe Zhen|li he|li he zhen
+8403610	Tiancheng		30.86761	108.36969	PPLA4	CN	33	41762	345	Asia/Shanghai	Tangfangchang|Tiancheng Zhen|tang fang chang|tian cheng|tian cheng zhen
+8403613	Gaoliang		30.82394	108.30224	PPLA4	CN	33	49357	189	Asia/Shanghai	Gaoliang Zhen|gao liang|gao liang zhen
+8403616	Pailou		30.79641	108.3858	PPLA4	CN	33	104351	203	Asia/Shanghai	Pailou Jiedao|pai lou|pai lou jie dao
+8403619	Shuanghekou		30.75398	108.36958	PPLA4	CN	33	33715	185	Asia/Shanghai	Shuanghekou Jiedao|shuang he kou|shuang he kou jie dao
+8403865	Huangbai		30.91302	108.58249	PPLA4	CN	33	10949	202	Asia/Shanghai	Huangbo|Huangbo Xiang|huang bai|huang bai xiang
+8403868	Tai’an	Tai'an	30.79554	108.65921	PPLA4	CN	33	19583	788	Asia/Shanghai	Tai'an Zhen|Xinchang|tai an|tai an zhen|xin chang
+8403871	Henghe		30.53147	108.75415	PPLA4	CN	33	13606	1214	Asia/Shanghai	Henghe Tujiazu Xiang|heng he|heng he tu jia zu xiang
+8403877	Guocun		30.56618	108.16933	PPLA4	CN	33	21326	335	Asia/Shanghai	Guocun Zhen|guo cun|guo cun zhen
+8403880	Rangdu		30.59292	108.30558	PPLA4	CN	33	11613	210	Asia/Shanghai	Rangdu Zhen|rang du|rang du zhen
+8403883	Gaofeng		30.71277	108.34187	PPLA4	CN	33	19550	417	Asia/Shanghai	Gaofeng Zhen|gao feng|gao feng zhen
+8404735	Linxi		30.40644	108.3502	PPLA4	CN	33	15869	661	Asia/Shanghai	Linxi Zhen|lin xi|lin xi zhen
+8404738	Lengshui		30.12988	108.54631	PPLA4	CN	33	6234	1418	Asia/Shanghai	Lengshui Xiang|leng shui|leng shui xiang
+8404741	Yuchi		30.26577	108.22354	PPLA4	CN	33	10607	1100	Asia/Shanghai	Yuchi Zhen|yu chi|yu chi zhen
+8404747	Huangshui		30.24487	108.38954	PPLA4	CN	33	13563	1548	Asia/Shanghai	Huangshui Zhen|huang shui|huang shui zhen
+8404771	Liutang		29.93244	108.27733	PPLA4	CN	33	8788	1231	Asia/Shanghai	Liutang Xiang|liu tang|liu tang xiang
+8405248	Báishí Zhèn	Baishi Zhen	30.31666	107.88247	PPLA4	CN	33	23448	302	Asia/Shanghai	Baishi|bai shi|bai shi zhen
+8405692	Xinmin		30.39759	107.3895	PPLA4	CN	33	28033	402	Asia/Shanghai	Xinmin Zhen|xin min|xin min zhen
+8405695	Pushun		30.47241	107.60326	PPLA4	CN	33	21940	424	Asia/Shanghai	Pushun Zhen|pu shun|pu shun zhen
+8405698	Huangsha		30.26364	107.37625	PPLA4	CN	33	14091	479	Asia/Shanghai	Huangsha Xiang|huang sha|huang sha xiang
+8405701	Pingshan		30.09655	107.42439	PPLA4	CN	33	29409	460	Asia/Shanghai	Pingshan Zhen|ping shan|ping shan zhen
+8405704	Sanxi		30.06387	107.45359	PPLA4	CN	33	11327	339	Asia/Shanghai	Sanxi Xiang|san xi|san xi xiang
+8405710	Zizhao		30.53252	107.93775	PPLA4	CN	33	8791	649	Asia/Shanghai	Zizhao Xiang|zi zhao|zi zhao xiang
+8405713	Panlong		30.63504	107.8502	PPLA4	CN	33	18609	737	Asia/Shanghai	Panlong Zhen|pan long|pan long zhen
+8405716	Jindai		30.60177	107.69789	PPLA4	CN	33	11644	455	Asia/Shanghai	Jindai Zhen|Shiguiping|jin dai|jin dai zhen|shi gui ping
+8405722	Huilong		30.52956	107.48102	PPLA4	CN	33	32070	416	Asia/Shanghai	Huilong Zhen|hui long|hui long zhen
+8405728	Lirang		30.68494	107.63145	PPLA4	CN	33	19799	457	Asia/Shanghai	Laoyingchang|Lirang Zhen|lao ying chang|li rang|li rang zhen
+8405731	Hucheng		30.81479	107.5418	PPLA4	CN	33	24453	517	Asia/Shanghai	Hucheng Zhen|hu cheng|hu cheng zhen
+8405734	Wenhua		30.81436	107.77436	PPLA4	CN	33	12435	460	Asia/Shanghai	Luosidian|Wenhua Zhen|luo si dian|wen hua|wen hua zhen
+8405737	Chengbei		30.72105	107.7847	PPLA4	CN	33	14306	453	Asia/Shanghai	Chengbei Xiang|Xingqiao|Xingqiao Zhen|cheng bei|cheng bei xiang|xing qiao|xing qiao zhen
+8406193	Chongxing		29.99545	107.50942	PPLA4	CN	33	13081	271	Asia/Shanghai	Chongxing Xiang|Linjiamiao|Xinglong|chong xing|chong xing xiang|lin jia miao|xing long
+8406199	Xumingsi		30.1618	107.58163	PPLA4	CN	33	11429	506	Asia/Shanghai	Xumingsi Zhen|xu ming si|xu ming si zhen
+8406202	Shuanglongchang		30.13224	107.72071	PPLA4	CN	33	12372	235	Asia/Shanghai	Shuanglong|Shuanglongchang Xiang|shuang long|shuang long chang|shuang long chang xiang|shuang long zhen
+8406205	Huwei		29.90565	107.63853	PPLA4	CN	33	16951	566	Asia/Shanghai	Dachi|Huwei Zhen|da chi|hu wei|hu wei zhen
+8406214	Sanhe		29.86864	107.73027	PPLA3	CN	33	140954	224	Asia/Shanghai	Fengdu Xian|Fengtuhein|Sanhe Zhen|Sankhe|feng dou xian|san he|san he zhen
+8406223	Longhe		29.83957	107.98508	PPLA4	CN	33	35701	467	Asia/Shanghai	Guanyinsi|Longhe Zhen|guan yin si|long he|long he zhen
+8406649	Qingxichang		28.40417	108.90442	PPLA4	CN	33	53552	399	Asia/Shanghai	Qingxichang Zhen|qing xi chang|qing xi chang zhen
+8406667	Yajiang		28.45935	109.17753	PPLA4	CN	33	11936	393	Asia/Shanghai	Yajiang Zhen|ya jiang|ya jiang zhen
+8406670	Cenxi		28.33803	109.10878	PPLA4	CN	33	5611	456	Asia/Shanghai	Cenxi Xiang|cen xi|cen xi xiang
+8406673	Lanqiao		28.18815	108.99343	PPLA4	CN	33	12135	479	Asia/Shanghai	Lanqiao Zhen|lan qiao|lan qiao zhen
+8406682	Songnong		28.67557	109.10473	PPLA4	CN	33	5327	300	Asia/Shanghai	Songnong Xiang|song nong|song nong xiang
+8406685	Guanzhou		28.41559	109.01843	PPLA4	CN	33	6978	370	Asia/Shanghai	Guanzhou Xiang|Xiaba|guan zhou|guan zhou xiang|xia ba
+8406688	Xikou		28.60059	108.91853	PPLA4	CN	33	13059	355	Asia/Shanghai	Xikou Xiang|xi kou|xi kou xiang
+8407501	Langping		29.0809	108.54553	PPLA4	CN	33	7304	717	Asia/Shanghai	lang ping
+8407504	Qingquan		28.79868	108.38561	PPLA4	CN	33	5459	303	Asia/Shanghai	Qingquan Xiang|Qingshui|Qingshui Xiang|qing quan|qing quan xiang|qing shui|qing shui xiang
+8407507	Xiaohe		28.65852	108.63655	PPLA4	CN	33	11069	351	Asia/Shanghai	Xiaohe Zhen|xiao he|xiao he zhen
+8407510	Tonggu		28.78169	108.68258	PPLA4	CN	33	19175	559	Asia/Shanghai	Tonggu Xiang|tong gu|tong gu xiang
+8407588	Tushi		28.91746	108.86704	PPLA4	CN	33	14817	834	Asia/Shanghai	Heshaba|Tushi Xiang|he sha ba|tu shi|tu shi xiang
+8407597	Jindong		29.20335	108.84728	PPLA4	CN	33	7070	654	Asia/Shanghai	Jindong Xiang|Yangjia'ao|jin dong|jin dong xiang|yang jia ao
+8408329	Jinxi		29.39217	108.68697	PPLA4	CN	33	8940	592	Asia/Shanghai	Jinxi Zhen|jin xi|jin xi zhen
+8408335	Zhoubai		29.52949	108.82267	PPLA4	CN	33	25147	616	Asia/Shanghai	Zhoubai Jiedao|zhou bai|zhou bai jie dao
+8408338	Heixi		29.62064	108.54075	PPLA4	CN	33	14810	378	Asia/Shanghai	Heixi Zhen|Shengdiba|hei xi|hei xi zhen|sheng de ba
+8408341	Xiaonanhai		29.66147	108.76251	PPLA4	CN	33	6662	594	Asia/Shanghai	Xiaonanhai Zhen|Xinchang|xiao nan hai|xiao nan hai zhen|xin chang
+8408380	Huangxi		29.7678	108.59974	PPLA4	CN	33	9862	646	Asia/Shanghai	Huangxi Zhen|Yuquanba|huang xi|huang xi zhen|yu quan ba
+8408389	Runxi		29.07954	107.91766	PPLA4	CN	33	9441	775	Asia/Shanghai	Qianxichang|Runxi Xiang|qian xi chang|run xi|run xi xiang
+8408395	Shangan		29.08266	108.35478	PPLA4	CN	33	5410	540	Asia/Shanghai	Shangan Xiang|Shicaoba|shan gan|shan gan xiang|shi cao ba
+8408551	Sanhe		30.03652	108.18213	PPLA4	CN	33	17335	592	Asia/Shanghai	san he
+8408653	Zhufo		29.22153	108.49694	PPLA4	CN	33	10671	550	Asia/Shanghai	Zhufo Xiang|zhu fu|zhu fu xiang
+8408656	Longxi		29.46963	108.51554	PPLA4	CN	33	12692	629	Asia/Shanghai	Longxi Xiang|Zhoujiaba|long xi|long xi xiang|zhou jia ba
+8408659	Yandong		29.28576	108.23809	PPLA4	CN	33	7334	827	Asia/Shanghai	Dayantang|Yandong Xiang|da yan tang|yan dong|yan dong xiang
+8409070	Longshe		29.53086	108.21126	PPLA4	CN	33	17163	926	Asia/Shanghai	Longshe Zhen|Zhangjiaba|long she|long she zhen|zhang jia ba
+8409073	Changtan		29.34659	108.22027	PPLA4	CN	33	14396	354	Asia/Shanghai	Changtan Xiang|Mayoukou|ma you kou|zhang tan|zhang tan xiang
+8415949	Wenfu		29.27908	107.95215	PPLA4	CN	33	6926	821	Asia/Shanghai	Luobuya|Wenfu Xiang|luo bo ya|wen fu|wen fu xiang
+8415952	Pingqiao		29.37376	107.33793	PPLA4	CN	33	14926	307	Asia/Shanghai	Pingqiao Zhen|ping qiao|ping qiao zhen
+8415961	Canggou		29.44655	107.96998	PPLA4	CN	33	8497	267	Asia/Shanghai	Canggou Xiang|cang gou|cang gou xiang
+8415964	Tudi		29.50494	107.89998	PPLA4	CN	33	5433	787	Asia/Shanghai	Tudi Xiang|tu de|tu de xiang
+8416210	Tongle		29.46121	107.19703	PPLA4	CN	33	18659	737	Asia/Shanghai	Tongle Xiang|tong le|tong le xiang
+8416213	Zengfu		29.51066	106.98577	PPLA4	CN	33	15527	473	Asia/Shanghai	Zengfu Xiang|zeng fu|zeng fu xiang
+8416237	Qingxi		29.79712	107.45755	PPLA4	CN	33	29285	191	Asia/Shanghai	Qingxi Zhen|qing xi|qing xi zhen
+8416240	Baisheng		29.81351	107.39261	PPLA4	CN	33	41114	378	Asia/Shanghai	Baijiachang|Baisheng Zhen|bai jia chang|bai sheng|bai sheng zhen
+8416621	Dandu		29.8367	107.14646	PPLA4	CN	33	14497	258	Asia/Shanghai	dan du
+8416624	Shiyan		30.08345	107.17221	PPLA4	CN	33	48193	396	Asia/Shanghai	Shiyan Zhen|shi yan|shi yan zhen
+8416627	Jiangnan		29.79313	107.03715	PPLA4	CN	33	21509	207	Asia/Shanghai	Jiangnan Zhen|Xinchang|jiang nan|jiang nan zhen|xin chang
+8416813	Dawan		30.01963	106.82023	PPLA4	CN	33	22484	351	Asia/Shanghai	da wan
+8416930	Lijia		29.67878	106.49312	PPLA4	CN	33	15923	351	Asia/Shanghai	Lijia Zhen|li jia|li jia zhen
+8416933	Huixing		29.68403	106.61486	PPLA4	CN	33	186972	463	Asia/Shanghai	Huanggeping|Huixing Jiedao|Khujsin|huang ge ping|hui xing|hui xing jie dao
+8417104	Fuxing		29.81905	106.55714	PPLA4	CN	33	33621	300	Asia/Shanghai	Fuxing Zhen|Fuxingchang|fu xing|fu xing chang|fu xing zhen
+8417530	Shuanghuai		30.18416	106.5558	PPLA4	CN	33	39907	268	Asia/Shanghai	Shuanghuai Zhen|Weixichang|shuang huai|shuang huai zhen|wei xi chang
+8417533	Xiaojia		30.28838	106.47031	PPLA4	CN	33	16363	346	Asia/Shanghai	Xiaojia Zhen|xiao jia|xiao jia zhen
+8417596	Laitan		30.17582	106.48624	PPLA4	CN	33	24431	286	Asia/Shanghai	Laitan Zhen|Shanglaitan|lai tan|lai tan zhen|shang lai tan
+8417599	Dashi		30.09372	106.22227	PPLA4	CN	33	61426	289	Asia/Shanghai	Dashi Zhen|da shi|da shi zhen
+8417602	Erlang		30.36264	105.99213	PPLA4	CN	33	17295	331	Asia/Shanghai	Erlang Zhen|er lang|er lang zhen
+8417605	Yangcheng		29.99968	106.25604	PPLA4	CN	33	186242	219	Asia/Shanghai	Heyangcheng|Jangchehn|Yangcheng Jiedao|he yang cheng|yang cheng|yang cheng jie dao
+8418013	Mixin		30.37985	105.76781	PPLA4	CN	33	13854	266	Asia/Shanghai	Mixin Zhen|mi xin|mi xin zhen
+8418016	Huayan		30.25681	105.64234	PPLA4	CN	33	6050	333	Asia/Shanghai	Huayan Zhen|hua yan|hua yan zhen
+8418556	Gaoping		29.84102	105.66661	PPLA4	CN	33	13523	488	Asia/Shanghai	Gaoping Xiang|Qinglongchang|gao ping|qing long chang
+8418559	Zhifeng		29.6544	105.78416	PPLA4	CN	33	28467	372	Asia/Shanghai	Zhifeng Zhen|zhi feng|zhi feng zhen
+8418562	Tongqiao		29.52155	105.76708	PPLA4	CN	33	10276	386	Asia/Shanghai	Chadianzi|Tongqiao Zhen|cha dian zi|tong qiao|tong qiao zhen
+8418583	Longtanzi		29.50081	105.79715	PPLA4	CN	33	13258	392	Asia/Shanghai	Longtanzi Jiedao|long tan zi|long tan zi jie dao
+8418763	Qingliu		29.59105	105.32734	PPLA4	CN	33	9172	336	Asia/Shanghai	Qingliu Zhen|Tonggu|qing liu|qing liu zhen|tong gu
+8418769	Longji		29.46196	105.40473	PPLA4	CN	33	10111	400	Asia/Shanghai	Gaolongchang|Longji Zhen|gao long chang|long ji|long ji zhen
+8418838	Qingjiang		29.28343	105.47343	PPLA4	CN	33	9928	310	Asia/Shanghai	Qingjiang Zhen|qing jiang|qing jiang zhen
+8419423	Yongrong		29.33898	105.65778	PPLA4	CN	33	14305	452	Asia/Shanghai	Yongrong Zhen|Yongxingchang|yong rong|yong rong zhen|yong xing chang
+8419798	Weixin		30.0468	105.89146	PPLA4	CN	33	10872	266	Asia/Shanghai	Weixin Zhen|wei xin|wei xin zhen
+8420197	Jianlong		29.3586	106.18522	PPLA4	CN	33	18151	276	Asia/Shanghai	Jianlong Xiang|jian long|jian long xiang
+8421919	Zhiping		29.25831	106.35856	PPLA4	CN	33	36680	231	Asia/Shanghai	zhi ping
+8509567	Muyu		31.47202	110.38717	PPLA4	CN	12	9089	1242	Asia/Shanghai	Muyu Zhen|mu yu|mu yu zhen
+8528794	Nanzhushan		29.23785	107.18342	PPLA4	CN	33	7657	710	Asia/Shanghai	Nanzhushan Zhen|Tiecun|Tiecun Xiang|nan zhu shan|nan zhu shan zhen|tie cun|tie cun xiang
+8528797	Fushou		29.27214	107.07415	PPLA4	CN	33	8014	882	Asia/Shanghai	Fushou Xiang|fu shou|fu shou xiang
+8528800	Muliang		29.2162	107.02229	PPLA4	CN	33	6770	891	Asia/Shanghai	Muliang Xiang|mu liang|mu liang xiang
+8528803	Hexi		28.83116	107.31303	PPLA4	CN	33	6604	673	Asia/Shanghai	Hexi Zhen|he xi|he xi zhen
+8528806	Delong		28.91167	107.26137	PPLA4	CN	33	5279	1272	Asia/Shanghai	Delong Xiang|de long|de long xiang
+8528809	Sanquan		29.13233	107.20375	PPLA4	CN	33	13822	593	Asia/Shanghai	Sanquan Zhen|san quan|san quan zhen
+8544703	Nanchuan		29.15201	107.10335	PPLA3	CN	33	204775	538	Asia/Shanghai	Dongcheng|Nanchuan Qu|Nanchuan'|dong cheng|nan chuan qu
+8549392	Anwen		28.68001	106.75651	PPLA4	CN	33	30553	746	Asia/Shanghai	Anwen Zhen|an wen|an wen zhen
+8549395	Hengshan		29.1135	106.67237	PPLA4	CN	33	11063	617	Asia/Shanghai	Hengshan Zhen|heng shan|heng shan zhen
+8549410	Guanba		28.80194	106.80589	PPLA4	CN	33	23898	701	Asia/Shanghai	Guanba Zhen|guan ba|guan ba zhen
+8561617	Bailuquan		38.07099	114.2694	PPLA4	CN	09	7779	163	Asia/Shanghai	Bailuquan Xiang|bai lu quan|bai lu quan xiang
+8562010	Beitanzhuang		38.5132	114.28775	PPLA4	CN	09	11755	171	Asia/Shanghai	Beitanzhuang Xiang|bei tan zhuang|bei tan zhuang xiang
+8992399	Bageqi		37.14071	79.83509	PPLA4	CN	13	57153	1355	Asia/Urumqi	ba ge qi
+8992603	Tawakule		37.75884	80.21654	PPLA4	CN	13	26983	1255	Asia/Urumqi	ta wa ku lei
+9072919	Rizhao		35.41414	119.52908	PPLA2	CN	25	661943	25	Asia/Shanghai	Jit-chiau-chhi|Nhat Chieu|Nik-cieu|RIZ|Rizhao Shi|Z'-cao|Zhichzhao|Zhidzao|Zhudzhao|leujao si|ri zhao|ri zhao shi|ryzhaw
+9524677	Baluntaicun		42.66842	86.32424	PPL	CN	13	5300	1712	Asia/Urumqi	Baluntai|ba lun tai|ba lun tai cun
+9884161	Onyar		43.85037	81.78308	PPLA4	CN	13	26322	769	Asia/Urumqi	Wenya'er|wen ya er|ywnyar
+9914743	Laba		22.51062	99.63865	PPL	CN	29	14636	1068	Asia/Shanghai	la ba
+9988213	Zhonghe		25.05575	98.39993	PPL	CN	29	37682	1416	Asia/Shanghai	zhong he
+10137154	Taoyuan		26.2283	100.56	PPLA4	CN	29	34655	1219	Asia/Shanghai	tao yuan
+10428565	Jiachuan		34.70222	105.92974	PPLA4	CN	15	10587	1328	Asia/Shanghai	gu chuan
+10429981	Qiaotou		34.1387	105.032	PPL	CN	15	12649	1545	Asia/Shanghai	qiao tou
+10630003	Xuzhou		34.20442	117.28386	PPLA2	CN	04	1253991	35	Asia/Shanghai	Pengcheng|Sjudzou|Sjujchzhou|XUZ|shwzhw|swijeou si|xu zhou|xu zhou shi
+10942183	Rugao		32.37035	120.57649	PPLA3	CN	04	257400	6	Asia/Shanghai	
+11778484	Longnan		33.39791	104.91703	PPLA2	CN	15	85826	1009	Asia/Shanghai	LNL|Lunnan'|long nan|long nan shi|lungnan si|lwghnan|lwngnan
+11916190	Siyeke		36.88527	81.52298	PPL	CN	13	21862	1425	Asia/Urumqi	Siyekecun|si ye ke
+11969443	Qiongkulecun		38.09342	85.53773	PPL	CN	13	5455	1268	Asia/Urumqi	qiong ku lei cun
+12022102	Tumxuk		39.86984	79.06118	PPLA2	CN	13	135727	1099	Asia/Shanghai	TWC|Tumsuk|Tumushuke|tu mu shu ke|tu mu shu ke shi
+12159964	Chongzuo		22.38161	107.3683	PPLA2	CN	16	384905	128	Asia/Shanghai	Chunzuo|chong zuo
+12269572	Fangchenggang		21.76945	108.35661	PPLA2	CN	16	276315	13	Asia/Shanghai	Fanchehngan|Fangcheng|fang cheng gang|fang cheng gang shi
+12277237	Yinqiao Zhen		25.75429	100.12346	PPLA4	CN	29	28002	1995	Asia/Shanghai	
+12277243	Xindian		34.14281	118.33531	PPLA4	CN	04	44409	23	Asia/Shanghai	
+12277246	Daxu		34.28239	117.55266	PPLA4	CN	04	66563	29	Asia/Shanghai	
+12279163	Dashahe		34.53847	116.62453	PPLA4	CN	04	51916	46	Asia/Shanghai	
+12324247	Dasheng		36.32	118.85541	PPLA4	CN	25	31797	133	Asia/Shanghai	
+12324259	Wushan		36.24725	118.83832	PPLA4	CN	25	33881	162	Asia/Shanghai	
+12324286	Xiaying		37.04248	119.47654	PPLA4	CN	25	23395	11	Asia/Shanghai	
+12324298	Jinggou		36.28176	119.55185	PPLA4	CN	25	62917	31	Asia/Shanghai	
+12324301	Huanglou		36.64709	118.60554	PPLA4	CN	25	80055	56	Asia/Shanghai	
+12324304	Heguan		36.88998	118.57379	PPLA4	CN	25	73470	32	Asia/Shanghai	
+12324439	Mihe		36.62096	118.52872	PPLA4	CN	25	49545	99	Asia/Shanghai	
+12324487	Hualong		36.94589	118.58864	PPLA4	CN	25	52660	16	Asia/Shanghai	
+12324508	Taitou		37.02733	118.63392	PPLA4	CN	25	60354	17	Asia/Shanghai	
+12324550	Lingwu		38.10191	106.34017	PPLA4	CN	21	52863	1127	Asia/Shanghai	
+12324553	Wangyuan		38.38408	106.272	PPLA4	CN	21	42022	1108	Asia/Shanghai	
+12324556	Shizuishan		38.98082	106.3892	PPLA2	CN	21	739400	1112	Asia/Shanghai	Shizujshan|shi zui shan shi
+12358444	Heshan		35.52336	119.51009	PPLA4	CN	25	28784	30	Asia/Shanghai	
+12358477	Xingdaohu		21.71479	109.13207	PPLA4	CN	16	24048	19	Asia/Shanghai	
+12358501	Donghe		22.92415	100.06875	PPLA4	CN	29	14771	1790	Asia/Shanghai	
+12358504	Fubang		22.90418	99.80286	PPLA4	CN	29	21828	1888	Asia/Shanghai	
+12358507	Mujia		22.991	99.63453	PPLA4	CN	29	16180	1276	Asia/Shanghai	
+12358510	Nuozhadu		22.57817	100.26925	PPLA4	CN	29	29703	1146	Asia/Shanghai	
+12358513	Fengping		24.39735	98.5177	PPLA4	CN	29	69586	886	Asia/Shanghai	
+12358540	Mangbang		24.9319	98.6701	PPLA4	CN	29	39273	1458	Asia/Shanghai	
+12358543	Puchuan		24.7031	98.57007	PPLA4	CN	29	27049	1273	Asia/Shanghai	
+12358564	Wuhe		24.85906	98.66783	PPLA4	CN	29	32858	1333	Asia/Shanghai	
+12358567	Yongjian		25.42543	100.21244	PPLA4	CN	29	53970	1764	Asia/Shanghai	
+12358570	Chenghai		26.46172	100.67862	PPLA4	CN	29	39766	1568	Asia/Shanghai	
+12358573	Xinyingpan		27.16757	100.92005	PPLA4	CN	29	21008	2644	Asia/Shanghai	
+12358576	Wanzhou		30.76451	108.39586	PPLA3	CN	33	1545900	205	Asia/Shanghai	Vanzhou|wan zhou qu
+12358633	Lichuan		33.77267	105.94642	PPLA4	CN	15	12554	992	Asia/Shanghai	
+12358684	Awu		34.28654	104.14893	PPLA4	CN	15	9677	2410	Asia/Shanghai	
+12358705	Fanba		32.72826	105.11493	PPLA4	CN	15	10542	902	Asia/Shanghai	fan ba|fan ba zhen
+12358729	Liufeng		34.73453	105.38609	PPLA4	CN	15	36718	1239	Asia/Shanghai	liu feng|liu feng zhen
+12358747	Guojia		34.97276	105.55838	PPLA4	CN	15	37008	1334	Asia/Shanghai	guo jia|guo jia zhen
+12358801	Fengwang		34.63844	105.98864	PPLA4	CN	15	8540	1468	Asia/Shanghai	feng wang
+12358864	Huangmen		34.8448	106.17696	PPLA4	CN	15	12194	1505	Asia/Shanghai	huang men
+12359263	Songshu		34.93302	106.05661	PPLA4	CN	15	11581	1701	Asia/Shanghai	song shu
+12359284	Dayang		34.98975	106.07205	PPLA4	CN	15	21846	1586	Asia/Shanghai	da yang
+12359299	Maguan		35.06615	106.03324	PPLA4	CN	15	22032	1570	Asia/Shanghai	ma guan
+12359302	Ping'an		35.02058	106.32472	PPLA4	CN	15	7146	2151	Asia/Shanghai	ping an
+12381988	Shuangcha		34.56147	102.82985	PPLA4	CN	15	5398	2940	Asia/Shanghai	shuang cha
+12382084	Amuquhu		34.81145	102.68685	PPLA4	CN	15	12623	3111	Asia/Shanghai	Amu Quhu|a mu qu hu
+12382201	Qugaona		33.43322	104.62708	PPLA4	CN	15	11581	1479	Asia/Shanghai	qu gao na
+12382231	Ka'erqin		34.60869	103.35292	PPLA4	CN	15	10297	2649	Asia/Shanghai	ka er qin
+12420886	Bingtuan Sanshiliu Tuan		39.24379	88.89959	PPLA4	CN	13	7600	904	Asia/Urumqi	bing tuan san shi liu tuan
+12420916	Arele		38.38008	77.31324	PPLA4	CN	13	17398	1214	Asia/Urumqi	a re lei
+12420919	Bage'awati		38.48908	77.54022	PPLA4	CN	13	16951	1195	Asia/Urumqi	ba ge a wa ti
+12420928	Huangdi		38.80898	77.44861	PPLA4	CN	13	34658	1174	Asia/Urumqi	huang de
+12420931	Mixia		38.45396	77.24918	PPLA4	CN	13	32419	1219	Asia/Urumqi	mi xia
+12420934	Tage'erqi		38.54516	77.25732	PPLA4	CN	13	34554	1208	Asia/Urumqi	ta ga er qi
+12440485	Yingwusitang		38.31368	77.22775	PPLA4	CN	13	10582	1240	Asia/Urumqi	ying wu si tang
+12440488	Hanbin		43.93846	81.26144	PPLA4	CN	13	10407	637	Asia/Urumqi	han bin
+12440491	Hudiyuzi		43.92551	81.41212	PPLA4	CN	13	18537	681	Asia/Urumqi	hu de yu zi
+12440503	Arewusitang		43.79773	81.52435	PPLA4	CN	13	19986	663	Asia/Urumqi	a re wu si tang
+12440506	Mazha		43.85324	81.93701	PPLA4	CN	13	12069	880	Asia/Urumqi	ma zha
+12450712	Weiwu'eryuqiwen		43.75598	81.86063	PPLA4	CN	13	18669	769	Asia/Urumqi	Weiwu'eryuqiwen Xiang|Yuqiwen|Yuqiwen Xiang|wei wu er yu qi wen|wei wu er yu qi wen xiang|yu qi wen|yu qi wen xiang
+12450715	Tuogerigaizi		36.84839	81.47133	PPLA4	CN	13	14573	1421	Asia/Urumqi	tuo ge ri ga zi
+12450718	Kashitashi		36.30431	79.91459	PPLA4	CN	13	6099	2810	Asia/Urumqi	ka shen ta shen
+12450721	Yisilamu'awati		37.58491	80.18401	PPLA4	CN	13	19828	1247	Asia/Urumqi	yi si la mu a wa ti
+12450862	Ka'ersai		37.48419	79.59562	PPLA4	CN	13	40892	1284	Asia/Urumqi	ka er sai
+12450865	Kuoyiqi		37.35453	79.72101	PPLA4	CN	13	26346	1317	Asia/Urumqi	kuo yi qi
+12450868	Tuohula		37.24227	79.69283	PPLA4	CN	13	18800	1334	Asia/Urumqi	tuo hu la
+12450871	Yawa		37.4119	79.51429	PPLA4	CN	13	33949	1299	Asia/Urumqi	ya wa
+12450880	Dianzi		36.9011	119.86572	PPLA4	CN	25	51267	61	Asia/Shanghai	dian zi
+12450883	Dongwenquan		29.45609	106.85776	PPLA4	CN	33	29134	266	Asia/Shanghai	Dongquan|dong wen quan
+12450886	Qitang		29.77851	106.28512	PPLA4	CN	33	21185	326	Asia/Shanghai	qi tang
+12450916	Jiaping		28.99165	106.34842	PPLA4	CN	33	18883	230	Asia/Shanghai	jia ping
+12450949	Xihu		29.10023	106.39536	PPLA4	CN	33	38386	199	Asia/Shanghai	xi hu
+12450982	Shahe		30.28246	107.56644	PPLA4	CN	33	6228	418	Asia/Shanghai	sha he
+12489673	Liangping		30.66108	107.7661	PPLA3	CN	33	137620	467	Asia/Shanghai	Ljanpin|liang ping
+12489682	Lixianghu		29.35937	106.97423	PPLA4	CN	33	5149	825	Asia/Shanghai	Lixianghu Zhen|Tuxi|Tuxi Xiang|li xiang hu|li xiang hu zhen|tu xi
+12489685	Xinglong		29.1685	107.0064	PPLA4	CN	33	20489	743	Asia/Shanghai	Xinglong Zhen|xing long|xing long zhen
+12489730	Sanyi		29.72446	108.38262	PPLA4	CN	33	5153	693	Asia/Shanghai	Sanyi Xiang|san yi|san yi xiang
+12489733	Zouma		29.42464	108.4633	PPLA4	CN	33	12699	838	Asia/Shanghai	Zouma Xiang|zou ma|zou ma xiang
+12489787	Guanglu		39.17522	122.3779	PPLA4	CN		12449	32	Asia/Shanghai	Guanglu Dao Zhen|guang lu|guang lu dao zhen
+12489793	Fuhuan		28.83379	106.75535	PPLA4	CN	33	25164	504	Asia/Shanghai	
+12489814	Qingnian		28.86504	106.83814	PPLA4	CN	33	22162	570	Asia/Shanghai	Qingnian Zhen|qing nian|qing nian zhen
+12489817	Yongcheng		29.02133	106.82012	PPLA4	CN	33	17634	352	Asia/Shanghai	Yongcheng Zhen|yong cheng|yong cheng zhen
+12492805	Tianjia		30.08963	105.85665	PPLA4	CN	33	16368	303	Asia/Shanghai	tian jia|tian jia zhen
+12493297	Tukan		29.37532	107.68434	PPLA4	CN	33	8128	351	Asia/Shanghai	tu kan
+12493804	Tianyuan		31.58832	109.20576	PPLA4	CN	33	5663	895	Asia/Shanghai	tian yuan
+13308598	Wanfeng		22.72295	113.82638	PPL	CN	30	12024	6	Asia/Shanghai	
+13308622	Chentian		22.59345	113.87348	PPLX	CN	30	6918	7	Asia/Shanghai	
+13308625	Shenzhen City Centre		22.53589	114.0771	PPLA3	CN	30	70826	4	Asia/Shanghai	
+13308628	Jiushixia		22.51787	114.05479	PPLX	CN	30	5712	8	Asia/Shanghai	
+13308631	Gao Fa Cheng Chi Yuan		22.52319	114.05761	PPLX	CN	30	8953	8	Asia/Shanghai	
+13308634	Guangming		22.56171	113.90463	PPLX	CN	30	9612	9	Asia/Shanghai	
+13308643	Lequn		22.57764	113.87385	PPLX	CN	30	39271	6	Asia/Shanghai	
+13308646	Hedong		22.57444	113.88314	PPLX	CN	30	7291	6	Asia/Shanghai	
+13308649	Anle		22.56003	113.89962	PPLX	CN	30	8120	7	Asia/Shanghai	
+13308655	Lingzhi Town		22.5655	113.90335	PPLX	CN	30	8026	9	Asia/Shanghai	
+13308664	Xinwucun		22.57001	113.9672	PPLA4	CN	30	7231	54	Asia/Shanghai	
+13308667	Yuehai		22.5481	113.94705	PPLA5	CN	30	8743	10	Asia/Shanghai	
+13308673	Anle Garden		22.58182	113.89905	PPL	CN	30	9000	11	Asia/Shanghai	
+13308679	Jiajinlong		22.54731	113.90618	PPLA4	CN	30	9126	6	Asia/Shanghai	
+13308682	Botuofeinuochunshuian		22.54606	113.97385	PPL	CN	30	10529	12	Asia/Shanghai	
+13308706	Pingzhou		22.5661	113.84659	PPL	CN	30	6012	-9999	Asia/Shanghai	
+13308715	Baochuang Estate		22.60526	113.8246	PPLX	CN	30	5089	-9999	Asia/Shanghai	
+13308733	Nanyou, Shenzhen		22.50036	113.92314	PPLA5	CN		9327	10	Asia/Shanghai	
+13308736	Liuxiangdong		22.58519	113.9298	PPL	CN	30	7329	36	Asia/Shanghai	
+13308748	Zhuzilin		22.53811	114.01504	PPLA4	CN	30	16800	2	Asia/Shanghai	
+13308751	Shahe Jiangong		22.55021	113.99207	PPL	CN	30	5073	90	Asia/Shanghai	
+13308754	Yuehai Residential		22.51388	113.92917	PPL	CN	30	9732	-9999	Asia/Shanghai	
+13405906	Luohu District		22.54721	114.13149	PPLX	CN	30	1143801	2	Asia/Shanghai	Rajon Luokhu
+13512502	Mengzi		23.36779	103.38212	PPLA2	CN	29	595100	1306	Asia/Shanghai	HMZ|Mehnzi|meng zi shi
+13512505	Lüliang	Lueliang	37.5192	111.14436	PPLA2	CN	24	3346500	959	Asia/Shanghai	Ljujljan|lu liang shi
+13527052	Chéngguān Qū	Chengguan Qu	29.63842	91.04441	PPLA2	CN	14	478275	3657	Asia/Shanghai	Chehnguan' Ku
+13527316	São Lázaro	Sao Lazaro	22.1999	113.54895	PPLA2	CN	30	33100	40	Asia/Macau	Wangde Tangqu|wang de tang qu
+13561750	Huyanghe		44.6984	84.83362	PPL	CN	13	29891	389	Asia/Urumqi	hu yang he
+13561768	Tianducheng		30.38866	120.24258	PPLX	CN	02	30000	9	Asia/Shanghai	Tiandu City|tian dou cheng

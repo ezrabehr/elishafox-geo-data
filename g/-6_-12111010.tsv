@@ -1,0 +1,894 @@
+PY	110101	San Miguel	Departamento Central	06	Aregua	-25.3044	-57.3844	6
+PY	110101	Santo Domingo	Departamento Central	06	Aregua	-25.2962	-57.3626	6
+PY	110102	San Roque	Departamento Central	06	Aregua	-25.32	-57.3845	6
+PY	110103	Las Mercedes	Departamento Central	06	Aregua	-25.3121	-57.3937	6
+PY	110104	Boquerón	Departamento Central	06	Aregua	-25.3055	-57.4034	6
+PY	110104	Santa Catalina	Departamento Central	06	Aregua	-25.3112	-57.4097	6
+PY	110104	San Cayetano	Departamento Central	06	Aregua	-25.3123	-57.408	6
+PY	110105	Isla Valle	Departamento Central	06	Aregua	-25.264	-57.3677	6
+PY	110106	Isla Valle	Departamento Central	06	Aregua	-25.287	-57.4045	6
+PY	110107	Jukyry	Departamento Central	06	Aregua	-25.2669	-57.4159	6
+PY	110108	Valle Puku	Departamento Central	06	Aregua	-25.2789	-57.4318	6
+PY	110109	Valle Puku	Departamento Central	06	Aregua	-25.2876	-57.4326	6
+PY	110110	Valle Puku	Departamento Central	06	Aregua	-25.2979	-57.438	6
+PY	110111	Fracción Alicia	Departamento Central	06	Aregua	-25.2928	-57.4309	6
+PY	110111	Fracción Yvoty	Departamento Central	06	Aregua	-25.2868	-57.4214	6
+PY	110111	Caacupémi San Miguel	Departamento Central	06	Aregua	-25.2922	-57.4243	6
+PY	110112	Caacupémi 1	Departamento Central	06	Aregua	-25.2923	-57.4159	6
+PY	110113	Caacupémi 1	Departamento Central	06	Aregua	-25.2998	-57.4208	6
+PY	110114	Asent. Caacupémi 2	Departamento Central	06	Aregua	-25.2955	-57.411	6
+PY	110114	San Miguel	Departamento Central	06	Aregua	-25.2996	-57.4049	6
+PY	110114	Asent. Caacupémi 1	Departamento Central	06	Aregua	-25.2926	-57.4087	6
+PY	110115	Asent. Virgen de Fátima	Departamento Central	06	Aregua	-25.3111	-57.4128	6
+PY	110115	Villa Salvador	Departamento Central	06	Aregua	-25.3066	-57.4127	6
+PY	110116	Villa Rosita	Departamento Central	06	Aregua	-25.3071	-57.4189	6
+PY	110116	Caacupémi 2	Departamento Central	06	Aregua	-25.3123	-57.4223	6
+PY	110117	Jukyty	Departamento Central	06	Aregua	-25.308	-57.4355	6
+PY	110117	Conavi Tajy Poty	Departamento Central	06	Aregua	-25.3046	-57.4256	6
+PY	110118	Asent. Costa Fleitas	Departamento Central	06	Aregua	-25.3198	-57.4157	6
+PY	110118	Asent. Villa del Maestro	Departamento Central	06	Aregua	-25.3176	-57.4172	6
+PY	110118	Divino Niño Jesús	Departamento Central	06	Aregua	-25.3159	-57.4179	6
+PY	110118	Asent. Divino Niño Jesús	Departamento Central	06	Aregua	-25.3178	-57.42	6
+PY	110119	Costa Fleitas	Departamento Central	06	Aregua	-25.3283	-57.4259	6
+PY	110120	Costa Fleitas	Departamento Central	06	Aregua	-25.327	-57.4094	6
+PY	110121	Kokue Guasu San Antonio	Departamento Central	06	Aregua	-25.3267	-57.3919	6
+PY	110121	Pindolo María Auxiliadora	Departamento Central	06	Aregua	-25.3334	-57.399	6
+PY	110122	Pindolo	Departamento Central	06	Aregua	-25.3416	-57.4052	6
+PY	110123	Pindolo	Departamento Central	06	Aregua	-25.3496	-57.3996	6
+PY	110124	Kokue Guasu	Departamento Central	06	Aregua	-25.3402	-57.3816	6
+PY	110125	Estanzuela	Departamento Central	06	Aregua	-25.3153	-57.3591	6
+PY	110201	Costa Salinas	Departamento Central	06	Capiata	-25.3203	-57.4434	6
+PY	110202	Santa Librada	Departamento Central	06	Capiata	-25.3259	-57.4581	6
+PY	110203	Costa Salinares	Departamento Central	06	Capiata	-25.3337	-57.4665	6
+PY	110204	Costa Salinares	Departamento Central	06	Capiata	-25.3382	-57.4537	6
+PY	110205	Naranjaty	Departamento Central	06	Capiata	-25.3372	-57.4341	6
+PY	110206	Casco Urbano	Departamento Central	06	Capiata	-25.3455	-57.4406	6
+PY	110207	Roberto L Petit	Departamento Central	06	Capiata	-25.3466	-57.4538	6
+PY	110208	Puerta del Sol	Departamento Central	06	Capiata	-25.3425	-57.4671	6
+PY	110209	Aratiri	Departamento Central	06	Capiata	-25.3402	-57.4764	6
+PY	110210	Cerrito	Departamento Central	06	Capiata	-25.353	-57.4834	6
+PY	110211	Cerrito	Departamento Central	06	Capiata	-25.352	-57.4783	6
+PY	110212	Torremolinos	Departamento Central	06	Capiata	-25.3524	-57.47	6
+PY	110213	Torremolinos	Departamento Central	06	Capiata	-25.3586	-57.4749	6
+PY	110214	Loma Clavel	Departamento Central	06	Capiata	-25.361	-57.4664	6
+PY	110215	Loma Clavel	Departamento Central	06	Capiata	-25.3532	-57.4561	6
+PY	110216	San Jorge	Departamento Central	06	Capiata	-25.363	-57.4536	6
+PY	110217	Santo Domingo	Departamento Central	06	Capiata	-25.3548	-57.4463	6
+PY	110218	Candelaria	Departamento Central	06	Capiata	-25.351	-57.4417	6
+PY	110219	San Roque	Departamento Central	06	Capiata	-25.3547	-57.4363	6
+PY	110220	San Miguel	Departamento Central	06	Capiata	-25.3622	-57.4419	6
+PY	110221	San Lorenzo	Departamento Central	06	Capiata	-25.3701	-57.4389	6
+PY	110222	Villa Militar	Departamento Central	06	Capiata	-25.3535	-57.4228	6
+PY	110223	Laurelty	Departamento Central	06	Capiata	-25.3614	-57.4085	6
+PY	110224	Laurelty	Departamento Central	06	Capiata	-25.3649	-57.4193	6
+PY	110225	Campos Verdes	Departamento Central	06	Capiata	-25.3738	-57.4117	6
+PY	110226	Aldana Cañada	Departamento Central	06	Capiata	-25.389	-57.4113	6
+PY	110227	Aldana Cañada	Departamento Central	06	Capiata	-25.4073	-57.4118	6
+PY	110228	Toledo Cañada	Departamento Central	06	Capiata	-25.3924	-57.4258	6
+PY	110229	Toledo Cañada	Departamento Central	06	Capiata	-25.3807	-57.4222	6
+PY	110230	Capsa	Departamento Central	06	Capiata	-25.3682	-57.4284	6
+PY	110231	Arrua	Departamento Central	06	Capiata	-25.3768	-57.4337	6
+PY	110232	Rojas Cañada	Departamento Central	06	Capiata	-25.3848	-57.4388	6
+PY	110233	Rojas Cañada	Departamento Central	06	Capiata	-25.3919	-57.4399	6
+PY	110234	Rojas Cañada	Departamento Central	06	Capiata	-25.4006	-57.4297	6
+PY	110235	Loma Barrero	Departamento Central	06	Capiata	-25.404	-57.4579	6
+PY	110236	Loma Barrero	Departamento Central	06	Capiata	-25.3918	-57.4561	6
+PY	110237	Yataity	Departamento Central	06	Capiata	-25.376	-57.4501	6
+PY	110238	Yataity	Departamento Central	06	Capiata	-25.3725	-57.461	6
+PY	110239	Yataity	Departamento Central	06	Capiata	-25.3844	-57.466	6
+PY	110240	Santa Rita	Departamento Central	06	Capiata	-25.3752	-57.4729	6
+PY	110241	Santa Rita	Departamento Central	06	Capiata	-25.3689	-57.4712	6
+PY	110242	Santisima Cruz	Departamento Central	06	Capiata	-25.3654	-57.4791	6
+PY	110243	Virgen del Pilar	Departamento Central	06	Capiata	-25.3725	-57.4815	6
+PY	110244	Retiro	Departamento Central	06	Capiata	-25.3846	-57.4788	6
+PY	110245	Posta Ybycua	Departamento Central	06	Capiata	-25.3919	-57.4739	6
+PY	110246	Posta Ybycua	Departamento Central	06	Capiata	-25.3961	-57.48	6
+PY	110247	Kennedy	Departamento Central	06	Capiata	-25.4016	-57.4767	6
+PY	110248	Uruguay	Departamento Central	06	Capiata	-25.4035	-57.4919	6
+PY	110249	Uruguay	Departamento Central	06	Capiata	-25.4066	-57.4989	6
+PY	110251	Uruguay	Departamento Central	06	Capiata	-25.4148	-57.4954	6
+PY	110252	Ybyraro	Departamento Central	06	Capiata	-25.4192	-57.4835	6
+PY	110253	Ybyraro	Departamento Central	06	Capiata	-25.4111	-57.4757	6
+PY	110254	Ybyraro	Departamento Central	06	Capiata	-25.4036	-57.4677	6
+PY	110255	Ybyraro	Departamento Central	06	Capiata	-25.4156	-57.4642	6
+PY	110256	Ybyraro	Departamento Central	06	Capiata	-25.4226	-57.4681	6
+PY	110257	Ybyraro	Departamento Central	06	Capiata	-25.4313	-57.4703	6
+PY	110258	Ybyraro	Departamento Central	06	Capiata	-25.4263	-57.4876	6
+PY	110401	Felsina	Departamento Central	06	Guarambare	-25.4851	-57.4581	6
+PY	110402	San Miguel	Departamento Central	06	Guarambare	-25.4883	-57.4479	6
+PY	110402	Asent. San Rafael	Departamento Central	06	Guarambare	-25.4889	-57.4455	6
+PY	110403	Asent. Colón	Departamento Central	06	Guarambare	-25.4988	-57.4527	6
+PY	110403	Colón	Departamento Central	06	Guarambare	-25.4965	-57.4527	6
+PY	110404	Alegre	Departamento Central	06	Guarambare	-25.4947	-57.463	6
+PY	110405	Yvysunu	Departamento Central	06	Guarambare	-25.467	-57.4497	6
+PY	110406	Villa Laura Sub-Urbano	Departamento Central	06	Guarambare	-25.4773	-57.4281	6
+PY	110406	Nueva Esperanza Sub-Urbano	Departamento Central	06	Guarambare	-25.4688	-57.4296	6
+PY	110407	Kaugua	Departamento Central	06	Guarambare	-25.4898	-57.4377	6
+PY	110407	Typychaty	Departamento Central	06	Guarambare	-25.5107	-57.4518	6
+PY	110407	Asent. Kaugua	Departamento Central	06	Guarambare	-25.4796	-57.4366	6
+PY	110408	Asent. Librada	Departamento Central	06	Guarambare	-25.4898	-57.468	6
+PY	110408	Rincón Loma'i	Departamento Central	06	Guarambare	-25.5051	-57.4697	6
+PY	110408	Rincón Loma'i Sub-Urbano	Departamento Central	06	Guarambare	-25.5056	-57.4778	6
+PY	110408	Rincón	Departamento Central	06	Guarambare	-25.4807	-57.4671	6
+PY	110501	San Blas	Departamento Central	06	Ita	-25.4969	-57.3696	6
+PY	110502	San Blas	Departamento Central	06	Ita	-25.5012	-57.362	6
+PY	110503	San Blas	Departamento Central	06	Ita	-25.5067	-57.3732	6
+PY	110504	San Blas	Departamento Central	06	Ita	-25.517	-57.3668	6
+PY	110505	Sportivo	Departamento Central	06	Ita	-25.503	-57.3543	6
+PY	110506	Cerro Corá	Departamento Central	06	Ita	-25.5148	-57.3583	6
+PY	110507	Asent. San Antonio - Jerovia	Departamento Central	06	Ita	-25.5168	-57.3733	6
+PY	110507	Asent. Vy'a Renda-San Antonio	Departamento Central	06	Ita	-25.5156	-57.3778	6
+PY	110507	Asent. Kokuere	Departamento Central	06	Ita	-25.515	-57.3822	6
+PY	110507	Asent. San Antono- Nueva Esperanza	Departamento Central	06	Ita	-25.5143	-57.3726	6
+PY	110507	San Antonio - Fracción las Perlas	Departamento Central	06	Ita	-25.5123	-57.375	6
+PY	110508	30 de Agosto	Departamento Central	06	Ita	-25.5013	-57.3806	6
+PY	110509	Las Piedras	Departamento Central	06	Ita	-25.4605	-57.4147	6
+PY	110510	Las Piedras	Departamento Central	06	Ita	-25.4599	-57.398	6
+PY	110511	Posta Gaona	Departamento Central	06	Ita	-25.4784	-57.4112	6
+PY	110512	Calle Yvate	Departamento Central	06	Ita	-25.4908	-57.3973	6
+PY	110513	Aveiro	Departamento Central	06	Ita	-25.469	-57.3866	6
+PY	110514	Aveiro	Departamento Central	06	Ita	-25.4764	-57.3783	6
+PY	110515	Caaguazu	Departamento Central	06	Ita	-25.4757	-57.3676	6
+PY	110516	Caaguazu	Departamento Central	06	Ita	-25.4712	-57.3588	6
+PY	110517	Karaguatayty	Departamento Central	06	Ita	-25.4809	-57.3485	6
+PY	110517	María Auxiliadora Sub-Urbano	Departamento Central	06	Ita	-25.4676	-57.3531	6
+PY	110517	Calle Po'i	Departamento Central	06	Ita	-25.4548	-57.3538	6
+PY	110518	Yhovy	Departamento Central	06	Ita	-25.4742	-57.3302	6
+PY	110519	Potrero Po'i	Departamento Central	06	Ita	-25.5027	-57.3312	6
+PY	110520	Paranambu 2	Departamento Central	06	Ita	-25.5098	-57.3436	6
+PY	110520	Ita Potrero	Departamento Central	06	Ita	-25.5215	-57.3362	6
+PY	110521	Asent. Ita Potrero	Departamento Central	06	Ita	-25.5284	-57.3415	6
+PY	110521	Oculto	Departamento Central	06	Ita	-25.5412	-57.3499	6
+PY	110521	Tape Tuja	Departamento Central	06	Ita	-25.5347	-57.3422	6
+PY	110521	Valle Jo'a	Departamento Central	06	Ita	-25.564	-57.3327	6
+PY	110521	Ita Potrero Sub-Urbano	Departamento Central	06	Ita	-25.5369	-57.3288	6
+PY	110522	Arrua'i	Departamento Central	06	Ita	-25.5874	-57.3669	6
+PY	110523	Kurupika'yty	Departamento Central	06	Ita	-25.563	-57.3991	6
+PY	110524	Peguaho	Departamento Central	06	Ita	-25.5156	-57.3941	6
+PY	110525	Hugua Ñaro	Departamento Central	06	Ita	-25.5081	-57.4169	6
+PY	110601	Guayaibity 2	Departamento Central	06	Itaugua	-25.3661	-57.3686	6
+PY	110601	San Miguel	Departamento Central	06	Itaugua	-25.3582	-57.3689	6
+PY	110601	Guayaibity 1	Departamento Central	06	Itaugua	-25.3571	-57.3835	6
+PY	110602	Villa Regina	Departamento Central	06	Itaugua	-25.3672	-57.3896	6
+PY	110602	Las Mercedes	Departamento Central	06	Itaugua	-25.3726	-57.3792	6
+PY	110602	Mbocayaty del Norte	Departamento Central	06	Itaugua	-25.3703	-57.3832	6
+PY	110603	Valle Kare	Departamento Central	06	Itaugua	-25.3707	-57.3624	6
+PY	110604	San José Obrero	Departamento Central	06	Itaugua	-25.3875	-57.3546	6
+PY	110604	Cañadita	Departamento Central	06	Itaugua	-25.3814	-57.3479	6
+PY	110604	Guadalupe	Departamento Central	06	Itaugua	-25.3859	-57.3593	6
+PY	110604	San Agustín	Departamento Central	06	Itaugua	-25.378	-57.3523	6
+PY	110604	Villa Jardín	Departamento Central	06	Itaugua	-25.3834	-57.3481	6
+PY	110605	Arsenio Erico	Departamento Central	06	Itaugua	-25.3906	-57.345	6
+PY	110605	Virgen del Rosario	Departamento Central	06	Itaugua	-25.3877	-57.348	6
+PY	110606	Ybyraty	Departamento Central	06	Itaugua	-25.3879	-57.3263	6
+PY	110607	Barrio 6	Departamento Central	06	Itaugua	-25.3944	-57.3328	6
+PY	110607	Cristo Rey	Departamento Central	06	Itaugua	-25.3994	-57.3406	6
+PY	110607	Virgen del Carmen	Departamento Central	06	Itaugua	-25.3963	-57.3422	6
+PY	110608	Guasu Vira	Departamento Central	06	Itaugua	-25.406	-57.3238	6
+PY	110609	Potrero	Departamento Central	06	Itaugua	-25.4118	-57.3374	6
+PY	110609	Niño Jesús	Departamento Central	06	Itaugua	-25.4003	-57.346	6
+PY	110610	Corazón de Jesús	Departamento Central	06	Itaugua	-25.3964	-57.3491	6
+PY	110610	6 de Enero	Departamento Central	06	Itaugua	-25.4013	-57.3508	6
+PY	110610	Laurelty	Departamento Central	06	Itaugua	-25.4044	-57.3603	6
+PY	110610	Itauguá Guasu	Departamento Central	06	Itaugua	-25.4092	-57.3555	6
+PY	110611	Santa Teresa	Departamento Central	06	Itaugua	-25.3925	-57.3608	6
+PY	110611	Okara Poty	Departamento Central	06	Itaugua	-25.3946	-57.3538	6
+PY	110611	San Isidro	Departamento Central	06	Itaugua	-25.3979	-57.3558	6
+PY	110611	San Roque	Departamento Central	06	Itaugua	-25.3904	-57.3621	6
+PY	110611	Ycua Naranja	Departamento Central	06	Itaugua	-25.3957	-57.3591	6
+PY	110612	Unión Guarani	Departamento Central	06	Itaugua	-25.383	-57.3813	6
+PY	110612	Mbocayaty del Sur 2	Departamento Central	06	Itaugua	-25.3931	-57.3729	6
+PY	110613	Villa Alta	Departamento Central	06	Itaugua	-25.3769	-57.384	6
+PY	110613	La Colina	Departamento Central	06	Itaugua	-25.3791	-57.3949	6
+PY	110613	San Juan 1	Departamento Central	06	Itaugua	-25.3835	-57.3918	6
+PY	110613	San Cayetano	Departamento Central	06	Itaugua	-25.3761	-57.3918	6
+PY	110614	Fracción San Miguel	Departamento Central	06	Itaugua	-25.3916	-57.3895	6
+PY	110614	Mbocayaty del Sur	Departamento Central	06	Itaugua	-25.3931	-57.3974	6
+PY	110614	San José	Departamento Central	06	Itaugua	-25.3894	-57.3923	6
+PY	110614	Villa Conavi	Departamento Central	06	Itaugua	-25.3942	-57.3891	6
+PY	110615	Fracción Diana	Departamento Central	06	Itaugua	-25.3978	-57.3899	6
+PY	110615	Aldama Cañada	Departamento Central	06	Itaugua	-25.41	-57.3871	6
+PY	110616	Asent Virgen del Rosario	Departamento Central	06	Itaugua	-25.4031	-57.3712	6
+PY	110616	Hugua Poti	Departamento Central	06	Itaugua	-25.4095	-57.3703	6
+PY	110616	Santa Cecilia	Departamento Central	06	Itaugua	-25.4067	-57.3742	6
+PY	110616	Santa Ana	Departamento Central	06	Itaugua	-25.4037	-57.3701	6
+PY	110616	San Juan 2	Departamento Central	06	Itaugua	-25.4005	-57.3728	6
+PY	110616	Conavi Mbocajaty 1	Departamento Central	06	Itaugua	-25.3978	-57.368	6
+PY	110616	Conavi Mbocayaty 3	Departamento Central	06	Itaugua	-25.3999	-57.3664	6
+PY	110616	Conavi Mbocayaty 2	Departamento Central	06	Itaugua	-25.4013	-57.3708	6
+PY	110617	Patiño	Departamento Central	06	Itaugua	-25.3418	-57.3369	6
+PY	110617	Patiño Sub-Urbano	Departamento Central	06	Itaugua	-25.3525	-57.3385	6
+PY	110617	Estanzuela	Departamento Central	06	Itaugua	-25.3357	-57.3534	6
+PY	110617	Ybyraty	Departamento Central	06	Itaugua	-25.3518	-57.3244	6
+PY	110618	Cañadita	Departamento Central	06	Itaugua	-25.3722	-57.3448	6
+PY	110618	Asent Cañadita	Departamento Central	06	Itaugua	-25.3753	-57.3395	6
+PY	110619	Mboiy San Roque Sub-Urbano	Departamento Central	06	Itaugua	-25.3831	-57.4012	6
+PY	110620	Aldama Cañada	Departamento Central	06	Itaugua	-25.4322	-57.39	6
+PY	110620	San Antonio	Departamento Central	06	Itaugua	-25.4206	-57.3754	6
+PY	110621	Itauguá Guasu	Departamento Central	06	Itaugua	-25.4318	-57.3715	6
+PY	110622	Itauguá Guasu	Departamento Central	06	Itaugua	-25.4304	-57.3541	6
+PY	110623	Ñu Po´i	Departamento Central	06	Itaugua	-25.4445	-57.335	6
+PY	110624	Potrerito	Departamento Central	06	Itaugua	-25.4186	-57.3246	6
+PY	110624	Guasu Vira	Departamento Central	06	Itaugua	-25.4191	-57.3126	6
+PY	110624	Potrero Guasu	Departamento Central	06	Itaugua	-25.4339	-57.3129	6
+PY	110801	Piquete Cue Santa Librada	Departamento Central	06	Limpio	-25.1076	-57.4803	6
+PY	110801	Piquete Cue Centro	Departamento Central	06	Limpio	-25.1033	-57.4862	6
+PY	110801	Piquete Cue San Miguel	Departamento Central	06	Limpio	-25.1076	-57.4872	6
+PY	110801	Piquete Cue Santa Lucía	Departamento Central	06	Limpio	-25.1089	-57.4935	6
+PY	110801	Piquete Cue San Francisco	Departamento Central	06	Limpio	-25.116	-57.4984	6
+PY	110801	Piquete Cue San Blas	Departamento Central	06	Limpio	-25.1107	-57.4861	6
+PY	110801	Piquete Cue San Antonio	Departamento Central	06	Limpio	-25.1117	-57.4886	6
+PY	110801	Piquete Cue Virgen de Fátima	Departamento Central	06	Limpio	-25.1087	-57.4852	6
+PY	110802	Piquete Cue el Peñón 4	Departamento Central	06	Limpio	-25.1157	-57.4795	6
+PY	110802	El Peñón 3	Departamento Central	06	Limpio	-25.1206	-57.466	6
+PY	110802	Piquete Cue el Peñón 1 y 2	Departamento Central	06	Limpio	-25.12	-57.4737	6
+PY	110803	Rincón del Peñón 15 de Agosto	Departamento Central	06	Limpio	-25.1273	-57.4741	6
+PY	110803	Rincón del Peñón el Progreso	Departamento Central	06	Limpio	-25.1279	-57.4796	6
+PY	110803	Asent.15 de Agosto Rincón del Peñón	Departamento Central	06	Limpio	-25.127	-57.4648	6
+PY	110803	Rincón del Peñón Fracción Santa Rosa	Departamento Central	06	Limpio	-25.1317	-57.4769	6
+PY	110804	Rincón del Peñón Santo Domingo	Departamento Central	06	Limpio	-25.1416	-57.4639	6
+PY	110804	Rincón del Peñón San Blas	Departamento Central	06	Limpio	-25.1338	-57.4586	6
+PY	110804	Rincón del Peñón las Mercedes	Departamento Central	06	Limpio	-25.1422	-57.4724	6
+PY	110804	Rincón del Peñón San Antonio	Departamento Central	06	Limpio	-25.1359	-57.4756	6
+PY	110805	Rincón del Peñón Nueva Asunción	Departamento Central	06	Limpio	-25.1375	-57.4856	6
+PY	110805	Rincón del Peñón los Cisnes	Departamento Central	06	Limpio	-25.1357	-57.487	6
+PY	110805	Rincón del Peñón Villa Flamengo 1 y 2	Departamento Central	06	Limpio	-25.1336	-57.4865	6
+PY	110806	Rincón del Peñón Villa Jardín	Departamento Central	06	Limpio	-25.1364	-57.4942	6
+PY	110808	Pilar del Norte	Departamento Central	06	Limpio	-25.183	-57.4957	6
+PY	110808	Fracción San Marcos 1 y 2	Departamento Central	06	Limpio	-25.1767	-57.4961	6
+PY	110808	Asent. Santa Rosa	Departamento Central	06	Limpio	-25.1643	-57.4953	6
+PY	110809	Rincón del Peñón Santa Rosa	Departamento Central	06	Limpio	-25.1493	-57.4758	6
+PY	110809	Rincón del Peñón Villa Rocio	Departamento Central	06	Limpio	-25.1461	-57.4794	6
+PY	110809	Asent Aurora Rincón del Peñón	Departamento Central	06	Limpio	-25.1473	-57.4868	6
+PY	110809	Rincón del Peñón Aurora	Departamento Central	06	Limpio	-25.1499	-57.486	6
+PY	110809	Rincón del Peñón la Esperanza	Departamento Central	06	Limpio	-25.1545	-57.485	6
+PY	110810	Rincón del Peñón San Roque	Departamento Central	06	Limpio	-25.1454	-57.4629	6
+PY	110810	Rincón del Peñón San Salvador	Departamento Central	06	Limpio	-25.1521	-57.4671	6
+PY	110810	Rincón del Peñón 24 de Mayo	Departamento Central	06	Limpio	-25.1488	-57.4698	6
+PY	110810	Asent.  24 de Mayo Rincón del Peñón	Departamento Central	06	Limpio	-25.1487	-57.4654	6
+PY	110811	Paso Correo	Departamento Central	06	Limpio	-25.1413	-57.4434	6
+PY	110811	Asent. 19 de Junio	Departamento Central	06	Limpio	-25.1502	-57.4529	6
+PY	110811	Villa Madrid	Departamento Central	06	Limpio	-25.1517	-57.4526	6
+PY	110812	Centro San Pedro	Departamento Central	06	Limpio	-25.1589	-57.4586	6
+PY	110812	Centro Caacupémi	Departamento Central	06	Limpio	-25.1546	-57.4504	6
+PY	110812	Asent. Saladito Centro	Departamento Central	06	Limpio	-25.1561	-57.4547	6
+PY	110812	Asent. Santo Domingo Salado	Departamento Central	06	Limpio	-25.1573	-57.4427	6
+PY	110812	Asent. el Peñón Centro	Departamento Central	06	Limpio	-25.1569	-57.4525	6
+PY	110812	Asent. San Miguel Centro	Departamento Central	06	Limpio	-25.1559	-57.4511	6
+PY	110813	Asent. San Juan Centro	Departamento Central	06	Limpio	-25.1598	-57.4707	6
+PY	110813	Centro San Roque	Departamento Central	06	Limpio	-25.1606	-57.4778	6
+PY	110813	Centro San Juan	Departamento Central	06	Limpio	-25.1588	-57.4686	6
+PY	110813	Centro San José	Departamento Central	06	Limpio	-25.1655	-57.4741	6
+PY	110814	Centro Santa Lucía	Departamento Central	06	Limpio	-25.1608	-57.4829	6
+PY	110815	Centro Santa Lucía	Departamento Central	06	Limpio	-25.1721	-57.4882	6
+PY	110816	Centro Santa Librada	Departamento Central	06	Limpio	-25.1681	-57.4697	6
+PY	110816	Centro San Francisco	Departamento Central	06	Limpio	-25.1729	-57.4778	6
+PY	110816	Centro San Antonio	Departamento Central	06	Limpio	-25.168	-57.4796	6
+PY	110817	Salado María Auxiliadora	Departamento Central	06	Limpio	-25.1626	-57.4538	6
+PY	110817	Montaña Alta 8 de Diciembre	Departamento Central	06	Limpio	-25.1695	-57.4624	6
+PY	110817	Asent.  la Victoria Montaña Alta	Departamento Central	06	Limpio	-25.17	-57.4587	6
+PY	110817	Asent. Carmen Soler Salado	Departamento Central	06	Limpio	-25.1671	-57.4493	6
+PY	110817	Centro Paraiso	Departamento Central	06	Limpio	-25.1646	-57.4621	6
+PY	110817	Salado Amanecer	Departamento Central	06	Limpio	-25.1639	-57.4497	6
+PY	110817	Salado Villa Enrique	Departamento Central	06	Limpio	-25.1653	-57.4546	6
+PY	110818	Asent. Barcelona	Departamento Central	06	Limpio	-25.1644	-57.4211	6
+PY	110818	Asent. Villa Cristina Salado	Departamento Central	06	Limpio	-25.1666	-57.4349	6
+PY	110819	Salado	Departamento Central	06	Limpio	-25.1719	-57.4266	6
+PY	110819	Asent. Salado	Departamento Central	06	Limpio	-25.1785	-57.4488	6
+PY	110819	Asent.  Fulgencio Yegros Salado	Departamento Central	06	Limpio	-25.1848	-57.4395	6
+PY	110820	Asent. San  Cayetano Salado	Departamento Central	06	Limpio	-25.1739	-57.4529	6
+PY	110820	Mbayue San Fernando	Departamento Central	06	Limpio	-25.1757	-57.4559	6
+PY	110820	Montaña Alta 2	Departamento Central	06	Limpio	-25.1715	-57.4517	6
+PY	110820	Montaña Alta las Magnolias	Departamento Central	06	Limpio	-25.1759	-57.4628	6
+PY	110820	Mbayue Lombardia	Departamento Central	06	Limpio	-25.1799	-57.4633	6
+PY	110820	Mbayue Villa Reina Sofía	Departamento Central	06	Limpio	-25.1795	-57.4596	6
+PY	110821	Centro San Ramón	Departamento Central	06	Limpio	-25.1785	-57.4787	6
+PY	110821	Montaña Alta 1	Departamento Central	06	Limpio	-25.1779	-57.4716	6
+PY	110822	Isla Aveiro San José	Departamento Central	06	Limpio	-25.1851	-57.477	6
+PY	110822	Isla Aveiro San Rafael	Departamento Central	06	Limpio	-25.1839	-57.4896	6
+PY	110822	Isla Aveiro San Jorge	Departamento Central	06	Limpio	-25.1884	-57.4822	6
+PY	110822	Isla Aveiro Anahí	Departamento Central	06	Limpio	-25.1856	-57.4852	6
+PY	110822	Isla Aveiro el Portal	Departamento Central	06	Limpio	-25.1815	-57.4842	6
+PY	110823	Isla Aveiro el Eucaliptal	Departamento Central	06	Limpio	-25.1985	-57.4953	6
+PY	110823	Isla Aveiro Barrio Norte	Departamento Central	06	Limpio	-25.1876	-57.4918	6
+PY	110823	Isla Aveiro el Bosque	Departamento Central	06	Limpio	-25.1925	-57.4967	6
+PY	110823	Isla Aveiro	Departamento Central	06	Limpio	-25.2033	-57.4878	6
+PY	110823	Asent. Espitiru Santo  Isla Aveiro	Departamento Central	06	Limpio	-25.2036	-57.4857	6
+PY	110824	Asent. Villa Navidad	Departamento Central	06	Limpio	-25.1907	-57.4742	6
+PY	110824	Isla Aveiro Amanecer	Departamento Central	06	Limpio	-25.1924	-57.484	6
+PY	110824	Isla Aveiro San Cayetano	Departamento Central	06	Limpio	-25.1925	-57.4797	6
+PY	110824	Isla Aveiro Villa Huguito	Departamento Central	06	Limpio	-25.1881	-57.476	6
+PY	110824	Mbayue San Agustín	Departamento Central	06	Limpio	-25.1868	-57.4697	6
+PY	110824	Asent.  San Agustín Mbayue	Departamento Central	06	Limpio	-25.1873	-57.4684	6
+PY	110824	Asent.  Nueva Esperanza Isla Aveiro	Departamento Central	06	Limpio	-25.1903	-57.4782	6
+PY	110824	Isla Aveiro Villa Navidad	Departamento Central	06	Limpio	-25.1927	-57.4761	6
+PY	110825	Mbayue San Vicente	Departamento Central	06	Limpio	-25.19	-57.4591	6
+PY	110825	Mbayue San Francisco	Departamento Central	06	Limpio	-25.1849	-57.4578	6
+PY	110826	Aguapey Villa Pa´i Cleba	Departamento Central	06	Limpio	-25.1946	-57.4399	6
+PY	110826	Aguapey Villa Don  Bosco	Departamento Central	06	Limpio	-25.1915	-57.4424	6
+PY	110826	Aguapey	Departamento Central	06	Limpio	-25.1978	-57.4461	6
+PY	110826	Villa San Miguel	Departamento Central	06	Limpio	-25.19	-57.4405	6
+PY	110826	Mbayue Filadelfia	Departamento Central	06	Limpio	-25.1929	-57.4534	6
+PY	110826	Asent. Nuevo Amanecer Aguapey	Departamento Central	06	Limpio	-25.1873	-57.4403	6
+PY	110827	Isla Aranda	Departamento Central	06	Limpio	-25.2007	-57.4602	6
+PY	110828	Colonia Juan de Salazar	Departamento Central	06	Limpio	-25.2023	-57.4739	6
+PY	110829	Colonia Juan de Salazar	Departamento Central	06	Limpio	-25.2122	-57.4677	6
+PY	110902	Ycua Caranday	Departamento Central	06	Luque	-25.2209	-57.488	6
+PY	110903	Ycua Caranday	Departamento Central	06	Luque	-25.2404	-57.4869	6
+PY	110904	Mora Kue	Departamento Central	06	Luque	-25.2293	-57.4784	6
+PY	110905	Mora Kue	Departamento Central	06	Luque	-25.233	-57.4718	6
+PY	110906	Itapuami 1	Departamento Central	06	Luque	-25.2254	-57.4551	6
+PY	110906	Tarumandy	Departamento Central	06	Luque	-25.228	-57.4366	6
+PY	110907	Ita Angu'a	Departamento Central	06	Luque	-25.2437	-57.4273	6
+PY	110907	Marin Caaguy	Departamento Central	06	Luque	-25.2387	-57.4503	6
+PY	110908	Yukyry	Departamento Central	06	Luque	-25.2675	-57.4358	6
+PY	110909	Cañada Garay	Departamento Central	06	Luque	-25.2536	-57.4404	6
+PY	110910	Cañada Garay	Departamento Central	06	Luque	-25.2667	-57.448	6
+PY	110911	Cañada Garay	Departamento Central	06	Luque	-25.2588	-57.4657	6
+PY	110912	Cañada Garay	Departamento Central	06	Luque	-25.2479	-57.4602	6
+PY	110913	Yca'a	Departamento Central	06	Luque	-25.2544	-57.4749	6
+PY	110914	Yca'a	Departamento Central	06	Luque	-25.2499	-57.4804	6
+PY	110915	Loma Merlo	Departamento Central	06	Luque	-25.2442	-57.499	6
+PY	110918	Primer Barrio	Departamento Central	06	Luque	-25.2618	-57.4954	6
+PY	110919	Primer Barrio	Departamento Central	06	Luque	-25.2542	-57.4946	6
+PY	110920	Segundo Barrio	Departamento Central	06	Luque	-25.2592	-57.4854	6
+PY	110921	Segundo Barrio	Departamento Central	06	Luque	-25.2668	-57.482	6
+PY	110922	Marambure	Departamento Central	06	Luque	-25.2679	-57.4654	6
+PY	110923	Marambure	Departamento Central	06	Luque	-25.2819	-57.4555	6
+PY	110924	Yaguarete Cora	Departamento Central	06	Luque	-25.2747	-57.4695	6
+PY	110925	Yaguarete Cora	Departamento Central	06	Luque	-25.2809	-57.464	6
+PY	110926	Ycua Duré	Departamento Central	06	Luque	-25.2883	-57.47	6
+PY	110927	Maca'i	Departamento Central	06	Luque	-25.2875	-57.4834	6
+PY	110928	Tercer Barrio	Departamento Central	06	Luque	-25.2783	-57.4809	6
+PY	110929	Tercer Barrio	Departamento Central	06	Luque	-25.2734	-57.479	6
+PY	110930	Tercer Barrio	Departamento Central	06	Luque	-25.2718	-57.4901	6
+PY	110931	Tercer Barrio	Departamento Central	06	Luque	-25.2779	-57.49	6
+PY	110932	Cuarto Barrio	Departamento Central	06	Luque	-25.2718	-57.4966	6
+PY	110942	Laurelty	Departamento Central	06	Luque	-25.3001	-57.5	6
+PY	110947	Hugua de Seda	Departamento Central	06	Luque	-25.2858	-57.4978	6
+PY	110948	Isla Bogado	Departamento Central	06	Luque	-25.294	-57.4873	6
+PY	110949	Isla Bogado	Departamento Central	06	Luque	-25.3048	-57.4949	6
+PY	110950	Isla Bogado	Departamento Central	06	Luque	-25.3083	-57.4853	6
+PY	110951	Isla Bogado	Departamento Central	06	Luque	-25.3158	-57.4744	6
+PY	110952	Cañada San Rafael	Departamento Central	06	Luque	-25.3026	-57.4732	6
+PY	110953	Cañada San Rafael	Departamento Central	06	Luque	-25.3041	-57.4622	6
+PY	110954	Costa Sosa	Departamento Central	06	Luque	-25.299	-57.4517	6
+PY	110955	Itapuami 2	Departamento Central	06	Luque	-25.2092	-57.4408	6
+PY	110956	Tarumandy	Departamento Central	06	Luque	-25.2116	-57.4108	6
+PY	110957	Nueva Asunción Sub-Urbano	Departamento Central	06	Luque	-25.2306	-57.3933	6
+PY	110957	Nueva Asunción	Departamento Central	06	Luque	-25.2345	-57.3883	6
+PY	111101	San Pedro	Departamento Central	06	Nueva Italia	-25.6091	-57.463	6
+PY	111101	San Blas	Departamento Central	06	Nueva Italia	-25.6146	-57.4644	6
+PY	111101	Santa Rosa	Departamento Central	06	Nueva Italia	-25.6082	-57.4689	6
+PY	111101	San Francisco	Departamento Central	06	Nueva Italia	-25.6135	-57.4702	6
+PY	111102	Tatare	Departamento Central	06	Nueva Italia	-25.5825	-57.4868	6
+PY	111102	2 de Mayo	Departamento Central	06	Nueva Italia	-25.57	-57.4995	6
+PY	111102	Ita Yvate´i	Departamento Central	06	Nueva Italia	-25.612	-57.4881	6
+PY	111103	Jukyty	Departamento Central	06	Nueva Italia	-25.6079	-57.4247	6
+PY	111103	San Pedro	Departamento Central	06	Nueva Italia	-25.6004	-57.457	6
+PY	111408	Santo Rey	Departamento Central	06	San Lorenzo	-25.315	-57.4978	6
+PY	111411	San Juan - Callei	Departamento Central	06	San Lorenzo	-25.3284	-57.4993	6
+PY	111412	Los Laureles	Departamento Central	06	San Lorenzo	-25.323	-57.4938	6
+PY	111413	Los Laureles	Departamento Central	06	San Lorenzo	-25.3255	-57.4894	6
+PY	111414	Virgen de los Remedios	Departamento Central	06	San Lorenzo	-25.3201	-57.486	6
+PY	111415	Ñu Pora	Departamento Central	06	San Lorenzo	-25.3288	-57.4784	6
+PY	111416	Ñu Pora	Departamento Central	06	San Lorenzo	-25.3299	-57.4891	6
+PY	111417	Santa María	Departamento Central	06	San Lorenzo	-25.3335	-57.4947	6
+PY	111418	Santa María	Departamento Central	06	San Lorenzo	-25.3349	-57.4992	6
+PY	111425	San José	Departamento Central	06	San Lorenzo	-25.3396	-57.4961	6
+PY	111426	Las Mercedes	Departamento Central	06	San Lorenzo	-25.336	-57.4884	6
+PY	111426	Santa Lucía	Departamento Central	06	San Lorenzo	-25.341	-57.4902	6
+PY	111427	San Ramón	Departamento Central	06	San Lorenzo	-25.3384	-57.4833	6
+PY	111428	Virgen de Fátima	Departamento Central	06	San Lorenzo	-25.3465	-57.4878	6
+PY	111429	Virgen de Fátima	Departamento Central	06	San Lorenzo	-25.3444	-57.497	6
+PY	111452	San Luis	Departamento Central	06	San Lorenzo	-25.3499	-57.4983	6
+PY	111453	San Luis	Departamento Central	06	San Lorenzo	-25.3537	-57.4952	6
+PY	111454	Santa Librada	Departamento Central	06	San Lorenzo	-25.3551	-57.4892	6
+PY	111455	Santa Cruz	Departamento Central	06	San Lorenzo	-25.3611	-57.4935	6
+PY	111456	Santa Ana	Departamento Central	06	San Lorenzo	-25.3586	-57.4986	6
+PY	111462	Tayazuape	Departamento Central	06	San Lorenzo	-25.3663	-57.4964	6
+PY	111463	Tayazuape	Departamento Central	06	San Lorenzo	-25.37	-57.4976	6
+PY	111464	Tayazuape	Departamento Central	06	San Lorenzo	-25.3733	-57.4991	6
+PY	111465	Lérida	Departamento Central	06	San Lorenzo	-25.3663	-57.4874	6
+PY	111466	Lérida	Departamento Central	06	San Lorenzo	-25.3735	-57.4876	6
+PY	111467	Reducto	Departamento Central	06	San Lorenzo	-25.3812	-57.4884	6
+PY	111468	Reducto	Departamento Central	06	San Lorenzo	-25.3868	-57.4915	6
+PY	111476	Anahi	Departamento Central	06	San Lorenzo	-25.3922	-57.4913	6
+PY	111477	Anahi	Departamento Central	06	San Lorenzo	-25.3985	-57.4879	6
+PY	111606	Naranjaisy	Departamento Central	06	Villeta	-25.5049	-57.4986	6
+PY	111608	Senda	Departamento Central	06	Villeta	-25.5127	-57.4341	6
+PY	111608	Valle Po'i	Departamento Central	06	Villeta	-25.5352	-57.4505	6
+PY	111608	Takuaty	Departamento Central	06	Villeta	-25.5709	-57.4393	6
+PY	111608	Zanja Pyta	Departamento Central	06	Villeta	-25.5637	-57.4672	6
+PY	111609	Takuruty	Departamento Central	06	Villeta	-25.5382	-57.4911	6
+PY	111701	Cerro Guy	Departamento Central	06	Ypacarai	-25.3907	-57.298	6
+PY	111701	Cerro Guy 2	Departamento Central	06	Ypacarai	-25.4012	-57.3015	6
+PY	111701	Santa Rosa	Departamento Central	06	Ypacarai	-25.4012	-57.296	6
+PY	111702	Palma	Departamento Central	06	Ypacarai	-25.4046	-57.2831	6
+PY	111702	La Victoria	Departamento Central	06	Ypacarai	-25.3973	-57.2837	6
+PY	111703	San Blas	Departamento Central	06	Ypacarai	-25.4104	-57.2928	6
+PY	111704	Cerro Guy Vía Ferrea	Departamento Central	06	Ypacarai	-25.3864	-57.2888	6
+PY	111704	Mbokajaty	Departamento Central	06	Ypacarai	-25.3711	-57.3035	6
+PY	111704	Itapytangua	Departamento Central	06	Ypacarai	-25.3694	-57.3223	6
+PY	111704	Costa Lago	Departamento Central	06	Ypacarai	-25.3533	-57.3106	6
+PY	111705	Puerta del Lago	Departamento Central	06	Ypacarai	-25.366	-57.2737	6
+PY	111705	Hugua Hu Sub-Urbano	Departamento Central	06	Ypacarai	-25.3746	-57.2474	6
+PY	111705	Puerta del Lago Sub-Urbano	Departamento Central	06	Ypacarai	-25.3612	-57.2813	6
+PY	111705	Hugua Hu	Departamento Central	06	Ypacarai	-25.371	-57.217	6
+PY	111706	Pedrozo Sub-Urbano	Departamento Central	06	Ypacarai	-25.3821	-57.2435	6
+PY	111706	Pedrozo	Departamento Central	06	Ypacarai	-25.3973	-57.2298	6
+PY	111707	Paso Puente	Departamento Central	06	Ypacarai	-25.4356	-57.2858	6
+PY	111707	Margarita	Departamento Central	06	Ypacarai	-25.415	-57.265	6
+PY	111708	Arroyo Estrella	Departamento Central	06	Ypacarai	-25.4195	-57.2917	6
+PY	111708	Cerro Guy Kilómetro 35	Departamento Central	06	Ypacarai	-25.4014	-57.3074	6
+PY	111708	Cerrito	Departamento Central	06	Ypacarai	-25.4151	-57.3032	6
+PY	111803	Colonia Thompson	Departamento Central	06	Ypane	-25.4294	-57.4999	6
+PY	111804	Colonia Thompson	Departamento Central	06	Ypane	-25.4394	-57.491	6
+PY	111806	Paso de Oro	Departamento Central	06	Ypane	-25.4444	-57.4821	6
+PY	111807	Paso de Oro	Departamento Central	06	Ypane	-25.4531	-57.4807	6
+PY	111814	Costa Alegre	Departamento Central	06	Ypane	-25.47	-57.4949	6
+PY	111815	Rosado Guasu	Departamento Central	06	Ypane	-25.4598	-57.4714	6
+PY	111815	Altos de Ypané	Departamento Central	06	Ypane	-25.464	-57.4829	6
+PY	111815	Asent. Sagrado Corazón	Departamento Central	06	Ypane	-25.4555	-57.4711	6
+PY	111816	Potrerito	Departamento Central	06	Ypane	-25.478	-57.4814	6
+PY	111817	Asent. 5 Estrellas	Departamento Central	06	Ypane	-25.4858	-57.482	6
+PY	111817	Asent. 29 de Agosto	Departamento Central	06	Ypane	-25.4877	-57.48	6
+PY	111817	Asent. San Miguel	Departamento Central	06	Ypane	-25.4867	-57.485	6
+PY	111817	29 de Agosto	Departamento Central	06	Ypane	-25.4889	-57.4764	6
+PY	111818	Asent. Tres Naciones	Departamento Central	06	Ypane	-25.4911	-57.4839	6
+PY	111818	Asent. 8 de Diciembre	Departamento Central	06	Ypane	-25.4931	-57.483	6
+PY	111818	Asent. Madres Paraguayas	Departamento Central	06	Ypane	-25.4926	-57.4822	6
+PY	111818	Laurel	Departamento Central	06	Ypane	-25.4933	-57.4794	6
+PY	111818	Asent. Paso Puku	Departamento Central	06	Ypane	-25.4962	-57.4786	6
+PY	111901	San Rafael	Departamento Central	06	J Augusto Saldivar	-25.4463	-57.4318	6
+PY	111901	San Miguel	Departamento Central	06	J Augusto Saldivar	-25.442	-57.437	6
+PY	111901	Centro	Departamento Central	06	J Augusto Saldivar	-25.4395	-57.4446	6
+PY	111901	Rincón Alegre	Departamento Central	06	J Augusto Saldivar	-25.4387	-57.4306	6
+PY	111902	Mbokajaty	Departamento Central	06	J Augusto Saldivar	-25.4437	-57.4517	6
+PY	111902	Tres Bocas	Departamento Central	06	J Augusto Saldivar	-25.4498	-57.4375	6
+PY	111902	Mariscal Francisco Solano López	Departamento Central	06	J Augusto Saldivar	-25.4468	-57.4453	6
+PY	111903	Compañía 8	Departamento Central	06	J Augusto Saldivar	-25.4005	-57.4419	6
+PY	111903	San Ramón	Departamento Central	06	J Augusto Saldivar	-25.4046	-57.4318	6
+PY	111903	Santa Lucía	Departamento Central	06	J Augusto Saldivar	-25.4023	-57.4309	6
+PY	111903	Santa Catalina	Departamento Central	06	J Augusto Saldivar	-25.4053	-57.4424	6
+PY	111904	Virgen del Carmen	Departamento Central	06	J Augusto Saldivar	-25.4092	-57.4445	6
+PY	111904	San Isidro	Departamento Central	06	J Augusto Saldivar	-25.4116	-57.4367	6
+PY	111905	Villa Mano Abierta Sub-Urbano	Departamento Central	06	J Augusto Saldivar	-25.4168	-57.4369	6
+PY	111906	San Lázaro	Departamento Central	06	J Augusto Saldivar	-25.4129	-57.4451	6
+PY	111906	Villa Esperanza	Departamento Central	06	J Augusto Saldivar	-25.4155	-57.4462	6
+PY	111906	Fracción San Pedro	Departamento Central	06	J Augusto Saldivar	-25.4175	-57.4473	6
+PY	111907	Fracción Bonanza	Departamento Central	06	J Augusto Saldivar	-25.4244	-57.4405	6
+PY	111907	Fracción Loma Blanca	Departamento Central	06	J Augusto Saldivar	-25.4206	-57.4477	6
+PY	111907	Las Mellizas	Departamento Central	06	J Augusto Saldivar	-25.42	-57.4439	6
+PY	111908	Los Gladiolos	Departamento Central	06	J Augusto Saldivar	-25.4267	-57.4534	6
+PY	111908	Yvyraro 2	Departamento Central	06	J Augusto Saldivar	-25.4223	-57.4525	6
+PY	111908	Los Naranjos	Departamento Central	06	J Augusto Saldivar	-25.4255	-57.4487	6
+PY	111909	Fracción Resedad	Departamento Central	06	J Augusto Saldivar	-25.4294	-57.4432	6
+PY	111909	Ko'embota	Departamento Central	06	J Augusto Saldivar	-25.4272	-57.4415	6
+PY	111910	Toledo Cañada	Departamento Central	06	J Augusto Saldivar	-25.4332	-57.4292	6
+PY	111911	Toledo Cañada	Departamento Central	06	J Augusto Saldivar	-25.4215	-57.4322	6
+PY	111912	Toledo Cañada	Departamento Central	06	J Augusto Saldivar	-25.4127	-57.4262	6
+PY	111913	Santa Rosa	Departamento Central	06	J Augusto Saldivar	-25.427	-57.4247	6
+PY	111913	Villa Marina	Departamento Central	06	J Augusto Saldivar	-25.4216	-57.4232	6
+PY	111914	Aldana Cañada	Departamento Central	06	J Augusto Saldivar	-25.4304	-57.4095	6
+PY	111915	3 de Febrero	Departamento Central	06	J Augusto Saldivar	-25.4479	-57.422	6
+PY	111915	Las Piedras	Departamento Central	06	J Augusto Saldivar	-25.4474	-57.409	6
+PY	111915	Tres Bocas	Departamento Central	06	J Augusto Saldivar	-25.4547	-57.4301	6
+PY	111916	Niño Jesús	Departamento Central	06	J Augusto Saldivar	-25.4546	-57.4414	6
+PY	111917	Compañía 7	Departamento Central	06	J Augusto Saldivar	-25.4441	-57.468	6
+PY	111917	Mbokajaty	Departamento Central	06	J Augusto Saldivar	-25.4471	-57.4609	6
+PY	111917	Santa María	Departamento Central	06	J Augusto Saldivar	-25.4553	-57.453	6
+PY	111918	San Francisco	Departamento Central	06	J Augusto Saldivar	-25.4391	-57.458	6
+PY	111918	Yvyraro 1	Departamento Central	06	J Augusto Saldivar	-25.434	-57.4567	6
+PY	111918	La Amistad	Departamento Central	06	J Augusto Saldivar	-25.436	-57.4482	6
+PY	111919	San Roque	Departamento Central	06	J Augusto Saldivar	-25.4327	-57.4434	6
+PY	111919	San Juan	Departamento Central	06	J Augusto Saldivar	-25.43	-57.454	6
+PY	111919	Asent. San Roque	Departamento Central	06	J Augusto Saldivar	-25.4314	-57.4424	6
+PY	030101	Santa Ana	Departamento de la Cordillera	08	Caacupe	-25.3664	-57.1392	6
+PY	030101	Loma Guasu	Departamento de la Cordillera	08	Caacupe	-25.3704	-57.1336	6
+PY	030102	Loma	Departamento de la Cordillera	08	Caacupe	-25.3774	-57.1455	6
+PY	030102	San Rafael	Departamento de la Cordillera	08	Caacupe	-25.376	-57.1539	6
+PY	030103	Alegre	Departamento de la Cordillera	08	Caacupe	-25.3851	-57.136	6
+PY	030103	Centro	Departamento de la Cordillera	08	Caacupe	-25.387	-57.1398	6
+PY	030103	General Díaz	Departamento de la Cordillera	08	Caacupe	-25.3781	-57.1341	6
+PY	030103	Tupasy Ykua	Departamento de la Cordillera	08	Caacupe	-25.3807	-57.1394	6
+PY	030104	Kennedy	Departamento de la Cordillera	08	Caacupe	-25.3885	-57.1272	6
+PY	030104	San Francisco	Departamento de la Cordillera	08	Caacupe	-25.3799	-57.1278	6
+PY	030105	Daniel Escurra	Departamento de la Cordillera	08	Caacupe	-25.3932	-57.1347	6
+PY	030105	San Cayetano	Departamento de la Cordillera	08	Caacupe	-25.3988	-57.1375	6
+PY	030105	San Felipe	Departamento de la Cordillera	08	Caacupe	-25.4061	-57.1391	6
+PY	030105	San Pablo	Departamento de la Cordillera	08	Caacupe	-25.4026	-57.1385	6
+PY	030106	Industrial	Departamento de la Cordillera	08	Caacupe	-25.3923	-57.1424	6
+PY	030106	Buena Vista	Departamento de la Cordillera	08	Caacupe	-25.3831	-57.1509	6
+PY	030106	Yvoty	Departamento de la Cordillera	08	Caacupe	-25.3891	-57.1452	6
+PY	030106	Yvu	Departamento de la Cordillera	08	Caacupe	-25.3868	-57.1473	6
+PY	030107	Seminario	Departamento de la Cordillera	08	Caacupe	-25.3921	-57.163	6
+PY	030107	San Miguel	Departamento de la Cordillera	08	Caacupe	-25.3914	-57.1538	6
+PY	030107	San Juan Bautista	Departamento de la Cordillera	08	Caacupe	-25.3952	-57.1667	6
+PY	030108	San Blas	Departamento de la Cordillera	08	Caacupe	-25.3962	-57.146	6
+PY	030108	Santa María	Departamento de la Cordillera	08	Caacupe	-25.4008	-57.1518	6
+PY	030109	Almada	Departamento de la Cordillera	08	Caacupe	-25.3189	-57.1212	6
+PY	030110	Loma Guasu	Departamento de la Cordillera	08	Caacupe	-25.3572	-57.1392	6
+PY	030111	Costa Puku	Departamento de la Cordillera	08	Caacupe	-25.3611	-57.1128	6
+PY	030112	Ypuku	Departamento de la Cordillera	08	Caacupe	-25.3368	-57.0951	6
+PY	030112	Ytu Guasu	Departamento de la Cordillera	08	Caacupe	-25.3545	-57.0759	6
+PY	030113	Ytu Mi	Departamento de la Cordillera	08	Caacupe	-25.3842	-57.0771	6
+PY	030114	Cerro Real	Departamento de la Cordillera	08	Caacupe	-25.3871	-57.1027	6
+PY	030115	Ita Yvu Mi	Departamento de la Cordillera	08	Caacupe	-25.411	-57.0937	6
+PY	030116	Aquino Cañada	Departamento de la Cordillera	08	Caacupe	-25.4084	-57.1217	6
+PY	030117	Coronel Martínez	Departamento de la Cordillera	08	Caacupe	-25.4228	-57.1129	6
+PY	030118	Ita Yvu Guasu	Departamento de la Cordillera	08	Caacupe	-25.4394	-57.1325	6
+PY	030119	Yhaka Roysa	Departamento de la Cordillera	08	Caacupe	-25.422	-57.1488	6
+PY	030120	Azcurra	Departamento de la Cordillera	08	Caacupe	-25.4151	-57.1693	6
+PY	030121	Potrero Poi	Departamento de la Cordillera	08	Caacupe	-25.3924	-57.1811	6
+PY	030122	Cabañas	Departamento de la Cordillera	08	Caacupe	-25.372	-57.1705	6
+PY	030123	Cabañas	Departamento de la Cordillera	08	Caacupe	-25.3598	-57.183	6
+PY	030201	Corazón de Jesús	Departamento de la Cordillera	08	Altos	-25.2561	-57.2506	6
+PY	030201	San Miguel	Departamento de la Cordillera	08	Altos	-25.2742	-57.2549	6
+PY	030201	Virgen del Rosario	Departamento de la Cordillera	08	Altos	-25.2626	-57.2572	6
+PY	030202	María Auxiliadora	Departamento de la Cordillera	08	Altos	-25.2587	-57.2414	6
+PY	030202	San Blas	Departamento de la Cordillera	08	Altos	-25.2701	-57.2479	6
+PY	030203	Asent. Santa Librada	Departamento de la Cordillera	08	Altos	-25.1682	-57.1678	6
+PY	030203	Acuña	Departamento de la Cordillera	08	Altos	-25.2148	-57.1919	6
+PY	030204	Chochi	Departamento de la Cordillera	08	Altos	-25.2359	-57.2157	6
+PY	030204	Paso Itapé	Departamento de la Cordillera	08	Altos	-25.2441	-57.2447	6
+PY	030204	Yacare	Departamento de la Cordillera	08	Altos	-25.2583	-57.212	6
+PY	030204	Poraru	Departamento de la Cordillera	08	Altos	-25.2229	-57.2331	6
+PY	030205	Paso Pelota	Departamento de la Cordillera	08	Altos	-25.2524	-57.2676	6
+PY	030205	Itagasa	Departamento de la Cordillera	08	Altos	-25.2307	-57.2697	6
+PY	030205	Yvu	Departamento de la Cordillera	08	Altos	-25.2711	-57.2696	6
+PY	030205	Ita Guasu	Departamento de la Cordillera	08	Altos	-25.2594	-57.2733	6
+PY	030206	Tucangua Cordillera	Departamento de la Cordillera	08	Altos	-25.3173	-57.2286	6
+PY	030206	Tajy Cañada	Departamento de la Cordillera	08	Altos	-25.2951	-57.24	6
+PY	030206	Santa Librada	Departamento de la Cordillera	08	Altos	-25.2941	-57.2621	6
+PY	030206	San Miguel	Departamento de la Cordillera	08	Altos	-25.2831	-57.2527	6
+PY	030207	Tucangua Cañada	Departamento de la Cordillera	08	Altos	-25.2885	-57.2097	6
+PY	030301	General Aquino	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.0535	-57.1006	6
+PY	030301	Centro	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.0541	-57.0961	6
+PY	030301	General Díaz	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.0555	-57.0917	6
+PY	030303	El Carmen	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.0079	-57.1602	6
+PY	030304	San Antonio	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.0297	-57.1434	6
+PY	030304	Takuarindy	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.0378	-57.1244	6
+PY	030305	Cerrito	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.029	-57.0804	6
+PY	030305	Est. Santa Librada	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.0467	-56.9828	6
+PY	030305	Isla Guasu	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.0675	-57.0625	6
+PY	030306	General Díaz	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.068	-57.094	6
+PY	030306	Cañada	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.0654	-57.114	6
+PY	030307	Urundey	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.0984	-57.0449	6
+PY	030307	Cañada Dominguez	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.1066	-57.0739	6
+PY	030308	Curupayty	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.0984	-57.1421	6
+PY	030308	Mainumby	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.1207	-57.1032	6
+PY	030309	Acevedo	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.0515	-57.288	6
+PY	030309	Costa Puku	Departamento de la Cordillera	08	Arroyos Y Esteros	-25.064	-57.1782	6
+PY	030401	María Auxiliadora	Departamento de la Cordillera	08	Atyra	-25.2744	-57.173	6
+PY	030401	San Blas	Departamento de la Cordillera	08	Atyra	-25.2794	-57.1774	6
+PY	030401	Barrio Rosa Mística	Departamento de la Cordillera	08	Atyra	-25.2843	-57.1783	6
+PY	030401	Villa Conavi	Departamento de la Cordillera	08	Atyra	-25.288	-57.1755	6
+PY	030402	San Antonio	Departamento de la Cordillera	08	Atyra	-25.2828	-57.1705	6
+PY	030402	Las Mercedes	Departamento de la Cordillera	08	Atyra	-25.2772	-57.1677	6
+PY	030403	Bernardino Caballero	Departamento de la Cordillera	08	Atyra	-25.1965	-57.1392	6
+PY	030404	Carumbey	Departamento de la Cordillera	08	Atyra	-25.2478	-57.1345	6
+PY	030404	Potrero	Departamento de la Cordillera	08	Atyra	-25.262	-57.1577	6
+PY	030404	Lote Nuevo	Departamento de la Cordillera	08	Atyra	-25.2501	-57.1759	6
+PY	030405	Caacupémi	Departamento de la Cordillera	08	Atyra	-25.3067	-57.1504	6
+PY	030405	Caugua	Departamento de la Cordillera	08	Atyra	-25.3044	-57.1664	6
+PY	030405	Mbururu	Departamento de la Cordillera	08	Atyra	-25.2911	-57.1437	6
+PY	030405	Monte Alto	Departamento de la Cordillera	08	Atyra	-25.2765	-57.1435	6
+PY	030406	Zanja Hu	Departamento de la Cordillera	08	Atyra	-25.3312	-57.207	6
+PY	030406	Comandante Ojeda	Departamento de la Cordillera	08	Atyra	-25.3058	-57.1806	6
+PY	030407	San Vicente	Departamento de la Cordillera	08	Atyra	-25.3376	-57.1874	6
+PY	030408	Candia	Departamento de la Cordillera	08	Atyra	-25.3351	-57.149	6
+PY	030502	Alfonso Loma	Departamento de la Cordillera	08	Caraguatay	-25.2046	-56.8799	6
+PY	030502	Inmaculada	Departamento de la Cordillera	08	Caraguatay	-25.2318	-56.878	6
+PY	030504	María  Auxiliadora	Departamento de la Cordillera	08	Caraguatay	-25.2409	-56.8954	6
+PY	030504	Hugua Guazu	Departamento de la Cordillera	08	Caraguatay	-25.2551	-56.8778	6
+PY	030601	Rafael de la Moneda	Departamento de la Cordillera	08	Emboscada	-25.1235	-57.3516	6
+PY	030601	Salvador del Mundo	Departamento de la Cordillera	08	Emboscada	-25.1179	-57.3536	6
+PY	030601	Caraguatay	Departamento de la Cordillera	08	Emboscada	-25.1251	-57.3573	6
+PY	030601	Santo Tomás	Departamento de la Cordillera	08	Emboscada	-25.1215	-57.3562	6
+PY	030601	Virgen de la Aparecida	Departamento de la Cordillera	08	Emboscada	-25.1194	-57.3504	6
+PY	030601	Nazareth	Departamento de la Cordillera	08	Emboscada	-25.1263	-57.3542	6
+PY	030602	Virgen de Fátima	Departamento de la Cordillera	08	Emboscada	-25.1204	-57.3461	6
+PY	030602	Católico	Departamento de la Cordillera	08	Emboscada	-25.1242	-57.347	6
+PY	030602	San Cayetano	Departamento de la Cordillera	08	Emboscada	-25.1282	-57.3479	6
+PY	030602	Sol Naciente	Departamento de la Cordillera	08	Emboscada	-25.1228	-57.3406	6
+PY	030603	Cordillera Guy	Departamento de la Cordillera	08	Emboscada	-25.1251	-57.4014	6
+PY	030604	Kokue Guasu	Departamento de la Cordillera	08	Emboscada	-25.0949	-57.3578	6
+PY	030605	Minas	Departamento de la Cordillera	08	Emboscada	-25.0929	-57.3055	6
+PY	030606	Guajayvity	Departamento de la Cordillera	08	Emboscada	-25.1147	-57.3134	6
+PY	030607	Isla Jovai	Departamento de la Cordillera	08	Emboscada	-25.1381	-57.3094	6
+PY	030608	Isla Alta	Departamento de la Cordillera	08	Emboscada	-25.169	-57.3267	6
+PY	030608	Paso Pe	Departamento de la Cordillera	08	Emboscada	-25.1847	-57.3569	6
+PY	030701	Asentamiento San Antonio	Departamento de la Cordillera	08	Eusebio Ayala	-25.3768	-56.9573	6
+PY	030701	San Juan Bautista	Departamento de la Cordillera	08	Eusebio Ayala	-25.3841	-56.9501	6
+PY	030701	San Blas	Departamento de la Cordillera	08	Eusebio Ayala	-25.3747	-56.9638	6
+PY	030701	Industrial	Departamento de la Cordillera	08	Eusebio Ayala	-25.3759	-56.9687	6
+PY	030701	Santa Rosa	Departamento de la Cordillera	08	Eusebio Ayala	-25.3802	-56.9569	6
+PY	030702	San Rafael	Departamento de la Cordillera	08	Eusebio Ayala	-25.3853	-56.9654	6
+PY	030702	Carmencita	Departamento de la Cordillera	08	Eusebio Ayala	-25.3838	-56.9693	6
+PY	030702	Sagrado Corazón de Jesús	Departamento de la Cordillera	08	Eusebio Ayala	-25.3855	-56.9616	6
+PY	030702	San Roque	Departamento de la Cordillera	08	Eusebio Ayala	-25.3805	-56.9655	6
+PY	030702	Asentamiento San Pedro y San Pablo	Departamento de la Cordillera	08	Eusebio Ayala	-25.388	-56.9607	6
+PY	030702	6 de Enero	Departamento de la Cordillera	08	Eusebio Ayala	-25.3895	-56.9627	6
+PY	030703	Gral. Bernardino Caballero	Departamento de la Cordillera	08	Eusebio Ayala	-25.3863	-56.9549	6
+PY	030703	Inmaculada	Departamento de la Cordillera	08	Eusebio Ayala	-25.3829	-56.9573	6
+PY	030704	Asent. 4 de Octubre	Departamento de la Cordillera	08	Eusebio Ayala	-25.2588	-56.9503	6
+PY	030704	Acosta Ñu	Departamento de la Cordillera	08	Eusebio Ayala	-25.2748	-56.9898	6
+PY	030705	Isla	Departamento de la Cordillera	08	Eusebio Ayala	-25.3316	-56.968	6
+PY	030705	Hu Yvaty	Departamento de la Cordillera	08	Eusebio Ayala	-25.3226	-56.9985	6
+PY	030706	Aguaity	Departamento de la Cordillera	08	Eusebio Ayala	-25.3423	-57.0313	6
+PY	030707	Tujukua	Departamento de la Cordillera	08	Eusebio Ayala	-25.3751	-57.0373	6
+PY	030707	Santa Teresita	Departamento de la Cordillera	08	Eusebio Ayala	-25.3427	-57.0552	6
+PY	030708	Kapi'ipe	Departamento de la Cordillera	08	Eusebio Ayala	-25.3943	-57.0117	6
+PY	030708	Mariscal Francisco Solano López	Departamento de la Cordillera	08	Eusebio Ayala	-25.429	-57.0104	6
+PY	030709	Capilla Loma 2	Departamento de la Cordillera	08	Eusebio Ayala	-25.4018	-56.9561	6
+PY	030709	Asent. Loma Tuyuti	Departamento de la Cordillera	08	Eusebio Ayala	-25.3898	-56.979	6
+PY	030709	Las Indias	Departamento de la Cordillera	08	Eusebio Ayala	-25.3776	-56.9801	6
+PY	030709	Curupayty	Departamento de la Cordillera	08	Eusebio Ayala	-25.4132	-56.9754	6
+PY	030710	Cerro Porteño	Departamento de la Cordillera	08	Eusebio Ayala	-25.4415	-56.9619	6
+PY	030710	Kaundy	Departamento de la Cordillera	08	Eusebio Ayala	-25.4306	-56.9925	6
+PY	030711	Cabañas Kue	Departamento de la Cordillera	08	Eusebio Ayala	-25.4501	-56.9416	6
+PY	030711	Boquerón 2	Departamento de la Cordillera	08	Eusebio Ayala	-25.4217	-56.9322	6
+PY	030712	Tava'i	Departamento de la Cordillera	08	Eusebio Ayala	-25.3817	-56.9421	6
+PY	030712	Capilla Loma 1	Departamento de la Cordillera	08	Eusebio Ayala	-25.3972	-56.9423	6
+PY	030712	Cañada del Carmen	Departamento de la Cordillera	08	Eusebio Ayala	-25.4046	-56.8962	6
+PY	030712	Boquerón 1	Departamento de la Cordillera	08	Eusebio Ayala	-25.39	-56.9302	6
+PY	030713	Jaula Kue	Departamento de la Cordillera	08	Eusebio Ayala	-25.3675	-56.9439	6
+PY	030713	Punta	Departamento de la Cordillera	08	Eusebio Ayala	-25.3302	-56.9433	6
+PY	030713	Rubio Ñu	Departamento de la Cordillera	08	Eusebio Ayala	-25.3655	-56.9017	6
+PY	030713	Jacarey	Departamento de la Cordillera	08	Eusebio Ayala	-25.3247	-56.9293	6
+PY	030713	Costa	Departamento de la Cordillera	08	Eusebio Ayala	-25.3511	-56.932	6
+PY	030713	Potrero San José	Departamento de la Cordillera	08	Eusebio Ayala	-25.3743	-56.9241	6
+PY	030801	San José Obrero	Departamento de la Cordillera	08	Isla Pucu	-25.305	-56.896	6
+PY	030801	Centro	Departamento de la Cordillera	08	Isla Pucu	-25.3081	-56.8991	6
+PY	030801	Loma	Departamento de la Cordillera	08	Isla Pucu	-25.308	-56.8957	6
+PY	030801	María Auxiliadora	Departamento de la Cordillera	08	Isla Pucu	-25.3048	-56.9037	6
+PY	030801	San Antonio	Departamento de la Cordillera	08	Isla Pucu	-25.3075	-56.903	6
+PY	030801	San Francisco	Departamento de la Cordillera	08	Isla Pucu	-25.3172	-56.9015	6
+PY	030801	San Roque	Departamento de la Cordillera	08	Isla Pucu	-25.3103	-56.9027	6
+PY	030802	San Juan	Departamento de la Cordillera	08	Isla Pucu	-25.2312	-56.9398	6
+PY	030802	San Juan Barrio Santa Rosa	Departamento de la Cordillera	08	Isla Pucu	-25.2519	-56.936	6
+PY	030802	San Juan Barrio María Auxiliadora	Departamento de la Cordillera	08	Isla Pucu	-25.2336	-56.9292	6
+PY	030803	Pindoty Barrio Inmaculada	Departamento de la Cordillera	08	Isla Pucu	-25.2667	-56.9098	6
+PY	030803	Asent. 4 de Octubre	Departamento de la Cordillera	08	Isla Pucu	-25.2732	-56.9339	6
+PY	030803	Pindoty Barrio Santa María	Departamento de la Cordillera	08	Isla Pucu	-25.2567	-56.9185	6
+PY	030804	Pindoty Barrio Santo Domingo	Departamento de la Cordillera	08	Isla Pucu	-25.2675	-56.9027	6
+PY	030804	29 de Setiembre	Departamento de la Cordillera	08	Isla Pucu	-25.2799	-56.8922	6
+PY	030805	Pindoty	Departamento de la Cordillera	08	Isla Pucu	-25.3018	-56.9197	6
+PY	030805	Loma María Auxiliadora	Departamento de la Cordillera	08	Isla Pucu	-25.3026	-56.906	6
+PY	030807	Tape Guasu	Departamento de la Cordillera	08	Isla Pucu	-25.3009	-56.8811	6
+PY	030905	Potrero Angelito	Departamento de la Cordillera	08	Itacurubi De La Cordillera	-25.4721	-56.9141	6
+PY	030906	Minas Kue	Departamento de la Cordillera	08	Itacurubi De La Cordillera	-25.4952	-56.8853	6
+PY	031101	San Francisco	Departamento de la Cordillera	08	Loma Grande	-25.1753	-57.2359	6
+PY	031101	San Miguel	Departamento de la Cordillera	08	Loma Grande	-25.1788	-57.2337	6
+PY	031101	María Auxiliadora	Departamento de la Cordillera	08	Loma Grande	-25.1767	-57.2329	6
+PY	031101	Mariscal Estigarribia	Departamento de la Cordillera	08	Loma Grande	-25.1788	-57.2299	6
+PY	031102	Sandiaty	Departamento de la Cordillera	08	Loma Grande	-25.1186	-57.2196	6
+PY	031103	Jaguarete Kua	Departamento de la Cordillera	08	Loma Grande	-25.1339	-57.1891	6
+PY	031104	San Francisco	Departamento de la Cordillera	08	Loma Grande	-25.1712	-57.2395	6
+PY	031104	San Antonio	Departamento de la Cordillera	08	Loma Grande	-25.1681	-57.2297	6
+PY	031105	Villa Flor	Departamento de la Cordillera	08	Loma Grande	-25.1722	-57.2022	6
+PY	031106	Mariscal Estigarribia	Departamento de la Cordillera	08	Loma Grande	-25.1814	-57.2238	6
+PY	031106	Agua-y	Departamento de la Cordillera	08	Loma Grande	-25.1968	-57.2197	6
+PY	031107	Boquerón	Departamento de la Cordillera	08	Loma Grande	-25.2006	-57.2485	6
+PY	031107	San Miguel	Departamento de la Cordillera	08	Loma Grande	-25.1827	-57.2385	6
+PY	031301	Virgen del Carmen	Departamento de la Cordillera	08	Nueva Colombia	-25.1885	-57.2989	6
+PY	031301	San Cayetano	Departamento de la Cordillera	08	Nueva Colombia	-25.1929	-57.3075	6
+PY	031301	San Miguel	Departamento de la Cordillera	08	Nueva Colombia	-25.1877	-57.3053	6
+PY	031301	Santa Lucía	Departamento de la Cordillera	08	Nueva Colombia	-25.1901	-57.3023	6
+PY	031301	San Blas	Departamento de la Cordillera	08	Nueva Colombia	-25.186	-57.308	6
+PY	031302	Siraty	Departamento de la Cordillera	08	Nueva Colombia	-25.1205	-57.2592	6
+PY	031303	Kirayty	Departamento de la Cordillera	08	Nueva Colombia	-25.1528	-57.2449	6
+PY	031304	Boquerón Kaakupemi	Departamento de la Cordillera	08	Nueva Colombia	-25.1788	-57.2727	6
+PY	031305	Isla Alta	Departamento de la Cordillera	08	Nueva Colombia	-25.1778	-57.3007	6
+PY	031306	Inglés Kue	Departamento de la Cordillera	08	Nueva Colombia	-25.2139	-57.2941	6
+PY	031306	Boquerón Tres Reyes	Departamento de la Cordillera	08	Nueva Colombia	-25.1983	-57.267	6
+PY	031401	San Blas	Departamento de la Cordillera	08	Piribebuy	-25.4583	-57.0455	6
+PY	031402	María Auxiliadora	Departamento de la Cordillera	08	Piribebuy	-25.4663	-57.0485	6
+PY	031402	Barrio Fátima	Departamento de la Cordillera	08	Piribebuy	-25.4606	-57.0553	6
+PY	031403	Centro	Departamento de la Cordillera	08	Piribebuy	-25.4651	-57.0431	6
+PY	031403	Santa  Ana	Departamento de la Cordillera	08	Piribebuy	-25.4638	-57.0366	6
+PY	031404	Virgen del Rosario	Departamento de la Cordillera	08	Piribebuy	-25.4711	-57.0402	6
+PY	031405	Guasu Rokai	Departamento de la Cordillera	08	Piribebuy	-25.3978	-57.0557	6
+PY	031406	Ita Guyra	Departamento de la Cordillera	08	Piribebuy	-25.44	-57.0618	6
+PY	031406	Ita Yvu	Departamento de la Cordillera	08	Piribebuy	-25.4367	-57.0873	6
+PY	031407	Jakarey	Departamento de la Cordillera	08	Piribebuy	-25.4327	-57.0388	6
+PY	031408	Tape Guasu	Departamento de la Cordillera	08	Piribebuy	-25.4718	-56.9988	6
+PY	031408	4 de Julio	Departamento de la Cordillera	08	Piribebuy	-25.4788	-56.9885	6
+PY	031408	Mariscal López	Departamento de la Cordillera	08	Piribebuy	-25.4537	-57.0096	6
+PY	031409	Yataity	Departamento de la Cordillera	08	Piribebuy	-25.4864	-56.9373	6
+PY	031409	Colonia Pirareta	Departamento de la Cordillera	08	Piribebuy	-25.5011	-56.9781	6
+PY	031410	Yhaguy Mi	Departamento de la Cordillera	08	Piribebuy	-25.486	-57.0304	6
+PY	031410	Presidente Franco	Departamento de la Cordillera	08	Piribebuy	-25.501	-57.0665	6
+PY	031410	Pasito	Departamento de la Cordillera	08	Piribebuy	-25.4991	-57.0252	6
+PY	031411	Paso Hu	Departamento de la Cordillera	08	Piribebuy	-25.4732	-57.0742	6
+PY	031411	Cañada	Departamento de la Cordillera	08	Piribebuy	-25.4577	-57.1121	6
+PY	031412	Ykua Pora	Departamento de la Cordillera	08	Piribebuy	-25.51	-57.1222	6
+PY	031412	Cordillera	Departamento de la Cordillera	08	Piribebuy	-25.4914	-57.11	6
+PY	031413	Naranjo	Departamento de la Cordillera	08	Piribebuy	-25.5301	-57.078	6
+PY	031414	Ita Moroti	Departamento de la Cordillera	08	Piribebuy	-25.5298	-57.0245	6
+PY	031415	Yhaguy Guasu	Departamento de la Cordillera	08	Piribebuy	-25.5333	-57.0044	6
+PY	031415	Ojopoi	Departamento de la Cordillera	08	Piribebuy	-25.5278	-56.9724	6
+PY	031415	Ñu Guasu	Departamento de la Cordillera	08	Piribebuy	-25.5115	-56.9378	6
+PY	031415	Ita Moroti Guasu	Departamento de la Cordillera	08	Piribebuy	-25.5493	-57.0038	6
+PY	031416	Chololo Guasu	Departamento de la Cordillera	08	Piribebuy	-25.5716	-57.0906	6
+PY	031416	Capilla Kue	Departamento de la Cordillera	08	Piribebuy	-25.5578	-57.0696	6
+PY	031416	Chololo	Departamento de la Cordillera	08	Piribebuy	-25.5603	-57.0443	6
+PY	031417	Ita Moroti 2	Departamento de la Cordillera	08	Piribebuy	-25.5604	-56.9832	6
+PY	031417	Ypa'u	Departamento de la Cordillera	08	Piribebuy	-25.5744	-57.0184	6
+PY	031417	General Aquino	Departamento de la Cordillera	08	Piribebuy	-25.5803	-57.0465	6
+PY	031501	San Juan	Departamento de la Cordillera	08	Primero De Marzo	-25.15	-56.926	6
+PY	031501	San Roque	Departamento de la Cordillera	08	Primero De Marzo	-25.153	-56.9261	6
+PY	031501	Santa María	Departamento de la Cordillera	08	Primero De Marzo	-25.1546	-56.9285	6
+PY	031501	Virgen de los Remedios	Departamento de la Cordillera	08	Primero De Marzo	-25.1512	-56.928	6
+PY	031501	Virgen del Rosario	Departamento de la Cordillera	08	Primero De Marzo	-25.1524	-56.9305	6
+PY	031502	Garayo	Departamento de la Cordillera	08	Primero De Marzo	-25.078	-57.0311	6
+PY	031502	Kaaguy Kupe	Departamento de la Cordillera	08	Primero De Marzo	-25.0739	-57.0181	6
+PY	031502	Potrerito	Departamento de la Cordillera	08	Primero De Marzo	-25.0934	-57.0204	6
+PY	031503	Rojas Silva	Departamento de la Cordillera	08	Primero De Marzo	-25.0978	-56.9792	6
+PY	031504	Sargento Báez	Departamento de la Cordillera	08	Primero De Marzo	-25.116	-56.9933	6
+PY	031504	Cañada del Carmen	Departamento de la Cordillera	08	Primero De Marzo	-25.146	-56.9732	6
+PY	031505	Mariscal Estigarribia	Departamento de la Cordillera	08	Primero De Marzo	-25.1284	-56.9525	6
+PY	031505	General Díaz	Departamento de la Cordillera	08	Primero De Marzo	-25.1406	-56.9346	6
+PY	031506	San Blas	Departamento de la Cordillera	08	Primero De Marzo	-25.153	-56.9619	6
+PY	031506	Sargento Caballero	Departamento de la Cordillera	08	Primero De Marzo	-25.1546	-56.9357	6
+PY	031506	San Antonio	Departamento de la Cordillera	08	Primero De Marzo	-25.1663	-56.9654	6
+PY	031507	Boquerón	Departamento de la Cordillera	08	Primero De Marzo	-25.1726	-56.938	6
+PY	031507	8 de Diciembre	Departamento de la Cordillera	08	Primero De Marzo	-25.1885	-56.9539	6
+PY	031601	Cristóbal Colón	Departamento de la Cordillera	08	San Bernardino	-25.2863	-57.3184	6
+PY	031602	San Miguel	Departamento de la Cordillera	08	San Bernardino	-25.2983	-57.2804	6
+PY	031602	Nuestra Señora de la Asunción	Departamento de la Cordillera	08	San Bernardino	-25.3145	-57.3125	6
+PY	031602	Casco Histórico	Departamento de la Cordillera	08	San Bernardino	-25.3207	-57.3041	6
+PY	031602	Yby Anguy Primera	Departamento de la Cordillera	08	San Bernardino	-25.3041	-57.2756	6
+PY	031602	Barrio 5	Departamento de la Cordillera	08	San Bernardino	-25.3089	-57.2876	6
+PY	031602	Santa Rosalina	Departamento de la Cordillera	08	San Bernardino	-25.3023	-57.2868	6
+PY	031602	Santa Clara Urbanización	Departamento de la Cordillera	08	San Bernardino	-25.3068	-57.2932	6
+PY	031603	Villa Delfina	Departamento de la Cordillera	08	San Bernardino	-25.335	-57.2904	6
+PY	031603	Santo Domingo	Departamento de la Cordillera	08	San Bernardino	-25.3315	-57.2681	6
+PY	031603	Jardín	Departamento de la Cordillera	08	San Bernardino	-25.3282	-57.271	6
+PY	031603	Yby Anguy Segunda	Departamento de la Cordillera	08	San Bernardino	-25.3248	-57.2891	6
+PY	031604	Country Club Sol de Verano	Departamento de la Cordillera	08	San Bernardino	-25.3469	-57.2766	6
+PY	031605	Heriberta Matiauda	Departamento de la Cordillera	08	San Bernardino	-25.2186	-57.3348	6
+PY	031606	Ciervo Kua	Departamento de la Cordillera	08	San Bernardino	-25.2495	-57.3058	6
+PY	031607	Yvu	Departamento de la Cordillera	08	San Bernardino	-25.2778	-57.2824	6
+PY	031608	Yvy Anguy Segunda	Departamento de la Cordillera	08	San Bernardino	-25.3138	-57.262	6
+PY	031608	Pirayu'i	Departamento de la Cordillera	08	San Bernardino	-25.3339	-57.2542	6
+PY	031609	Villa Real	Departamento de la Cordillera	08	San Bernardino	-25.3455	-57.2343	6
+PY	031801	San Francisco	Departamento de la Cordillera	08	Tobati	-25.2535	-57.0727	6
+PY	031801	Santa Teresita	Departamento de la Cordillera	08	Tobati	-25.257	-57.0864	6
+PY	031801	Virgen de Fátima	Departamento de la Cordillera	08	Tobati	-25.2568	-57.0773	6
+PY	031801	San Roque	Departamento de la Cordillera	08	Tobati	-25.2525	-57.0831	6
+PY	031802	Centro	Departamento de la Cordillera	08	Tobati	-25.2643	-57.082	6
+PY	031802	María Auxiliadora	Departamento de la Cordillera	08	Tobati	-25.2626	-57.0777	6
+PY	031802	San Antonio	Departamento de la Cordillera	08	Tobati	-25.2717	-57.0737	6
+PY	031802	San José	Departamento de la Cordillera	08	Tobati	-25.2645	-57.0728	6
+PY	031802	San Pedro	Departamento de la Cordillera	08	Tobati	-25.2619	-57.0853	6
+PY	031802	Inmaculada Concepción	Departamento de la Cordillera	08	Tobati	-25.2609	-57.0817	6
+PY	031803	San Cayetano	Departamento de la Cordillera	08	Tobati	-25.2633	-57.0973	6
+PY	031803	Virgen de los Remedios	Departamento de la Cordillera	08	Tobati	-25.2617	-57.0906	6
+PY	031803	San Blas	Departamento de la Cordillera	08	Tobati	-25.2706	-57.0817	6
+PY	031803	Santa Lucía	Departamento de la Cordillera	08	Tobati	-25.2701	-57.0892	6
+PY	031803	Cristo Rey	Departamento de la Cordillera	08	Tobati	-25.2681	-57.0947	6
+PY	031804	Asent. Santa Clara	Departamento de la Cordillera	08	Tobati	-25.2434	-57.0885	6
+PY	031804	Isla Guasu	Departamento de la Cordillera	08	Tobati	-25.1873	-57.0986	6
+PY	031804	Asent. Coronillo	Departamento de la Cordillera	08	Tobati	-25.1467	-57.1236	6
+PY	031805	Aparypy	Departamento de la Cordillera	08	Tobati	-25.187	-57.0506	6
+PY	031806	Pedro Juan Caballero	Departamento de la Cordillera	08	Tobati	-25.121	-57.0101	6
+PY	031806	Ensenada	Departamento de la Cordillera	08	Tobati	-25.179	-56.9892	6
+PY	031806	Isla Florida	Departamento de la Cordillera	08	Tobati	-25.147	-57.0168	6
+PY	031806	Costa Alegre	Departamento de la Cordillera	08	Tobati	-25.198	-56.9955	6
+PY	031806	Loma Verde	Departamento de la Cordillera	08	Tobati	-25.1545	-56.9877	6
+PY	031807	Mompox	Departamento de la Cordillera	08	Tobati	-25.2383	-56.9722	6
+PY	031807	Santa Rosa	Departamento de la Cordillera	08	Tobati	-25.2119	-56.9701	6
+PY	031808	Villa las Mercedes	Departamento de la Cordillera	08	Tobati	-25.2475	-57.0312	6
+PY	031808	Asent. San Cayetano	Departamento de la Cordillera	08	Tobati	-25.2794	-57.0468	6
+PY	031809	21 de Julio	Departamento de la Cordillera	08	Tobati	-25.2952	-57.0427	6
+PY	031810	21 de Julio	Departamento de la Cordillera	08	Tobati	-25.304	-57.0708	6
+PY	031811	Potrero	Departamento de la Cordillera	08	Tobati	-25.2985	-57.0954	6
+PY	031812	Rosado	Departamento de la Cordillera	08	Tobati	-25.2881	-57.112	6
+PY	031812	Hu Yvaty	Departamento de la Cordillera	08	Tobati	-25.2579	-57.1108	6
+PY	031902	Ita Moroti	Departamento de la Cordillera	08	Valenzuela	-25.5514	-56.9394	6
+PY	031902	Ojopoi	Departamento de la Cordillera	08	Valenzuela	-25.5298	-56.9454	6
+PY	031903	Colonia Pirareta	Departamento de la Cordillera	08	Valenzuela	-25.5428	-56.8927	6
+PY	031903	Ñu Guasu	Departamento de la Cordillera	08	Valenzuela	-25.5258	-56.9132	6
+PY	031904	San Francisco	Departamento de la Cordillera	08	Valenzuela	-25.5849	-56.8784	6
+PY	031905	Mariscal López	Departamento de la Cordillera	08	Valenzuela	-25.5984	-56.8994	6
+PY	031906	Curupayty	Departamento de la Cordillera	08	Valenzuela	-25.6131	-56.8754	6
+PY	032001	Libertad	Departamento de la Cordillera	08	San Jose Obrero	-25.1777	-56.9164	6
+PY	032002	Alfonso Central	Departamento de la Cordillera	08	San Jose Obrero	-25.1672	-56.8896	6
+PY	032003	Alfonso Tranquera	Departamento de la Cordillera	08	San Jose Obrero	-25.158	-56.9142	6
+PY	032004	San Juan Bautista	Departamento de la Cordillera	08	San Jose Obrero	-25.2149	-56.9405	6
+PY	032004	Las Mercedes	Departamento de la Cordillera	08	San Jose Obrero	-25.2183	-56.9232	6
+PY	032004	San Blas	Departamento de la Cordillera	08	San Jose Obrero	-25.1969	-56.9274	6
+PY	032005	San Pedro	Departamento de la Cordillera	08	San Jose Obrero	-25.2112	-56.9044	6
+PY	032005	San Antonio	Departamento de la Cordillera	08	San Jose Obrero	-25.2308	-56.9106	6
+PY	090101	Sub Marin	Departamento de Paraguarí	15	Paraguari	-25.6179	-57.141	6
+PY	090101	San Miguel	Departamento de Paraguarí	15	Paraguari	-25.611	-57.1373	6
+PY	090101	Comando de Artilleria Villa Militar	Departamento de Paraguarí	15	Paraguari	-25.599	-57.1475	6
+PY	090101	Estación	Departamento de Paraguarí	15	Paraguari	-25.6124	-57.1435	6
+PY	090101	Fátima	Departamento de Paraguarí	15	Paraguari	-25.612	-57.1482	6
+PY	090101	Pa'i Gómez	Departamento de Paraguarí	15	Paraguari	-25.6209	-57.1452	6
+PY	090101	Piscina	Departamento de Paraguarí	15	Paraguari	-25.612	-57.1522	6
+PY	090101	Santa Catalina	Departamento de Paraguarí	15	Paraguari	-25.6164	-57.1467	6
+PY	090101	San Blas II	Departamento de Paraguarí	15	Paraguari	-25.615	-57.1504	6
+PY	090102	Alborada	Departamento de Paraguarí	15	Paraguari	-25.625	-57.1525	6
+PY	090102	Nacional	Departamento de Paraguarí	15	Paraguari	-25.6243	-57.1426	6
+PY	090102	Santo Tomás	Departamento de Paraguarí	15	Paraguari	-25.6232	-57.1484	6
+PY	090103	Urbanización los Guayabos	Departamento de Paraguarí	15	Paraguari	-25.6136	-57.1711	6
+PY	090103	Urbanización Arasa Poty	Departamento de Paraguarí	15	Paraguari	-25.6116	-57.1576	6
+PY	090103	Urbanización las Palmeras	Departamento de Paraguarí	15	Paraguari	-25.6249	-57.1614	6
+PY	090103	Virgen de Caacupé	Departamento de Paraguarí	15	Paraguari	-25.6208	-57.1552	6
+PY	090103	Ciudad Nueva	Departamento de Paraguarí	15	Paraguari	-25.6158	-57.1576	6
+PY	090103	Centro	Departamento de Paraguarí	15	Paraguari	-25.6185	-57.1528	6
+PY	090103	Calle	Departamento de Paraguarí	15	Paraguari	-25.6114	-57.1665	6
+PY	090103	Asent. Santo Domingo	Departamento de Paraguarí	15	Paraguari	-25.6223	-57.1592	6
+PY	090103	San Blas	Departamento de Paraguarí	15	Paraguari	-25.6184	-57.1596	6
+PY	090103	Urbanización María del Carmen	Departamento de Paraguarí	15	Paraguari	-25.6141	-57.1611	6
+PY	090104	Mbatovi Santo Tomás	Departamento de Paraguarí	15	Paraguari	-25.5888	-57.113	6
+PY	090104	Mbatovi Virgen del Rosario	Departamento de Paraguarí	15	Paraguari	-25.5901	-57.1343	6
+PY	090104	Chololo	Departamento de Paraguarí	15	Paraguari	-25.588	-57.0868	6
+PY	090104	Mbatovi	Departamento de Paraguarí	15	Paraguari	-25.5562	-57.1463	6
+PY	090105	Cerro León	Departamento de Paraguarí	15	Paraguari	-25.5628	-57.1967	6
+PY	090106	Costa Primera	Departamento de Paraguarí	15	Paraguari	-25.6005	-57.1636	6
+PY	090106	Costa Segunda	Departamento de Paraguarí	15	Paraguari	-25.586	-57.1758	6
+PY	090108	Soto Rugua	Departamento de Paraguarí	15	Paraguari	-25.6104	-57.1047	6
+PY	090602	Cerro Corá Cañada	Departamento de Paraguarí	15	Escobar	-25.5777	-56.941	6
+PY	090602	General Aquino	Departamento de Paraguarí	15	Escobar	-25.5958	-57.0648	6
+PY	090602	Yvyraity	Departamento de Paraguarí	15	Escobar	-25.6003	-57.0135	6
+PY	090603	Mbokajaty	Departamento de Paraguarí	15	Escobar	-25.6222	-57.0656	6
+PY	090603	Mbopi Kua	Departamento de Paraguarí	15	Escobar	-25.6247	-57.0317	6
+PY	090901	Barrio 3	Departamento de Paraguarí	15	Pirayu	-25.4855	-57.2427	6
+PY	090901	Barrio 4	Departamento de Paraguarí	15	Pirayu	-25.4797	-57.2353	6
+PY	090902	Barrio 1	Departamento de Paraguarí	15	Pirayu	-25.4871	-57.2315	6
+PY	090902	Barrio 2	Departamento de Paraguarí	15	Pirayu	-25.4909	-57.238	6
+PY	090903	Azcurra	Departamento de Paraguarí	15	Pirayu	-25.4257	-57.2111	6
+PY	090903	Costa Hu	Departamento de Paraguarí	15	Pirayu	-25.4531	-57.1973	6
+PY	090904	Cerro Vera	Departamento de Paraguarí	15	Pirayu	-25.4795	-57.169	6
+PY	090904	Zona Alta	Departamento de Paraguarí	15	Pirayu	-25.4508	-57.1599	6
+PY	090905	Cerro León	Departamento de Paraguarí	15	Pirayu	-25.5177	-57.1786	6
+PY	090906	Yaguarón Juru	Departamento de Paraguarí	15	Pirayu	-25.5175	-57.2174	6
+PY	090907	Arroyo Servin	Departamento de Paraguarí	15	Pirayu	-25.5121	-57.227	6
+PY	090907	Ka'aguy Poty	Departamento de Paraguarí	15	Pirayu	-25.4966	-57.2828	6
+PY	090907	Ykua  Ka'u	Departamento de Paraguarí	15	Pirayu	-25.4997	-57.2343	6
+PY	090908	Paso Esperanza	Departamento de Paraguarí	15	Pirayu	-25.4734	-57.2504	6
+PY	090909	Tujukua	Departamento de Paraguarí	15	Pirayu	-25.4549	-57.262	6
+PY	090909	Tujukua Kokue	Departamento de Paraguarí	15	Pirayu	-25.479	-57.2827	6
+PY	090910	Tava'i	Departamento de Paraguarí	15	Pirayu	-25.4603	-57.2854	6
+PY	090911	Potrero Avendaño	Departamento de Paraguarí	15	Pirayu	-25.4595	-57.3064	6
+PY	090911	Potrero Guasu	Departamento de Paraguarí	15	Pirayu	-25.4509	-57.3167	6
+PY	091302	Cerro Corá	Departamento de Paraguarí	15	Sapucai	-25.6029	-56.9261	6
+PY	091302	Loma Guasu	Departamento de Paraguarí	15	Sapucai	-25.622	-56.9651	6
+PY	091302	Ytororo	Departamento de Paraguarí	15	Sapucai	-25.5899	-56.9703	6
+PY	091302	Yvyraity	Departamento de Paraguarí	15	Sapucai	-25.6209	-56.981	6
+PY	091302	Costa Irala	Departamento de Paraguarí	15	Sapucai	-25.61	-56.9892	6
+PY	091302	Costa Po'i	Departamento de Paraguarí	15	Sapucai	-25.6197	-56.9458	6
+PY	091501	Mbaritu	Departamento de Paraguarí	15	Yaguaron	-25.5531	-57.2928	6
+PY	091501	Asent. 1Ro de Mayo	Departamento de Paraguarí	15	Yaguaron	-25.5524	-57.2874	6
+PY	091501	San Francisco	Departamento de Paraguarí	15	Yaguaron	-25.5575	-57.2891	6
+PY	091501	Ysaty	Departamento de Paraguarí	15	Yaguaron	-25.5605	-57.2978	6
+PY	091501	Karungua	Departamento de Paraguarí	15	Yaguaron	-25.5567	-57.2966	6
+PY	091502	San Roque	Departamento de Paraguarí	15	Yaguaron	-25.5587	-57.2795	6
+PY	091502	Santa Librada	Departamento de Paraguarí	15	Yaguaron	-25.5674	-57.2816	6
+PY	091503	San José	Departamento de Paraguarí	15	Yaguaron	-25.5666	-57.2954	6
+PY	091503	San Miguel	Departamento de Paraguarí	15	Yaguaron	-25.5672	-57.2884	6
+PY	091504	Ka'aguy Poti	Departamento de Paraguarí	15	Yaguaron	-25.5043	-57.2976	6
+PY	091504	Ita Potrero	Departamento de Paraguarí	15	Yaguaron	-25.5137	-57.3102	6
+PY	091505	Saguasu	Departamento de Paraguarí	15	Yaguaron	-25.5235	-57.2856	6
+PY	091506	San Bonini	Departamento de Paraguarí	15	Yaguaron	-25.5112	-57.2662	6
+PY	091506	Guajayvity	Departamento de Paraguarí	15	Yaguaron	-25.5284	-57.2651	6
+PY	091507	Pirayú Calle	Departamento de Paraguarí	15	Yaguaron	-25.5314	-57.2541	6
+PY	091507	Takuarindy	Departamento de Paraguarí	15	Yaguaron	-25.5563	-57.2582	6
+PY	091507	Pororo	Departamento de Paraguarí	15	Yaguaron	-25.5394	-57.2456	6
+PY	091508	Guarapi	Departamento de Paraguarí	15	Yaguaron	-25.5595	-57.2369	6
+PY	091509	Peguaho	Departamento de Paraguarí	15	Yaguaron	-25.5786	-57.2307	6
+PY	091510	Peguaho	Departamento de Paraguarí	15	Yaguaron	-25.5894	-57.2396	6
+PY	091511	Ñuati Calle	Departamento de Paraguarí	15	Yaguaron	-25.5999	-57.1985	6
+PY	091513	Potrerito	Departamento de Paraguarí	15	Yaguaron	-25.6215	-57.2533	6
+PY	091513	Calle Po'i	Departamento de Paraguarí	15	Yaguaron	-25.5893	-57.2581	6
+PY	091515	Takumbu	Departamento de Paraguarí	15	Yaguaron	-25.5664	-57.3081	6
+PY	091515	Ñandu'a	Departamento de Paraguarí	15	Yaguaron	-25.5659	-57.3228	6
+PY	091515	Cerro Guy	Departamento de Paraguarí	15	Yaguaron	-25.6192	-57.3337	6
+PY	091516	Karungua	Departamento de Paraguarí	15	Yaguaron	-25.5563	-57.3008	6
+PY	091516	Mbaritu	Departamento de Paraguarí	15	Yaguaron	-25.5445	-57.2935	6
+PY	091517	Zayas	Departamento de Paraguarí	15	Yaguaron	-25.5415	-57.3115	6
+PY	150412	Zona Rio Verde Villa Hayes	Departamento de Presidente Hayes	16	Villa Hayes	-25.0738	-57.4876	6

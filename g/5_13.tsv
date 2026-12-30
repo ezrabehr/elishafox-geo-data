@@ -1,0 +1,361 @@
+IN	345023	Khara	Rajasthan	24	Jaisalmer	26.6639	69.7135	4
+PK	80000	Sui Gas Field Sibi	Balochistan	02		28.5838	66.829	1
+PK	80100	Dera Bugti	Balochistan	02		29.0362	69.1585	4
+PK	80200	Manjhi Pur	Balochistan	02		28.5838	66.829	1
+PK	80300	Usta Muhammad	Balochistan	02		28.1772	68.0437	4
+PK	80310	Dr.Azizullah Salakzai	Balochistan	02		28.1772	68.0437	1
+PK	80400	Gandakha	Balochistan	02		28.0106	67.8498	4
+PK	80500	Dera Allayyar	Balochistan	02		28.5838	66.829	1
+PK	80600	Sohbat Pur	Balochistan	02		28.5838	66.829	1
+PK	80700	Dear Murad Jamali	Balochistan	02		28.5838	66.829	1
+PK	81050	Gandawa	Balochistan	02		28.9015	67.3616	1
+PK	81100	Jhal Magsi	Balochistan	02		28.284	67.4562	4
+PK	81150	Bukhtarabad Domki	Balochistan	02		28.284	67.4562	1
+PK	81200	Lehri	Balochistan	02		29.1948	67.6435	4
+PK	81250	Bhag	Balochistan	02		29.0417	67.8239	4
+PK	81260	Khattan	Balochistan	02		29.1506	67.6965	4
+PK	81270	Manjho Shori	Balochistan	02		29.129	67.7213	1
+PK	81300	Haji Shaher	Balochistan	02		28.2114	66.4291	4
+PK	81350	Mithri Village	Balochistan	02		28.2114	66.4291	1
+PK	81400	Dhadar	Balochistan	02		29.4749	67.6517	4
+PK	81410	Rind Ali	Balochistan	02		29.4868	67.6401	4
+PK	81450	Sanni	Balochistan	02		29.1537	67.5622	4
+PK	81550	Kolpur	Balochistan	02		29.1957	66.8301	4
+PK	82000	Sibi Gpo	Balochistan	02		29.5303	68.1354	1
+PK	82010	Talli	Balochistan	02		29.5303	68.1354	4
+PK	83000	Kohlu	Balochistan	02		29.8965	69.2532	4
+PK	83100	Maiwand	Balochistan	02		29.8965	69.2532	1
+PK	84400	Barkhan	Balochistan	02		29.8977	69.5256	4
+PK	84800	Loralai Gpo	Balochistan	02		29.9123	69.3733	1
+PK	84830	Nahar Kot	Balochistan	02		29.7667	69.4661	4
+PK	84840	Kach Jamal Bagar	Balochistan	02		29.9123	69.3733	1
+PK	85210	Sherani	Balochistan	02		28.2664	67.3763	4
+PK	85220	Sherani Bazar	Balochistan	02		29.8036	68.4128	1
+PK	85230	Ganj Mohalla	Balochistan	02		29.8036	68.4128	1
+PK	85240	Appozai	Balochistan	02		29.8036	68.4128	1
+PK	86200	Killa Abadulllah	Balochistan	02		28.1813	66.1652	1
+PK	86210	Killi Abdul Rehmanzai	Balochistan	02		28.1813	66.1652	1
+PK	86220	Habibabad	Balochistan	02		28.1813	66.1652	4
+PK	87720	Nasirabad	Balochistan	02		28.2027	67.9081	4
+PK	88100	Mastung Road	Balochistan	02		29.8802	66.8418	4
+PK	88200	Mastung	Balochistan	02		28.1202	66.4106	1
+PK	88210	Khad Kucha	Balochistan	02		27.2318	65.6633	4
+PK	88220	Kirdgap	Balochistan	02		28.1202	66.4106	1
+PK	88230	Dringarh	Balochistan	02		28.1202	66.4106	1
+PK	88240	Kanak	Balochistan	02		27.8	66.5969	4
+PK	88250	Manochar	Balochistan	02		28.1202	66.4106	1
+PK	88260	Johan	Balochistan	02		29.3289	66.9716	4
+PK	88300	Kalat	Balochistan	02		29.0266	66.5936	4
+PK	88310	Kalat Petrol Pump	Balochistan	02		28.9437	66.6723	1
+PK	88320	Moola	Balochistan	02		28.9437	66.6723	1
+PK	88350	Nichara	Balochistan	02		28.8607	66.751	4
+PK	88360	Pidran	Balochistan	02		28.9437	66.6723	1
+PK	88370	Sorab Croos	Balochistan	02		28.9437	66.6723	1
+PK	88430	Nag	Balochistan	02		27.4127	65.132	4
+PK	89100	Khuzdar Gpo	Balochistan	02		29.1506	67.6965	1
+PK	89120	Buet	Balochistan	02		29.1506	67.6965	1
+PK	89130	Chamrok	Balochistan	02		29.1506	67.6965	1
+PK	89140	Tootak	Balochistan	02		29.1506	67.6965	1
+PK	89150	Khuzdar Cantt.	Balochistan	02		29.1506	67.6965	1
+PK	89160	Kuzdar Bazar	Balochistan	02		29.1506	67.6965	1
+PK	89170	Khattan	Balochistan	02		29.1506	67.6965	4
+PK	89200	Mashkey	Balochistan	02		27.3733	66.3266	1
+PK	89230	Zeedi	Balochistan	02		27.3733	66.3266	1
+PK	89240	Jinnah Camp	Balochistan	02		27.3733	66.3266	1
+PK	89250	Wadh	Balochistan	02		27.449	66.91	4
+PK	89260	Jibri	Balochistan	02		27.2977	65.7432	4
+PK	89270	Ornach	Balochistan	02		27.3733	66.3266	1
+PK	89350	Karakh	Balochistan	02		27.7363	67.1728	4
+PK	90050	Bela	Balochistan	02		26.2272	66.3118	4
+PK	90150	Uthal	Balochistan	02		25.8072	66.6219	4
+PK	90160	Lakhra	Balochistan	02		25.8647	66.4517	4
+PK	90200	Miani Beach	Balochistan	02		25.6273	66.57	1
+PK	90210	Sommiani (Winder)	Balochistan	02		25.6273	66.57	1
+PK	90250	Hub Chowki	Balochistan	02		25.6273	66.57	1
+PK	90260	Civic Centre Hub	Balochistan	02		25.6273	66.57	1
+PK	90300	Gadani	Balochistan	02		25.1188	66.7322	4
+PK	90350	Balicha	Balochistan	02		25.1188	66.7322	1
+PK	93100	Patak	Balochistan	02		27.7538	65.616	4
+PK	94050	Basima	Balochistan	02		28.2839	65.106	1
+PK	94100	Kharan	Balochistan	02		28.5846	65.415	4
+PK	94150	Ladgasht	Balochistan	02		28.5399	65.0934	4
+PK	95000	Koh Taftan	Balochistan	02		29.1046	65.2193	1
+PK	95040	Yak Mach	Balochistan	02		29.1046	65.2193	1
+PK	95050	Nokundi	Balochistan	02		29.1046	65.2193	1
+PK	95060	Amori	Balochistan	02		29.1046	65.2193	1
+PK	95110	Padag	Balochistan	02		29.0031	65.3154	4
+PK	95120	Chaghi	Balochistan	02		29.1046	65.2193	1
+PK	95130	Brapcha	Balochistan	02		29.1046	65.2193	1
+PK	95150	Ahmedwal	Balochistan	02		29.4222	65.9364	4
+PK	95200	Nushki Gpo	Balochistan	02		29.1046	65.2193	1
+PK	95210	Sar Mall	Balochistan	02		29.1046	65.2193	1
+PK	19210	Rahim Abad	Khyber Pakhtunkhwa	03		28.4336	67.9158	4
+PK	31050	Fateh Pur	Punjab	04		28.1494	67.9521	4
+PK	31600	Juman Shah	Punjab	04		27.3598	68.3955	4
+PK	31660	Karim Abad	Punjab	04		29.0668	69.6634	1
+PK	33500	Rajan Pur	Punjab	04		28.1445	69.6958	4
+PK	33700	Rojhan	Punjab	04		28.6873	69.9535	4
+PK	40120	Ahmed Pur	Punjab	04		27.9989	68.6242	4
+PK	57450	Arif Wala	Punjab	04		26.3248	66.2959	4
+PK	60600	Mumtaz Abad	Punjab	04		28.2279	67.8512	4
+PK	60650	New Multan	Punjab	04		28.2279	67.8512	1
+PK	64380	Ahmadpur Lama	Punjab	04		28.4234	69.9111	1
+PK	64384	Bhong	Punjab	04		28.4234	69.9111	4
+PK	64410	Bangla Manthar	Punjab	04		28.2823	69.7271	1
+PK	64450	Machi Goth	Punjab	04		28.2823	69.7271	4
+PK	64460	Sanjar Pur	Punjab	04		28.2823	69.7271	1
+PK	64470	Kot Subzal	Punjab	04		28.2823	69.7271	1
+PK	65010	Dharki	Sindh	05		28.0184	69.6236	1
+PK	65020	Fertilizer Factory Dharki	Sindh	05		28.0184	69.6236	1
+PK	65030	Ubauro	Sindh	05		28.1643	69.7311	4
+PK	65034	Khambara	Sindh	05		28.2935	69.8109	4
+PK	65040	Mirpur Mathelo	Sindh	05		28.0214	69.5491	4
+PK	65050	Pak Saudi Fertilizar Mirpur Mathelo	Sindh	05		27.9466	69.6701	1
+PK	65052	Dad Laghari	Sindh	05		27.9466	69.6701	4
+PK	65060	Jarwar	Sindh	05		27.9158	69.5207	4
+PK	65070	Khanpur Mahar	Sindh	05		27.8409	69.413	4
+PK	65080	Adil Pur	Sindh	05		28.0184	69.6236	1
+PK	65100	Sarhad	Sindh	05		27.7706	69.1004	1
+PK	65110	Ghotki	Sindh	05		28.0044	69.3157	4
+PK	65120	Pano Akil	Sindh	05		27.8562	69.1111	4
+PK	65130	Pannu Akil Cantt.	Sindh	05		27.7706	69.1004	1
+PK	65140	Haleji Sharif	Sindh	05		27.7805	69.1357	4
+PK	65150	Saleh Pat	Sindh	05		27.5202	69.0446	4
+PK	65168	Thrachani	Sindh	05		27.7706	69.1004	1
+PK	65170	Rohri	Sindh	05		27.692	68.895	4
+PK	65180	Rohri Cement Works	Sindh	05		27.7706	69.1004	1
+PK	65270	Babarloi	Sindh	05		27.6491	68.837	4
+PK	65300	Kandira	Sindh	05		27.7543	68.7587	1
+PK	65310	Paf Airport	Sindh	05		27.7543	68.7587	1
+PK	65320	Arain Road	Sindh	05		27.7543	68.7587	1
+PK	65330	Bagarji	Sindh	05		27.7543	68.7587	4
+PK	66000	Piryalo	Sindh	05		27.6469	68.7165	4
+PK	66020	Khair Pur Gpo	Sindh	05		27.5873	68.5959	1
+PK	66030	Pri Jo Goth	Sindh	05		27.5873	68.5959	1
+PK	66040	Ahmed Pur	Sindh	05		27.9989	68.6242	4
+PK	66060	Kot Digi	Sindh	05		27.5873	68.5959	1
+PK	66062	Chundiko	Sindh	05		27.5873	68.5959	1
+PK	66070	Gambat	Sindh	05		27.3517	68.5215	4
+PK	66074	Agra	Sindh	05		27.3517	68.5215	1
+PK	66080	F.S.Mills Gambat	Sindh	05		27.5873	68.5959	1
+PK	66090	Khurra	Sindh	05		27.5873	68.5959	1
+PK	66100	Rani Pur	Sindh	05		27.2684	68.7397	1
+PK	66104	Consolidated Sugar Mills Rani Pur	Sindh	05		27.2684	68.7397	1
+PK	66110	Sobho Dera	Sindh	05		27.2684	68.7397	1
+PK	66120	Kumb	Sindh	05		27.3001	68.614	4
+PK	66130	Buzdar	Sindh	05		27.2684	68.7397	1
+PK	66150	Mirwah	Sindh	05		27.0689	68.6143	4
+PK	66160	Thehri	Sindh	05		27.5854	68.7785	4
+PK	66170	Sorah	Sindh	05		27.1193	68.952	4
+PK	66190	Hingoraja	Sindh	05		27.2684	68.7397	1
+PK	66200	Setharja	Sindh	05		27.2007	68.4786	4
+PK	66300	Chang	Sindh	05		26.8678	68.3632	4
+PK	67000	Mahrabpur	Sindh	05		27.1033	68.4196	4
+PK	67010	Kotri Kabir	Sindh	05		27.1445	68.3698	4
+PK	67020	Tando Mir Ali	Sindh	05		27.0872	68.4941	4
+PK	67030	Khan Wahan	Sindh	05		27.1773	68.2942	4
+PK	67034	Tunia Baga Shah	Sindh	05		27.1773	68.2942	1
+PK	67040	Aqil Shah	Sindh	05		27.077	68.2692	1
+PK	67060	Mohabat Dero	Sindh	05		27.077	68.2692	1
+PK	67070	Darbelo	Sindh	05		27.0165	68.126	4
+PK	67080	Tharu Shah	Sindh	05		26.9423	68.1176	4
+PK	67084	Bhorti	Sindh	05		26.9678	68.038	4
+PK	67100	Mithiani	Sindh	05		26.8706	67.9813	4
+PK	67110	New Jatoi	Sindh	05		26.7669	67.9907	1
+PK	67120	Sadoja	Sindh	05		26.7669	67.9907	1
+PK	67130	Moro	Sindh	05		26.6632	68.0002	4
+PK	67150	Mubbarik Ali Buriro	Sindh	05		26.7669	67.9907	1
+PK	67160	Qamarabad	Sindh	05		26.7669	67.9907	1
+PK	67180	Noor Jhanian	Sindh	05		26.7669	67.9907	1
+PK	67190	Daulatpur	Sindh	05		26.7669	67.9907	1
+PK	67200	Qazi Ahmed	Sindh	05		26.2034	68.2458	1
+PK	67204	Shadi Khan Chandio	Sindh	05		26.2034	68.2458	4
+PK	67210	Sakrand	Sindh	05		26.1385	68.2744	4
+PK	67220	Goth Chaudhary Shah Nawaz	Sindh	05		26.1818	68.2553	1
+PK	67230	Agricultur Institute Nawabshah	Sindh	05		26.1818	68.2553	1
+PK	67300	Lakha Road	Sindh	05		27.1323	68.2059	1
+PK	67310	Bhiria Road	Sindh	05		26.8876	68.2806	4
+PK	67314	Lalbani	Sindh	05		26.8876	68.2806	1
+PK	67320	Bhiria City	Sindh	05		27.1323	68.2059	1
+PK	67322	Allah Ditto Bhambhro	Sindh	05		27.1323	68.2059	1
+PK	67330	Padidan	Sindh	05		27.1323	68.2059	1
+PK	67340	Padidan Town	Sindh	05		27.1323	68.2059	1
+PK	67350	Kalhora	Sindh	05		27.5725	68.0645	4
+PK	67360	Ghargochho	Sindh	05		27.1323	68.2059	1
+PK	67370	Naushero Feroz	Sindh	05		27.1323	68.2059	1
+PK	67380	Phul	Sindh	05		27.6362	68.1169	4
+PK	67390	Darya Khan Mari	Sindh	05		26.6776	68.2867	4
+PK	67400	Bandhi	Sindh	05		26.5876	68.3022	4
+PK	67410	Daur	Sindh	05		26.4553	68.3184	4
+PK	67420	Haberi	Sindh	05		26.4667	68.1658	4
+PK	67430	Nusrat 60 Mile Mori	Sindh	05		26.4672	68.2799	1
+PK	67450	Nawabshah Gpo	Sindh	05		26.4672	68.2799	1
+PK	67470	Buchari	Sindh	05		26.3594	68.3334	4
+PK	67480	Mehran University Of Engineering	Sindh	05		26.4672	68.2799	1
+PK	67500	Jam Sahib	Sindh	05		26.2958	68.6292	4
+PK	67510	Gupchani	Sindh	05		26.1957	68.5511	4
+PK	68010	Sarhari	Sindh	05		26.0981	68.4814	4
+PK	68020	Lundo	Sindh	05		26.0271	68.5454	4
+PK	68030	Shahdadpur	Sindh	05		25.9254	68.6228	4
+PK	68040	Police Training School Shahdadpur	Sindh	05		25.8859	68.703	1
+PK	68050	Tando Adam	Sindh	05		25.7682	68.662	4
+PK	68060	Berani	Sindh	05		25.785	68.8075	4
+PK	68070	Jam Nawaz Ali	Sindh	05		25.7838	68.8581	4
+PK	68080	Nauabad	Sindh	05		25.8139	68.9439	4
+PK	68100	Sanghar Gpo	Sindh	05		26.1262	69.0455	1
+PK	68120	Gujri	Sindh	05		26.1911	68.967	4
+PK	68122	Chak 41	Sindh	05		26.1911	68.967	1
+PK	68140	Tando Mitha Khan	Sindh	05		25.9962	69.2025	4
+PK	68200	Shahpur Chakar	Sindh	05		26.1541	68.6501	4
+PK	68210	Khadro	Sindh	05		26.1471	68.7178	4
+PK	68214	Deh-22 Jamro	Sindh	05		26.1471	68.7178	1
+PK	68220	Sinjhoro	Sindh	05		26.0301	68.8087	4
+PK	68230	Jhol	Sindh	05		25.9553	68.8887	4
+PK	68300	Junejo Model Form Farm	Sindh	05		25.8051	69.3003	1
+PK	68310	Kandiari	Sindh	05		25.7983	69.0702	4
+PK	68330	Khipro	Sindh	05		25.8268	69.3753	4
+PK	68340	Tando Waso	Sindh	05		25.8051	69.3003	1
+PK	68350	Hathungo	Sindh	05		25.7903	69.4556	4
+PK	69000	Mirpur Khas Gpo	Sindh	05		25.51	69.7132	1
+PK	69012	Muhammad Medical College	Sindh	05		25.51	69.7132	1
+PK	69020	Satelitte Town Mirpur Khas	Sindh	05		25.51	69.7132	1
+PK	69050	Shadi Pal	Sindh	05		25.51	69.7132	1
+PK	69060	Pitharo	Sindh	05		25.51	69.7132	1
+PK	69070	Dhoro Naro	Sindh	05		25.5048	69.5709	4
+PK	69080	Muhammad Salam Palli	Sindh	05		25.51	69.7132	1
+PK	69090	Chhor	Sindh	05		25.5126	69.7844	4
+PK	69094	New Chhor	Sindh	05		25.5126	69.7844	1
+PK	69100	Umar Kot	Sindh	05		25.2075	69.511	4
+PK	69120	Khokrapar	Sindh	05		25.1658	69.7785	1
+PK	69150	Samar Road	Sindh	05		25.1658	69.7785	1
+PK	69160	Kunri	Sindh	05		25.1787	69.5657	4
+PK	69300	Kot Mirjan Muhammad	Sindh	05		25.1576	69.2138	1
+PK	69320	Tando Jan Muhammad	Sindh	05		25.0724	69.2141	4
+PK	69330	Digri	Sindh	05		25.1566	69.111	4
+PK	69340	Kot Guhlam Mohammad	Sindh	05		25.1576	69.2138	1
+PK	69350	Samaro	Sindh	05		25.2814	69.3962	4
+PK	69370	Mirwah Gorchani	Sindh	05		25.3098	69.0502	4
+PK	70010	Tando Allahyar	Sindh	05		25.4605	68.7175	4
+PK	70012	Rashidabad	Sindh	05		26.08	68.918	4
+PK	70014	Missan Wadi	Sindh	05		25.7703	68.8177	1
+PK	70020	Mehran Sugar Mills (Tando Allahyar)	Sindh	05		25.5584	68.6683	1
+PK	70030	Goth Shahnawaz	Sindh	05		25.2582	68.2526	4
+PK	70040	Nasarpur	Sindh	05		25.5199	68.6176	4
+PK	70050	Tando Jam	Sindh	05		25.4281	68.5292	4
+PK	70060	Sindh Agriculture University Tando Jam	Sindh	05		25.5584	68.6683	1
+PK	70070	Tando Qaiser	Sindh	05		25.6569	68.6823	4
+PK	70080	Chamber	Sindh	05		25.2936	68.8118	4
+PK	70090	Oderolal R.S.	Sindh	05		25.5584	68.6683	1
+PK	70092	Oderolal Village	Sindh	05		25.5584	68.6683	1
+PK	70104	Sikandarabad	Sindh	05		27.1929	69.051	4
+PK	70110	Mansora Hyderabad	Sindh	05		25.855	68.2943	1
+PK	70120	Hala	Sindh	05		25.8146	68.422	4
+PK	70130	Hala Old	Sindh	05		25.7942	68.3902	4
+PK	70140	Bhit Shah	Sindh	05		25.8056	68.4914	4
+PK	70150	Matiari	Sindh	05		25.5971	68.4467	4
+PK	70200	Sheikh Bharkio	Sindh	05		25.2187	68.4807	1
+PK	70210	Husri	Sindh	05		25.3136	68.4247	4
+PK	70220	Tando Mohammad Khan	Sindh	05		25.1238	68.5368	4
+PK	71000	Hyderabad Gpo	Sindh	05		25.181	67.8367	1
+PK	71500	Hyderabad City	Sindh	05		25.3876	68.3633	4
+PK	71800	Latifabad	Sindh	05		25.3549	68.3514	4
+PK	71850	Sindh Regimental Centre Hyderabad	Sindh	05		25.3549	68.3514	1
+PK	71900	Sindh Industrial Trading Estate Hyderabad	Sindh	05		25.181	67.8367	1
+PK	72010	Matli	Sindh	05		25.0429	68.6559	4
+PK	72050	Tando Ghulam Ali	Sindh	05		25.1247	68.8905	4
+PK	72052	New Dambalo	Sindh	05		25.1247	68.8905	1
+PK	72060	Badho Kambrani	Sindh	05		25.0251	68.7604	1
+PK	73090	Nooriabad	Sindh	05		25.175	67.7995	4
+PK	73094	Towler Village Nooriabad	Sindh	05		25.175	67.7995	1
+PK	75500	Karachi Defence Housing Society	Sindh	05		25.33	67.3383	1
+PK	75510	Karachi J.P.M.C	Sindh	05		25.33	67.3383	1
+PK	75520	Karachi Hotel Metropole	Sindh	05		25.33	67.3383	1
+PK	75530	Karachi Cantt.	Sindh	05		25.33	67.3383	1
+PK	75550	Karachi Nishtar Road	Sindh	05		25.33	67.3383	1
+PK	75580	Karachi Governor House	Sindh	05		25.33	67.3383	1
+PK	75900	Karachi Liaqatabad	Sindh	05		25.33	67.3383	1
+PK	75950	Karachi Federal B Area	Sindh	05		25.33	67.3383	1
+PK	75990	Karachi Board Of Secondary Education	Sindh	05		25.33	67.3383	1
+PK	76000	Kotri	Sindh	05		25.3657	68.3083	4
+PK	76010	Site Kotri	Sindh	05		25.4287	68.2772	1
+PK	76030	Telegraph Workshop Kotri	Sindh	05		25.4287	68.2772	1
+PK	76040	Behar Colony Kotri	Sindh	05		25.4287	68.2772	1
+PK	76050	Thana Bula Khan	Sindh	05		25.4287	68.2772	1
+PK	76060	Railway Crossing Jamshoro	Sindh	05		25.4608	68.2682	1
+PK	76064	Thermal Power Station	Sindh	05		25.4608	68.2682	4
+PK	76080	University New Campus Jamshoro	Sindh	05		25.4287	68.2772	1
+PK	76090	Liaqat Medical College (Jamshoro)	Sindh	05		25.4277	68.2642	4
+PK	76120	Petaro Cadet College	Sindh	05		26.4007	67.8336	1
+PK	76122	Pattaro Cantt.	Sindh	05		26.4007	67.8336	1
+PK	76130	Sann	Sindh	05		26.0403	68.1376	4
+PK	76140	Sehwan	Sindh	05		26.4249	67.8613	4
+PK	76150	Bubak	Sindh	05		26.4454	67.7213	4
+PK	76170	Bhan Saeedabad	Sindh	05		26.4007	67.8336	1
+PK	76172	Panjmoro	Sindh	05		26.4007	67.8336	1
+PK	76190	Johi	Sindh	05		26.6923	67.6143	4
+PK	76200	Dadu Gpo	Sindh	05		27.0175	67.7945	1
+PK	76220	Phulji	Sindh	05		26.8629	67.7883	4
+PK	76230	Dadu Sugar Mill (Piaro Goth)	Sindh	05		27.0175	67.7945	1
+PK	76250	Sita	Sindh	05		27.0258	67.9199	4
+PK	76260	Khairpur Nathan Shah	Sindh	05		27.0906	67.7349	4
+PK	76264	Khanpur Junejo	Sindh	05		27.0906	67.7349	1
+PK	76310	Radhan	Sindh	05		26.5486	67.7905	4
+PK	76330	Mehar	Sindh	05		27.1803	67.8205	4
+PK	76340	Khuda Ki Basti	Sindh	05		25.7469	68.6613	4
+PK	76350	Fareedabad	Sindh	05		26.4919	68.0908	1
+PK	77010	Badah	Sindh	05		27.3342	68.0157	4
+PK	77020	Nasirabad Larkana	Sindh	05		27.5375	68.1819	4
+PK	77030	Gaji Khuhawar	Sindh	05		27.4136	68.0377	1
+PK	77040	Warah	Sindh	05		27.448	67.7965	4
+PK	77060	Dokri	Sindh	05		27.3742	68.0971	4
+PK	77062	Cadit College, Larkana	Sindh	05		27.3742	68.0971	1
+PK	77070	Moenjodara	Sindh	05		27.4136	68.0377	1
+PK	77100	Hayder Jatoi	Sindh	05		27.4352	68.0757	1
+PK	77110	Bakrani Village	Sindh	05		27.4352	68.0757	1
+PK	77120	Garelo	Sindh	05		27.4352	68.0757	4
+PK	77150	Larkana Gpo	Sindh	05		27.4352	68.0757	1
+PK	77170	Chandka Medical College Larkana	Sindh	05		27.4352	68.0757	1
+PK	77200	Bero Chandio	Sindh	05		27.5789	68.1173	4
+PK	77210	Kambar	Sindh	05		27.5875	68.0007	4
+PK	77212	Gather	Sindh	05		27.6448	67.9062	1
+PK	77214	Miran Machi	Sindh	05		27.7021	67.8117	4
+PK	77220	Ber	Sindh	05		27.5591	67.9361	4
+PK	77230	Waggan	Sindh	05		27.5902	67.987	1
+PK	77240	Khairpur Joso	Sindh	05		27.5902	67.987	1
+PK	77250	Lalu Raunk	Sindh	05		27.5007	67.9064	4
+PK	77260	Bahram	Sindh	05		27.5902	67.987	1
+PK	77270	Miro Kahn	Sindh	05		27.5902	67.987	1
+PK	77280	Arzi Bhutto	Sindh	05		27.5583	68.2306	4
+PK	77300	Shahdad Kot	Sindh	05		27.8473	67.9068	4
+PK	77310	Qubo Saeed Khan	Sindh	05		27.7666	68.1013	1
+PK	77320	Chak Yani	Sindh	05		27.7666	68.1013	1
+PK	77340	Ghari Khuda Bux Bhutto	Sindh	05		27.7666	68.1013	1
+PK	77360	Naodero	Sindh	05		27.7666	68.1013	1
+PK	77370	Pir Bux Bhutto	Sindh	05		27.7582	68.3342	4
+PK	77380	Rato Dera	Sindh	05		27.7666	68.1013	1
+PK	77390	Lashari	Sindh	05		27.6944	68.0628	4
+PK	78030	Madiji	Sindh	05		27.9354	68.9876	1
+PK	78040	Dakhan	Sindh	05		27.9833	68.65	4
+PK	78050	Chak	Sindh	05		27.8584	68.8338	4
+PK	78060	Lakhi Ghulam Shah	Sindh	05		27.95	69.2333	1
+PK	78064	Ruk	Sindh	05		27.95	69.2333	4
+PK	78100	Shikarpur Gpo	Sindh	05		27.9063	68.5121	1
+PK	78150	Gari Yasin	Sindh	05		27.9063	68.5121	4
+PK	78200	Khan Pur (Shikarpur)	Sindh	05		28.0715	68.5943	1
+PK	78220	Karam Pur	Sindh	05		28.0715	68.5943	1
+PK	78250	Sultan Kot	Sindh	05		28.0715	68.5943	4
+PK	79000	Jacobabad Gpo	Sindh	05		27.6968	67.8176	1
+PK	79010	Paf Base Shahbaz	Sindh	05		27.6968	67.8176	1
+PK	79050	Garhi Khairo	Sindh	05		27.6968	67.8176	4
+PK	79100	Thul	Sindh	05		28.2333	69.4833	4
+PK	79120	Mirpur Buriro	Sindh	05		28.2699	69.0783	1
+PK	79130	Ghulam Khan Dhani	Sindh	05		28.2699	69.0783	1
+PK	79150	Tangwani	Sindh	05		28.2789	68.9976	4
+PK	79160	Kandhkot	Sindh	05		28.2457	69.1797	4
+PK	79180	Ghous Pur	Sindh	05		28.2546	67.9628	4
+PK	79190	Buxapur	Sindh	05		28.3033	69.4232	1
+PK	79192	Badani	Sindh	05		28.3033	69.4232	4
+PK	79200	Kashmore	Sindh	05		28.1136	68.7345	1
+PK	79210	Kashmor Colony	Sindh	05		28.1136	68.7345	1
+PK	79212	Ammunition Depot Kashmore	Sindh	05		28.1136	68.7345	1
+PK	79220	Giddu Barrage	Sindh	05		28.1136	68.7345	1

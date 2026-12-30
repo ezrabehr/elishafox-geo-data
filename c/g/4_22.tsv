@@ -1,0 +1,458 @@
+1784853	Zhaoqing		23.04893	112.46091	PPLA2	CN	30	1553109	16	Asia/Shanghai	Cao-cching|Chao-ch'ing|Chao-ch'ing-chen|Chao-chou|Chao-king|Chzhaocin|Dieu-keng|Dzaocing|Kao-yao|Kao-yao-hsien|Koyiu|Koyiu-hsien|Koynihsien|Sau-khin-su|Shiu Hing|Shiuhing|Shiuhingfu|Tiau-kheng-chhi|Trieu Khanh|jaoching si|zhao qing|zhao qing shi|zhawchng|zhawchyng|zhawkyng
+1784990	Zhanjiang		21.23391	110.38749	PPLA2	CN	30	1400709	16	Asia/Shanghai	Chan-chiang|Chan-chiang-shih|Chankiang|Chzhan'czjan|Fort Bayard|Hsi-ying|Kwangchow|Kwangchowan|Kwangchowwan|Tram Giang|Tsamkong|ZHA|Zhanjiang Shi|zhan jiang|zhan jiang shi
+1785725	Yunfu		22.92787	112.03809	PPLA2	CN	30	2612800	67	Asia/Shanghai	Hun-phu-chhi|Hung-pu|Juen-fu|Jun'fu|Tung-an|Van Phu|Wanfow|Yun-ch'eng|Yun-ch'eng-chen|Yun-fou|Yun-fou-hsien|winpu si|yanfw|ynfw|yun fu|yun fu shi|ywnfw
+1785781	Yulin		22.6305	110.14686	PPLA3	CN	16	1056743	87	Asia/Shanghai	Giok-lim-chhi|Jue-lin|Jujlin'|Ngiuk-lim-su|Ngoc Lam|Nguk-ling|Watlam|Watlam-hsien|YLX|Yo-ling|Yoglinz|Yu-lin-chen|Yu-lin-hsien|wilin si|yu lin|yu lin shi|ywlayn|ywln|ywln  gwangshy
+1786112	Heyuan		23.73333	114.68333	PPLA2	CN	30	463907	31	Asia/Shanghai	Che-juean|Ha Nguyen|Ho-goan-chhi|Ho-ngien-su|Ho-yuan|Ho-yuan-hsien|Hoyun|Hoyunhsien|Khehjuan'|O-nguong|Yuancheng|he yuan|he yuan shi|heowian si|hywan
+1787323	Yangshuo		24.78081	110.48967	PPLS	CN	16	300000	116	Asia/Shanghai	Jansho|Yang-shuo-chen|Yang-shuo-hsien|Yangso|Yangso-hsien|yang shuo
+1787837	Xucheng		20.33025	110.16643	PPLA3	CN	30	83267	74	Asia/Shanghai	Hsu-wen|Hsu-wen-hsien|Suwen|Suwenyun|Tsuimen|Xucheng Jiedao|Xucheng Zhen|Xuwen|xu cheng|xu cheng jie dao|xu cheng zhen
+1788245	Xiuying		20.00073	110.29359	PPL	CN	31	290000	16	Asia/Shanghai	Hsiu-ying|Sjuin|xiu ying
+1789273	Sanshui		23.15486	112.89161	PPL	CN	30	153714	16	Asia/Shanghai	Hsi-man|Hsi-nan-chen|Hsin-nan|Sainam|Sainan|San'shuj|Xinan|san shui
+1790437	Zhuhai		22.27694	113.56778	PPLA2	CN	30	2207090	35	Asia/Shanghai	Chau Hai|Chu Hai|Chu Hoi|Chu-hai|Chu-hai-chhi|Chu-hoi-su|Chyu Hoy|Chzhukhaj|Cio-hai|Cu-chaj|Dzhukhaj|Dzukhaj|Guhaj|Heung chau|Hsiang-chou|Hsiang-chou-chen|Hsiang-chou-fou|Huengchow|Juxey shehiri|Xiangzhou|ZUH|Zyu Hoi|juhai si|jwhay|zhu hai|zhu hai shi|zwhay
+1790840	Wuzhou		23.48054	111.28848	PPLA2	CN	16	761948	51	Asia/Shanghai	Ng-chu-su|Ngo Chau|Ngo-chiu-chhi|Ngouzcouh|Ngu-ciu|Ts'ang-wu|Ts'ang-wu-hsien|Uchzhou|Vudzou|WUZ|Wu-chou|Wu-chou-shih|Wu-cou|Wuchow|ujeou si|wazhw|wu zhou|wu zhou shi|wwzhww
+1793364	Tangping		22.03177	111.93537	PPLA4	CN	30	81729	19	Asia/Shanghai	Ho-t'ang|T'ang-p'ing-hsu|Tangping Zhen|tang ping|tang ping zhen
+1793700	Taishan		22.25135	112.7799	PPLA3	CN	30	145440	3	Asia/Shanghai	GJai Son|Hsin-ning|Sunning|Sunninghsien|Taicheng|Taicheng Jiedao|Taishan Shi|Tajshan'|Thoi-san-su|Toi San|Toishan|Toyshan|ZCA|tai cheng|tai cheng jie dao|tai shan|tai shan shi|taisan si|tayshan|tayyshan
+1794050	Songgang		22.77866	113.8454	PPLA4	CN	30	24201	14	Asia/Shanghai	Songgang Jiedao|Sung-kang|song gang|song gang jie dao
+1794947	Shiwan		23.00107	113.077	PPLA4	CN	30	82031	20	Asia/Shanghai	Shih-wan|Shiwan Jiedao|shi wan|shi wan jie dao
+1795055	Shiqiao		22.9464	113.35769	PPLA3	CN	30	135308	11	Asia/Shanghai	P'an-yu-hsien|Pan'juj|Panyu|Shekkiu|Shih-ch'iao|Shih-ch'iao-chen|Shikiu|Shiqiao Jiedao|fan yu|shi qiao|shi qiao jie dao
+1795060	Shiqi		22.51682	113.38521	PPLX	CN	30	257472	8	Asia/Shanghai	Chung-shan|Chung-shan-ku-chih|Heungschan|Heungshan|Hsiang-shan|Shekki|Shici|Shih-ch'i|Shih-ch'i-chen|Shiqi Jiedao|Shiqizhen|Zhongshan|shi qi|shi qi jie dao
+1795184	Shilong		23.11444	113.84722	PPLA4	CN	30	109733	14	Asia/Shanghai	Shehlung|Sheklung|Shih-lung|Shilong Zhen|Shilun|shi long|shi long zhen
+1795565	Shenzhen		22.54554	114.0683	PPLA2	CN	30	17494398	4	Asia/Shanghai	Bao'an|Chhum-chun-su|Pao-an|Pao-an-hsien|SZX|Sam Zan|Sen-cen|Sencjen|Sencsen|Sendzenas|Senjeno|Senzden|Senzen|Sham Chan|Sham Chun|Sham Chun Hu|Shehn'chzhehn'|Shen'chzhen'|Shen-ch'uan|Shen-ch'uan-chen|Shen-ch'uan-hsu|Shen-chen|Shen-chun|Shendzen|Shenzen|Shiem Chun|Shumchun|Shundzhun|Tham Quyen|Tschhimtschun|bao an|cenccen|sainazaina|sein cein|senacena|sencena|senjhena|seonjeon si|shen zhen|shen zhen shi
+1795566	Shenzhen		22.1823	111.11793	PPLA4	CN	30	5029	263	Asia/Shanghai	Shenzhen Zhen|shen zhen|shen zhen zhen
+1795708	Shekou		22.49359	113.9156	PPLA4	CN	30	18730	30	Asia/Shanghai	Shekou Jiedao|ZYK|she kou|she kou jie dao
+1795842	Shaping		22.77019	112.95776	PPLA3	CN	30	107589	9	Asia/Shanghai	Gaohe|Hao-shan|Kao-hao|Kao-ho|Sha-p'ing|Sha-p'ing-chen|Sha-p'ing-hsu|Shapin|Shaping Jiedao|sha ping|sha ping jie dao
+1795874	Shaoguan		24.8	113.58333	PPLA2	CN	30	1028460	69	Asia/Shanghai	Ch'u-chiang|Ch'u-chiang-hsien|Chao-kuan|HSC|Kakong|Kiukianghsien|Kukiang|Kukong|Kukong-hsien|Sao-kuan|Saoguan|Seu-koan-su|Shao-chou|Shao-kuan|Shaoguan'|Shaokwan|Shiuchow|Shiukuan|Siau-koan-chhi|Sieu-guang|Thieu Quan|saogwan si|shao guan|shao guan shi|shawgwan
+1796376	Shajing		22.74628	113.81903	PPLA4	CN	30	127089	8	Asia/Shanghai	Sha-ching|Shaczin|Shajing Jiedao|Shatsing|sha jing|sha jing jie dao
+1796989	Changsha		22.38124	112.68492	PPLA3	CN	30	688242	6	Asia/Shanghai	Ch'ang-sha-chen|Changsha Jiedao|Chansha|K'ai-p'ing-hsien|Kaiping|San-pu|San-pu-chen|Sanbu|kai ping|zhang sha|zhang sha jie dao
+1797535	Qiongshan		20.00864	110.35384	PPL	CN	31	87657	20	Asia/Shanghai	Ch'iung-chou|Ch'iung-shan|Ch'iung-shan-hsien|Hoihow|Kiung chow fu|Kiungchow|Kiungshan|Kiungshan-hsien|Qiongshan Qu|Qiongzhou|qiong shan|qiong shan qu
+1797945	Qingyuan		23.7	113.03333	PPLA2	CN	30	1738424	11	Asia/Shanghai	Cching-juean|Ch'ing-yuan|Ch'ing-yuan-hsien|Chheng-oan-chhi|Chhin-yen-su|Ching-uong|Cinujuan'|Qingcheng|Thanh Vien|Tsingyuan|Tsingyun|Tsingyunhsien|ching-wian si|chngywan|chyngywan|kyngwan|qing yuan|qing yuan shi
+1798713	Pingshan		22.99376	114.71311	PPLA3	CN	30	113631	22	Asia/Shanghai	Hui-tung|Huidong|Ping-shan-hsu|Pinshan|ping shan
+1798733	Pingnan		23.5418	110.38929	PPLA3	CN	16	62483	39	Asia/Shanghai	Pingnam|Pingnam-hsien|Pingnamyun|Pingnan Zhen|ping nan|ping nan zhen
+1799714	Nantou		22.53557	113.91564	PPLA4	CN	30	25294	9	Asia/Shanghai	Namtau|Namtow|Nantou Jiedao|Pao-an|Ta-hsin-chieh|nan tou|nan tou jie dao
+1800088	Nanfeng		23.72695	111.79723	PPLA4	CN	30	86129	39	Asia/Shanghai	Hoikin|Hoikin-hsien|K'ai-chien|K'ai-chien-hsien|Nan-feng-chen|Nanfeng Zhen|nan feng|nan feng zhen
+1800101	Nandu		22.8525	110.82333	PPL	CN	16	61881	88	Asia/Shanghai	Nan-tu|Nan-tu-hsu
+1800829	Wuchuan		21.45713	110.76591	PPL	CN	30	907354	8	Asia/Shanghai	Hai-lu|Mei-lu-shih|Mei-mao|Meilu|Muiluk|Uchuan'|wu chuan
+1801180	Maoming		21.66625	110.91364	PPLA2	CN	30	1307802	31	Asia/Shanghai	Bo-beng-chhi|Chaozhou|Hsin-p'o|Maiu-ming|Mao-ming|Mao-ming-shih|Maomin|Mau Danh|Meu-miang-su|mao ming|mao ming shi|maoming si|mawmng|mawmyng
+1801615	Maba		24.68413	113.59839	PPLA3	CN	30	113609	68	Asia/Shanghai	Ch'u-chiang|Ma-pa|Ma-pa-hsu|Qujiang|ma ba
+1801799	Luoyang		23.16244	114.27342	PPLA3	CN	30	123144	16	Asia/Shanghai	Boluo|Fu-ch'eng|Fu-ch'eng-chen|Hsien-ch'eng-chen|Lojan|Luoyang Zhen|Po-ch'eng-chen|Po-lo|Po-lo-hsien|Poklo|Poklohsien|luo yang
+1802177	Lubu		23.17233	112.28298	PPLA4	CN	30	95820	18	Asia/Shanghai	Lu-pu|Lubu Zhen|Luk Po|Luk Pu|lu bu|lu bu zhen
+1802656	Longgang		22.72289	114.26326	PPLA4	CN	30	215273	34	Asia/Shanghai	District de Longgang|Liung-kong-khi|Long Cuong|Longgang Barrutia|Longgang District|Longgang Jiedao|Lun-kong|Lung-kang|Lung-kang-hsu|Lungan|Lungkonghu|langang|long gang|long gang jie dao|long gang qu|lung-gang gu
+1803551	Beiliu		22.70722	110.34917	PPL	CN	16	199769	102	Asia/Shanghai	Behjlju|Lingcheng|Paklow|Paklow-hsien|Pei-liu|Pei-liu-hsien|Pie-liu
+1803791	Licheng		23.29549	113.82465	PPLA3	CN	30	172775	24	Asia/Shanghai	Czehnchehn|Licheng Jiedao|Tseng-ch'eng|Tseng-ch'eng-hsien|Tsengching|Tsengshing|Zengcheng|ceng cheng|li cheng|li cheng jie dao
+1803841	Lianzhou		24.78186	112.3712	PPLA3	CN	30	92827	99	Asia/Shanghai	Lianxian|Lianzhou Zhen|Lien|Lien-chou|Lien-chou-chen|Lien-chou-ko-tsu-tzu-chih-hsien|Lien-hsien|Lien-yang|Linchow|Linhsien|lian zhou|lian zhou zhen
+1804120	Lianjiang		21.64673	110.28172	PPL	CN	30	1363470	46	Asia/Shanghai	Lei-pei|Liancheng|Lien-chiang|Lien-chiang-hsien|Limkong|Limkong-hsien|Ljan'czjan|Lunkong|Shih-ch'eng|lian jiang
+1805175	Xixiang		22.59306	113.8889	PPLA4	CN	30	78022	6	Asia/Shanghai	Chiu-chieh|Hsin-an|Jiujie|Pao-an|Pao-an-hsien|Sinon|Sunon|Xixiang Jiedao|xi xiang|xi xiang jie dao
+1805515	Jinji		23.22806	110.82611	PPL	CN	16	56816	42	Asia/Shanghai	Chin-chi|Chin-chi-hsu
+1805704	Jing’an	Jing'an	22.21072	113.29218	PPLA3	CN	30	186000	15	Asia/Shanghai	Ching-an|Doumehn'|Doumen|Jing'an Zhen|Tou-men|Tou-men-hsu|Tou-men-t'u-ch'eng|Towmoon|jing an|jing an zhen
+1806299	Jiangmen		22.58333	113.08333	PPLA2	CN	30	1795459	11	Asia/Shanghai	Chiang-men|Chiang-men-ch'eng|Chiang-men-shih|Czjanmehn'|Czjanmen'|Czjanmyn'|Dziangmenas|Dzjanmun|Geng-muong|Giang Mon|Gjanmen|Hsin-hui|Hsin-hui-hsien|Kang-mng-chhi|Kong-mun-su|Kongmoon|Kongmoon City|Kongmun|Pakhai|Sunwui|Tiang-men|Wom Moon|ZBD|jangmeon si|jiang men|jiang men shi|jyangmn|jyangmyn|zhyangmn
+1806408	Yangjiang		21.85563	111.96272	PPLA2	CN	30	1292987	15	Asia/Shanghai	Chiang-ch'eng-chen|Duong Giang|Iong-gong|Iong-kang-chhi|Janczjan|Jang-tiang|Jiangcheng|Liang-yang|Yang-chiang|Yang-chiang-hsien|Yeungkong|Yeungkong-hsien|Yong-kong-su|yang jiang|yang jiang shi|yang jyang|yangjang si|yangzhyang|yngjyang
+1806696	Humen		22.81899	113.67306	PPLA4	CN	30	191891	20	Asia/Shanghai	Fumunchai|Fumuntschai|Hu-men-chai|Hu-nien|Humen Zhen|Khumehn'|hu men|hu men zhen
+1806776	Huizhou		23.11147	114.41523	PPLA2	CN	30	2900113	25	Asia/Shanghai	Chuej-cou|Fi-chu-su|HUZ|Hie-ciu|Hue Chau|Hui-chiu-chhi|Hui-chou|Hui-chou-ch'eng|Hui-chou-chen|Hui-yang|Huichou-fu|Huitsjou|Hujdzov|Khojchzhou|Khuehjchzhou|Khuejchzhou|Khuejdzou|Kuei-shan|Waichow|Waichowfu|Waiyeung|Weichow|Xuyjo shehiri|hu-ijeou si|hui zhou|hui zhou shi|hwyzhw
+1806960	Huazhou		21.63333	110.58333	PPL	CN	30	91701	27	Asia/Shanghai	Fachow|Fahsien|Fu-ch'eng-chen|Hau-hsien|Hua|Hua-chou|Hua-hsien
+1807301	Dasha		23.11037	113.4418	PPLA4	CN	30	116307	13	Asia/Shanghai	Dasha Jiedao|Huangpu|Whampoa|da sha|da sha jie dao
+1807687	Huaicheng		23.91952	112.17629	PPLA3	CN	30	89294	59	Asia/Shanghai	Huai-ch'eng-chen|Huai-chi|Huai-chi-hsien|Huaicheng Zhen|Huaiji|Waitsap|Waitsap-hsien|huai cheng|huai cheng zhen
+1809078	Haikou		20.03421	110.34651	PPLA	CN	31	3001600	9	Asia/Shanghai	Chaj-kchou|HAK|Ha k'uo-shih|Hai Khau|Hai-k'ou-shih|Hai-k'ou-so-ch'eng|Hai-kau|Hai-khau-chhi|Haijgouj|Haik-how|Haikou Shi|Haikow|Hajkou|Hajkouo|Haykou|Heihow|Hoi Hao|Hoihau|Hoihow|Khajkou|Xeyko shehir|ha'iko|ha'iko'u|hai kou|hai kou shi|haikeou si|hayikwe|haykw
+1809486	Guiping		23.39483	110.07434	PPLA3	CN	16	71066	50	Asia/Shanghai	Guiping Zhen|Hsun-chou|Kuei-p'ing|Kuei-p'ing-hsien|Kweiping|Kweiping-hsien|Sun-chow-fu|Sunchow|Sunshow|gui ping|gui ping zhen
+1809858	Guangzhou		23.11667	113.25	PPLA	CN	30	18676605	15	Asia/Shanghai	CAN|Cantao|Canton|Fan-yu|Guanchjou|Guanchzhou|Guanczou|Guand'ou|Guandzhou|Guandzou|Guangdzou|Guangdzov|Guangjow|Guangsu|Guangzhou Shi|Guanzhou|Guong-ciu|Gvangjcouh|Gwong Zau|Hiroshu|Kanton|Kantono|Kng-chiu-chhi|Kong-chu-su|Koshu|Kouan'nktsoou|Kouang-chou|Kuang-chou|Kuang-chou-shih|Kwang-chowfu|Kwangchow|Kwangtsjou|Kwong Chau|P'an-yu|Puyun|Quancheum|Quancjou|Quang Chau|Shengcheng|ghwanzw
+1810295	Gaozhou		21.91965	110.85678	PPL	CN	30	292164	28	Asia/Shanghai	Gaochzhou|Kao-chou|Kaochow|Kochow|Kochowfu|Mao-ming|Mao-ming-hsien|Mowming|gao zhou
+1810826	Fuyong		22.67214	113.81519	PPLA4	CN	30	17291	9	Asia/Shanghai	Fu-yung|Fukwing|Fuyong Jiedao|fu yong|fu yong jie dao
+1811103	Foshan		23.02677	113.13148	PPLA2	CN	30	9042509	5	Asia/Shanghai	FUO|Fachan|Fak San|Fatshan|Fo Shan|Fo-san|Fo-shan-chen|Fo-shan-shih|Fosan|Fosanas|Foshan City|Foshan'|Fosjan|Fu-shan-chen|Fuk Shan|Fut Shan|Fut-san-su|Hotokeyama|Huk-sang|Hut-san-chhi|Namhoi|Nan-hai|Nanhai-hsien|Nanhoi|Nom Hoy|Phat Son|fo shan shi|fu shan|fu shan shi|fwshan|pocan|posan si
+1811729	Encheng		22.18659	112.30424	PPLA3	CN	30	110921	25	Asia/Shanghai	Ehn'pin|En-p'ing-chen|En-p'ing-hsien|Encheng Jiedao|Enping|Yan-ping-hsien|Yanping|Yin Ping|en cheng jie dao|en ping|si cheng
+1811929	Ducheng		23.24212	111.5284	PPLA3	CN	30	95525	23	Asia/Shanghai	Dosing|Ducheng Zhen|Tu-ch'eng|Tu-ch'eng-hsu|Yunan|dou cheng|dou cheng zhen
+1812057	Xinyi		22.37303	110.94746	PPL	CN	30	1014577	96	Asia/Shanghai	Dongzhen|Hsin-i|Sin'i|Tung-chen|Tung-chen-chen|Tung-chen-hsu|xin yi
+1812545	Dongguan		23.01797	113.74866	PPLA2	CN	30	9644871	1	Asia/Shanghai	Deng-uang|Dongguan City|Dongwen shehiri|Dunguan|Dunguan'|GJong Hoan|Ntonkouan|Tong-koan-chhi|Tung-kon-su|Tung-kuan|Tungkuan|Tungkun|XHO|dong guan|dong guan shi|dong wan shi|donggu'ana|dung-gwan si|dwnghqwan|dwngwan|tonkuvan
+1813812	Danshui		22.7984	114.46716	PPLA3	CN	30	126701	27	Asia/Shanghai	Dan'shuem|Danshui Jiedao|Huiyang Qu|Huiyangshi|Tamshui|Tamshuihu|Tan-shui|Tanshuihu|dan shui|hui yang qu
+1814082	Daliang		22.84067	113.2503	PPLA4	CN	30	210411	4	Asia/Shanghai	Daliang Jiedao|Daljan|P'an-shun|Schuntak|Shun-te|Shun-te-hsien|Shunde|Shuntak|Soon Duc|Ta-liang|Ta-liang-chen|da liang|da liang jie dao|shun de qu
+1814786	Yangchun		22.16667	111.78333	PPL	CN	30	153547	22	Asia/Shanghai	Ch'un-ch'eng-chen|Chuncheng|Janchun'|Yang-ch'un-hsien|Yeungchun|yang chun
+1814950	Chiwan		22.48209	113.88503	PPL	CN	30	6203	5	Asia/Shanghai	Chiwancun|chi wan
+1817858	Babu		24.41667	111.51667	PPL	CN	16	65603	109	Asia/Shanghai	Hexian|Ho|Ho-hsien|Pa-pu|Pa-pu-chen|Patpo
+1893316	Nalong		22.03697	112.20886	PPLA4	CN	30	29615	10	Asia/Shanghai	Na-lung|Nalong Zhen|Nalongxu|na long|na long zhen
+1912214	Nanhai		23.02193	113.14278	PPLX	CN	30	3667247	2	Asia/Shanghai	Nan'khaj|nan hai
+1913126	Nantou		22.72171	113.29261	PPLA4	CN	30	130370	-2	Asia/Shanghai	Nantou Zhen|nan tou|nan tou zhen
+1913154	Tanzhou		22.25503	113.46692	PPLA4	CN	30	382445	2	Asia/Shanghai	Tanzhou Zhen|tan zhou|tan zhou zhen
+1913178	Lingxia		22.694	113.83563	PPL	CN	30	12057	21	Asia/Shanghai	ling xia
+1913179	Gushu		22.59398	113.83911	PPL	CN	30	12495	8	Asia/Shanghai	gu shu
+1913180	Huangtian		22.62889	113.83889	PPL	CN	30	7841	6	Asia/Shanghai	huang tian
+1913181	Nandong		22.71758	113.83421	PPL	CN	30	8219	7	Asia/Shanghai	nan dong
+1913189	Shahe		22.55226	113.97912	PPLA4	CN	30	37722	28	Asia/Shanghai	Shahe Jiedao|Shahezhan|sha he|sha he jie dao
+1913193	Baishizhou		22.53687	113.96192	PPL	CN	30	9650	3	Asia/Shanghai	bai shi zhou
+1916136	Nanshan		22.538	113.93889	PPLA4	CN	30	11371	8	Asia/Shanghai	Nanshan Jiedao|Nanshanqu|nan shan|nan shan jie dao
+1916183	Minzhu		22.72111	113.77722	PPL	CN	30	7290	-2	Asia/Shanghai	min zhu
+1916862	Shijie		23.09546	113.79195	PPLA4	CN	30	246960	3	Asia/Shanghai	Shiczie|Shijie (Dongguan)|Shijie Zhen|shi jie|shi jie zhen
+6958500	Bitou		22.784	113.80792	PPL	CN	30	5721	5	Asia/Shanghai	bi tou
+6958502	Maozhou		22.76361	113.81288	PPL	CN	30	74910	4	Asia/Shanghai	mao zhou
+6958503	Gongheyong		22.75923	113.79452	PPL	CN	30	204881	2	Asia/Shanghai	Gunkhejong|gong he yong
+6958513	Benggang		22.75388	113.8459	PPL	CN	30	10928	7	Asia/Shanghai	bang gang
+6958518	Tantou		22.75121	113.83496	PPL	CN	30	320304	1	Asia/Shanghai	tan tou
+6958786	Tangwei		22.7038	113.80372	PPL	CN	30	5982	18	Asia/Shanghai	tang wei
+6958792	Sanjianzai		22.72911	113.77576	PPL	CN	30	21000	1	Asia/Shanghai	san jian zi
+6958793	Ma’anshan	Ma'anshan	22.72092	113.81084	PPL	CN	30	14924	10	Asia/Shanghai	ma an shan
+6958795	Zaoxia		22.68833	113.80095	PPL	CN	30	8918	4	Asia/Shanghai	zao xia
+6958797	Shangxing		22.73178	113.83022	PPL	CN	30	7032	7	Asia/Shanghai	shang xing
+6958811	Xiasha		22.65422	113.81726	PPL	CN	30	5766	7	Asia/Shanghai	xia sha
+6958814	Tiegang		22.60391	113.88241	PPL	CN	30	6800	13	Asia/Shanghai	tie gang
+6958818	Jiuxiangling		22.58788	113.95103	PPL	CN	30	5001	18	Asia/Shanghai	jiu xiang ling
+6958821	Yuzaixue		22.49682	113.87212	PPL	CN	30	7020	0	Asia/Shanghai	yu zi xue
+6958823	Houhai		22.51226	113.92546	PPLA4	CN	30	15300	12	Asia/Shanghai	hou hai
+6986104	Zhongshan		22.52306	113.37912	PPLA2	CN	30	3841873	9	Asia/Shanghai	Chung-san-su|Chzhunshan'|Cung-san|Dzungshan|HHS|Jongshen shehiri|Trung Son|Xiangshan|Zhongshan Shi|Zongsan|jungsan si|zhong shan|zhong shan shi
+7001297	Gangxia		22.54033	114.06136	PPL	CN	30	28600	9	Asia/Shanghai	gang sha
+7001299	Shazui		22.51938	114.03265	PPL	CN	30	5092	11	Asia/Shanghai	sha ju
+7001398	Nanshan Residential		22.53334	113.92978	PPLX	CN	30	7320	33	Asia/Shanghai	District de Nanshan|Distrito de Nanshan|Nam Son|Nam-san-khi|Nanshan|Nanshan Barrutia|Nanshan District|nan shan|nan shan qu|nansan gu|nanshan
+7031001	Changlingpi		22.60068	114.00705	PPL	CN	30	7721	37	Asia/Shanghai	zhang ling pi
+7290013	Shixing		24.94824	114.06572	PPL	CN	30	72996	106	Asia/Shanghai	
+7576887	Hezhou		24.40357	111.56675	PPLA2	CN	16	1005490	106	Asia/Shanghai	Che-cou|Fo-chu-su|Ha Chau|Ho-chiu-chhi|Ho-ciu|Hohcouh|Khehchzhou|he zhou|he zhou shi|heojeou si|hyzhw
+8334017	Xili		22.58809	113.94786	PPLA4	CN	30	40685	24	Asia/Shanghai	Xili Jiedao|xi li|xi li jie dao
+8334018	Taoyuan		22.58041	113.96121	PPLA4	CN	30	9715	133	Asia/Shanghai	Taoyuan Jiedao|tao yuan|tao yuan jie dao
+13308593	Shajing Residential District		22.73177	113.81185	PPLX	CN	30	17093	9	Asia/Shanghai	
+13308594	Shajing Town		22.73846	113.80755	PPL	CN	30	67093	8	Asia/Shanghai	
+13308598	Wanfeng		22.72295	113.82638	PPL	CN	30	12024	6	Asia/Shanghai	
+13308599	Heyi		22.71423	113.78528	PPL	CN	30	5061	3	Asia/Shanghai	
+13308602	Qiaotou Community		22.68659	113.8052	PPL	CN	30	6018	12	Asia/Shanghai	
+13308603	Shuangjinhui		22.68552	113.79331	PPL	CN	30	12822	7	Asia/Shanghai	
+13308608	Aojingchong		22.68347	113.78733	PPL	CN	30	9067	6	Asia/Shanghai	
+13308620	Bao'an		22.55213	113.88288	PPLA3	CN	30	4476554	-9999	Asia/Shanghai	Baoan'
+13308622	Chentian		22.59345	113.87348	PPLX	CN	30	6918	7	Asia/Shanghai	
+13308624	Futian		22.52192	114.05617	PPLX	CN	30	11020	8	Asia/Shanghai	
+13308625	Shenzhen City Centre		22.53589	114.0771	PPLA3	CN	30	70826	4	Asia/Shanghai	
+13308626	Gangsha		22.53582	114.06645	PPLA4	CN	30	8461	2	Asia/Shanghai	
+13308627	Futian Residential District		22.52484	114.06459	PPLX	CN	30	7923	2	Asia/Shanghai	
+13308628	Jiushixia		22.51787	114.05479	PPLX	CN	30	5712	8	Asia/Shanghai	
+13308629	Huanggang		22.51798	114.05815	PPL	CN	30	5003	8	Asia/Shanghai	
+13308631	Gao Fa Cheng Chi Yuan		22.52319	114.05761	PPLX	CN	30	8953	8	Asia/Shanghai	
+13308634	Guangming		22.56171	113.90463	PPLX	CN	30	9612	9	Asia/Shanghai	
+13308635	Shangzi		22.5811	113.90838	PPLX	CN	30	6782	9	Asia/Shanghai	
+13308638	Taohuayuan		22.61062	113.88239	PPLX	CN	30	5814	45	Asia/Shanghai	
+13308639	Chentian Village		22.59143	113.87811	PPLX	CN	30	5101	5	Asia/Shanghai	
+13308642	Southeast Gate		22.58532	113.88342	PPLX	CN	30	7215	8	Asia/Shanghai	
+13308643	Lequn		22.57764	113.87385	PPLX	CN	30	39271	6	Asia/Shanghai	
+13308644	Yuye shequ		22.56606	113.86888	PPLX	CN	30	10086	5	Asia/Shanghai	
+13308646	Hedong		22.57444	113.88314	PPLX	CN	30	7291	6	Asia/Shanghai	
+13308647	Kaiping		22.572	113.88578	PPLA5	CN	30	8612	6	Asia/Shanghai	
+13308649	Anle		22.56003	113.89962	PPLX	CN	30	8120	7	Asia/Shanghai	
+13308650	Bao'an yuan qu		22.56224	113.91315	PPLX	CN	30	5055	21	Asia/Shanghai	
+13308655	Lingzhi Town		22.5655	113.90335	PPLX	CN	30	8026	9	Asia/Shanghai	
+13308656	Gold tai		22.57839	113.89615	PPLX	CN	30	9172	11	Asia/Shanghai	
+13308657	Fuhua		22.58783	113.89124	PPLA5	CN	30	7127	8	Asia/Shanghai	
+13308659	Bao'an Centre		22.57953	113.9163	PPL	CN	30	120170	9	Asia/Shanghai	Baoan Centre
+13308662	Guanlong		22.58777	113.94398	PPLA4	CN	30	23100	11	Asia/Shanghai	
+13308663	Chaguangcun		22.56643	113.95161	PPLX	CN	30	10092	8	Asia/Shanghai	
+13308664	Xinwucun		22.57001	113.9672	PPLA4	CN	30	7231	54	Asia/Shanghai	
+13308665	Fangda Town		22.55575	113.97276	PPLA4	CN	30	12300	12	Asia/Shanghai	
+13308666	Wuwu		22.54529	113.95659	PPL	CN	30	5623	7	Asia/Shanghai	
+13308667	Yuehai		22.5481	113.94705	PPLA5	CN	30	8743	10	Asia/Shanghai	
+13308668	Keji yuan		22.54102	113.94818	PPL	CN	30	8249	5	Asia/Shanghai	
+13308669	Zhongshan		22.54663	113.91774	PPL	CN	30	6291	11	Asia/Shanghai	
+13308671	Gaoxin		22.54761	113.94058	PPLA5	CN	30	9216	13	Asia/Shanghai	
+13308673	Anle Garden		22.58182	113.89905	PPL	CN	30	9000	11	Asia/Shanghai	
+13308678	Hongfa Centre		22.55496	113.88865	PPL	CN	30	10326	1	Asia/Shanghai	
+13308679	Jiajinlong		22.54731	113.90618	PPLA4	CN	30	9126	6	Asia/Shanghai	
+13308680	Zhongxing		22.57674	113.93861	PPL	CN	30	6214	56	Asia/Shanghai	
+13308681	Ouzhou chengshi		22.55591	113.96489	PPL	CN	30	7100	9	Asia/Shanghai	
+13308682	Botuofeinuochunshuian		22.54606	113.97385	PPL	CN	30	10529	12	Asia/Shanghai	
+13308704	Jiazhou		22.57121	113.8954	PPL	CN	30	6923	9	Asia/Shanghai	
+13308706	Pingzhou		22.5661	113.84659	PPL	CN	30	6012	-9999	Asia/Shanghai	
+13308707	Yu'hu Bay		22.57401	113.85422	PPL	CN	30	5008	4	Asia/Shanghai	
+13308710	Nanchang, Shenzhen		22.59763	113.8416	PPLX	CN	30	5132	6	Asia/Shanghai	
+13308713	Sanwei		22.613	113.84534	PPLX	CN	30	10912	6	Asia/Shanghai	
+13308715	Baochuang Estate		22.60526	113.8246	PPLX	CN	30	5089	-9999	Asia/Shanghai	
+13308716	Caowei		22.62263	113.8402	PPL	CN	30	8915	7	Asia/Shanghai	
+13308719	Taoyuan Ju		22.61892	113.86024	PPL	CN	30	6029	27	Asia/Shanghai	
+13308720	Niuwan		22.5805	113.85399	PPL	CN	30	7210	5	Asia/Shanghai	
+13308722	Happy Harbour		22.54702	113.88727	PPL	CN	30	6032	-9999	Asia/Shanghai	
+13308723	Baishipai		22.53272	113.90722	PPLX	CN	30	8217	-9999	Asia/Shanghai	
+13308725	Qianhai Bay Area		22.53612	113.88744	PPL	CN	30	14239	-9999	Asia/Shanghai	
+13308731	Shenzhenwan		22.48707	113.93962	PPLA5	CN		16921	-9999	Asia/Shanghai	
+13308732	Shekou Residential		22.48834	113.92721	PPLX	CN		6218	-9999	Asia/Shanghai	
+13308733	Nanyou, Shenzhen		22.50036	113.92314	PPLA5	CN		9327	10	Asia/Shanghai	
+13308736	Liuxiangdong		22.58519	113.9298	PPL	CN	30	7329	36	Asia/Shanghai	
+13308737	Nanyuan Residential		22.54052	114.09526	PPL	CN	30	9372	2	Asia/Shanghai	
+13308740	Shawei		22.51996	114.03378	PPLA4	CN	30	32980	2	Asia/Shanghai	
+13308741	Dongchong		22.52356	114.02989	PPLX	CN	30	6302	2	Asia/Shanghai	
+13308743	Shatou Residential		22.52834	114.04304	PPL	CN	30	11738	2	Asia/Shanghai	
+13308744	Fubao		22.51917	114.04818	PPLX	CN	30	6683	2	Asia/Shanghai	
+13308746	Shahe Residential		22.53544	113.98004	PPL	CN	30	9302	8	Asia/Shanghai	
+13308747	Zhuyuan		22.53811	114.01504	PPL	CN	30	6328	2	Asia/Shanghai	
+13308748	Zhuzilin		22.53811	114.01504	PPLA4	CN	30	16800	2	Asia/Shanghai	
+13308749	Dalingxia		22.54337	114.00428	PPLA4	CN	30	8320	31	Asia/Shanghai	
+13308750	Beizhoushan		22.52629	113.97618	PPL	CN	30	7403	1	Asia/Shanghai	
+13308751	Shahe Jiangong		22.55021	113.99207	PPL	CN	30	5073	90	Asia/Shanghai	
+13308752	Yanhanshan		22.53685	113.98249	PPL	CN	30	9808	8	Asia/Shanghai	
+13308754	Yuehai Residential		22.51388	113.92917	PPL	CN	30	9732	-9999	Asia/Shanghai	
+13308755	Wushipai		22.52383	113.90969	PPLA4	CN	30	18400	6	Asia/Shanghai	
+13308758	Lei Yue Mun		22.51872	113.89708	PPL	CN	30	8372	-9999	Asia/Shanghai	
+13405906	Luohu District		22.54721	114.13149	PPLX	CN	30	1143801	2	Asia/Shanghai	Rajon Luokhu
+13527308	Nossa Senhora de Fátima	Nossa Senhora de Fatima	22.20769	113.54831	PPL	CN	30	126000	28	Asia/Macau	Freguesia de Nossa Senhora de Fatima|Nossa Senkhora De Fatima|hua de ma tang qu
+13527315	Santo António	Santo Antonio	22.20208	113.54394	PPL	CN	30	129800	28	Asia/Macau	hua wang tang qu|sheng an duo ni tang qu
+13527316	São Lázaro	Sao Lazaro	22.1999	113.54895	PPLA2	CN	30	33100	40	Asia/Macau	Wangde Tangqu|wang de tang qu
+13527318	São Lourenço	Sao Lourenco	22.18851	113.53488	PPLA2	CN	30	51700	1	Asia/Macau	Fengshun Tangqu|feng shun tang qu
+1818209	Tsuen Wan		22.37137	114.11329	PPLA	HK	NTW	318916	1	Asia/Hong_Kong	Ch'uan-wan|Cuen Van|Tsun Wan|Tsun Wan Wai|quan wan
+1818211	Yung Shue Wan		22.22623	114.11241	PPL	HK	NIS	6000	19	Asia/Hong_Kong	Rongshu Wan|Yung Shu Wan|rong shu wan
+1818222	Yuen Long San Hui		22.43333	114.03333	PPL	HK	NYL	200000	8	Asia/Hong_Kong	Juen Long San Khui|Yuan-lang-hsin-hsu|Yuanlang|Yuanlang Xinxu|Yuen Long|Yuen Long Market|Yuen Long Town|yuan lang|yuan lang xin xu
+1818223	Yuen Long Kau Hui		22.44831	114.03199	PPL	HK	NYL	169600	7	Asia/Hong_Kong	Juen Long Kau Khui|Yuanlang Jiuxu|yuan lang jiu xu|yuan lang xu
+1818225	Yuen Long		22.44518	114.02621	PPLA	HK	NYL	200000	21	Asia/Hong_Kong	Juen Long|Un Long|Un long hui|Yuan-lang-hsu|Yuanlang|Yuanlang Xu|Yuen Long Old Town|Yuen long kou hui|yuan lang|yuan lang xu
+1818259	Yeung Uk Tsuen		22.45	114.01667	PPL	HK	NTW	16236	12	Asia/Hong_Kong	Yeung Uk
+1818264	Yau Yat Chuen		22.33101	114.17413	PPL	HK	KSS	14059	11	Asia/Hong_Kong	Yau Yat|Yau Yat Tsuen|Yauyattsuen|you yi cun
+1818266	Yau Tong		22.29569	114.23599	PPL	HK	KKT	34755	17	Asia/Hong_Kong	you tang
+1818268	Yau Ma Tei		22.3138	114.16857	PPL	HK	KYT	29644	16	Asia/Hong_Kong	Yau Ma Ti|Youmadi|you ma de
+1818304	Wong Tai Sin		22.35	114.18333	PPLA	HK	KWT	425235	253	Asia/Hong_Kong	Vong Tai Sin|huang da xian
+1818349	Wo Che		22.39016	114.19217	PPL	HK	NST	17572	33	Asia/Hong_Kong	Ha Wo Che|he she
+1818365	Wang Tau Hom		22.3401	114.18732	PPL	HK	KKC	16936	34	Asia/Hong_Kong	
+1818379	Wan Chai		22.28142	114.17258	PPLA	HK	HWC	166695	40	Asia/Hong_Kong	Van'chaj|Wanchai|wan zi
+1818385	Wah Fu		22.25474	114.13622	PPL	HK	HSO	26275	55	Asia/Hong_Kong	Huafu Cun|Wah Fu Estate|hua fu cun
+1818413	Tung Tau Tsuen		22.45291	114.02873	PPL	HK	NYL	13928	-9999	Asia/Hong_Kong	Dongtoucun|dong tou cun
+1818428	Causeway Bay		22.28189	114.18515	PPL	HK	HEA	12777	43	Asia/Hong_Kong	Kozuehj-Bej|Tong Lo Wan|Tongluo Wan|Tung Lo Wan|kavucave kuta|kojeuwei bei|tong luo wan
+1818444	Tuen Mun San Hui		22.39877	113.97596	PPL	HK	NTM	19398	18	Asia/Hong_Kong	Han Hui|San Hui|Tunmen Xinxu|tun men xin xu
+1818446	Tuen Mun		22.39175	113.97157	PPLA	HK	NTM	507900	7	Asia/Hong_Kong	Tuenmen|tun men
+1818447	Tsz Wan Shan		22.35247	114.20016	PPL	HK	KWT	37242	178	Asia/Hong_Kong	Ciyunshan|ci yun shan
+1818483	Tsing Yi Town		22.35	114.1	PPL	HK	NKT	182100	71	Asia/Hong_Kong	Cinui|Tsing Yi|qing yi
+1818501	Tsim Sha Tsui		22.3	114.16667	PPL	HK	KKC	24557	0	Asia/Hong_Kong	Chimsachjoj|Cimsacuj|Tiem Sa Chuy|Tsim Sa Tsoui|Tsimshatsui|cim ca cuyi|cim sa cuy|jian sha ju|jian sha zui|jimsajeoi|tsym sha tswy
+1818506	Tseung Kwan O		22.32789	114.24992	PPL	HK	NSK	412900	19	Asia/Hong_Kong	Ceung Kvan O|Chan ji|Cheung Kwan|Cheung Kwan O
+1818544	To Kwa Wan		22.31693	114.19052	PPL	HK	KKC	15646	24	Asia/Hong_Kong	Tok Wah Wan|tu gua wan
+1818550	Tiu Keng Leng		22.29853	114.25115	PPL	HK	KKT	51751	137	Asia/Hong_Kong	Rennie's Mill|Rennie's Mill Camp|Rennie's Mill Village|Tiaojingling|Tiu Keng Wan|diao jing ling
+1818557	Tin Wan		22.25113	114.14726	PPL	HK	HSO	16811	46	Asia/Hong_Kong	tian wan
+1818558	Tin Shui Wai		22.45679	114.00234	PPL	HK	NYL	286232	10	Asia/Hong_Kong	Tianshui Wei|Tin Shui Vai|tian shui tong|tian shui wei|tyn shwy way
+1818574	Ting Kau		22.36956	114.07907	PPL	HK	NTW	17009	10	Asia/Hong_Kong	Dingjiu|Ting Kaw|Tingkao|ting jiu
+1818614	Tai Wo Hau		22.36718	114.12347	PPL	HK	NKT	20848	38	Asia/Hong_Kong	Dawokoucun|Tai Wo Hau Estate|Tai Wo Hau Resettlement Area|da wo kou|da wo kou cun
+1818616	Tai Wo		22.45151	114.16115	PPL	HK	NTP	12752	37	Asia/Hong_Kong	Tai Wo Market|tai he
+1818628	Tai Wai		22.37286	114.17897	PPL	HK	NST	19924	8	Asia/Hong_Kong	da wei
+1818654	Tai Shui Hang		22.40631	114.22385	PPL	HK	NST	17647	5	Asia/Hong_Kong	Dashuikeng|da shui keng
+1818673	Tai Po		22.45007	114.16877	PPLA	HK	NTP	274100	22	Asia/Hong_Kong	Tai Po Market|Tai Po New Town|Tai Po Old Market|Tai Po Town|Tai-po-hui|Tai-wo-shi|Taipo NT|Taj Po|da bu|da bu xu|dapu
+1818692	Tai Mong Tsai		22.40034	114.30249	PPL	HK	NSK	11526	50	Asia/Hong_Kong	Dawangzai|da wang zi
+1818695	Tai Mei Tuk		22.47447	114.23458	PPL	HK	NTP	17544	12	Asia/Hong_Kong	Dameidu|Tai Po Hoi Bun|da bu hai bin|da mei du
+1818721	Tai Kok Tsui		22.32146	114.163	PPL	HK	KYT	33801	18	Asia/Hong_Kong	Dajiaozui|Ta-chiao Tsui|Tai Kok Tsu|da jiao ju
+1818734	Tai Hang		22.27851	114.1922	PPL	HK	HEA	11425	43	Asia/Hong_Kong	Dakeng|Tai Hang Village|Tai hang tsun|da keng
+1818770	So Kwun Wat Tsuen		22.3849	114.00448	PPL	HK	NTM	5172	274	Asia/Hong_Kong	Saoguanhucun|So Kwun Wat San Tsuen|sao guan hu cun
+1818771	So Kwun Wat		22.37594	114.00682	PPL	HK	NTM	14475	7	Asia/Hong_Kong	Saoguanhu|So Kun Wat|sao guan hu
+1818775	Sok Kwu Wan		22.20453	114.13159	PPL	HK	NIS	5100	37	Asia/Hong_Kong	Pichic Bay|Picnic Bay|Sok-Kvu-Van|Suogu Wan|suo gu wan
+1818781	Siu Lek Yuen		22.38174	114.21256	PPL	HK	NST	57349	16	Asia/Hong_Kong	Siu Lik Yuen|Xiaoliyuan|xiao li yuan
+1818789	Siu Chik Sha		22.30086	114.27471	PPL	HK	NSK	6005	35	Asia/Hong_Kong	Xiaochisha|xiao chi sha
+1818817	Shuen Wan		22.46767	114.20812	PPL	HK	NTP	22465	2	Asia/Hong_Kong	Chuanwan|chuan wan
+1818845	Sheung Shui		22.51667	114.11667	PPL	HK	NNO	20514	7	Asia/Hong_Kong	Shangshui|Sheung Shui Tsuen|shang shui
+1818868	Shek Wai Kok		22.37546	114.12411	PPL	HK	NTW	12198	49	Asia/Hong_Kong	shi wei jiao
+1818880	Shek Pai Wan Estate		22.2493	114.15812	PPL	HK	HSO	14927	56	Asia/Hong_Kong	Shipai Wan Cun|shi pai wan cun
+1818883	Shek O		22.23344	114.25121	PPL	HK	HSO	20683	18	Asia/Hong_Kong	Shek O Village|Shek-O|Shi'ao Cun|shi ao|shi ao cun
+1818892	Shek Lei		22.36613	114.13982	PPL	HK	NKT	31788	68	Asia/Hong_Kong	Shili|shi li
+1818905	Shek Kip Mei		22.33146	114.16799	PPL	HK	KSS	18078	19	Asia/Hong_Kong	Shek Kip Mi Resettlement Area|Shek Kip Mi Village|Shep Kip Mei|shi xia wei
+1818911	Shau Kei Wan		22.27771	114.22864	PPL	HK	HEA	13442	29	Asia/Hong_Kong	Sai|Saiki|Sau Ke Wan|Sau Ki Wan|Shaojiwan|Shau Ki Wan|shao ji wan
+1818916	Sha Tin Wai		22.37756	114.19753	PPL	HK	NST	80000	18	Asia/Hong_Kong	Sha Tin|Shatian|Shatianwei|Shatjan'vehj|sha tian|sha tian wei
+1818920	Sha Tin		22.38333	114.18333	PPLA	HK	NST	495200	115	Asia/Hong_Kong	Sha Tin New Town|Shatin|sha tian
+1818923	Sha Tau Kok		22.54569	114.22379	PPL	HK	NNO	5001	5	Asia/Hong_Kong	Sha-t'ou-chiao|Shatoujiao|sha tou jiao
+1818950	Sham Tseng		22.36667	114.05	PPL	HK	NTW	25893	101	Asia/Hong_Kong	Sam Cheung|Shan Tseng|Shenjing|shen jing
+1818953	Sham Shui Po		22.33023	114.15945	PPLA	HK	KSS	431090	10	Asia/Hong_Kong	Sam shui po|Shamshuipo|Shan Shin Po|shen shui bu qu
+1818972	Sau Mau Ping		22.3202	114.23497	PPL	HK	KKT	54218	161	Asia/Hong_Kong	Xiumaoping|xiu mao ping
+1818992	San Tin		22.37193	114.18385	PPL	HK	NST	16628	50	Asia/Hong_Kong	San Tin Wai|Xintian|xin tian
+1818996	San Tin		22.50166	114.06932	PPL	HK	NYL	19617	1	Asia/Hong_Kong	Xintian|xin tian
+1819003	San Po Kong		22.33546	114.19669	PPL	HK	KWT	18199	24	Asia/Hong_Kong	xin pu gang
+1819026	Sai Ying Pun		22.28998	114.14223	PPL	HK	HCW	13600	5	Asia/Hong_Kong	Sai Ying Poon|Sei Ying Poon|xi ying pan
+1819029	Sai Wan Ho		22.28449	114.2232	PPL	HK	HEA	18771	12	Asia/Hong_Kong	Xiwanhe|xi wan he
+1819031	Sai Wan		22.28124	114.12554	PPL	HK	HCW	14650	57	Asia/Hong_Kong	xi huan
+1819050	Sai Kung		22.38333	114.26667	PPLA	HK	NSK	35800	54	Asia/Hong_Kong	Sai Gon|xi gong
+1819064	Quarry Bay		22.28768	114.2135	PPL	HK	HEA	11198	92	Asia/Hong_Kong	Zeiyuchong|zei yu yong
+1819072	Pui O		22.24597	113.97817	PPL	HK	NIS	5001	24	Asia/Hong_Kong	Bei Ao|Lo Pui O|Pui O Kau Tsuen|Pui O San Tsuen|San Tsun|bei ao
+1819091	Pok Fu Lam		22.26861	114.12924	PPL	HK	HSO	77100	117	Asia/Hong_Kong	Pokfolum
+1819101	Ping Shan		22.44111	114.00608	PPL	HK	NYL	45400	3	Asia/Hong_Kong	P'ing-shan-hsu|ping shan
+1819112	Peng Chau		22.28333	114.03333	PPL	HK	NIS	7821	-9999	Asia/Hong_Kong	Peang|Ping Chau
+1819142	Pak Shek Kok		22.42734	114.20366	PPL	HK	NST	12000	3	Asia/Hong_Kong	Baishijiao|bai shi jiao
+1819230	Ngong Ping		22.25556	113.90391	PPL	HK	NIS	5001	435	Asia/Hong_Kong	ang ping
+1819283	San Tung Chung Hang		22.27875	113.94307	PPL	HK	NIS	116000	33	Asia/Hong_Kong	New Tung Chung Hang|Old Tung Chung Hang|San Tung Chung Khang|Tung Chung|Tung Chung Hang|Xindongchongkeng|xin dong yong keng
+1819326	Nai Chung		22.43116	114.25753	PPL	HK	NST	5001	9	Asia/Hong_Kong	Niyong|ni yong
+1819333	Mui Wo Kau Tsuen		22.26886	113.98609	PPL	HK	NIS	5485	39	Asia/Hong_Kong	Meiwo Jiucun|Mui Wo|Pak Ngau Heung|mei wo|mei wo jiu cun
+1819339	Mount Davis		22.27862	114.11777	PPL	HK	HCW	16030	41	Asia/Hong_Kong	
+1819353	Mong Kok		22.31935	114.17136	PPLA	HK	KYT	62967	35	Asia/Hong_Kong	Argyle|MK|Mong Kok Tsui|Mongkok|Wangjiao|wang jiao
+1819361	Mid Levels		22.28399	114.14958	PPL	HK	HCW	15464	50	Asia/Hong_Kong	Mid-levels
+1819374	Ma Wan		22.3523	114.06002	PPL	HK	NIS	14409	-9999	Asia/Hong_Kong	Mawan|ma wan
+1819394	Ma Tau Wai		22.32074	114.18743	PPL	HK	KKC	20185	26	Asia/Hong_Kong	gu jin wei|ma tou wei
+1819395	Ma Tau Kok		22.3215	114.1905	PPL	HK	KKC	14397	22	Asia/Hong_Kong	ma tou jiao
+1819400	Ma On Shan		22.40613	114.24079	PPL	HK	NST	215200	217	Asia/Hong_Kong	Ma On Shan Tsuen|Ma'an Shan|Ma'an Shan Cun|ma an shan|ma an shan cun
+1819529	Leighton Hill		22.2761	114.18398	PPL	HK	HWC	29160	44	Asia/Hong_Kong	Lidunshan|li dun shan
+1819554	Lam Tin		22.30933	114.23634	PPL	HK	KKT	18666	87	Asia/Hong_Kong	lan tian
+1819577	Kwun Tong		22.31184	114.22176	PPLA	HK	KKT	16766	43	Asia/Hong_Kong	Guantang|KTZ|Kon Tong|Koon Tong|Kuan T'ang|Kun Tong|Kung Tong|guan tang|gwantang
+1819595	Kwai Chung		22.36828	114.13877	PPL	HK	NKT	331600	84	Asia/Hong_Kong	Chung Kwai Chung|Kuichong|Kvai Chung|kui yong
+1819602	Kowloon Tong		22.33312	114.17969	PPL	HK	KKC	18849	18	Asia/Hong_Kong	Jiulongtang|Kau Lung Tong|jiu long tang
+1819607	Kowloon City		22.33047	114.19222	PPL	HK	KKC	418732	11	Asia/Hong_Kong	Chiu-lung-ku-ch'eng|Jiulongcheng|Kau Lung Sheng|Kovlun|Kowloon|jiu long cheng
+1819609	Kowloon		22.31667	114.18333	PPLX	HK	00	2232339	92	Asia/Hong_Kong	Chiu-lung|Czjulun|Kaulunas|Koulun|jiu long|julung
+1819638	Kennedy Town		22.28277	114.12953	PPL	HK	HCW	38000	43	Asia/Hong_Kong	Jiannidecheng|XKT|jian ni de cheng
+1819652	Kau Wa Keng		22.3459	114.13684	PPL	HK	NKT	14283	15	Asia/Hong_Kong	Jiuhuajing|Kau Pa Kang|Kau Wa Kang|Kau Wah Keng|jiu hua jing
+1819685	Kam Tin		22.44123	114.06019	PPL	HK	NYL	21876	3	Asia/Hong_Kong	Jitianshi|Kam Tin Hui|Kamtinhu|jin tian
+1819706	Jardine's Lookout		22.26857	114.19252	PPL	HK	HWC	14459	164	Asia/Hong_Kong	Jardines Lookout|Zhadianshan|zha dian shan
+1819718	Hung Hom		22.30715	114.18532	PPL	HK	KKC	13762	12	Asia/Hong_Kong	Hongkan|Hung-k'an|Hunghom|hon ham|hong kan|hongkan
+1819726	Hong Lok Yuen		22.46315	114.1552	PPL	HK	NTP	20389	33	Asia/Hong_Kong	kang le yuan
+1819729	Hong Kong		22.27832	114.17469	PPLC	HK		7396076	60	Asia/Hong_Kong	Chon'nk Kon'nk|Gankong|Gon Kong|Gonkong|HK|HKG|Heung Gong|Hiong-geng|Hongkong|Honkong|Honkongo|Khongkong|Khonkong|Victoria|Xianggang|ankan|hamga kamga|hanakana|hang kang|hang kang nagaram|hangakanga|hankam|heankean|hng kng|hon'ga kon'ga|hongakonga|hongkong|honkongu|hwng kwng|hwng qwng|hwngh kwngh|hwnj kwnj|hxngkng|shyanggang|xiang gang
+1819731	Ho Man Tin		22.31584	114.18181	PPL	HK	KKC	19830	86	Asia/Hong_Kong	Hewentian|he wen tian
+1819757	Aberdeen		22.24802	114.15289	PPL	HK	HSO	157400	19	Asia/Hong_Kong	Aberdeen Harbour|Aberdin|Aburdijn|Heung Kong Tsai|Shekpaiwan|abrdyn|aebeodin|xiang gang zi
+1819775	Ha Tsuen		22.44724	113.9916	PPL	HK	NYL	21060	5	Asia/Hong_Kong	Ha Tsuen Shi|Xiacun Shi|sha cun shi
+1819783	Happy Valley		22.26912	114.18619	PPL	HK	HWC	13248	49	Asia/Hong_Kong	K'uai-huo Ku|Wong Nai Phong Valley|pao ma de
+1819791	Hang Hau		22.31811	114.26994	PPL	HK	NSK	36529	14	Asia/Hong_Kong	Hang Hau Town|Kengkou|keng kou
+1819855	Fo Tan		22.39846	114.19293	PPL	HK	NST	22127	42	Asia/Hong_Kong	Huotan|huo tan
+1819873	Fanling		22.49487	114.13949	PPL	HK	NNO	263200	17	Asia/Hong_Kong	Fan Leng|Fen-ling
+1819894	Discovery Bay		22.3	114.01667	PPLL	HK	NIS	19336	10	Asia/Hong_Kong	DB|Yi-kin-van|diseukeobeoli bei|yu jing wan
+1819923	Chuk Yuen		22.34544	114.19327	PPL	HK	KWT	28645	88	Asia/Hong_Kong	Chuk Un|Zhuyuan|zhu yuan
+1819932	Choi Hung		22.33548	114.20638	PPL	HK	KWT	14773	13	Asia/Hong_Kong	
+1819952	Cheung Sha Wan		22.33447	114.1558	PPL	HK	KSS	14966	1	Asia/Hong_Kong	Changsha Wan|ZZQ|zhang sha wan
+1819968	Cheung Chau		22.21085	114.02787	PPL	HK	NIS	19769	4	Asia/Hong_Kong	
+1819980	Chek Chue		22.21849	114.21241	PPL	HK	HSO	20683	12	Asia/Hong_Kong	Chik Chu|Chiktsui|Port Stanley|Stanley|Stanley Village|Stehnli|chegchwi|chi zhu
+1819983	Che Ha		22.43021	114.26264	PPL	HK	NTP	14753	13	Asia/Hong_Kong	Shexia|she xia
+1931681	Victoria		22.2875	114.14417	PPL	HK	HCW	956800	31	Asia/Hong_Kong	Victoria City|Viktoria
+6691573	Tai Yuen Estate		22.45574	114.16971	PPL	HK	NTP	13614	8	Asia/Hong_Kong	da yuan cun
+7778986	Fortress Hill		22.28858	114.19417	PPL	HK	HEA	15464	52	Asia/Hong_Kong	fotoresuhiru|pao tai shan
+8223931	Admiralty		22.28025	114.16337	PPLX	HK	HCW	5031	66	Asia/Hong_Kong	jin zhong
+8223932	Central		22.28299	114.15846	PPLA	HK	HCW	11077	29	Asia/Hong_Kong	Central'nyj|Centralo|Chung Wan|City of Victoria|Victoria|Victoria City|jjung-wan|maiyam|sntral|sntrl|zhong huan
+8224045	Jordan		22.30539	114.17001	PPL	HK	KYT	41537	29	Asia/Hong_Kong	zuo dui
+8504415	Kowloon Bay		22.32662	114.20777	PPL	HK	KKT	13200	6	Asia/Hong_Kong	jiu long wan
+9172583	Wong Chuk Hang		22.23981	114.17001	PPLL	HK	HSO	16316	177	Asia/Hong_Kong	
+10170102	Tai Koo		22.2841	114.21631	PPL	HK	HEA	35373	62	Asia/Hong_Kong	
+11101593	Tung Chung		22.28783	113.94243	PPL	HK	NIS	114100	45	Asia/Hong_Kong	dong yong
+12640671	Sung Wong Toi		22.32466	114.19149	PPL	HK	KKC	19078	19	Asia/Hong_Kong	Song Huang Tai|Sungwongtoi|song huang tai
+12640674	So Uk		22.34131	114.15679	PPL	HK	KSS	18956	1	Asia/Hong_Kong	su wu
+12640679	City One		22.38679	114.20275	PPL	HK	NST	15407	-9999	Asia/Hong_Kong	City One - Shatin|City One Shatin|Sha Tin City One|Shatin City One|di yi cheng
+12640681	Mei Foo		22.33719	114.13856	PPL	HK	KSS	45990	2	Asia/Hong_Kong	Meifoo|mei fu
+12640682	Kadoorie		22.32247	114.17556	PPL	HK	KKC	17422	26	Asia/Hong_Kong	jia dao li
+12640684	Kai Tak		22.32425	114.19741	PPL	HK	KKC	42552	3	Asia/Hong_Kong	qi de
+12640687	The Peak		22.26202	114.15649	PPL	HK	HCW	19202	321	Asia/Hong_Kong	shan ding
+12640693	Lei Tung		22.24052	114.15757	PPL	HK	HSO	26350	1	Asia/Hong_Kong	li dong
+12640694	Hung Shui Kiu		22.43163	113.98815	PPL	HK	NYL	11851	10	Asia/Hong_Kong	
+12687141	Pok Hong		22.37558	114.19584	PPL	HK	NST	15817	-9999	Asia/Hong_Kong	
+12687143	Shui Chuen O		22.37161	114.19778	PPL	HK	NST	19719	127	Asia/Hong_Kong	
+12687144	Prince Edward		22.3236	114.17938	PPL	HK	KKC	15481	26	Asia/Hong_Kong	
+12689050	Luk Yeung		22.37371	114.11917	PPL	HK	NTW	14154	7	Asia/Hong_Kong	
+12689053	Fuk Loi		22.37405	114.11352	PPL	HK	NTW	13490	1	Asia/Hong_Kong	
+12689054	Discovery Park		22.37621	114.11141	PPL	HK	NTW	17325	40	Asia/Hong_Kong	
+12689055	Nam Cheong		22.32799	114.15389	PPL	HK	KSS	74780	1	Asia/Hong_Kong	
+12689056	Olympic		22.31939	114.15736	PPL	HK	KYT	19373	-9999	Asia/Hong_Kong	
+12689057	Whampoa		22.30504	114.19021	PPL	HK	KKC	39134	2	Asia/Hong_Kong	
+12689059	Laguna City		22.30554	114.22861	PPL	HK	KKT	22718	19	Asia/Hong_Kong	
+12689060	Choi Wan		22.33385	114.21368	PPL	HK	KWT	38405	66	Asia/Hong_Kong	
+12689062	Sun Tin Wai		22.37058	114.18696	PPL	HK	NST	16628	34	Asia/Hong_Kong	
+12689063	Pat Heung		22.4461	114.09226	PPL	HK	NYL	40357	18	Asia/Hong_Kong	
+12689065	Butterfly		22.37591	113.96251	PPL	HK	NTM	15488	8	Asia/Hong_Kong	
+12689066	Wu King		22.37607	113.96537	PPL	HK	NTM	13070	8	Asia/Hong_Kong	
+12689067	Siu Hei		22.37359	113.9671	PPL	HK	NTM	12206	-9999	Asia/Hong_Kong	
+12689068	Yuet Wu		22.37529	113.96814	PPL	HK	NTM	12513	-9999	Asia/Hong_Kong	
+12689069	Fairview Park		22.46738	114.04766	PPL	HK	NYL	20268	2	Asia/Hong_Kong	
+12719429	Lok Fu		22.33727	114.18725	PPL	HK	KWT	14170	34	Asia/Hong_Kong	
+12719430	Shap Pat Heung		22.4248	114.03581	PPL	HK	NYL	77775	15	Asia/Hong_Kong	
+12719431	Ap Lei Chau Estate		22.24473	114.15052	PPL	HK	HSO	11960	3	Asia/Hong_Kong	
+12719432	South Horizons		22.24383	114.14828	PPL	HK	HSO	29391	1	Asia/Hong_Kong	
+12719433	LOHAS Park		22.29315	114.27245	PPL	HK	NSK	50000	1	Asia/Hong_Kong	
+12719437	Mount Parker		22.26638	114.21833	PPL	HK	HEA	12348	346	Asia/Hong_Kong	
+12719438	Braemar Hill		22.28282	114.20034	PPL	HK	HEA	16171	266	Asia/Hong_Kong	
+12719439	Hok Yuen		22.31027	114.18816	PPL	HK	KKC	18091	16	Asia/Hong_Kong	
+12719440	Laguna Verde		22.30719	114.19071	PPL	HK	KKC	18091	2	Asia/Hong_Kong	
+12719441	Kwong Yuen		22.38005	114.21361	PPL	HK	NST	11716	51	Asia/Hong_Kong	
+12719442	Yu Chui		22.38059	114.2053	PPL	HK	NST	14944	1	Asia/Hong_Kong	
+12719443	Wu Kai Sha		22.43016	114.24212	PPL	HK	NST	23511	-9999	Asia/Hong_Kong	
+12719444	Lee On		22.42635	114.24133	PPL	HK	NST	15621	6	Asia/Hong_Kong	
+12719445	Kam Ying		22.42285	114.23664	PPL	HK	NST	16691	87	Asia/Hong_Kong	
+12719540	Sam Shing		22.38128	113.97872	PPL	HK	NTM	16423	1	Asia/Hong_Kong	
+12719541	Wah Kwai		22.25097	114.14005	PPL	HK	HSO	13309	51	Asia/Hong_Kong	
+12719542	Aldrich Bay		22.28203	114.22474	PPL	HK	HEA	17925	-9999	Asia/Hong_Kong	
+12719543	Kornhill		22.28213	114.21566	PPL	HK	HEA	13083	118	Asia/Hong_Kong	
+12719544	City Garden		22.28997	114.19259	PPL	HK	HEA	15212	42	Asia/Hong_Kong	
+12719545	Victoria Park		22.28464	114.19051	PPL	HK	HEA	13521	-9999	Asia/Hong_Kong	
+12719546	Tin Hau		22.28093	114.1924	PPL	HK	HEA	13521	103	Asia/Hong_Kong	
+12719547	Keng Hau		22.36507	114.17472	PPL	HK	NST	18707	28	Asia/Hong_Kong	
+12719548	Jat Min Chuen		22.37609	114.1914	PPL	HK	NST	9424	1	Asia/Hong_Kong	
+12719549	Parc Oasis		22.33332	114.17488	PPL	HK	KSS	5005	11	Asia/Hong_Kong	
+12719550	Cosmopolitan Estate		22.32161	114.16162	PPL	HK	KYT	5035	1	Asia/Hong_Kong	
+12719551	Tai Hang Estate (East & West)		22.33209	114.17068	PPL	HK	KSS	7263	11	Asia/Hong_Kong	
+12719552	Un Chau Estate		22.33633	114.15616	PPL	HK	KSS	18670	1	Asia/Hong_Kong	
+12719553	Pak Tin Estate		22.33713	114.16673	PPL	HK	KSS	16843	27	Asia/Hong_Kong	
+12719555	Shek Kip Mei Estate		22.33412	114.16531	PPL	HK	KSS	25561	12	Asia/Hong_Kong	
+12719556	The Pacifica		22.33448	114.14988	PPL	HK	KSS	5604	2	Asia/Hong_Kong	
+12719557	Lei Cheng Uk Estate		22.33937	114.15921	PPL	HK	KSS	11259	12	Asia/Hong_Kong	
+12719560	Liberte		22.33465	114.14886	PPL	HK	KSS	6009	2	Asia/Hong_Kong	
+12719561	Banyan Garden		22.3346	114.14797	PPL	HK	KSS	6515	2	Asia/Hong_Kong	
+12719564	Nam Shan Estate		22.33477	114.17182	PPL	HK	KSS	6208	27	Asia/Hong_Kong	
+12719566	Mei Foo Sun Chuen		22.33636	114.14018	PPL	HK	KSS	37299	2	Asia/Hong_Kong	
+12719569	Hoi Lai Estate		22.33182	114.14667	PPL	HK	KSS	16071	1	Asia/Hong_Kong	
+12719571	Hoi Lok Court		22.32781	114.14913	PPL	HK	KSS	7247	1	Asia/Hong_Kong	
+12719572	Fu Cheong Estate		22.32891	114.15399	PPL	HK	KSS	15655	1	Asia/Hong_Kong	
+12719574	Cullinan West		22.32702	114.15409	PPLL	HK	KSS	5276	1	Asia/Hong_Kong	
+12719579	Lai Tsui Court		22.33376	114.15506	PPL	HK	KSS	10438	1	Asia/Hong_Kong	
+12719580	Lai Kok Estate		22.33227	114.15691	PPL	HK	KSS	6200	1	Asia/Hong_Kong	
+12719581	So Uk Estate		22.34153	114.15653	PPL	HK	KSS	18748	1	Asia/Hong_Kong	
+12719584	The Belcher's		22.28481	114.13329	PPL	HK	HCW	7265	-9999	Asia/Hong_Kong	
+12719585	Kwun Lung Lau		22.28044	114.12758	PPL	HK	HCW	6156	105	Asia/Hong_Kong	
+12719586	Lai Tak Tsuen		22.27789	114.1947	PPL	HK	HEA	6211	103	Asia/Hong_Kong	
+12719587	Siu Sai Wan Estate		22.26155	114.24881	PPL	HK	HEA	18803	-9999	Asia/Hong_Kong	Siu Sai Wan
+12719589	Taikoo Shing		22.28613	114.2187	PPL	HK	HEA	34799	-9999	Asia/Hong_Kong	
+12719592	Heng Fa Chuen		22.27668	114.24077	PPL	HK	HEA	17963	-9999	Asia/Hong_Kong	
+12719596	Ming Wah Dai Ha		22.27778	114.23108	PPL	HK	HEA	5299	-9999	Asia/Hong_Kong	
+12719598	Tung Yuk Court		22.2824	114.22681	PPL	HK	HEA	5052	-9999	Asia/Hong_Kong	
+12719599	Tung Hei Court		22.28031	114.21886	PPL	HK	HEA	6262	-9999	Asia/Hong_Kong	
+12719603	Nam Fung Sun Chuen		22.28247	114.21475	PPL	HK	HEA	6877	118	Asia/Hong_Kong	
+12719608	Healthy Village		22.29117	114.20624	PPL	HK	HEA	5278	141	Asia/Hong_Kong	
+12719609	Kornhill Garden		22.2853	114.21601	PPL	HK	HEA	5619	-9999	Asia/Hong_Kong	
+12719610	Greenwood Terrace		22.26718	114.23492	PPL	HK	HEA	6061	-9999	Asia/Hong_Kong	
+12719612	Cheerful Garden		22.263	114.25063	PPL	HK	HEA	5367	-9999	Asia/Hong_Kong	
+12719613	Harmony Garden		22.26573	114.2487	PPL	HK	HEA	6697	-9999	Asia/Hong_Kong	
+12719614	Fullview Garden		22.26251	114.25191	PPL	HK	HEA	9175	-9999	Asia/Hong_Kong	
+12719616	Oi Tung Estate		22.28173	114.22786	PPL	HK	HEA	9128	-9999	Asia/Hong_Kong	
+12719617	Aldrich Garden		22.28082	114.22857	PPL	HK	HEA	8644	-9999	Asia/Hong_Kong	
+12719623	Yue Wan Estate		22.26592	114.24129	PPL	HK	HEA	7998	-9999	Asia/Hong_Kong	
+12719624	Tsui Wan Estate		22.2682	114.24028	PPL	HK	HEA	6288	-9999	Asia/Hong_Kong	
+12719627	Hing Man Estate		22.26682	114.2327	PPL	HK	HEA	5990	204	Asia/Hong_Kong	
+12719628	Hing Tung Estate		22.28151	114.21943	PPL	HK	HEA	6076	-9999	Asia/Hong_Kong	
+12719629	Hing Wah Estate (I & II)		22.26309	114.23506	PPL	HK	HEA	14339	-9999	Asia/Hong_Kong	
+12719630	Wan Tsui Estate		22.26123	114.2374	PPL	HK	HEA	9532	-9999	Asia/Hong_Kong	
+12719632	Island Resort		22.26665	114.2508	PPL	HK	HEA	9025	-9999	Asia/Hong_Kong	
+12719634	Lei King Wan		22.28389	114.22328	PPL	HK	HEA	6389	-9999	Asia/Hong_Kong	
+12719635	Yiu Tung Estate		22.27849	114.22299	PPL	HK	HEA	15061	-9999	Asia/Hong_Kong	
+12719785	Tin Wan Estate		22.25073	114.1487	PPL	HK	HSO	8491	139	Asia/Hong_Kong	
+12719787	Lei Tung Estate		22.24115	114.15523	PPL	HK	HSO	18575	1	Asia/Hong_Kong	
+12719788	Residence Bel-air		22.25466	114.13289	PPL	HK	HSO	8795	1	Asia/Hong_Kong	
+12719790	Aberdeen Centre		22.24842	114.15406	PPL	HK	HSO	8353	3	Asia/Hong_Kong	
+12719791	South Horizons (Estate)		22.24411	114.14616	PPL	HK	HSO	29180	1	Asia/Hong_Kong	
+12719793	Wah Kwai Estate		22.25044	114.13964	PPL	HK	HSO	9321	51	Asia/Hong_Kong	
+12719795	Chi Fu Fa Yuen		22.25582	114.13928	PPL	HK	HSO	9813	51	Asia/Hong_Kong	
+12719798	Yue On Court		22.24304	114.15746	PPL	HK	HSO	5175	3	Asia/Hong_Kong	
+12719800	Baguio Villa		22.26234	114.13364	PPL	HK	HSO	5339	157	Asia/Hong_Kong	
+12719808	Hoi Fu Court		22.31631	114.16466	PPL	HK	KYT	9540	1	Asia/Hong_Kong	
+12719809	Charming Garden		22.31382	114.1647	PPL	HK	KYT	11335	1	Asia/Hong_Kong	
+12719810	Metro Harbour		22.32447	114.16028	PPL	HK	KYT	7887	1	Asia/Hong_Kong	
+12719813	Island Harbourview		22.31842	114.15745	PPL	HK	KYT	6236	-9999	Asia/Hong_Kong	
+12719814	Sorrento		22.30641	114.16226	PPL	HK	KYT	5802	-9999	Asia/Hong_Kong	
+12719822	Ho Man Tin Estate		22.3149	114.18252	PPL	HK	KKC	12329	33	Asia/Hong_Kong	
+12719825	Hung Hom Estate		22.308	114.18929	PPL	HK	KKC	6744	2	Asia/Hong_Kong	
+12719828	Ka Wai Chuen		22.30791	114.18648	PPL	HK	KKC	6634	2	Asia/Hong_Kong	
+12719830	Laguna Verde (Estate)		22.30767	114.19288	PPL	HK	KKC	12664	-9999	Asia/Hong_Kong	
+12719831	Harbour Place		22.30323	114.18619	PPL	HK	KKC	6704	2	Asia/Hong_Kong	
+12719836	Chong Chien Court - Wyler Gardens		22.31811	114.19205	PPL	HK	KKC	6746	3	Asia/Hong_Kong	
+12719838	Kai Ching Estate		22.33289	114.20304	PPL	HK	KKC	11876	3	Asia/Hong_Kong	
+12719843	Whampoa Garden		22.30534	114.18936	PPL	HK	KKC	30038	2	Asia/Hong_Kong	
+12719844	Whampoa Estate		22.30624	114.18819	PPL	HK	KKC	6647	2	Asia/Hong_Kong	
+12719846	Sky Tower		22.3235	114.18982	PPL	HK	KKC	5678	19	Asia/Hong_Kong	
+12719847	Oi Man Estate		22.31197	114.17853	PPL	HK	KKC	17407	33	Asia/Hong_Kong	Oi Man
+12719848	Tak Long Estate		22.3302	114.20338	PPL	HK	KKC	18720	3	Asia/Hong_Kong	
+12719849	Lok Man Sun Chuen		22.3163	114.18616	PPL	HK	KKC	8696	16	Asia/Hong_Kong	
+12746516	Tin Ma Court		22.34321	114.18691	PPL	HK	KWT	6034	79	Asia/Hong_Kong	
+12746517	Chuk Yuen North Estate		22.34592	114.19197	PPL	HK	KWT	16989	44	Asia/Hong_Kong	
+12746518	Chuk Yuen South Estate		22.34457	114.19282	PPL	HK	KWT	14147	44	Asia/Hong_Kong	
+12746519	Grand View Garden		22.34132	114.20779	PPL	HK	KWT	6615	9	Asia/Hong_Kong	
+12746523	Tung Wui Estate		22.33228	114.19393	PPL	HK	KWT	5280	4	Asia/Hong_Kong	
+12746524	Tung Tau Estate		22.33212	114.19277	PPL	HK	KWT	15440	4	Asia/Hong_Kong	
+12746526	Rhythm Garden		22.33617	114.20272	PPL	HK	KWT	8980	9	Asia/Hong_Kong	
+12746528	Galaxia		22.34121	114.20218	PPL	HK	KWT	5964	9	Asia/Hong_Kong	
+12746531	Choi Hung Estate		22.33636	114.20581	PPL	HK	KWT	17817	9	Asia/Hong_Kong	
+12746532	Choi Wan Estate (I & II)		22.33337	114.21331	PPL	HK	KWT	25241	66	Asia/Hong_Kong	
+12746536	Fu Shan Estate		22.34278	114.20865	PPL	HK	KWT	5572	153	Asia/Hong_Kong	
+12746538	Upper Wong Tai Sin Estate		22.3433	114.19193	PPL	HK	KWT	12176	44	Asia/Hong_Kong	
+12746539	Lower Wong Tai Sin Estate (I & II)		22.33923	114.19441	PPL	HK	KWT	29542	10	Asia/Hong_Kong	Lower Wong Tai Sin Estate
+12746540	Kingsford Terrace		22.34031	114.21125	PPL	HK	KWT	5698	66	Asia/Hong_Kong	
+12746541	Tsz Ching Estate		22.35099	114.20056	PPL	HK	KWT	21845	290	Asia/Hong_Kong	
+12746542	Tsz Man Estate		22.34816	114.20287	PPL	HK	KWT	5936	87	Asia/Hong_Kong	
+12746543	Tsz Hong Estate		22.34747	114.20274	PPL	HK	KWT	7079	87	Asia/Hong_Kong	
+12746544	Tsui Chuk Garden		22.34639	114.18766	PPL	HK	KWT	10071	79	Asia/Hong_Kong	
+12746545	Fung Tak Estate		22.34432	114.20087	PPL	HK	KWT	12066	87	Asia/Hong_Kong	
+12746546	Lok Fu Estate		22.33719	114.18672	PPL	HK	KWT	9944	34	Asia/Hong_Kong	
+12746547	Wang Tau Hom Estate		22.34009	114.18673	PPL	HK	KWT	16794	34	Asia/Hong_Kong	
+12746548	Lung Poon Court		22.34239	114.19987	PPL	HK	KWT	6550	44	Asia/Hong_Kong	
+12747063	New Territories		22.42441	114.11095	PPLX	HK	00	3984077	231	Asia/Hong_Kong	New Territory Hong Kong|Novye Territorii|Xinjie|xin jie
+12747064	Hong Kong Island		22.26302	114.18419	PPLX	HK	00	1195529	170	Asia/Hong_Kong	Hong Kong|Ostrov Gonkong|Xianggangdao|xiang gang dao
+13308632	Kowloon City Centre		22.32979	114.18889	PPLX	HK	KKC	194290	16	Asia/Hong_Kong	Kovlun centr goroda
+13308633	Kowloon West End		22.32848	114.18514	PPLX	HK	KKC	74710	16	Asia/Hong_Kong	
+1821263	Taipa		22.15583	113.55694	PPL	MO	11875159	112051	5	Asia/Macau	Dangzai|Lin-chia-ts'un|Nossa Senhora do Carmo|Vila da Taipa|YFT|dang zi
+1821274	Macau		22.20056	113.54611	PPLC	MO	02	649335	28	Asia/Macau	Aomen|Aomin'|Au-mun|Aumwnz|Aumyn|Cidade de Macau|Cidade do Santo Nome de Deus de Macau|MFM|Ma Cao|Macao|Macaum|Makaa|Makaaw|Makao|Makaou|Makau|Makaw|Makawo|Makee|O-muong|ao men|maka|maka'o|maka'u|makao|makavu|makaw|makayw|makkavu|mkaw
+1821279	Lai Chi Van		22.11972	113.55111	PPL	MO	11875161	22125	22	Asia/Macau	Lizhiwan|Lui-Tchi-Van|Povoacao de Lai Chi Van|li zhi wan
+1821292	Luhuan		22.11806	113.55194	PPL	MO	11875161	36384	5	Asia/Macau	Coloane|Sao Francisco Xavier|lu huan|sheng fang ji tang qu
+1821294	Zhuojiacun		22.16139	113.55639	PPL	MO	11875159	24000	11	Asia/Macau	Cheoc Ca Chun|Tcheok-Ka-Tchin|Tcheok-La-Tchin|Ts'ao-chia-ts'un|zhuo jia cun
+13527317	Sé	Se	22.19089	113.54733	PPLA2	MO		52200	1	Asia/Macau	Da Tangqu|da tang qu

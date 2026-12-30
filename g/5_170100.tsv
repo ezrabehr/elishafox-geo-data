@@ -1,0 +1,964 @@
+BD	5851	Gosaibari	Rājshāhi Division	83	Bogra	25.0021	88.7189	4
+BD	6550	Nitpur	Rājshāhi Division	83	Naogaon	25.0285	88.4611	4
+BD	6551	Porsa	Rājshāhi Division	83	Naogaon	25.0285	88.4611	4
+BD	6552	Panguria	Rājshāhi Division	83	Naogaon	25.0285	88.4611	1
+BD	6560	Sapahar	Rājshāhi Division	83	Naogaon	25.1198	88.6013	4
+BD	6561	Moduhil	Rājshāhi Division	83	Naogaon	25.1198	88.6013	1
+BD	5210	Biral	Rangpur Division	87	Dinajpur	25.6252	88.5595	4
+BD	5216	Setabganj	Rangpur Division	87	Dinajpur	25.6252	88.5595	1
+BD	5220	Birganj	Rangpur Division	87	Dinajpur	25.8623	88.654	4
+BD	5226	Maharajganj	Rangpur Division	87	Dinajpur	25.8623	88.654	1
+BD	5230	Khansama	Rangpur Division	87	Dinajpur	25.9248	88.7307	4
+BD	5231	Pakarhat	Rangpur Division	87	Dinajpur	25.9248	88.7307	1
+BD	5000	Panchagar Sadar	Rangpur Division	87	Panchagarh	26.0631	88.6224	1
+BD	5010	Boda	Rangpur Division	87	Panchagarh	26.1998	88.5552	4
+BD	5020	Dabiganj	Rangpur Division	87	Panchagarh	26.0631	88.6224	1
+BD	5100	Thakurgaon Sadar	Rangpur Division	87	Thakurgaon	25.9152	88.1013	1
+BD	5101	Thakurgaon Road	Rangpur Division	87	Thakurgaon	25.9152	88.1013	1
+BD	5102	Shibganj	Rangpur Division	87	Thakurgaon	25.9152	88.1013	1
+BD	5103	Ruhia	Rangpur Division	87	Thakurgaon	25.9152	88.1013	4
+BD	5110	Pirganj	Rangpur Division	87	Thakurgaon	25.8559	88.3594	4
+BD	5120	Rani Sankail	Rangpur Division	87	Thakurgaon	25.9801	88.2645	1
+BD	5121	Nekmarad	Rangpur Division	87	Thakurgaon	25.9801	88.2645	4
+BD	5130	Jibanpur	Rangpur Division	87	Thakurgaon	25.8132	88.1372	4
+BD	5140	Baliadangi	Rangpur Division	87	Thakurgaon	26.0866	88.278	4
+BD	5141	Lahiri	Rangpur Division	87	Thakurgaon	26.1456	88.2941	4
+IN	733121	Durgapur	West Bengal	28	North Dinajpur	25.5287	88.1506	4
+IN	733123	Keotal	West Bengal	28	North Dinajpur	25.881	88.1583	1
+IN	733123	Tenohari	West Bengal	28	North Dinajpur	25.881	88.1583	1
+IN	733123	Debinagar	West Bengal	28	North Dinajpur	25.881	88.1583	1
+IN	733123	Hatia	West Bengal	28	North Dinajpur	25.881	88.1583	1
+IN	733123	Gorahar	West Bengal	28	North Dinajpur	25.881	88.1583	1
+IN	733123	Birghai	West Bengal	28	North Dinajpur	25.881	88.1583	1
+IN	733123	Bariol	West Bengal	28	North Dinajpur	25.881	88.1583	1
+IN	733123	Paschim Manoharpur	West Bengal	28	North Dinajpur	25.881	88.1583	1
+IN	733123	Rupahar	West Bengal	28	North Dinajpur	25.881	88.1583	1
+IN	733123	Ital	West Bengal	28	North Dinajpur	25.881	88.1583	1
+IN	733125	Balihara	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733125	Sandhiya	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733128	Patirajpur	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733128	Baidara	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733128	Chavote	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733128	Joyhat	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733128	Tilna	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733128	Radhanagar	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733128	Nomunia	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733128	Gulandar	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733128	Kapasia	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733128	Marnai	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733128	Chhayghara	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733128	Itahar	West Bengal	28	North Dinajpur	25.4525	88.1733	4
+IN	733128	Churaman	West Bengal	28	North Dinajpur	25.4303	88.1064	4
+IN	733129	Puria	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Radhikapur	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Raghunathpur	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Faridpur	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733129	Madhabpur	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733129	Baghan	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Malgaon	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Kaliyaganj Collegepara	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Krishnabati	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Bhanail	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Tungail Bilpara	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Bhelai	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Tamchari Mathbari	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Mudafat	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Tarangapur	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Manoharpur	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733129	Kunor	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Dalimgaon	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Dhankoil Hat	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Kaliyaganj	West Bengal	28	North Dinajpur	25.6344	88.3266	4
+IN	733129	Akhanagar	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733129	Mahendraganj (North Dinajpur)	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733130	Hemtabad	West Bengal	28	North Dinajpur	25.6771	88.2228	4
+IN	733130	Karnojora	West Bengal	28	North Dinajpur	25.6771	88.2228	3
+IN	733130	Mirual	West Bengal	28	North Dinajpur	25.6771	88.2228	3
+IN	733130	Dadhikotbari	West Bengal	28	North Dinajpur	25.6771	88.2228	3
+IN	733132	Majhihar	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733132	Fatepur Hat	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Raiganj Bandar	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Khalshi	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Bilashpur	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Baharail	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Lohanda	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Taherpur	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Sudarshanpur	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Subhashganj	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Rashbehari Market	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Raipur	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Panishalahat	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Mohanbati	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Industrial Market	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Bhogram	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Bhitiar	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Bangalbari	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Bahin	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Madhupur Barduari	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Sasan	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733134	Harigram	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733134	Raiganj Town	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733134	Bamangram	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733143	Bhupalpur	West Bengal	28	North Dinajpur	25.5373	88.1548	4
+IN	733143	Sonapur	West Bengal	28	North Dinajpur	25.9889	87.8419	4
+IN	733143	Paraharipur	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733143	Kamlai	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733143	Parergram	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733143	Hatgachhi	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733143	Hasua Samadhimath	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733143	Durlavpur	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733143	Parbatipur	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733143	Bhagnail	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733143	Bekidanga	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733156	Bharatpur	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733156	Bindole	West Bengal	28	North Dinajpur	25.7707	88.1834	4
+IN	733201	Andharia	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733201	Patnaur	West Bengal	28	North Dinajpur	25.8583	87.9087	4
+IN	733201	Dalkhola	West Bengal	28	North Dinajpur	25.876	87.839	4
+IN	733201	Shikarpur	West Bengal	28	North Dinajpur	25.9084	87.8538	4
+IN	733201	Jagadishpur	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733201	Maheshpur	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733201	Bazargaon	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733201	Khurka	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733201	Magnavita	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733201	Rashokhowahat	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733201	Sripur	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733201	Lalganj	West Bengal	28	North Dinajpur	25.9307	87.9232	4
+IN	733207	Gharugachh	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Asharubasti	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Chargharia	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Khunia	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Manikpur	West Bengal	28	North Dinajpur	25.7574	87.9919	4
+IN	733207	Narayanpur	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733207	Daspara	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733207	Chandanidanga	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Kuchilagoan	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Sujali	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Lakshipur	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Molani	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Bhaispitta	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Debijhora	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Kaimari	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Dighabanahat	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733207	Gendagachh	West Bengal	28	North Dinajpur	25.577	88.0713	3
+IN	733208	Panjipara	West Bengal	28	North Dinajpur	26.1371	88.021	4
+IN	733208	Thakurbari	West Bengal	28	North Dinajpur	26.0475	87.9347	4
+IN	733208	Tarial	West Bengal	28	North Dinajpur	25.974	87.9658	4
+IN	733208	Gohara	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733208	Khikirtola	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733208	Amalia	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733208	Sakuntala	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733208	Chakulia Hat	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733208	Baidyanandapur	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733208	Bhebra	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733208	Chapore	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733208	Pokhoria	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733208	Ikarchala	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733208	Kaniabhita	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733208	Goalgoan	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733208	Nando	West Bengal	28	North Dinajpur	26.0528	87.9738	3
+IN	733209	Nizampur	West Bengal	28	North Dinajpur	26.017	87.9001	4
+IN	733209	Galia	West Bengal	28	North Dinajpur	25.9662	87.9066	4
+IN	733209	Bagdob	West Bengal	28	North Dinajpur	25.9863	87.8867	4
+IN	733209	Hatwar	West Bengal	28	North Dinajpur	26.0557	87.8966	4
+IN	733209	Kanki	West Bengal	28	North Dinajpur	26.0183	87.8705	4
+IN	733209	Bharna	West Bengal	28	North Dinajpur	26.0297	87.9179	4
+IN	733209	Simalia	West Bengal	28	North Dinajpur	26.0081	87.8727	4
+IN	733209	Surjapur	West Bengal	28	North Dinajpur	25.9356	87.8533	4
+IN	733209	Monora	West Bengal	28	North Dinajpur	26.0021	87.888	3
+IN	733209	Sayedpur Bhamantali	West Bengal	28	North Dinajpur	26.0021	87.888	3
+IN	733209	Majlishpur	West Bengal	28	North Dinajpur	26.0021	87.888	3
+IN	733209	Asuragarh	West Bengal	28	North Dinajpur	26.0021	87.888	3
+IN	733209	Hassan	West Bengal	28	North Dinajpur	26.0021	87.888	3
+IN	733210	Jharbari	West Bengal	28	North Dinajpur	25.7918	87.9267	4
+IN	733210	Sahapur	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733210	Bahar	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733210	Goalpokher	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Bhendabari	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Malkunda	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Barbilla	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Solpara	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Betna	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Baramajlishpur	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Debiganj	West Bengal	28	North Dinajpur	25.881	88.1583	4
+IN	733210	Hatkholasahapur	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Bhabanbari	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Khagore	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Goalin	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Goti	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Goagaon	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Lalkuri	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Kichaktola	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Gendabari	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733210	Dehar	West Bengal	28	North Dinajpur	25.881	88.1583	3
+IN	733215	Doarin	West Bengal	28	North Dinajpur	25.8075	87.9768	4
+IN	733215	Madargachhi	West Bengal	28	North Dinajpur	25.8554	87.9485	4
+IN	733215	Tungidighi	West Bengal	28	North Dinajpur	25.7836	87.9327	4
+IN	733215	Karandighi	West Bengal	28	North Dinajpur	25.8088	87.932	4
+IN	733215	Kamartore	West Bengal	28	North Dinajpur	25.7973	87.957	3
+IN	733215	Sawdhan	West Bengal	28	North Dinajpur	25.7973	87.957	3
+IN	733215	Domohana	West Bengal	28	North Dinajpur	25.7973	87.957	3
+IN	733215	Altapur	West Bengal	28	North Dinajpur	25.7315	87.9951	4
+IN	732101	Malda H.O	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732101	Netaji Subhas Road	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732101	Sarbamangalapally	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732101	Rabindra Avenue	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732101	Fulbari (Malda)	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732101	District School Board (Malda)	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732101	Bansbari	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732101	Baluchar	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732101	Rathbari	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732101	Mirchak	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732101	Malda Court	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732102	Maharajpur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732102	Rajapur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732102	Pirganj	West Bengal	28	Malda	25.4822	87.8715	4
+IN	732102	Haripur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732102	Raninagar	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732102	Kutubsahar	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732102	Bairachhi	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732102	Katlamari	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732102	Mahakalbona	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732102	Sambalpur Tal	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732102	Koilabad	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732102	Maliha	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732102	Kutubganj	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732102	Rajadighi	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732102	Kadamtali	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732102	Kumarga R.S.	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732102	Dakshin Alinagar	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732102	Jhaljhalia Railway Colony	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732103	Kajigram Chandipur	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732103	Kanchantar	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732103	Kamalabari	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732103	Rajbati Ramnagar	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732103	Mukdumpur	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732103	Fulbari	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732103	Gour	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732121	Gandhinagar	West Bengal	28	Malda	25.0741	87.9359	1
+IN	732121	Sirshi	West Bengal	28	Malda	25.0741	87.9359	1
+IN	732121	Aiho	West Bengal	28	Malda	25.0741	87.9359	1
+IN	732121	Mahadevpur	West Bengal	28	Malda	25.0741	87.9359	1
+IN	732121	Gouramari	West Bengal	28	Malda	25.0741	87.9359	1
+IN	732122	Kotalpur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732122	Habibpur	West Bengal	28	Malda	25.0072	88.2899	4
+IN	732122	Agra Harishchandrapur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732122	Kanturka	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732122	Jagjibanpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732122	Bulbulchadi	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732122	Singabad	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732122	Gopalpurhat	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732122	Kendpukur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732122	Khoribari	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732122	Manikora	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732122	Nakail	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732123	Debiganj	West Bengal	28	Malda	25.4192	87.9739	4
+IN	732123	Malatipur	West Bengal	28	Malda	25.3342	88.0159	4
+IN	732123	Sadarpur	West Bengal	28	Malda	25.3701	87.9716	4
+IN	732123	Ismailpur	West Bengal	28	Malda	25.3901	87.9896	3
+IN	732123	Singhia	West Bengal	28	Malda	25.3901	87.9896	3
+IN	732123	Serpur Mukdumpur	West Bengal	28	Malda	25.3901	87.9896	3
+IN	732123	Paraninagar	West Bengal	28	Malda	25.3901	87.9896	3
+IN	732123	Mallikpara	West Bengal	28	Malda	25.3901	87.9896	3
+IN	732123	Malikan	West Bengal	28	Malda	25.3901	87.9896	3
+IN	732123	Jagannathpur Maltola	West Bengal	28	Malda	25.3901	87.9896	3
+IN	732123	Ishadpur	West Bengal	28	Malda	25.3901	87.9896	3
+IN	732123	Hazarat Jalalpur	West Bengal	28	Malda	25.3901	87.9896	3
+IN	732123	Birosthali	West Bengal	28	Malda	25.3901	87.9896	3
+IN	732123	Bhingole	West Bengal	28	Malda	25.3901	87.9896	3
+IN	732123	Arbora	West Bengal	28	Malda	25.3901	87.9896	3
+IN	732123	Hatinda	West Bengal	28	Malda	25.4217	87.9847	4
+IN	732123	Rasulpur	West Bengal	28	Malda	25.4006	87.9745	4
+IN	732123	Chanchal	West Bengal	28	Malda	25.3949	88.0167	4
+IN	732124	Hatimari	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Mudapur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Parail	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Dhaoel	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Katikandar	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Katna	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Molladighi	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Panchpara	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Deotala	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Salaidanga	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Bagsarai	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Badnagra	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Taherpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Babupur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Akalpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Ahora	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Mayna	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732124	Arjunpur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732124	Malipara	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732124	Lakshmipur	West Bengal	28	Malda	25.4986	87.9199	4
+IN	732124	Khanta	West Bengal	28	Malda	25.4191	87.8505	4
+IN	732124	Shivajinagar	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Ichahar	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732124	Gajol	West Bengal	28	Malda	25.2131	88.1936	4
+IN	732125	Pipla	West Bengal	28	Malda	25.4339	87.8784	4
+IN	732125	Mahendrapur	West Bengal	28	Malda	25.4226	87.9036	4
+IN	732125	Sultannagar	West Bengal	28	Malda	25.4471	87.8601	4
+IN	732125	Dhangara	West Bengal	28	Malda	25.2964	87.9145	4
+IN	732125	Harishchandrapur	West Bengal	28	Malda	25.4179	87.8819	4
+IN	732125	Talgachhi	West Bengal	28	Malda	25.337	87.8945	4
+IN	732125	Kariali	West Bengal	28	Malda	25.3369	87.9118	4
+IN	732125	Daulatnagar	West Bengal	28	Malda	25.3095	87.8344	4
+IN	732125	Harishchandrapur Bazar	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Talgramhat	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Fatehpur	West Bengal	28	Malda	25.2974	87.8609	4
+IN	732125	Jagannathpur	West Bengal	28	Malda	25.321	87.8762	4
+IN	732125	Sambalpur	West Bengal	28	Malda	25.2585	87.8609	4
+IN	732125	Hardamnagar	West Bengal	28	Malda	25.3486	87.8676	4
+IN	732125	Dahua	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Mahanandatola	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Baghua	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	New Sadlichak	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Maniknagar	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Bansdol Daulatpur	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Barduary	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Miahat	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Milangarh	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Talbangrua	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Bhaluka Bazar	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Harishchandrapur Bazar	West Bengal	28	Malda	25.3579	87.8677	3
+IN	732125	Talsur	West Bengal	28	Malda	25.3674	87.8421	4
+IN	732125	Khopakati	West Bengal	28	Malda	25.3817	87.7735	4
+IN	732125	Malior	West Bengal	28	Malda	25.3922	87.8549	4
+IN	732126	Kharba	West Bengal	28	Malda	25.426	88.0689	4
+IN	732126	Santoshpur	West Bengal	28	Malda	25.4058	87.9036	4
+IN	732126	Goalpara	West Bengal	28	Malda	25.3099	88.0876	4
+IN	732126	Motiharpur	West Bengal	28	Malda	25.1664	87.9767	3
+IN	732126	Bheba	West Bengal	28	Malda	25.1664	87.9767	3
+IN	732126	Chandrapara	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732126	Noorganj	West Bengal	28	Malda	25.1664	87.9767	3
+IN	732126	Kushmai	West Bengal	28	Malda	25.1664	87.9767	3
+IN	732126	Naikanda	West Bengal	28	Malda	25.1664	87.9767	3
+IN	732126	Mulaibari	West Bengal	28	Malda	25.1664	87.9767	3
+IN	732126	Kaligaon	West Bengal	28	Malda	25.1664	87.9767	3
+IN	732126	Galimpur	West Bengal	28	Malda	25.1664	87.9767	3
+IN	732127	Gurutola	West Bengal	28	Malda	25.0741	87.9359	1
+IN	732127	Charbabupur	West Bengal	28	Malda	25.0741	87.9359	1
+IN	732127	Chamagram	West Bengal	28	Malda	25.0741	87.9359	1
+IN	732127	Palgachhi	West Bengal	28	Malda	25.0741	87.9359	1
+IN	732127	Khejuriaghat	West Bengal	28	Malda	25.0741	87.9359	1
+IN	732128	Dhumadighi	West Bengal	28	Malda	25.0795	88.1462	3
+IN	732128	Balia Nawabganj	West Bengal	28	Malda	25.0795	88.1462	3
+IN	732128	Barkol	West Bengal	28	Malda	25.0795	88.1462	3
+IN	732128	Magurai	West Bengal	28	Malda	25.0795	88.1462	3
+IN	732128	Alal	West Bengal	28	Malda	25.0795	88.1462	3
+IN	732128	Budhia	West Bengal	28	Malda	25.0795	88.1462	3
+IN	732128	Arapur	West Bengal	28	Malda	25.0795	88.1462	3
+IN	732128	Jote Basanta	West Bengal	28	Malda	25.0795	88.1462	3
+IN	732128	Jharpukhuria	West Bengal	28	Malda	25.0795	88.1462	3
+IN	732128	Harkharkha	West Bengal	28	Malda	25.0795	88.1462	3
+IN	732128	Old Malda	West Bengal	28	Malda	25.0795	88.1462	4
+IN	732128	Adina Station	West Bengal	28	Malda	25.0795	88.1462	3
+IN	732138	Ahil	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Binodpur	West Bengal	28	Malda	25.2576	87.9852	4
+IN	732138	Dighalbar	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Khutadaha	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Asrafpur	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Araji Jalsa	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Rahutara	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Kamaldanga	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Jagdala	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Dharmadanga	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Bamongola	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Parbatidanga	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Purba Ranipur	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Masheshpur	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Sapmari	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Pannapur	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Dalla Madhyapara	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Pakuahat	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Dohil	West Bengal	28	Malda	25.2576	87.9852	3
+IN	732138	Patul	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732139	Sonarai	West Bengal	28	Malda	25.3372	87.9794	4
+IN	732139	Sripur	West Bengal	28	Malda	25.3699	87.874	4
+IN	732139	Karbona	West Bengal	28	Malda	25.3249	87.9524	3
+IN	732139	Kashimpur	West Bengal	28	Malda	25.3249	87.9524	3
+IN	732139	Baldiapukur	West Bengal	28	Malda	25.3249	87.9524	3
+IN	732139	Damaipur	West Bengal	28	Malda	25.3249	87.9524	3
+IN	732139	Batna	West Bengal	28	Malda	25.3249	87.9524	3
+IN	732139	Bhado	West Bengal	28	Malda	25.3249	87.9524	3
+IN	732139	Chandmoni	West Bengal	28	Malda	25.3249	87.9524	3
+IN	732139	Chorolmoni	West Bengal	28	Malda	25.3249	87.9524	3
+IN	732139	Gangadevi	West Bengal	28	Malda	25.3249	87.9524	3
+IN	732139	Amarsinghi	West Bengal	28	Malda	25.3249	87.9524	3
+IN	732139	Samsi	West Bengal	28	Malda	25.3249	87.9524	3
+IN	732139	Jitarpur	West Bengal	28	Malda	25.3153	87.9671	4
+IN	732139	Kandaran	West Bengal	28	Malda	25.2773	87.9892	4
+IN	732140	Jabra	West Bengal	28	Malda	25.436	87.932	4
+IN	732140	Bangrua	West Bengal	28	Malda	25.3415	87.853	4
+IN	732140	Ramsimul	West Bengal	28	Malda	25.4863	87.9174	4
+IN	732140	Boroi	West Bengal	28	Malda	25.2142	87.8895	3
+IN	732140	Bhatolchandipur	West Bengal	28	Malda	25.2142	87.8895	3
+IN	732140	Kushida	West Bengal	28	Malda	25.2142	87.8895	3
+IN	732140	Bishanpur	West Bengal	28	Malda	25.2142	87.8895	3
+IN	732140	Paro	West Bengal	28	Malda	25.4511	87.9426	4
+IN	732140	Chandipur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732140	Tulsihatta	West Bengal	28	Malda	25.2142	87.8895	3
+IN	732141	Narayanpur (Malda)	West Bengal	28	Malda	25.4076	87.8574	4
+IN	732141	Popra	West Bengal	28	Malda	25.4076	87.8574	3
+IN	732141	Jatradanga	West Bengal	28	Malda	25.4076	87.8574	3
+IN	732142	Madhaipur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732142	Bachamari	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732142	Nageswarpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732142	Mangalbari	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732142	Sahapur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732143	Arapur	West Bengal	28	Malda	25.0056	87.9102	1
+IN	732144	Kotwali (Malda)	West Bengal	28	Malda	25.0056	87.9102	1
+IN	732147	Bamangola	West Bengal	28	Malda	25.1833	88.2667	4
+IN	732150	Kharba	West Bengal	28	Malda	25.426	88.0689	4
+IN	732201	Bahadurpur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732201	Alinagar	West Bengal	28	Malda	25.4514	87.8886	4
+IN	732201	Sahabazpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Duisatabighi	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Uttar Dariapur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Sukdevpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Shersahi	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Purba Bahadurpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Nabinagar	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Nayagram	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732201	Rajnagar	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732201	Sabdalpur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732201	Joyenpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Jotparam	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Dallugram	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Dakshin Lakshmipur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Charianantapur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Baliadanga	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Bholaichak	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Haruchak	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Golapganj	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Shashani	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Alipur	West Bengal	28	Malda	25.418	87.9168	4
+IN	732201	Khaschandpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732201	Ramnagar	West Bengal	28	Malda	25.4155	87.8604	4
+IN	732201	Sultanganj	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732202	Manikchak	West Bengal	28	Malda	25.0775	87.8999	4
+IN	732202	Enayetpur	West Bengal	28	Malda	25.0783	87.9347	4
+IN	732202	Dallutola	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732202	Dharampur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732202	Rahimpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732202	Purbasaidpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732202	Janakiramtola	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732202	Mohana	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732202	Chowki Mirdadpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732203	Nurpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732203	Nazirpur	West Bengal	28	Malda	25.4031	87.8175	4
+IN	732203	Bakdukra Anantalalpur	West Bengal	28	Malda	25.4031	87.8175	3
+IN	732203	Lalbathani	West Bengal	28	Malda	25.4031	87.8175	3
+IN	732203	Mathurapur (Malda)	West Bengal	28	Malda	25.4031	87.8175	3
+IN	732203	Noaborar Jaigir	West Bengal	28	Malda	25.4031	87.8175	3
+IN	732203	Suksena	West Bengal	28	Malda	25.4031	87.8175	3
+IN	732203	Khairtola	West Bengal	28	Malda	25.4031	87.8175	3
+IN	732203	Sukdevtola	West Bengal	28	Malda	25.4031	87.8175	3
+IN	732203	Uttar Chandipur	West Bengal	28	Malda	25.4031	87.8175	3
+IN	732203	Bhutni	West Bengal	28	Malda	25.4031	87.8175	3
+IN	732204	Mirjatpur	West Bengal	28	Malda	25.1382	87.989	3
+IN	732204	Brahmangram	West Bengal	28	Malda	25.1382	87.989	3
+IN	732204	Goraksha	West Bengal	28	Malda	25.1382	87.989	3
+IN	732204	Ekborna	West Bengal	28	Malda	25.1382	87.989	3
+IN	732204	Khoilsona	West Bengal	28	Malda	25.1382	87.989	3
+IN	732204	Pukhuria	West Bengal	28	Malda	25.1419	88.0166	4
+IN	732204	Araidanga	West Bengal	28	Malda	25.1228	87.9837	4
+IN	732204	Paranpur	West Bengal	28	Malda	25.15	87.9667	4
+IN	732205	Ratua	West Bengal	28	Malda	25.2038	87.9268	4
+IN	732205	Balupur	West Bengal	28	Malda	25.2569	87.8985	4
+IN	732205	Kahala	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732205	Debipur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732205	Banikantatala	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732205	Bilaimari	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732205	Baharal	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732205	Bahirkap	West Bengal	28	Malda	25.2546	87.9255	4
+IN	732205	Laskarpur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732205	Kamalpur	West Bengal	28	Malda	25.4718	87.9235	4
+IN	732206	Jalalpur	West Bengal	28	Malda	25.3854	87.8656	4
+IN	732206	Sujapur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732207	Damodartola	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732207	Meherapur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732207	Bangitola	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732207	Hamidpur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732207	Uttar Lakshmipur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732207	Jugaltola	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732207	Khaskol Chandipur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732207	Sripur Colony	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732207	Jotgopal Kagmari	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732207	Jagannathpur Rathbari	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732207	Gangaprasad	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732207	Debipur Achintala	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732207	Birampur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732207	Jitnagar	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732208	Atgama	West Bengal	28	Malda	25.0362	88.0045	4
+IN	732208	Sattari	West Bengal	28	Malda	25.0362	88.0045	3
+IN	732208	Amrity	West Bengal	28	Malda	25.0362	88.0045	3
+IN	732208	Nagharia	West Bengal	28	Malda	25.0362	88.0045	3
+IN	732208	Madapur	West Bengal	28	Malda	25.0362	88.0045	3
+IN	732208	Niamatpur	West Bengal	28	Malda	25.0362	88.0045	3
+IN	732208	Phulbaria	West Bengal	28	Malda	25.0362	88.0045	3
+IN	732208	Koklamari	West Bengal	28	Malda	25.0362	88.0045	3
+IN	732209	Bhabanipur	West Bengal	28	Malda	25.3081	87.9346	4
+IN	732209	K.B Jhowbona	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732209	Sahabattola	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732209	Sovanagar	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732209	Pirpur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732209	Gopalpur	West Bengal	28	Malda	25.2924	87.9547	4
+IN	732209	Milki	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732210	Bedrabad	West Bengal	28	Malda	25.0096	87.9497	3
+IN	732210	Chakbahadurpur	West Bengal	28	Malda	25.0096	87.9497	3
+IN	732210	Char Sujapur Mandai	West Bengal	28	Malda	25.0096	87.9497	3
+IN	732210	Nandalalpur	West Bengal	28	Malda	25.0096	87.9497	3
+IN	732210	Bhgabanpur	West Bengal	28	Malda	25.0096	87.9497	3
+IN	732210	Lakshmipur	West Bengal	28	Malda	25.4986	87.9199	4
+IN	732210	Krishnapur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732211	Milki	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732212	Jadupur	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732213	Pukhuria	West Bengal	28	Malda	25.1419	88.0166	4
+IN	732214	Araidanga	West Bengal	28	Malda	25.1228	87.9837	4
+IN	732215	Pubarun	West Bengal	28	Malda	25.1367	88.0923	1
+IN	732216	Umakantatola	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732216	Srirampur	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732216	Akandabaria	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732216	Jaluabadhal Mallikpara	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732216	South Kadamtala	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732216	Uttar Mahadipur	West Bengal	28	Malda	25.1367	88.0923	3
+IN	732216	Nawada	West Bengal	28	Malda	25.1367	88.0923	4
+IN	732216	Kadamtala	West Bengal	28	Malda	25.1367	88.0923	4
+IN	733124	Nalagola	West Bengal	28	Malda	25.1367	88.0923	3
+IN	733124	Madnabati	West Bengal	28	Malda	25.1367	88.0923	3
+IN	733124	Dobakhokshan	West Bengal	28	Malda	25.1367	88.0923	3
+IN	733142	Kupadaha	West Bengal	28	Malda	25.1367	88.0923	1
+IN	733142	Chaksukdebpur	West Bengal	28	Malda	25.1367	88.0923	1
+IN	735216	Promodnagar	West Bengal	28	Alipurduar	25.4514	87.8886	3
+IN	735216	Nabanagar	West Bengal	28	Alipurduar	25.4514	87.8886	3
+IN	735216	Jateswar	West Bengal	28	Alipurduar	25.4514	87.8886	3
+IN	735216	Alinagar	West Bengal	28	Alipurduar	25.4514	87.8886	4
+IN	736201	Hatipotha	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736201	Kartick Chowpathi	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736201	Kaijali Basti	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736201	Raidak	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736201	Chuniajhora	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736203	Kumargramduar	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736203	Hemaguri	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736203	Barodaldali	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736203	Pukurgram	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736204	Dakshin Kamsinggram	West Bengal	28	Alipurduar	25.0549	87.767	3
+IN	736204	Dakshin Chakoaksheti	West Bengal	28	Alipurduar	25.0549	87.767	3
+IN	736204	Jaldapara	West Bengal	28	Alipurduar	25.0549	87.767	3
+IN	736204	Jogendranagar	West Bengal	28	Alipurduar	25.0549	87.767	3
+IN	736204	Kalabaria	West Bengal	28	Alipurduar	25.0549	87.767	3
+IN	736204	Uttar Simlabari	West Bengal	28	Alipurduar	25.0549	87.767	3
+IN	736204	Silbarihat	West Bengal	28	Alipurduar	25.0549	87.767	3
+IN	736204	Sidhabari	West Bengal	28	Alipurduar	25.0549	87.767	3
+IN	736204	Salkumarhat	West Bengal	28	Alipurduar	25.0549	87.767	3
+IN	736204	Nathuatari	West Bengal	28	Alipurduar	25.0549	87.767	3
+IN	736204	Mathurabagan	West Bengal	28	Alipurduar	25.0549	87.767	3
+IN	736204	Sonapur	West Bengal	28	Alipurduar	25.9889	87.8419	4
+IN	736205	New Lands	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736208	Bindibara	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736208	Dakshin Dhalkar	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736208	Bhelukdabri	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736208	Jasodanga	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736208	Tatpara	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736208	Uttar Sibkhata.	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736208	Salsalabari	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	736208	Majidkhana	West Bengal	28	Alipurduar	25.5088	88.582	1
+IN	713333	Sitalpur	West Bengal	28	Paschim Bardhaman	25.3555	87.9106	4
+IN	713359	Old Sitarampur	West Bengal	28	Paschim Bardhaman	25.1954	87.5673	3
+IN	713359	Raghunathchak	West Bengal	28	Paschim Bardhaman	25.1954	87.5673	3
+IN	713359	Samdi	West Bengal	28	Paschim Bardhaman	25.1954	87.5673	3
+IN	713359	Baradhemo	West Bengal	28	Paschim Bardhaman	25.1954	87.5673	3
+IN	713359	Ethora	West Bengal	28	Paschim Bardhaman	25.1954	87.5673	3
+IN	713359	Bejdih	West Bengal	28	Paschim Bardhaman	25.1954	87.5673	3
+IN	713359	Aldihi	West Bengal	28	Paschim Bardhaman	25.1954	87.5673	3
+IN	713359	Lalganj	West Bengal	28	Paschim Bardhaman	25.9307	87.9232	4
+IN	713359	Neamatpur	West Bengal	28	Paschim Bardhaman	25.9348	87.8936	4
+IN	733102	Radhanagar	West Bengal	28	South Dinajpur	25.4223	87.8808	4
+IN	733103	Amritakhanda Hat	West Bengal	28	South Dinajpur	25.3266	87.858	3
+IN	733103	BaraRaghunathpur	West Bengal	28	South Dinajpur	25.3266	87.858	3
+IN	733103	Khidirpur	West Bengal	28	South Dinajpur	25.3266	87.858	4
+IN	733103	Sarangram	West Bengal	28	South Dinajpur	25.3266	87.858	3
+IN	733103	Amrail	West Bengal	28	South Dinajpur	25.3266	87.858	3
+IN	733103	Beltala Park	West Bengal	28	South Dinajpur	25.3266	87.858	3
+IN	733103	Nunail	West Bengal	28	South Dinajpur	25.3266	87.858	3
+IN	733103	Bedoypur	West Bengal	28	South Dinajpur	25.3266	87.858	3
+IN	733103	Dakshin Shibrampur	West Bengal	28	South Dinajpur	25.3266	87.858	3
+IN	733103	Birohini	West Bengal	28	South Dinajpur	25.3266	87.858	3
+IN	733103	Bijoyshree	West Bengal	28	South Dinajpur	25.3266	87.858	3
+IN	733121	Cheragipara	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733121	Nilgambhir	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733121	Kushkari	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733121	Badalpur	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733121	Joredighi	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733121	Buniadpur	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733121	Sihole	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733121	Sudarshannagar	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733121	Karkha	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733121	Kalikamora	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733121	Karai	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733121	Dikul	West Bengal	28	South Dinajpur	25.5027	88.4973	4
+IN	733121	Mahipal	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733121	Banshihari	West Bengal	28	South Dinajpur	25.0576	88.1934	3
+IN	733124	Belbari	West Bengal	28	South Dinajpur	26.233	87.9402	4
+IN	733124	Gangarampur	West Bengal	28	South Dinajpur	25.4014	88.5298	4
+IN	733124	Sukdebpur	West Bengal	28	South Dinajpur	25.4547	88.5088	4
+IN	733127	Tapan	West Bengal	28	South Dinajpur	25.3065	88.5708	4
+IN	733128	Kalaibari	West Bengal	28	South Dinajpur	25.1858	88.0369	3
+IN	733128	Baragarm	West Bengal	28	South Dinajpur	25.1858	88.0369	3
+IN	733132	Nahit	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Uttar Karanji	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Uttar Para	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Sibkrishnapur	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Sahapur Jharbari	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Parameshwarpur	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Manikore	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Dehaband	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Chousa	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Berail	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Basoil	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Arajipanishalahat	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Sarala	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Kushmandi	West Bengal	28	South Dinajpur	25.5259	88.3651	4
+IN	733132	Aminpur	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733132	Usha Haranhat	West Bengal	28	South Dinajpur	25.5259	88.3651	3
+IN	733133	Nazirpur	West Bengal	28	South Dinajpur	25.4031	87.8175	4
+IN	854311	Chirah	Bihar	34	Araria	26.0966	87.576	4
+IN	854311	Kakan	Bihar	34	Araria	26.1509	87.5674	4
+IN	854311	Bagdahara	Bihar	34	Araria	26.1274	87.5756	4
+IN	854311	Araria	Bihar	34	Araria	26.1493	87.5132	4
+IN	854312	Mohani	Bihar	34	Araria	26.1261	87.609	4
+IN	854325	Chainpur	Bihar	34	Araria	26.047	87.5617	4
+IN	854325	Masuria	Bihar	34	Araria	26.0232	87.5639	4
+IN	854329	Bara Ishambara	Bihar	34	Araria	26.1803	87.5504	3
+IN	854329	Sonadarhat	Bihar	34	Araria	26.1803	87.5504	3
+IN	854329	Mainahat	Bihar	34	Araria	26.1803	87.5504	3
+IN	854329	Kurshail	Bihar	34	Araria	26.1803	87.5504	3
+IN	854329	Kessara	Bihar	34	Araria	26.1803	87.5504	3
+IN	854329	Jokihat	Bihar	34	Araria	26.1803	87.5504	3
+IN	854329	Chakiahat	Bihar	34	Araria	26.1803	87.5504	3
+IN	854329	Bihari	Bihar	34	Araria	26.1803	87.5504	3
+IN	854329	Patharbari	Bihar	34	Araria	26.1803	87.5504	3
+IN	854329	Tarbi	Bihar	34	Araria	26.1818	87.6465	4
+IN	854329	Baharbari	Bihar	34	Araria	26.1177	87.6536	4
+IN	854333	Kujri	Bihar	34	Araria	26.2392	87.6366	4
+IN	854333	Madanpur (Araria)	Bihar	34	Araria	26.2103	87.5141	4
+IN	855107	Natuapara	Bihar	34	Kishanganj	26.1136	87.7319	4
+IN	855107	Chakalaghat	Bihar	34	Kishanganj	26.0346	87.8325	3
+IN	855107	Kishanganj	Bihar	34	Kishanganj	26.1022	87.9553	4
+IN	855107	Altahat	Bihar	34	Kishanganj	26.0346	87.8325	3
+IN	855107	Kanalyabarihat	Bihar	34	Kishanganj	26.0346	87.8325	3
+IN	855107	Dhusmalhat	Bihar	34	Kishanganj	26.0346	87.8325	3
+IN	855107	G.M.Bathna	Bihar	34	Kishanganj	26.0346	87.8325	3
+IN	855107	Kansibarihat	Bihar	34	Kishanganj	26.0346	87.8325	3
+IN	855107	Kharudah	Bihar	34	Kishanganj	26.0346	87.8325	3
+IN	855107	Patkoihat	Bihar	34	Kishanganj	26.0346	87.8325	3
+IN	855107	Piyajee	Bihar	34	Kishanganj	26.0346	87.8325	3
+IN	855107	Toesa	Bihar	34	Kishanganj	26.0346	87.8325	3
+IN	855107	Bagalbari	Bihar	34	Kishanganj	26.1465	87.8962	4
+IN	855107	Gangi	Bihar	34	Kishanganj	26.2173	87.8973	4
+IN	855107	Belwa	Bihar	34	Kishanganj	26.1066	87.9014	4
+IN	855107	Singhia	Bihar	34	Kishanganj	26.1085	87.9267	4
+IN	855108	Tarabari	Bihar	34	Kishanganj	26.1968	87.9629	4
+IN	855108	Kishanganj Bazar	Bihar	34	Kishanganj	26.1022	87.9553	4
+IN	855108	Powakhali	Bihar	34	Kishanganj	26.2284	87.9473	3
+IN	855108	Meharganj	Bihar	34	Kishanganj	26.2284	87.9473	3
+IN	855108	Bholmara	Bihar	34	Kishanganj	26.2284	87.9473	3
+IN	855108	Khodaganj	Bihar	34	Kishanganj	26.2284	87.9473	3
+IN	855108	B.B. Bharatpur	Bihar	34	Kishanganj	26.2284	87.9473	3
+IN	855108	Jiyapokhar	Bihar	34	Kishanganj	26.2284	87.9473	3
+IN	855115	Haldikhora	Bihar	34	Kishanganj	26.1926	87.7403	4
+IN	855115	Singhari	Bihar	34	Kishanganj	26.1925	87.7239	4
+IN	855115	Dogharia	Bihar	34	Kishanganj	26.1374	87.7111	4
+IN	855115	Sontha	Bihar	34	Kishanganj	26.1861	87.7766	4
+IN	855115	Shishabari	Bihar	34	Kishanganj	26.1558	87.7438	3
+IN	855115	Angarhat	Bihar	34	Kishanganj	26.1558	87.7438	3
+IN	855115	Dhanpatganj	Bihar	34	Kishanganj	26.1558	87.7438	3
+IN	855115	Modho	Bihar	34	Kishanganj	26.1558	87.7438	3
+IN	855115	Kochadhaman	Bihar	34	Kishanganj	26.1558	87.7438	3
+IN	855116	Bhawaniganj	Bihar	34	Kishanganj	26.1128	87.8528	4
+IN	855116	Ruidhasa	Bihar	34	Kishanganj	26.0975	87.9388	4
+IN	854113	Majhwar	Bihar	34	Purnia	25.8194	87.803	4
+IN	854202	Hingua	Bihar	34	Purnia	26.1101	87.7172	4
+IN	854204	Dumra	Bihar	34	Purnia	25.9558	87.571	4
+IN	854204	Durgapur	Bihar	34	Purnia	25.7535	87.5178	4
+IN	854204	Barhari	Bihar	34	Purnia	25.7726	87.5759	4
+IN	854303	Rahua	Bihar	34	Purnia	26.0485	87.6829	4
+IN	854304	Mirganj	Bihar	34	Purnia	26.074	87.7072	4
+IN	854315	Talbari	Bihar	34	Purnia	26.0108	87.7419	4
+IN	854315	Khoksa	Bihar	34	Purnia	25.8269	87.7257	4
+IN	854315	Baisi	Bihar	34	Purnia	25.863	87.7449	4
+IN	854315	Amour	Bihar	34	Purnia	25.9664	87.7214	4
+IN	854315	Chandidoria	Bihar	34	Purnia	25.8919	87.6207	3
+IN	854315	Kanharia	Bihar	34	Purnia	25.7649	87.7033	4
+IN	854315	Hafania	Bihar	34	Purnia	25.9584	87.5663	4
+IN	854315	Gangarghose	Bihar	34	Purnia	25.8919	87.6207	3
+IN	854315	Asja Mobaiya	Bihar	34	Purnia	25.8919	87.6207	3
+IN	854315	Sadipur Butha	Bihar	34	Purnia	25.8919	87.6207	3
+IN	854315	Kharaiya	Bihar	34	Purnia	25.8919	87.6207	3
+IN	854315	Rautahat	Bihar	34	Purnia	25.8919	87.6207	3
+IN	854315	Makelibalgachhi	Bihar	34	Purnia	25.8919	87.6207	3
+IN	854315	Machhatta	Bihar	34	Purnia	25.8919	87.6207	3
+IN	854315	Sourajabar	Bihar	34	Purnia	25.8919	87.6207	3
+IN	854325	Bhuna	Bihar	34	Purnia	26.0108	87.5874	4
+IN	854326	Barsauni	Bihar	34	Purnia	25.7717	87.5792	4
+IN	854326	Pokharia Benguabad	Bihar	34	Purnia	25.7807	87.5778	3
+IN	854326	Belouri	Bihar	34	Purnia	25.7807	87.5778	3
+IN	854326	Dagrua Hat	Bihar	34	Purnia	25.7807	87.5778	3
+IN	854326	Siarkhan	Bihar	34	Purnia	25.7807	87.5778	3
+IN	854326	Gulabbagh	Bihar	34	Purnia	25.7881	87.5329	4
+IN	854326	Mohankunda	Bihar	34	Purnia	25.7885	87.5604	4
+IN	854326	Mahalbari	Bihar	34	Purnia	25.7746	87.6386	4
+IN	854327	Tarauna	Bihar	34	Purnia	26.0065	87.6261	4
+IN	854327	Jalalgarh	Bihar	34	Purnia	25.9572	87.5302	4
+IN	854327	Ekamba Hishara	Bihar	34	Purnia	25.9763	87.5486	3
+IN	854327	Sohangaon	Bihar	34	Purnia	25.9763	87.5486	3
+IN	854330	Adhang	Bihar	34	Purnia	25.9689	87.6263	4
+IN	854330	Kasba (Purnia)	Bihar	34	Purnia	25.8564	87.5384	4
+IN	854330	Tolikola	Bihar	34	Purnia	25.8814	87.5257	3
+IN	854330	Mathkopa	Bihar	34	Purnia	25.8814	87.5257	3
+IN	854330	Majhuakala	Bihar	34	Purnia	25.8814	87.5257	3
+IN	854330	Majgama	Bihar	34	Purnia	25.8814	87.5257	3
+IN	854330	Madarghat	Bihar	34	Purnia	25.8477	87.5258	4
+IN	854330	Bharmara	Bihar	34	Purnia	25.8814	87.5257	3
+IN	854330	Baraidagah	Bihar	34	Purnia	25.8814	87.5257	3
+IN	854330	Mathour	Bihar	34	Purnia	25.8814	87.5257	3
+IN	854330	Mahamadia	Bihar	34	Purnia	25.8814	87.5257	3
+IN	854330	Jhawari	Bihar	34	Purnia	25.8814	87.5257	3
+IN	854330	Kulla Kahs	Bihar	34	Purnia	25.8814	87.5257	3
+IN	854330	Bochgaon	Bihar	34	Purnia	25.9229	87.5933	4
+IN	854337	Gaura	Bihar	34	Purnia	25.6953	87.6216	4
+IN	854337	Belwa	Bihar	34	Purnia	25.7085	87.5635	4
+IN	854337	Bhogabhatgama	Bihar	34	Purnia	25.6834	87.5754	3
+IN	854337	Ranipatra	Bihar	34	Purnia	25.7261	87.5373	4
+IN	853204	Kahariah	Bihar	34	Katihar	25.5454	87.645	3
+IN	854101	Simra	Bihar	34	Katihar	25.5454	87.645	4
+IN	854101	Chapahari	Bihar	34	Katihar	25.5454	87.645	4
+IN	854101	Goriar	Bihar	34	Katihar	25.5454	87.645	4
+IN	854101	Nandgola	Bihar	34	Katihar	25.5454	87.645	4
+IN	854101	Tikapatti	Bihar	34	Katihar	25.5454	87.645	4
+IN	854101	Ayodhyaganj Bazar	Bihar	34	Katihar	25.5454	87.645	3
+IN	854101	Balthi Maheshpur	Bihar	34	Katihar	25.5454	87.645	3
+IN	854101	Moula Nagar	Bihar	34	Katihar	25.5454	87.645	3
+IN	854101	M.T.Devipur	Bihar	34	Katihar	25.5454	87.645	3
+IN	854101	Sameli	Bihar	34	Katihar	25.5454	87.645	3
+IN	854101	Khaira	Bihar	34	Katihar	25.565	87.6265	4
+IN	854101	Chandpur	Bihar	34	Katihar	25.695	87.6801	4
+IN	854103	Sirnia	Bihar	34	Katihar	25.5091	87.6108	4
+IN	854103	Kumaripur	Bihar	34	Katihar	25.4425	87.6217	4
+IN	854103	Mansahi	Bihar	34	Katihar	25.4758	87.6162	3
+IN	854103	Tingahhia	Bihar	34	Katihar	25.4758	87.6162	3
+IN	854103	Daharia Molls	Bihar	34	Katihar	25.4758	87.6162	3
+IN	854104	Bishanpur	Bihar	34	Katihar	25.5454	87.645	4
+IN	854104	Samda	Bihar	34	Katihar	25.4007	87.5129	4
+IN	854105	Katihar Colony	Bihar	34	Katihar	25.5259	87.5041	3
+IN	854105	Katihar H.O	Bihar	34	Katihar	25.5259	87.5041	3
+IN	854105	Katihar Rs	Bihar	34	Katihar	25.5259	87.5041	3
+IN	854105	Katihar Bara Bazar	Bihar	34	Katihar	25.5259	87.5041	3
+IN	854105	Durgapur	Bihar	34	Katihar	25.5259	87.5041	4
+IN	854106	Dalan	Bihar	34	Katihar	25.603	87.5592	4
+IN	854106	Dighri	Bihar	34	Katihar	25.601	87.505	4
+IN	854106	Katihar Bmp Camp	Bihar	34	Katihar	25.5893	87.5241	3
+IN	854106	B.Simaria	Bihar	34	Katihar	25.5893	87.5241	3
+IN	854106	Sandalpur	Bihar	34	Katihar	25.5639	87.5082	4
+IN	854107	Sahja	Bihar	34	Katihar	25.4722	87.678	4
+IN	854107	Belwa	Bihar	34	Katihar	25.5886	87.5973	4
+IN	854107	Sukhasan	Bihar	34	Katihar	25.5073	87.5298	4
+IN	854107	Budhnagar	Bihar	34	Katihar	25.5265	87.6302	4
+IN	854107	Madhura	Bihar	34	Katihar	25.5418	87.5267	4
+IN	854107	Sauriya	Bihar	34	Katihar	25.5273	87.5924	3
+IN	854107	Kuretha'	Bihar	34	Katihar	25.5273	87.5924	3
+IN	854107	Katihar Mill	Bihar	34	Katihar	25.5273	87.5924	3
+IN	854112	Amdabad	Bihar	34	Katihar	25.5174	87.5225	1
+IN	854113	Manihari Nawabganj	Bihar	34	Katihar	25.3645	87.6376	4
+IN	854113	Manihari	Bihar	34	Katihar	25.3389	87.62	4
+IN	854113	Dilarpur	Bihar	34	Katihar	25.3968	87.5969	4
+IN	854113	Paharpur	Bihar	34	Katihar	25.5484	87.6465	4
+IN	854113	Bairia	Bihar	34	Katihar	25.3348	87.782	4
+IN	854113	Gopalpur Diara	Bihar	34	Katihar	25.2534	87.7402	4
+IN	854113	Chakmaka	Bihar	34	Katihar	25.5454	87.645	4
+IN	854113	Durgapur	Bihar	34	Katihar	25.5259	87.5041	4
+IN	854113	Pani Kamla	Bihar	34	Katihar	25.5128	87.5844	3
+IN	854113	Bakharganj	Bihar	34	Katihar	25.5128	87.5844	3
+IN	854113	T.M. Baghar	Bihar	34	Katihar	25.5128	87.5844	3
+IN	854113	R.N.Baulia	Bihar	34	Katihar	25.5128	87.5844	3
+IN	854113	Pardiara	Bihar	34	Katihar	25.5128	87.5844	3
+IN	854113	Madarichak	Bihar	34	Katihar	25.5128	87.5844	3
+IN	854113	Kantakosh	Bihar	34	Katihar	25.5128	87.5844	3
+IN	854113	Hemkunj	Bihar	34	Katihar	25.5128	87.5844	3
+IN	854113	B.Deora	Bihar	34	Katihar	25.5128	87.5844	3
+IN	854114	Bhangaha	Bihar	34	Katihar	25.5454	87.645	4
+IN	854114	Basantpur	Bihar	34	Katihar	25.4647	87.6003	4
+IN	854115	Jagdishpur	Bihar	34	Katihar	25.5454	87.645	4
+IN	854115	Binjee	Bihar	34	Katihar	25.5454	87.645	3
+IN	854115	Bishanpurhariabhir	Bihar	34	Katihar	25.5454	87.645	3
+IN	854115	Semapur Factory	Bihar	34	Katihar	25.5454	87.645	3
+IN	854115	Bansgarha	Bihar	34	Katihar	25.5454	87.645	3
+IN	854116	Kehunia	Bihar	34	Katihar	25.4535	87.7025	4
+IN	854116	Palsa	Bihar	34	Katihar	25.488	87.7886	4
+IN	854116	Bastaul	Bihar	34	Katihar	25.515	87.6761	4
+IN	854116	Tangore	Bihar	34	Katihar	25.4899	87.7318	3
+IN	854116	Pranpur	Bihar	34	Katihar	25.4899	87.7318	3
+IN	854116	Mahadevpur (Katihar)	Bihar	34	Katihar	25.4899	87.7318	3
+IN	854116	Gauripur	Bihar	34	Katihar	25.434	87.7686	4
+IN	854116	Dharhan	Bihar	34	Katihar	25.5378	87.717	4
+IN	854116	Dhena Bagchhata	Bihar	34	Katihar	25.4899	87.7318	3
+IN	854116	Mahaur	Bihar	34	Katihar	25.4899	87.7318	3
+IN	854116	Mainanagar	Bihar	34	Katihar	25.4827	87.7218	4
+IN	854116	Baina	Bihar	34	Katihar	25.518	87.7482	4
+IN	854117	Rosna	Bihar	34	Katihar	25.5174	87.5225	1
+IN	854117	Dilli Diwanganj	Bihar	34	Katihar	25.5174	87.5225	1
+IN	854117	Neema	Bihar	34	Katihar	25.5174	87.5225	1
+IN	854317	Manman	Bihar	34	Katihar	25.6784	87.9193	4
+IN	854317	Dhachna	Bihar	34	Katihar	25.6536	87.9645	4
+IN	854317	Balupara	Bihar	34	Katihar	25.6441	87.9774	4
+IN	854317	Madhopur	Bihar	34	Katihar	25.7796	87.8169	4
+IN	854317	Bathna	Bihar	34	Katihar	25.3862	87.7421	4
+IN	854317	Kurum	Bihar	34	Katihar	25.7517	87.8353	4
+IN	854317	Mahinagar	Bihar	34	Katihar	25.7468	87.8148	4
+IN	854317	Telta	Bihar	34	Katihar	25.7967	87.8469	4
+IN	854317	Kirora	Bihar	34	Katihar	25.8602	87.8328	4
+IN	854317	Phatepur	Bihar	34	Katihar	25.6743	87.7418	3
+IN	854317	Baghwa	Bihar	34	Katihar	25.4731	87.7208	4
+IN	854317	Ajhrail	Bihar	34	Katihar	25.6743	87.7418	3
+IN	854317	Sudhani R.S.	Bihar	34	Katihar	25.6743	87.7418	3
+IN	854317	Puranaganj	Bihar	34	Katihar	25.6743	87.7418	3
+IN	854317	Bighor	Bihar	34	Katihar	25.6743	87.7418	3
+IN	854317	Shitalpur Onkar	Bihar	34	Katihar	25.6743	87.7418	3
+IN	854317	Dangal	Bihar	34	Katihar	25.6743	87.7418	3
+IN	854317	B.Balrampur	Bihar	34	Katihar	25.6743	87.7418	3
+IN	854317	Barsoighat	Bihar	34	Katihar	25.6743	87.7418	3
+IN	854317	Mukuriya	Bihar	34	Katihar	25.6743	87.7418	3
+IN	854317	Gunjan	Bihar	34	Katihar	25.6743	87.7418	3
+IN	854317	Mahishal	Bihar	34	Katihar	25.6743	87.7418	3
+IN	854335	Fatehpur	Bihar	34	Katihar	25.7987	87.8605	4
+IN	855102	Sitalmani	Bihar	34	Katihar	25.5373	87.9079	4
+IN	855102	Chhoghra	Bihar	34	Katihar	25.5138	87.8092	3
+IN	855102	Awadpur	Bihar	34	Katihar	25.5138	87.8092	3
+IN	855102	Dasgram	Bihar	34	Katihar	25.5138	87.8092	3
+IN	855102	Hat Balrampur	Bihar	34	Katihar	25.5138	87.8092	3
+IN	855102	Gaualtoli	Bihar	34	Katihar	25.5138	87.8092	3
+IN	855102	Porla	Bihar	34	Katihar	25.5138	87.8092	3
+IN	855102	Shivananpur	Bihar	34	Katihar	25.5138	87.8092	3
+IN	855102	Nimoul	Bihar	34	Katihar	25.5138	87.8092	3
+IN	855102	Jalki	Bihar	34	Katihar	25.5736	87.9292	4
+IN	855102	Mathurapur	Bihar	34	Katihar	25.5454	87.645	4
+IN	855102	Khirdirpur	Bihar	34	Katihar	25.5138	87.8092	3
+IN	855102	Sankola	Bihar	34	Katihar	25.5481	87.9509	4
+IN	855102	Barsoi	Bihar	34	Katihar	25.6191	87.9247	4
+IN	855105	Bharri	Bihar	34	Katihar	25.6823	87.7336	4
+IN	855105	Chandpur	Bihar	34	Katihar	25.695	87.6801	4
+IN	855105	Parveli	Bihar	34	Katihar	25.6868	87.6955	3
+IN	855105	Chouki Hajipur	Bihar	34	Katihar	25.6868	87.6955	3
+IN	855105	Dwasi	Bihar	34	Katihar	25.6868	87.6955	3
+IN	855105	Durgaganj	Bihar	34	Katihar	25.66	87.7119	4
+IN	855105	Sagrath	Bihar	34	Katihar	25.6744	87.6878	4
+IN	855105	Babhani	Bihar	34	Katihar	25.5454	87.645	4
+IN	855113	Dhumnagar	Bihar	34	Katihar	25.5454	87.645	3
+IN	855113	Sadapur	Bihar	34	Katihar	25.6704	87.817	4
+IN	855113	Salmari	Bihar	34	Katihar	25.6161	87.8409	4
+IN	855113	Teghra	Bihar	34	Katihar	25.4115	87.704	4
+IN	855113	Siktia	Bihar	34	Katihar	25.5142	87.7757	4
+IN	855113	Belbari	Bihar	34	Katihar	25.5732	87.8054	4
+IN	855113	Nimoul	Bihar	34	Katihar	25.5552	87.7954	3
+IN	855113	Kurselababra	Bihar	34	Katihar	25.5552	87.7954	3
+IN	855113	Balia Belon	Bihar	34	Katihar	25.5552	87.7954	3
+IN	855113	Baltor	Bihar	34	Katihar	25.5552	87.7954	3
+IN	855113	Jhawa	Bihar	34	Katihar	25.5552	87.7954	3
+IN	855113	Kharsouta	Bihar	34	Katihar	25.5552	87.7954	3
+IN	855113	Shipur	Bihar	34	Katihar	25.5552	87.7954	3
+IN	855113	Azamnagar	Bihar	34	Katihar	25.5456	87.8294	4
+IN	855114	Dandkhora	Bihar	34	Katihar	25.5729	87.6472	4
+IN	855114	Sonali	Bihar	34	Katihar	25.5861	87.6931	3
+IN	855114	Regheli	Bihar	34	Katihar	25.5861	87.6931	3
+IN	855114	Arihiana	Bihar	34	Katihar	25.5861	87.6931	3
+IN	855114	Millik Palagarh	Bihar	34	Katihar	25.5861	87.6931	3
+IN	855114	Dumaria	Bihar	34	Katihar	25.5588	87.6828	4
+IN	855114	Kadwa	Bihar	34	Katihar	25.6447	87.7382	4
+IN	855114	Bijaili	Bihar	34	Katihar	25.5678	87.704	4
+IN	813208	Sripurbazar	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	813208	Mirzachowki	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	813208	Chanda	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816101	Bakudih	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Jampur	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816101	Kankjol	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816101	Atapur	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Masna	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Radhanager	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Reshore	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Baradighi	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Begamganj	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Goalkhor	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Ishlampur	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Kathalbari	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Kelabari	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Ranigram	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Sridhardira	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Srikund	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Ganeshpur	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816101	Palasbona	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Chandsaher	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816101	Aglio	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816102	Labri	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816102	Talbaria	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816102	Barhait	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816102	Barmasia	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816102	Rohra	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816102	Phulbanga	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816102	P.K.Bazar	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816102	J.Kumarjori	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816102	Borbandh	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816102	B.Kadma	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816102	Kusmaha	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816105	Binodpur	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816105	Gaganpahari	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816105	Mayur Kola	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816105	Patharia	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816105	Kotalpokhar	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816108	Piyarpur	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816108	Narayanpur East Diara	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816108	P.K.Bazar	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816108	Narayanpur	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816108	Phudkipur	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816108	Palasgachi	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816108	Mahasinghpur	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816108	Choukidhab	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816108	Jamnager	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816108	Kajigoun	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816108	Kassim Bazar	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816108	Rajmahal	Jharkhand	38	Sahibganj	25.053	87.8305	4
+IN	816109	Sahibganj	Jharkhand	38	Sahibganj	25.2443	87.6348	4
+IN	816109	Banjhi	Jharkhand	38	Sahibganj	25.1298	87.6543	4
+IN	816109	Rampur	Jharkhand	38	Sahibganj	25.2531	87.7147	4
+IN	816109	Maharajpur	Jharkhand	38	Sahibganj	25.2087	87.7458	4
+IN	816109	Sahibganj Court	Jharkhand	38	Sahibganj	25.209	87.6874	3
+IN	816109	Hazipur Bari Kodarjana	Jharkhand	38	Sahibganj	25.209	87.6874	3
+IN	816109	Hariprasad Diara	Jharkhand	38	Sahibganj	25.209	87.6874	3
+IN	816109	Mahadeo Ganj	Jharkhand	38	Sahibganj	25.209	87.6874	3
+IN	816109	Balapokhar	Jharkhand	38	Sahibganj	25.209	87.6874	3
+IN	816109	Bara Madansahi	Jharkhand	38	Sahibganj	25.209	87.6874	3
+IN	816109	Barajirwabari	Jharkhand	38	Sahibganj	25.209	87.6874	3
+IN	816109	Ganga Prasad Diara	Jharkhand	38	Sahibganj	25.209	87.6874	3
+IN	816109	Baluagairah	Jharkhand	38	Sahibganj	25.209	87.6874	3
+IN	816109	Sahibganj College	Jharkhand	38	Sahibganj	25.209	87.6874	3
+IN	816110	B.B. Mangladih	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816110	Bishanpur	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816110	Bartalla	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816110	Banskola	Jharkhand	38	Sahibganj	25.2076	87.6314	4
+IN	816110	Ghatiari	Jharkhand	38	Sahibganj	25.1834	87.5383	4
+IN	816110	Lakhipur	Jharkhand	38	Sahibganj	25.1062	87.7232	4
+IN	816115	Sakrigali Ghat	Jharkhand	38	Sahibganj	25.0081	87.6796	1
+IN	816116	Brindaban	Jharkhand	38	Sahibganj	25.0153	87.7115	4
+IN	816116	Bara Durgapur	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816116	Tinpahar RS	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816116	Jonka	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816116	Kalyanchak	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816120	Hatigarah	Jharkhand	38	Sahibganj	25.0367	87.5908	3
+IN	816120	Chotabangama	Jharkhand	38	Sahibganj	25.0367	87.5908	3
+IN	816120	Borio	Jharkhand	38	Sahibganj	25.0344	87.5925	4
+IN	816120	Aprol	Jharkhand	38	Sahibganj	25.0809	87.6431	4
+IN	816120	Telo	Jharkhand	38	Sahibganj	25.0066	87.5869	4
+IN	816120	Motipahari	Jharkhand	38	Sahibganj	25.0248	87.5408	4
+IN	816129	Sarkanda	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816129	Karanpura	Jharkhand	38	Sahibganj	25.0081	87.6796	4
+IN	816129	Mangalhat English	Jharkhand	38	Sahibganj	25.0081	87.6796	3
+IN	816129	Taljhari	Jharkhand	38	Sahibganj	25.0804	87.5961	4

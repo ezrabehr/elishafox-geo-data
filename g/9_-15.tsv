@@ -1,0 +1,381 @@
+CA	K0B	Prescott and Russell United Counties (Alfred)	Ontario	ON		45.5029	-74.7479	6
+CA	K0C	Stormont, Dundas and Glengarry United Counties (Alexandria)	Ontario	ON		45.1686	-74.8966	6
+CA	K6A	Hawkesbury	Ontario	ON		45.6001	-74.616	4
+CA	K6H	Cornwall East	Ontario	ON	Cornwall	45.0565	-74.6852	1
+CA	K6J	Cornwall West	Ontario	ON	Cornwall	45.0223	-74.7569	1
+CA	K6K	Cornwall North	Ontario	ON	Cornwall	45.061	-74.7774	4
+CA	G7P	Saint-Ambroise	Quebec	QC	Saguenay/Lac-Saint-Jean	48.5501	-71.3158	4
+CA	G8B	Alma Southeast	Quebec	QC	Saguenay/Lac-Saint-Jean	48.5548	-71.673	1
+CA	G8C	Alma Southwest	Quebec	QC	Saguenay/Lac-Saint-Jean	48.5278	-71.6364	1
+CA	G8E	Alma North	Quebec	QC	Saguenay/Lac-Saint-Jean	48.6377	-71.6957	4
+CA	G8H	Roberval	Quebec	QC	Saguenay/Lac-Saint-Jean	48.5168	-72.2324	4
+CA	G8J	Saint-Prime	Quebec	QC	Saguenay/Lac-Saint-Jean	48.5834	-72.3324	4
+CA	G8K	Saint-Félicien	Quebec	QC	Saguenay/Lac-Saint-Jean	48.6501	-72.4491	4
+CA	G8L	Dolbeau-Mistassini	Quebec	QC	Saguenay/Lac-Saint-Jean	48.8763	-72.212	4
+CA	G8M	Albanel	Quebec	QC	Saguenay/Lac-Saint-Jean	48.8832	-72.4487	4
+CA	G8N	Hébertville	Quebec	QC	Saguenay/Lac-Saint-Jean	48.3473	-71.6786	1
+CA	G0A	Capitale-Nationale (Stoneham)	Quebec	QC	Capitale-Nationale	47.3507	-71.202	4
+CA	G1A	Quebec Provincial Government	Quebec	QC	Capitale-Nationale	46.8588	-71.192	1
+CA	G1J	Quebec City Lower Riverbank	Quebec	QC	Capitale-Nationale	46.838	-71.2232	1
+CA	G1K	Quebec City Mid-Riverbank	Quebec	QC	Capitale-Nationale	46.814	-71.2194	1
+CA	G1L	Quebec City Northeast	Quebec	QC	Capitale-Nationale	46.8304	-71.2455	1
+CA	G1M	Quebec City North Central	Quebec	QC	Capitale-Nationale	46.8183	-71.2706	1
+CA	G1N	Quebec City South Central	Quebec	QC	Capitale-Nationale	46.8035	-71.2639	1
+CA	G1P	Quebec City West	Quebec	QC	Capitale-Nationale	46.8097	-71.3102	1
+CA	G1R	Quebec City East	Quebec	QC	Capitale-Nationale	46.8074	-71.2181	1
+CA	G1S	Quebec City South	Quebec	QC	Capitale-Nationale	46.7933	-71.2453	1
+CA	G1T	Quebec City Upper Riverbank	Quebec	QC	Capitale-Nationale	46.7741	-71.2609	1
+CA	G2C	Quebec City Northwest	Quebec	QC	Capitale-Nationale	46.8287	-71.334	1
+CA	G2E	L'Ancienne-Lorette Northeast	Quebec	QC	Capitale-Nationale	46.8083	-71.3605	1
+CA	G2J	Quebec City Inner North	Quebec	QC	Capitale-Nationale	46.8399	-71.2781	1
+CA	G2K	Quebec City Outer North	Quebec	QC	Capitale-Nationale	46.8545	-71.3044	1
+CA	G3B	Lac-Beauport	Quebec	QC	Capitale-Nationale	46.9833	-71.2906	1
+CA	G3C	Stoneham-et-Tewkesbury	Quebec	QC	Capitale-Nationale	47.1691	-71.4332	1
+CA	G3H	Pont-Rouge	Quebec	QC	Capitale-Nationale	46.7547	-71.6957	4
+CA	G3M	Donnacona	Quebec	QC	Capitale-Nationale	46.6804	-71.7239	4
+CA	G3N	Sainte-Catherine-de-la-Jacques-Cartier	Quebec	QC	Capitale-Nationale	46.8524	-71.6206	4
+CA	G3S	Shannon	Quebec	QC	Capitale-Nationale	46.8803	-71.5146	1
+CA	G3Z	Baie-Saint-Paul	Quebec	QC	Capitale-Nationale	47.4411	-70.4986	4
+CA	G4A	Clermont	Quebec	QC	Capitale-Nationale	47.7184	-70.2276	1
+CA	G5A	La Malbaie	Quebec	QC	Capitale-Nationale	47.6575	-70.1559	4
+CA	G0X	Mauricie (Parent)	Quebec	QC	Mauricie	47.9168	-74.6159	4
+CA	G9X	La Tuque	Quebec	QC	Mauricie	47.4334	-72.7824	4
+CA	J5V	Louiseville	Quebec	QC	Mauricie	46.2559	-72.9415	4
+CA	J0B	Estrie-Est (Stanstead)	Quebec	QC	Estrie	45.1001	-72.0491	4
+CA	J1S	Windsor	Quebec	QC	Estrie	45.5668	-71.9991	4
+CA	J1T	Asbestos	Quebec	QC	Estrie	45.7668	-71.9324	4
+CA	J1X	Magog	Quebec	QC	Estrie	45.2668	-72.1491	4
+CA	H1B	Montreal East	Quebec	QC	Montreal	45.632	-73.5075	4
+CA	H1G	Montreal North North	Quebec	QC	Montreal	45.6109	-73.6211	1
+CA	H1H	Montreal North South	Quebec	QC	Montreal	45.5899	-73.6389	1
+CA	H2Y	Old Montreal	Quebec	QC	Montreal	45.5057	-73.555	6
+CA	H2Z	Downtown Montreal Northeast	Quebec	QC	Montreal	45.5052	-73.5622	6
+CA	H3A	Downtown Montreal North	Quebec	QC	Montreal	45.504	-73.5747	1
+CA	H3B	Downtown Montreal East	Quebec	QC	Montreal	45.5005	-73.5684	1
+CA	H3G	Downtown Montreal Southeast	Quebec	QC	Montreal	45.4987	-73.5793	1
+CA	H3H	Downtown Montreal South & West	Quebec	QC	Montreal	45.5009	-73.5877	1
+CA	H3X	Hampstead	Quebec	QC	Montréal	45.4819	-73.6421	4
+CA	H3Y	Westmount West	Quebec	QC	Montréal	45.4876	-73.6045	1
+CA	H3Z	Westmount East	Quebec	QC	Montréal	45.4825	-73.5933	1
+CA	H4W	Côte-Saint-Luc West	Quebec	QC	Montréal	45.47	-73.6686	5
+CA	H4X	Montreal West	Quebec	QC	Montreal	45.4529	-73.6492	4
+CA	H9J	Kirkland	Quebec	QC	Montréal	45.4501	-73.8659	4
+CA	H9P	Dorval Outskirts	Quebec	QC	Montréal	45.4679	-73.7748	5
+CA	H9R	Pointe-Claire	Quebec	QC	Montréal	45.4487	-73.8167	4
+CA	H9W	Beaconsfield	Quebec	QC	Montréal	45.4334	-73.8659	4
+CA	G8P	Chibougamau	Quebec	QC	Nord-du-Québec	49.9168	-74.3659	4
+CA	G5V	Montmagny	Quebec	QC	Chaudière-Appalaches	46.9804	-70.5549	4
+CA	G5X	Beauceville	Quebec	QC	Chaudière-Appalaches	46.2179	-70.7787	4
+CA	G5Y	Saint-Georges Central	Quebec	QC	Chaudière-Appalaches	46.1326	-70.6375	1
+CA	G5Z	Saint-Georges Southeast	Quebec	QC	Chaudière-Appalaches	46.0642	-70.7118	1
+CA	G6A	Saint-Georges Northwest	Quebec	QC	Chaudière-Appalaches	46.1437	-70.6817	1
+CA	G6E	Sainte-Marie	Quebec	QC	Chaudière-Appalaches	46.434	-71.0117	4
+CA	G6G	Thetford Mines	Quebec	QC	Chaudière-Appalaches	46.0937	-71.3054	4
+CA	G6V	Lévis North	Quebec	QC	Chaudière-Appalaches	46.8033	-71.1779	4
+CA	G6W	Lévis South	Quebec	QC	Chaudière-Appalaches	46.7546	-71.22	1
+CA	G6Y	Lévis	Quebec	QC	Chaudière-Appalaches	46.8033	-71.1779	4
+CA	H7N	Laval-des-Rapides	Quebec	QC	Laval	45.5501	-73.6992	4
+CA	H7R	Laval-sur-le-Lac	Quebec	QC	Laval	45.5526	-73.8507	1
+CA	J0K	Lanaudière-Nord (Saint-Esprit)	Quebec	QC	Lanaudière	46.7966	-73.8705	1
+CA	J5M	Saint-Lin-Laurentides	Quebec	QC	Lanaudière	45.8501	-73.7659	4
+CA	J5T	Lavaltrie	Quebec	QC	Lanaudière	45.8834	-73.2825	4
+CA	J5X	L'Épiphanie	Quebec	QC	Lanaudière	45.8501	-73.4825	4
+CA	J5Y	Repentigny Northeast	Quebec	QC	Lanaudière	45.7774	-73.4252	1
+CA	J5Z	Repentigny West	Quebec	QC	Lanaudière	45.7643	-73.5036	1
+CA	J6A	Repentigny South	Quebec	QC	Lanaudière	45.7395	-73.4588	1
+CA	J6V	Terrebonne East	Quebec	QC	Lanaudière	45.714	-73.5357	1
+CA	J6W	Terrebonne Central	Quebec	QC	Lanaudière	45.7064	-73.6178	1
+CA	J6X	Terrebonne Northwest	Quebec	QC	Lanaudière	45.7275	-73.7062	1
+CA	J6Y	Terrebonne Southwest	Quebec	QC	Lanaudière	45.7	-73.752	1
+CA	J7K	Mascouche Extremities	Quebec	QC	Lanaudière	45.77	-73.6049	1
+CA	J7L	Mascouche Central	Quebec	QC	Lanaudière	45.7424	-73.6509	1
+CA	J0T	Laurentides-Nord (Montcalm)	Quebec	QC	Laurentides	46.3002	-74.5855	1
+CA	J5K	Saint-Colomban	Quebec	QC	Laurentides	45.7334	-74.1325	4
+CA	J5L	Saint-Jérôme West	Quebec	QC	Laurentides	45.7987	-74.0727	1
+CA	J7E	Sainte-Thérèse-de-Blainville Central	Quebec	QC	Laurentides	45.6442	-73.8448	5
+CA	J7P	Saint-Eustache Northeast	Quebec	QC	Laurentides	45.5779	-73.8809	1
+CA	J7R	Saint-Eustache Southwest	Quebec	QC	Laurentides	45.574	-73.94	1
+CA	J7Y	Saint-Jérôme North	Quebec	QC	Laurentides	45.8058	-74.0165	4
+CA	J7Z	Saint-Jérôme Southeast	Quebec	QC	Laurentides	45.7788	-73.9829	1
+CA	J8A	Saint-Hippolyte	Quebec	QC	Laurentides	45.9334	-74.0159	4
+CA	J8B	Sainte-Adèle	Quebec	QC	Laurentides	45.9501	-74.1325	4
+CA	J8E	Mont-Tremblant	Quebec	QC	Laurentides	46.1949	-74.6264	4
+CA	J8H	Lachute	Quebec	QC	Laurentides	45.6501	-74.3325	4
+CA	J0J	Montérégie-Est (Bedford)	Quebec	QC	Montérégie	45.1529	-73.1636	1
+CA	J0L	Montérégie-Nord (Saint-Antoine-Sur-Richelieu)	Quebec	QC	Montérégie	45.1956	-73.5695	5
+CA	J0S	Montérégie-Ouest (Saint-Anicet)	Quebec	QC	Montérégie	45.1082	-74.0451	1
+CA	J2G	Granby Central	Quebec	QC	Montérégie	45.4046	-72.7202	1
+CA	J2H	Granby East	Quebec	QC	Montérégie	45.3938	-72.7005	1
+CA	J2J	Granby West	Quebec	QC	Montérégie	45.4005	-72.7825	1
+CA	J2K	Cowansville	Quebec	QC	Montérégie	45.2001	-72.7491	4
+CA	J2L	Bromont	Quebec	QC	Montérégie	45.3168	-72.6491	4
+CA	J2M	Shefford	Quebec	QC	Montérégie	45.3501	-72.5658	4
+CA	J2N	Farnham	Quebec	QC	Montérégie	45.2834	-72.9824	4
+CA	J2R	Saint-Hyacinthe Northwest	Quebec	QC	Montérégie	45.6567	-72.9237	1
+CA	J2S	Saint-Hyacinthe Southwest	Quebec	QC	Montérégie	45.6139	-72.9912	1
+CA	J2T	Saint-Hyacinthe East	Quebec	QC	Montérégie	45.5971	-72.9366	1
+CA	J2X	Saint-Jean-sur-Richelieu East	Quebec	QC	Montérégie	45.309	-73.219	1
+CA	J2Y	Saint-Jean-sur-Richelieu West	Quebec	QC	Montérégie	45.3114	-73.3556	1
+CA	J3A	Saint-Jean-sur-Richelieu North	Quebec	QC	Montérégie	45.3339	-73.2744	4
+CA	J3B	Saint-Jean-sur-Richelieu Central	Quebec	QC	Montérégie	45.2832	-73.2792	1
+CA	J3E	Sainte-Julie	Quebec	QC	Montérégie	45.5834	-73.3325	4
+CA	J3G	Beloeil West	Quebec	QC	Montérégie	45.5946	-73.2283	1
+CA	J3L	Chambly	Quebec	QC	Montérégie	45.4501	-73.2825	4
+CA	J3M	Marieville	Quebec	QC	Montérégie	45.4334	-73.1659	4
+CA	J3X	Varennes	Quebec	QC	Montérégie	45.6834	-73.4325	4
+CA	J4B	Boucherville	Quebec	QC	Montérégie	45.591	-73.4361	4
+CA	J4P	Saint-Lambert North	Quebec	QC	Montérégie	45.5073	-73.5082	1
+CA	J4R	Saint-Lambert Central	Quebec	QC	Montérégie	45.4924	-73.5009	1
+CA	J4S	Saint-Lambert South	Quebec	QC	Montérégie	45.481	-73.497	1
+CA	J4W	Brossard Northwest	Quebec	QC	Montérégie	45.4674	-73.4832	1
+CA	J4X	Brossard Southwest	Quebec	QC	Montérégie	45.4455	-73.4841	1
+CA	J4Y	Brossard South	Quebec	QC	Montérégie	45.4414	-73.4561	1
+CA	J4Z	Brossard Northeast	Quebec	QC	Montérégie	45.4424	-73.4231	1
+CA	J5A	Saint-Constant	Quebec	QC	Montérégie	45.3668	-73.5659	4
+CA	J5B	Delson	Quebec	QC	Montérégie	45.3668	-73.5492	4
+CA	J5C	Sainte-Catherine	Quebec	QC	Montérégie	45.4001	-73.5825	4
+CA	J5R	La Prairie	Quebec	QC	Montérégie	45.4168	-73.4992	4
+CA	J6J	Châteauguay North	Quebec	QC	Montérégie	45.3691	-73.7216	1
+CA	J6K	Châteauguay South	Quebec	QC	Montérégie	45.3526	-73.7305	1
+CA	J6N	Beauharnois	Quebec	QC	Montérégie	45.3168	-73.8659	4
+CA	J6R	Mercier	Quebec	QC	Montérégie	45.3168	-73.7492	4
+CA	J6S	Salaberry-de-Valleyfield North	Quebec	QC	Montérégie	45.2702	-74.0482	4
+CA	J6T	Salaberry-de-Valleyfield South	Quebec	QC	Montérégie	45.2409	-74.1098	1
+CA	J7V	Vaudreuil-Dorion	Quebec	QC	Montérégie	45.4001	-74.0325	4
+CA	G0P	Centre-du-Québec-Est (Saint-Valère)	Quebec	QC	Centre-du-Québec	46.0119	-71.7199	1
+CA	G0Z	Centre-du-Québec-Nord (Daveluyville)	Quebec	QC	Centre-du-Québec	46.179	-72.1569	1
+CA	G6L	Plessisville	Quebec	QC	Centre-du-Québec	46.2186	-71.762	4
+CA	G6P	Victoriaville Central	Quebec	QC	Centre-du-Québec	46.0529	-71.9477	1
+CA	G6T	Victoriaville Northwest	Quebec	QC	Centre-du-Québec	46.0828	-71.9728	1
+CA	J0A	Centre-du-Québec-Sud (Warwick)	Quebec	QC	Centre-du-Québec	45.8382	-71.9542	1
+CA	J0C	Centre-du-Québec-Ouest (Saint-Bonaventure)	Quebec	QC	Centre-du-Québec	45.8567	-72.6966	5
+CA	J2A	Drummondville Southeast	Quebec	QC	Centre-du-Québec	45.8152	-72.4027	1
+CA	J2C	Drummondville Central	Quebec	QC	Centre-du-Québec	45.8893	-72.5055	1
+CA	J2E	Drummondville Northwest	Quebec	QC	Centre-du-Québec	45.9099	-72.5289	1
+CA	J3T	Nicolet	Quebec	QC	Centre-du-Québec	46.2168	-72.6158	4
+CA	G0B	Cap-aux-Meules	Quebec	QC		47.4501	-72.9913	1
+CA	G0M	Région de Beauce (Saint-Prosper-De-Dorchester)	Quebec	QC	Région de 	45.9718	-70.6565	1
+CA	G0N	Chaudière-Sud (Disraeli)	Quebec	QC		46.0988	-71.1248	5
+CA	G0R	Appalaches (La Pocatière)	Quebec	QC		46.798	-70.3288	1
+CA	G0S	Chaudière-Nord (Saint-Joseph-De-Beauce)	Quebec	QC		46.4526	-71.4397	1
+CA	G0W	Région de Mistassini (Chambord)	Quebec	QC	Région de 	49.834	-72.2623	1
+CA	G0Y	L'Erable (Nantes)	Quebec	QC		45.6242	-71.0191	1
+CA	G1B	Beauport North	Quebec	QC	Beauport	46.9263	-71.2258	4
+CA	G1C	Beauport Central	Quebec	QC	Beauport	46.8801	-71.196	1
+CA	G1E	Beauport South	Quebec	QC	Beauport	46.8588	-71.192	1
+CA	G1G	Jean-Talon Southeast	Quebec	QC		46.8765	-71.2839	1
+CA	G1H	Charlesbourg South	Quebec	QC		46.8528	-71.2573	1
+CA	G1V	Sainte-Foy Northeast	Quebec	QC	Sainte-Foy	46.7823	-71.2882	1
+CA	G1W	Sainte-Foy Southeast	Quebec	QC	Sainte-Foy	46.7589	-71.298	1
+CA	G1X	Sainte-Foy West	Quebec	QC	Sainte-Foy	46.7749	-71.3344	1
+CA	G1Y	Cap-Rouge	Quebec	QC		46.7507	-71.3562	1
+CA	G2A	Loretteville North	Quebec	QC	Loretteville	46.8751	-71.392	4
+CA	G2B	Loretteville South	Quebec	QC	Loretteville	46.8505	-71.3357	1
+CA	G2G	L'Ancienne-Lorette Southwest	Quebec	QC		46.7903	-71.4157	1
+CA	G2L	Charlesbourg North	Quebec	QC		46.8895	-71.2545	4
+CA	G2M	Jean-Talon Northeast	Quebec	QC	Jean-Talon	46.922	-71.3056	1
+CA	G2N	Jean-Talon West	Quebec	QC	Jean-Talon	46.9137	-71.3398	1
+CA	G3A	St-Augustin-De-Desmaures	Quebec	QC		46.7406	-71.4513	4
+CA	G3E	Saint-Émile	Quebec	QC		46.8779	-71.3408	4
+CA	G3G	Lac-Saint-Charles	Quebec	QC		46.9242	-71.3958	4
+CA	G3J	Val-Bélair North	Quebec	QC	Val-Bélair	46.8603	-71.4752	1
+CA	G3K	Val-Bélair South	Quebec	QC	Val-Bélair	46.8315	-71.4429	1
+CA	G3L	Saint-Raymond	Quebec	QC		47.2374	-71.8763	5
+CA	G6B	Lac-Megantic	Quebec	QC		45.5834	-70.8823	4
+CA	G6C	Pintendre	Quebec	QC		46.7701	-71.0906	1
+CA	G6H	Black Lake	Quebec	QC		46.07	-71.4393	5
+CA	G6J	Saint-Etienne-De-Lauzon	Quebec	QC		46.6358	-71.3098	1
+CA	G6K	Saint-Redempteur	Quebec	QC		46.688	-71.3028	4
+CA	G6R	Victoriaville South	Quebec	QC	Victoriaville	46.016	-71.9561	1
+CA	G6S	Victoriaville East	Quebec	QC	Victoriaville	46.0264	-71.8719	1
+CA	G6X	Charny	Quebec	QC		46.7151	-71.2612	1
+CA	G6Z	Saint-Jean-Chrysostome	Quebec	QC		46.6901	-71.1849	1
+CA	G7A	Saint-Nicolas	Quebec	QC		46.6842	-71.3827	1
+CA	G7B	La Baie	Quebec	QC		48.3398	-70.8893	4
+CA	G7G	Chicoutimi North	Quebec	QC	Chicoutimi	48.445	-71.1025	1
+CA	G7H	Chicoutimi East	Quebec	QC	Chicoutimi	48.4187	-71.0417	1
+CA	G7J	Chicoutimi West	Quebec	QC	Chicoutimi	48.4175	-71.1031	1
+CA	G7K	Chicoutimi Southwest	Quebec	QC	Chicoutimi	48.3689	-71.1175	1
+CA	G7N	Laterrière	Quebec	QC		48.2007	-71.1426	1
+CA	G7S	Jonquière Northeast	Quebec	QC	Jonquière	48.4294	-71.1774	1
+CA	G7T	Jonquière Southeast	Quebec	QC	Jonquière	48.3975	-71.1527	1
+CA	G7X	Jonquière Central	Quebec	QC	Jonquière	48.3199	-71.4149	1
+CA	G7Y	Jonquière Southwest	Quebec	QC	Jonquière	48.3701	-71.2358	1
+CA	G7Z	Jonquière Northwest	Quebec	QC	Jonquière	48.4381	-71.2642	1
+CA	G8A	Jonquière West	Quebec	QC		48.4233	-71.3629	5
+CA	G8G	Métabetchouan-Lac-a-la-Croix	Quebec	QC		47.8076	-71.5907	1
+CA	G8T	Cap-de-la-Madeleine Central and southeast	Quebec	QC	Cap-de-la-Madeleine	46.3877	-72.5357	1
+CA	G8V	Cap-de-la-Madeleine Northeast	Quebec	QC	Cap-de-la-Madeleine	46.4098	-72.4908	1
+CA	G8W	Cap-de-la-Madeleine West	Quebec	QC	Cap-de-la-Madeleine	46.4176	-72.6372	5
+CA	G8Y	Trois-Rivières Central	Quebec	QC	Trois-Rivières	46.3668	-72.6168	1
+CA	G8Z	Trois-Rivières Northeast	Quebec	QC	Trois-Rivières	46.3458	-72.5716	1
+CA	G9A	Trois-Rivières East	Quebec	QC	Trois-Rivières	46.3695	-72.6789	5
+CA	G9B	Trois-Rivières South	Quebec	QC	Trois-Rivières	46.316	-72.6833	1
+CA	G9C	Trois-Rivières West	Quebec	QC	Trois-Rivières	46.3922	-72.6725	1
+CA	G9H	Becancour	Quebec	QC		46.3334	-72.4324	4
+CA	G9N	Shawinigan Central	Quebec	QC	Shawinigan	46.5564	-72.7198	1
+CA	G9P	Shawinigan Southeast	Quebec	QC	Shawinigan	46.5068	-72.7436	1
+CA	G9R	Shawinigan Northwest	Quebec	QC	Shawinigan	46.6098	-72.8266	1
+CA	G9T	Grand-Mère	Quebec	QC		46.6315	-72.737	1
+CA	H0M	Akwesasne Region (Akwesasne)	Quebec	QC		45.6986	-73.5025	
+CA	H1A	Pointe-Aux-Trembles	Quebec	QC		45.6753	-73.5016	4
+CA	H1C	Rivière-des-Prairies Northeast	Quebec	QC		45.6656	-73.5367	1
+CA	H1E	Rivière-Des-Prairies Southwest	Quebec	QC		45.6342	-73.5842	1
+CA	H1J	Anjou West	Quebec	QC	Anjou	45.6097	-73.5794	1
+CA	H1K	Anjou East	Quebec	QC	Anjou	45.6097	-73.5472	1
+CA	H1L	Mercier North	Quebec	QC	Mercier	45.6043	-73.5178	4
+CA	H1M	Mercier West	Quebec	QC	Mercier	45.5883	-73.5572	1
+CA	H1N	Mercier Southeast	Quebec	QC	Mercier	45.5779	-73.5304	1
+CA	H1P	Saint-Léonard North	Quebec	QC	Saint-Léonard	45.5966	-73.5928	1
+CA	H1R	Saint-Léonard West	Quebec	QC	Saint-Léonard	45.5864	-73.6082	1
+CA	H1S	Saint-Léonard Southeast	Quebec	QC	Saint-Léonard	45.5808	-73.5825	1
+CA	H1T	Rosemont North	Quebec	QC	Rosemont	45.573	-73.5701	1
+CA	H1V	Maisonneuve	Quebec	QC		45.5585	-73.5386	1
+CA	H1W	Hochelaga	Quebec	QC		45.5442	-73.5468	1
+CA	H1X	Rosemont Central	Quebec	QC	Rosemont	45.5583	-73.5701	1
+CA	H1Y	Rosemont South	Quebec	QC	Rosemont	45.5486	-73.5788	1
+CA	H1Z	Saint-Michel West	Quebec	QC		45.5694	-73.6221	1
+CA	H2A	Saint-Michel East	Quebec	QC		45.5618	-73.599	6
+CA	H2B	Ahuntsic North	Quebec	QC	Ahuntsic	45.5741	-73.6507	6
+CA	H2C	Ahuntsic Central	Quebec	QC	Ahuntsic	45.5606	-73.6584	6
+CA	H2E	Villeray Northeast	Quebec	QC	Villeray	45.5514	-73.6116	6
+CA	H2G	Petite-Patrie Northeast	Quebec	QC	Petite-Patrie	45.5438	-73.5927	6
+CA	H2H	Plateau Mont-Royal North	Quebec	QC	Plateau Mont-Royal 	45.5374	-73.5735	6
+CA	H2J	Plateau Mont-Royal North Central	Quebec	QC	Plateau Mont-Royal 	45.5302	-73.5831	6
+CA	H2K	Centre-Sud North	Quebec	QC		45.5307	-73.5547	6
+CA	H2L	Centre-Sud South	Quebec	QC		45.5186	-73.5545	6
+CA	H2M	Ahuntsic East	Quebec	QC	Ahuntsic	45.5528	-73.6411	6
+CA	H2N	Ahuntsic Southeast	Quebec	QC	Ahuntsic	45.5394	-73.6513	6
+CA	H2P	Villeray West	Quebec	QC	Villeray	45.5435	-73.6339	6
+CA	H2R	Villeray Southeast	Quebec	QC	Villeray	45.5401	-73.6225	6
+CA	H2S	Petite-Patrie Southwest	Quebec	QC	Petite-Patrie	45.5354	-73.6061	6
+CA	H2T	Plateau Mont-Royal West	Quebec	QC	Plateau Mont-Royal 	45.5247	-73.5953	6
+CA	H2V	Outremont	Quebec	QC		45.5168	-73.6072	6
+CA	H2W	Plateau Mont-Royal South Central	Quebec	QC	Plateau Mont-Royal 	45.5176	-73.5804	6
+CA	H2X	Plateau Mont-Royal Southeast	Quebec	QC	Plateau Mont-Royal 	45.5115	-73.5683	6
+CA	H3C	Griffintown (Includes Île Notre-Dame & Île Sainte-Hélène)	Quebec	QC		45.498	-73.5472	1
+CA	H3E	L'Île-Des-Soeurs	Quebec	QC		45.4594	-73.5501	1
+CA	H3J	Petite-Bourgogne	Quebec	QC		45.4861	-73.5732	1
+CA	H3K	Pointe-Saint-Charles	Quebec	QC		45.4805	-73.5554	1
+CA	H3L	Ahuntsic Southwest	Quebec	QC		45.5467	-73.6718	1
+CA	H3M	Cartierville Northeast	Quebec	QC		45.5383	-73.6932	1
+CA	H3N	Parc-Extension	Quebec	QC		45.5302	-73.6327	1
+CA	H3P	Mount Royal North	Quebec	QC	Mount Royal 	45.5217	-73.6393	1
+CA	H3R	Mount Royal Central	Quebec	QC	Mount Royal 	45.5101	-73.6478	1
+CA	H3S	Côte-des-Neiges North	Quebec	QC	Côte-des-Neiges	45.5063	-73.6297	1
+CA	H3T	Côte-des-Neiges Northeast	Quebec	QC	Côte-des-Neiges	45.5018	-73.6191	1
+CA	H3V	Côte-des-Neiges East	Quebec	QC	Côte-des-Neiges	45.499	-73.6089	1
+CA	H3W	Côte-des-Neiges Southwest	Quebec	QC	Côte-des-Neiges	45.4897	-73.6312	1
+CA	H4A	Notre-Dame-de-Grâce Northeast	Quebec	QC	Notre-Dame-de-Grâce	45.4717	-73.6149	1
+CA	H4B	Notre-Dame-de-Grâce Southwest	Quebec	QC	Notre-Dame-de-Grâce	45.4604	-73.6303	1
+CA	H4C	Saint-Henri	Quebec	QC		45.4737	-73.5882	4
+CA	H4E	Ville Émard	Quebec	QC		45.4546	-73.5985	1
+CA	H4G	Verdun North	Quebec	QC	Verdun	45.4643	-73.5698	4
+CA	H4H	Verdun South	Quebec	QC	Verdun	45.4459	-73.5815	1
+CA	H4J	Cartierville Central	Quebec	QC	Cartierville	45.5313	-73.7091	1
+CA	H4K	Cartierville Southwest	Quebec	QC	Cartierville	45.5171	-73.7363	1
+CA	H4L	Saint-Laurent Inner Northeast	Quebec	QC	Saint-Laurent	45.517	-73.6831	1
+CA	H4M	Saint-Laurent East	Quebec	QC	Saint-Laurent	45.4979	-73.6886	1
+CA	H4N	Saint-Laurent Outer Northeast	Quebec	QC	Saint-Laurent	45.5263	-73.6649	1
+CA	H4P	Mount Royal South	Quebec	QC		45.4964	-73.6647	1
+CA	H4R	Saint-Laurent Central	Quebec	QC	Saint-Laurent	45.5049	-73.7142	1
+CA	H4S	Saint-Laurent Southwest	Quebec	QC	Saint-Laurent	45.4858	-73.7433	1
+CA	H4T	Saint-Laurent Southeast	Quebec	QC	Saint-Laurent	45.4752	-73.6961	1
+CA	H4V	Côte-Saint-Luc East	Quebec	QC		45.4671	-73.6487	1
+CA	H4Y	Dorval Central	Quebec	QC		45.8654	-72.7614	1
+CA	H4Z	Tour de la Bourse	Quebec	QC		45.5061	-73.5573	1
+CA	H5A	Place Bonaventure	Quebec	QC	Place	45.4992	-73.5646	6
+CA	H5B	Place Desjardins	Quebec	QC	Place	45.5066	-73.5623	
+CA	H7A	Duvernay-Est	Quebec	QC		45.6739	-73.5924	1
+CA	H7B	Saint-Franþois	Quebec	QC		45.6757	-73.6388	1
+CA	H7C	Saint-Vincent-de-Paul	Quebec	QC		45.6168	-73.6492	4
+CA	H7E	Duvernay	Quebec	QC		45.6225	-73.6949	5
+CA	H7G	Pont-Viau	Quebec	QC		45.5771	-73.6873	1
+CA	H7H	Auteuil West	Quebec	QC	Auteuil	45.6409	-73.7542	1
+CA	H7J	Auteuil Northeast	Quebec	QC	Auteuil	45.6625	-73.7002	1
+CA	H7K	Auteuil South	Quebec	QC	Auteuil	45.6213	-73.7398	1
+CA	H7L	Sainte-Rose	Quebec	QC		45.6168	-73.7825	4
+CA	H7M	Vimont	Quebec	QC		45.5984	-73.7159	1
+CA	H7P	Fabreville	Quebec	QC		45.578	-73.8004	1
+CA	H7S	Chomedey Northeast	Quebec	QC	Chomedey	45.5793	-73.7367	1
+CA	H7T	Chomedey Northwest	Quebec	QC	Chomedey	45.5573	-73.7725	1
+CA	H7V	Chomedey East	Quebec	QC	Chomedey	45.5478	-73.7368	1
+CA	H7W	Chomedey South	Quebec	QC	Chomedey	45.5338	-73.7652	1
+CA	H7X	Sainte-Dorothée	Quebec	QC		45.5334	-73.8159	4
+CA	H7Y	Îles-Laval	Quebec	QC		45.5284	-73.8509	1
+CA	H8N	LaSalle Northwest	Quebec	QC	LaSalle	45.438	-73.6215	1
+CA	H8P	LaSalle Southeast	Quebec	QC	LaSalle	45.4011	-73.619	5
+CA	H8R	Saint-Pierre	Quebec	QC		45.3994	-73.6506	5
+CA	H8S	Lachine East	Quebec	QC	Lachine	45.4402	-73.6747	1
+CA	H8T	Lachine West	Quebec	QC	Lachine	45.4419	-73.7057	1
+CA	H8Y	Roxboro	Quebec	QC		45.5084	-73.8075	4
+CA	H8Z	Pierrefonds	Quebec	QC		45.5069	-73.8407	1
+CA	H9A	Dollard-Des-Ormeaux Northwest	Quebec	QC	Dollard-Des-Ormeaux	45.4948	-73.8317	1
+CA	H9B	Dollard-Des-Ormeaux East	Quebec	QC	Dollard-Des-Ormeaux	45.4897	-73.7958	1
+CA	H9C	L'Île Bizard Northeast	Quebec	QC		45.5055	-73.8789	1
+CA	H9E	L'Île-Bizard Southwest	Quebec	QC		45.4865	-73.9092	1
+CA	H9G	Dollard-Des-Ormeaux Southwest	Quebec	QC	Dollard-Des-Ormeaux	45.4756	-73.8367	1
+CA	H9H	Sainte-Geneviève	Quebec	QC		45.4683	-73.8565	1
+CA	H9K	Senneville	Quebec	QC		45.4577	-73.9162	1
+CA	H9S	L'Île-Dorval	Quebec	QC		45.4414	-73.7749	1
+CA	H9X	Sainte-Anne-De-Bellevue	Quebec	QC		45.4062	-73.9456	4
+CA	J0E	Estrie-Ouest (Fulford)	Quebec	QC		45.2831	-72.5244	1
+CA	J0G	Bois-Francs-Nord (Odanak)	Quebec	QC		46.021	-72.8239	1
+CA	J0H	Bois-Francs-Sud (Saint-Nazaire-D'Acton)	Quebec	QC		45.6609	-72.77	1
+CA	J0N	Région d'Oka (Oka)	Quebec	QC		45.5135	-74.0534	5
+CA	J0P	Vaudreuil-Soulanges (Coteau-du-Lac)	Quebec	QC		45.3655	-74.312	1
+CA	J0R	Lanaudière-Sud (Prévost)	Quebec	QC		45.866	-74.1785	1
+CA	J0V	Laurentides-Sud (Chénéville)	Quebec	QC		45.8265	-74.9318	1
+CA	J1A	Coaticook	Quebec	QC		45.1334	-71.7991	4
+CA	J1C	Bromptonville	Quebec	QC		45.4797	-71.9492	1
+CA	J1E	Sherbrooke Northeast	Quebec	QC	Sherbrooke	45.4231	-71.8723	1
+CA	J1G	Sherbrooke East	Quebec	QC	Sherbrooke	45.4024	-71.8479	1
+CA	J1H	Sherbrooke Central	Quebec	QC	Sherbrooke	45.3891	-71.8986	5
+CA	J1J	Sherbrooke North	Quebec	QC	Sherbrooke	45.4131	-71.9238	4
+CA	J1K	Sherbrooke West	Quebec	QC	Sherbrooke	45.3822	-71.9327	1
+CA	J1L	Sherbrooke Northwest	Quebec	QC	Sherbrooke	45.4113	-71.9586	1
+CA	J1M	Sherbrooke Southeast	Quebec	QC	Sherbrooke	45.3656	-71.842	1
+CA	J1N	Rock Forest	Quebec	QC		45.3395	-72.0128	1
+CA	J1R	Saint-Élie-d'Orford	Quebec	QC		45.3966	-72.0422	1
+CA	J1Z	Saint-Cyrille-De-Wendover	Quebec	QC		45.9334	-72.4324	4
+CA	J2B	Drummondville South	Quebec	QC		45.9061	-72.5929	5
+CA	J2W	Saint-Luc	Quebec	QC		45.3694	-73.3137	1
+CA	J3H	Beloeil East	Quebec	QC		45.5527	-73.1755	1
+CA	J3N	Saint-Basile-Le-Grand	Quebec	QC		45.5334	-73.2825	4
+CA	J3P	Sorel Central	Quebec	QC	Sorel	46.0365	-73.0665	1
+CA	J3R	Sorel Southwest	Quebec	QC	Sorel	46.0206	-73.1439	1
+CA	J3V	Saint-Bruno	Quebec	QC		45.532	-73.3437	4
+CA	J3Y	Saint-Hubert Central	Quebec	QC	Saint-Hubert	45.4906	-73.3991	1
+CA	J3Z	Saint-Hubert East	Quebec	QC	Saint-Hubert	45.4981	-73.4012	5
+CA	J4G	Longueuil North	Quebec	QC	Longueuil	45.5679	-73.4761	4
+CA	J4H	Longueuil West	Quebec	QC	Longueuil	45.5372	-73.5056	1
+CA	J4J	Longueuil Central	Quebec	QC	Longueuil	45.5362	-73.4721	1
+CA	J4K	Longueuil Southwest	Quebec	QC	Longueuil	45.5183	-73.5023	1
+CA	J4L	Longueuil Southeast	Quebec	QC	Longueuil	45.5181	-73.4576	1
+CA	J4M	Longueuil East	Quebec	QC	Longueuil	45.5418	-73.4382	1
+CA	J4N	Longueuil Northeast	Quebec	QC	Longueuil	45.5523	-73.4558	1
+CA	J4T	Saint-Hubert West	Quebec	QC		45.4973	-73.4676	1
+CA	J4V	Greenfield Park	Quebec	QC		45.4865	-73.4622	4
+CA	J5J	Saint-Sophie	Quebec	QC		45.8306	-73.9191	1
+CA	J5W	L'Assomption	Quebec	QC		45.8232	-73.4294	4
+CA	J6E	Joliette	Quebec	QC		46.0168	-73.4492	4
+CA	J6Z	Sainte-Thérèse-de-Blainville Northeast	Quebec	QC		45.6694	-73.7752	1
+CA	J7A	Sainte-Thérèse-de-Blainville East	Quebec	QC	Sainte-Thérèse-de-Blainville	45.6383	-73.7975	1
+CA	J7B	Sainte-Thérèse-de-Blainville North	Quebec	QC	Sainte-Thérèse-de-Blainville	45.6602	-73.8157	1
+CA	J7C	Sainte-Thérèse-de-Blainville Northwest	Quebec	QC	Sainte-Thérèse-de-Blainville	45.689	-73.8671	1
+CA	J7G	Sainte-Thérèse-de-Blainville South	Quebec	QC	Sainte-Thérèse-de-Blainville	45.6095	-73.8378	1
+CA	J7H	Sainte-Thérèse-de-Blainville Southwest	Quebec	QC	Sainte-Thérèse-de-Blainville	45.6209	-73.8728	1
+CA	J7J	Mirabel Northeast	Quebec	QC	Mirabel	45.7045	-73.9472	1
+CA	J7M	La Plaine	Quebec	QC		45.7888	-73.7442	1
+CA	J7N	Mirabel Southwest	Quebec	QC	Mirabel	45.6345	-74.1005	1
+CA	J7T	Vaudreuil-Dorion RCM	Quebec	QC		45.3702	-74.1249	1
+CA	J7W	Pincourt	Quebec	QC		45.3665	-73.9736	4
+CA	J7X	Valleyfield	Quebec	QC		45.2691	-74.2339	4
+CA	J8C	Sainte-Agathe-Des-Monts	Quebec	QC		46.0501	-74.2825	4
+CA	J8G	Chatham	Quebec	QC		45.6834	-74.4159	4
+US	04936	Eustis	Maine	ME	Franklin	45.3356	-70.6283	4
+US	04982	Stratton	Maine	ME	Franklin	45.1116	-70.423	4
+US	04945	Jackman	Maine	ME	Somerset	45.6351	-70.2492	4
+US	03592	Pittsburg	New Hampshire	NH	Coos	45.0866	-71.3636	4
+US	05902	Beecher Falls	Vermont	VT	Essex	45.0085	-71.4907	4
+US	05823	Beebe Plain	Vermont	VT	Orleans	45.0058	-72.1383	4

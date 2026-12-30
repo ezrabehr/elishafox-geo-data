@@ -1,0 +1,438 @@
+PL	23-423	Jasiennik Stary	Lublin	75	Powiat biłgorajski	50.4172	22.4353	6
+PL	23-423	Lipiny Górne-Borowina	Lublin	75	Powiat biłgorajski	50.4264	22.4715	6
+PL	23-423	Lipiny Górne-Lewki	Lublin	75	Powiat biłgorajski	50.4118	22.4993	6
+PL	23-423	Naklik	Lublin	75	Powiat biłgorajski	50.3711	22.4764	6
+PL	23-423	Lipiny Dolne	Lublin	75	Powiat biłgorajski	50.4096	22.4726	6
+PL	23-423	Kolonia Malennik	Lublin	75	Powiat biłgorajski	50.4133	22.4171	6
+PL	23-300	Katy	Lublin	75	Powiat janowski	50.6242	22.2543	6
+PL	23-300	Kiszki	Lublin	75	Powiat janowski	50.5932	22.4756	6
+PL	23-300	Momoty Dolne	Lublin	75	Powiat janowski	50.6104	22.389	6
+PL	23-300	Momoty Górne	Lublin	75	Powiat janowski	50.597	22.4211	6
+PL	23-300	Zagóra	Lublin	75	Powiat janowski	50.6221	22.2962	6
+PL	23-300	Ujście	Lublin	75	Powiat janowski	50.5895	22.4979	6
+PL	23-300	Przymiarki	Lublin	75	Powiat janowski	50.6225	22.3035	6
+PL	36-121	Wilcza Wola	Subcarpathia	80	Powiat kolbuszowski	50.3634	21.92	6
+PL	36-122	Osia Góra	Subcarpathia	80	Powiat kolbuszowski	50.2591	21.9029	6
+PL	36-123	Lipnica	Subcarpathia	80	Powiat kolbuszowski	50.2909	21.8888	6
+PL	36-125	Wola Raniżowska	Subcarpathia	80	Powiat kolbuszowski	50.2973	21.9525	6
+PL	36-130	Korczowiska	Subcarpathia	80	Powiat kolbuszowski	50.2992	22.0662	6
+PL	36-130	Mazury	Subcarpathia	80	Powiat kolbuszowski	50.2629	22.0614	6
+PL	36-130	Raniżów	Subcarpathia	80	Powiat kolbuszowski	50.2587	21.9675	6
+PL	36-130	Staniszewskie	Subcarpathia	80	Powiat kolbuszowski	50.2568	22.008	6
+PL	36-130	Wola Raniżowska	Subcarpathia	80	Powiat kolbuszowski	50.2951	21.9591	6
+PL	36-130	Zielonka	Subcarpathia	80	Powiat kolbuszowski	50.2674	22.0292	6
+PL	36-145	Widełka	Subcarpathia	80	Powiat kolbuszowski	50.2037	21.8876	6
+PL	37-110	Biedaczów	Subcarpathia	80	Powiat leżajski	50.2003	22.3273	6
+PL	37-110	Gwizdów	Subcarpathia	80	Powiat leżajski	50.191	22.3529	6
+PL	37-212	Łętownia	Subcarpathia	80	Powiat leżajski	50.3305	22.2456	6
+PL	37-300	Leżajsk	Subcarpathia	80	Powiat leżajski	50.2613	22.4185	6
+PL	37-300	Jelna	Subcarpathia	80	Powiat leżajski	50.305	22.3291	6
+PL	37-300	Stare Miasto	Subcarpathia	80	Powiat leżajski	50.2903	22.4314	6
+PL	37-300	Brzóza Królewska	Subcarpathia	80	Powiat leżajski	50.2291	22.3257	6
+PL	37-300	Wierzawice	Subcarpathia	80	Powiat leżajski	50.2392	22.4544	6
+PL	37-300	Giedlarowa	Subcarpathia	80	Powiat leżajski	50.2267	22.4004	6
+PL	37-300	Maleniska	Subcarpathia	80	Powiat leżajski	50.2725	22.3483	6
+PL	37-300	Przychojec	Subcarpathia	80	Powiat leżajski	50.299	22.3999	6
+PL	37-303	Tarnawiec	Subcarpathia	80	Powiat leżajski	50.2844	22.481	6
+PL	37-303	Kuryłówka	Subcarpathia	80	Powiat leżajski	50.2995	22.4665	6
+PL	37-303	Kulno	Subcarpathia	80	Powiat leżajski	50.3299	22.4813	6
+PL	37-306	Grodzisko Dolne	Subcarpathia	80	Powiat leżajski	50.1623	22.4621	6
+PL	37-306	Grodzisko Górne	Subcarpathia	80	Powiat leżajski	50.1842	22.4329	6
+PL	37-306	Laszczyny	Subcarpathia	80	Powiat leżajski	50.1349	22.4795	6
+PL	37-306	Zmysłówka	Subcarpathia	80	Powiat leżajski	50.1561	22.4045	6
+PL	37-306	Opaleniska	Subcarpathia	80	Powiat leżajski	50.147	22.4154	6
+PL	37-306	Podlesie	Subcarpathia	80	Powiat leżajski	50.1597	22.4162	6
+PL	37-306	Wólka Grodziska	Subcarpathia	80	Powiat leżajski	50.188	22.3913	6
+PL	37-307	Brzóza Królewska	Subcarpathia	80	Powiat leżajski	50.2471	22.3147	6
+PL	37-307	Maleniska	Subcarpathia	80	Powiat leżajski	50.269	22.3484	6
+PL	37-307	Giedlarowa	Subcarpathia	80	Powiat leżajski	50.2249	22.3956	6
+PL	37-310	Wola Zarczycka	Subcarpathia	80	Powiat leżajski	50.2899	22.2482	6
+PL	37-310	Tarnogóra	Subcarpathia	80	Powiat leżajski	50.3662	22.3164	6
+PL	37-310	Sarzyna	Subcarpathia	80	Powiat leżajski	50.3447	22.3429	6
+PL	37-310	Ruda Łańcucka	Subcarpathia	80	Powiat leżajski	50.3245	22.3538	6
+PL	37-310	Nowa Sarzyna	Subcarpathia	80	Powiat leżajski	50.3215	22.3401	6
+PL	37-310	Jelna	Subcarpathia	80	Powiat leżajski	50.2947	22.3491	6
+PL	37-310	Gwizdów	Subcarpathia	80	Powiat leżajski	50.1954	22.3491	6
+PL	37-310	Łętownia	Subcarpathia	80	Powiat leżajski	50.3232	22.225	6
+PL	37-310	Łukowa	Subcarpathia	80	Powiat leżajski	50.3249	22.3752	6
+PL	37-311	Wola Zarczycka	Subcarpathia	80	Powiat leżajski	50.2902	22.2526	6
+PL	37-311	Hucisko	Subcarpathia	80	Powiat leżajski	50.2783	22.2972	6
+PL	37-312	Wólka Łętowska	Subcarpathia	80	Powiat leżajski	50.3276	22.2014	6
+PL	37-312	Łętownia	Subcarpathia	80	Powiat leżajski	50.3308	22.2398	6
+PL	39-300	Leżajsk	Subcarpathia	80	Powiat leżajski	50.2595	22.4145	6
+PL	37-100	Sonina	Subcarpathia	80	Powiat łańcucki	50.0617	22.2641	6
+PL	37-100	Głuchów	Subcarpathia	80	Powiat łańcucki	50.0838	22.2725	6
+PL	37-100	Dąbrówki	Subcarpathia	80	Powiat łańcucki	50.1196	22.237	6
+PL	37-100	Dębina	Subcarpathia	80	Powiat łańcucki	50.0995	22.2923	6
+PL	37-100	Łańcut	Subcarpathia	80	Powiat łańcucki	50.0716	22.2301	6
+PL	37-100	Wysoka	Subcarpathia	80	Powiat łańcucki	50.0436	22.2468	6
+PL	37-100	Wola Mała	Subcarpathia	80	Powiat łańcucki	50.0983	22.221	6
+PL	37-100	Wola Dalsza	Subcarpathia	80	Powiat łańcucki	50.1061	22.2553	6
+PL	37-110	Bikówka	Subcarpathia	80	Powiat łańcucki	50.1833	22.3165	6
+PL	37-110	Żołynia	Subcarpathia	80	Powiat łańcucki	50.1603	22.3139	6
+PL	37-110	Zakącie	Subcarpathia	80	Powiat łańcucki	50.1843	22.3292	6
+PL	37-110	Wydrze	Subcarpathia	80	Powiat łańcucki	50.213	22.2524	6
+PL	37-110	Smolarzyny	Subcarpathia	80	Powiat łańcucki	50.1244	22.2873	6
+PL	37-110	Kopanie Żołyńskie	Subcarpathia	80	Powiat łańcucki	50.1629	22.3655	6
+PL	37-110	Brzóza Stadnicka	Subcarpathia	80	Powiat łańcucki	50.1967	22.2747	6
+PL	37-110	Rakszawa	Subcarpathia	80	Powiat łańcucki	50.1894	22.2333	6
+PL	37-111	Węgliska	Subcarpathia	80	Powiat łańcucki	50.1637	22.1972	6
+PL	37-111	Rakszawa	Subcarpathia	80	Powiat łańcucki	50.1618	22.2356	6
+PL	37-111	Wydrze	Subcarpathia	80	Powiat łańcucki	50.2126	22.2546	6
+PL	37-112	Kosina	Subcarpathia	80	Powiat łańcucki	50.0718	22.3335	6
+PL	37-112	Sonina	Subcarpathia	80	Powiat łańcucki	50.0723	22.2636	6
+PL	37-112	Rogóżno	Subcarpathia	80	Powiat łańcucki	50.0752	22.3727	6
+PL	37-114	Budy Łańcuckie	Subcarpathia	80	Powiat łańcucki	50.1114	22.412	6
+PL	37-114	Białobrzegi	Subcarpathia	80	Powiat łańcucki	50.1086	22.335	6
+PL	37-114	Korniaktów Północny	Subcarpathia	80	Powiat łańcucki	50.1164	22.3821	6
+PL	37-114	Korniaktów Południowy	Subcarpathia	80	Powiat łańcucki	50.0995	22.3688	6
+PL	37-120	Markowa	Subcarpathia	80	Powiat łańcucki	50.0226	22.3089	6
+PL	37-122	Albigowa	Subcarpathia	80	Powiat łańcucki	50.0158	22.225	6
+PL	37-124	Cierpisz	Subcarpathia	80	Powiat łańcucki	50.0149	22.1702	6
+PL	37-124	Kraczkowa	Subcarpathia	80	Powiat łańcucki	50.0376	22.1642	6
+PL	37-125	Czarna	Subcarpathia	80	Powiat łańcucki	50.1063	22.1875	6
+PL	37-126	Medynia Łańcucka	Subcarpathia	80	Powiat łańcucki	50.1285	22.1407	6
+PL	37-126	Medynia Głogowska	Subcarpathia	80	Powiat łańcucki	50.1569	22.1371	6
+PL	37-126	Pogwizdów	Subcarpathia	80	Powiat łańcucki	50.1355	22.1318	6
+PL	37-126	Zalesie	Subcarpathia	80	Powiat łańcucki	50.1598	22.1609	6
+PL	37-127	Krzemienica	Subcarpathia	80	Powiat łańcucki	50.0687	22.1832	6
+PL	37-400	Zarzecze	Subcarpathia	80	Powiat niżański	50.5246	22.2083	6
+PL	37-400	Racławice	Subcarpathia	80	Powiat niżański	50.5108	22.1637	6
+PL	37-400	Nowosielec	Subcarpathia	80	Powiat niżański	50.4465	22.1498	6
+PL	37-400	Nisko	Subcarpathia	80	Powiat niżański	50.5169	22.1348	6
+PL	37-400	Kończyce	Subcarpathia	80	Powiat niżański	50.4251	22.1513	6
+PL	37-400	Wolina	Subcarpathia	80	Powiat niżański	50.5009	22.1837	6
+PL	37-400	Nowa Wieś	Subcarpathia	80	Powiat niżański	50.5022	22.1989	6
+PL	37-405	Kutyły	Subcarpathia	80	Powiat niżański	50.5813	22.2572	6
+PL	37-405	Szyperki	Subcarpathia	80	Powiat niżański	50.5558	22.2977	6
+PL	37-405	Domostawa	Subcarpathia	80	Powiat niżański	50.6088	22.27	6
+PL	37-405	Golce	Subcarpathia	80	Powiat niżański	50.5426	22.3907	6
+PL	37-405	Jarocin	Subcarpathia	80	Powiat niżański	50.5686	22.3148	6
+PL	37-405	Katy	Subcarpathia	80	Powiat niżański	50.5934	22.2813	6
+PL	37-405	Majdan Golczański	Subcarpathia	80	Powiat niżański	50.5612	22.3587	6
+PL	37-405	Mostki	Subcarpathia	80	Powiat niżański	50.582	22.3762	6
+PL	37-405	Szwedy	Subcarpathia	80	Powiat niżański	50.6178	22.2392	6
+PL	37-405	Zdziary	Subcarpathia	80	Powiat niżański	50.5705	22.2611	6
+PL	37-410	Wólka Bielińska	Subcarpathia	80	Powiat niżański	50.4647	22.2848	6
+PL	37-410	Ulanów	Subcarpathia	80	Powiat niżański	50.492	22.2707	6
+PL	37-410	Kępa Rudnicka	Subcarpathia	80	Powiat niżański	50.4663	22.2674	6
+PL	37-410	Borki	Subcarpathia	80	Powiat niżański	50.5283	22.3238	6
+PL	37-410	Dąbrowica	Subcarpathia	80	Powiat niżański	50.4896	22.3692	6
+PL	37-410	Dąbrówka	Subcarpathia	80	Powiat niżański	50.5086	22.3154	6
+PL	37-410	Glinianka	Subcarpathia	80	Powiat niżański	50.4758	22.3068	6
+PL	37-410	Huta Deręgowska	Subcarpathia	80	Powiat niżański	50.5389	22.2466	6
+PL	37-410	Kurzyna Mała	Subcarpathia	80	Powiat niżański	50.5144	22.3614	6
+PL	37-410	Kurzyna Średnia	Subcarpathia	80	Powiat niżański	50.5068	22.371	6
+PL	37-410	Bieliniec	Subcarpathia	80	Powiat niżański	50.4756	22.2778	6
+PL	37-410	Bieliny	Subcarpathia	80	Powiat niżański	50.4438	22.2958	6
+PL	37-410	Wólka Tanewska	Subcarpathia	80	Powiat niżański	50.51	22.264	6
+PL	37-410	Kurzyna Wielka	Subcarpathia	80	Powiat niżański	50.5065	22.3825	6
+PL	37-410	Bukowina	Subcarpathia	80	Powiat niżański	50.446	22.3219	6
+PL	37-413	Sieraków	Subcarpathia	80	Powiat niżański	50.4762	22.4332	6
+PL	37-413	Nowa Wieś	Subcarpathia	80	Powiat niżański	50.425	22.4217	6
+PL	37-413	Żuk Nowy	Subcarpathia	80	Powiat niżański	50.4895	22.4026	6
+PL	37-413	Hucisko	Subcarpathia	80	Powiat niżański	50.4478	22.3951	6
+PL	37-413	Maziarnia-Pęk	Subcarpathia	80	Powiat niżański	50.5603	22.426	6
+PL	37-413	Maziarnia	Subcarpathia	80	Powiat niżański	50.5369	22.4181	6
+PL	37-413	Kusze	Subcarpathia	80	Powiat niżański	50.4659	22.4386	6
+PL	37-413	Krzeszów Górny	Subcarpathia	80	Powiat niżański	50.421	22.3978	6
+PL	37-413	Huta Stara	Subcarpathia	80	Powiat niżański	50.5265	22.4853	6
+PL	37-413	Huta Podgórna	Subcarpathia	80	Powiat niżański	50.5345	22.4629	6
+PL	37-413	Huta Nowa	Subcarpathia	80	Powiat niżański	50.5179	22.4767	6
+PL	37-413	Huta Krzeszowska	Subcarpathia	80	Powiat niżański	50.5248	22.4529	6
+PL	37-413	Harasiuki	Subcarpathia	80	Powiat niżański	50.4729	22.4865	6
+PL	37-413	Gózd	Subcarpathia	80	Powiat niżański	50.5163	22.4205	6
+PL	37-413	Derylaki	Subcarpathia	80	Powiat niżański	50.4845	22.4699	6
+PL	37-413	Żuk Stary	Subcarpathia	80	Powiat niżański	50.5021	22.3999	6
+PL	37-413	Wólka	Subcarpathia	80	Powiat niżański	50.456	22.4111	6
+PL	37-413	Ryczki	Subcarpathia	80	Powiat niżański	50.4489	22.3695	6
+PL	37-413	Półsieraków	Subcarpathia	80	Powiat niżański	50.4708	22.3948	6
+PL	37-418	Podolszynka Plebańska	Subcarpathia	80	Powiat niżański	50.4145	22.3762	6
+PL	37-418	Podolszynka Ordynacka	Subcarpathia	80	Powiat niżański	50.4151	22.3586	6
+PL	37-418	Kustrawa	Subcarpathia	80	Powiat niżański	50.3922	22.3861	6
+PL	37-418	Krzeszów Dolny	Subcarpathia	80	Powiat niżański	50.3948	22.3585	6
+PL	37-418	Krzeszów	Subcarpathia	80	Powiat niżański	50.4054	22.3427	6
+PL	37-418	Koziarnia	Subcarpathia	80	Powiat niżański	50.3847	22.323	6
+PL	37-418	Kamionka-Kolonia	Subcarpathia	80	Powiat niżański	50.417	22.3409	6
+PL	37-418	Kamionka Średnia	Subcarpathia	80	Powiat niżański	50.4258	22.3334	6
+PL	37-418	Kamionka Górna	Subcarpathia	80	Powiat niżański	50.4259	22.3493	6
+PL	37-418	Kamionka Dolna	Subcarpathia	80	Powiat niżański	50.4247	22.3202	6
+PL	37-418	Łazów	Subcarpathia	80	Powiat niżański	50.3473	22.429	6
+PL	37-418	Sigiełki	Subcarpathia	80	Powiat niżański	50.3645	22.4158	6
+PL	37-418	Bystre	Subcarpathia	80	Powiat niżański	50.3772	22.3949	6
+PL	37-420	Chałupki	Subcarpathia	80	Powiat niżański	50.4259	22.2832	6
+PL	37-420	Rudnik nad Sanem	Subcarpathia	80	Powiat niżański	50.4418	22.2422	6
+PL	37-420	Przędzel	Subcarpathia	80	Powiat niżański	50.4883	22.2238	6
+PL	37-420	Kopki	Subcarpathia	80	Powiat niżański	50.4112	22.2941	6
+PL	37-430	Nowy Nart	Subcarpathia	80	Powiat niżański	50.3519	22.0187	6
+PL	37-430	Sójkowa	Subcarpathia	80	Powiat niżański	50.3996	22.0459	6
+PL	37-430	Stary Nart	Subcarpathia	80	Powiat niżański	50.3555	21.9954	6
+PL	37-430	Cholewiana Góra	Subcarpathia	80	Powiat niżański	50.3536	22.0722	6
+PL	37-430	Groble	Subcarpathia	80	Powiat niżański	50.3702	22.2217	6
+PL	37-430	Jata	Subcarpathia	80	Powiat niżański	50.3922	22.0747	6
+PL	37-430	Jeżowe	Subcarpathia	80	Powiat niżański	50.3726	22.1445	6
+PL	37-430	Krzywdy	Subcarpathia	80	Powiat niżański	50.3524	22.2065	6
+PL	37-430	Zalesie	Subcarpathia	80	Powiat niżański	50.4045	22.0801	6
+PL	37-200	Żurawiczki	Subcarpathia	80	Powiat przeworski	50.0153	22.499	6
+PL	37-200	Świętoniowa	Subcarpathia	80	Powiat przeworski	50.0965	22.4316	6
+PL	37-200	Urzejowice	Subcarpathia	80	Powiat przeworski	50.0126	22.4615	6
+PL	37-200	Studzian	Subcarpathia	80	Powiat przeworski	50.046	22.4587	6
+PL	37-200	Przeworsk	Subcarpathia	80	Powiat przeworski	50.0594	22.4958	6
+PL	37-200	Gwizdaj	Subcarpathia	80	Powiat przeworski	50.0619	22.4473	6
+PL	37-200	Grzęska	Subcarpathia	80	Powiat przeworski	50.0783	22.4507	6
+PL	37-200	Gorliczyna	Subcarpathia	80	Powiat przeworski	50.088	22.4957	6
+PL	37-200	Dębów	Subcarpathia	80	Powiat przeworski	50.0421	22.4435	6
+PL	37-200	Nowosielce	Subcarpathia	80	Powiat przeworski	50.0587	22.4013	6
+PL	37-201	Przeworsk	Subcarpathia	80	Powiat przeworski	50.0624	22.4796	6
+PL	37-203	Gniewczyna Łańcucka	Subcarpathia	80	Powiat przeworski	50.1077	22.4859	6
+PL	37-207	Białoboki	Subcarpathia	80	Powiat przeworski	50.0293	22.3867	6
+PL	37-207	Wolica	Subcarpathia	80	Powiat przeworski	50.0199	22.4148	6
+PL	37-207	Gać	Subcarpathia	80	Powiat przeworski	50.0257	22.3672	6
+PL	37-207	Ostrów	Subcarpathia	80	Powiat przeworski	50.0177	22.4024	6
+PL	37-220	Mikulice	Subcarpathia	80	Powiat przeworski	50.0094	22.4312	6
+PL	35-106	Kielanówka	Subcarpathia	80	Rzeszów County	50.0244	21.9269	6
+PL	36-001	Trzebownisko	Subcarpathia	80	Rzeszów County	50.0799	22.037	6
+PL	36-001	Nowa Wieś	Subcarpathia	80	Rzeszów County	50.0958	22.0392	6
+PL	36-001	Terliczka	Subcarpathia	80	Rzeszów County	50.0963	22.0695	6
+PL	36-002	Wólka Podleśna	Subcarpathia	80	Rzeszów County	50.1211	22.1096	6
+PL	36-002	Łukawiec	Subcarpathia	80	Rzeszów County	50.1007	22.1738	6
+PL	36-002	Stobierna	Subcarpathia	80	Rzeszów County	50.1471	22.0713	6
+PL	36-002	Jasionka	Subcarpathia	80	Rzeszów County	50.1204	22.0602	6
+PL	36-002	Tajęcina	Subcarpathia	80	Rzeszów County	50.123	22.0126	6
+PL	36-003	Hucisko	Subcarpathia	80	Rzeszów County	50.2209	22.0271	6
+PL	36-003	Przewrotne	Subcarpathia	80	Rzeszów County	50.2156	21.9629	6
+PL	36-004	Łąka	Subcarpathia	80	Rzeszów County	50.0862	22.0976	6
+PL	36-004	Łukawiec	Subcarpathia	80	Rzeszów County	50.1033	22.1223	6
+PL	36-004	Trzebownisko	Subcarpathia	80	Rzeszów County	50.0855	22.0384	6
+PL	36-004	Tajęcina	Subcarpathia	80	Rzeszów County	50.1213	22.0191	6
+PL	36-007	Strażów	Subcarpathia	80	Rzeszów County	50.0645	22.1215	6
+PL	36-007	Krasne	Subcarpathia	80	Rzeszów County	50.0503	22.0927	6
+PL	36-007	Malawa	Subcarpathia	80	Rzeszów County	50.0297	22.1039	6
+PL	36-046	Nosówka	Subcarpathia	80	Rzeszów County	50.0256	21.8805	6
+PL	36-047	Racławówka	Subcarpathia	80	Rzeszów County	50.0089	21.9169	6
+PL	36-050	Trzebuska	Subcarpathia	80	Rzeszów County	50.2083	22.084	6
+PL	36-050	Kąty Trzebuskie	Subcarpathia	80	Rzeszów County	50.2199	22.1499	6
+PL	36-050	Markowizna	Subcarpathia	80	Rzeszów County	50.2855	22.0992	6
+PL	36-050	Nienadówka	Subcarpathia	80	Rzeszów County	50.1957	22.0979	6
+PL	36-050	Sokołów Małopolski	Subcarpathia	80	Rzeszów County	50.231	22.1169	6
+PL	36-050	Wólka Niedźwiedzka	Subcarpathia	80	Rzeszów County	50.2427	22.2002	6
+PL	36-050	Wólka Sokołowska	Subcarpathia	80	Rzeszów County	50.2534	22.1617	6
+PL	36-050	Trzeboś	Subcarpathia	80	Rzeszów County	50.2085	22.1609	6
+PL	36-050	Turza	Subcarpathia	80	Rzeszów County	50.2487	22.1063	6
+PL	36-051	Wólka Sokołowska	Subcarpathia	80	Rzeszów County	50.2594	22.158	6
+PL	36-051	Markowizna	Subcarpathia	80	Rzeszów County	50.2873	22.0974	6
+PL	36-051	Górno	Subcarpathia	80	Rzeszów County	50.274	22.1568	6
+PL	36-053	Łowisko	Subcarpathia	80	Rzeszów County	50.3024	22.1786	6
+PL	36-053	Kamień	Subcarpathia	80	Rzeszów County	50.3264	22.1177	6
+PL	36-053	Nowy Kamień	Subcarpathia	80	Rzeszów County	50.3295	22.1561	6
+PL	36-054	Rudna Wielka	Subcarpathia	80	Rzeszów County	50.0866	21.9527	6
+PL	36-054	Mrowla	Subcarpathia	80	Rzeszów County	50.0959	21.914	6
+PL	36-055	Świlcza	Subcarpathia	80	Rzeszów County	50.0692	21.9012	6
+PL	36-055	Rudna Wielka	Subcarpathia	80	Rzeszów County	50.0902	21.9669	6
+PL	36-055	Mrowla	Subcarpathia	80	Rzeszów County	50.097	21.915	6
+PL	36-060	Głogów Małopolski	Subcarpathia	80	Rzeszów County	50.1489	21.9622	6
+PL	36-060	Hucisko	Subcarpathia	80	Rzeszów County	50.2221	22.0217	6
+PL	36-060	Budy Głogowskie	Subcarpathia	80	Rzeszów County	50.1541	21.9049	6
+PL	36-060	Lipie	Subcarpathia	80	Rzeszów County	50.1196	21.9421	6
+PL	36-060	Rudna Mała	Subcarpathia	80	Rzeszów County	50.1003	21.9681	6
+PL	36-061	Wysoka Głogowska	Subcarpathia	80	Rzeszów County	50.1542	22.0205	6
+PL	36-062	Zaczernie	Subcarpathia	80	Rzeszów County	50.0917	21.9969	6
+PL	36-062	Rudna Mała	Subcarpathia	80	Rzeszów County	50.1011	21.98	6
+PL	36-062	Jasionka	Subcarpathia	80	Rzeszów County	50.1247	22.0558	6
+PL	36-071	Rudna Wielka	Subcarpathia	80	Rzeszów County	50.0881	21.9496	6
+PL	36-071	Świlcza	Subcarpathia	80	Rzeszów County	50.0709	21.905	6
+PL	36-072	Świlcza	Subcarpathia	80	Rzeszów County	50.0731	21.9011	6
+PL	36-072	Bratkowice	Subcarpathia	80	Rzeszów County	50.1211	21.8982	6
+PL	36-073	Palikówka	Subcarpathia	80	Rzeszów County	50.0769	22.1313	6
+PL	36-073	Krasne	Subcarpathia	80	Rzeszów County	50.0503	22.077	6
+PL	36-073	Strażów	Subcarpathia	80	Rzeszów County	50.0643	22.1284	6
+PL	36-130	Pogwizdów Stary	Subcarpathia	80	Rzeszów County	50.2405	21.962	6
+PL	37-403	Jastkowice	Subcarpathia	80	Powiat stalowowolski	50.6044	22.1154	6
+PL	37-403	Studzieniec	Subcarpathia	80	Powiat stalowowolski	50.6002	22.2058	6
+PL	37-403	Słomiana	Subcarpathia	80	Powiat stalowowolski	50.5654	22.2042	6
+PL	37-403	Pysznica	Subcarpathia	80	Powiat stalowowolski	50.5714	22.1309	6
+PL	37-403	Kłyżów	Subcarpathia	80	Powiat stalowowolski	50.5461	22.1707	6
+PL	37-403	Krzaki	Subcarpathia	80	Powiat stalowowolski	50.5548	22.2156	6
+PL	37-403	Chłopska Wola	Subcarpathia	80	Powiat stalowowolski	50.5957	22.0762	6
+PL	37-415	Kotowa Wola	Subcarpathia	80	Powiat stalowowolski	50.6154	21.9292	6
+PL	37-415	Obojna	Subcarpathia	80	Powiat stalowowolski	50.6063	21.9815	6
+PL	37-415	Pilchów	Subcarpathia	80	Powiat stalowowolski	50.6179	22.0159	6
+PL	37-415	Turbia	Subcarpathia	80	Powiat stalowowolski	50.6193	21.9863	6
+PL	37-433	Pietropole	Subcarpathia	80	Powiat stalowowolski	50.3976	21.8868	6
+PL	37-433	Przyszów	Subcarpathia	80	Powiat stalowowolski	50.4813	21.9916	6
+PL	37-433	Stany	Subcarpathia	80	Powiat stalowowolski	50.4393	21.98	6
+PL	37-433	Gwoździec	Subcarpathia	80	Powiat stalowowolski	50.3729	21.9981	6
+PL	37-433	Maziarnia	Subcarpathia	80	Powiat stalowowolski	50.4542	22.0301	6
+PL	37-433	Ruda	Subcarpathia	80	Powiat stalowowolski	50.498	21.9983	6
+PL	37-433	Kołodzieje	Subcarpathia	80	Powiat stalowowolski	50.4633	22.0166	6
+PL	37-433	Korabina	Subcarpathia	80	Powiat stalowowolski	50.4003	21.9752	6
+PL	37-433	Cisów-Las	Subcarpathia	80	Powiat stalowowolski	50.3915	22.0015	6
+PL	37-433	Bojanów	Subcarpathia	80	Powiat stalowowolski	50.4179	21.9454	6
+PL	37-433	Laski	Subcarpathia	80	Powiat stalowowolski	50.4163	21.9824	6
+PL	37-433	Burdze	Subcarpathia	80	Powiat stalowowolski	50.5151	21.9755	6
+PL	37-450	Stalowa Wola	Subcarpathia	80	Powiat stalowowolski	50.5756	22.0558	6
+PL	37-450	Brandwica	Subcarpathia	80	Powiat stalowowolski	50.6154	22.0667	6
+PL	37-450	Bąków	Subcarpathia	80	Powiat stalowowolski	50.6177	22.0828	6
+PL	37-464	Agatówka	Subcarpathia	80	Powiat stalowowolski	50.608	22.0064	6
+PL	37-464	Stalowa Wola	Subcarpathia	80	Powiat stalowowolski	50.599	22.045	6
+PL	37-464	Pilchów	Subcarpathia	80	Powiat stalowowolski	50.6183	22.0195	6
+PL	39-400	Krawce	Subcarpathia	80	Powiat tarnobrzeski	50.5255	21.8966	6
+PL	39-410	Jamnica	Subcarpathia	80	Powiat tarnobrzeski	50.5755	21.9423	6
+PL	39-410	Grębów	Subcarpathia	80	Powiat tarnobrzeski	50.563	21.8848	6
+PL	39-410	Krawce	Subcarpathia	80	Powiat tarnobrzeski	50.5221	21.911	6
+PL	35-001	Rzeszów	Subcarpathia	80	Rzeszów	50.0417	22.0039	6
+PL	35-002	Rzeszów	Subcarpathia	80	Rzeszów	50.0387	22.0047	6
+PL	35-005	Rzeszów	Subcarpathia	80	Rzeszów	50.0415	22.0092	6
+PL	35-006	Rzeszów	Subcarpathia	80	Rzeszów	50.0416	22.014	6
+PL	35-010	Rzeszów	Subcarpathia	80	Rzeszów	50.0404	21.9961	6
+PL	35-011	Rzeszów	Subcarpathia	80	Rzeszów	50.0377	21.9925	6
+PL	35-015	Rzeszów	Subcarpathia	80	Rzeszów	50.0367	21.9931	6
+PL	35-016	Rzeszów	Subcarpathia	80	Rzeszów	50.0342	21.9952	6
+PL	35-017	Rzeszów	Subcarpathia	80	Rzeszów	50.038	22.0001	6
+PL	35-020	Rzeszów	Subcarpathia	80	Rzeszów	50.0316	21.9923	6
+PL	35-021	Rzeszów	Subcarpathia	80	Rzeszów	50.0297	21.9858	6
+PL	35-025	Rzeszów	Subcarpathia	80	Rzeszów	50.0362	21.9976	6
+PL	35-026	Rzeszów	Subcarpathia	80	Rzeszów	50.0336	21.9955	6
+PL	35-029	Rzeszów	Subcarpathia	80	Rzeszów	50.0198	21.9876	6
+PL	35-030	Rzeszów	Subcarpathia	80	Rzeszów	50.0357	22.001	6
+PL	35-032	Rzeszów	Subcarpathia	80	Rzeszów	50.0331	21.9993	6
+PL	35-033	Rzeszów	Subcarpathia	80	Rzeszów	50.0323	21.9966	6
+PL	35-036	Rzeszów	Subcarpathia	80	Rzeszów	50.0265	21.9888	6
+PL	35-037	Rzeszów	Subcarpathia	80	Rzeszów	50.0241	21.9831	6
+PL	35-038	Rzeszów	Subcarpathia	80	Rzeszów	50.0233	21.9763	6
+PL	35-040	Rzeszów	Subcarpathia	80	Rzeszów	50.0228	21.9836	6
+PL	35-042	Rzeszów	Subcarpathia	80	Rzeszów	50.0238	21.9869	6
+PL	35-045	Rzeszów	Subcarpathia	80	Rzeszów	50.028	21.9968	6
+PL	35-046	Rzeszów	Subcarpathia	80	Rzeszów	50.0293	21.9969	6
+PL	35-050	Rzeszów	Subcarpathia	80	Rzeszów	50.0291	21.9947	6
+PL	35-051	Rzeszów	Subcarpathia	80	Rzeszów	50.0286	21.9978	6
+PL	35-055	Rzeszów	Subcarpathia	80	Rzeszów	50.0343	22.0069	6
+PL	35-056	Rzeszów	Subcarpathia	80	Rzeszów	50.0337	22.0087	6
+PL	35-060	Rzeszów	Subcarpathia	80	Rzeszów	50.0356	22.0036	6
+PL	35-061	Rzeszów	Subcarpathia	80	Rzeszów	50.0357	22.0056	6
+PL	35-064	Rzeszów	Subcarpathia	80	Rzeszów	50.035	22.0086	6
+PL	35-065	Rzeszów	Subcarpathia	80	Rzeszów	50.0372	22.0096	6
+PL	35-068	Rzeszów	Subcarpathia	80	Rzeszów	50.0403	22.0026	6
+PL	35-069	Rzeszów	Subcarpathia	80	Rzeszów	50.0388	22.0018	6
+PL	35-070	Rzeszów	Subcarpathia	80	Rzeszów	50.04	22.0023	6
+PL	35-073	Rzeszów	Subcarpathia	80	Rzeszów	50.04	22.0085	6
+PL	35-074	Rzeszów	Subcarpathia	80	Rzeszów	50.0389	22.0105	6
+PL	35-077	Rzeszów	Subcarpathia	80	Rzeszów	50.0223	21.9892	6
+PL	35-078	Rzeszów	Subcarpathia	80	Rzeszów	50.0203	21.9948	6
+PL	35-079	Rzeszów	Subcarpathia	80	Rzeszów	50.0181	21.9913	6
+PL	35-080	Rzeszów	Subcarpathia	80	Rzeszów	50.0159	21.9764	6
+PL	35-082	Rzeszów	Subcarpathia	80	Rzeszów	50.0151	21.972	6
+PL	35-083	Rzeszów	Subcarpathia	80	Rzeszów	50.0068	21.959	6
+PL	35-084	Rzeszów	Subcarpathia	80	Rzeszów	50.0175	21.9842	6
+PL	35-086	Rzeszów	Subcarpathia	80	Rzeszów	50.0149	21.9918	6
+PL	35-100	Rzeszów	Subcarpathia	80	Rzeszów	50.0279	21.966	6
+PL	35-101	Rzeszów	Subcarpathia	80	Rzeszów	50.028	21.9603	6
+PL	35-102	Rzeszów	Subcarpathia	80	Rzeszów	50.031	21.9768	6
+PL	35-103	Rzeszów	Subcarpathia	80	Rzeszów	50.0311	21.9661	6
+PL	35-104	Rzeszów	Subcarpathia	80	Rzeszów	50.0313	21.9526	6
+PL	35-105	Rzeszów	Subcarpathia	80	Rzeszów	50.0225	21.9721	6
+PL	35-107	Rzeszów	Subcarpathia	80	Rzeszów	50.0262	21.9696	6
+PL	35-111	Rzeszów	Subcarpathia	80	Rzeszów	50.0417	21.9806	6
+PL	35-112	Rzeszów	Subcarpathia	80	Rzeszów	50.035	21.9823	6
+PL	35-113	Rzeszów	Subcarpathia	80	Rzeszów	50.0338	21.9838	6
+PL	35-114	Rzeszów	Subcarpathia	80	Rzeszów	50.0336	21.9798	6
+PL	35-115	Rzeszów	Subcarpathia	80	Rzeszów	50.0345	21.9753	6
+PL	35-116	Rzeszów	Subcarpathia	80	Rzeszów	50.0421	21.9773	6
+PL	35-117	Rzeszów	Subcarpathia	80	Rzeszów	50.0418	21.9751	6
+PL	35-118	Rzeszów	Subcarpathia	80	Rzeszów	50.0438	21.9743	6
+PL	35-119	Rzeszów	Subcarpathia	80	Rzeszów	50.0398	21.9711	6
+PL	35-120	Rzeszów	Subcarpathia	80	Rzeszów	50.0422	21.9718	6
+PL	35-122	Rzeszów	Subcarpathia	80	Rzeszów	50.0451	21.9696	6
+PL	35-124	Rzeszów	Subcarpathia	80	Rzeszów	50.0324	21.9735	6
+PL	35-201	Rzeszów	Subcarpathia	80	Rzeszów	50.0456	22.0069	6
+PL	35-202	Rzeszów	Subcarpathia	80	Rzeszów	50.0461	22.0096	6
+PL	35-203	Rzeszów	Subcarpathia	80	Rzeszów	50.0458	22.0125	6
+PL	35-205	Rzeszów	Subcarpathia	80	Rzeszów	50.0582	21.9914	6
+PL	35-206	Rzeszów	Subcarpathia	80	Rzeszów	50.0514	21.9837	6
+PL	35-207	Rzeszów	Subcarpathia	80	Rzeszów	50.0528	21.9848	6
+PL	35-208	Rzeszów	Subcarpathia	80	Rzeszów	50.0261	21.997	6
+PL	35-209	Rzeszów	Subcarpathia	80	Rzeszów	50.0534	21.9755	6
+PL	35-210	Rzeszów	Subcarpathia	80	Rzeszów	50.0448	21.9908	6
+PL	35-211	Rzeszów	Subcarpathia	80	Rzeszów	50.0453	21.9921	6
+PL	35-212	Rzeszów	Subcarpathia	80	Rzeszów	50.0809	21.9771	6
+PL	35-213	Rzeszów	Subcarpathia	80	Rzeszów	50.0508	21.9324	6
+PL	35-214	Rzeszów	Subcarpathia	80	Rzeszów	50.0613	21.9551	6
+PL	35-215	Rzeszów	Subcarpathia	80	Rzeszów	50.0454	22	6
+PL	35-216	Rzeszów	Subcarpathia	80	Rzeszów	50.0455	22.0026	6
+PL	35-222	Rzeszów	Subcarpathia	80	Rzeszów	50.0503	21.9854	6
+PL	35-224	Rzeszów	Subcarpathia	80	Rzeszów	50.0475	21.9851	6
+PL	35-225	Rzeszów	Subcarpathia	80	Rzeszów	50.0487	21.9819	6
+PL	35-230	Rzeszów	Subcarpathia	80	Rzeszów	50.0607	21.9963	6
+PL	35-231	Rzeszów	Subcarpathia	80	Rzeszów	50.0581	22.0018	6
+PL	35-232	Rzeszów	Subcarpathia	80	Rzeszów	50.0663	21.9852	6
+PL	35-233	Rzeszów	Subcarpathia	80	Rzeszów	50.0601	22.0069	6
+PL	35-234	Rzeszów	Subcarpathia	80	Rzeszów	50.0526	22.0074	6
+PL	35-235	Rzeszów	Subcarpathia	80	Rzeszów	50.0567	22.0077	6
+PL	35-236	Rzeszów	Subcarpathia	80	Rzeszów	50.0329	22.0172	6
+PL	35-241	Rzeszów	Subcarpathia	80	Rzeszów	50.0482	22.0013	6
+PL	35-242	Rzeszów	Subcarpathia	80	Rzeszów	50.0473	22.0076	6
+PL	35-300	Rzeszów	Subcarpathia	80	Rzeszów	50.0282	22.0475	6
+PL	35-301	Rzeszów	Subcarpathia	80	Rzeszów	50.0392	22.0413	6
+PL	35-302	Rzeszów	Subcarpathia	80	Rzeszów	50.0346	22.0302	6
+PL	35-303	Rzeszów	Subcarpathia	80	Rzeszów	50.0292	22.0263	6
+PL	35-305	Rzeszów	Subcarpathia	80	Rzeszów	50.0369	22.0207	6
+PL	35-306	Rzeszów	Subcarpathia	80	Rzeszów	50.0307	22.0201	6
+PL	35-307	Rzeszów	Subcarpathia	80	Rzeszów	50.0229	22.0296	6
+PL	35-308	Rzeszów	Subcarpathia	80	Rzeszów	50.0328	22.0245	6
+PL	35-309	Rzeszów	Subcarpathia	80	Rzeszów	50.0233	22.0052	6
+PL	35-310	Rzeszów	Subcarpathia	80	Rzeszów	50.0296	22.0138	6
+PL	35-311	Rzeszów	Subcarpathia	80	Rzeszów	50.0039	21.9939	6
+PL	35-312	Rzeszów	Subcarpathia	80	Rzeszów	50.0062	22.0018	6
+PL	35-315	Rzeszów	Subcarpathia	80	Rzeszów	50.0303	22.0023	6
+PL	35-321	Rzeszów	Subcarpathia	80	Rzeszów	50.044	22.0273	6
+PL	35-322	Rzeszów	Subcarpathia	80	Rzeszów	50.0578	22.0472	6
+PL	35-323	Rzeszów	Subcarpathia	80	Rzeszów	50.0431	22.0425	6
+PL	35-324	Rzeszów	Subcarpathia	80	Rzeszów	50.04	22.0464	6
+PL	35-326	Rzeszów	Subcarpathia	80	Rzeszów	50.0124	22.0107	6
+PL	35-328	Rzeszów	Subcarpathia	80	Rzeszów	50.0233	22.0234	6
+PL	35-329	Rzeszów	Subcarpathia	80	Rzeszów	50.0236	22.0178	6
+PL	35-330	Rzeszów	Subcarpathia	80	Rzeszów	50.0143	22.0595	6
+PL	35-332	Rzeszów	Subcarpathia	80	Rzeszów	50.0143	22.0144	6
+PL	35-333	Rzeszów	Subcarpathia	80	Rzeszów	50.0113	22.0128	6
+PL	35-404	Rzeszów	Subcarpathia	80	Rzeszów	50.0126	22.017	6
+PL	35-410	Rzeszów	Subcarpathia	80	Rzeszów	50.0218	22.0045	6
+PL	35-502	Rzeszów	Subcarpathia	80	Rzeszów	50.0605	21.968	6
+PL	35-503	Rzeszów	Subcarpathia	80	Rzeszów	50.0548	21.9591	6
+PL	35-504	Rzeszów	Subcarpathia	80	Rzeszów	50.0501	21.963	6
+PL	35-505	Rzeszów	Subcarpathia	80	Rzeszów	50.0469	21.9587	6
+PL	35-506	Rzeszów	Subcarpathia	80	Rzeszów	50.0583	21.9667	6
+PL	35-507	Rzeszów	Subcarpathia	80	Rzeszów	50.0571	21.9847	6
+PL	35-508	Rzeszów	Subcarpathia	80	Rzeszów	50.059	21.9818	6
+PL	35-509	Rzeszów	Subcarpathia	80	Rzeszów	50.0587	21.9784	6
+PL	35-510	Rzeszów	Subcarpathia	80	Rzeszów	50.0609	21.976	6
+PL	35-511	Rzeszów	Subcarpathia	80	Rzeszów	50.0596	21.9725	6
+PL	35-512	Rzeszów	Subcarpathia	80	Rzeszów	50.0615	21.9738	6
+PL	35-513	Rzeszów	Subcarpathia	80	Rzeszów	50.0597	21.9763	6
+PL	35-515	Rzeszów	Subcarpathia	80	Rzeszów	50.0502	21.9891	6
+PL	35-516	Rzeszów	Subcarpathia	80	Rzeszów	50.0453	21.9644	6
+PL	35-600	Rzeszów	Subcarpathia	80	Rzeszów	50.0041	22.0391	6
+PL	35-602	Rzeszów	Subcarpathia	80	Rzeszów	50.0045	22.0378	6
+PL	35-603	Rzeszów	Subcarpathia	80	Rzeszów	50.0101	22.0358	6
+PL	35-604	Rzeszów	Subcarpathia	80	Rzeszów	50.0079	22.0259	6
+PL	35-605	Rzeszów	Subcarpathia	80	Rzeszów	50.0055	22.0201	6
+PL	35-606	Rzeszów	Subcarpathia	80	Rzeszów	50.0193	22.0362	6
+PL	35-607	Rzeszów	Subcarpathia	80	Rzeszów	50.0232	22.0366	6
+PL	35-608	Rzeszów	Subcarpathia	80	Rzeszów	50.0211	22.0414	6
+PL	35-609	Rzeszów	Subcarpathia	80	Rzeszów	50.0224	22.0431	6
+PL	35-610	Rzeszów	Subcarpathia	80	Rzeszów	50.0242	22.0427	6
+PL	35-611	Rzeszów	Subcarpathia	80	Rzeszów	50.0257	22.0449	6
+PL	35-612	Rzeszów	Subcarpathia	80	Rzeszów	50.0329	22.0473	6
+PL	35-614	Rzeszów	Subcarpathia	80	Rzeszów	50.0335	22.06	6
+PL	35-615	Rzeszów	Subcarpathia	80	Rzeszów	50.0343	22.0413	6
+PL	35-616	Rzeszów	Subcarpathia	80	Rzeszów	50.0348	22.044	6
+PL	35-617	Rzeszów	Subcarpathia	80	Rzeszów	50.0356	22.0496	6
+PL	35-620	Rzeszów	Subcarpathia	80	Rzeszów	50.0397	22.0371	6
+PL	35-622	Rzeszów	Subcarpathia	80	Rzeszów	50.039	22.0362	6
+PL	35-623	Rzeszów	Subcarpathia	80	Rzeszów	50.0371	22.0428	6
+PL	35-624	Rzeszów	Subcarpathia	80	Rzeszów	50.0361	22.0422	6
+PL	35-625	Rzeszów	Subcarpathia	80	Rzeszów	50.035	22.0456	6
+PL	35-626	Rzeszów	Subcarpathia	80	Rzeszów	50.0364	22.0494	6
+PL	35-628	Rzeszów	Subcarpathia	80	Rzeszów	50.0368	22.0536	6
+PL	35-629	Rzeszów	Subcarpathia	80	Rzeszów	50.0339	22.0482	6
+PL	35-630	Rzeszów	Subcarpathia	80	Rzeszów	50.0333	22.0437	6
+PL	35-959	Rzeszów	Subcarpathia	80	Rzeszów	50.0273	21.9852	6

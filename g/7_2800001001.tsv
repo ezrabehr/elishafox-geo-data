@@ -1,0 +1,620 @@
+JP	286-0200	Tomisato Shi	Chiba Ken	04	Tomisato Shi	35.7512	140.3406	
+JP	286-0201	Hiyoshidai	Chiba Ken	04	Tomisato Shi	35.7512	140.3406	
+JP	286-0202	Hiyoshikura	Chiba Ken	04	Tomisato Shi	35.7618	140.3252	
+JP	286-0203	Kuno	Chiba Ken	04	Tomisato Shi	35.756	140.3365	
+JP	286-0204	Owa	Chiba Ken	04	Tomisato Shi	35.7512	140.3481	
+JP	286-0205	Nekona	Chiba Ken	04	Tomisato Shi	35.7358	140.3527	
+JP	286-0211	Goryo	Chiba Ken	04	Tomisato Shi	35.7196	140.3717	
+JP	286-0212	Tokura	Chiba Ken	04	Tomisato Shi	35.701	140.3628	
+JP	286-0213	Takamatsu	Chiba Ken	04	Tomisato Shi	35.6973	140.3267	
+JP	286-0214	Tatsuzawa	Chiba Ken	04	Tomisato Shi	35.708	140.3297	
+JP	286-0215	Tatsuzawashinden	Chiba Ken	04	Tomisato Shi	35.7148	140.3369	
+JP	286-0216	Koya	Chiba Ken	04	Tomisato Shi	35.7057	140.3484	
+JP	286-0221	Nanae	Chiba Ken	04	Tomisato Shi	35.739	140.3262	
+JP	286-0223	Shinnakazawa	Chiba Ken	04	Tomisato Shi	35.7072	140.3135	
+JP	286-0225	Misawa	Chiba Ken	04	Tomisato Shi	35.7136	140.3213	
+JP	286-0292	Nanae	Chiba Ken	04	Tomisato Shi	35.7268	140.3349	
+JP	287-0000	Katori Shi	Chiba Ken	04	Katori Shi	35.8968	140.4835	
+JP	287-0001	Sawara Ro	Chiba Ken	04	Katori Shi	35.8968	140.4835	
+JP	287-0002	Kita	Chiba Ken	04	Katori Shi	35.8968	140.4835	
+JP	287-0003	Sawara I	Chiba Ken	04	Katori Shi	35.8968	140.4835	
+JP	287-0004	Iwagasakidai	Chiba Ken	04	Katori Shi	35.8968	140.4835	
+JP	287-0005	Sawara Ho	Chiba Ken	04	Katori Shi	35.8968	140.4835	
+JP	287-0006	Shinohara I	Chiba Ken	04	Katori Shi	35.8968	140.4835	
+JP	287-0011	Tsunomiya	Chiba Ken	04	Katori Shi	35.9092	140.538	
+JP	287-0012	Okurayorogo	Chiba Ken	04	Katori Shi	35.8969	140.5438	
+JP	287-0013	Okura	Chiba Ken	04	Katori Shi	35.8882	140.5576	
+JP	287-0014	Tada	Chiba Ken	04	Katori Shi	35.8719	140.5412	
+JP	287-0015	Yoshiwara	Chiba Ken	04	Katori Shi	35.8774	140.5364	
+JP	287-0016	Niichiba	Chiba Ken	04	Katori Shi	35.8748	140.5214	
+JP	287-0017	Katori	Chiba Ken	04	Katori Shi	35.8859	140.5239	
+JP	287-0018	Yorogo	Chiba Ken	04	Katori Shi	35.8859	140.539	
+JP	287-0021	Shimono	Chiba Ken	04	Katori Shi	35.8508	140.5279	
+JP	287-0022	Kumiage	Chiba Ken	04	Katori Shi	35.8362	140.5216	
+JP	287-0023	Ichiyama	Chiba Ken	04	Katori Shi	35.828	140.4877	
+JP	287-0024	Fukuda	Chiba Ken	04	Katori Shi	35.8306	140.4772	
+JP	287-0025	Motoyahagi	Chiba Ken	04	Katori Shi	35.8474	140.4878	
+JP	287-0026	One	Chiba Ken	04	Katori Shi	35.8597	140.5026	
+JP	287-0027	Kayada	Chiba Ken	04	Katori Shi	35.8603	140.5148	
+JP	287-0031	Nippe	Chiba Ken	04	Katori Shi	35.8826	140.5141	
+JP	287-0032	Kamazuka	Chiba Ken	04	Katori Shi	35.8768	140.5154	
+JP	287-0033	Makino	Chiba Ken	04	Katori Shi	35.8792	140.4963	
+JP	287-0034	Nagayama	Chiba Ken	04	Katori Shi	35.8596	140.4909	
+JP	287-0035	Osaki	Chiba Ken	04	Katori Shi	35.8591	140.4795	
+JP	287-0036	Kanno	Chiba Ken	04	Katori Shi	35.8613	140.4728	
+JP	287-0037	Yokura	Chiba Ken	04	Katori Shi	35.876	140.4791	
+JP	287-0038	Toppa	Chiba Ken	04	Katori Shi	35.8623	140.4653	
+JP	287-0041	Tamatsukuri	Chiba Ken	04	Katori Shi	35.892	140.4768	
+JP	287-0042	Yamanobe	Chiba Ken	04	Katori Shi	35.8864	140.4712	
+JP	287-0043	Oto	Chiba Ken	04	Katori Shi	35.8878	140.4596	
+JP	287-0044	Katano	Chiba Ken	04	Katori Shi	35.8736	140.4551	
+JP	287-0045	Seki	Chiba Ken	04	Katori Shi	35.871	140.4446	
+JP	287-0046	Kamiogawa	Chiba Ken	04	Katori Shi	35.8809	140.4492	
+JP	287-0047	Tokizaki	Chiba Ken	04	Katori Shi	35.8788	140.4406	
+JP	287-0048	Nishiwada	Chiba Ken	04	Katori Shi	35.8756	140.4308	
+JP	287-0051	Niidera	Chiba Ken	04	Katori Shi	35.8968	140.4754	
+JP	287-0052	Morido	Chiba Ken	04	Katori Shi	35.901	140.4691	
+JP	287-0053	Otoshinden	Chiba Ken	04	Katori Shi	35.9122	140.4496	
+JP	287-0054	Otogawa	Chiba Ken	04	Katori Shi	35.8973	140.4524	
+JP	287-0055	Showamachi	Chiba Ken	04	Katori Shi	35.9039	140.4642	
+JP	287-0056	Iijima	Chiba Ken	04	Katori Shi	35.9122	140.4747	
+JP	287-0061	Yanaka	Chiba Ken	04	Katori Shi	35.8932	140.447	
+JP	287-0062	Terauchi	Chiba Ken	04	Katori Shi	35.8863	140.4381	
+JP	287-0063	Nishizaka	Chiba Ken	04	Katori Shi	35.8816	140.436	
+JP	287-0064	Mizuhodai	Chiba Ken	04	Katori Shi	35.8924	140.4368	
+JP	287-0065	Nishibeta	Chiba Ken	04	Katori Shi	35.8889	140.4271	
+JP	287-0066	Horinochi	Chiba Ken	04	Katori Shi	35.8938	140.4342	
+JP	287-0067	Kawajiri	Chiba Ken	04	Katori Shi	35.9107	140.4387	
+JP	287-0101	Takahagi	Chiba Ken	04	Katori Shi	35.8168	140.5345	
+JP	287-0102	Iwabe	Chiba Ken	04	Katori Shi	35.8167	140.5072	
+JP	287-0103	Nishitabe	Chiba Ken	04	Katori Shi	35.7934	140.51	
+JP	287-0104	Karike	Chiba Ken	04	Katori Shi	35.8031	140.497	
+JP	287-0105	Sawa	Chiba Ken	04	Katori Shi	35.807	140.4693	
+JP	287-0106	Arakita	Chiba Ken	04	Katori Shi	35.816	140.4878	
+JP	287-0107	Sukezawa	Chiba Ken	04	Katori Shi	35.8271	140.5031	
+JP	287-0801	Ogishima	Chiba Ken	04	Katori Shi	35.9342	140.5312	
+JP	287-0802	Kadozu	Chiba Ken	04	Katori Shi	35.9293	140.5499	
+JP	287-0803	Isoyama	Chiba Ken	04	Katori Shi	35.9215	140.5481	
+JP	287-0804	Ichiwada	Chiba Ken	04	Katori Shi	35.9174	140.567	
+JP	287-0805	Kokanzu	Chiba Ken	04	Katori Shi	35.9131	140.5663	
+JP	287-0806	Tsukisushinden	Chiba Ken	04	Katori Shi	35.906	140.5844	
+JP	287-0814	Nakazu	Chiba Ken	04	Katori Shi	35.9209	140.5221	
+JP	287-0821	Shinohara Ro	Chiba Ken	04	Katori Shi	35.923	140.4785	
+JP	287-0822	Sawara Ni	Chiba Ken	04	Katori Shi	35.923	140.4785	
+JP	287-0823	Kogaijima	Chiba Ken	04	Katori Shi	35.9267	140.4924	
+JP	287-0824	Nagashima	Chiba Ken	04	Katori Shi	35.9261	140.5025	
+JP	287-0825	Nomayawara	Chiba Ken	04	Katori Shi	35.9229	140.4574	
+JP	287-0826	Kokuno	Chiba Ken	04	Katori Shi	35.9163	140.4616	
+JP	287-8501	Sahara	Chiba Ken	04	Katori Shi	35.8833	140.5167	
+JP	287-8502	Sahara	Chiba Ken	04	Katori Shi	35.8833	140.5167	
+JP	287-8503	Sahara	Chiba Ken	04	Katori Shi	35.8833	140.5167	
+JP	287-8510	Sahara	Chiba Ken	04	Katori Shi	35.8833	140.5167	
+JP	287-8555	Kita	Chiba Ken	04	Katori Shi	35.8833	140.5167	
+JP	287-8585	Sahara	Chiba Ken	04	Katori Shi	35.8833	140.5167	
+JP	287-8601	Sahara	Chiba Ken	04	Katori Shi	35.8833	140.5167	
+JP	289-0301	Ichinowakeme	Chiba Ken	04	Katori Shi	35.8846	140.5773	
+JP	289-0302	Sannowakeme	Chiba Ken	04	Katori Shi	35.8799	140.5849	
+JP	289-0303	Tomita	Chiba Ken	04	Katori Shi	35.8807	140.599	
+JP	289-0304	Shimokobori	Chiba Ken	04	Katori Shi	35.8744	140.6093	
+JP	289-0305	Wakarego	Chiba Ken	04	Katori Shi	35.8623	140.5957	
+JP	289-0306	Kamikobori	Chiba Ken	04	Katori Shi	35.8598	140.5688	
+JP	289-0307	Mashita	Chiba Ken	04	Katori Shi	35.8676	140.577	
+JP	289-0308	Kinochimushihatakamikoboriiriaichio	Chiba Ken	04	Katori Shi	35.8632	140.5545	
+JP	289-0311	Yokaichiba	Chiba Ken	04	Katori Shi	35.8625	140.6023	
+JP	289-0312	Hongo	Chiba Ken	04	Katori Shi	35.8492	140.5875	
+JP	289-0313	Omigawa	Chiba Ken	04	Katori Shi	35.8589	140.6131	
+JP	289-0314	Noda	Chiba Ken	04	Katori Shi	35.8542	140.5936	
+JP	289-0326	Atamadai	Chiba Ken	04	Katori Shi	35.8121	140.622	
+JP	289-0327	Kubo	Chiba Ken	04	Katori Shi	35.8185	140.6172	
+JP	289-0328	Gogochi	Chiba Ken	04	Katori Shi	35.8261	140.6209	
+JP	289-0331	Hanegawa	Chiba Ken	04	Katori Shi	35.8456	140.5998	
+JP	289-0332	Minamiharachishinden	Chiba Ken	04	Katori Shi	35.8382	140.601	
+JP	289-0333	Iriaichi	Chiba Ken	04	Katori Shi	35.8388	140.6129	
+JP	289-0334	Kawagashira	Chiba Ken	04	Katori Shi	35.838	140.622	
+JP	289-0335	Kitaharachishinden	Chiba Ken	04	Katori Shi	35.8366	140.6163	
+JP	289-0336	Shinshinden	Chiba Ken	04	Katori Shi	35.8366	140.608	
+JP	289-0337	Kinochi	Chiba Ken	04	Katori Shi	35.8473	140.5788	
+JP	289-0338	Shimogawa	Chiba Ken	04	Katori Shi	35.844	140.5893	
+JP	289-0341	Mushihata	Chiba Ken	04	Katori Shi	35.849	140.5675	
+JP	289-0342	Ryuzaku	Chiba Ken	04	Katori Shi	35.8407	140.5591	
+JP	289-0343	Yamagawa	Chiba Ken	04	Katori Shi	35.8379	140.5704	
+JP	289-0344	Shirai	Chiba Ken	04	Katori Shi	35.834	140.5693	
+JP	289-0345	Hachihon	Chiba Ken	04	Katori Shi	35.8261	140.5701	
+JP	289-0346	Aburata	Chiba Ken	04	Katori Shi	35.8341	140.5463	
+JP	289-0347	Hatahoko	Chiba Ken	04	Katori Shi	35.8478	140.5494	
+JP	289-0348	Orihata	Chiba Ken	04	Katori Shi	35.8495	140.5412	
+JP	289-0349	Uchino	Chiba Ken	04	Katori Shi	35.8472	140.5585	
+JP	289-0392	Atamagawa	Chiba Ken	04	Katori Shi	35.8457	140.5945	
+JP	289-0393	Hanegawa	Chiba Ken	04	Katori Shi	35.8457	140.5945	
+JP	289-0401	Komenoi	Chiba Ken	04	Katori Shi	35.8288	140.5807	
+JP	289-0402	Omi	Chiba Ken	04	Katori Shi	35.8312	140.5901	
+JP	289-0403	Kawakami	Chiba Ken	04	Katori Shi	35.8314	140.5986	
+JP	289-0404	Koya	Chiba Ken	04	Katori Shi	35.8303	140.6087	
+JP	289-0405	Takenochi	Chiba Ken	04	Katori Shi	35.8244	140.5987	
+JP	289-0406	Tabe	Chiba Ken	04	Katori Shi	35.8163	140.5932	
+JP	289-0407	Nira	Chiba Ken	04	Katori Shi	35.8063	140.5703	
+JP	289-0408	Kanno	Chiba Ken	04	Katori Shi	35.8209	140.5586	
+JP	289-0411	Fuma	Chiba Ken	04	Katori Shi	35.7942	140.6029	
+JP	289-0412	Furuchi	Chiba Ken	04	Katori Shi	35.7917	140.6147	
+JP	289-0413	Shidaka	Chiba Ken	04	Katori Shi	35.7874	140.6204	
+JP	289-0414	Nagaoka	Chiba Ken	04	Katori Shi	35.7983	140.5865	
+JP	289-0421	Hatoyama	Chiba Ken	04	Katori Shi	35.7856	140.584	
+JP	289-0422	Kirizaku	Chiba Ken	04	Katori Shi	35.7738	140.5802	
+JP	289-0423	Ogawa	Chiba Ken	04	Katori Shi	35.7631	140.5597	
+JP	289-0424	Nissato	Chiba Ken	04	Katori Shi	35.7835	140.5654	
+JP	289-0425	Otogari	Chiba Ken	04	Katori Shi	35.7887	140.5526	
+JP	289-0426	Yamakura	Chiba Ken	04	Katori Shi	35.7901	140.5309	
+JP	289-0492	Nira	Chiba Ken	04	Katori Shi	35.8026	140.5831	
+JP	282-0032	Kayamashinden(Naritakokusaikukonai)	Chiba Ken	04	Sambu Gun 	35.7678	140.3731	
+JP	282-0033	Hishida(Naritakokusaikukonai)	Chiba Ken	04	Sambu Gun 	35.7678	140.3731	
+JP	282-0034	Osato(Naritakokusaikukonai)	Chiba Ken	04	Sambu Gun 	35.7678	140.3731	
+JP	282-0035	Iwayama(Naritakokusaikukonai)	Chiba Ken	04	Sambu Gun 	35.7678	140.3731	
+JP	289-1600	Shibayama Machi	Chiba Ken	04	Sambu Gun 	35.7204	140.4135	
+JP	289-1601	Kayamashinden(Sonota)	Chiba Ken	04	Sambu Gun 	35.7204	140.4135	
+JP	289-1602	Hishida(Sonota)	Chiba Ken	04	Sambu Gun 	35.7204	140.4135	
+JP	289-1603	Osato(Sonota)	Chiba Ken	04	Sambu Gun 	35.7204	140.4135	
+JP	289-1604	Ibitsu	Chiba Ken	04	Sambu Gun 	35.7294	140.4216	
+JP	289-1605	Odai	Chiba Ken	04	Sambu Gun 	35.7085	140.4186	
+JP	289-1606	Yamada	Chiba Ken	04	Sambu Gun 	35.7204	140.4138	
+JP	289-1607	Asakura	Chiba Ken	04	Sambu Gun 	35.7234	140.4002	
+JP	289-1608	Iwayama(Sonota)	Chiba Ken	04	Sambu Gun 	35.7204	140.4135	
+JP	289-1611	Obaraku	Chiba Ken	04	Sambu Gun 	35.7269	140.429	
+JP	289-1612	Kamifukiire	Chiba Ken	04	Sambu Gun 	35.7177	140.4289	
+JP	289-1613	Shimofukiire	Chiba Ken	04	Sambu Gun 	35.7133	140.432	
+JP	289-1614	Miyazaki	Chiba Ken	04	Sambu Gun 	35.705	140.4384	
+JP	289-1615	Sakai	Chiba Ken	04	Sambu Gun 	35.711	140.4417	
+JP	289-1616	Takaya	Chiba Ken	04	Sambu Gun 	35.7045	140.4424	
+JP	289-1617	Tonobeta	Chiba Ken	04	Sambu Gun 	35.7018	140.4489	
+JP	289-1618	Yamanaka	Chiba Ken	04	Sambu Gun 	35.6988	140.4352	
+JP	289-1619	Shibayama	Chiba Ken	04	Sambu Gun 	35.6915	140.4284	
+JP	289-1621	Makino	Chiba Ken	04	Sambu Gun 	35.7186	140.3841	
+JP	289-1622	Homa	Chiba Ken	04	Sambu Gun 	35.718	140.3977	
+JP	289-1623	Takada	Chiba Ken	04	Sambu Gun 	35.7107	140.3933	
+JP	289-1624	Koike	Chiba Ken	04	Sambu Gun 	35.6915	140.4138	4
+JP	289-1625	Niida	Chiba Ken	04	Sambu Gun 	35.6948	140.3953	
+JP	289-1626	Niidashinden	Chiba Ken	04	Sambu Gun 	35.6972	140.3805	
+JP	289-1692	Koji	Chiba Ken	04	Sambu Gun 	35.7119	140.4171	
+JP	289-1693	Koji	Chiba Ken	04	Sambu Gun 	35.7119	140.4171	
+JP	289-1700	Yokoshibahikari Machi	Chiba Ken	04	Sambu Gun 	35.6932	140.4839	
+JP	289-1701	Sasamoto	Chiba Ken	04	Sambu Gun 	35.7079	140.4904	
+JP	289-1702	Futamata	Chiba Ken	04	Sambu Gun 	35.6946	140.4881	
+JP	289-1703	Hojido	Chiba Ken	04	Sambu Gun 	35.6841	140.4849	
+JP	289-1704	Tomishita	Chiba Ken	04	Sambu Gun 	35.6785	140.4856	
+JP	289-1705	Home	Chiba Ken	04	Sambu Gun 	35.6881	140.4776	
+JP	289-1706	Ichinohara	Chiba Ken	04	Sambu Gun 	35.6944	140.479	
+JP	289-1707	Arai	Chiba Ken	04	Sambu Gun 	35.697	140.4718	
+JP	289-1708	Sasamotonegiri	Chiba Ken	04	Sambu Gun 	35.701	140.4941	
+JP	289-1711	Ogawadai	Chiba Ken	04	Sambu Gun 	35.6902	140.4943	
+JP	289-1712	Dai	Chiba Ken	04	Sambu Gun 	35.6856	140.4988	
+JP	289-1713	Kotabe	Chiba Ken	04	Sambu Gun 	35.6811	140.5028	
+JP	289-1714	Hahako	Chiba Ken	04	Sambu Gun 	35.6788	140.5113	
+JP	289-1715	Shibasaki	Chiba Ken	04	Sambu Gun 	35.6716	140.4945	
+JP	289-1716	Shibasakiminami	Chiba Ken	04	Sambu Gun 	35.6692	140.4912	
+JP	289-1717	Musho	Chiba Ken	04	Sambu Gun 	35.6771	140.4928	
+JP	289-1721	Yanaka	Chiba Ken	04	Sambu Gun 	35.666	140.5325	
+JP	289-1722	Mejino	Chiba Ken	04	Sambu Gun 	35.6481	140.5234	
+JP	289-1723	Kambara	Chiba Ken	04	Sambu Gun 	35.6518	140.5265	
+JP	289-1724	Harakata	Chiba Ken	04	Sambu Gun 	35.6455	140.5335	
+JP	289-1725	Odare	Chiba Ken	04	Sambu Gun 	35.6502	140.5273	
+JP	289-1726	Kido	Chiba Ken	04	Sambu Gun 	35.6284	140.5337	4
+JP	289-1727	Miyagawa	Chiba Ken	04	Sambu Gun 	35.6612	140.5141	4
+JP	289-1731	Kokawa	Chiba Ken	04	Sambu Gun 	35.6659	140.4861	
+JP	289-1732	Yokoshiba	Chiba Ken	04	Sambu Gun 	35.6601	140.4874	4
+JP	289-1733	Kuriyama	Chiba Ken	04	Sambu Gun 	35.6498	140.4977	
+JP	289-1734	Kitashimizu	Chiba Ken	04	Sambu Gun 	35.6316	140.5088	
+JP	289-1737	Torihamishimo	Chiba Ken	04	Sambu Gun 	35.6366	140.49	
+JP	289-1738	Torihamikami	Chiba Ken	04	Sambu Gun 	35.6401	140.4844	
+JP	289-1739	Torihamishinden	Chiba Ken	04	Sambu Gun 	35.645	140.4825	
+JP	289-1741	Nakadai	Chiba Ken	04	Sambu Gun 	35.6851	140.4352	
+JP	289-1742	Ushikuma	Chiba Ken	04	Sambu Gun 	35.6926	140.4472	
+JP	289-1743	Yatsudai	Chiba Ken	04	Sambu Gun 	35.6949	140.4564	
+JP	289-1744	Kidodai	Chiba Ken	04	Sambu Gun 	35.6838	140.4533	
+JP	289-1745	Onzumi	Chiba Ken	04	Sambu Gun 	35.6824	140.4655	
+JP	289-1746	Terakata	Chiba Ken	04	Sambu Gun 	35.6769	140.4668	
+JP	289-1747	Soneai	Chiba Ken	04	Sambu Gun 	35.6753	140.4713	
+JP	289-1748	Oki	Chiba Ken	04	Sambu Gun 	35.6754	140.4771	
+JP	289-1749	Ryogokushinden	Chiba Ken	04	Sambu Gun 	35.6675	140.4809	
+JP	289-1751	Nagayamadai	Chiba Ken	04	Sambu Gun 	35.6746	140.4384	
+JP	289-1752	Ubayama	Chiba Ken	04	Sambu Gun 	35.6729	140.4463	
+JP	289-1753	Toritate	Chiba Ken	04	Sambu Gun 	35.6722	140.4637	
+JP	289-1754	Sakata	Chiba Ken	04	Sambu Gun 	35.667	140.4738	
+JP	289-1755	Sakataike	Chiba Ken	04	Sambu Gun 	35.6618	140.4698	
+JP	289-1756	Nagakura	Chiba Ken	04	Sambu Gun 	35.6669	140.4615	
+JP	289-1757	Toyama	Chiba Ken	04	Sambu Gun 	35.6657	140.4438	
+JP	289-1793	Miyagawa	Chiba Ken	04	Sambu Gun 	35.6692	140.4864	
+JP	282-0001	Tennami	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-0002	Tenjimmine(Naritakokusaikukonai)	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-0003	Toho(Naritakokusaikukonai)	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-0004	Furugome(Naritakokusaikukonai)	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-0005	Kinone(Naritakokusaikukonai)	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-0006	Tokko(Naritakokusaikukonai)	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-0007	Horinochi(Naritakokusaikukonai)	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-0009	Toyomi(Naritakokusaikukonai)	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-0010	Kichioka(Naritakokusaikukonai)	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-0011	Sanrizuka(Goryobokujo.Naritakokusai	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-0012	Higashisanrizuka(Naritakokusaikukon	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-0021	Komaino(Naritakokusaikukonai)	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-0027	Kosuge(Naritakokusaikukonai)	Chiba Ken	04	Narita Shi	35.7678	140.3731	
+JP	282-8602	東京航空局　成田空港事務所	Chiba Ken	04	Narita Shi	35.8155	140.3576	
+JP	282-8610	日本航空インターナショナル　成田空港支店	Chiba Ken	04	Narita Shi	35.8155	140.3576	
+JP	286-0021	Tsuchiya	Chiba Ken	04	Narita Shi	35.7925	140.317	
+JP	286-0022	Teradai	Chiba Ken	04	Narita Shi	35.7875	140.3277	
+JP	286-0023	Narita	Chiba Ken	04	Narita Shi	35.7863	140.3192	
+JP	286-0024	Tamachi	Chiba Ken	04	Narita Shi	35.7839	140.3211	
+JP	286-0025	Azumacho	Chiba Ken	04	Narita Shi	35.7808	140.3217	
+JP	286-0026	Honcho	Chiba Ken	04	Narita Shi	35.7829	140.318	
+JP	286-0027	Nakamachi	Chiba Ken	04	Narita Shi	35.7837	140.3165	
+JP	286-0029	Uingutsuchiya	Chiba Ken	04	Narita Shi	35.7952	140.3192	
+JP	286-0031	Shimmachi	Chiba Ken	04	Narita Shi	35.7803	140.3133	
+JP	286-0032	Kamicho	Chiba Ken	04	Narita Shi	35.781	140.3166	
+JP	286-0033	Hanazakicho	Chiba Ken	04	Narita Shi	35.7767	140.3172	
+JP	286-0036	Karabe	Chiba Ken	04	Narita Shi	35.7783	140.3136	
+JP	286-0037	Hashikadai	Chiba Ken	04	Narita Shi	35.7783	140.3136	
+JP	286-0101	Toyomi(Sonota)	Chiba Ken	04	Narita Shi	35.7939	140.3595	
+JP	286-0102	Tenjimmine(Sonota)	Chiba Ken	04	Narita Shi	35.7939	140.3595	
+JP	286-0103	Toho(Sonota)	Chiba Ken	04	Narita Shi	35.7939	140.3595	
+JP	286-0104	Furugome(Sonota)	Chiba Ken	04	Narita Shi	35.7939	140.3595	
+JP	286-0105	Kinone(Sonota)	Chiba Ken	04	Narita Shi	35.7939	140.3595	
+JP	286-0106	Tokko(Sonota)	Chiba Ken	04	Narita Shi	35.7939	140.3595	
+JP	286-0107	Horinochi(Sonota)	Chiba Ken	04	Narita Shi	35.7939	140.3595	
+JP	286-0108	Nagata	Chiba Ken	04	Narita Shi	35.7939	140.3595	
+JP	286-0111	Sanrizuka(Sonota)	Chiba Ken	04	Narita Shi	35.7452	140.3718	
+JP	286-0112	Higashisanrizuka(Sonota)	Chiba Ken	04	Narita Shi	35.7452	140.3718	
+JP	286-0113	Minamisanrizuka	Chiba Ken	04	Narita Shi	35.7325	140.3829	
+JP	286-0114	Honjo	Chiba Ken	04	Narita Shi	35.7386	140.3656	
+JP	286-0115	Nishisanrizuka	Chiba Ken	04	Narita Shi	35.7448	140.3649	
+JP	286-0116	Sanrizukagoryo	Chiba Ken	04	Narita Shi	35.7496	140.371	
+JP	286-0117	Sanrizukahikarigaoka	Chiba Ken	04	Narita Shi	35.7507	140.3757	
+JP	286-0118	Honsanrizuka	Chiba Ken	04	Narita Shi	35.7552	140.3708	
+JP	286-0121	Komaino(Sonota)	Chiba Ken	04	Narita Shi	35.7606	140.355	
+JP	286-0122	Oshimizu	Chiba Ken	04	Narita Shi	35.7631	140.3647	
+JP	286-0123	Shinkomaino	Chiba Ken	04	Narita Shi	35.7544	140.3648	
+JP	286-0124	Hatakeda	Chiba Ken	04	Narita Shi	35.7534	140.3574	
+JP	286-0125	Kawaguri	Chiba Ken	04	Narita Shi	35.7648	140.3391	
+JP	286-0126	Kumeno	Chiba Ken	04	Narita Shi	35.7671	140.3489	
+JP	286-0127	Kosuge(Sonota)	Chiba Ken	04	Narita Shi	35.7606	140.355	
+JP	286-0131	Oyama	Chiba Ken	04	Narita Shi	35.7855	140.3491	
+JP	286-0132	Baba	Chiba Ken	04	Narita Shi	35.7851	140.3416	
+JP	286-0133	Yoshikura	Chiba Ken	04	Narita Shi	35.7747	140.3448	
+JP	286-0134	Towada	Chiba Ken	04	Narita Shi	35.7767	140.329	
+JP	286-0135	Yamanosaku	Chiba Ken	04	Narita Shi	35.788	140.3352	
+JP	286-0136	Kume	Chiba Ken	04	Narita Shi	35.7899	140.3404	
+JP	286-0137	Goshonochi	Chiba Ken	04	Narita Shi	35.7826	140.3291	
+JP	286-0803	Ansai	Chiba Ken	04	Narita Shi	35.8576	140.3125	
+JP	286-0811	Isobe	Chiba Ken	04	Narita Shi	35.8458	140.326	
+JP	286-0812	Mizukake	Chiba Ken	04	Narita Shi	35.8474	140.3332	
+JP	286-0813	Inoka	Chiba Ken	04	Narita Shi	35.8384	140.3335	
+JP	286-0814	Hataya	Chiba Ken	04	Narita Shi	35.8387	140.3476	
+JP	286-0815	Tsuchimuro	Chiba Ken	04	Narita Shi	35.8304	140.3659	
+JP	286-0816	Naruge	Chiba Ken	04	Narita Shi	35.8257	140.355	
+JP	286-0817	Ou	Chiba Ken	04	Narita Shi	35.8302	140.3416	
+JP	286-0818	Araumi	Chiba Ken	04	Narita Shi	35.8366	140.3248	
+JP	286-0819	Kuzumichuo	Chiba Ken	04	Narita Shi	35.8367	140.341	
+JP	286-0821	Omuro	Chiba Ken	04	Narita Shi	35.827	140.3764	
+JP	286-0822	Shiba	Chiba Ken	04	Narita Shi	35.8295	140.3905	
+JP	286-0823	Koizumi	Chiba Ken	04	Narita Shi	35.8115	140.3705	
+JP	286-0824	Nogedaira	Chiba Ken	04	Narita Shi	35.7991	140.3482	
+JP	286-0825	Shinizumi	Chiba Ken	04	Narita Shi	35.8097	140.3565	
+JP	286-0826	Higashiizumi	Chiba Ken	04	Narita Shi	35.8159	140.3483	
+JP	286-0827	Nishiizumi	Chiba Ken	04	Narita Shi	35.8167	140.3398	
+JP	286-0831	Ashida	Chiba Ken	04	Narita Shi	35.8194	140.3276	
+JP	286-0832	Akaogi	Chiba Ken	04	Narita Shi	35.8067	140.3347	
+JP	286-0833	Higashikanayama	Chiba Ken	04	Narita Shi	35.795	140.3369	
+JP	286-0834	Wada	Chiba Ken	04	Narita Shi	35.7986	140.331	
+JP	286-0835	Sekido	Chiba Ken	04	Narita Shi	35.7942	140.3293	
+JP	286-0836	Shimokanayama	Chiba Ken	04	Narita Shi	35.7997	140.3222	
+JP	286-0837	Nittsuma	Chiba Ken	04	Narita Shi	35.8139	140.3186	
+JP	286-8501	Karabe	Chiba Ken	04	Narita Shi	35.8155	140.3576	
+JP	286-8520	Hatakeda	Chiba Ken	04	Narita Shi	35.8155	140.3576	
+JP	286-8521	Akasaka	Chiba Ken	04	Narita Shi	35.8155	140.3576	
+JP	286-8523	Iitacho	Chiba Ken	04	Narita Shi	35.8155	140.3576	
+JP	286-8585	Hanazakicho	Chiba Ken	04	Narita Shi	35.8155	140.3576	
+JP	286-8588	Minamihadori	Chiba Ken	04	Narita Shi	35.8155	140.3576	
+JP	286-8686	Kozunomori	Chiba Ken	04	Narita Shi	35.8155	140.3576	
+JP	287-0201	Shibata	Chiba Ken	04	Narita Shi	35.8608	140.4304	
+JP	287-0202	Home	Chiba Ken	04	Narita Shi	35.8605	140.4406	
+JP	287-0203	Murata	Chiba Ken	04	Narita Shi	35.8586	140.4476	
+JP	287-0204	Ino	Chiba Ken	04	Narita Shi	35.8355	140.4321	
+JP	287-0205	Nado	Chiba Ken	04	Narita Shi	35.8559	140.4235	
+JP	287-0206	Sengen	Chiba Ken	04	Narita Shi	35.8515	140.4407	
+JP	287-0211	Tokoro	Chiba Ken	04	Narita Shi	35.8569	140.4566	
+JP	287-0212	Higashinodai	Chiba Ken	04	Narita Shi	35.8344	140.4629	
+JP	287-0213	Onuma	Chiba Ken	04	Narita Shi	35.8177	140.4601	
+JP	287-0214	Yokoyama	Chiba Ken	04	Narita Shi	35.824	140.4461	
+JP	287-0215	Majori	Chiba Ken	04	Narita Shi	35.832	140.4506	
+JP	287-0216	Najiki	Chiba Ken	04	Narita Shi	35.8391	140.448	
+JP	287-0217	Sakurada	Chiba Ken	04	Narita Shi	35.8465	140.4458	
+JP	287-0221	Kanrin	Chiba Ken	04	Narita Shi	35.8117	140.4456	
+JP	287-0222	Maebayashi	Chiba Ken	04	Narita Shi	35.7969	140.4326	
+JP	287-0224	Shinden	Chiba Ken	04	Narita Shi	35.7962	140.3969	
+JP	287-0225	Kichioka(Sonota)	Chiba Ken	04	Narita Shi	35.8045	140.4249	
+JP	287-0227	Hitotsubota	Chiba Ken	04	Narita Shi	35.8133	140.4246	
+JP	287-0232	Kuizaki	Chiba Ken	04	Narita Shi	35.8523	140.4017	
+JP	287-0233	Tokayama	Chiba Ken	04	Narita Shi	35.8532	140.41	
+JP	287-0234	Matsuko	Chiba Ken	04	Narita Shi	35.8334	140.419	
+JP	287-0235	Usukuri	Chiba Ken	04	Narita Shi	35.8242	140.423	
+JP	287-0236	Tsubura	Chiba Ken	04	Narita Shi	35.8325	140.4064	
+JP	287-0237	Nakano	Chiba Ken	04	Narita Shi	35.8469	140.4012	
+JP	287-0241	Mizunokami	Chiba Ken	04	Narita Shi	35.8071	140.4074	
+JP	287-0242	Taragai	Chiba Ken	04	Narita Shi	35.796	140.4136	
+JP	287-0243	Taieitoyomi	Chiba Ken	04	Narita Shi	35.7822	140.4288	
+JP	287-0244	Kawakami	Chiba Ken	04	Narita Shi	35.7912	140.4085	
+JP	287-0292	Matsuko	Chiba Ken	04	Narita Shi	35.8291	140.4296	
+JP	289-0101	Kobuke	Chiba Ken	04	Narita Shi	35.8949	140.3636	
+JP	289-0102	Nomagome	Chiba Ken	04	Narita Shi	35.8945	140.3732	
+JP	289-0103	Taka	Chiba Ken	04	Narita Shi	35.8854	140.3777	
+JP	289-0104	Tobu	Chiba Ken	04	Narita Shi	35.8766	140.3784	
+JP	289-0105	Nakazato	Chiba Ken	04	Narita Shi	35.8707	140.377	
+JP	289-0106	Ono	Chiba Ken	04	Narita Shi	35.875	140.3681	
+JP	289-0107	Saruyama	Chiba Ken	04	Narita Shi	35.8725	140.3505	
+JP	289-0108	Takaoka	Chiba Ken	04	Narita Shi	35.8803	140.3533	
+JP	289-0109	Owada	Chiba Ken	04	Narita Shi	35.8842	140.3641	
+JP	289-0111	Nagi	Chiba Ken	04	Narita Shi	35.8711	140.3922	
+JP	289-0112	Aoyama	Chiba Ken	04	Narita Shi	35.859	140.3824	
+JP	289-0113	Kuramizu	Chiba Ken	04	Narita Shi	35.8554	140.3874	
+JP	289-0114	Narui	Chiba Ken	04	Narita Shi	35.8456	140.3801	
+JP	289-0115	Jizoharashinden	Chiba Ken	04	Narita Shi	35.843	140.3939	
+JP	289-0116	Nagoya	Chiba Ken	04	Narita Shi	35.8525	140.3615	
+JP	289-0117	Nanasawa	Chiba Ken	04	Narita Shi	35.8639	140.3718	
+JP	289-0121	Osuge	Chiba Ken	04	Narita Shi	35.8616	140.3539	
+JP	289-0122	Takakura	Chiba Ken	04	Narita Shi	35.8464	140.3483	
+JP	289-0123	Yotsuya	Chiba Ken	04	Narita Shi	35.85	140.3371	
+JP	289-0124	Nishiosuka	Chiba Ken	04	Narita Shi	35.8573	140.338	
+JP	289-0125	Namegawa	Chiba Ken	04	Narita Shi	35.8654	140.3389	
+JP	289-0126	Shinkawa	Chiba Ken	04	Narita Shi	35.8593	140.324	
+JP	289-0192	Saruyama	Chiba Ken	04	Narita Shi	35.8672	140.3645	
+JP	282-0031	Hitokuwada(Naritakokusaikukonai)	Chiba Ken	04	Katori Gun 	35.7678	140.3731	
+JP	289-0100	Kozaki Machi	Chiba Ken	04	Katori Gun 	35.8816	140.3673	
+JP	289-0201	Koya	Chiba Ken	04	Katori Gun 	35.9064	140.4331	
+JP	289-0202	Kori	Chiba Ken	04	Katori Gun 	35.8947	140.4138	
+JP	289-0203	Onuki	Chiba Ken	04	Katori Gun 	35.8905	140.4224	
+JP	289-0204	Shikinoka	Chiba Ken	04	Katori Gun 	35.8887	140.4139	
+JP	289-0205	Ima	Chiba Ken	04	Katori Gun 	35.9037	140.4239	
+JP	289-0211	Tachino	Chiba Ken	04	Katori Gun 	35.8836	140.4125	
+JP	289-0212	Takeda	Chiba Ken	04	Katori Gun 	35.8775	140.4147	
+JP	289-0213	Shin	Chiba Ken	04	Katori Gun 	35.8809	140.4245	
+JP	289-0214	Kenari	Chiba Ken	04	Katori Gun 	35.8668	140.4301	
+JP	289-0215	Kohara	Chiba Ken	04	Katori Gun 	35.8662	140.4088	
+JP	289-0216	Uebo	Chiba Ken	04	Katori Gun 	35.8809	140.4016	
+JP	289-0217	Fujinodai	Chiba Ken	04	Katori Gun 	35.8883	140.411	
+JP	289-0221	Kozakihonshuku	Chiba Ken	04	Katori Gun 	35.9053	140.4021	
+JP	289-0222	Namiki	Chiba Ken	04	Katori Gun 	35.8937	140.4019	
+JP	289-0223	Komatsu	Chiba Ken	04	Katori Gun 	35.8917	140.3904	
+JP	289-0224	Matsuzaki	Chiba Ken	04	Katori Gun 	35.8972	140.3819	
+JP	289-0225	Jusammado	Chiba Ken	04	Katori Gun 	35.9024	140.3822	
+JP	289-0226	Kozakishinshuku	Chiba Ken	04	Katori Gun 	35.9013	140.3925	
+JP	289-0292	Kozakihonshuku	Chiba Ken	04	Katori Gun 	35.89	140.409	
+JP	289-2200	Tako Machi	Chiba Ken	04	Katori Gun 	35.7345	140.4654	
+JP	289-2231	Iizasa	Chiba Ken	04	Katori Gun 	35.7631	140.4451	
+JP	289-2232	Kita	Chiba Ken	04	Katori Gun 	35.7397	140.4465	
+JP	289-2233	Hayashi	Chiba Ken	04	Katori Gun 	35.7263	140.4435	
+JP	289-2234	Gotanda	Chiba Ken	04	Katori Gun 	35.7326	140.4408	
+JP	289-2235	Magura	Chiba Ken	04	Katori Gun 	35.7604	140.4291	
+JP	289-2236	Hitokuwada(Sonota)	Chiba Ken	04	Katori Gun 	35.7444	140.441	
+JP	289-2241	Tako	Chiba Ken	04	Katori Gun 	35.7387	140.4684	4
+JP	289-2242	Somei	Chiba Ken	04	Katori Gun 	35.7433	140.4581	
+JP	289-2243	Shima	Chiba Ken	04	Katori Gun 	35.7204	140.47	
+JP	289-2244	Funakoshi	Chiba Ken	04	Katori Gun 	35.7113	140.4649	
+JP	289-2245	Ushino	Chiba Ken	04	Katori Gun 	35.7019	140.4618	
+JP	289-2246	Chida	Chiba Ken	04	Katori Gun 	35.7151	140.4449	
+JP	289-2247	Mito	Chiba Ken	04	Katori Gun 	35.7221	140.4503	
+JP	289-2251	Kitanaka	Chiba Ken	04	Katori Gun 	35.7558	140.4929	
+JP	289-2252	Minamiwada	Chiba Ken	04	Katori Gun 	35.7443	140.4992	
+JP	289-2253	Minamikariate	Chiba Ken	04	Katori Gun 	35.7403	140.4982	
+JP	289-2254	Toki	Chiba Ken	04	Katori Gun 	35.7377	140.5006	
+JP	289-2255	Minaminamiki	Chiba Ken	04	Katori Gun 	35.7277	140.4871	
+JP	289-2256	Nakamurashinden	Chiba Ken	04	Katori Gun 	35.7284	140.4789	
+JP	289-2257	Minaminaka	Chiba Ken	04	Katori Gun 	35.7367	140.4868	
+JP	289-2292	Tako	Chiba Ken	04	Katori Gun 	35.7345	140.4654	
+JP	289-2301	Idenuma	Chiba Ken	04	Katori Gun 	35.7874	140.4709	
+JP	289-2302	Hinoki	Chiba Ken	04	Katori Gun 	35.7845	140.4627	
+JP	289-2303	Okado	Chiba Ken	04	Katori Gun 	35.7758	140.4688	
+JP	289-2304	Takatsuhara	Chiba Ken	04	Katori Gun 	35.7664	140.4658	
+JP	289-2305	Otaka	Chiba Ken	04	Katori Gun 	35.7739	140.4553	
+JP	289-2306	Toyomi	Chiba Ken	04	Katori Gun 	35.7942	140.4522	
+JP	289-2311	Motomikura	Chiba Ken	04	Katori Gun 	35.7951	140.4896	
+JP	289-2312	Sakumikura	Chiba Ken	04	Katori Gun 	35.787	140.4972	
+JP	289-2313	Tsugiura	Chiba Ken	04	Katori Gun 	35.7775	140.4851	
+JP	289-2314	Nishifuruchi	Chiba Ken	04	Katori Gun 	35.768	140.4825	
+JP	289-2315	Goshodai	Chiba Ken	04	Katori Gun 	35.7603	140.481	
+JP	289-2316	Terasaku	Chiba Ken	04	Katori Gun 	35.7583	140.4748	
+JP	289-2317	Idoyama	Chiba Ken	04	Katori Gun 	35.7554	140.4674	
+JP	289-2321	Higashimatsusaki	Chiba Ken	04	Katori Gun 	35.7722	140.5299	
+JP	289-2322	Saka	Chiba Ken	04	Katori Gun 	35.7635	140.5409	
+JP	289-2323	Hoda	Chiba Ken	04	Katori Gun 	35.7598	140.5246	
+JP	289-2324	Kawashima	Chiba Ken	04	Katori Gun 	35.7673	140.5222	
+JP	289-2325	Minamitamatsukuri	Chiba Ken	04	Katori Gun 	35.7715	140.5052	
+JP	289-0501	Seiwaotsu	Chiba Ken	04	Asahi Shi	35.7743	140.6159	
+JP	289-0502	Nagabe	Chiba Ken	04	Asahi Shi	35.7819	140.6237	
+JP	289-0511	Kaburaki	Chiba Ken	04	Asahi Shi	35.7644	140.5888	
+JP	289-0512	Minamihorinochi	Chiba Ken	04	Asahi Shi	35.7675	140.6117	
+JP	289-0516	Yonegome	Chiba Ken	04	Asahi Shi	35.7545	140.6151	
+JP	289-0517	Manriki	Chiba Ken	04	Asahi Shi	35.7506	140.5949	
+JP	289-0518	Akita	Chiba Ken	04	Asahi Shi	35.7422	140.5778	
+JP	289-0592	Minamihorinochi	Chiba Ken	04	Asahi Shi	35.7683	140.6229	
+JP	289-2524	Jinguji	Chiba Ken	04	Asahi Shi	35.6888	140.623	
+JP	289-2531	Idono	Chiba Ken	04	Asahi Shi	35.7089	140.6226	
+JP	289-2532	Komagome	Chiba Ken	04	Asahi Shi	35.6999	140.6154	
+JP	289-2533	Otsukahara	Chiba Ken	04	Asahi Shi	35.6938	140.6091	
+JP	289-2534	Izumikawa	Chiba Ken	04	Asahi Shi	35.7005	140.6093	
+JP	289-2535	Kawaguchi	Chiba Ken	04	Asahi Shi	35.7118	140.5951	
+JP	289-2100	Sosa Shi	Chiba Ken	04	Sosa Shi	35.7255	140.5605	
+JP	289-2101	Harumi	Chiba Ken	04	Sosa Shi	35.7303	140.585	
+JP	289-2102	Tsubaki	Chiba Ken	04	Sosa Shi	35.7182	140.5756	
+JP	289-2103	Miyamoto	Chiba Ken	04	Sosa Shi	35.7131	140.5532	
+JP	289-2104	Oio	Chiba Ken	04	Sosa Shi	35.7093	140.5449	
+JP	289-2105	Yamakuwa	Chiba Ken	04	Sosa Shi	35.7185	140.544	
+JP	289-2106	Iizuka	Chiba Ken	04	Sosa Shi	35.7335	140.5526	
+JP	289-2107	Yonemochi	Chiba Ken	04	Sosa Shi	35.7341	140.568	
+JP	289-2108	Odera	Chiba Ken	04	Sosa Shi	35.747	140.5607	
+JP	289-2111	Kawamukai	Chiba Ken	04	Sosa Shi	35.7033	140.605	
+JP	289-2112	Ogino	Chiba Ken	04	Sosa Shi	35.6958	140.6004	
+JP	289-2113	Hiragi	Chiba Ken	04	Sosa Shi	35.6976	140.5905	
+JP	289-2114	Joyanaka	Chiba Ken	04	Sosa Shi	35.7027	140.572	
+JP	289-2115	Higashiya	Chiba Ken	04	Sosa Shi	35.7053	140.5835	
+JP	289-2121	Higashikozasa	Chiba Ken	04	Sosa Shi	35.6859	140.6014	
+JP	289-2122	Yoshizaki	Chiba Ken	04	Sosa Shi	35.674	140.6117	
+JP	289-2123	Nagaya	Chiba Ken	04	Sosa Shi	35.6701	140.5994	
+JP	289-2124	Nobuto	Chiba Ken	04	Sosa Shi	35.6817	140.5922	
+JP	289-2125	Nishikozasa	Chiba Ken	04	Sosa Shi	35.6836	140.5824	
+JP	289-2131	Midoridaira	Chiba Ken	04	Sosa Shi	35.6854	140.5715	
+JP	289-2132	Taka	Chiba Ken	04	Sosa Shi	35.6815	140.5605	
+JP	289-2133	Kabuzato	Chiba Ken	04	Sosa Shi	35.672	140.5444	
+JP	289-2134	Yokosuka	Chiba Ken	04	Sosa Shi	35.6853	140.5459	
+JP	289-2135	Koya	Chiba Ken	04	Sosa Shi	35.6791	140.5298	
+JP	289-2136	Tokizone	Chiba Ken	04	Sosa Shi	35.6778	140.518	
+JP	289-2141	Yokaichiba Ha	Chiba Ken	04	Sosa Shi	35.6941	140.5207	
+JP	289-2142	Yokaichiba Ni	Chiba Ken	04	Sosa Shi	35.6941	140.5207	
+JP	289-2143	Yokaichiba Ro	Chiba Ken	04	Sosa Shi	35.6941	140.5207	
+JP	289-2144	Yokaichiba I	Chiba Ken	04	Sosa Shi	35.6941	140.5207	
+JP	289-2145	Wakashiocho	Chiba Ken	04	Sosa Shi	35.7029	140.5436	
+JP	289-2146	Yokaichiba Ho	Chiba Ken	04	Sosa Shi	35.6941	140.5207	
+JP	289-2147	Iigura	Chiba Ken	04	Sosa Shi	35.6914	140.5142	
+JP	289-2148	Iiguradai	Chiba Ken	04	Sosa Shi	35.6894	140.5195	
+JP	289-2149	Kaizuka	Chiba Ken	04	Sosa Shi	35.6926	140.5054	
+JP	289-2151	Oura	Chiba Ken	04	Sosa Shi	35.7259	140.5347	
+JP	289-2152	Matsuyama	Chiba Ken	04	Sosa Shi	35.7149	140.5277	
+JP	289-2153	Nakadai	Chiba Ken	04	Sosa Shi	35.7081	140.5291	
+JP	289-2154	Tomioka	Chiba Ken	04	Sosa Shi	35.706	140.5231	
+JP	289-2155	Yappe	Chiba Ken	04	Sosa Shi	35.7248	140.5176	
+JP	289-2156	Nagaoka	Chiba Ken	04	Sosa Shi	35.7285	140.5245	
+JP	289-2157	Horinochi	Chiba Ken	04	Sosa Shi	35.718	140.5261	
+JP	289-2161	Iriyamazaki	Chiba Ken	04	Sosa Shi	35.7294	140.5082	
+JP	289-2162	Minamiyamazaki	Chiba Ken	04	Sosa Shi	35.7244	140.5106	
+JP	289-2163	Minamikanzaki	Chiba Ken	04	Sosa Shi	35.7206	140.5109	
+JP	289-2164	Kizumi	Chiba Ken	04	Sosa Shi	35.7104	140.5134	
+JP	289-2165	Takubo	Chiba Ken	04	Sosa Shi	35.7027	140.513	
+JP	289-2166	Shimura	Chiba Ken	04	Sosa Shi	35.7014	140.5076	
+JP	289-2167	Kamezaki	Chiba Ken	04	Sosa Shi	35.7034	140.5033	
+JP	289-2168	Hisakata	Chiba Ken	04	Sosa Shi	35.7126	140.5053	
+JP	289-2169	Yoshida	Chiba Ken	04	Sosa Shi	35.7226	140.4964	
+JP	289-2171	Uchiyama	Chiba Ken	04	Sosa Shi	35.7467	140.5418	
+JP	289-2172	Negoya	Chiba Ken	04	Sosa Shi	35.7388	140.5325	
+JP	289-2173	Iidaka	Chiba Ken	04	Sosa Shi	35.7428	140.5277	
+JP	289-2174	Kozaki	Chiba Ken	04	Sosa Shi	35.7371	140.5177	
+JP	289-2175	Katako	Chiba Ken	04	Sosa Shi	35.7422	140.5166	
+JP	289-2176	Ohori	Chiba Ken	04	Sosa Shi	35.742	140.5083	
+JP	289-2177	Kanabara	Chiba Ken	04	Sosa Shi	35.7506	140.5104	
+JP	289-2178	Aguyama	Chiba Ken	04	Sosa Shi	35.7517	140.5184	
+JP	289-2179	Odaka	Chiba Ken	04	Sosa Shi	35.7545	140.5334	
+JP	289-2192	Imaizumi	Chiba Ken	04	Sosa Shi	35.7105	140.5406	
+JP	289-2197	タイヘイ　株式会社	Chiba Ken	04	Sosa Shi	35.7105	140.5406	
+JP	289-2198	匝瑳市役所	Chiba Ken	04	Sosa Shi	35.7105	140.5406	
+JP	289-3181	Node	Chiba Ken	04	Sosa Shi	35.6644	140.5839	
+JP	289-3182	Imaizumi	Chiba Ken	04	Sosa Shi	35.66	140.5667	
+JP	289-3183	Niibori	Chiba Ken	04	Sosa Shi	35.6473	140.5724	
+JP	289-3184	Kayada	Chiba Ken	04	Sosa Shi	35.6406	140.554	
+JP	289-3185	Horikawa	Chiba Ken	04	Sosa Shi	35.6566	140.5404	
+JP	289-3186	Kawabe	Chiba Ken	04	Sosa Shi	35.6592	140.5539	
+JP	289-1201	Itagawa	Chiba Ken	04	Sammu Shi	35.6706	140.3967	
+JP	289-1202	Nakatsuta	Chiba Ken	04	Sammu Shi	35.6621	140.4085	
+JP	289-1203	Asoshinden	Chiba Ken	04	Sammu Shi	35.6447	140.405	
+JP	289-1204	Toda	Chiba Ken	04	Sammu Shi	35.6385	140.3941	
+JP	289-1205	Shiizaki	Chiba Ken	04	Sammu Shi	35.6293	140.3804	
+JP	289-1206	Hyugadai	Chiba Ken	04	Sammu Shi	35.6305	140.3698	
+JP	289-1211	Ogi	Chiba Ken	04	Sammu Shi	35.652	140.3362	
+JP	289-1212	Kibara	Chiba Ken	04	Sammu Shi	35.6424	140.3419	
+JP	289-1218	Musho	Chiba Ken	04	Sammu Shi	35.6289	140.3386	
+JP	289-1221	Sanekado	Chiba Ken	04	Sammu Shi	35.6817	140.3641	
+JP	289-1222	Itanakashinden	Chiba Ken	04	Sammu Shi	35.6737	140.3799	
+JP	289-1223	Haniya	Chiba Ken	04	Sammu Shi	35.651	140.3806	
+JP	289-1224	Misugino	Chiba Ken	04	Sammu Shi	35.6699	140.369	
+JP	289-1225	Okiwatashi	Chiba Ken	04	Sammu Shi	35.6695	140.3543	
+JP	289-1226	Yokota	Chiba Ken	04	Sammu Shi	35.6737	140.3659	
+JP	289-1297	Yokota	Chiba Ken	04	Sammu Shi	35.6453	140.3681	
+JP	289-1298	Haniya	Chiba Ken	04	Sammu Shi	35.6453	140.3681	
+JP	289-1341	Nobori	Chiba Ken	04	Sammu Shi	35.6292	140.4051	
+JP	289-1501	Matsuomachi Yamamuro	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1502	Matsuomachi Hikkoshi	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1503	Matsuomachi Yatsu	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1504	Matsuomachi Kowa	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1505	Matsuomachi Kanno	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1506	Matsuomachi Kamiokura	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1507	Matsuomachi Ogawa	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1511	Matsuomachi Kaburaki	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1512	Matsuomachi Hatta	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1513	Matsuomachi Saruo	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1514	Matsuomachi Matsuo	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1515	Matsuomachi Fujimidai	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1516	Matsuomachi Takoe	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1517	Matsuomachi Shimookura	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1521	Matsuomachi Motogashiwa	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1522	Matsuomachi Takatomi	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1523	Matsuomachi Gotanda	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1524	Matsuomachi Iwaita	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1525	Matsuomachi Motomizufuka	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1526	Matsuomachi Mizufuka	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1527	Matsuomachi Otsutsumi	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1531	Matsuomachi Kigatana	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1532	Matsuomachi Takenosato	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1533	Matsuomachi Hirone	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1534	Matsuomachi Shimono	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1535	Matsuomachi Orito	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1536	Matsuomachi Shimonogo	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1537	Matsuomachi Kashikehongo	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1592	富士フイルム富山化学　株式会社　千葉工場	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1593	山武市　松尾ＩＴ保健福祉センター	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1594	千葉県立　松尾高等学校	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1801	Hasunuma I	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1802	Hasunuma Ro	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1803	Hasunuma Ho	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1804	Hasunuma Hira	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1805	Hasunuma Ni	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1806	Hasunuma Ha	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1892	山武市　蓮沼出張所	Chiba Ken	04	Sammu Shi	35.6542	140.4087	
+JP	289-1100	Yachimata Shi	Chiba Ken	04	Yachimata Shi	35.6802	140.32	
+JP	289-1101	Asahi	Chiba Ken	04	Yachimata Shi	35.6753	140.3364	
+JP	289-1102	Okiwatashi	Chiba Ken	04	Yachimata Shi	35.666	140.3371	
+JP	289-1103	Yachimatani	Chiba Ken	04	Yachimata Shi	35.6651	140.3269	
+JP	289-1104	Hijikai	Chiba Ken	04	Yachimata Shi	35.6808	140.3151	
+JP	289-1105	Izumidai	Chiba Ken	04	Yachimata Shi	35.6802	140.32	
+JP	289-1108	Gammaru	Chiba Ken	04	Yachimata Shi	35.6875	140.3168	
+JP	289-1111	Ogi	Chiba Ken	04	Yachimata Shi	35.6522	140.3228	
+JP	289-1112	Kibara	Chiba Ken	04	Yachimata Shi	35.643	140.323	
+JP	289-1113	Yachimatahe	Chiba Ken	04	Yachimata Shi	35.6313	140.3165	
+JP	289-1116	Chuo	Chiba Ken	04	Yachimata Shi	35.6641	140.318	
+JP	314-0131	Shimohataki	Ibaraki Ken	14	Kamisu Shi	35.9176	140.6222	
+JP	314-0134	Ga	Ibaraki Ken	14	Kamisu Shi	35.9012	140.6179	
+JP	300-1401	Jusammado	Ibaraki Ken	14	Inashiki Gun 	35.9077	140.3676	
+JP	300-1402	Hirakawa	Ibaraki Ken	14	Inashiki Gun 	35.8996	140.3568	
+JP	300-1403	Kanaetsu	Ibaraki Ken	14	Inashiki Gun 	35.8842	140.3349	
+JP	300-1405	Tagawa(Sonota)	Ibaraki Ken	14	Inashiki Gun 	35.8927	140.3387	
+JP	300-1406	Shimokano	Ibaraki Ken	14	Inashiki Gun 	35.8939	140.3271	
+JP	311-2417	Yonejima	Ibaraki Ken	14	Itako Shi	35.9368	140.6087	
+JP	311-2418	Tokushima	Ibaraki Ken	14	Itako Shi	35.9252	140.6052	
+JP	311-2419	Fukushima	Ibaraki Ken	14	Itako Shi	35.9351	140.5919	
+JP	311-2424	Itako	Ibaraki Ken	14	Itako Shi	35.9246	140.5807	
+JP	300-0513	Kuwayama	Ibaraki Ken	14	Inashiki Shi	35.9238	140.3418	
+JP	300-0514	Komatsuka	Ibaraki Ken	14	Inashiki Shi	35.9252	140.3357	
+JP	300-0515	Minamigaoka	Ibaraki Ken	14	Inashiki Shi	35.931	140.336	
+JP	300-0605	Koda	Ibaraki Ken	14	Inashiki Shi	35.9362	140.3842	
+JP	300-0606	Wakigawa	Ibaraki Ken	14	Inashiki Shi	35.9229	140.3825	
+JP	300-0611	Nakajima	Ibaraki Ken	14	Inashiki Shi	35.931	140.3778	
+JP	300-0612	Ichizaki	Ibaraki Ken	14	Inashiki Shi	35.9352	140.3635	
+JP	300-0613	Shimbashi	Ibaraki Ken	14	Inashiki Shi	35.9122	140.357	
+JP	300-0614	Shimizu	Ibaraki Ken	14	Inashiki Shi	35.928	140.347	
+JP	300-0615	Machida	Ibaraki Ken	14	Inashiki Shi	35.9255	140.3588	
+JP	300-0617	Fukuda	Ibaraki Ken	14	Inashiki Shi	35.9324	140.3719	
+JP	300-0725	Sawarashitate	Ibaraki Ken	14	Inashiki Shi	35.9336	140.4893	
+JP	300-0726	Nishishiro	Ibaraki Ken	14	Inashiki Shi	35.9194	140.4814	
+JP	300-0732	Kaminoshima	Ibaraki Ken	14	Inashiki Shi	35.9329	140.4677	
+JP	300-0733	Kokuno	Ibaraki Ken	14	Inashiki Shi	35.9229	140.4673	
+JP	300-0734	Kessa	Ibaraki Ken	14	Inashiki Shi	35.9267	140.4465	
+JP	300-0735	Rokkaku	Ibaraki Ken	14	Inashiki Shi	35.9164	140.4354	
+JP	300-0736	Hassengoku	Ibaraki Ken	14	Inashiki Shi	35.9337	140.4337	
+JP	300-0741	Tegakumishinden	Ibaraki Ken	14	Inashiki Shi	35.926	140.4176	
+JP	300-0742	Yotsuya	Ibaraki Ken	14	Inashiki Shi	35.9189	140.398	
+JP	300-0743	Magabuchi	Ibaraki Ken	14	Inashiki Shi	35.9135	140.417	
+JP	300-0744	Oshizuna	Ibaraki Ken	14	Inashiki Shi	35.9162	140.4081	
+JP	300-0745	Hashimuko	Ibaraki Ken	14	Inashiki Shi	35.9166	140.3941	
+JP	300-0746	Kozakihonjuku	Ibaraki Ken	14	Inashiki Shi	35.9253	140.3881	
+JP	300-0747	Yotsuya	Ibaraki Ken	14	Inashiki Shi	35.9076	140.3823	
+JP	300-0748	Seikyujima	Ibaraki Ken	14	Inashiki Shi	35.9161	140.3767	
+JP	300-0749	Sawaragumishinden	Ibaraki Ken	14	Inashiki Shi	35.9295	140.4003	
+JP	300-0792	Kessa	Ibaraki Ken	14	Inashiki Shi	35.9305	140.4442	
+JP	300-1421	Horikawa	Ibaraki Ken	14	Inashiki Shi	35.9034	140.3367	
+JP	300-1422	Minamiota	Ibaraki Ken	14	Inashiki Shi	35.8957	140.3192	
+JP	300-1423	Ota	Ibaraki Ken	14	Inashiki Shi	35.9136	140.325	
+JP	300-1424	Shimoota	Ibaraki Ken	14	Inashiki Shi	35.9212	140.3189	
+JP	300-1425	Ono	Ibaraki Ken	14	Inashiki Shi	35.9286	140.3176	
+JP	300-1492	Shibasaki	Ibaraki Ken	14	Inashiki Shi	35.9062	140.3164	

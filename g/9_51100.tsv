@@ -1,0 +1,780 @@
+MD	MD-3100	Balti	Balti	60		47.7617	27.9289	4
+MD	MD-5101	Donduseni 1	Donduseni	70		48.2427	27.6101	
+MD	MD-5102	Donduseni 2	Donduseni	70		48.2427	27.6101	
+MD	MD-5106	Donduseni	Donduseni	70		48.2244	27.5853	4
+MD	MD-5111	Arionesti	Donduseni	70		48.3753	27.8431	4
+MD	MD-5112	Baraboi	Donduseni	70		48.0858	27.6175	4
+MD	MD-5113	Braicau	Donduseni	70		48.3039	27.7317	4
+MD	MD-5114	Briceni	Donduseni	70		48.3572	27.7036	4
+MD	MD-5115	Briceva	Donduseni	70		48.1147	27.6486	4
+MD	MD-5115	Elenovca	Donduseni	70		48.1247	27.6261	4
+MD	MD-5116	Cernoleuca	Donduseni	70		48.3133	27.5544	4
+MD	MD-5117	Climauti	Donduseni	70		48.3108	27.6075	4
+MD	MD-5118	Codrenii Noi	Donduseni	70		48.1433	27.5728	4
+MD	MD-5119	Corbu	Donduseni	70		48.2672	27.5725	4
+MD	MD-5120	Criscauti	Donduseni	70		48.2664	27.8542	4
+MD	MD-5121	Elizavetovca	Donduseni	70		48.2808	27.7086	4
+MD	MD-5123	Frasin	Donduseni	70		48.1383	27.5444	4
+MD	MD-5123	Caraiman	Donduseni	70		48.1067	27.5614	4
+MD	MD-5124	Horodiste	Donduseni	70		48.265	27.7892	4
+MD	MD-5127	Mosana	Donduseni	70		48.3233	27.6892	4
+MD	MD-5127	Octeabrscoe	Donduseni	70		48.3397	27.6683	4
+MD	MD-5129	Pivniceni	Donduseni	70		48.2806	27.5261	4
+MD	MD-5130	Plop	Donduseni	70		48.2553	27.7003	4
+MD	MD-5131	Pocrovca	Donduseni	70		48.3314	27.8569	4
+MD	MD-5132	Rediul Mare	Donduseni	70		48.2286	27.5153	4
+MD	MD-5134	Scaieni	Donduseni	70		48.1764	27.5767	4
+MD	MD-5136	Sudarca	Donduseni	70		48.3053	27.7869	4
+MD	MD-5139	Teleseuca	Donduseni	70		48.2789	27.8992	4
+MD	MD-5139	Teleseuca Noua	Donduseni	70		48.2814	27.8886	4
+MD	MD-5140	Tirnova	Donduseni	70		48.1678	27.6556	4
+MD	MD-5141	Taul	Donduseni	70		48.2158	27.6728	4
+MD	MD-5122	Ghizdita Loc.C.F.	Drochia	71		48.1075	27.6911	3
+MD	MD-5122	Fintinita	Drochia	71		48.1075	27.6911	4
+MD	MD-5125	Maramonovca	Drochia	71		48.2044	27.7958	4
+MD	MD-5126	Mindic	Drochia	71		48.1511	27.7928	4
+MD	MD-5201	Surii Noi	Drochia	71		48.0661	27.7994	4
+MD	MD-5201	Drochia 1	Drochia	71		48.0661	27.7994	3
+MD	MD-5202	Drochia 2	Drochia	71		48.0008	27.8583	3
+MD	MD-5202	Baroncea Noua	Drochia	71		48.0008	27.8583	4
+MD	MD-5211	Antoneuca	Drochia	71		48.0764	27.6908	4
+MD	MD-5212	Baroncea	Drochia	71		48.0364	27.9133	4
+MD	MD-5213	Chetrosu	Drochia	71		48.0778	27.8861	4
+MD	MD-5214	Cotova	Drochia	71		48.1631	27.9511	4
+MD	MD-5215	Dominteni	Drochia	71		47.9572	27.9544	4
+MD	MD-5216	Drochia Sat	Drochia	71		48.035	27.8161	4
+MD	MD-5217	Hasnasenii Mari	Drochia	71		47.9167	27.9903	4
+MD	MD-5218	Hasnasenii Noi	Drochia	71		47.8556	27.9072	4
+MD	MD-5220	Macareuca	Drochia	71		48.1422	27.9717	4
+MD	MD-5221	Miciurin	Drochia	71		47.9861	27.7922	4
+MD	MD-5222	Moara De Piatra	Drochia	71		47.895	28.0069	4
+MD	MD-5223	Gribova (Nadusita)	Drochia	71		48.0172	27.93	4
+MD	MD-5223	Nadusita (Gribova)	Drochia	71		48.0172	27.93	4
+MD	MD-5224	Nicoreni	Drochia	71		47.9661	27.7	4
+MD	MD-5225	Ochiul Alb	Drochia	71		48.0219	27.6717	4
+MD	MD-5226	Holosnita Noua	Drochia	71		48.1161	27.9358	4
+MD	MD-5226	Palanca	Drochia	71		48.1228	27.9083	4
+MD	MD-5226	Salvirii Noi	Drochia	71		48.1447	27.9192	4
+MD	MD-5227	Pervomaiscoe	Drochia	71		48.0892	27.7175	4
+MD	MD-5227	Sergheuca	Drochia	71		48.0647	27.7269	4
+MD	MD-5228	Popestii Noi	Drochia	71		47.9758	27.9897	4
+MD	MD-5228	Petreni	Drochia	71		47.9431	27.9567	4
+MD	MD-5229	Popestii De Jos	Drochia	71		48.0733	28.0306	4
+MD	MD-5230	Popestii De Sus	Drochia	71		48.0881	28.0256	4
+MD	MD-5231	Salvirii Vechi	Drochia	71		48.1978	27.8464	4
+MD	MD-5231	Ceapaevca	Drochia	71		48.2047	27.8703	4
+MD	MD-5231	Iliciovca	Drochia	71		48.1553	27.8794	4
+MD	MD-5232	Suri	Drochia	71		48.0964	27.8556	4
+MD	MD-5233	Tarigrad	Drochia	71		48.0447	27.7508	4
+MD	MD-5234	Zgurita	Drochia	71		48.115	28.0206	4
+MD	MD-5235	Sofia	Drochia	71		47.9442	27.8675	4
+MD	MD-5629	Pelinia Loc.C.F.	Drochia	71		47.8781	27.8344	3
+MD	MD-5629	Pelinia	Drochia	71		47.8781	27.8344	4
+MD	MD-5901	Falesti 1	Falesti	74		47.573	27.7069	
+MD	MD-5902	Falesti 2	Falesti	74		47.573	27.7069	
+MD	MD-5903	Falesti 3	Falesti	74		47.573	27.7069	
+MD	MD-5904	Falesti St	Falesti	74		47.573	27.7069	
+MD	MD-5911	Albinetul Nou	Falesti	74		47.5806	27.6211	4
+MD	MD-5911	Rediul De Sus	Falesti	74		47.5247	27.6081	4
+MD	MD-5911	Albinetul Vechi	Falesti	74		47.5564	27.6375	4
+MD	MD-5911	Rediul De Jos	Falesti	74		47.5089	27.6042	4
+MD	MD-5912	Bocani	Falesti	74		47.5183	27.8914	4
+MD	MD-5913	Hincesti	Falesti	74		47.5481	27.505	4
+MD	MD-5914	Frumusica	Falesti	74		47.5142	27.6878	4
+MD	MD-5914	Socii Noi	Falesti	74		47.5394	27.6439	4
+MD	MD-5914	Socii Vechi	Falesti	74		47.5283	27.6747	4
+MD	MD-5914	Calugar	Falesti	74		47.5403	27.6864	4
+MD	MD-5915	Catranic	Falesti	74		47.6	27.8	4
+MD	MD-5916	Ciuluc	Falesti	74		47.6342	27.7911	4
+MD	MD-5916	Catranic Loc.C.F.	Falesti	74		47.6342	27.7911	3
+MD	MD-5917	Chetrisul Nou	Falesti	74		47.6244	27.5111	4
+MD	MD-5920	Burghelea	Falesti	74		47.5386	27.8653	4
+MD	MD-5920	Doltu	Falesti	74		47.5372	27.8231	4
+MD	MD-5921	Egorovca	Falesti	74		47.6181	27.7556	4
+MD	MD-5923	Falestii Noi	Falesti	74		47.5719	27.7469	4
+MD	MD-5923	Pietrosul Nou	Falesti	74		47.5814	27.7686	4
+MD	MD-5924	Glinjeni	Falesti	74		47.5986	27.89	4
+MD	MD-5925	Hiliuti	Falesti	74		47.6667	27.7647	4
+MD	MD-5925	Rautelul Nou	Falesti	74		47.7014	27.7464	4
+MD	MD-5926	Hitresti	Falesti	74		47.5492	27.7761	4
+MD	MD-5929	Ilenuta	Falesti	74		47.6344	27.7131	4
+MD	MD-5930	Iscalau	Falesti	74		47.5731	27.8178	4
+MD	MD-5932	Logofteni	Falesti	74		47.6256	27.5681	4
+MD	MD-5933	Marandeni	Falesti	74		47.6625	27.8322	4
+MD	MD-5934	Moldoveanca	Falesti	74		47.6189	27.6114	4
+MD	MD-5935	Musteata	Falesti	74		47.5108	27.6447	4
+MD	MD-5936	Beleuti	Falesti	74		47.6644	27.9061	4
+MD	MD-5936	Comarovca	Falesti	74		47.6928	27.9044	4
+MD	MD-5936	Natalievca	Falesti	74		47.7006	27.8883	4
+MD	MD-5936	Tapoc	Falesti	74		47.7067	27.8975	4
+MD	MD-5936	Ivanovca	Falesti	74		47.6586	27.8814	4
+MD	MD-5937	Navirnet	Falesti	74		47.5892	27.5619	4
+MD	MD-5938	Obreja Noua	Falesti	74		47.6742	27.6931	4
+MD	MD-5938	Obreja Veche	Falesti	74		47.6747	27.6592	4
+MD	MD-5939	Pietrosu	Falesti	74		47.5014	27.9208	4
+MD	MD-5939	Magura Noua	Falesti	74		47.5072	27.9531	4
+MD	MD-5940	Pinzareni	Falesti	74		47.6186	27.6767	4
+MD	MD-5940	Pinzarenii Noi	Falesti	74		47.5994	27.6483	4
+MD	MD-5941	Pirlita	Falesti	74		47.7403	27.8033	4
+MD	MD-5942	Pompa	Falesti	74		47.6547	27.9425	4
+MD	MD-5942	Suvorovca	Falesti	74		47.6394	27.89	4
+MD	MD-5942	Pervomaisc	Falesti	74		47.6297	27.9783	4
+MD	MD-5943	Popovca	Falesti	74		47.7058	27.8656	4
+MD	MD-5944	Pruteni	Falesti	74		47.5028	27.5489	4
+MD	MD-5944	Drujineni	Falesti	74		47.5258	27.5358	4
+MD	MD-5944	Cuzmenii Vechi	Falesti	74		47.5264	27.5678	4
+MD	MD-5945	Rautel	Falesti	74		47.7142	27.8258	4
+MD	MD-5947	Sarata Veche	Falesti	74		47.51	27.7389	4
+MD	MD-5001	Floresti 1	Floresti	75		47.8933	28.3014	
+MD	MD-5002	Floresti 2	Floresti	75		47.8933	28.3014	
+MD	MD-5007	Lunga	Floresti	75		47.8583	28.2197	4
+MD	MD-5008	Marculesti(Oras)	Floresti	75		47.8686	28.2475	
+MD	MD-5011	Alexeevca	Floresti	75		47.9439	28.2858	4
+MD	MD-5011	Radulenii Noi	Floresti	75		47.9567	28.2464	4
+MD	MD-5012	Bahrinesti	Floresti	75		47.8564	28.2422	4
+MD	MD-5013	Casunca	Floresti	75		47.785	28.3942	4
+MD	MD-5014	Cernita	Floresti	75		47.9658	28.4669	4
+MD	MD-5015	Ciripcau	Floresti	75		47.9839	28.3822	4
+MD	MD-5016	Ciutulesti	Floresti	75		47.7614	28.3956	4
+MD	MD-5016	Marinesti	Floresti	75		47.7314	28.3839	4
+MD	MD-5017	Cosernita	Floresti	75		47.9381	28.4644	4
+MD	MD-5018	Domulgeni	Floresti	75		47.7936	28.4339	4
+MD	MD-5019	Dumitreni	Floresti	75		47.9714	28.3189	4
+MD	MD-5019	Chirilovca	Floresti	75		47.9606	28.3292	4
+MD	MD-5020	Frumusica	Floresti	75		47.9617	28.1181	4
+MD	MD-5020	Frumusica Noua	Floresti	75		47.8772	28.0619	4
+MD	MD-5021	Ghindesti Oras	Floresti	75		47.8436	28.4053	3
+MD	MD-5021	Tira Loc.C.F.	Floresti	75		47.8436	28.4053	3
+MD	MD-5021	Tira	Floresti	75		47.8436	28.4053	4
+MD	MD-5022	Ghindesti Sat	Floresti	75		47.8933	28.3014	
+MD	MD-5023	Bobulesti	Floresti	75		47.8794	28.3525	4
+MD	MD-5023	Gura Camencii	Floresti	75		47.8906	28.3569	4
+MD	MD-5023	Gvozdova	Floresti	75		47.9039	28.3536	4
+MD	MD-5023	Stirceni	Floresti	75		47.8756	28.3642	4
+MD	MD-5024	Zarojeni	Floresti	75		47.8669	28.1611	4
+MD	MD-5024	Gura Cainarului	Floresti	75		47.8669	28.1839	4
+MD	MD-5025	Hirtop	Floresti	75		47.8828	28.46	4
+MD	MD-5026	Iliciovca	Floresti	75		48.1553	27.8794	4
+MD	MD-5027	Bezeni	Floresti	75		47.9822	28.1206	4
+MD	MD-5027	Izvoare	Floresti	75		47.9772	28.1328	4
+MD	MD-5027	Scaieni	Floresti	75		47.9694	28.1261	4
+MD	MD-5029	Maiscoe	Floresti	75		47.9111	28.0492	4
+MD	MD-5030	Marculesti(Sat)	Floresti	75		47.8686	28.2475	
+MD	MD-5031	Ion Voda	Floresti	75		47.7258	28.3283	4
+MD	MD-5031	Nicolaevca	Floresti	75		47.7539	28.2969	4
+MD	MD-5031	Valea Radoaiei	Floresti	75		47.7556	28.2639	4
+MD	MD-5031	Sirbesti	Floresti	75		47.8022	28.3247	4
+MD	MD-5032	Frunzesti	Floresti	75		47.7847	28.1864	4
+MD	MD-5032	Mihailovca	Floresti	75		47.8017	28.2625	4
+MD	MD-5032	Antonovca	Floresti	75		47.7869	28.2142	4
+MD	MD-5032	Prajila	Floresti	75		47.8414	28.2039	4
+MD	MD-5033	Capresti	Floresti	75		47.7542	28.4633	4
+MD	MD-5033	Prodanesti	Floresti	75		47.7431	28.4822	4
+MD	MD-5034	Putinesti	Floresti	75		47.835	28.1242	4
+MD	MD-5035	Radulenii Vechi	Floresti	75		47.9856	28.2636	4
+MD	MD-5036	Rosieticii Vechi	Floresti	75		47.8131	28.4	4
+MD	MD-5036	Cenusa	Floresti	75		47.8475	28.3864	4
+MD	MD-5036	Rosietici	Floresti	75		47.8311	28.4031	4
+MD	MD-5037	Ivanovca	Floresti	75		47.9103	28.1586	4
+MD	MD-5037	Sevirova	Floresti	75		47.9272	28.1508	4
+MD	MD-5038	Stefanesti	Floresti	75		47.7336	28.4389	4
+MD	MD-5038	Prodanestii Vechi	Floresti	75		47.7161	28.4428	4
+MD	MD-5039	Trifanesti	Floresti	75		47.7444	28.0983	4
+MD	MD-5039	Alexandrovca	Floresti	75		47.9553	28.1289	4
+MD	MD-5040	Varvareuca	Floresti	75		47.8789	28.3103	4
+MD	MD-6642	Unchitesti Loc.C.F.	Floresti	75		47.9231	28.5356	3
+MD	MD-6642	Nicolaevca	Floresti	75		47.9192	28.5272	4
+MD	MD-6642	Unchitesti	Floresti	75		47.9292	28.5258	4
+MD	MD-6642	Cuhurestii De Sus	Floresti	75		47.9211	28.5536	4
+MD	MD-6643	Cuhurestii De Jos	Floresti	75		47.9294	28.5919	4
+MD	MD-6644	Cunicea	Floresti	75		47.9092	28.6444	4
+MD	MD-6645	Japca	Floresti	75		47.9819	28.7036	4
+MD	MD-6645	Bursuc	Floresti	75		47.9733	28.7356	4
+MD	MD-6646	Napadova	Floresti	75		48.0194	28.5983	4
+MD	MD-6648	Sanatauca	Floresti	75		48.0122	28.6822	4
+MD	MD-6649	Temeleuti	Floresti	75		47.98	28.4972	4
+MD	MD-6650	Tirgul-Vertiujeni	Floresti	75		48.0308	28.5347	4
+MD	MD-6651	Tipordei	Floresti	75		47.9353	28.6142	4
+MD	MD-6652	Octeabrscoe	Floresti	75		47.7128	27.9514	4
+MD	MD-6652	Vascauti	Floresti	75		47.9539	28.5117	4
+MD	MD-6652	Fagadau	Floresti	75		47.9369	28.5253	4
+MD	MD-6653	Vertiujeni	Floresti	75		47.9933	28.54	4
+MD	MD-6654	Zaluceni	Floresti	75		48.0494	28.5564	4
+MD	MD-4901	Stircea	Glodeni	76		47.7922	27.5275	4
+MD	MD-4901	Soroca	Glodeni	76		47.805	27.5625	4
+MD	MD-4901	Glodeni	Glodeni	76		47.7708	27.5144	4
+MD	MD-4922	Fundurii Noi	Glodeni	76		47.7536	27.6569	4
+MD	MD-4923	Fundurii Vechi	Glodeni	76		47.7411	27.7144	4
+MD	MD-4925	Iabloana	Glodeni	76		47.8061	27.6239	4
+MD	MD-4926	Limbenii Noi	Glodeni	76		47.7239	27.6289	4
+MD	MD-4927	Limbenii Vechi	Glodeni	76		47.6892	27.6103	4
+MD	MD-4928	Nicolaevca	Glodeni	76		47.8231	27.5536	4
+MD	MD-4929	Petrunea	Glodeni	76		47.7475	27.5797	4
+MD	MD-4931	Sturzovca	Glodeni	76		47.8017	27.7189	4
+MD	MD-4932	Ustia	Glodeni	76		47.6619	27.595	4
+MD	MD-7106	Otaci	Ocnita	81		48.43	27.7939	4
+MD	MD-7108	Frunza	Ocnita	81		48.4075	27.5986	4
+MD	MD-7111	Berezovca	Ocnita	81		48.3814	27.7769	4
+MD	MD-7113	Birnova	Ocnita	81		48.4239	27.5267	4
+MD	MD-7114	Calarasovca	Ocnita	81		48.4189	27.8156	4
+MD	MD-7117	Codreni	Ocnita	81		48.4333	27.7167	4
+MD	MD-7121	Girbova	Ocnita	81		48.3775	27.6219	4
+MD	MD-7125	Lencauti	Ocnita	81		48.4353	27.6506	4
+MD	MD-7126	Lipnic	Ocnita	81		48.3936	27.5125	4
+MD	MD-7127	Mereseuca	Ocnita	81		48.4342	27.6842	4
+MD	MD-7129	Naslavcea	Ocnita	81		48.4672	27.5844	4
+MD	MD-7131	Rediul Mare	Ocnita	81		48.2286	27.5153	4
+MD	MD-7133	Sauca	Ocnita	81		48.3775	27.7256	4
+MD	MD-7134	Unguri	Ocnita	81		48.4011	27.8675	4
+MD	MD-7135	Valcinet	Ocnita	81		48.4456	27.7339	4
+MD	MD-7136	Verejeni	Ocnita	81		48.44	27.6169	4
+MD	MD-3523	Cucuruzenii De Sus	Orhei	82		47.5456	28.6989	4
+MD	MD-3523	Crihana	Orhei	82		47.5228	28.7211	4
+MD	MD-5439	Zahoreni	Orhei	82		47.5758	28.7275	4
+MD	MD-5417	Roscanii De Jos	Rezina	83		47.6467	28.7375	4
+MD	MD-5417	Ghiduleni	Rezina	83		47.6108	28.7447	4
+MD	MD-5420	Ignatei	Rezina	83		47.6825	28.6617	4
+MD	MD-5424	Meseni	Rezina	83		47.6647	28.6381	4
+MD	MD-5428	Peciste	Rezina	83		47.7156	28.7108	4
+MD	MD-5429	Roscani	Rezina	83		47.6539	28.7408	4
+MD	MD-5222	Stepanovca	Riscani	84		47.895	28.0069	3
+MD	MD-5601	Riscani	Riscani	84		47.9572	27.5539	4
+MD	MD-5603	Balanul Nou	Riscani	84		47.9606	27.5025	4
+MD	MD-5612	Alunis	Riscani	84		47.8486	27.6494	4
+MD	MD-5615	Ciubara	Riscani	84		48.0778	27.5339	4
+MD	MD-5616	Corlateni	Riscani	84		47.8281	27.8392	4
+MD	MD-5616	Singureni	Riscani	84		47.8242	27.8544	4
+MD	MD-5621	Ciobanovca	Riscani	84		47.8906	27.7586	4
+MD	MD-5621	Grinauti	Riscani	84		47.8811	27.7783	4
+MD	MD-5625	Malinovscoe	Riscani	84		47.885	27.5075	4
+MD	MD-5625	Luparia	Riscani	84		47.8758	27.5539	4
+MD	MD-5626	Nihoreni	Riscani	84		47.9356	27.5619	4
+MD	MD-5626	Mihaileni	Riscani	84		48.0408	27.6139	4
+MD	MD-5634	Racaria	Riscani	84		47.9097	27.6147	4
+MD	MD-5635	Ramazan	Riscani	84		47.9847	27.6153	4
+MD	MD-5636	Slobozia-Recea	Riscani	84		47.8533	27.7019	4
+MD	MD-5636	Recea	Riscani	84		47.8964	27.6719	4
+MD	MD-5637	Sverdiac	Riscani	84		47.8958	27.7278	4
+MD	MD-5640	Ceparia	Riscani	84		47.9322	27.7153	4
+MD	MD-5640	Bulhac	Riscani	84		47.9233	27.675	4
+MD	MD-5640	Sumna	Riscani	84		47.9211	27.7044	4
+MD	MD-5641	Usurei	Riscani	84		47.8908	27.5953	4
+MD	MD-5642	Armanca	Riscani	84		47.9869	27.5269	4
+MD	MD-5642	Vasileuti	Riscani	84		48.0072	27.5069	4
+MD	MD-5642	Stiubeieni	Riscani	84		48.0317	27.5114	4
+MD	MD-5642	Mihailenii Noi	Riscani	84		48.0336	27.5325	4
+MD	MD-5020	Marasesti	Singerei	85		47.8642	28.0692	4
+MD	MD-6201	Singerei	Singerei	85		47.6406	28.1419	4
+MD	MD-6202	Biruinta	Singerei	85		47.8161	28.0686	4
+MD	MD-6203	Vranesti	Singerei	85		47.6231	28.1019	4
+MD	MD-6211	Alexandreni	Singerei	85		47.8056	28.0758	4
+MD	MD-6211	Heciul Vechi	Singerei	85		47.7983	28.1006	4
+MD	MD-6211	Grigoresti	Singerei	85		47.8003	28.0606	4
+MD	MD-6212	Sloveanca	Singerei	85		47.6589	28.3822	4
+MD	MD-6212	Balasesti	Singerei	85		47.6611	28.3525	4
+MD	MD-6213	Lipovanca	Singerei	85		47.6789	27.9844	4
+MD	MD-6213	Bilicenii Noi	Singerei	85		47.6969	28.0367	4
+MD	MD-6214	Coada Iazului	Singerei	85		47.6553	27.9936	4
+MD	MD-6214	Bilicenii Vechi	Singerei	85		47.6564	28.0472	4
+MD	MD-6216	Chiscareni	Singerei	85		47.5594	28.0156	4
+MD	MD-6217	Ciuciuieni	Singerei	85		47.5581	28.1281	4
+MD	MD-6217	Brejeni	Singerei	85		47.5817	28.1403	4
+MD	MD-6218	Copaceni	Singerei	85		47.6178	28.2344	4
+MD	MD-6220	Gura-Oituz	Singerei	85		47.7019	28.3475	4
+MD	MD-6220	Alexeuca	Singerei	85		47.6872	28.2936	4
+MD	MD-6220	Cotiujenii Mici	Singerei	85		47.7033	28.3081	4
+MD	MD-6221	Cubolta	Singerei	85		47.8742	28.0389	4
+MD	MD-6222	Dobrogea Noua	Singerei	85		47.8278	27.9483	4
+MD	MD-6222	Cotovca	Singerei	85		47.8522	27.975	4
+MD	MD-6222	Dobrogea Veche	Singerei	85		47.8417	27.9319	4
+MD	MD-6223	Draganesti	Singerei	85		47.7214	28.2542	4
+MD	MD-6223	Sacarovca	Singerei	85		47.7069	28.2103	4
+MD	MD-6224	Bocancea-Schit	Singerei	85		47.5111	28.1358	4
+MD	MD-6225	Petropavlovca	Singerei	85		47.5925	28.2108	4
+MD	MD-6225	Grigorauca	Singerei	85		47.6214	28.1981	4
+MD	MD-6226	Heciul Nou	Singerei	85		47.7742	28.0606	4
+MD	MD-6227	Iezarenii Noi	Singerei	85		47.5886	28.0972	4
+MD	MD-6227	Iezarenii Vechi	Singerei	85		47.5653	28.0894	4
+MD	MD-6228	Izvoare	Singerei	85		47.7194	28.1967	4
+MD	MD-6228	Chirileni	Singerei	85		47.6911	28.1978	4
+MD	MD-6229	Marinesti	Singerei	85		47.725	28.0589	4
+MD	MD-6230	Mihailovca	Singerei	85		47.5914	28.2603	4
+MD	MD-6230	Sestaci	Singerei	85		47.6236	28.2911	4
+MD	MD-6230	Cliscauti	Singerei	85		47.6097	28.2919	4
+MD	MD-6231	Mindrestii Noi	Singerei	85		47.7169	28.0336	4
+MD	MD-6232	Nicolaevca	Singerei	85		47.7539	28.2969	4
+MD	MD-6233	Octeabrscoe	Singerei	85		47.7128	27.9514	4
+MD	MD-6234	Pepenii Noi	Singerei	85		47.6525	28.3397	4
+MD	MD-6234	Romanovca	Singerei	85		47.6581	28.2961	4
+MD	MD-6234	Razalai	Singerei	85		47.6422	28.3592	4
+MD	MD-6234	Pepeni	Singerei	85		47.6386	28.3406	4
+MD	MD-6235	Antonovca	Singerei	85		47.6775	28.2383	4
+MD	MD-6235	Evghenievca	Singerei	85		47.67	28.2231	4
+MD	MD-6235	Petrovca	Singerei	85		47.6608	28.225	4
+MD	MD-6235	Vladimireuca	Singerei	85		47.6569	28.2322	4
+MD	MD-6235	Gavrilovca	Singerei	85		47.6439	28.2583	4
+MD	MD-6236	Prepelita	Singerei	85		47.5897	28.3414	4
+MD	MD-6237	Radoaia	Singerei	85		47.7281	28.16	4
+MD	MD-6238	Trifanesti	Singerei	85		47.7444	28.0983	4
+MD	MD-6238	Singereii Noi	Singerei	85		47.7208	28.0867	4
+MD	MD-6239	Slobozia-Chiscareni	Singerei	85		47.5731	28.0097	4
+MD	MD-6240	Taura Veche	Singerei	85		47.5369	27.9519	4
+MD	MD-6240	Taura Noua	Singerei	85		47.5483	27.9081	4
+MD	MD-6241	Tambula	Singerei	85		47.6961	27.9247	4
+MD	MD-6241	Palaria	Singerei	85		47.6867	27.9394	4
+MD	MD-6242	Tipletesti	Singerei	85		47.8183	28.1236	4
+MD	MD-6242	Tiplesti	Singerei	85		47.8233	28.1547	4
+MD	MD-6243	Valea Norocului	Singerei	85		47.7656	28.2025	4
+MD	MD-7212	Chipesca	Soldanesti	86		47.7622	28.6086	4
+MD	MD-7214	Cobilea Loc.C.F.	Soldanesti	86		47.8658	28.6714	3
+MD	MD-7214	Cobilea	Soldanesti	86		47.8658	28.6714	4
+MD	MD-7216	Cotiujenii Mari	Soldanesti	86		47.8436	28.5544	4
+MD	MD-7216	Cuselauca	Soldanesti	86		47.8769	28.5608	4
+MD	MD-7218	Cusmirca	Soldanesti	86		47.9064	28.7053	4
+MD	MD-7219	Dobrusa	Soldanesti	86		47.7853	28.5939	4
+MD	MD-7220	Fuzauca	Soldanesti	86		47.7417	28.7461	4
+MD	MD-7221	Gauzeni	Soldanesti	86		47.7544	28.5656	4
+MD	MD-7222	Glinjeni	Soldanesti	86		47.5986	27.89	4
+MD	MD-7224	Oliscani	Soldanesti	86		47.7981	28.715	4
+MD	MD-7226	Pohoarna	Soldanesti	86		47.8294	28.4983	4
+MD	MD-7228	Raspopeni	Soldanesti	86		47.7456	28.6211	4
+MD	MD-7229	Recesti	Soldanesti	86		47.7864	28.5622	4
+MD	MD-7229	Zahorna	Soldanesti	86		47.7967	28.5528	4
+MD	MD-7230	Rogojeni	Soldanesti	86		47.8253	28.4117	4
+MD	MD-7230	Rogojeni Loc.C.F.	Soldanesti	86		47.8253	28.4117	3
+MD	MD-7231	Salcia	Soldanesti	86		47.9506	28.7342	4
+MD	MD-7231	Lelina	Soldanesti	86		47.925	28.7472	4
+MD	MD-7233	Samascani	Soldanesti	86		47.755	28.6967	4
+MD	MD-3004	Soroca 4	Soroca	87		48.1558	28.2975	
+MD	MD-3005	Soroca 5	Soroca	87		48.1558	28.2975	
+MD	MD-3006	Soroca 6	Soroca	87		48.1558	28.2975	
+MD	MD-3011	Badiceni	Soroca	87		48.2033	28.0544	4
+MD	MD-3012	Baxani	Soroca	87		48.1239	28.0947	4
+MD	MD-3013	Balintii Noi	Soroca	87		48.3206	28.0236	3
+MD	MD-3013	Balinti	Soroca	87		48.3206	28.0236	4
+MD	MD-3014	Bulboci	Soroca	87		48.0397	28.0839	4
+MD	MD-3014	Bulbocii Noi	Soroca	87		48.0603	28.1186	4
+MD	MD-3015	Cainarii Vechi	Soroca	87		48.0081	28.125	4
+MD	MD-3015	Floriceni	Soroca	87		48.0208	28.0164	4
+MD	MD-3016	Cosauti	Soroca	87		48.2289	28.2911	4
+MD	MD-3017	Curesnita	Soroca	87		48.2278	28.1764	4
+MD	MD-3018	Malcauti	Soroca	87		48.2139	27.9408	4
+MD	MD-3018	Darcautii Noi	Soroca	87		48.2097	28.0019	4
+MD	MD-3018	Darcauti	Soroca	87		48.2278	27.9808	4
+MD	MD-3019	Dubna	Soroca	87		48.015	28.3153	4
+MD	MD-3020	Dumbraveni	Soroca	87		48.0506	28.2281	4
+MD	MD-3021	Egoreni	Soroca	87		48.2016	28.3595	4
+MD	MD-3022	Grigorauca	Soroca	87		48.2078	28.0997	4
+MD	MD-3023	Holosnita	Soroca	87		48.2475	28.1769	4
+MD	MD-3024	Hristici	Soroca	87		48.1208	28.1839	4
+MD	MD-3025	Iarova	Soroca	87		48.3197	28.0494	4
+MD	MD-3026	Iorjnita	Soroca	87		48.1933	28.2178	4
+MD	MD-3027	Oclanda	Soroca	87		48.2892	28.0603	4
+MD	MD-3028	Ocolina	Soroca	87		48.1256	28.2631	4
+MD	MD-3029	Parcani	Soroca	87		48.0619	28.2903	4
+MD	MD-3030	Vantina	Soroca	87		48.0967	28.1914	4
+MD	MD-3030	Vantina Mica	Soroca	87		48.0862	28.2007	3
+MD	MD-3030	Pirlita	Soroca	87		48.0758	28.21	4
+MD	MD-3031	Racovat	Soroca	87		48.0825	28.4061	4
+MD	MD-3032	Redi-Ceresnovat	Soroca	87		48.0633	28.3175	4
+MD	MD-3033	Regina Maria	Soroca	87		48.0586	28.1408	4
+MD	MD-3033	Lugovoe	Soroca	87		48.0703	28.1783	4
+MD	MD-3034	Rublenita Noua	Soroca	87		48.1536	28.1347	4
+MD	MD-3034	Rublenita	Soroca	87		48.1683	28.2144	4
+MD	MD-3035	Ruslanovca	Soroca	87		48.1172	28.3725	4
+MD	MD-3035	Inundeni	Soroca	87		48.1247	28.3583	4
+MD	MD-3036	Schinenii Noi	Soroca	87		48.0717	28.105	4
+MD	MD-3036	Schineni	Soroca	87		48.0944	28.0958	4
+MD	MD-3037	Slobozia-Cremene	Soroca	87		48.0406	28.4231	4
+MD	MD-3038	Slobozia-Varancau	Soroca	87		48.0664	28.4658	4
+MD	MD-3039	Livezi	Soroca	87		48.2358	28.0494	4
+MD	MD-3039	Sobari	Soroca	87		48.2319	28.0669	4
+MD	MD-3039	Valea	Soroca	87		48.2433	28.0653	4
+MD	MD-3040	Solonet	Soroca	87		47.9958	28.4028	4
+MD	MD-3041	Stoicani	Soroca	87		48.0267	28.3639	4
+MD	MD-3042	Septelici	Soroca	87		48.1997	28.1581	4
+MD	MD-3043	Curesnita Noua	Soroca	87		48.1814	28.1225	4
+MD	MD-3043	Solcani	Soroca	87		48.1733	28.1106	4
+MD	MD-3044	Trifauti	Soroca	87		48.1617	28.3842	4
+MD	MD-3045	Tepilova	Soroca	87		48.1253	28.2328	4
+MD	MD-3046	Vasilcau	Soroca	87		48.1383	28.4214	4
+MD	MD-3047	Vadeni	Soroca	87		48.0108	28.2272	4
+MD	MD-3048	Varancau	Soroca	87		48.0653	28.515	4
+MD	MD-3049	Voloave	Soroca	87		48.0936	28.2925	4
+MD	MD-3050	Alexandru Cel Bun	Soroca	87		48.0969	28.3406	4
+MD	MD-3050	Volovita	Soroca	87		48.1031	28.3228	4
+MD	MD-3051	Zastinca	Soroca	87		48.1272	28.3061	4
+MD	MD-3052	Cremenciug	Soroca	87		48.2769	28.0853	4
+MD	MD-5128	Tolocanesti	Soroca	87		48.3072	27.9083	4
+MD	MD-5128	Niorcani	Soroca	87		48.3072	27.9083	3
+MD	MD-5133	Rudi	Soroca	87		48.3344	27.8953	4
+MD	MD-5135	Slobozia-Noua	Soroca	87		48.2589	27.98	4
+MD	MD-5137	Tatarauca Noua	Soroca	87		48.3164	27.9739	4
+MD	MD-5138	Decebal	Soroca	87		48.2969	27.9761	3
+MD	MD-5138	Tatarauca Veche	Soroca	87		48.2969	27.9761	4
+MD	MD-5142	Visoca	Soroca	87		48.2469	27.9225	4
+MD	MD-6641	Cerlina	Soroca	87		48.0814	28.6075	4
+MD	MD-6647	Nimereuca	Soroca	87		48.1139	28.5356	4
+MD	MD-5802	Mihalasa Noua	Telenesti	91		47.5078	28.3283	4
+MD	MD-5811	Banesti	Telenesti	91		47.5722	28.3783	4
+MD	MD-5811	Banestii Noi	Telenesti	91		47.5867	28.4033	4
+MD	MD-5813	Brinzenii Vechi	Telenesti	91		47.6583	28.4725	4
+MD	MD-5813	Brinzenii Noi	Telenesti	91		47.6572	28.4864	4
+MD	MD-5814	Vadul-Leca Nou	Telenesti	91		47.6181	28.4361	4
+MD	MD-5814	Vadul-Leca	Telenesti	91		47.6242	28.465	4
+MD	MD-5814	Cazanesti	Telenesti	91		47.6153	28.4728	4
+MD	MD-5815	Chistelnita	Telenesti	91		47.5681	28.6608	4
+MD	MD-5816	Chitcanii Noi	Telenesti	91		47.5653	28.4819	4
+MD	MD-5816	Chitcanii Vechi	Telenesti	91		47.5928	28.5011	4
+MD	MD-5822	Inesti	Telenesti	91		47.5028	28.3981	4
+MD	MD-5825	Mindresti	Telenesti	91		47.5072	28.2769	4
+MD	MD-5826	Negureni	Telenesti	91		47.6017	28.5111	4
+MD	MD-5827	Nucareni	Telenesti	91		47.5936	28.5833	4
+MD	MD-5827	Dobrusa	Telenesti	91		47.6144	28.5567	4
+MD	MD-5827	Chersac	Telenesti	91		47.6375	28.5842	4
+MD	MD-5828	Pistruienii Noi	Telenesti	91		47.6994	28.4178	4
+MD	MD-5828	Ordasei	Telenesti	91		47.6833	28.4964	4
+MD	MD-5828	Moara	Telenesti	91		47.6951	28.4715	3
+MD	MD-5828	Pistruieni	Telenesti	91		47.6922	28.4881	4
+MD	MD-5828	Hirtop	Telenesti	91		47.7053	28.4839	4
+MD	MD-5829	Ratus	Telenesti	91		47.5369	28.5033	4
+MD	MD-5829	Mindra	Telenesti	91		47.535	28.5261	4
+MD	MD-5829	Zaicanii Noi	Telenesti	91		47.5311	28.5125	3
+MD	MD-5829	Zaicani	Telenesti	91		47.5214	28.5081	4
+MD	MD-5830	Zahareuca	Telenesti	91		47.5317	28.5994	4
+MD	MD-5830	Saratenii Vechi	Telenesti	91		47.5261	28.5531	4
+MD	MD-5831	Scorteni	Telenesti	91		47.6414	28.6464	4
+MD	MD-5832	Saratenii Noi	Telenesti	91		47.5092	28.5014	4
+MD	MD-5833	Flutura	Telenesti	91		47.6883	28.5475	4
+MD	MD-5833	Tirsitei	Telenesti	91		47.6922	28.5772	4
+MD	MD-5834	Codrul Nou	Telenesti	91		47.5478	28.5772	4
+MD	MD-5834	Tintareni	Telenesti	91		47.5703	28.5625	4
+MD	MD-5836	Verejeni	Telenesti	91		47.5342	28.4706	4
+MD	MD-5837	Zgardesti	Telenesti	91		47.5314	28.1944	4
+MD	MD-5839	Cozesti	Telenesti	91		47.5692	28.1817	4
+MD	MD-5839	Ciofu	Telenesti	91		47.5642	28.2217	4
+MD	MD-5839	Bondareuca	Telenesti	91		47.5728	28.1658	4
+MD	MD-5840	Ciulucani	Telenesti	91		47.5053	28.3431	4
+MD	MD-3151	Elizaveta	Mun.Balti			47.7842	28.0225	4
+MD	MD-4502	Dubasari 2	Dubasari Tr.			47.7591	27.932	
+MD	MD-4930	Sadovoe	Mun.Balti			47.7764	27.7961	4
+MD	MD-5219	Lazo	Lazo			47.8892	27.925	4
+MD	MD-6601	Camenca 1	Camenca Tr.			48.0319	28.6978	
+MD	MD-6601	Solnecinoe	Camenca Tr.			48.0402	28.6355	
+MD	MD-6602	Camenca 2	Camenca Tr.			48.0319	28.6978	
+MD	MD-6603	Camenca 3	Camenca Tr.			48.0319	28.6978	
+MD	MD-6613	Alexandrovca	Camenca Tr.			48.0297	28.5542	4
+MD	MD-6613	Crasnii Octeabri	Camenca Tr.			48.0128	28.5486	4
+MD	MD-6617	Cuzmin	Camenca Tr.			48.0944	28.6328	4
+MD	MD-6617	Voitovca	Camenca Tr.			48.1061	28.605	4
+MD	MD-6618	Hristovaia	Camenca Tr.			48.1014	28.7342	4
+MD	MD-6619	Hrusca	Camenca Tr.			48.1125	28.5717	4
+MD	MD-6619	Frunzauca	Camenca Tr.			48.1569	28.5844	4
+MD	MD-6624	Ocnita	Camenca Tr.			48.1336	28.6364	4
+MD	MD-6630	Severinovca	Camenca Tr.			48.0664	28.725	4
+UA	19117	Забіляни	Cherkaska	01	Monastyryshchenskyi	48.6381	28.5599	4
+UA	60330	Рингач	Chernivetska	03	Novoselytskyi	48.2377	28.5185	1
+UA	60331	Динівці	Chernivetska	03	Novoselytskyi	48.2377	28.5185	1
+UA	60332	Шишківці	Chernivetska	03	Novoselytskyi	48.2377	28.5185	1
+UA	60333	Берестя	Chernivetska	03	Novoselytskyi	48.2377	28.5185	1
+UA	60334	Довжок	Chernivetska	03	Novoselytskyi	48.2377	28.5185	4
+UA	60530	Хряцька	Chernivetska	03	Hertsaivskyi	48.3818	27.8266	1
+UA	60531	Велика Буда	Chernivetska	03	Hertsaivskyi	48.3818	27.8266	1
+UA	60532	Мала Буда	Chernivetska	03	Hertsaivskyi	48.3818	27.8266	1
+UA	60533	Круп'янське	Chernivetska	03	Hertsaivskyi	48.3818	27.8266	1
+UA	31221	Левківці	Khmelnytska	09	Volochyskyi	48.7453	28.5382	4
+UA	31565	Прилужне	Khmelnytska	09	Letychivskyi	48.4519	28.2822	4
+UA	31651	Нове життя	Khmelnytska	09	Chemerovetskyi	48.3761	28.1736	4
+UA	32131	Левківці	Khmelnytska	09	Yarmolynetskyi	48.7453	28.5382	4
+UA	32331	Оринин (Оринінська сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	48.4615	28.6188	3
+UA	32331	Теклівка	Khmelnytska	09	Kamianets-Podilskyi	48.4615	28.6188	4
+UA	32394	Яруга	Khmelnytska	09	Kamianets-Podilskyi	48.3307	28.0468	4
+UA	28523	Лаврівка	Kirovohradska	10	Dolynskyi	48.3774	28.223	4
+UA	07294	Леонівка	Kyivska	12	Ivankivskyi	48.3383	28.5884	4
+UA	08023	Борівка	Kyivska	12	Makarivskyi	48.5054	28.2607	4
+UA	08027	Леонівка	Kyivska	12	Makarivskyi	48.3383	28.5884	4
+UA	08046	Копіївка	Kyivska	12	Makarivskyi	48.7081	28.7174	4
+UA	08614	Дерев'янки	Kyivska	12	Vasylkivskyi	48.7219	28.0997	4
+UA	09147	Вербова	Kyivska	12	Bilotserkivskyi	48.5048	28.7453	4
+UA	09221	Леонівка	Kyivska	12	Kaharlytskyi	48.3383	28.5884	4
+UA	09307	Ратуш	Kyivska	12	Volodarskyi	48.3482	28.4565	4
+UA	09357	Нове Життя	Kyivska	12	Volodarskyi	48.3761	28.1736	4
+UA	80406	Сапіжанка	Lvivska	15	Kamianka-Buzkyi	48.6418	28.3025	4
+UA	80729	Дерев'янки	Lvivska	15	Zolochivskyi	48.7219	28.0997	4
+UA	81328	Дубинки	Lvivska	15	Mostyskyi	48.6792	28.1716	4
+UA	57105	Безводне	Mykolaivska	16	Mykolaivskyi	48.4349	28.3145	4
+UA	22067	Томашпіль	Vinnytska	23	Khmilnytskyi	48.5426	28.5168	4
+UA	22084	Вербівка	Vinnytska	23	Khmilnytskyi	48.7007	28.358	4
+UA	22154	Йосипівка	Vinnytska	23	Koziatynskyi	48.5194	28.0693	4
+UA	22334	Вербівка	Vinnytska	23	Litynskyi	48.7007	28.358	4
+UA	22360	Малинівка	Vinnytska	23	Litynskyi	48.6949	28.57	1
+UA	22362	Петрик	Vinnytska	23	Litynskyi	48.6949	28.57	1
+UA	22363	Дашківці	Vinnytska	23	Litynskyi	48.6949	28.57	1
+UA	22364	Лукашівка	Vinnytska	23	Litynskyi	48.7282	28.1721	4
+UA	22366	Іскриня	Vinnytska	23	Litynskyi	48.6949	28.57	1
+UA	22522	Вербівка	Vinnytska	23	Lypovetskyi	48.7007	28.358	4
+UA	22529	Олександрівка	Vinnytska	23	Lypovetskyi	48.6331	28.5198	4
+UA	22534	Лукашівка	Vinnytska	23	Lypovetskyi	48.7282	28.1721	4
+UA	22617	Вербівка	Vinnytska	23	Orativskyi	48.7007	28.358	4
+UA	22741	Копіївка	Vinnytska	23	Illinetskyi	48.7081	28.7174	4
+UA	22743	Вербівка	Vinnytska	23	Illinetskyi	48.7007	28.358	4
+UA	22890	Самчинці	Vinnytska	23	Nemyrivskyi	48.7055	28.6982	1
+UA	22891	Головеньки	Vinnytska	23	Nemyrivskyi	48.7055	28.6982	1
+UA	22896	Лука	Vinnytska	23	Nemyrivskyi	48.7055	28.6982	1
+UA	22897	Салинці	Vinnytska	23	Nemyrivskyi	48.7055	28.6982	1
+UA	23021	Ялтушків	Vinnytska	23	Barskyi	48.696	28.1553	1
+UA	23022	Слобода-Ялтушківська	Vinnytska	23	Barskyi	48.696	28.1553	1
+UA	23023	Мигалівці	Vinnytska	23	Barskyi	48.696	28.1553	1
+UA	23025	Журавлівка	Vinnytska	23	Barskyi	48.6409	28.7255	4
+UA	23026	Чемериське	Vinnytska	23	Barskyi	48.696	28.1553	1
+UA	23029	Котова	Vinnytska	23	Barskyi	48.696	28.1553	1
+UA	23049	Пилипи	Vinnytska	23	Barskyi	48.501	28.3458	4
+UA	23090	Володіївці	Vinnytska	23	Barskyi	48.574	28.2162	4
+UA	23114	Курилівці	Vinnytska	23	Zhmerynskyi	48.7235	27.5189	4
+UA	23126	Северинівка	Vinnytska	23	Zhmerynskyi	48.2314	28.4255	4
+UA	23127	Олександрівка	Vinnytska	23	Zhmerynskyi	48.6331	28.5198	4
+UA	23215	Лаврівка	Vinnytska	23	Vinnytskyi	48.3774	28.223	4
+UA	23244	Оленівка	Vinnytska	23	Vinnytskyi	48.3825	27.9851	4
+UA	23246	Олександрівка	Vinnytska	23	Vinnytskyi	48.6331	28.5198	4
+UA	23317	Яришівка	Vinnytska	23	Tyvrivskyi	48.5261	28.5105	4
+UA	23333	Марківка	Vinnytska	23	Tyvrivskyi	48.461	28.7183	4
+UA	23438	Вільшанка	Vinnytska	23	Murovanokurylovetskyi	48.2557	28.6305	4
+UA	23445	Біляни	Vinnytska	23	Murovanokurylovetskyi	48.6227	28.015	4
+UA	23500	Шаргород	Vinnytska	23	Sharhorodskyi	48.7383	28.085	4
+UA	23505	Слобода-Шаргородська	Vinnytska	23	Sharhorodskyi	48.7341	28.0702	4
+UA	23506	Будне	Vinnytska	23	Sharhorodskyi	48.7183	28.014	4
+UA	23507	Гибалівка	Vinnytska	23	Sharhorodskyi	48.734	28.0948	4
+UA	23508	Дерев'янки	Vinnytska	23	Sharhorodskyi	48.7219	28.0997	4
+UA	23509	Борівське	Vinnytska	23	Sharhorodskyi	48.7226	28.1345	4
+UA	23528	Мишівське	Vinnytska	23	Sharhorodskyi	48.6911	28.1135	4
+UA	23531	Довжок	Vinnytska	23	Sharhorodskyi	48.7377	28.233	4
+UA	23534	Стрільники	Vinnytska	23	Sharhorodskyi	48.679	28.369	1
+UA	23535	Володимирка	Vinnytska	23	Sharhorodskyi	48.7479	28.367	4
+UA	23537	Мала Деребчинка	Vinnytska	23	Sharhorodskyi	48.7315	28.3033	4
+UA	23539	Роля	Vinnytska	23	Sharhorodskyi	48.7028	28.1734	4
+UA	23540	Лозова	Vinnytska	23	Sharhorodskyi	48.6769	28.013	4
+UA	23541	Теклівка	Vinnytska	23	Sharhorodskyi	48.6755	28.0628	4
+UA	23542	Політанки	Vinnytska	23	Sharhorodskyi	48.6402	28.1308	4
+UA	23543	Писарівка	Vinnytska	23	Sharhorodskyi	48.6734	28.1281	4
+UA	23544	Хоменки	Vinnytska	23	Sharhorodskyi	48.6932	28.2328	4
+UA	23545	Джурин	Vinnytska	23	Sharhorodskyi	48.6797	28.2863	4
+UA	23546	Лісничівка	Vinnytska	23	Sharhorodskyi	48.6136	28.1801	4
+UA	23547	Дубинки	Vinnytska	23	Sharhorodskyi	48.6792	28.1716	4
+UA	23548	Сурогатка	Vinnytska	23	Sharhorodskyi	48.7071	28.1402	4
+UA	23549	Нові Хоменки	Vinnytska	23	Sharhorodskyi	48.671	28.1495	1
+UA	23550	Юліямпіль	Vinnytska	23	Sharhorodskyi	48.7227	28.4822	4
+UA	23551	Зведенівка	Vinnytska	23	Sharhorodskyi	48.711	28.4118	4
+UA	23552	Голинчинці	Vinnytska	23	Sharhorodskyi	48.6709	28.3913	4
+UA	23553	Калитинка	Vinnytska	23	Sharhorodskyi	48.6275	28.2544	4
+UA	23554	Покутине	Vinnytska	23	Sharhorodskyi	48.6351	28.2702	4
+UA	23555	Садківці	Vinnytska	23	Sharhorodskyi	48.6296	28.2326	4
+UA	23556	Сапіжанка	Vinnytska	23	Sharhorodskyi	48.6418	28.3025	4
+UA	23557	Синьожупанники	Vinnytska	23	Sharhorodskyi	48.6705	28.3163	1
+UA	23558	Кропивня	Vinnytska	23	Sharhorodskyi	48.6956	28.1431	4
+UA	23559	Вербівка	Vinnytska	23	Sharhorodskyi	48.7007	28.358	4
+UA	23562	Ярове	Vinnytska	23	Sharhorodskyi	48.6881	28.5066	4
+UA	23564	Грелівка	Vinnytska	23	Sharhorodskyi	48.7353	28.0226	4
+UA	23566	Лукашівка	Vinnytska	23	Sharhorodskyi	48.7282	28.1721	4
+UA	23615	Левківці	Vinnytska	23	Tulchynskyi	48.7453	28.5382	4
+UA	23616	Бурдії	Vinnytska	23	Tulchynskyi	48.7199	28.5287	4
+UA	23620	Юрківка	Vinnytska	23	Tulchynskyi	48.691	28.5803	4
+UA	23621	Сільниця	Vinnytska	23	Tulchynskyi	48.6935	28.6738	1
+UA	23622	Шура-Копіівська	Vinnytska	23	Tulchynskyi	48.6849	28.6624	4
+UA	23623	Копіївка	Vinnytska	23	Tulchynskyi	48.7081	28.7174	4
+UA	23625	Гуральня	Vinnytska	23	Tulchynskyi	48.6853	28.7361	4
+UA	23626	Калинівка	Vinnytska	23	Tulchynskyi	48.6404	28.67	4
+UA	23627	Станіславка	Vinnytska	23	Tulchynskyi	48.6673	28.6164	4
+UA	23629	Щурі	Vinnytska	23	Tulchynskyi	48.6935	28.6738	1
+UA	23641	Журавлівка	Vinnytska	23	Tulchynskyi	48.6409	28.7255	4
+UA	23642	Маяки	Vinnytska	23	Tulchynskyi	48.6043	28.7253	4
+UA	23830	Петрашівка	Vinnytska	23	Teplytskyi	48.3048	28.1627	4
+UA	23831	Метанівка	Vinnytska	23	Teplytskyi	48.3048	28.1627	1
+UA	23832	Завадівка	Vinnytska	23	Teplytskyi	48.3048	28.1627	1
+UA	23833	Орлівка	Vinnytska	23	Teplytskyi	48.3048	28.1627	1
+UA	23834	Мала Мочулка	Vinnytska	23	Teplytskyi	48.3048	28.1627	1
+UA	23835	Мишарівка (М. Мочулківська сільська рада)	Vinnytska	23	Teplytskyi	48.3048	28.1627	1
+UA	23836	Шевченківка (Комарівська сільська рада)	Vinnytska	23	Teplytskyi	48.3048	28.1627	1
+UA	24000	Могилів-Подільський	Vinnytska	23	Mohyliv-Podilskyi	48.446	27.7982	4
+UA	24001	Могилів-Подільський	Vinnytska	23	Mohyliv-Podilskyi	48.446	27.7982	4
+UA	24004	Могилів-Подільський	Vinnytska	23	Mohyliv-Podilskyi	48.446	27.7982	4
+UA	24011	Кукавка	Vinnytska	23	Mohyliv-Podilskyi	48.6017	27.7081	4
+UA	24015	Грабарівка	Vinnytska	23	Mohyliv-Podilskyi	48.1705	28.6444	4
+UA	24021	Козлів	Vinnytska	23	Mohyliv-Podilskyi	48.4789	27.5181	4
+UA	24026	Серебрія	Vinnytska	23	Mohyliv-Podilskyi	48.4559	27.7192	4
+UA	24027	Кремінне	Vinnytska	23	Mohyliv-Podilskyi	48.4645	27.5989	4
+UA	24030	Тропове	Vinnytska	23	Mohyliv-Podilskyi	48.57	28.0621	1
+UA	24031	Сугаки	Vinnytska	23	Mohyliv-Podilskyi	48.6376	27.8702	4
+UA	24032	Вендичани	Vinnytska	23	Mohyliv-Podilskyi	48.6118	27.7932	4
+UA	24033	Борщівці	Vinnytska	23	Mohyliv-Podilskyi	48.57	28.0621	1
+UA	24034	Кричанівка	Vinnytska	23	Mohyliv-Podilskyi	48.57	28.0621	1
+UA	24036	Новомикільськ	Vinnytska	23	Mohyliv-Podilskyi	48.4113	28.0778	4
+UA	24037	Мервинці	Vinnytska	23	Mohyliv-Podilskyi	48.3741	28.0496	4
+UA	24040	Юрківці	Vinnytska	23	Mohyliv-Podilskyi	48.7326	28.3153	1
+UA	24041	Озаринці	Vinnytska	23	Mohyliv-Podilskyi	48.7326	28.3153	1
+UA	24042	Конева	Vinnytska	23	Mohyliv-Podilskyi	48.7326	28.3153	1
+UA	24043	Воєводчинці	Vinnytska	23	Mohyliv-Podilskyi	48.7326	28.3153	1
+UA	24044	Сказинці	Vinnytska	23	Mohyliv-Podilskyi	48.7326	28.3153	1
+UA	24045	Карпівка	Vinnytska	23	Mohyliv-Podilskyi	48.7326	28.3153	1
+UA	24046	Пилипи	Vinnytska	23	Mohyliv-Podilskyi	48.7326	28.3153	1
+UA	24048	Коштуля	Vinnytska	23	Mohyliv-Podilskyi	48.7326	28.3153	1
+UA	24049	Вільне	Vinnytska	23	Mohyliv-Podilskyi	48.7326	28.3153	1
+UA	24050	Грушка	Vinnytska	23	Mohyliv-Podilskyi	48.4457	27.991	4
+UA	24051	Слобода-Шлишковецька	Vinnytska	23	Mohyliv-Podilskyi	48.4103	27.9937	1
+UA	24052	Бронниця	Vinnytska	23	Mohyliv-Podilskyi	48.4103	27.9937	1
+UA	24053	Оленівка	Vinnytska	23	Mohyliv-Podilskyi	48.3825	27.9851	4
+UA	24054	Бандишівка	Vinnytska	23	Mohyliv-Podilskyi	48.4029	28.0049	4
+UA	24055	Криштофівка	Vinnytska	23	Mohyliv-Podilskyi	48.4103	27.9937	1
+UA	24057	Григорівка	Vinnytska	23	Mohyliv-Podilskyi	48.4103	27.9937	1
+UA	24060	Суботівка	Vinnytska	23	Mohyliv-Podilskyi	48.329	27.9927	4
+UA	24061	Садківці	Vinnytska	23	Mohyliv-Podilskyi	48.6296	28.2326	4
+UA	24062	Яруга	Vinnytska	23	Mohyliv-Podilskyi	48.3307	28.0468	4
+UA	24063	Івонівка	Vinnytska	23	Mohyliv-Podilskyi	48.3676	28.0498	4
+UA	24068	Шлишківці	Vinnytska	23	Mohyliv-Podilskyi	48.4895	28.6242	1
+UA	24100	Чернівці	Vinnytska	23	Chernivetskyi	48.5423	28.1147	4
+UA	24108	Абрамівська Долина	Vinnytska	23	Chernivetskyi	48.5143	28.1089	4
+UA	24109	Скорячий Яр	Vinnytska	23	Chernivetskyi	48.4713	28.0819	4
+UA	24110	Біляни	Vinnytska	23	Chernivetskyi	48.6227	28.015	4
+UA	24111	Березівка	Vinnytska	23	Chernivetskyi	48.5999	28.1117	4
+UA	24112	Гонтівка	Vinnytska	23	Chernivetskyi	48.5413	28.016	4
+UA	24113	Шендерівка	Vinnytska	23	Chernivetskyi	48.5676	28.019	4
+UA	24114	Лозове	Vinnytska	23	Chernivetskyi	48.5078	28.0388	4
+UA	24115	Дубина	Vinnytska	23	Chernivetskyi	48.564	28.0382	4
+UA	24116	Камінське	Vinnytska	23	Chernivetskyi	48.5268	28.0056	4
+UA	24117	Котлубаївка	Vinnytska	23	Chernivetskyi	48.556	28.046	1
+UA	24118	Лужок	Vinnytska	23	Chernivetskyi	48.5798	28.1105	4
+UA	24119	Скалопіль	Vinnytska	23	Chernivetskyi	48.494	28.059	4
+UA	24120	Володіївці	Vinnytska	23	Chernivetskyi	48.574	28.2162	4
+UA	24121	Пелинівка	Vinnytska	23	Chernivetskyi	48.5445	28.2804	4
+UA	24122	Саїнка	Vinnytska	23	Chernivetskyi	48.5497	28.1954	4
+UA	24123	Борівка	Vinnytska	23	Chernivetskyi	48.5054	28.2607	4
+UA	24124	Сокіл	Vinnytska	23	Chernivetskyi	48.4839	28.1621	4
+UA	24125	Вазлуївка	Vinnytska	23	Chernivetskyi	48.4666	28.1528	4
+UA	24126	Грабовець	Vinnytska	23	Chernivetskyi	48.5217	28.2244	1
+UA	24127	Степок	Vinnytska	23	Chernivetskyi	48.5288	28.2948	4
+UA	24128	Трактове	Vinnytska	23	Chernivetskyi	48.533	28.2589	4
+UA	24129	Туліїв	Vinnytska	23	Chernivetskyi	48.5091	28.1984	4
+UA	24130	Вила-Ярузькі	Vinnytska	23	Chernivetskyi	48.445	28.0376	4
+UA	24131	Букатинка	Vinnytska	23	Chernivetskyi	48.4216	28.0326	4
+UA	24132	Бабчинці	Vinnytska	23	Chernivetskyi	48.4193	28.162	4
+UA	24133	Степне	Vinnytska	23	Chernivetskyi	48.4012	28.2686	4
+UA	24133	Моївка	Vinnytska	23	Chernivetskyi	48.4581	28.2175	4
+UA	24134	Ясне	Vinnytska	23	Chernivetskyi	48.591	28.1589	4
+UA	24135	Гамулівка	Vinnytska	23	Chernivetskyi	48.3852	28.1099	4
+UA	24136	Майорщина	Vinnytska	23	Chernivetskyi	48.4495	28.1199	4
+UA	24137	Нове Життя	Vinnytska	23	Chernivetskyi	48.3761	28.1736	4
+UA	24139	Коси	Vinnytska	23	Chernivetskyi	48.4656	28.0196	4
+UA	24140	Весняне	Vinnytska	23	Chernivetskyi	48.4751	28.1078	4
+UA	24141	Вівчарня	Vinnytska	23	Chernivetskyi	48.5509	28.2275	4
+UA	24142	Йосипівка	Vinnytska	23	Chernivetskyi	48.5194	28.0693	4
+UA	24143	Ромашка	Vinnytska	23	Chernivetskyi	48.4929	28.0987	4
+UA	24200	Томашпіль	Vinnytska	23	Tomashpilskyi	48.5426	28.5168	4
+UA	24205	Липівка	Vinnytska	23	Tomashpilskyi	48.5313	28.5709	4
+UA	24206	Яришівка	Vinnytska	23	Tomashpilskyi	48.5261	28.5105	4
+UA	24207	Горишківське	Vinnytska	23	Tomashpilskyi	48.6119	28.5533	4
+UA	24210	Велика Русава	Vinnytska	23	Tomashpilskyi	48.6103	28.4505	4
+UA	24211	Пеньківка	Vinnytska	23	Tomashpilskyi	48.5734	28.4233	4
+UA	24212	Рожнятівка	Vinnytska	23	Tomashpilskyi	48.5684	28.3543	4
+UA	24213	Антонівка	Vinnytska	23	Tomashpilskyi	48.5394	28.4275	4
+UA	24214	Вила	Vinnytska	23	Tomashpilskyi	48.4965	28.4385	4
+UA	24215	Пилипи-Борівські	Vinnytska	23	Tomashpilskyi	48.501	28.3458	4
+UA	24216	Калинка	Vinnytska	23	Tomashpilskyi	48.506	28.3716	4
+UA	24218	Касянівка	Vinnytska	23	Tomashpilskyi	48.6182	28.6606	4
+UA	24219	Забіляни	Vinnytska	23	Tomashpilskyi	48.6381	28.5599	4
+UA	24220	Олександрівка	Vinnytska	23	Tomashpilskyi	48.6331	28.5198	4
+UA	24220	Благодатне	Vinnytska	23	Tomashpilskyi	48.6498	28.484	4
+UA	24221	Горишківка	Vinnytska	23	Tomashpilskyi	48.6406	28.6155	4
+UA	24222	Паланка	Vinnytska	23	Tomashpilskyi	48.6008	28.6549	4
+UA	24224	Жолоби	Vinnytska	23	Tomashpilskyi	48.5946	28.6087	4
+UA	24225	Комаргород	Vinnytska	23	Tomashpilskyi	48.532	28.6024	4
+UA	24226	Кислицьке	Vinnytska	23	Tomashpilskyi	48.5451	28.6816	4
+UA	24227	Вапнярки	Vinnytska	23	Tomashpilskyi	48.5864	28.673	4
+UA	24228	Комаргородське	Vinnytska	23	Tomashpilskyi	48.5582	28.6114	4
+UA	24231	Стіна	Vinnytska	23	Tomashpilskyi	48.4555	28.4152	4
+UA	24232	Гнатків	Vinnytska	23	Tomashpilskyi	48.4477	28.4919	4
+UA	24233	Нетребівка	Vinnytska	23	Tomashpilskyi	48.4113	28.5483	4
+UA	24234	Яланець	Vinnytska	23	Tomashpilskyi	48.3813	28.4902	4
+UA	24235	Русава	Vinnytska	23	Tomashpilskyi	48.2807	28.3121	4
+UA	24240	Вапнярка	Vinnytska	23	Tomashpilskyi	48.5348	28.7436	4
+UA	24241	Вапнярка	Vinnytska	23	Tomashpilskyi	48.5348	28.7436	4
+UA	24245	Колоденка	Vinnytska	23	Tomashpilskyi	48.5184	28.724	4
+UA	24246	Вербова	Vinnytska	23	Tomashpilskyi	48.5048	28.7453	4
+UA	24248	Марківка	Vinnytska	23	Tomashpilskyi	48.461	28.7183	4
+UA	24249	Антопіль	Vinnytska	23	Tomashpilskyi	48.4698	28.6877	4
+UA	24262	Ракова	Vinnytska	23	Tomashpilskyi	48.5109	28.4879	4
+UA	24325	Лукашівка	Vinnytska	23	Trostianetskyi	48.7282	28.1721	4
+UA	24331	Красногірка (Ілляшівська сільська рада)	Vinnytska	23	Trostianetskyi	48.5875	28.7407	1
+UA	24332	Капустяни	Vinnytska	23	Trostianetskyi	48.5875	28.7407	1
+UA	24333	Олександрівка	Vinnytska	23	Trostianetskyi	48.6331	28.5198	4
+UA	24334	Демківка (Олександрівська сільська рада)	Vinnytska	23	Trostianetskyi	48.5875	28.7407	1
+UA	24335	Савинці	Vinnytska	23	Trostianetskyi	48.5875	28.7407	1
+UA	24336	Демківське (Олександрівська сільська рада)	Vinnytska	23	Trostianetskyi	48.5875	28.7407	1
+UA	24337	Довжок (Савинська сільська рада)	Vinnytska	23	Trostianetskyi	48.5875	28.7407	1
+UA	24338	Зелений Довжок (Савинська сільська рада)	Vinnytska	23	Trostianetskyi	48.5875	28.7407	1
+UA	24339	Китайгород (Савинецька сільська рада)	Vinnytska	23	Trostianetskyi	48.5875	28.7407	1
+UA	24441	Серебрія	Vinnytska	23	Bershadskyi	48.4559	27.7192	4
+UA	24460	Яланець	Vinnytska	23	Bershadskyi	48.3813	28.4902	4
+UA	24500	Ямпіль	Vinnytska	23	Yampilskyi	48.2657	28.2527	1
+UA	24504	Гальжбіївка	Vinnytska	23	Yampilskyi	48.2633	28.2206	4
+UA	24505	Біла	Vinnytska	23	Yampilskyi	48.2535	28.2199	4
+UA	24506	Оксанівка	Vinnytska	23	Yampilskyi	48.2307	28.1886	4
+UA	24507	Франківка	Vinnytska	23	Yampilskyi	48.2526	28.3665	4
+UA	24508	Дзюброве	Vinnytska	23	Yampilskyi	48.3283	28.2678	4
+UA	24510	Русава	Vinnytska	23	Yampilskyi	48.2807	28.3121	4
+UA	24511	Нечуївка	Vinnytska	23	Yampilskyi	48.296	28.2811	1
+UA	24512	Пороги	Vinnytska	23	Yampilskyi	48.2384	28.3236	4
+UA	24513	Добрянка	Vinnytska	23	Yampilskyi	48.2794	28.3693	4
+UA	24514	Лаврівка	Vinnytska	23	Yampilskyi	48.3774	28.223	4
+UA	24515	Регляшинці	Vinnytska	23	Yampilskyi	48.378	28.2289	4
+UA	24516	Улянівка	Vinnytska	23	Yampilskyi	48.222	28.2294	4
+UA	24520	Тростянець	Vinnytska	23	Yampilskyi	48.4389	28.3475	1
+UA	24521	Вітрівка	Vinnytska	23	Yampilskyi	48.3932	28.2496	4
+UA	24523	Буша	Vinnytska	23	Yampilskyi	48.3433	28.1223	4
+UA	24524	Дорошівка	Vinnytska	23	Yampilskyi	48.3337	28.1142	4
+UA	24526	Миронівка	Vinnytska	23	Yampilskyi	48.2982	28.17	4
+UA	24528	Держанка	Vinnytska	23	Yampilskyi	48.3495	28.1545	4
+UA	24529	Слобода-Бушанська	Vinnytska	23	Yampilskyi	48.4389	28.3475	1
+UA	24530	Безводне	Vinnytska	23	Yampilskyi	48.4349	28.3145	4
+UA	24531	Дзигівка	Vinnytska	23	Yampilskyi	48.3591	28.3208	4
+UA	24532	Клембівка	Vinnytska	23	Yampilskyi	48.3904	28.4109	4
+UA	24533	Качківка	Vinnytska	23	Yampilskyi	48.2882	28.463	4
+UA	24534	Ратуш	Vinnytska	23	Yampilskyi	48.3482	28.4565	4
+UA	24535	Писарівка	Vinnytska	23	Yampilskyi	48.3266	28.398	4
+UA	24536	Прилужне	Vinnytska	23	Yampilskyi	48.4519	28.2822	4
+UA	24537	Хмелівщина	Vinnytska	23	Yampilskyi	48.3361	28.1989	4
+UA	24540	Северинівка	Vinnytska	23	Yampilskyi	48.2314	28.4255	4
+UA	24541	Слобода-Підлісівська	Vinnytska	23	Yampilskyi	48.217	28.46	4
+UA	24542	Підлісівка	Vinnytska	23	Yampilskyi	48.2363	28.4798	4
+UA	24543	Придністрянське	Vinnytska	23	Yampilskyi	48.1972	28.4411	4
+UA	24544	Довжок	Vinnytska	23	Yampilskyi	48.2377	28.5185	4
+UA	24545	Цекинівка	Vinnytska	23	Yampilskyi	48.1546	28.3192	4
+UA	24546	Велика Кісниця	Vinnytska	23	Yampilskyi	48.1359	28.4434	4
+UA	24547	Іванків	Vinnytska	23	Yampilskyi	48.2141	28.3769	4
+UA	24610	Савчине	Vinnytska	23	Kryzhopilskyi	48.434	28.611	4
+UA	24611	Андріяшівка	Vinnytska	23	Kryzhopilskyi	48.4072	28.7173	4
+UA	24612	Висока Гребля	Vinnytska	23	Kryzhopilskyi	48.3966	28.7008	4
+UA	24613	Кісниця	Vinnytska	23	Kryzhopilskyi	48.4314	28.7321	4
+UA	24614	Дахталія	Vinnytska	23	Kryzhopilskyi	48.3964	28.5797	4
+UA	24615	Городківка	Vinnytska	23	Kryzhopilskyi	48.3775	28.6935	4
+UA	24617	Мар'янівське	Vinnytska	23	Kryzhopilskyi	48.4072	28.6724	1
+UA	24618	Залісся	Vinnytska	23	Kryzhopilskyi	48.4072	28.6724	1
+UA	24619	Долинка (Долинка)	Vinnytska	23	Kryzhopilskyi	48.4072	28.6724	1
+UA	24620	Джугастра	Vinnytska	23	Kryzhopilskyi	48.3422	28.6419	4
+UA	24621	Леонівка	Vinnytska	23	Kryzhopilskyi	48.3383	28.5884	4
+UA	24623	Вербка	Vinnytska	23	Kryzhopilskyi	48.2882	28.568	4
+UA	24624	Вільшанка	Vinnytska	23	Kryzhopilskyi	48.2557	28.6305	4
+UA	24627	Вербецьке (Вербка)	Vinnytska	23	Kryzhopilskyi	48.3144	28.6979	1
+UA	24628	Вигода	Vinnytska	23	Kryzhopilskyi	48.3144	28.6979	1
+UA	24629	Доярня	Vinnytska	23	Kryzhopilskyi	48.2782	28.6904	4
+UA	24637	Рудник	Vinnytska	23	Kryzhopilskyi	48.2224	28.5831	4
+UA	24639	Суха Долина	Vinnytska	23	Kryzhopilskyi	48.3061	28.6619	4
+UA	24644	Файгород	Vinnytska	23	Kryzhopilskyi	48.2421	28.7128	4
+UA	24645	Шуми	Vinnytska	23	Kryzhopilskyi	48.257	28.5535	4
+UA	24646	Теклівка	Vinnytska	23	Kryzhopilskyi	48.4615	28.6188	4
+UA	24648	Кринички	Vinnytska	23	Kryzhopilskyi	48.413	28.7421	4
+UA	24650	Петрунівка	Vinnytska	23	Kryzhopilskyi	48.35	28.5545	4
+UA	24708	Калинівка	Vinnytska	23	Pishchanskyi	48.2168	28.6548	4
+UA	24709	Верхня Слобідка	Vinnytska	23	Pishchanskyi	48.1823	28.587	4
+UA	24710	Трибусівка	Vinnytska	23	Pishchanskyi	48.1854	28.6575	4
+UA	24711	Грабарівка	Vinnytska	23	Pishchanskyi	48.1705	28.6444	4
+UA	24712	Болган	Vinnytska	23	Pishchanskyi	48.15	28.7412	4
+UA	11630	Нове життя	Zhytomyrska	27	Malynskyi	48.3761	28.1736	4

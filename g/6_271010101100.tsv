@@ -1,0 +1,864 @@
+JP	665-0000	Takarazuka Shi	Hyogo Ken	13	Takarazuka Shi	34.8068	135.3382	
+JP	665-0001	Chojugaoka	Hyogo Ken	13	Takarazuka Shi	34.8115	135.3327	
+JP	665-0002	Tsukimiyama	Hyogo Ken	13	Takarazuka Shi	34.8088	135.3359	
+JP	665-0003	Yumotocho	Hyogo Ken	13	Takarazuka Shi	34.8069	135.3428	
+JP	665-0004	Umenocho	Hyogo Ken	13	Takarazuka Shi	34.8051	135.3427	
+JP	665-0005	Mukoyama	Hyogo Ken	13	Takarazuka Shi	34.8039	135.3401	
+JP	665-0006	Momijigaoka	Hyogo Ken	13	Takarazuka Shi	34.8055	135.3343	
+JP	665-0007	Isoshi(Mukoyama)	Hyogo Ken	13	Takarazuka Shi	34.8068	135.3382	
+JP	665-0011	Minamiguchi	Hyogo Ken	13	Takarazuka Shi	34.8025	135.3465	
+JP	665-0012	Jurakuso	Hyogo Ken	13	Takarazuka Shi	34.8	135.3427	
+JP	665-0013	Hobai	Hyogo Ken	13	Takarazuka Shi	34.7972	135.3414	
+JP	665-0014	Aobadai	Hyogo Ken	13	Takarazuka Shi	34.7961	135.3323	
+JP	665-0015	Hikarigaoka	Hyogo Ken	13	Takarazuka Shi	34.7998	135.3326	
+JP	665-0016	Hoshoen	Hyogo Ken	13	Takarazuka Shi	34.7997	135.3375	
+JP	665-0017	Obayashi Nishiyama	Hyogo Ken	13	Takarazuka Shi	34.7992	135.3387	
+JP	665-0021	Nakasu	Hyogo Ken	13	Takarazuka Shi	34.8017	135.351	
+JP	665-0022	Nogami	Hyogo Ken	13	Takarazuka Shi	34.7944	135.3426	
+JP	665-0023	Kurando	Hyogo Ken	13	Takarazuka Shi	34.7859	135.3358	
+JP	665-0024	Sakasedai	Hyogo Ken	13	Takarazuka Shi	34.7921	135.3338	
+JP	665-0025	Yuzurihadai	Hyogo Ken	13	Takarazuka Shi	34.7931	135.3179	
+JP	665-0031	Suehirocho	Hyogo Ken	13	Takarazuka Shi	34.8014	135.3582	
+JP	665-0032	Toyocho	Hyogo Ken	13	Takarazuka Shi	34.798	135.3632	
+JP	665-0033	Isoshi	Hyogo Ken	13	Takarazuka Shi	34.8061	135.3269	
+JP	665-0034	Obayashi	Hyogo Ken	13	Takarazuka Shi	34.796	135.3176	
+JP	665-0035	Sakasegawa	Hyogo Ken	13	Takarazuka Shi	34.797	135.3501	
+JP	665-0041	Goshonomaecho	Hyogo Ken	13	Takarazuka Shi	34.7928	135.368	
+JP	665-0042	Miyukicho	Hyogo Ken	13	Takarazuka Shi	34.7868	135.37	
+JP	665-0043	Takamatsucho	Hyogo Ken	13	Takarazuka Shi	34.7905	135.3664	
+JP	665-0044	Suenaricho	Hyogo Ken	13	Takarazuka Shi	34.79	135.3632	
+JP	665-0045	Komyocho	Hyogo Ken	13	Takarazuka Shi	34.7901	135.3591	
+JP	665-0046	Fukuicho	Hyogo Ken	13	Takarazuka Shi	34.7942	135.3596	
+JP	665-0047	Kameicho	Hyogo Ken	13	Takarazuka Shi	34.7941	135.3624	
+JP	665-0051	Takatsukasa	Hyogo Ken	13	Takarazuka Shi	34.7856	135.3635	
+JP	665-0052	Shimmeiwacho	Hyogo Ken	13	Takarazuka Shi	34.7799	135.3682	
+JP	665-0053	Komanocho	Hyogo Ken	13	Takarazuka Shi	34.7799	135.3623	
+JP	665-0054	Kashio	Hyogo Ken	13	Takarazuka Shi	34.7813	135.3423	
+JP	665-0055	Taiseicho	Hyogo Ken	13	Takarazuka Shi	34.7839	135.3565	
+JP	665-0056	Nakanocho	Hyogo Ken	13	Takarazuka Shi	34.7864	135.3558	
+JP	665-0057	Obukicho	Hyogo Ken	13	Takarazuka Shi	34.7838	135.3597	
+JP	665-0061	Nigawa Kita	Hyogo Ken	13	Takarazuka Shi	34.7942	135.35	
+JP	665-0062	Nigawa Takadai	Hyogo Ken	13	Takarazuka Shi	34.7942	135.35	
+JP	665-0063	Nigawa Takamaru	Hyogo Ken	13	Takarazuka Shi	34.7942	135.35	
+JP	665-0064	Nigawa Uguisudai	Hyogo Ken	13	Takarazuka Shi	34.7942	135.35	
+JP	665-0065	Nigawa Asahigaoka	Hyogo Ken	13	Takarazuka Shi	34.7942	135.35	
+JP	665-0066	Nigawa Danchi	Hyogo Ken	13	Takarazuka Shi	34.7942	135.35	
+JP	665-0067	Nigawa Tsukimigaoka	Hyogo Ken	13	Takarazuka Shi	34.7942	135.35	
+JP	665-0068	Nigawa Seifudai	Hyogo Ken	13	Takarazuka Shi	34.7942	135.35	
+JP	665-0071	Yashirocho	Hyogo Ken	13	Takarazuka Shi	34.7949	135.3497	
+JP	665-0072	Chigusa	Hyogo Ken	13	Takarazuka Shi	34.7908	135.3484	
+JP	665-0073	Tonocho	Hyogo Ken	13	Takarazuka Shi	34.7865	135.3508	
+JP	665-0074	Nigawadai	Hyogo Ken	13	Takarazuka Shi	34.7839	135.351	
+JP	665-0075	Nigawa Miyanishicho	Hyogo Ken	13	Takarazuka Shi	34.7893	135.3507	
+JP	665-0076	Taniguchicho	Hyogo Ken	13	Takarazuka Shi	34.7855	135.3538	
+JP	665-0801	Hanayashiki Matsugaoka	Hyogo Ken	13	Takarazuka Shi	34.8332	135.3969	
+JP	665-0802	Hanayashiki Soen	Hyogo Ken	13	Takarazuka Shi	34.8332	135.3969	
+JP	665-0803	Hanayashiki Tsutsujigaoka	Hyogo Ken	13	Takarazuka Shi	34.8332	135.3969	
+JP	665-0804	Hibarigaokayamate	Hyogo Ken	13	Takarazuka Shi	34.8316	135.4021	
+JP	665-0805	Hibarigaoka	Hyogo Ken	13	Takarazuka Shi	34.8283	135.3993	
+JP	665-0806	Fujigaoka	Hyogo Ken	13	Takarazuka Shi	34.8374	135.3893	
+JP	665-0807	Nagaodai	Hyogo Ken	13	Takarazuka Shi	34.8361	135.397	
+JP	665-0808	Kirihata(Nagaosan<Sonota>)	Hyogo Ken	13	Takarazuka Shi	34.8332	135.3969	
+JP	665-0811	Minamihibarigaoka	Hyogo Ken	13	Takarazuka Shi	34.8217	135.3985	
+JP	665-0812	Kuchitani Higashi	Hyogo Ken	13	Takarazuka Shi	34.8244	135.393	
+JP	665-0813	Kuchitani Nishi	Hyogo Ken	13	Takarazuka Shi	34.8244	135.393	
+JP	665-0814	Yamamoto Nozato	Hyogo Ken	13	Takarazuka Shi	34.8244	135.393	
+JP	665-0815	Yamamoto Maruhashi	Hyogo Ken	13	Takarazuka Shi	34.8244	135.393	
+JP	665-0816	Hirai	Hyogo Ken	13	Takarazuka Shi	34.8241	135.3908	
+JP	665-0817	Hiraisanso	Hyogo Ken	13	Takarazuka Shi	34.8275	135.3894	
+JP	665-0821	Akura Kita	Hyogo Ken	13	Takarazuka Shi	34.7994	135.3709	
+JP	665-0822	Akura Naka	Hyogo Ken	13	Takarazuka Shi	34.7994	135.3709	
+JP	665-0823	Akura Minami	Hyogo Ken	13	Takarazuka Shi	34.7994	135.3709	
+JP	665-0824	Kanaicho	Hyogo Ken	13	Takarazuka Shi	34.7934	135.378	
+JP	665-0825	Akura Nishi	Hyogo Ken	13	Takarazuka Shi	34.7994	135.3709	
+JP	665-0826	Yayoicho	Hyogo Ken	13	Takarazuka Shi	34.796	135.3683	
+JP	665-0827	Kohama	Hyogo Ken	13	Takarazuka Shi	34.8056	135.3634	
+JP	665-0831	Maitani	Hyogo Ken	13	Takarazuka Shi	34.8213	135.3531	
+JP	665-0832	Kogetsucho	Hyogo Ken	13	Takarazuka Shi	34.807	135.3614	
+JP	665-0833	Tsurunoso	Hyogo Ken	13	Takarazuka Shi	34.8079	135.3592	
+JP	665-0834	Miza	Hyogo Ken	13	Takarazuka Shi	34.8047	135.357	
+JP	665-0835	Asahimachi	Hyogo Ken	13	Takarazuka Shi	34.8081	135.3557	
+JP	665-0836	Kiyoshikojin	Hyogo Ken	13	Takarazuka Shi	34.8137	135.3538	
+JP	665-0837	Maitani Kiyoshi	Hyogo Ken	13	Takarazuka Shi	34.8087	135.3581	
+JP	665-0841	Gotenyama	Hyogo Ken	13	Takarazuka Shi	34.8172	135.3451	
+JP	665-0842	Kawamo	Hyogo Ken	13	Takarazuka Shi	34.8296	135.3362	
+JP	665-0843	Miyanocho	Hyogo Ken	13	Takarazuka Shi	34.8088	135.3499	
+JP	665-0844	Mukogawacho	Hyogo Ken	13	Takarazuka Shi	34.8066	135.3501	
+JP	665-0845	Sakaemachi	Hyogo Ken	13	Takarazuka Shi	34.8107	135.3419	
+JP	665-0846	Sakuragaoka	Hyogo Ken	13	Takarazuka Shi	34.8173	135.3382	
+JP	665-0847	Sumiregaoka	Hyogo Ken	13	Takarazuka Shi	34.823	135.345	
+JP	665-0848	Kawamo(Nagaoyama)	Hyogo Ken	13	Takarazuka Shi	34.8139	135.3448	
+JP	665-0851	Izumigaoka	Hyogo Ken	13	Takarazuka Shi	34.8218	135.3597	
+JP	665-0852	Mefu	Hyogo Ken	13	Takarazuka Shi	34.8149	135.3614	
+JP	665-0853	Mefugaoka	Hyogo Ken	13	Takarazuka Shi	34.8168	135.3564	
+JP	665-0854	Mefu Yamatecho	Hyogo Ken	13	Takarazuka Shi	34.8179	135.3592	
+JP	665-0855	Mefu Kiyoshigaoka	Hyogo Ken	13	Takarazuka Shi	34.8179	135.3592	
+JP	665-0856	Mefu Jiyugaoka	Hyogo Ken	13	Takarazuka Shi	34.8179	135.3592	
+JP	665-0861	Nakayamadera	Hyogo Ken	13	Takarazuka Shi	34.832	135.3535	
+JP	665-0862	Imazatocho	Hyogo Ken	13	Takarazuka Shi	34.8145	135.3704	
+JP	665-0863	Mikasacho	Hyogo Ken	13	Takarazuka Shi	34.8136	135.3691	
+JP	665-0864	Izumicho	Hyogo Ken	13	Takarazuka Shi	34.8103	135.3701	
+JP	665-0865	Kotobukicho	Hyogo Ken	13	Takarazuka Shi	34.8107	135.3664	
+JP	665-0866	Hoshinoso	Hyogo Ken	13	Takarazuka Shi	34.8143	135.3663	
+JP	665-0867	Mefu Higashinocho	Hyogo Ken	13	Takarazuka Shi	34.8136	135.3684	
+JP	665-0868	Nakayama Soen	Hyogo Ken	13	Takarazuka Shi	34.8136	135.3684	
+JP	665-0871	Nakayama Satsukidai	Hyogo Ken	13	Takarazuka Shi	34.8201	135.374	
+JP	665-0872	Nakasuji(Hirai)	Hyogo Ken	13	Takarazuka Shi	34.8201	135.374	
+JP	665-0873	Nagaocho	Hyogo Ken	13	Takarazuka Shi	34.8147	135.3822	
+JP	665-0874	Nakasuji	Hyogo Ken	13	Takarazuka Shi	34.8276	135.3738	
+JP	665-0875	Nakasujiyamate	Hyogo Ken	13	Takarazuka Shi	34.8229	135.3721	
+JP	665-0876	Nakayamadai	Hyogo Ken	13	Takarazuka Shi	34.8273	135.3665	
+JP	665-0877	Nakayama Sakuradai	Hyogo Ken	13	Takarazuka Shi	34.8201	135.374	
+JP	665-0881	Yamamoto Higashi	Hyogo Ken	13	Takarazuka Shi	34.824	135.3796	
+JP	665-0882	Yamamoto Minami	Hyogo Ken	13	Takarazuka Shi	34.824	135.3796	
+JP	665-0883	Yamamoto Naka	Hyogo Ken	13	Takarazuka Shi	34.824	135.3796	
+JP	665-0884	Yamamoto Nishi	Hyogo Ken	13	Takarazuka Shi	34.824	135.3796	
+JP	665-0885	Yamamotodai	Hyogo Ken	13	Takarazuka Shi	34.824	135.3796	
+JP	665-0886	Yamatedai Nishi	Hyogo Ken	13	Takarazuka Shi	34.824	135.3796	
+JP	665-0887	Yamatedaihigashi	Hyogo Ken	13	Takarazuka Shi	34.824	135.3796	
+JP	662-0000	Nishinomiya Shi	Hyogo Ken	13	Nishinomiya Shi	34.7748	135.3137	
+JP	662-0001	Kabutoyamacho	Hyogo Ken	13	Nishinomiya Shi	34.7746	135.3319	
+JP	662-0002	Jurinjiminamimachi	Hyogo Ken	13	Nishinomiya Shi	34.7698	135.3132	
+JP	662-0005	Yunomotocho	Hyogo Ken	13	Nishinomiya Shi	34.7783	135.314	
+JP	662-0006	Koshimizu Shakegoyama	Hyogo Ken	13	Nishinomiya Shi	34.7748	135.3137	
+JP	662-0011	Koyoen Megamiyamacho	Hyogo Ken	13	Nishinomiya Shi	34.7628	135.3369	
+JP	662-0012	Koyoen Higashiyamacho	Hyogo Ken	13	Nishinomiya Shi	34.7628	135.3369	
+JP	662-0013	Shinkoyocho	Hyogo Ken	13	Nishinomiya Shi	34.7623	135.3367	
+JP	662-0014	Koyoen Hinodecho	Hyogo Ken	13	Nishinomiya Shi	34.7628	135.3369	
+JP	662-0015	Koyoen Honjocho	Hyogo Ken	13	Nishinomiya Shi	34.7628	135.3369	
+JP	662-0016	Koyoen Wakaecho	Hyogo Ken	13	Nishinomiya Shi	34.7628	135.3369	
+JP	662-0017	Koyoen Nishiyamacho	Hyogo Ken	13	Nishinomiya Shi	34.7628	135.3369	
+JP	662-0018	Koyoen Sannocho	Hyogo Ken	13	Nishinomiya Shi	34.7628	135.3369	
+JP	662-0021	Kambara	Hyogo Ken	13	Nishinomiya Shi	34.7562	135.3336	
+JP	662-0022	Okuhata	Hyogo Ken	13	Nishinomiya Shi	34.7533	135.3359	
+JP	662-0023	Shiroyama	Hyogo Ken	13	Nishinomiya Shi	34.7494	135.3365	
+JP	662-0024	Natsugicho	Hyogo Ken	13	Nishinomiya Shi	34.75	135.3318	
+JP	662-0025	Kitanatsugicho	Hyogo Ken	13	Nishinomiya Shi	34.7527	135.3306	
+JP	662-0026	Shishigaguchicho	Hyogo Ken	13	Nishinomiya Shi	34.7578	135.3273	
+JP	662-0027	Kamizonocho	Hyogo Ken	13	Nishinomiya Shi	34.7578	135.3302	
+JP	662-0031	Manchidanicho	Hyogo Ken	13	Nishinomiya Shi	34.7489	135.3344	
+JP	662-0032	Sakuradanicho	Hyogo Ken	13	Nishinomiya Shi	34.7459	135.3371	
+JP	662-0033	Shimizucho	Hyogo Ken	13	Nishinomiya Shi	34.7449	135.3348	
+JP	662-0034	Nishidacho	Hyogo Ken	13	Nishinomiya Shi	34.7434	135.3369	
+JP	662-0035	Wakamatsucho	Hyogo Ken	13	Nishinomiya Shi	34.7431	135.3331	
+JP	662-0036	Oidecho	Hyogo Ken	13	Nishinomiya Shi	34.7439	135.3301	
+JP	662-0037	Ketsuzencho	Hyogo Ken	13	Nishinomiya Shi	34.747	135.3302	
+JP	662-0038	Nangocho	Hyogo Ken	13	Nishinomiya Shi	34.7462	135.3321	
+JP	662-0041	Suehirocho	Hyogo Ken	13	Nishinomiya Shi	34.7426	135.3369	
+JP	662-0042	Bundocho	Hyogo Ken	13	Nishinomiya Shi	34.7418	135.337	
+JP	662-0043	Tokiwacho	Hyogo Ken	13	Nishinomiya Shi	34.7408	135.337	
+JP	662-0044	Hiramatsucho	Hyogo Ken	13	Nishinomiya Shi	34.7396	135.3369	
+JP	662-0045	Yasuicho	Hyogo Ken	13	Nishinomiya Shi	34.7397	135.3316	
+JP	662-0046	Chitosecho	Hyogo Ken	13	Nishinomiya Shi	34.7408	135.3315	
+JP	662-0047	Kotobukicho	Hyogo Ken	13	Nishinomiya Shi	34.7419	135.3315	
+JP	662-0051	Hagoromocho	Hyogo Ken	13	Nishinomiya Shi	34.7405	135.3271	
+JP	662-0052	Kasumicho	Hyogo Ken	13	Nishinomiya Shi	34.7404	135.3247	
+JP	662-0053	Matsuzonocho	Hyogo Ken	13	Nishinomiya Shi	34.7397	135.3225	
+JP	662-0054	Otanicho	Hyogo Ken	13	Nishinomiya Shi	34.7394	135.3195	
+JP	662-0061	Matsugaokacho	Hyogo Ken	13	Nishinomiya Shi	34.7485	135.3214	
+JP	662-0062	Kizuyamacho	Hyogo Ken	13	Nishinomiya Shi	34.7474	135.3201	
+JP	662-0063	Aioicho	Hyogo Ken	13	Nishinomiya Shi	34.7435	135.3274	
+JP	662-0064	Kumoicho	Hyogo Ken	13	Nishinomiya Shi	34.7435	135.3248	
+JP	662-0065	Tonoyamacho	Hyogo Ken	13	Nishinomiya Shi	34.744	135.3221	
+JP	662-0066	Takatsukacho	Hyogo Ken	13	Nishinomiya Shi	34.7434	135.3186	
+JP	662-0067	Fukatanicho	Hyogo Ken	13	Nishinomiya Shi	34.747	135.3179	
+JP	662-0071	Sakuramachi	Hyogo Ken	13	Nishinomiya Shi	34.7536	135.3219	
+JP	662-0072	Horakucho	Hyogo Ken	13	Nishinomiya Shi	34.7534	135.3248	
+JP	662-0073	Matsukazecho	Hyogo Ken	13	Nishinomiya Shi	34.7541	135.3275	
+JP	662-0074	Ishibanecho	Hyogo Ken	13	Nishinomiya Shi	34.7514	135.3277	
+JP	662-0075	Minamikoshikiiwacho	Hyogo Ken	13	Nishinomiya Shi	34.7492	135.3276	
+JP	662-0076	Matsuoicho	Hyogo Ken	13	Nishinomiya Shi	34.7465	135.328	
+JP	662-0077	Kudegayacho	Hyogo Ken	13	Nishinomiya Shi	34.7464	135.325	
+JP	662-0078	Kikutanicho	Hyogo Ken	13	Nishinomiya Shi	34.7496	135.3244	
+JP	662-0081	Kurakuen 3-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7509	135.3177	
+JP	662-0082	Kurakuen 2-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7509	135.3177	
+JP	662-0083	Kurakuen 1-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7509	135.3177	
+JP	662-0084	Hinoikecho	Hyogo Ken	13	Nishinomiya Shi	34.7516	135.3203	
+JP	662-0085	Oimatsucho	Hyogo Ken	13	Nishinomiya Shi	34.7499	135.3168	
+JP	662-0086	Kurakuen 6-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7509	135.3177	
+JP	662-0087	Kurakuen 5-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7509	135.3177	
+JP	662-0088	Kurakuen 4-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7509	135.3177	
+JP	662-0091	Kitayamacho	Hyogo Ken	13	Nishinomiya Shi	34.7673	135.3204	
+JP	662-0092	Koshikiiwacho	Hyogo Ken	13	Nishinomiya Shi	34.7592	135.3234	
+JP	662-0093	Nishihiracho	Hyogo Ken	13	Nishinomiya Shi	34.7569	135.3246	
+JP	662-0094	Bishamoncho	Hyogo Ken	13	Nishinomiya Shi	34.7594	135.3208	
+JP	662-0095	Misakucho	Hyogo Ken	13	Nishinomiya Shi	34.756	135.3209	
+JP	662-0096	Sumiishicho	Hyogo Ken	13	Nishinomiya Shi	34.7589	135.3183	
+JP	662-0097	Kayandocho	Hyogo Ken	13	Nishinomiya Shi	34.7638	135.3151	
+JP	662-0811	Nigawacho	Hyogo Ken	13	Nishinomiya Shi	34.7741	135.352	
+JP	662-0812	Kotoen	Hyogo Ken	13	Nishinomiya Shi	34.7688	135.3609	
+JP	662-0813	Kamikotoen	Hyogo Ken	13	Nishinomiya Shi	34.7677	135.3544	
+JP	662-0814	Nigawa Gokayamacho	Hyogo Ken	13	Nishinomiya Shi	34.7702	135.3558	
+JP	662-0815	Nigawa Yurinocho	Hyogo Ken	13	Nishinomiya Shi	34.7702	135.3558	
+JP	662-0822	Shoraiso	Hyogo Ken	13	Nishinomiya Shi	34.7656	135.3582	
+JP	662-0823	Kannocho	Hyogo Ken	13	Nishinomiya Shi	34.7625	135.3572	
+JP	662-0824	Mondo Higashimachi	Hyogo Ken	13	Nishinomiya Shi	34.761	135.3558	
+JP	662-0825	Mondoso	Hyogo Ken	13	Nishinomiya Shi	34.7561	135.3564	
+JP	662-0826	Mondo Okadacho	Hyogo Ken	13	Nishinomiya Shi	34.761	135.3558	
+JP	662-0827	Okadayama	Hyogo Ken	13	Nishinomiya Shi	34.7585	135.3509	
+JP	662-0828	Mondo Nishimachi	Hyogo Ken	13	Nishinomiya Shi	34.761	135.3558	
+JP	662-0831	Maruhashicho	Hyogo Ken	13	Nishinomiya Shi	34.7527	135.3539	
+JP	662-0832	Kofuen	Hyogo Ken	13	Nishinomiya Shi	34.751	135.3562	
+JP	662-0833	Kitashowacho	Hyogo Ken	13	Nishinomiya Shi	34.7487	135.3535	
+JP	662-0834	Minamishowacho	Hyogo Ken	13	Nishinomiya Shi	34.7464	135.3537	
+JP	662-0835	Hirakicho	Hyogo Ken	13	Nishinomiya Shi	34.7461	135.3502	
+JP	662-0836	Ohatacho	Hyogo Ken	13	Nishinomiya Shi	34.7487	135.3499	
+JP	662-0837	Hirotacho	Hyogo Ken	13	Nishinomiya Shi	34.7511	135.3471	
+JP	662-0838	Notocho	Hyogo Ken	13	Nishinomiya Shi	34.752	135.3511	
+JP	662-0841	Ryodocho	Hyogo Ken	13	Nishinomiya Shi	34.744	135.3534	
+JP	662-0842	Ashiharacho	Hyogo Ken	13	Nishinomiya Shi	34.7418	135.3535	
+JP	662-0843	Jingikancho	Hyogo Ken	13	Nishinomiya Shi	34.7399	135.3535	
+JP	662-0844	Saifukucho	Hyogo Ken	13	Nishinomiya Shi	34.7398	135.3486	
+JP	662-0845	Shimmeicho	Hyogo Ken	13	Nishinomiya Shi	34.742	135.3503	
+JP	662-0846	Morishitacho	Hyogo Ken	13	Nishinomiya Shi	34.7439	135.3503	
+JP	662-0851	Nakasusacho	Hyogo Ken	13	Nishinomiya Shi	34.7426	135.3461	
+JP	662-0852	Nakadonocho	Hyogo Ken	13	Nishinomiya Shi	34.7427	135.3485	
+JP	662-0853	Tsudacho	Hyogo Ken	13	Nishinomiya Shi	34.7403	135.3457	
+JP	662-0854	Hazetsukacho	Hyogo Ken	13	Nishinomiya Shi	34.7403	135.3433	
+JP	662-0855	Egamicho	Hyogo Ken	13	Nishinomiya Shi	34.7403	135.3404	
+JP	662-0856	Jogaboricho	Hyogo Ken	13	Nishinomiya Shi	34.7426	135.3404	
+JP	662-0857	Nakamaedacho	Hyogo Ken	13	Nishinomiya Shi	34.7426	135.3432	
+JP	662-0861	Kawaharacho	Hyogo Ken	13	Nishinomiya Shi	34.7486	135.3462	
+JP	662-0862	Aokicho	Hyogo Ken	13	Nishinomiya Shi	34.746	135.3465	
+JP	662-0863	Murokawacho	Hyogo Ken	13	Nishinomiya Shi	34.7454	135.3429	
+JP	662-0864	Koshimizucho	Hyogo Ken	13	Nishinomiya Shi	34.7455	135.3401	
+JP	662-0865	Kamigakicho	Hyogo Ken	13	Nishinomiya Shi	34.7489	135.3395	
+JP	662-0866	Yanagimotocho	Hyogo Ken	13	Nishinomiya Shi	34.7491	135.3427	
+JP	662-0867	Taishacho	Hyogo Ken	13	Nishinomiya Shi	34.7528	135.3401	
+JP	662-0868	Nakayacho	Hyogo Ken	13	Nishinomiya Shi	34.7509	135.3437	
+JP	662-0871	Atagoyama	Hyogo Ken	13	Nishinomiya Shi	34.7559	135.349	
+JP	662-0872	Takakuracho	Hyogo Ken	13	Nishinomiya Shi	34.7548	135.3441	
+JP	662-0873	Ichigayacho	Hyogo Ken	13	Nishinomiya Shi	34.7579	135.3408	
+JP	662-0874	Rokkencho	Hyogo Ken	13	Nishinomiya Shi	34.7583	135.3358	
+JP	662-0875	Satsukigaoka	Hyogo Ken	13	Nishinomiya Shi	34.7584	135.3379	
+JP	662-0881	Uegahara 7-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7503	135.3482	
+JP	662-0882	Uegahara 8-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7503	135.3482	
+JP	662-0883	Uegahara 9-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7503	135.3482	
+JP	662-0884	Uegahara 10-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7503	135.3482	
+JP	662-0885	Uegahara Yamatecho	Hyogo Ken	13	Nishinomiya Shi	34.7503	135.3482	
+JP	662-0886	Uegahara Yamadacho	Hyogo Ken	13	Nishinomiya Shi	34.7503	135.3482	
+JP	662-0891	Uegahara 1-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7503	135.3482	
+JP	662-0892	Uegahara 2-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7503	135.3482	
+JP	662-0893	Uegahara 3-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7503	135.3482	
+JP	662-0894	Uegahara 4-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7503	135.3482	
+JP	662-0895	Uegahara 5-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7503	135.3482	
+JP	662-0896	Uegahara 6-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7503	135.3482	
+JP	662-0911	Ikedacho	Hyogo Ken	13	Nishinomiya Shi	34.7376	135.3457	
+JP	662-0912	Matsubaracho	Hyogo Ken	13	Nishinomiya Shi	34.7362	135.3462	
+JP	662-0913	Somedonocho	Hyogo Ken	13	Nishinomiya Shi	34.7339	135.3452	
+JP	662-0914	Hommachi	Hyogo Ken	13	Nishinomiya Shi	34.7339	135.3398	
+JP	662-0915	Babacho	Hyogo Ken	13	Nishinomiya Shi	34.7351	135.3378	
+JP	662-0916	Todacho	Hyogo Ken	13	Nishinomiya Shi	34.7354	135.3407	
+JP	662-0917	Yokomichicho	Hyogo Ken	13	Nishinomiya Shi	34.735	135.3428	
+JP	662-0918	Rokutanjicho	Hyogo Ken	13	Nishinomiya Shi	34.7376	135.3419	
+JP	662-0921	Yogaicho	Hyogo Ken	13	Nishinomiya Shi	34.7315	135.3442	
+JP	662-0922	Higashimachi	Hyogo Ken	13	Nishinomiya Shi	34.7274	135.3426	
+JP	662-0923	Hamamatsubaracho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3461	
+JP	662-0924	Higashihamacho	Hyogo Ken	13	Nishinomiya Shi	34.7242	135.3442	
+JP	662-0925	Asanagicho	Hyogo Ken	13	Nishinomiya Shi	34.7225	135.3413	
+JP	662-0926	Kurakakecho	Hyogo Ken	13	Nishinomiya Shi	34.7297	135.3386	
+JP	662-0927	Kubocho	Hyogo Ken	13	Nishinomiya Shi	34.7294	135.3396	
+JP	662-0928	Ishizaicho	Hyogo Ken	13	Nishinomiya Shi	34.7307	135.3416	
+JP	662-0931	Maehamacho	Hyogo Ken	13	Nishinomiya Shi	34.7274	135.3328	
+JP	662-0932	Izumicho	Hyogo Ken	13	Nishinomiya Shi	34.7253	135.3322	
+JP	662-0933	Nishihatocho	Hyogo Ken	13	Nishinomiya Shi	34.7235	135.3333	
+JP	662-0934	Nishinomiyahama	Hyogo Ken	13	Nishinomiya Shi	34.7143	135.3295	
+JP	662-0941	Hamawakicho	Hyogo Ken	13	Nishinomiya Shi	34.7325	135.337	
+JP	662-0942	Hamacho	Hyogo Ken	13	Nishinomiya Shi	34.728	135.3369	
+JP	662-0943	Tateishicho	Hyogo Ken	13	Nishinomiya Shi	34.7294	135.3338	
+JP	662-0944	Kawazoecho	Hyogo Ken	13	Nishinomiya Shi	34.7291	135.3304	
+JP	662-0945	Kawahigashicho	Hyogo Ken	13	Nishinomiya Shi	34.7326	135.3301	
+JP	662-0946	Araebisucho	Hyogo Ken	13	Nishinomiya Shi	34.7324	135.3324	
+JP	662-0947	Miyamaecho	Hyogo Ken	13	Nishinomiya Shi	34.7324	135.3344	
+JP	662-0951	Kawanishicho	Hyogo Ken	13	Nishinomiya Shi	34.7321	135.3286	
+JP	662-0952	Nakahamacho	Hyogo Ken	13	Nishinomiya Shi	34.7318	135.3253	
+JP	662-0953	Horikiricho	Hyogo Ken	13	Nishinomiya Shi	34.7307	135.3259	
+JP	662-0954	Kamiyoshiharacho	Hyogo Ken	13	Nishinomiya Shi	34.729	135.3265	
+JP	662-0955	Nakayoshiharacho	Hyogo Ken	13	Nishinomiya Shi	34.7283	135.3261	
+JP	662-0956	Shimoyoshiharacho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3268	
+JP	662-0957	Ohamacho	Hyogo Ken	13	Nishinomiya Shi	34.7258	135.3266	
+JP	662-0961	Ochayashocho	Hyogo Ken	13	Nishinomiya Shi	34.7378	135.3269	
+JP	662-0962	Matsushitacho	Hyogo Ken	13	Nishinomiya Shi	34.7358	135.3279	
+JP	662-0963	Yashikicho	Hyogo Ken	13	Nishinomiya Shi	34.7353	135.3256	
+JP	662-0964	Yubacho	Hyogo Ken	13	Nishinomiya Shi	34.7346	135.3227	
+JP	662-0965	Gomencho	Hyogo Ken	13	Nishinomiya Shi	34.7371	135.3223	
+JP	662-0971	Wajocho	Hyogo Ken	13	Nishinomiya Shi	34.7379	135.3378	
+JP	662-0972	Imazaikecho	Hyogo Ken	13	Nishinomiya Shi	34.7361	135.3395	
+JP	662-0973	Tanakacho	Hyogo Ken	13	Nishinomiya Shi	34.7365	135.3372	
+JP	662-0974	Shakecho	Hyogo Ken	13	Nishinomiya Shi	34.7352	135.3347	
+JP	662-0975	Ichiniwacho	Hyogo Ken	13	Nishinomiya Shi	34.7349	135.3322	
+JP	662-0976	Miyanishicho	Hyogo Ken	13	Nishinomiya Shi	34.7357	135.3309	
+JP	662-0977	Kaguracho	Hyogo Ken	13	Nishinomiya Shi	34.7383	135.3301	
+JP	662-0978	Sanshocho	Hyogo Ken	13	Nishinomiya Shi	34.7376	135.3346	
+JP	663-8001	Tajikanocho	Hyogo Ken	13	Nishinomiya Shi	34.7778	135.3719	
+JP	663-8002	Ichiriyamacho	Hyogo Ken	13	Nishinomiya Shi	34.7728	135.3713	
+JP	663-8003	Kamioichi	Hyogo Ken	13	Nishinomiya Shi	34.7646	135.3657	
+JP	663-8004	Shimooichi Higashimachi	Hyogo Ken	13	Nishinomiya Shi	34.7714	135.3683	
+JP	663-8005	Shimooichi Nishimachi	Hyogo Ken	13	Nishinomiya Shi	34.7714	135.3683	
+JP	663-8006	Danjocho	Hyogo Ken	13	Nishinomiya Shi	34.7707	135.3655	
+JP	663-8011	Hinokuchicho	Hyogo Ken	13	Nishinomiya Shi	34.7609	135.3695	
+JP	663-8012	Tsutsumicho	Hyogo Ken	13	Nishinomiya Shi	34.7571	135.3709	
+JP	663-8013	Monzencho	Hyogo Ken	13	Nishinomiya Shi	34.7574	135.3646	
+JP	663-8014	Hayashidacho	Hyogo Ken	13	Nishinomiya Shi	34.7574	135.3619	
+JP	663-8015	Nomacho	Hyogo Ken	13	Nishinomiya Shi	34.7565	135.3599	
+JP	663-8016	Wakayamacho	Hyogo Ken	13	Nishinomiya Shi	34.76	135.3651	
+JP	663-8017	Oshimacho	Hyogo Ken	13	Nishinomiya Shi	34.7613	135.3669	
+JP	663-8021	Kaminocho	Hyogo Ken	13	Nishinomiya Shi	34.7539	135.3708	
+JP	663-8022	Hinocho	Hyogo Ken	13	Nishinomiya Shi	34.7505	135.3722	
+JP	663-8023	Omoricho	Hyogo Ken	13	Nishinomiya Shi	34.7497	135.3675	
+JP	663-8024	Yakushicho	Hyogo Ken	13	Nishinomiya Shi	34.754	135.3635	
+JP	663-8025	Arakicho	Hyogo Ken	13	Nishinomiya Shi	34.7544	135.367	
+JP	663-8031	Fushiharacho	Hyogo Ken	13	Nishinomiya Shi	34.754	135.3593	
+JP	663-8032	Takagi Nishimachi	Hyogo Ken	13	Nishinomiya Shi	34.7504	135.3599	
+JP	663-8033	Takagi Higashimachi	Hyogo Ken	13	Nishinomiya Shi	34.7504	135.3599	
+JP	663-8034	Nagatacho	Hyogo Ken	13	Nishinomiya Shi	34.7473	135.3623	
+JP	663-8035	Kitaguchicho	Hyogo Ken	13	Nishinomiya Shi	34.7491	135.3578	
+JP	663-8101	Matsuyamacho	Hyogo Ken	13	Nishinomiya Shi	34.7472	135.3721	
+JP	663-8102	Matsunamicho	Hyogo Ken	13	Nishinomiya Shi	34.7456	135.3748	
+JP	663-8103	Kumanocho	Hyogo Ken	13	Nishinomiya Shi	34.7442	135.3718	
+JP	663-8104	Tendocho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3692	
+JP	663-8105	Nakajimacho	Hyogo Ken	13	Nishinomiya Shi	34.7408	135.366	
+JP	663-8106	Oyacho	Hyogo Ken	13	Nishinomiya Shi	34.745	135.3654	
+JP	663-8107	Kawarabayashicho	Hyogo Ken	13	Nishinomiya Shi	34.7451	135.3687	
+JP	663-8111	Futamicho	Hyogo Ken	13	Nishinomiya Shi	34.7406	135.3723	
+JP	663-8112	Koshienguchikitamachi	Hyogo Ken	13	Nishinomiya Shi	34.741	135.3765	
+JP	663-8113	Koshienguchi	Hyogo Ken	13	Nishinomiya Shi	34.7365	135.3721	
+JP	663-8114	Kamikoshien	Hyogo Ken	13	Nishinomiya Shi	34.7329	135.3658	
+JP	663-8121	Tozakicho	Hyogo Ken	13	Nishinomiya Shi	34.7339	135.3777	
+JP	663-8122	Kosonecho	Hyogo Ken	13	Nishinomiya Shi	34.7289	135.3776	
+JP	663-8123	Komatsu Higashimachi	Hyogo Ken	13	Nishinomiya Shi	34.7285	135.3774	
+JP	663-8124	Komatsu Minamimachi	Hyogo Ken	13	Nishinomiya Shi	34.7285	135.3774	
+JP	663-8125	Komatsu Nishimachi	Hyogo Ken	13	Nishinomiya Shi	34.7285	135.3774	
+JP	663-8126	Komatsu Kitamachi	Hyogo Ken	13	Nishinomiya Shi	34.7285	135.3774	
+JP	663-8127	Komatsucho	Hyogo Ken	13	Nishinomiya Shi	34.723	135.3783	
+JP	663-8131	Mukogawacho	Hyogo Ken	13	Nishinomiya Shi	34.7171	135.3802	
+JP	663-8132	Higashinaruocho	Hyogo Ken	13	Nishinomiya Shi	34.7121	135.3776	
+JP	663-8133	Ueda Higashimachi	Hyogo Ken	13	Nishinomiya Shi	34.7151	135.377	
+JP	663-8134	Ueda Nakamachi	Hyogo Ken	13	Nishinomiya Shi	34.7151	135.377	
+JP	663-8135	Ueda Nishimachi	Hyogo Ken	13	Nishinomiya Shi	34.7151	135.377	
+JP	663-8136	Kasayacho	Hyogo Ken	13	Nishinomiya Shi	34.7137	135.3748	
+JP	663-8137	Ikebirakicho	Hyogo Ken	13	Nishinomiya Shi	34.7177	135.3762	
+JP	663-8141	Takasucho	Hyogo Ken	13	Nishinomiya Shi	34.7006	135.372	
+JP	663-8142	Naruohama	Hyogo Ken	13	Nishinomiya Shi	34.7056	135.3669	
+JP	663-8143	Edagawacho	Hyogo Ken	13	Nishinomiya Shi	34.7096	135.3623	
+JP	663-8151	Koshien Sudoricho	Hyogo Ken	13	Nishinomiya Shi	34.7178	135.3564	
+JP	663-8152	Koshiencho	Hyogo Ken	13	Nishinomiya Shi	34.7204	135.3594	
+JP	663-8153	Minamikoshien	Hyogo Ken	13	Nishinomiya Shi	34.7184	135.3554	
+JP	663-8154	Hamakoshien	Hyogo Ken	13	Nishinomiya Shi	34.7149	135.3545	
+JP	663-8155	Koshienhama	Hyogo Ken	13	Nishinomiya Shi	34.7178	135.3564	
+JP	663-8156	Koshien Abikicho	Hyogo Ken	13	Nishinomiya Shi	34.7178	135.3564	
+JP	663-8161	Koshien Harukazecho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8162	Koshien Sunadacho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8163	Koshien Mihocho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8164	Koshien Rokkokucho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8165	Koshien Urakazecho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8166	Koshien Takashiocho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8167	Koshien Hamadacho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8171	Koshien 1-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8172	Koshien 2-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8173	Koshien 3-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8174	Koshien 4-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8175	Koshien 5-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8176	Koshien 6-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8177	Koshien 7-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8178	Koshien 8-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8179	Koshien 9-Bancho	Hyogo Ken	13	Nishinomiya Shi	34.7273	135.3704	
+JP	663-8181	Wakakusacho	Hyogo Ken	13	Nishinomiya Shi	34.7277	135.3738	
+JP	663-8182	Gakubundencho	Hyogo Ken	13	Nishinomiya Shi	34.7242	135.373	
+JP	663-8183	Satonakacho	Hyogo Ken	13	Nishinomiya Shi	34.7209	135.3727	
+JP	663-8184	Naruocho	Hyogo Ken	13	Nishinomiya Shi	34.7168	135.3702	
+JP	663-8185	Furukawacho	Hyogo Ken	13	Nishinomiya Shi	34.7132	135.368	
+JP	663-8186	Agenaruocho	Hyogo Ken	13	Nishinomiya Shi	34.7224	135.3685	
+JP	663-8187	Hanazonocho	Hyogo Ken	13	Nishinomiya Shi	34.7257	135.3693	
+JP	663-8201	Tashirocho	Hyogo Ken	13	Nishinomiya Shi	34.7447	135.3627	
+JP	663-8202	Takahatacho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3621	
+JP	663-8203	Fukazucho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8204	Takamatsucho	Hyogo Ken	13	Nishinomiya Shi	34.7445	135.3583	
+JP	663-8211	Imazu Yamanakacho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8212	Imazu Nodacho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8213	Imazu Uenocho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8214	Imazu Akebonocho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8215	Imazu Mizunamicho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8221	Imazu Ohigashicho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8222	Imazu Kusugawacho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8223	Imazu Tatsumicho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8224	Imazu Masagocho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8225	Imazu Nishihamacho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8226	Imazu Minatocho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8227	Imazu Dezaikecho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8228	Imazu Futabacho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8229	Imazu Shazencho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8231	Tsuto Nishiguchicho	Hyogo Ken	13	Nishinomiya Shi	34.7322	135.3485	
+JP	663-8232	Tsuto Hozucho	Hyogo Ken	13	Nishinomiya Shi	34.7322	135.3485	
+JP	663-8233	Tsutogawacho	Hyogo Ken	13	Nishinomiya Shi	34.7323	135.3481	
+JP	663-8234	Tsuto Sumiecho	Hyogo Ken	13	Nishinomiya Shi	34.7322	135.3485	
+JP	663-8241	Tsuto Otsukacho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8242	Tsuto Iidencho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8243	Tsuto Ogocho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8244	Tsuto Ayahacho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8245	Tsuto Kurehacho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8246	Tsuto Nibecho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8247	Tsuto Inaricho	Hyogo Ken	13	Nishinomiya Shi	34.7407	135.3578	
+JP	663-8501	Mukogawacho	Hyogo Ken	13	Nishinomiya Shi	34.7366	135.3659	
+JP	663-8510	Kasayacho	Hyogo Ken	13	Nishinomiya Shi	34.7366	135.3659	
+JP	663-8545	Koshienguchi	Hyogo Ken	13	Nishinomiya Shi	34.7366	135.3659	
+JP	663-8558	Ikebirakicho	Hyogo Ken	13	Nishinomiya Shi	34.7366	135.3659	
+JP	663-8567	日本年金機構　西宮年金事務所	Hyogo Ken	13	Nishinomiya Shi	34.7366	135.3659	
+JP	663-8577	Naruohama	Hyogo Ken	13	Nishinomiya Shi	34.7366	135.3659	
+JP	663-8585	布亀　株式会社	Hyogo Ken	13	Nishinomiya Shi	34.7366	135.3659	
+JP	663-8586	Takahatacho	Hyogo Ken	13	Nishinomiya Shi	34.7366	135.3659	
+JP	663-8588	Naruohama	Hyogo Ken	13	Nishinomiya Shi	34.7366	135.3659	
+JP	663-8601	Naruohama	Hyogo Ken	13	Nishinomiya Shi	34.7366	135.3659	
+JP	669-1101	Shiosecho Namaze	Hyogo Ken	13	Nishinomiya Shi	34.819	135.3279	
+JP	669-1102	Namazecho	Hyogo Ken	13	Nishinomiya Shi	34.819	135.3279	
+JP	669-1103	Namaze Higashimachi	Hyogo Ken	13	Nishinomiya Shi	34.819	135.3279	
+JP	669-1104	Namasemukogawacho	Hyogo Ken	13	Nishinomiya Shi	34.8173	135.3314	
+JP	669-1111	Namaze Takadai	Hyogo Ken	13	Nishinomiya Shi	34.8141	135.3301	
+JP	669-1112	Hoshogaoka	Hyogo Ken	13	Nishinomiya Shi	34.8141	135.3301	
+JP	669-1121	Hananomine	Hyogo Ken	13	Nishinomiya Shi	34.8235	135.3281	
+JP	669-1122	Aobadai	Hyogo Ken	13	Nishinomiya Shi	34.8213	135.3208	
+JP	669-1131	Kiyosedai	Hyogo Ken	13	Nishinomiya Shi	34.8268	135.3199	
+JP	669-1132	Najio Minamidai	Hyogo Ken	13	Nishinomiya Shi	34.8268	135.3195	
+JP	669-1133	Higashiyamadai	Hyogo Ken	13	Nishinomiya Shi	34.8268	135.3195	
+JP	669-1134	Najio Shimmachi	Hyogo Ken	13	Nishinomiya Shi	34.8268	135.3195	
+JP	669-1135	Kunimidai	Hyogo Ken	13	Nishinomiya Shi	34.8268	135.3195	
+JP	669-1136	Najio Konomoto	Hyogo Ken	13	Nishinomiya Shi	34.8268	135.3195	
+JP	669-1162	Najio Miyama	Hyogo Ken	13	Nishinomiya Shi	34.8225	135.3208	
+JP	669-1161	Dojochoikuno(1172-Banchi)	Hyogo Ken	13	Kobe Shi 	34.8225	135.3208	
+JP	665-0891	Manganjicho	Hyogo Ken	13	Kawanishi Shi	34.8373	135.3933	
+JP	666-0000	Kawanishi Shi	Hyogo Ken	13	Kawanishi Shi	34.843	135.4181	
+JP	666-0003	Marunochicho	Hyogo Ken	13	Kawanishi Shi	34.8399	135.4184	
+JP	666-0004	Hagihara	Hyogo Ken	13	Kawanishi Shi	34.8414	135.4161	
+JP	666-0005	Hagiharadaihigashi	Hyogo Ken	13	Kawanishi Shi	34.843	135.4181	
+JP	666-0006	Hagiharadainishi(1.2-Chome.3-Chome1	Hyogo Ken	13	Kawanishi Shi	34.843	135.4181	
+JP	666-0011	Dezaikecho	Hyogo Ken	13	Kawanishi Shi	34.8393	135.4217	
+JP	666-0012	Kinunobecho	Hyogo Ken	13	Kawanishi Shi	34.8349	135.4219	
+JP	666-0013	Misonocho	Hyogo Ken	13	Kawanishi Shi	34.8328	135.42	
+JP	666-0014	Obe	Hyogo Ken	13	Kawanishi Shi	34.8296	135.4202	
+JP	666-0015	Obana	Hyogo Ken	13	Kawanishi Shi	34.825	135.4164	
+JP	666-0016	Chuocho	Hyogo Ken	13	Kawanishi Shi	34.8302	135.416	
+JP	666-0017	Hiuchi	Hyogo Ken	13	Kawanishi Shi	34.8361	135.4166	
+JP	666-0021	Sakane	Hyogo Ken	13	Kawanishi Shi	34.823	135.4117	
+JP	666-0022	Shitakamo	Hyogo Ken	13	Kawanishi Shi	34.8183	135.4129	
+JP	666-0023	Higashikushiro	Hyogo Ken	13	Kawanishi Shi	34.8065	135.4178	
+JP	666-0024	Kushiro	Hyogo Ken	13	Kawanishi Shi	34.8061	135.4095	
+JP	666-0025	Kamo	Hyogo Ken	13	Kawanishi Shi	34.8163	135.4066	
+JP	666-0026	Minamihanayashiki	Hyogo Ken	13	Kawanishi Shi	34.8222	135.4043	
+JP	666-0031	Kasumigaoka	Hyogo Ken	13	Kawanishi Shi	34.8349	135.4126	
+JP	666-0032	Hidakacho	Hyogo Ken	13	Kawanishi Shi	34.8333	135.4127	
+JP	666-0033	Sakaemachi	Hyogo Ken	13	Kawanishi Shi	34.8287	135.4127	
+JP	666-0034	Terahata	Hyogo Ken	13	Kawanishi Shi	34.8265	135.4061	
+JP	666-0035	Hanayashiki	Hyogo Ken	13	Kawanishi Shi	34.8295	135.4081	
+JP	666-0036	Hanayashikiyamatecho	Hyogo Ken	13	Kawanishi Shi	34.8331	135.4095	
+JP	666-0037	Matsugaokacho	Hyogo Ken	13	Kawanishi Shi	34.8374	135.411	
+JP	539-8794	Kitagawara	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-0000	Itami Shi	Hyogo Ken	13	Itami Shi	34.8053	135.3846	
+JP	664-0001	Aramaki	Hyogo Ken	13	Itami Shi	34.8109	135.3832	
+JP	664-0002	Ogino	Hyogo Ken	13	Itami Shi	34.8053	135.3846	
+JP	664-0003	Ono	Hyogo Ken	13	Itami Shi	34.8053	135.3846	
+JP	664-0004	Higashino	Hyogo Ken	13	Itami Shi	34.8053	135.3846	
+JP	664-0005	Mizuhara	Hyogo Ken	13	Itami Shi	34.8053	135.3846	
+JP	664-0006	Konoike	Hyogo Ken	13	Itami Shi	34.7985	135.3873	
+JP	664-0007	Kitano	Hyogo Ken	13	Itami Shi	34.8053	135.3846	
+JP	664-0008	Aramakiminami	Hyogo Ken	13	Itami Shi	34.8066	135.3833	
+JP	664-0011	Imoji	Hyogo Ken	13	Itami Shi	34.7832	135.3924	
+JP	664-0012	Midorigaoka	Hyogo Ken	13	Itami Shi	34.7832	135.3924	
+JP	664-0013	Mizuhocho	Hyogo Ken	13	Itami Shi	34.7832	135.3924	
+JP	664-0014	Hirohata	Hyogo Ken	13	Itami Shi	34.7832	135.3924	
+JP	664-0015	Koyaike	Hyogo Ken	13	Itami Shi	34.7832	135.3924	
+JP	664-0016	Koyakita	Hyogo Ken	13	Itami Shi	34.7832	135.3924	
+JP	664-0017	Mizugaoka	Hyogo Ken	13	Itami Shi	34.7832	135.3924	
+JP	664-0020	Teramoto Higashi	Hyogo Ken	13	Itami Shi	34.8004	135.3874	
+JP	664-0022	Nakano Higashi	Hyogo Ken	13	Itami Shi	34.8004	135.3874	
+JP	664-0023	Nakano Nishi	Hyogo Ken	13	Itami Shi	34.8004	135.3874	
+JP	664-0024	Matsugaoka	Hyogo Ken	13	Itami Shi	34.8004	135.3874	
+JP	664-0025	Okuhata	Hyogo Ken	13	Itami Shi	34.8004	135.3874	
+JP	664-0026	Teramoto	Hyogo Ken	13	Itami Shi	34.8004	135.3874	
+JP	664-0027	Ikejiri	Hyogo Ken	13	Itami Shi	34.8004	135.3874	
+JP	664-0028	Nishino	Hyogo Ken	13	Itami Shi	34.8004	135.3874	
+JP	664-0029	Nakano Kita	Hyogo Ken	13	Itami Shi	34.8004	135.3874	
+JP	664-0031	Oginonishi	Hyogo Ken	13	Itami Shi	34.8027	135.3905	
+JP	664-0831	Kitaitami	Hyogo Ken	13	Itami Shi	34.7911	135.4264	
+JP	664-0832	Shimogawara	Hyogo Ken	13	Itami Shi	34.7987	135.4246	
+JP	664-0833	Osakaden(Togamoto)	Hyogo Ken	13	Itami Shi	34.7911	135.4264	
+JP	664-0834	Nishikuwazu	Hyogo Ken	13	Itami Shi	34.7839	135.4385	
+JP	664-0835	Higashikuwazu	Hyogo Ken	13	Itami Shi	34.787	135.4352	
+JP	664-0836	Kitahommachi	Hyogo Ken	13	Itami Shi	34.7911	135.4264	
+JP	664-0837	Kitagawara	Hyogo Ken	13	Itami Shi	34.7901	135.4245	
+JP	664-0838	Nakamura	Hyogo Ken	13	Itami Shi	34.792	135.4294	
+JP	664-0839	Kuwazu	Hyogo Ken	13	Itami Shi	34.785	135.4301	
+JP	664-0842	Morimoto	Hyogo Ken	13	Itami Shi	34.779	135.4279	
+JP	664-0843	Iwaya	Hyogo Ken	13	Itami Shi	34.7789	135.4433	
+JP	664-0844	Kuchisakai	Hyogo Ken	13	Itami Shi	34.7725	135.4298	
+JP	664-0845	Higashiarioka	Hyogo Ken	13	Itami Shi	34.7778	135.4302	
+JP	664-0846	Itami	Hyogo Ken	13	Itami Shi	34.7766	135.4289	
+JP	664-0847	Fujinoki	Hyogo Ken	13	Itami Shi	34.7851	135.4227	
+JP	664-0851	Chuo	Hyogo Ken	13	Itami Shi	34.7798	135.4159	
+JP	664-0852	Minamihommachi	Hyogo Ken	13	Itami Shi	34.773	135.4189	
+JP	664-0853	Hiramatsu	Hyogo Ken	13	Itami Shi	34.7727	135.4168	
+JP	664-0854	Minamicho	Hyogo Ken	13	Itami Shi	34.7676	135.4183	
+JP	664-0855	Gogazuka	Hyogo Ken	13	Itami Shi	34.7693	135.4121	
+JP	664-0856	Umenoki	Hyogo Ken	13	Itami Shi	34.7742	135.4132	
+JP	664-0857	Gyogicho	Hyogo Ken	13	Itami Shi	34.7736	135.4154	
+JP	664-0858	Nishidai	Hyogo Ken	13	Itami Shi	34.7787	135.4124	
+JP	664-0861	Inanocho	Hyogo Ken	13	Itami Shi	34.7672	135.4042	
+JP	664-0862	Wakabishicho	Hyogo Ken	13	Itami Shi	34.7672	135.4042	
+JP	664-0863	Kashiwagicho	Hyogo Ken	13	Itami Shi	34.7672	135.4042	
+JP	664-0864	Andojicho	Hyogo Ken	13	Itami Shi	34.7672	135.4042	
+JP	664-0865	Minamino	Hyogo Ken	13	Itami Shi	34.7672	135.4042	
+JP	664-0871	Horiike	Hyogo Ken	13	Itami Shi	34.7716	135.3985	
+JP	664-0872	Kurumazuka	Hyogo Ken	13	Itami Shi	34.7697	135.3938	
+JP	664-0873	Noma	Hyogo Ken	13	Itami Shi	34.7653	135.3953	
+JP	664-0874	Yamada	Hyogo Ken	13	Itami Shi	34.772	135.3874	
+JP	664-0875	Nomakita	Hyogo Ken	13	Itami Shi	34.7701	135.3939	
+JP	664-0881	Koya	Hyogo Ken	13	Itami Shi	34.7747	135.3997	
+JP	664-0882	Suzuharacho	Hyogo Ken	13	Itami Shi	34.7747	135.3997	
+JP	664-0883	Minamisuzuhara	Hyogo Ken	13	Itami Shi	34.7747	135.3997	
+JP	664-0884	Misuzucho	Hyogo Ken	13	Itami Shi	34.7747	135.3997	
+JP	664-0885	Koyaizumicho	Hyogo Ken	13	Itami Shi	34.776	135.3978	
+JP	664-0886	Koyahigashi	Hyogo Ken	13	Itami Shi	34.7776	135.4027	
+JP	664-0887	Minaminokita	Hyogo Ken	13	Itami Shi	34.7699	135.4021	
+JP	664-0888	Koyaminami	Hyogo Ken	13	Itami Shi	34.7752	135.3962	
+JP	664-0891	Kitazono	Hyogo Ken	13	Itami Shi	34.7842	135.4126	
+JP	664-0892	Takadai	Hyogo Ken	13	Itami Shi	34.7842	135.4126	
+JP	664-0893	Kasugaoka	Hyogo Ken	13	Itami Shi	34.7842	135.4126	
+JP	664-0894	Shimizu	Hyogo Ken	13	Itami Shi	34.7855	135.4133	
+JP	664-0895	Miyanomae	Hyogo Ken	13	Itami Shi	34.7833	135.4154	
+JP	664-0896	Funahara	Hyogo Ken	13	Itami Shi	34.7827	135.4115	
+JP	664-0897	Sakuragaoka	Hyogo Ken	13	Itami Shi	34.7852	135.41	
+JP	664-0898	Senzo	Hyogo Ken	13	Itami Shi	34.7842	135.4126	
+JP	664-0899	Ojika	Hyogo Ken	13	Itami Shi	34.7842	135.4126	
+JP	664-8501	Kuwazu	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8502	Konoike	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8503	Senzo	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8505	Senzo	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8507	Kitagawara	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8508	Kitaitami	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8510	Chuo	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8511	Takadai	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8520	Konoike	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8522	Senzo	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8533	Kurumazuka	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8540	Koyaike	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8545	Senzo	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8558	Miyanomae	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8588	Kitagawara	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8610	Higashiarioka	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8611	Koyakita	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8615	Gyogicho	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8624	Chuo	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8641	Mizuhara	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	664-8650	Midorigaoka	Hyogo Ken	13	Itami Shi	34.7867	135.4056	
+JP	659-0013	Iwazonocho	Hyogo Ken	13	Ashiya Shi	34.7459	135.3137	
+JP	659-0014	Midorigaokacho	Hyogo Ken	13	Ashiya Shi	34.7384	135.3158	
+JP	659-0015	Kusunokicho	Hyogo Ken	13	Ashiya Shi	34.7351	135.3156	
+JP	659-0021	Kasugacho	Hyogo Ken	13	Ashiya Shi	34.7336	135.3184	
+JP	659-0022	Uchidecho	Hyogo Ken	13	Ashiya Shi	34.7319	135.3185	
+JP	659-0023	Daitocho	Hyogo Ken	13	Ashiya Shi	34.7291	135.3227	
+JP	659-0024	Nangucho	Hyogo Ken	13	Ashiya Shi	34.7287	135.3198	
+JP	659-0025	Hamacho	Hyogo Ken	13	Ashiya Shi	34.7277	135.3169	
+JP	659-0026	Nishikuracho	Hyogo Ken	13	Ashiya Shi	34.7265	135.3147	
+JP	659-0027	Wakamiyacho	Hyogo Ken	13	Ashiya Shi	34.7303	135.3142	
+JP	659-0028	Uchide Kozuchicho	Hyogo Ken	13	Ashiya Shi	34.7299	135.3179	
+JP	659-0031	Niihamacho	Hyogo Ken	13	Ashiya Shi	34.7236	135.3189	
+JP	659-0032	Hamakazecho	Hyogo Ken	13	Ashiya Shi	34.7216	135.3219	
+JP	659-0033	Takahamacho	Hyogo Ken	13	Ashiya Shi	34.7202	135.3169	
+JP	659-0034	Yokocho	Hyogo Ken	13	Ashiya Shi	34.7133	135.3134	
+JP	659-0035	Kaiyocho	Hyogo Ken	13	Ashiya Shi	34.7118	135.3152	
+JP	659-0036	Suzukazecho	Hyogo Ken	13	Ashiya Shi	34.7074	135.3166	
+JP	659-0041	Wakabacho	Hyogo Ken	13	Ashiya Shi	34.7197	135.3142	
+JP	660-0000	Amagasaki Shi	Hyogo Ken	13	Amagasaki Shi	34.7337	135.395	
+JP	660-0051	Higashinanamatsucho	Hyogo Ken	13	Amagasaki Shi	34.7346	135.4084	
+JP	660-0052	Nanamatsucho	Hyogo Ken	13	Amagasaki Shi	34.7351	135.4023	
+JP	660-0053	Minaminanamatsucho	Hyogo Ken	13	Amagasaki Shi	34.7313	135.4009	
+JP	660-0054	Nishitachibanacho	Hyogo Ken	13	Amagasaki Shi	34.7361	135.3944	
+JP	660-0055	Inabamotomachi	Hyogo Ken	13	Amagasaki Shi	34.7363	135.3886	
+JP	660-0061	Yomogawasoen	Hyogo Ken	13	Amagasaki Shi	34.7262	135.4023	
+JP	660-0062	Hamadacho	Hyogo Ken	13	Amagasaki Shi	34.7345	135.3843	
+JP	660-0063	Osho Kita	Hyogo Ken	13	Amagasaki Shi	34.7345	135.3843	
+JP	660-0064	Inabaso	Hyogo Ken	13	Amagasaki Shi	34.7345	135.3843	
+JP	660-0071	Sutokuin	Hyogo Ken	13	Amagasaki Shi	34.7281	135.3863	
+JP	660-0072	Osho Kawatacho	Hyogo Ken	13	Amagasaki Shi	34.7281	135.3863	
+JP	660-0073	Nakiriyamacho	Hyogo Ken	13	Amagasaki Shi	34.7236	135.3952	
+JP	660-0074	Kotoracho	Hyogo Ken	13	Amagasaki Shi	34.7219	135.3952	
+JP	660-0075	Osho Nakadori	Hyogo Ken	13	Amagasaki Shi	34.7281	135.3863	
+JP	660-0076	Oshima	Hyogo Ken	13	Amagasaki Shi	34.7281	135.3863	
+JP	660-0077	Osho Nishimachi	Hyogo Ken	13	Amagasaki Shi	34.7281	135.3863	
+JP	660-0081	Yomogawacho	Hyogo Ken	13	Amagasaki Shi	34.7199	135.3992	
+JP	660-0082	Suimeicho	Hyogo Ken	13	Amagasaki Shi	34.719	135.3943	
+JP	660-0083	Doicho	Hyogo Ken	13	Amagasaki Shi	34.7337	135.395	
+JP	660-0084	Mukogawacho	Hyogo Ken	13	Amagasaki Shi	34.7337	135.395	
+JP	660-0085	Motohamacho	Hyogo Ken	13	Amagasaki Shi	34.7337	135.395	
+JP	660-0086	Marushimacho	Hyogo Ken	13	Amagasaki Shi	34.7048	135.3801	
+JP	660-0087	Heizaemoncho	Hyogo Ken	13	Amagasaki Shi	34.6911	135.3749	
+JP	660-0091	Nakahamacho	Hyogo Ken	13	Amagasaki Shi	34.707	135.3955	
+JP	660-0092	Tsurumachi	Hyogo Ken	13	Amagasaki Shi	34.7034	135.3953	
+JP	660-0093	Nishikaigancho	Hyogo Ken	13	Amagasaki Shi	34.701	135.3982	
+JP	660-0094	Suehirocho	Hyogo Ken	13	Amagasaki Shi	34.7337	135.395	
+JP	660-0095	Ohamacho	Hyogo Ken	13	Amagasaki Shi	34.7337	135.395	
+JP	660-0096	Ogimachi	Hyogo Ken	13	Amagasaki Shi	34.6956	135.3836	
+JP	660-0801	Nagasu Higashidori	Hyogo Ken	13	Amagasaki Shi	34.7245	135.4246	
+JP	660-0802	Nagasu Nakadori	Hyogo Ken	13	Amagasaki Shi	34.7245	135.4246	
+JP	660-0803	Nagasu Hondori	Hyogo Ken	13	Amagasaki Shi	34.7245	135.4246	
+JP	660-0804	Kitadaimotsucho	Hyogo Ken	13	Amagasaki Shi	34.7217	135.426	
+JP	660-0805	Nishinagasucho	Hyogo Ken	13	Amagasaki Shi	34.726	135.4215	
+JP	660-0806	Kinrakujicho	Hyogo Ken	13	Amagasaki Shi	34.7259	135.4261	
+JP	660-0807	Nagasu Nishidori	Hyogo Ken	13	Amagasaki Shi	34.7245	135.4246	
+JP	660-0808	Shioe(1-Chome1-Ban.5-Chome1-Ban)	Hyogo Ken	13	Amagasaki Shi	34.7245	135.4246	
+JP	660-0811	Jokoji	Hyogo Ken	13	Amagasaki Shi	34.7267	135.4394	
+JP	660-0812	Imafuku	Hyogo Ken	13	Amagasaki Shi	34.7225	135.4439	
+JP	660-0813	Kuise Terajima	Hyogo Ken	13	Amagasaki Shi	34.7246	135.4416	
+JP	660-0814	Kuise Hommachi	Hyogo Ken	13	Amagasaki Shi	34.7246	135.4416	
+JP	660-0815	Kuise Kitashimmachi	Hyogo Ken	13	Amagasaki Shi	34.7246	135.4416	
+JP	660-0821	Kajigashima	Hyogo Ken	13	Amagasaki Shi	34.718	135.4426	
+JP	660-0822	Kuise Minamishimmachi	Hyogo Ken	13	Amagasaki Shi	34.7173	135.4289	
+JP	660-0823	Daimotsucho	Hyogo Ken	13	Amagasaki Shi	34.715	135.4259	
+JP	660-0824	Higashihommachi	Hyogo Ken	13	Amagasaki Shi	34.7173	135.4289	
+JP	660-0825	Minamijonai	Hyogo Ken	13	Amagasaki Shi	34.7142	135.4202	
+JP	660-0826	Kitajonai	Hyogo Ken	13	Amagasaki Shi	34.7166	135.421	
+JP	660-0827	Nishidaimotsucho	Hyogo Ken	13	Amagasaki Shi	34.7184	135.4212	
+JP	660-0828	Higashidaimotsucho	Hyogo Ken	13	Amagasaki Shi	34.7178	135.4252	
+JP	660-0831	Higashimatsushimacho	Hyogo Ken	13	Amagasaki Shi	34.7104	135.4247	
+JP	660-0832	Higashihatsushimacho	Hyogo Ken	13	Amagasaki Shi	34.7084	135.4254	
+JP	660-0833	Minamihatsushimacho	Hyogo Ken	13	Amagasaki Shi	34.7049	135.4182	
+JP	660-0834	Kitahatsushimacho	Hyogo Ken	13	Amagasaki Shi	34.7071	135.4183	
+JP	660-0835	Higashimukojima Higashinocho	Hyogo Ken	13	Amagasaki Shi	34.7221	135.4251	
+JP	660-0837	Nishimatsushimacho	Hyogo Ken	13	Amagasaki Shi	34.7102	135.4214	
+JP	660-0841	Higashitakasucho	Hyogo Ken	13	Amagasaki Shi	34.7069	135.4108	
+JP	660-0842	Otakasucho	Hyogo Ken	13	Amagasaki Shi	34.7025	135.4079	
+JP	660-0843	Higashikaigancho	Hyogo Ken	13	Amagasaki Shi	34.6886	135.396	
+JP	660-0844	Higashihamacho	Hyogo Ken	13	Amagasaki Shi	34.7047	135.402	
+JP	660-0845	Nishitakasucho	Hyogo Ken	13	Amagasaki Shi	34.7091	135.404	
+JP	660-0851	Nakazaikecho	Hyogo Ken	13	Amagasaki Shi	34.7112	135.4182	
+JP	660-0856	Higashimukojima Nishinocho	Hyogo Ken	13	Amagasaki Shi	34.7112	135.4182	
+JP	660-0857	Nishimukojimacho	Hyogo Ken	13	Amagasaki Shi	34.7142	135.4061	
+JP	660-0858	Tsukiji	Hyogo Ken	13	Amagasaki Shi	34.7112	135.4182	
+JP	660-0861	Misonocho	Hyogo Ken	13	Amagasaki Shi	34.718	135.4166	
+JP	660-0862	Kaimeicho	Hyogo Ken	13	Amagasaki Shi	34.7221	135.4251	
+JP	660-0863	Nishihommachikitadori	Hyogo Ken	13	Amagasaki Shi	34.7221	135.4251	
+JP	660-0864	Higashisakuragicho	Hyogo Ken	13	Amagasaki Shi	34.717	135.4127	
+JP	660-0865	Nishisakuragicho	Hyogo Ken	13	Amagasaki Shi	34.7173	135.4108	
+JP	660-0866	Shiomachi	Hyogo Ken	13	Amagasaki Shi	34.7175	135.4094	
+JP	660-0867	Teramachi	Hyogo Ken	13	Amagasaki Shi	34.7181	135.4124	
+JP	660-0868	Nishimisonocho	Hyogo Ken	13	Amagasaki Shi	34.7188	135.413	
+JP	660-0871	Tateyacho	Hyogo Ken	13	Amagasaki Shi	34.7195	135.4107	
+JP	660-0872	Gemban Kitanocho	Hyogo Ken	13	Amagasaki Shi	34.7221	135.4251	
+JP	660-0873	Gemban Minaminocho	Hyogo Ken	13	Amagasaki Shi	34.7221	135.4251	
+JP	660-0874	Nishihommachi	Hyogo Ken	13	Amagasaki Shi	34.7221	135.4251	
+JP	660-0875	Minamitakeyacho	Hyogo Ken	13	Amagasaki Shi	34.7221	135.4251	
+JP	660-0876	Takeyacho	Hyogo Ken	13	Amagasaki Shi	34.7221	135.4251	
+JP	660-0877	Miyauchicho	Hyogo Ken	13	Amagasaki Shi	34.7221	135.4251	
+JP	660-0878	Kitatakeyacho	Hyogo Ken	13	Amagasaki Shi	34.7221	135.4251	
+JP	660-0881	Showadori	Hyogo Ken	13	Amagasaki Shi	34.7199	135.4244	
+JP	660-0882	Showaminamidori	Hyogo Ken	13	Amagasaki Shi	34.7199	135.4244	
+JP	660-0883	Kanda Kitadori	Hyogo Ken	13	Amagasaki Shi	34.7199	135.4244	
+JP	660-0884	Kanda Nakadori	Hyogo Ken	13	Amagasaki Shi	34.7199	135.4244	
+JP	660-0885	Kanda Minamidori	Hyogo Ken	13	Amagasaki Shi	34.7199	135.4244	
+JP	660-0891	Fusocho	Hyogo Ken	13	Amagasaki Shi	34.7313	135.4177	
+JP	660-0892	Higashinaniwacho	Hyogo Ken	13	Amagasaki Shi	34.7268	135.4128	
+JP	660-0893	Nishinaniwacho	Hyogo Ken	13	Amagasaki Shi	34.728	135.4056	
+JP	660-8501	Higashinanamatsucho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	660-8510	Nishimukojimacho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	660-8511	Inabaso	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	660-8533	Higashihamamachi	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	660-8540	株式会社　エディオン	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	660-8544	Nishinaniwacho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	660-8550	Higashinaniwacho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	660-8555	Higashinaniwacho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	660-8558	Nishinagasucho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	660-8567	木村化工機　株式会社	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	660-8580	Nishimukojimacho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	660-8585	ヤンマー　株式会社　特機エンジン事業部	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	660-8588	Higashinaniwacho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-0001	Tsukaguchihommachi	Hyogo Ken	13	Amagasaki Shi	34.7569	135.4196	
+JP	661-0002	Tsukaguchicho	Hyogo Ken	13	Amagasaki Shi	34.7575	135.4109	
+JP	661-0003	Tomatsucho	Hyogo Ken	13	Amagasaki Shi	34.7581	135.4023	
+JP	661-0011	Higashitsukaguchicho	Hyogo Ken	13	Amagasaki Shi	34.7503	135.4237	
+JP	661-0012	Minamitsukaguchicho	Hyogo Ken	13	Amagasaki Shi	34.7492	135.4139	
+JP	661-0013	Kuriyamacho	Hyogo Ken	13	Amagasaki Shi	34.7464	135.4071	
+JP	661-0014	Kaminoshimacho	Hyogo Ken	13	Amagasaki Shi	34.7483	135.4017	
+JP	661-0021	Meishincho	Hyogo Ken	13	Amagasaki Shi	34.7415	135.4171	
+JP	661-0022	Ohamacho	Hyogo Ken	13	Amagasaki Shi	34.7372	135.4169	
+JP	661-0023	Onishicho	Hyogo Ken	13	Amagasaki Shi	34.7427	135.4083	
+JP	661-0024	Santandacho	Hyogo Ken	13	Amagasaki Shi	34.7388	135.4086	
+JP	661-0025	Tachibanacho	Hyogo Ken	13	Amagasaki Shi	34.7409	135.4012	
+JP	661-0026	Mizudocho	Hyogo Ken	13	Amagasaki Shi	34.7419	135.392	
+JP	661-0031	Mukonoso Hommachi	Hyogo Ken	13	Amagasaki Shi	34.7542	135.3888	
+JP	661-0032	Mukonoso Higashi	Hyogo Ken	13	Amagasaki Shi	34.7542	135.3888	
+JP	661-0033	Minamimukonoso	Hyogo Ken	13	Amagasaki Shi	34.7472	135.3883	
+JP	661-0034	Mukonoso Nishi	Hyogo Ken	13	Amagasaki Shi	34.7542	135.3888	
+JP	661-0035	Mukonoso	Hyogo Ken	13	Amagasaki Shi	34.7611	135.3893	
+JP	661-0041	Mukonosato	Hyogo Ken	13	Amagasaki Shi	34.7632	135.3843	
+JP	661-0042	Tsuneyoshi	Hyogo Ken	13	Amagasaki Shi	34.7621	135.382	
+JP	661-0043	Mukomotomachi	Hyogo Ken	13	Amagasaki Shi	34.7573	135.3813	
+JP	661-0044	Mukocho	Hyogo Ken	13	Amagasaki Shi	34.7527	135.3812	
+JP	661-0045	Mukoyutakamachi	Hyogo Ken	13	Amagasaki Shi	34.7626	135.3771	
+JP	661-0046	Tsunematsu	Hyogo Ken	13	Amagasaki Shi	34.7663	135.3787	
+JP	661-0047	Nishikoya	Hyogo Ken	13	Amagasaki Shi	34.7724	135.3797	
+JP	661-0951	Tano	Hyogo Ken	13	Amagasaki Shi	34.767	135.4377	
+JP	661-0952	Shido	Hyogo Ken	13	Amagasaki Shi	34.7633	135.4472	
+JP	661-0953	Higashisonodacho	Hyogo Ken	13	Amagasaki Shi	34.7652	135.4425	
+JP	661-0961	Tonochicho	Hyogo Ken	13	Amagasaki Shi	34.739	135.4566	
+JP	661-0962	Nukatacho	Hyogo Ken	13	Amagasaki Shi	34.7441	135.4494	
+JP	661-0963	Takatacho	Hyogo Ken	13	Amagasaki Shi	34.7414	135.4519	
+JP	661-0964	Kanzakicho	Hyogo Ken	13	Amagasaki Shi	34.739	135.4472	
+JP	661-0965	Tsugiya	Hyogo Ken	13	Amagasaki Shi	34.7387	135.4404	
+JP	661-0966	Nishikawa	Hyogo Ken	13	Amagasaki Shi	34.734	135.4431	
+JP	661-0967	Hama	Hyogo Ken	13	Amagasaki Shi	34.734	135.4382	
+JP	661-0970	Yayoigaokacho	Hyogo Ken	13	Amagasaki Shi	34.7464	135.4492	
+JP	661-0971	Kawaranomiya	Hyogo Ken	13	Amagasaki Shi	34.7529	135.4389	
+JP	661-0972	Konakajima	Hyogo Ken	13	Amagasaki Shi	34.7512	135.4442	
+JP	661-0973	Zempojicho	Hyogo Ken	13	Amagasaki Shi	34.7473	135.4468	
+JP	661-0974	Nakoji	Hyogo Ken	13	Amagasaki Shi	34.7481	135.4365	
+JP	661-0975	Shimosakabe	Hyogo Ken	13	Amagasaki Shi	34.7421	135.4347	
+JP	661-0976	Shioe(Sonota)	Hyogo Ken	13	Amagasaki Shi	34.7464	135.4368	
+JP	661-0977	Kukuchi	Hyogo Ken	13	Amagasaki Shi	34.7439	135.43	
+JP	661-0978	Kukuchinishimachi	Hyogo Ken	13	Amagasaki Shi	34.7399	135.4235	
+JP	661-0979	Kamisakabe	Hyogo Ken	13	Amagasaki Shi	34.7489	135.4289	
+JP	661-0981	Inadera	Hyogo Ken	13	Amagasaki Shi	34.766	135.43	
+JP	661-0982	Kema	Hyogo Ken	13	Amagasaki Shi	34.7598	135.4353	
+JP	661-0983	Kuchitanaka	Hyogo Ken	13	Amagasaki Shi	34.7549	135.4339	
+JP	661-0984	Misono	Hyogo Ken	13	Amagasaki Shi	34.755	135.4307	
+JP	661-0985	Minamishimizu	Hyogo Ken	13	Amagasaki Shi	34.7623	135.4262	
+JP	661-8501	Shimosakabe	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8510	日本スピンドル製造　株式会社	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8511	Minamitsukaguchicho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8520	Minamitsukaguchicho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8530	Nakoji	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8550	Inadera	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8555	Kanzakicho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8558	Minamitsukaguchicho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8564	トーヨーケム　株式会社　尼崎工場	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8567	Hama	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8577	株式会社　アシックス　関西支社	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8585	Inadera	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8588	Higashitsukaguchicho	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	661-8661	Tsukaguchihommachi	Hyogo Ken	13	Amagasaki Shi	34.7354	135.4118	
+JP	532-0031	Kashima	Osaka Fu	32	Osaka Shi 	34.7288	135.4572	
+JP	532-0036	Mitsuyanaka	Osaka Fu	32	Osaka Shi 	34.7272	135.4684	4
+JP	554-0000	Konohana Ku	Osaka Fu	32	Osaka Shi 	34.6898	135.4558	
+JP	554-0001	Takami	Osaka Fu	32	Osaka Shi 	34.6915	135.4586	4
+JP	554-0002	Dempo	Osaka Fu	32	Osaka Shi 	34.6881	135.4529	4
+JP	555-0000	Nishiyodogawa Ku	Osaka Fu	32	Osaka Shi 	34.7132	135.4411	
+JP	555-0001	Tsukuda	Osaka Fu	32	Osaka Shi 	34.7132	135.4411	4
+JP	555-0011	Takeshima	Osaka Fu	32	Osaka Shi 	34.7255	135.4521	4
+JP	555-0012	Mitejima	Osaka Fu	32	Osaka Shi 	34.7173	135.4557	4
+JP	555-0013	Chibune	Osaka Fu	32	Osaka Shi 	34.7101	135.4519	4
+JP	555-0021	Utajima	Osaka Fu	32	Osaka Shi 	34.7154	135.4628	4
+JP	555-0022	Kashiwazato	Osaka Fu	32	Osaka Shi 	34.711	135.4676	4
+JP	555-0023	Hanakawa	Osaka Fu	32	Osaka Shi 	34.7077	135.4661	4
+JP	555-0024	Nozato	Osaka Fu	32	Osaka Shi 	34.71	135.4621	4
+JP	555-0025	Himesato	Osaka Fu	32	Osaka Shi 	34.7061	135.4593	4
+JP	555-0031	Dekijima	Osaka Fu	32	Osaka Shi 	34.7058	135.4372	4
+JP	555-0032	Owada	Osaka Fu	32	Osaka Shi 	34.7065	135.4443	4
+JP	555-0033	Himeshima	Osaka Fu	32	Osaka Shi 	34.7024	135.4524	4
+JP	555-0034	Fukumachi	Osaka Fu	32	Osaka Shi 	34.6976	135.4433	
+JP	555-0041	Nakashima	Osaka Fu	32	Osaka Shi 	34.7	135.4221	
+JP	555-0042	Nishishima	Osaka Fu	32	Osaka Shi 	34.6966	135.4304	4
+JP	555-0043	Ono	Osaka Fu	32	Osaka Shi 	34.7005	135.4382	4
+JP	555-0044	Hyakushima	Osaka Fu	32	Osaka Shi 	34.6955	135.4365	4
+JP	555-8501	Mitejima	Osaka Fu	32	Osaka Shi 	34.7039	135.4412	
+JP	555-8502	Utashima	Osaka Fu	32	Osaka Shi 	34.7039	135.4412	
+JP	555-8503	Nakajima	Osaka Fu	32	Osaka Shi 	34.7039	135.4412	
+JP	555-8555	Nishijima	Osaka Fu	32	Osaka Shi 	34.7039	135.4412	
+JP	562-0000	Mino Shi	Osaka Fu	32	Mino Shi	34.8288	135.4672	
+JP	562-0005	Niina	Osaka Fu	32	Mino Shi	34.8383	135.4561	
+JP	562-0006	Onsencho	Osaka Fu	32	Mino Shi	34.8396	135.4666	
+JP	562-0041	Sakura	Osaka Fu	32	Mino Shi	34.8244	135.4629	
+JP	562-0042	Hyakurakuso	Osaka Fu	32	Mino Shi	34.8211	135.4669	
+JP	562-0043	Sakurai	Osaka Fu	32	Mino Shi	34.8173	135.4627	
+JP	562-0044	Hanjo	Osaka Fu	32	Mino Shi	34.8151	135.4576	
+JP	562-0045	Segawa	Osaka Fu	32	Mino Shi	34.8123	135.4522	
+JP	562-0046	Sakuragaoka	Osaka Fu	32	Mino Shi	34.8228	135.4556	
+JP	563-0000	Ikeda Shi	Osaka Fu	32	Ikeda Shi	34.8188	135.4321	
+JP	563-0014	Kibecho	Osaka Fu	32	Ikeda Shi	34.8382	135.4322	
+JP	563-0017	Fushiodai	Osaka Fu	32	Ikeda Shi	34.8188	135.4321	
+JP	563-0021	Hata	Osaka Fu	32	Ikeda Shi	34.8283	135.4475	
+JP	563-0022	Asahigaoka	Osaka Fu	32	Ikeda Shi	34.82	135.4478	
+JP	563-0023	Iguchido	Osaka Fu	32	Ikeda Shi	34.8137	135.4443	
+JP	563-0024	Hachizuka	Osaka Fu	32	Ikeda Shi	34.8163	135.438	
+JP	563-0025	Jonan	Osaka Fu	32	Ikeda Shi	34.8196	135.4312	
+JP	563-0026	Midorigaoka	Osaka Fu	32	Ikeda Shi	34.8215	135.4409	
+JP	563-0027	Ueikeda	Osaka Fu	32	Ikeda Shi	34.8233	135.4324	
+JP	563-0028	Shibutani	Osaka Fu	32	Ikeda Shi	34.8259	135.4411	
+JP	563-0029	Satsukigaoka	Osaka Fu	32	Ikeda Shi	34.8273	135.4361	
+JP	563-0031	Tenjin	Osaka Fu	32	Ikeda Shi	34.8082	135.4405	
+JP	563-0032	Ishibashi	Osaka Fu	32	Ikeda Shi	34.8058	135.4456	
+JP	563-0033	Sumiyoshi	Osaka Fu	32	Ikeda Shi	34.8024	135.4402	
+JP	563-0034	Kuko	Osaka Fu	32	Ikeda Shi	34.7964	135.4413	
+JP	563-0035	Toyoshima Minami	Osaka Fu	32	Ikeda Shi	34.8064	135.4397	
+JP	563-0036	Toyoshima Kita	Osaka Fu	32	Ikeda Shi	34.8064	135.4397	
+JP	563-0037	Hachioji	Osaka Fu	32	Ikeda Shi	34.8143	135.4334	
+JP	563-0038	Soen	Osaka Fu	32	Ikeda Shi	34.8113	135.4371	
+JP	563-0041	Masumicho	Osaka Fu	32	Ikeda Shi	34.8182	135.4273	
+JP	563-0042	Uhocho	Osaka Fu	32	Ikeda Shi	34.8166	135.4298	
+JP	563-0043	Koda	Osaka Fu	32	Ikeda Shi	34.8113	135.4259	
+JP	563-0044	Daihatsucho	Osaka Fu	32	Ikeda Shi	34.8042	135.4267	
+JP	563-0045	Momozono	Osaka Fu	32	Ikeda Shi	34.8206	135.4198	
+JP	563-0046	Himemurocho	Osaka Fu	32	Ikeda Shi	34.8178	135.423	
+JP	563-0047	Muromachi	Osaka Fu	32	Ikeda Shi	34.8225	135.422	
+JP	563-0048	Kurehacho	Osaka Fu	32	Ikeda Shi	34.8188	135.4249	
+JP	563-0050	Shimmachi	Osaka Fu	32	Ikeda Shi	34.8298	135.4243	
+JP	563-0051	Ayaha	Osaka Fu	32	Ikeda Shi	34.8276	135.4265	
+JP	563-0052	Shiroyamacho	Osaka Fu	32	Ikeda Shi	34.8268	135.4282	
+JP	563-0053	Tateishicho	Osaka Fu	32	Ikeda Shi	34.8257	135.43	
+JP	563-0054	Daiwacho	Osaka Fu	32	Ikeda Shi	34.8234	135.4279	
+JP	563-0055	Sugaharacho	Osaka Fu	32	Ikeda Shi	34.822	135.4271	
+JP	563-0056	Sakaemachi	Osaka Fu	32	Ikeda Shi	34.8229	135.4251	
+JP	563-0057	Tsukinokicho	Osaka Fu	32	Ikeda Shi	34.8244	135.423	
+JP	563-0058	Sakaehommachi	Osaka Fu	32	Ikeda Shi	34.8251	135.4265	
+JP	563-0059	Nishihommachi	Osaka Fu	32	Ikeda Shi	34.8266	135.423	
+JP	563-8510	Jonan	Osaka Fu	32	Ikeda Shi	34.8344	135.4383	
+JP	563-8567	Masumicho	Osaka Fu	32	Ikeda Shi	34.8344	135.4383	
+JP	563-8577	Midorigaoka	Osaka Fu	32	Ikeda Shi	34.8344	135.4383	
+JP	563-8588	Jonan	Osaka Fu	32	Ikeda Shi	34.8344	135.4383	
+JP	560-0000	Toyonaka Shi	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0001	Kitamidorigaoka	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0002	Midorigaoka	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0003	Higashitoyonakacho	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0004	Shoji	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0005	Nishimidorigaoka	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0021	Hommachi	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0022	Kitasakurazuka	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0023	Okakaminocho	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0024	Suehirocho	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0025	Tachibanacho	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0026	Tamaicho	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0031	Hotarugaikekitamachi	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0032	Hotarugaikehigashimachi	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0033	Hotarugaikenakamachi	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0034	Hotarugaikeminamimachi	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0035	Minowa	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0036	Hotarugaikenishimachi	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0041	Seifuso	Osaka Fu	32	Toyonaka Shi	34.8045	135.4531	
+JP	560-0042	Ishibashiasadacho	Osaka Fu	32	Toyonaka Shi	34.8103	135.448	
+JP	560-0043	Machikaneyamacho	Osaka Fu	32	Toyonaka Shi	34.8046	135.4539	
+JP	560-0044	Toneyamamotomachi	Osaka Fu	32	Toyonaka Shi	34.7988	135.4573	
+JP	560-0045	Toneyama	Osaka Fu	32	Toyonaka Shi	34.8045	135.4531	
+JP	560-0046	Senrien	Osaka Fu	32	Toyonaka Shi	34.8045	135.4531	
+JP	560-0051	Eirakuso	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0052	Kasugacho	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0053	Mukaigaoka	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0054	Sakuranocho	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0055	Shibaharacho	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0056	Miyayamacho	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0081	Shinsenri Kitamachi	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0082	Shinsenri Higashimachi	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0083	Shinsenri Nishimachi	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0084	Shinsenri Minamimachi	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	560-0085	Kamishinden	Osaka Fu	32	Toyonaka Shi	34.7956	135.4635	
+JP	561-0841	Meishinguchi	Osaka Fu	32	Toyonaka Shi	34.7529	135.4587	
+JP	561-0842	Imazaikecho	Osaka Fu	32	Toyonaka Shi	34.7529	135.4587	
+JP	561-0843	Kozushima	Osaka Fu	32	Toyonaka Shi	34.7529	135.4587	
+JP	561-0844	Tokura Nishi	Osaka Fu	32	Toyonaka Shi	34.7529	135.4587	
+JP	561-0845	Tokura	Osaka Fu	32	Toyonaka Shi	34.7529	135.4587	
+JP	561-0846	Tokura Higashi	Osaka Fu	32	Toyonaka Shi	34.7529	135.4587	
+JP	561-0881	Nakasakurazuka	Osaka Fu	32	Toyonaka Shi	34.7811	135.4652	
+JP	561-0882	Minamisakurazuka	Osaka Fu	32	Toyonaka Shi	34.7811	135.4652	
+JP	561-0883	Okamachi Minami	Osaka Fu	32	Toyonaka Shi	34.7811	135.4652	
+JP	561-0884	Okamachi Kita	Osaka Fu	32	Toyonaka Shi	34.7811	135.4652	
+JP	561-0885	Okamachi	Osaka Fu	32	Toyonaka Shi	34.7811	135.4652	
+JP	561-0891	Hashirii	Osaka Fu	32	Toyonaka Shi	34.7796	135.4571	
+JP	561-0892	Yamanoecho	Osaka Fu	32	Toyonaka Shi	34.7802	135.4562	
+JP	561-0893	Hozancho	Osaka Fu	32	Toyonaka Shi	34.779	135.458	
+JP	561-0894	Katsube	Osaka Fu	32	Toyonaka Shi	34.7796	135.4571	

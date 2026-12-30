@@ -1,0 +1,711 @@
+1847963	Atsugi		35.44272	139.36931	PPLA2	JP	19	223960	26	Asia/Tokyo	Acugi|Atsugicho|Atsuki|Atugi|Atugi-chhi|NJA|asseugi si|atswghy|atswgy  kanagawa|hou mu|hou mu ding|hou mu shi|xa sungi
+1847968	Zushi		35.29483	139.57812	PPLA2	JP	19	60055	9	Asia/Tokyo	dou zi|zushi
+1848004	Zama		35.4879	139.39101	PPLA2	JP	19	132325	32	Asia/Tokyo	Dzama|Sama|Zama-chhi|jama si|sa ma|zama|zama  kanagawa|zuo jian|zuo jian shi
+1848015	Yuzawa		36.93804	138.81331	PPL	JP	29	7926	343	Asia/Tokyo	Judzava|Yusawa|tang ze|tang ze ding|yujawa jeong|ywzawa  nygata
+1848016	Yuza		39.01573	139.92909	PPL	JP	44	13615	25	Asia/Tokyo	Yusa|Yusamachi|Yuzamachi|you zuo
+1848055	Gero		35.8	137.23333	PPLA2	JP	09	35000	781	Asia/Tokyo	Gero-chhi|Qero|gelo si|ghyrw|grw  gyfw|kea roa|xia lu|xia lu shi
+1848057	Yunoo		35.79324	136.19614	PPL	JP	06	10002	103	Asia/Tokyo	Minamiechizen|Yuno|Yuno-mura|tang wei
+1848096	Yūki	Yuki	36.3	139.88333	PPLA2	JP	14	50645	40	Asia/Tokyo	Juki|Yuki-chhi|jie cheng|jie cheng shi|yky  abaraky|yuki|yuki si|ywky|ywky  aybaraky
+1848113	Yugawara		35.15	139.06667	PPL	JP	19	23426	204	Asia/Tokyo	tang he yuan ding
+1848143	Yotsutsuji		35.53333	135.1	PPL	JP	22	20092	34	Asia/Tokyo	Yosano|Yotsuji|si shi
+1848188	Yoshikawa		35.89232	139.84184	PPLA2	JP	34	73262	4	Asia/Tokyo	Esikava|ji chuan
+1848194	Yoshii		36.25	138.98333	PPL	JP	10	25655	125	Asia/Tokyo	
+1848210	Yoshida-kasugachō	Yoshida-kasugacho	37.68333	138.88333	PPL	JP	29	25500	7	Asia/Tokyo	Yoshida|ji tian chun ri ding
+1848243	Yorii		36.11567	139.19429	PPL	JP	34	32851	102	Asia/Tokyo	ji ju
+1848254	Yono		35.88333	139.63333	PPL	JP	34	102364	14	Asia/Tokyo	Jono|zhong yang qu
+1848305	Yokota		35.75	139.38333	PPL	JP	40	69550	119	Asia/Tokyo	heng tian
+1848313	Yokosuka		35.28361	139.66722	PPLA2	JP	19	409478	9	Asia/Tokyo	Iakosuka|Jokosuka|Yokosuka-chhi|heng xu he|heng xu he shi|yoa koa suk a|yokoseuka si|ywkwska  knagwa|ywkwswka|ywkwswka  kanagawa|ywqwswqh
+1848354	Yokohama		35.43333	139.65	PPLA	JP	19	3777491	21	Asia/Tokyo	Iokogama|Jakagama|Jokohama|Jokohamo|Jokokhama|YOK|Yokohama-shi|Yokohamashi|heng bang|heng bang shi|heng bin shi|yoa koa ha ma|yokohama|yokohama si|yokohamashi|ywkwhama|ywqwhmh
+1848358	Yokokawa		35.70484	139.8156	PPLX	JP	40	8697	7	Asia/Tokyo	Yokogawabashi|Yokokawabashi|heng chuan
+1848382	Youkaichi		35.11626	136.19768	PPL	JP	35	112819	124	Asia/Tokyo	Higashiomi|Joukaichi|Yokaichi-shi|Yokaichicho|Yokkaichi|ba ri shi shi
+1848447	Yatsuomachi-higashikumisaka		36.56667	137.13333	PPL	JP	42	22205	197	Asia/Tokyo	Yatsuo|ba wei ding dong ge ban
+1848499	Yashio		35.82255	139.83905	PPLA2	JP	34	93363	8	Asia/Tokyo	ba chao
+1848518	Yaotsu		35.46667	137.15	PPL	JP	09	11036	222	Asia/Tokyo	Yaotsu-cho|ba bai jin
+1848667	Yamakita		35.36344	139.07975	PPLA3	JP	19	9761	144	Asia/Tokyo	Jamakita|shan bei|shan bei ding|yamakita jeong
+1848776	Yaita		36.8	139.93333	PPLA2	JP	38	36275	191	Asia/Tokyo	Jaita|Yaita-chhi|shi ban|shi ban shi|yaita si|yayta|yayta  twchygy
+1848778	Yahiko		37.7	138.83333	PPL	JP	29	7705	17	Asia/Tokyo	mi yan
+1848976	Wajima		37.40458	136.89912	PPLA2	JP	15	24608	15	Asia/Tokyo	NTQ|Vadzima|Wajima-shi|Wajimazakimachi|Wazima|Wazima-chhi|lun dao|lun dao qi ding|lun dao shi|wajima si|wajyma|wajyma  ayshykawa
+1849053	Utsunomiya		36.56667	139.88333	PPLA	JP	38	518757	137	Asia/Tokyo	Ucunomija|Utsunomiya-shi|Utsunomiyashi|usseunomiya si|utsunomiya|utsunomiyashi|yu dou gong|yu dou gong shi
+1849155	Ushitsu		37.30791	137.15219	PPL	JP	15	15687	1	Asia/Tokyo	Noto|Udetsu|Usetsu|Usetu|yu chu jin
+1849186	Urayasu		35.65879	139.90055	PPL	JP	04	171362	7	Asia/Tokyo	Urajasu|Urayasu-chhi|awrayasw  chyba|pu an shi|ulayaseu si|xu ra yasu|ywrayasw  chyba|ywraysw
+1849237	Uozu		36.8	137.4	PPLA2	JP	42	45848	13	Asia/Tokyo	Oozu|Owatsu|Owoju|Uodzu|Uosu|Uozo|Uozu-chhi|awywzw  twyama|uojeu si|yu jin|yu jin shi|ywzw
+1849367	Ujiie		36.68333	139.96667	PPL	JP	38	30366	164	Asia/Tokyo	
+1849407	Uenohara		35.61667	139.11667	PPLA2	JP	46	23158	165	Asia/Tokyo	Owenohara|Uehnokhara|Uenohara-chhi|Uenokhara|awynwhara  yamanashy|shang ye yuan|shang ye yuan shi|uenohala si|xu xea noa ha ra|ywynwhwra
+1849429	Ueda		36.40265	138.28161	PPLA2	JP	26	157480	536	Asia/Tokyo	Oweda|Ueda-chhi|Uehda|awyda  naganw|shang tian|shang tian shi|ueda si|ywyda
+1849539	Tsushima		35.16667	136.71667	PPLA2	JP	01	67658	2	Asia/Tokyo	Cusima|Tsushima cho|jin dao
+1849563	Tsuruoka		38.72167	139.82167	PPLA2	JP	44	125389	13	Asia/Tokyo	Curuoka|Turuoka|Turuoka-chhi|he gang|he gang shi|sseuluoka si|tswrwawka  yamagata|tswrwka
+1849584	Tsurugi-asahimachi		36.45	136.63333	PPL	JP	15	22042	159	Asia/Tokyo	Tsurugi|he lai chao ri ding
+1849592	Tsuruga		35.653	136.06331	PPLA2	JP	06	68482	12	Asia/Tokyo	Curuga|Turuga|Turuga-chhi|dui he|dui he shi|dun he shi|sseuluga si|tswrwga  fwkwyy|tswrwgha
+1849675	Minakami		36.68818	138.98632	PPL	JP	10	18383	391	Asia/Tokyo	Tsukiyono|Tsukiyono-machi|yue ye ye|yue ye ye ding
+1849693	Tsukiji		35.66487	139.77004	PPLX	JP	40	8268	13	Asia/Tokyo	Odawaracho|Tokyo Metropolitan Central Wholesale Market|Tsukiji Fish Market|Tsukiji Market|zhu de
+1849740	Tsugawa		37.68105	139.45826	PPL	JP	29	9965	61	Asia/Tokyo	Aga|Tsugawa-machi|jin chuan|jin chuan ding
+1849782	Tsubata		36.67012	136.7403	PPL	JP	15	37694	10	Asia/Tokyo	jin fan
+1849788	Tsubame		37.6645	138.92518	PPLA2	JP	29	77382	8	Asia/Tokyo	Cubame|Cubameh|Tsubame-chhi|Tsubamemachi|sseubame si|tswbamh  nygata|tswbamy|yan|yan shi
+1849814	Toyota		35.08333	137.15	PPLA2	JP	01	426162	55	Asia/Tokyo	Koromo|Tojoota khot|Tojota|Toyoda|Toyota i Aichi|Toyota-chhi|doyota si|feng tian shi|li tian|li tian shi|thoa yoa ta|twywta|twywta  aychy
+1849815	Toyosu		35.65087	139.79163	PPLX	JP	40	40424	3	Asia/Tokyo	Fukagawa-Toyosu|Hoshu|Toyosucho|li zhou
+1849817	Toyoshina		36.29991	137.90108	PPL	JP	26	27834	553	Asia/Tokyo	
+1849857	Toyoda		35.01667	136.66667	PPL	JP	23	15123	2	Asia/Tokyo	Kawagoe|li tian
+1849876	Toyama		36.7	137.21667	PPLA	JP	42	415844	11	Asia/Tokyo	TOY|Tojama|Toyama-shi|Toyamashi|fu shan|fu shan shi|toyama|toyamashi
+1850091	Tomioka		36.25411	138.89813	PPLA2	JP	10	47911	158	Asia/Tokyo	Tomioka-chhi|domioka si|fu gang|fu gang shi|twmywka
+1850147	Tokyo		35.6895	139.69171	PPLC	JP	40	9733276	44	Asia/Tokyo	Edo|TYO|Tochiu|Tocio|Tokija|Tokijas|Tokio|Toquio|dokyo|dong jing|dong jing dou|dong-gyeong|tokeiyw|toki'o|tokkiyo|tokyo|twkyw|twqyw
+1850181	Tokorozawa		35.79916	139.46903	PPLA2	JP	34	344194	82	Asia/Tokyo	Tokorodzava|Tokorosawa|Tokorozaua|Tokorozava|Tokorozawa-chhi|dokolojawa si|suo ze|suo ze shi|thoa koa roa sa wa|twkwrwzawa|twkwrwzawa  saytama|twkwrwzawa  sayytama
+1850207	Toki		35.35	137.18333	PPLA2	JP	09	58567	159	Asia/Tokyo	Toka|Toki-chhi|Tokitsu-cho|doki si|tu qi|tu qi shi|twky|twky  gyfw
+1850217	Tōkamachi	Tokamachi	37.13333	138.76667	PPLA2	JP	29	53333	154	Asia/Tokyo	Toka|Tokamati|shi ri ding|shi ri ding shi
+1850307	Tochio-honchō	Tochio-honcho	37.47642	138.99513	PPL	JP	29	23045	65	Asia/Tokyo	Tochio|Tochiomachi|li wei ben ding
+1850311	Tochigi		36.38333	139.73333	PPLA2	JP	38	159056	51	Asia/Tokyo	Lungsod ng Tochigi|Totigi|Totigi-chhi|dochigi si|li mu|li mu shi|twchygy|twtshyghy
+1850405	Tennō	Tenno	39.9	139.96667	PPL	JP	02	22740	6	Asia/Tokyo	tian wang
+1850498	Tatsuno		35.98426	137.99721	PPL	JP	26	18951	726	Asia/Tokyo	chen ye|chen ye ding
+1850559	Tatebayashi		36.25	139.53333	PPLA2	JP	10	81274	28	Asia/Tokyo	Tatebajashi|Tatebajasi|Tatebayasi-chhi|datebayasi si|guan lin|guan lin shi|tatybayashy
+1850600	Tarui		35.36667	136.53333	PPL	JP	09	27439	26	Asia/Tokyo	chui jing ding
+1850630	Tanuma		36.36667	139.58333	PPL	JP	38	28723	66	Asia/Tokyo	Tanuma-machi|tian zhao ding
+1850692	Nishi-Tokyo-shi		35.72526	139.5383	PPL	JP	40	207388	58	Asia/Tokyo	Hoya|Hoya-shi|Nishitokyo|Nishitokyo-shi|Nisitokjo|Tanashi|Tanashi-machi|bao gu shi|tian wu shi|xi dong jing|xi dong jing shi
+1850693	Tanashichō	Tanashicho	35.72922	139.53813	PPLX	JP	40	82112	68	Asia/Tokyo	Tanashi|tanashichou|tian wu ding
+1850746	Tamamura		36.3	139.11667	PPL	JP	10	36367	68	Asia/Tokyo	yu cun ding
+1850761	Tamagawa		35.61553	139.62426	PPLX	JP	40	12170	18	Asia/Tokyo	Tamagawacho|yu chuan
+1850872	Takefu		35.90393	136.16687	PPL	JP	06	75753	34	Asia/Tokyo	Takebo|Takebu|Takehu|wu sheng shi
+1850892	Takayama		36.13333	137.25	PPLA2	JP	09	88473	583	Asia/Tokyo	Takajama|Takayama-chhi|dakayama si|fei tuono gao shan|gao shan|gao shan shi|takayama|takayama  gyfw|tha ka ya ma
+1851002	Takasaki		36.33333	139.01667	PPLA2	JP	10	372973	93	Asia/Tokyo	Takasaki-chhi|dakasaki si|gao qi|gao qi shi|takasaky|takasaky  gwnma|tha ka saki
+1851004	Takasaka		36	139.4	PPL	JP	34	15000	33	Asia/Tokyo	gao ban
+1851032	Takaoka		36.75	137.01667	PPLA2	JP	42	170077	8	Asia/Tokyo	Takaoka-chhi|dakaoka si|gao gang|gao gang shi|takawka|takaywka  twyama
+1851047	Takanomachi		36.16518	138.48301	PPL	JP	26	10218	741	Asia/Tokyo	Sakuho|gao ye ding
+1851064	Takanawa		35.63212	139.73423	PPLX	JP	40	22731	28	Asia/Tokyo	Takawa|gao lun
+1851154	Takahama		35.49003	135.54983	PPL	JP	06	10490	4	Asia/Tokyo	Takahama-cho|gao bang ding
+1851169	Takada		35.3	136.56667	PPL	JP	09	26882	3	Asia/Tokyo	Takata|Yoro|gao tian
+1851193	Tajimi		35.31667	137.13333	PPLA2	JP	09	107818	138	Asia/Tokyo	Tadimi|Tadzimi|Tajima|Tajumi|Tazimi|Tazimi-chhi|dajimi si|duo zhi jian|duo zhi jian shi|tajymy ghyfw|tajymy  gyfw
+1851279	Taga		35.22634	136.28626	PPL	JP	35	7274	122	Asia/Tokyo	duo he
+1851329	Tabata		35.73571	139.75764	PPLX	JP	40	14469	21	Asia/Tokyo	Tabatacho|tian duan
+1851357	Suzaka		36.65	138.31667	PPLA2	JP	26	54022	401	Asia/Tokyo	Susaka|xu ban|xu ban shi
+1851368	Suwa		36.03799	138.11308	PPLA2	JP	26	48972	762	Asia/Tokyo	Kamisuwa|Suva|Suwa-chhi|seuwa si|swa|swwa  naganw|zou fang|zou fang shi
+1851454	Sumida		35.73289	139.82085	PPLX	JP	40	287766	3	Asia/Tokyo	Sumida City|Sumidacho|Sumidamachi|mo tian
+1851494	Suibara		37.84608	139.23039	PPL	JP	29	20392	6	Asia/Tokyo	shui yuan
+1851504	Sugito		36.03107	139.72636	PPL	JP	34	44402	10	Asia/Tokyo	shan hu|sugito
+1851532	Sugahama		35.65604	135.97298	PPL	JP	06	9179	0	Asia/Tokyo	Mihama|Sougahama|jian bang
+1851604	Sōka	Soka	35.83643	139.79957	PPLA2	JP	34	249645	6	Asia/Tokyo	Sok|cao jia
+1851622	Sobue		35.25	136.71667	PPL	JP	01	23372	4	Asia/Tokyo	
+1851711	Shōbu	Shobu	36.06667	139.6	PPL	JP	34	22156	13	Asia/Tokyo	Sebu|chang pu|shoubu
+1851813	Shirone		37.76354	139.02199	PPL	JP	29	41406	-1	Asia/Tokyo	Shirone-shi|bai gen|bai gen shi
+1851883	Shiraoka		36.01839	139.66034	PPLA2	JP	34	52214	13	Asia/Tokyo	bai gang|shiraoka
+1851952	Shiozawa		37.03757	138.84867	PPL	JP	29	20178	180	Asia/Tokyo	Shiozawa-machi|yan ze|yan ze ding
+1852003	Shiojiri		36.1	137.96667	PPLA2	JP	26	67241	729	Asia/Tokyo	Siodziri|Siojiri|Sioziri|Sioziri-chhi|shywjyry|shywjyry  naganw|siojili si|yan kao|yan kao shi
+1852163	Shimo-tsuma		36.18333	139.96667	PPLA2	JP	14	42521	28	Asia/Tokyo	Shimotsuma|xia qi
+1852192	Shimosuwa		36.0713	138.08201	PPL	JP	26	20055	768	Asia/Tokyo	
+1852198	Shimoseki		38.09131	139.55984	PPL	JP	29	5144	34	Asia/Tokyo	Sekikawa|Shimo-seki|xia guan
+1852237	Shimonita		36.21667	138.78333	PPL	JP	10	7058	317	Asia/Tokyo	Shimonita-machi|xia ren tian|xia ren tian ding
+1852347	Shimodate		36.3	139.98333	PPL	JP	14	63666	34	Asia/Tokyo	Simodate|xia guan shi
+1852385	Nishishinminato		36.77957	137.07576	PPL	JP	42	35994	2	Asia/Tokyo	Shimminato|Shinminato|xi xin cou
+1852502	Shiki		35.83333	139.58333	PPLA2	JP	34	76445	10	Asia/Tokyo	Siki|zhi mu|zhi mu shi
+1852595	Shibukawa		36.48333	139	PPLA2	JP	10	76098	202	Asia/Tokyo	Shibukava|Sibukava|Sibukawa|Sibukawa-chhi|se chuan|se chuan shi|shybwkawa|shybwkawa  gwnma|sibukawa si
+1852607	Shibata		37.95	139.33333	PPLA2	JP	29	96236	10	Asia/Tokyo	Sibata|Sibata-chhi|Syibata|shybata|shybata  nygata|sibata|sibata si|xin fa tian|xin fa tian shi
+1852615	Kaigan		35.64901	139.75928	PPLX	JP	40	6444	4	Asia/Tokyo	Kaigandori|Shiba-Kaigandori|Shiba-Shiodome|Shiodome|hai an
+1852663	Seto		35.23333	137.1	PPLA2	JP	01	127792	111	Asia/Tokyo	Seto-chhi|Setu|lai hu|lai hu shi|seto si|stw  aychy|sytw|sytw  aychy
+1852676	Umegaoka		35.6551	139.65383	PPLX	JP	40	8968	36	Asia/Tokyo	mei qiu
+1852719	Senju		35.74888	139.80261	PPLX	JP	40	9721	9	Asia/Tokyo	Senjucho|Senjyu
+1852775	Sekimachi		35.48333	136.91667	PPLA2	JP	09	85283	51	Asia/Tokyo	Seki|guan
+1852788	Sekigahara		35.36667	136.46667	PPL	JP	09	7109	136	Asia/Tokyo	Sekigahara-cho|guanke yuan
+1852849	Satte		36.07254	139.72615	PPLA2	JP	34	55286	9	Asia/Tokyo	satte|xing shou
+1852901	Sasayama		35.06667	135.21667	PPLA2	JP	13	40050	202	Asia/Tokyo	Sasajama|Sasayama-chhi|sasayama|sasayama si|sasayama  hywgw|xiao shan|xiao shan shi
+1852932	Saruhashi		35.61667	138.98333	PPL	JP	46	6229	315	Asia/Tokyo	Enkyo-gumi|yuan qiao
+1852964	Sano		36.31667	139.58333	PPLA2	JP	38	117669	36	Asia/Tokyo	Sana|Sano-chhi|sano si|sanw|sanw  twchygy|zuo ye|zuo ye shi
+1852984	Sanjō	Sanjo	37.61667	138.95	PPLA2	JP	29	94642	9	Asia/Tokyo	Sandscho|Sandyo|Sandz'o|Sandze|Sandzjo|Sanzyo|Sanzyo-chhi|san tiao|san tiao shi|sanjo si|sanjw|sanjw  nygata
+1853081	Saku		36.21667	138.48333	PPLA2	JP	26	99131	684	Asia/Tokyo	Saku-chhi|sa ku|saku si|sakw|sakw  naganw|zuo jiu|zuo jiu shi
+1853140	Sakata		38.91667	139.855	PPLA2	JP	44	100273	0	Asia/Tokyo	SYO|Sakata-chhi|jiu tian|jiu tian shi|sakata|sakata si|sakata  yamagata
+1853163	Sakaki		36.46667	138.18333	PPL	JP	26	15025	416	Asia/Tokyo	Sakai|ban cheng|ban cheng ding
+1853192	Sakai-nakajima		36.26667	139.25	PPL	JP	10	31268	43	Asia/Tokyo	Sakai|jing zhong dao
+1853193	Sakai		36.1	139.8	PPL	JP	14	24201	15	Asia/Tokyo	jing ding
+1853209	Sakado		35.95694	139.38889	PPLA2	JP	34	100275	33	Asia/Tokyo	Sakado-chhi|ban hu|ban hu shi|sakado si|sakadw  saytama|sakwdw
+1853229	Saikubo		36.52239	138.54044	PPL	JP	10	8850	806	Asia/Tokyo	Nishikubo|Tsumagoi|xi wa
+1853338	Sabae		35.94647	136.18498	PPLA2	JP	06	68302	27	Asia/Tokyo	qing jiang shi|zheng jiang
+1853354	Ryūō	Ryuo	35.65	138.5	PPL	JP	46	43180	288	Asia/Tokyo	
+1853356	Ryūmaichō	Ryumaicho	36.28333	139.41667	PPL	JP	10	8741	39	Asia/Tokyo	Ryumai|long wu ding
+1853371	Ryōtsu-minato	Ryotsu-minato	38.07817	138.43939	PPL	JP	29	16359	4	Asia/Tokyo	Ryotsu|Ryotu|Ryozu|liang jin cou
+1853449	Ō-zanuki	O-zanuki	36.2	139.51667	PPL	JP	10	10882	21	Asia/Tokyo	Meiwa|O-sanuki
+1853483	Oyama		36.3	139.8	PPLA2	JP	38	167647	41	Asia/Tokyo	Ojama|Oyama-chhi|awyama|awyama  twchygy|oyama si|xiao shan|xiao shan shi
+1853485	Oyama		35.35693	138.99759	PPL	JP	37	18568	306	Asia/Tokyo	Ojama|Oyama-cho|oyama jeong|xiao shan|xiao shan ding
+1853516	Ōwarino	Owarino	37.01169	138.65466	PPL	JP	29	8989	249	Asia/Tokyo	O-warino|Tsunan|da ge ye
+1853564	Ōtsuki	Otsuki	35.61851	138.97396	PPLA2	JP	46	23976	360	Asia/Tokyo	Ocuki|Otuki-chhi|awtswky|awtswky  yamanashy|da yue|da yue shi|osseuki si|xo suki
+1853574	Ōtsu	Otsu	35	135.86667	PPLA	JP	35	345070	131	Asia/Tokyo	Ocu|Otsu-shi|Otsushi|Otu|Otu-chhi|atsw  shyga|awtsw|da jin|da jin shi|ootsu|ootsushi|osseu si|xosu
+1853677	Ōta	Ota	36.3	139.36667	PPLA2	JP	10	224358	50	Asia/Tokyo	Ota-chhi|awta|awta  gwnma|ota si|tai tian|tai tian shi|xo ta
+1853743	Oshima		36.98711	136.77249	PPL	JP	15	18630	11	Asia/Tokyo	Shika|da dao
+1854022	Ono		35.98106	136.48727	PPLA2	JP	06	33640	175	Asia/Tokyo	da ye
+1854109	Ōmorinaka	Omorinaka	35.56667	139.73333	PPLX	JP	40	10629	7	Asia/Tokyo	Omori|Omorimachi|Oomori|da sen|da sen zhong
+1854129	Ōmiya	Omiya	36.73333	139.86667	PPL	JP	38	10354	218	Asia/Tokyo	Shioya
+1854162	Ōme	Ome	35.78389	139.24306	PPLA2	JP	40	133535	189	Asia/Tokyo	Ome-chhi|Oume|awmh|awmh  twkyw|ome si|qing mei|qing mei shi|xo mea
+1854177	Ōmamachō-ōmama	Omamacho-omama	36.43181	139.27534	PPL	JP	10	21286	182	Asia/Tokyo	Omama
+1854186	Ōmachi	Omachi	36.5	137.86667	PPLA2	JP	26	27559	714	Asia/Tokyo	Omati|Omati-chhi|awmachy  naganw|awmatshy|da ding shi|da ting|omachi si
+1854371	Okegawa		36	139.55722	PPLA2	JP	34	75062	22	Asia/Tokyo	Okugawamachi|tong chuan|tong chuan shi
+1854384	Okaya		36.05659	138.0451	PPLA2	JP	26	54286	773	Asia/Tokyo	Hirano|gang gu
+1854444	Ojiya		37.3	138.8	PPLA2	JP	29	34704	72	Asia/Tokyo	xiao qian gu
+1854460	Ōji	Oji	35.75736	139.7372	PPLX	JP	40	23651	13	Asia/Tokyo	Ojimachi|wang zi
+1854492	Ōiso	Oiso	35.31558	139.31625	PPL	JP	19	32595	71	Asia/Tokyo	Oiso-machi|da ji
+1854530	Ōi	Oi	35.85091	139.51998	PPL	JP	34	50593	21	Asia/Tokyo	Oi-machi|da jing|ooi
+1854611	Ogunimachi		38.06153	139.74809	PPL	JP	44	7376	138	Asia/Tokyo	Kokuni|Oguni|Oguni-machi|Okuni|xiao guo ding
+1854626	Ogose		35.95889	139.29	PPL	JP	34	11352	172	Asia/Tokyo	Ogose-machi|yue sheng|yue sheng ding 
+1854648	Ogikubo		35.69822	139.62372	PPLX	JP	40	25609	44	Asia/Tokyo	di wa|ogikubo
+1854665	Ogawamachi		36.05342	139.26612	PPL	JP	34	28971	90	Asia/Tokyo	Ogava|Ogawa|ogawa|ogawamachi|xiao chuan ding
+1854691	Ogano		36.02191	139.00301	PPL	JP	34	11192	258	Asia/Tokyo	Kogano|xiao lu ye|xiao lu ye ding 
+1854703	Ōgaki	Ogaki	35.35	136.61667	PPLA2	JP	09	161539	7	Asia/Tokyo	Oaki|Ogaki-chhi|awgaky  gyfw|awghaky|da yuan|da yuan shi|ogaki si
+1854747	Odawara		35.25556	139.15972	PPLA2	JP	19	188856	15	Asia/Tokyo	Odauara|Odavara|Odawara-chhi|Ontagouara|awdawara  kanagawa|awdawara  kanaghawa|odawala si|xiao tian yuan|xiao tian yuan shi|xoa da wa ra
+1854798	Obuse		36.69595	138.31404	PPL	JP	26	10660	361	Asia/Tokyo	Kobuse|xiao bu shi
+1854803	Ōbu	Obu	35.01756	136.94947	PPLA2	JP	01	93123	23	Asia/Tokyo	Obu-chhi|Ofu|awbw|awbw  aychy|da fu|da fu shi|obu si|xo bu
+1854826	Obata		36.23333	138.91667	PPL	JP	10	12491	176	Asia/Tokyo	Kanra|xiao fan
+1854849	Obama		35.49576	135.74604	PPLA2	JP	06	29435	3	Asia/Tokyo	Obama-chhi|Ohama|awbama|awbama  fwkwyy|obama si|xiao bang|xiao bang shi|xiao bin shi|xoaba ma
+1854868	Nyūzen	Nyuzen	36.93744	137.50059	PPL	JP	42	25007	24	Asia/Tokyo	ru shan
+1854902	Numazu		35.1	138.86667	PPLA2	JP	37	189486	8	Asia/Tokyo	Numadu|Numadzu|Numasu|Numazu-chhi|namazw|nu masu|numajeu si|nwmazw  shyzwka|nwmazw  shyzwywka|zhao jin|zhao jin shi
+1854905	Numata		36.63333	139.05	PPLA2	JP	10	46908	376	Asia/Tokyo	Numata-chhi|numata si|nwmata|nwmata  gwnma|zhao tian|zhao tian shi
+1854926	Nozawa		37.58725	139.64676	PPL	JP	08	5770	161	Asia/Tokyo	Nishiaizu|Nosawa|ye ze
+1854979	Nonoichi		36.53333	136.61667	PPLA2	JP	15	57238	20	Asia/Tokyo	
+1855078	Noda		35.94897	139.86793	PPLA2	JP	04	154114	17	Asia/Tokyo	Noda-Shi|Noda-chhi|noa da|noda si|nwda|nwda  chyba|ye tian|ye tian shi
+1855215	Nishinippori		35.73264	139.76961	PPLX	JP	40	24319	10	Asia/Tokyo	Nippori|Nipporimachi|Nishi-nippori|xi ri mu li
+1855349	Nishiarai		35.78469	139.77882	PPLX	JP	40	21910	6	Asia/Tokyo	Nishiaraicho|xi xin jing
+1855363	Nirasaki		35.7	138.45	PPLA2	JP	46	29483	349	Asia/Tokyo	Nirasakimachi|Nirazaki|Nirazakimachi|jiu qi
+1855380	Ninomiya		35.3015	139.25581	PPL	JP	19	27564	24	Asia/Tokyo	Ninomija|er gong
+1855395	Nikkō	Nikko	36.75	139.61667	PPLA2	JP	38	77661	555	Asia/Tokyo	Nikko-chhi|Niko|nik ko|nisko si|nykw|nykw  twchygy|nyqw|ri guang|ri guang shi
+1855410	Niitsu-honchō	Niitsu-honcho	37.80024	139.1224	PPL	JP	29	65910	8	Asia/Tokyo	Niitsu|Niitu|Niizu|xin jin ben ding|xin jin shi
+1855431	Niigata		37.92259	139.04125	PPLA	JP	29	797591	1	Asia/Tokyo	KIJ|Niahi-niigata|Nigita|nigata si|niigata|niigatashi|xin xi|xin xi shi
+1855670	Nanao		37.04816	136.96795	PPLA2	JP	15	50300	2	Asia/Tokyo	Nanao-chhi|nanao si|nanaw|nanayw  ayshykawa|qi wei|qi wei shi
+1855694	Namerikawa		36.75965	137.36215	PPLA2	JP	42	34638	23	Asia/Tokyo	Namehrikava|Namerigawa|Namerikaua|Namerikava|Namerikawa-chhi|hua chuan|hua chuan shi|namelikawa si|namyrykawa
+1855697	Nambu		35.28333	138.45	PPL	JP	46	7222	145	Asia/Tokyo	Nanbu-cho|nan bu|nan bu ding
+1855719	Nakazawa		35.98333	138.21667	PPL	JP	26	7680	1008	Asia/Tokyo	Hara|Nakasawa|Nakassawa
+1855753	Nakatsugawa		35.48333	137.5	PPLA2	JP	09	78930	338	Asia/Tokyo	Nakacugava|Nakatsu|Nakatsugava|Nakatugawa-chhi|na ka sung a wa|nakasseugawa si|nakatswgawa  gyfw|nakatswghawa ghyfw|zhong jin chuan|zhong jin chuan shi
+1855852	Nakanojō	Nakanojo	36.58717	138.84083	PPL	JP	10	15571	371	Asia/Tokyo	Nakanojomachi|zhong zhi tiao ding
+1855863	Nakano		36.75	138.36667	PPLA2	JP	26	42664	380	Asia/Tokyo	zhong ye
+1855925	Naka-kawabe		35.48333	137.06667	PPL	JP	09	9860	100	Asia/Tokyo	Kawabe
+1856057	Nagoya		35.18147	136.90641	PPLA	JP	01	2332176	23	Asia/Tokyo	NGO|Nagoia|Nagoja|Nagojo|Nagoya City|Nagoya-shi|Naqoya|ming gu wu|ming gu wu shi|na ngoa ya|naghwya|nagoya si|nagoyashi|nagwya  aychy|ngwyh
+1856184	Nagareyama		35.8563	139.90266	PPLA2	JP	04	200136	15	Asia/Tokyo	Nagarejama|Nagareyama-chhi|liu shan|liu shan shi|na ngarea ya ma|nagaleyama si|nagaryama  chyba|nagaryyama  chyba|nagharh yama
+1856199	Nagaoka		37.45	138.85	PPLA2	JP	29	266936	23	Asia/Tokyo	Nagaoka-chhi|na nga xoa ka|nagaoka si|nagawka  nygata|nagaywka  nygata|naghawka|zhang gang|zhang gang shi
+1856212	Naganohara		36.55	138.63333	PPL	JP	10	5495	631	Asia/Tokyo	zhang ye yuan|zhang ye yuan ding
+1856215	Nagano		36.65	138.18333	PPLA	JP	26	372760	372	Asia/Tokyo	Nagano-shi|Naganoshi|nagano|naganoshi|zhang ye|zhang ye shi
+1856243	Nagahama		35.38333	136.26667	PPLA2	JP	35	113636	86	Asia/Tokyo	Nagakhama|zhang bang|zhang bang shi
+1856367	Musashino		35.70611	139.55944	PPLA2	JP	40	150149	62	Asia/Tokyo	Musasinas|Musasino|Musasino-chhi|mu sa chi noa|musasino si|mwsashynw|mwsashynw  twkyw|wu cang ye shi|wu zang ye|wu zang ye shi
+1856411	Mure		36.75124	138.24018	PPL	JP	26	10296	523	Asia/Tokyo	Iizuna|Murei|mou li
+1856426	Muramatsu		37.69257	139.17127	PPL	JP	29	19712	21	Asia/Tokyo	Muramatsu-machi|cun song|cun song ding
+1856434	Murakami		38.23333	139.48333	PPLA2	JP	29	58300	4	Asia/Tokyo	Murakami-chhi|Murakamimachi|cun shang|cun shang shi|mulakami si|mwrakamy|mwrakamy  nygata
+1856472	Mukai-awagasaki		36.63246	136.63726	PPL	JP	15	26574	9	Asia/Tokyo	Uchinada|xiang su qi
+1856476	Muikamachi		37.06667	138.88333	PPL	JP	29	29123	162	Asia/Tokyo	Muika|liu ri ding
+1856545	Morowa		35.1	137.06667	PPL	JP	01	43903	37	Asia/Tokyo	zhu lun
+1856560	Morohongō	Morohongo	35.93556	139.30444	PPL	JP	34	39693	125	Asia/Tokyo	Moroyama
+1856569	Moriyama		35.06667	135.98333	PPLA2	JP	35	85485	92	Asia/Tokyo	Morijama|shou shan
+1856667	Mizunami		35.36667	137.25	PPLA2	JP	09	37705	157	Asia/Tokyo	Midzunami|Mizunami-chhi|Mizunami-cho|mijeunami si|myzwnamy ghyfw|myzwnamy  gyfw|rui lang|rui lang shi
+1856703	Miyazu		35.53638	135.19934	PPLA2	JP	22	16988	5	Asia/Tokyo	Mijadzu|Mijazu|Miyazu-chhi|gong jin|gong jin shi|miyajeu si|myazw|myazw  kywtw
+1856826	Miyada		35.76667	137.95	PPL	JP	26	9051	618	Asia/Tokyo	Miyada-mura|Miyata|gong tian cun
+1856878	Mitsuke		37.53333	138.93333	PPLA2	JP	29	43180	48	Asia/Tokyo	jian fu
+1856881	Mitsukaidō	Mitsukaido	36.01667	139.98333	PPL	JP	14	41147	23	Asia/Tokyo	Mizukaido
+1856938	Mitake		35.41667	137.13333	PPL	JP	09	18363	232	Asia/Tokyo	Mitake-cho|yu song|yu song ding
+1856977	Mishima		35.11667	138.91667	PPLA2	JP	37	107851	24	Asia/Tokyo	Misima|Misima-chhi|Misyima|mi chi ma|misima si|myshyma|myshyma  shyzwywka|san dao|san dao shi
+1857062	Mino		35.53333	136.91667	PPLA2	JP	09	20749	232	Asia/Tokyo	Mina|Minomachi|mei nong
+1857117	Minano		36.07356	139.09994	PPL	JP	34	9497	168	Asia/Tokyo	Minano-machi|jie ye|jie ye ding 
+1857144	Minamirinkan		35.49527	139.44279	PPL	JP	19	224015	79	Asia/Tokyo	Minami Rinkan Yamato|Minami-rinkan|nan lin jian
+1857201	Minami-aoyama		35.66463	139.71547	PPLX	JP	40	15177	39	Asia/Tokyo	Akasaka-Aoyama-minamicho|Aoyama-Minami|Aoyama-minamicho|Minamiaoyama|minamiaoyama|nan qing shan
+1857260	Mikuni		36.21494	136.14832	PPL	JP	06	23480	1	Asia/Tokyo	
+1857379	Mibu		36.41667	139.8	PPL	JP	38	39474	59	Asia/Tokyo	mibu jeong|ren sheng ding
+1857403	Menuma		36.22245	139.38205	PPL	JP	34	27684	29	Asia/Tokyo	qi zhao|qi zhao ding
+1857470	Matsutō	Matsuto	36.51667	136.56667	PPL	JP	15	110408	27	Asia/Tokyo	Hakusan|Matto
+1857519	Matsumoto		36.23333	137.96667	PPLA2	JP	26	241145	593	Asia/Tokyo	Fukase|Fukashi|MMJ|Macumoto|Matumoto|Matumoto-chhi|Shonai|masseumoto si|masu moa toa|matswmwtw|matswmwtw  naganw|song ben|song ben shi
+1857553	Matsudo		35.77995	139.90144	PPLA2	JP	04	498575	10	Asia/Tokyo	Macudo|Matudo-chhi|masseudo si|masu doa|matswdw|matswdw  chyba|song hu|song hu shi
+1857558	Matsuda-sōryō	Matsuda-soryo	35.35063	139.13861	PPL	JP	19	10836	127	Asia/Tokyo	Matsuda|Matsudasoryo|song tian zong ling
+1857567	Matsubara		38.02778	139.99122	PPL	JP	44	6613	244	Asia/Tokyo	Iide|Matsuhara|song yuan
+1857593	Masuda		35.55	137.25	PPL	JP	09	7412	390	Asia/Tokyo	Shirakawa
+1857651	Maruoka		36.1534	136.27029	PPL	JP	06	33563	13	Asia/Tokyo	Maruoka-cho|wan gang ding
+1857659	Kamimaruko		36.31865	138.27329	PPL	JP	26	25403	563	Asia/Tokyo	Mariko|Maruko|shang wan zi
+1857692	Manazuru		35.15311	139.13911	PPL	JP	19	7061	43	Asia/Tokyo	Manazuru-machi|zhen he|zhen he ding
+1857751	Maki		37.75	138.88333	PPL	JP	29	29041	4	Asia/Tokyo	zhen mu
+1857766	Maizuru		35.45	135.33333	PPLA2	JP	22	92465	6	Asia/Tokyo	Maidsuru|Maiduru|Maidzuru|Maizuru-chhi|Majdzuru|maijeulu si|mayzwrw|mayzwrw  kywtw|misu ru|wu he|wu he shi
+1857769	Maibara		35.31667	136.28333	PPLA2	JP	35	38259	86	Asia/Tokyo	Maibara-chhi|Maihara|Majbara|maibala si|maybara|maybara  shyga|mi yuan|mi yuan shi|miba ra
+1857775	Nishimagome		35.58878	139.70397	PPLX	JP	40	6462	20	Asia/Tokyo	Magome|Magomecho|Magomemachi|Umaokoshi|ma ru|xi ma ru
+1857843	Maebashi		36.4	139.08333	PPLA	JP	10	332149	107	Asia/Tokyo	Maebashi-shi|Maebashishi|Maebasi|Maehbasi|ma-ebasi si|maebashi|maebashishi|qian qiao|qian qiao shi
+1857871	Machida		35.54028	139.45083	PPLA2	JP	40	431079	103	Asia/Tokyo	Macida|Matida|Matida-chhi|ding tian|ding tian shi|ma chi da|machida si|machyda  twkyw|matshyda|ting tian shi
+1857910	Kyoto		35.02107	135.75385	PPLA	JP	22	1463723	50	Asia/Tokyo	Kejuots|Kijota|Kiotas|Kioto|Kjoto|Kyoto-shi|Kyotu|Kyotum|Lungsod ng Kyoto|Quioto|UKY|gyoto si|jing dou|jing dou shi|kheiyw toa|ki'oto|kiyoto|kiyotto|kyeattea|kyoto|kyouto|kyoutoshi|kywtw|qywtw
+1858066	Kusatsu		36.61667	138.6	PPL	JP	10	6255	1151	Asia/Tokyo	Kusacu|Kusatsu-machi|Kusatu|cao jin|cao jin ding|gusasseu jeong
+1858067	Kusatsu		35.01667	135.96667	PPLA2	JP	35	143913	102	Asia/Tokyo	Kusacu|Kusatsu-cho|Kusatu|Susatsu|cao jin
+1858187	Kurono		35.46667	136.63333	PPL	JP	09	22041	21	Asia/Tokyo	Ono|hei ye
+1858249	Kuroda		35.35	136.78333	PPL	JP	01	32586	10	Asia/Tokyo	Kisogawa
+1858283	Kurihashi		36.13333	139.7	PPL	JP	34	27813	14	Asia/Tokyo	Kurihashi-machi|li qiao ding
+1858286	Kurihama		35.22796	139.70212	PPL	JP	19	53782	5	Asia/Tokyo	Yawata|Yawata-Kurihama|jiu li bang|kurihama
+1858321	Kuramae		35.70328	139.79055	PPLX	JP	40	7399	16	Asia/Tokyo	zang qian
+1858428	Kumagaya		36.13497	139.39004	PPLA2	JP	34	195277	32	Asia/Tokyo	Kumagai|Kumagaja|Kumagaya-chhi|gumagaya si|khu ma nga ya|kwmagaya  saytama|kwmagaya  sayytama|kwmaghaya|xiong gu|xiong gu shi
+1858431	Kumagawa		35.44361	135.90139	PPL	JP	06	14003	84	Asia/Tokyo	Kumakawa|Wakasa|xiong chuan
+1858445	Kukichūō	Kukichuo	36.06739	139.67498	PPLA2	JP	34	150582	14	Asia/Tokyo	Kuki|jiu xi|jiu xi zhong yang|kukichuuou
+1858571	Kōzu	Kozu	35.28173	139.20895	PPL	JP	19	7909	41	Asia/Tokyo	guo fu jin
+1858729	Koshigaya		35.89035	139.78916	PPLA2	JP	34	345353	7	Asia/Tokyo	Koshigaja|Kosigaja|Kosigaya-chhi|Kosyigaya|gosigaya si|khoa chi nga ya|kwshygaya  saytama|kwshygaya  sayytama|kwshyghaya|yue gu|yue gu shi
+1858794	Kōnosu	Konosu	36.06868	139.51684	PPLA2	JP	34	116828	19	Asia/Tokyo	hong chao|kounosu
+1858836	Kōnan	Konan	35.33165	136.87042	PPLA2	JP	01	98255	19	Asia/Tokyo	jiang nan
+1858858	Komoro		36.31667	138.43333	PPLA2	JP	26	46272	686	Asia/Tokyo	Komoro-chhi|gomolo si|kwmwrw|kwmwrw  naganw|xiao zhu|xiao zhu shi
+1858866	Komono		35	136.51667	PPL	JP	23	41542	84	Asia/Tokyo	Komono-cho|gu ye
+1858910	Komatsu		36.40263	136.45088	PPLA2	JP	15	108509	7	Asia/Tokyo	KMQ|Komacu|Komatu-chhi|gomasseu si|kwmatsw|kwmatsw  ayshykawa|xiao song|xiao song shi
+1858926	Komaki		35.28333	136.91667	PPLA2	JP	01	148872	17	Asia/Tokyo	Komaki-chhi|NKM|gomaki si|khoa maki|kwmaky|kwmaky  aychy|kwmaky  aytshy|xiao mu|xiao mu shi
+1858928	Komagome		35.73868	139.74065	PPLX	JP	40	17537	27	Asia/Tokyo	ju ru|komagome
+1858944	Komaba		35.43333	137.73333	PPL	JP	26	6068	797	Asia/Tokyo	Achi|Komamba|ju chang
+1858964	Kokubunji		35.70222	139.47556	PPLA2	JP	40	129242	78	Asia/Tokyo	Kokubundzi|Kokubundzis|Kokubungi|Kokubunzi-chhi|gokubunji si|guo fen si|guo fen si shi|khoa ku bun ci|kwkwbwnjy|kwkwbwnjy  twkyw
+1859093	Koga		36.18333	139.71667	PPLA2	JP	14	139344	17	Asia/Tokyo	Koga-chhi|goga si|gu he|gu he shi|kwga  aybaraky|kwgha
+1859100	Kofu		35.66667	138.56667	PPLA	JP	46	189591	275	Asia/Tokyo	Kofe|Kofu-shi|Kofushi|Kohu|Kohu-chhi|gohu si|jia fu|jia fu shi|kho fu|koufu|koufushi|kwfw|kwfw  yamanashy|qwpw
+1859113	Kodamachō-kodamaminami	Kodamacho-kodamaminami	36.18497	139.13191	PPL	JP	34	21544	106	Asia/Tokyo	Kodama|er yu ding er yu nan
+1859210	Kiyosu		35.21667	136.83333	PPLA2	JP	01	67352	3	Asia/Tokyo	Kiesu|Kijosu|Kiyosu-chhi|giyoseu si|khi yoasu|kywsw|kywsw  aychy|kyywsw  aychy|qing xu|qing xu shi
+1859319	Kitakata		37.65	139.86667	PPLA2	JP	08	46269	207	Asia/Tokyo	Kitagata|Kitakata-chhi|gitakata si|khi ta ka ta|kytakata|kytakata  fwkwshyma|xi duo fang|xi duo fang shi
+1859335	Kitahama		35.16667	135.91667	PPL	JP	35	23836	97	Asia/Tokyo	
+1859355	Kitagata		35.43333	136.68333	PPL	JP	09	18410	17	Asia/Tokyo	Kitagata-cho|Kitakata|bei fang|bei fang ding
+1859393	Kisarazu		35.38329	139.93254	PPLA2	JP	04	136166	5	Asia/Tokyo	Kisaradu|Kisaradzu|Kisarazu-chhi|Kizarazu|gisalajeu si|khi sa rasu|kisaradzu|ksarazw  chyba|kysarazw|kysarazw  chyba|mu geng jin|mu geng jin shi
+1859400	Kisai		36.1	139.58333	PPL	JP	34	20850	16	Asia/Tokyo	Kisai-machi|qi xi
+1859405	Kiryū	Kiryu	36.4	139.33333	PPLA2	JP	10	108991	108	Asia/Tokyo	Kiri|Kiriu|Kirju|Kiryu-chhi|gilyu si|kyrw|kyryw  gwnma|tong sheng|tong sheng shi
+1859432	Kinshi		35.69885	139.81418	PPLX	JP	40	5363	8	Asia/Tokyo	Kinshicho|jin mi
+1859436	Kinoshita		35.90059	137.98777	PPL	JP	26	24989	679	Asia/Tokyo	Minowa
+1859479	Kikuna		35.50355	139.63499	PPL	JP	19	14387	24	Asia/Tokyo	Kikunacho|ju ming
+1859521	Kichijōji-honchō	Kichijoji-honcho	35.70558	139.57694	PPL	JP	40	11551	60	Asia/Tokyo	Kichijoji|ji xiang si|ji xiang si ben ding|kichijoujihonchou
+1859586	Kazo		36.11667	139.6	PPLA2	JP	34	112792	12	Asia/Tokyo	Kadzo|Kaso|Kazo-chhi|gajo si|jia xu|jia xu shi|kazw|kazw  saytama
+1859642	Kawasaki		35.52056	139.71722	PPLA2	JP	19	1538262	1	Asia/Tokyo	Cita de Kawasaki|Kauasaki|Kavasaki|Kavasakis|Kavaszaki|Kawasaki City|Kawasaki Si|Kawasaki-chhi|chuan qi|chuan qi shi|gawasaki si|kavasaki|kawasaky|kawasaky  kanagawa|kha wa saki
+1859730	Kawaguchi		35.80521	139.71072	PPLA2	JP	34	607373	6	Asia/Tokyo	Kauaguchi|Kavaguchi|Kavagucis|Kavaguti|Kavaquci|Kawaguti-chhi|Kawagutsi|chuan kou|chuan kou shi|gawaguchi si|kawaghwtshy|kawaguchi|kawagwchy  saytama|kawagwchy  sayytama|kha wangu chi
+1859740	Kawagoe		35.90861	139.48528	PPLA2	JP	34	354571	26	Asia/Tokyo	Kavagoe|Kavagoeh|Kawagoe-chhi|chuan yue|chuan yue shi|gawago-e si|kawaghwyh|kawagwyh  saytama|kha wa ngoa xea
+1859765	Katsuyama		36.06173	136.50101	PPLA2	JP	06	27088	130	Asia/Tokyo	Kacujama|Katsujama|Katuyama-chhi|gasseuyama si|katswyama|katswyama  fwkwyy|sheng shan|sheng shan shi
+1859884	Kasukabe		35.98308	139.74966	PPLA2	JP	34	229792	8	Asia/Tokyo	Kasukabe-chhi|chun ri bu|chun ri bu shi|gaseukabe si|kasukabe|kaswkabh  saytama|kaswkaby|kha suk a bea|po bi
+1859891	Kasugai		35.24762	136.97229	PPLA2	JP	01	308681	30	Asia/Tokyo	Kasugai-chhi|Kasugaj|chun ri jing|chun ri jing shi|gaseugai si|kaswgay|kaswgay  aychy|kaswgayy  aychy|kaswghay|khasu ngi
+1859908	Kashiwazaki		37.36667	138.55	PPLA2	JP	29	86183	4	Asia/Tokyo	Kashivazaki|Kasivadzaki|Kasiwazaki-chhi|Kasyiwasaki|bai qi|bai qi shi|gasiwajaki si|kashywazaky|kashywazaky  nygata
+1859923	Kashiwabara		36.80237	138.19225	PPL	JP	26	7739	678	Asia/Tokyo	Kashiwahara|Shinano|bai yuan
+1859924	Kashiwa		35.86224	139.97732	PPLA2	JP	04	433436	24	Asia/Tokyo	Kashiva|Kasiva|Kasiwa-chhi|bai|bai shi|gasiwa si|kashywa|kashywa  chyba|kha chi wa
+1859998	Kasamatsuchō	Kasamatsucho	35.36667	136.76667	PPL	JP	09	22273	4	Asia/Tokyo	Kasamatsu|li song ding
+1860026	Karuizawa		36.35	138.63333	PPL	JP	26	20023	952	Asia/Tokyo	Karuisawa|zhi jing ze
+1860098	Kanuma		36.55	139.73333	PPLA2	JP	38	94903	162	Asia/Tokyo	Kamima|Kanuma-chhi|ganuma si|kanwma|kanwma  twchygy|lu zhao|lu zhao shi
+1860191	Kanie		35.13333	136.8	PPL	JP	01	36489	0	Asia/Tokyo	xie jiang ding
+1860211	Kanekomachi		36.41097	138.99621	PPL	JP	10	37107	193	Asia/Tokyo	Kaneko|jin gu ding
+1860243	Kanazawa		36.6	136.61667	PPLA	JP	15	466029	-1	Asia/Tokyo	Canasava|Kanadzava|Kanazaua|Kanazawa-shi|Kanazawa-si|Kanazawashi|ganajawa si|jin ze|jin ze shi|kanazawa|kanazawashi
+1860271	Kanamachi		35.76514	139.86677	PPLX	JP	40	18003	8	Asia/Tokyo	jin ding
+1860341	Kamo		37.66442	139.03502	PPLA2	JP	29	25971	3	Asia/Tokyo	jia mao
+1860437	Kamirenjaku		35.69423	139.55495	PPLX	JP	40	195391	59	Asia/Tokyo	Kami-renjaku|Mitaka|Mitaka-machi|Mitaka-mura|kamirenjaku|shang lian que
+1860458	Kaminokawa		36.43333	139.91667	PPL	JP	38	31243	65	Asia/Tokyo	shang san chuan
+1860523	Kamikoizumi		36.26426	139.42908	PPL	JP	10	42089	26	Asia/Tokyo	Kami-koizumi|Oizumi|shang xiao quan
+1860563	Kamiichi		36.7	137.36667	PPL	JP	42	20827	42	Asia/Tokyo	Kamiichi-machi|shang shi ding
+1860635	Kameoka		35	135.58333	PPLA2	JP	22	97181	129	Asia/Tokyo	Kameoka-chhi|game-oka si|gui gang|gui gang shi|kamywka|kha mea xoa ka
+1860648	Kameda-honchō	Kameda-honcho	37.87214	139.1099	PPL	JP	29	32765	0	Asia/Tokyo	Kameda|gui tian ben ding
+1860653	Kanbara		35.11738	138.60687	PPL	JP	37	12777	11	Asia/Tokyo	Kambara|pu yuan|pu yuan ding
+1860659	Kamata		35.56348	139.72101	PPLX	JP	40	22939	3	Asia/Tokyo	Kamatamachi|pu tian
+1860672	Kamakura		35.31085	139.54698	PPLA2	JP	19	172929	7	Asia/Tokyo	Kamakura-chhi|Komakura|gamakula si|kamakwra|kamakwra  kanagawa|kha ma kura|lian cang|lian cang shi
+1860735	Kakamigahara		35.41667	136.86667	PPLA2	JP	09	144521	40	Asia/Tokyo	Kagamigahara|Kagamihara|Kakamigahara-chhi|Kakamigakhara|gakamigahala si|ge wu yuan|ge wu yuan shi|kakamygahara  gyfw|kakamyghhara
+1860751	Kajikazawa		35.55	138.45	PPL	JP	46	14219	276	Asia/Tokyo	(qiu ze ding|Fujikawa|Kajikazawa-cho|qiu ze
+1861164	Iwatsuki		35.96474	139.69644	PPL	JP	34	108833	9	Asia/Tokyo	Ivacuki|iwatsuki|yan gui
+1861207	Iwakura		35.28333	136.86667	PPLA2	JP	01	48007	11	Asia/Tokyo	yan cang
+1861223	Iwai		36.05	139.9	PPL	JP	14	42497	5	Asia/Tokyo	
+1861225	Iwai		35.75	139.23333	PPL	JP	40	16958	321	Asia/Tokyo	Hinode|Yuwai
+1861261	Itsukaichi		35.72528	139.21778	PPL	JP	40	24954	184	Asia/Tokyo	wu ri shi ding
+1861285	Itoigawa		37.03333	137.85	PPLA2	JP	29	40765	15	Asia/Tokyo	Itoigava|Itoigawa-chhi|Itoikawa|atwyghawa|itoigawa si|mi yu chuan|mi yu chuan shi
+1861321	Itabashi		35.74893	139.71497	PPLX	JP	40	584483	35	Asia/Tokyo	Itabashi-ku|Itabashicho|Itabashimachi|ban qiao|itabashi|itabashiku|tabashi City
+1861341	Isogo		35.4082	139.61906	PPL	JP	19	16706	17	Asia/Tokyo	Isogocho|Isogomachi|isogo|ji zi
+1861406	Ishige		36.11667	139.96667	PPL	JP	14	24948	19	Asia/Tokyo	Ishige-machi|Moto-ishige|shi xia ding
+1861410	Ishigami		36.25	139.15	PPL	JP	34	30343	60	Asia/Tokyo	Ishikaki|Ishikami|Kamisato
+1861436	Isesaki		36.31667	139.2	PPLA2	JP	10	211850	62	Asia/Tokyo	Iseaki|Isehsaki|Isesaki-chhi|Isezaki|asysaky|asysaky  gwnma|isesaki si|xi sea saki|yi shi qi|yi shi qi shi
+1861449	Isehara		35.39932	139.31019	PPLA2	JP	19	103401	35	Asia/Tokyo	Isekhara|yi shi yuan
+1861454	Isawa		35.65	138.63333	PPL	JP	46	29616	269	Asia/Tokyo	shi he ding
+1861528	Inuyama		35.37995	136.94295	PPLA2	JP	01	73995	56	Asia/Tokyo	Inujama|Inuyama-chhi|Inuyama-cho|anwyama  aytshy|aynwyama  aychy|inuyama si|quan shan|quan shan shi|xinu ya ma
+1861602	Inazawa		35.25	136.78333	PPLA2	JP	01	134751	4	Asia/Tokyo	Inadzava|Inasawa|Inasawacho|Inazava|Inazawa-chhi|Inazawacho|anazawa|anazawa  aychy|aynazawa  aychy|dao ze|dao ze shi|inajawa si
+1861641	Ina		35.82756	137.95378	PPLA2	JP	26	68177	638	Asia/Tokyo	Ina-chhi|ana|ayna  naganw|ina si|xin a|yi na|yi na shi
+1861699	Imaichi		36.71667	139.68333	PPL	JP	38	64323	391	Asia/Tokyo	Imaichi-shi|jin shi shi
+1861772	Ikeno		35.43333	136.58333	PPL	JP	09	23360	22	Asia/Tokyo	Ikeda|chi ye
+1861793	Ikeda		36.41667	137.88333	PPL	JP	26	9793	594	Asia/Tokyo	Ikeda-machi|chi tian|chi tian ding
+1861838	Iiyama		36.85	138.36667	PPLA2	JP	26	20118	311	Asia/Tokyo	Iyama|fan shan
+1861840	Iitomi		35.43333	138.43333	PPL	JP	46	10663	227	Asia/Tokyo	Minobu|fan fu
+1861852	Iijima		35.66667	137.93333	PPL	JP	26	9446	639	Asia/Tokyo	Iijima-machi|fan dao|fan dao ding
+1861864	Iida		35.51965	137.82074	PPLA2	JP	26	101536	517	Asia/Tokyo	Ida|Iida-chhi|ayda  naganw|ayyda|fan tian|fan tian shi|ida si|xi da
+1861883	Igusa		35.96667	139.46667	PPL	JP	34	19378	15	Asia/Tokyo	Ikusa|Kawajima|yi cao
+1861949	Ichinomiya		35.3	136.8	PPLA2	JP	01	380073	11	Asia/Tokyo	Ichinomija|Itinomija|Itinomiya|Itinomiya-chhi|Owari-ichinomiya|achynwmya  aychy|aychynwmya  aychy|aytshynwmya|ichinomiya si|xi chi noa mi ya|yi gong|yi gong shi
+1861966	Ichikawadaimon		35.56667	138.5	PPL	JP	46	14700	248	Asia/Tokyo	Ichikawamisato|shi chuan da men
+1861991	Ichiba		35.55	137.9	PPL	JP	26	6426	463	Asia/Tokyo	Toyooka
+1862026	Ibi		35.48333	136.56667	PPL	JP	09	19529	29	Asia/Tokyo	Ibi-cho|Ibigawa
+1862098	Hotaka		36.3396	137.88254	PPL	JP	26	33195	547	Asia/Tokyo	
+1862130	Hōshakuji	Hoshakuji	36.63333	139.98333	PPL	JP	38	29229	163	Asia/Tokyo	Takanezawa
+1862198	Honjō	Honjo	36.2378	139.19023	PPLA2	JP	34	78569	59	Asia/Tokyo	Hondyo|Honzyo-chhi|Khondz'o|Khondzjo|ben zhuang|ben zhuang shi|honjo si|hwnjw|hwnjw  saytama
+1862215	Hongō	Hongo	35.48206	135.61935	PPL	JP	06	7910	2	Asia/Tokyo	Oi
+1862358	Hitoto		36.98583	136.9033	PPL	JP	15	16540	30	Asia/Tokyo	Nakanoto|Shitoto|yi qing
+1862462	Hiratsuka		35.32785	139.33735	PPLA2	JP	19	258422	8	Asia/Tokyo	Hiracuka|Hiratuka|Hiratuka-chhi|Khiracuka|hi ra suk a|hilasseuka si|hyratswka|hyratswka  kanagawa|ping zhong|ping zhong shi
+1862599	Hino		35.67306	139.40028	PPLA2	JP	40	190435	85	Asia/Tokyo	Hinas|Hino-chhi|Khino|hi noa|hino si|hynw|hynw  twkyw|ri ye|ri ye shi
+1862601	Hino		35	136.25	PPL	JP	35	21149	182	Asia/Tokyo	ri ye ding
+1862612	Himimachi		36.85609	136.9885	PPL	JP	42	54510	5	Asia/Tokyo	bi mei ding
+1862636	Hikone		35.25	136.25	PPLA2	JP	35	113647	95	Asia/Tokyo	Khikoneh|yan gen|yan gen shi
+1862755	Ōkubo	Okubo	35.70307	139.70436	PPLX	JP	40	16302	33	Asia/Tokyo	Higashi-okubo|Nishi-okubo|da jiu bao|ookubo
+1862761	Higashi-nihombashi		35.69322	139.78628	PPL	JP	40	5628	13	Asia/Tokyo	Nihombashi-Ryogoku|Ryogoku|dong ri ben qiao
+1862992	Hayama		35.27651	139.57733	PPLA3	JP	19	31665	10	Asia/Tokyo	Khajama|hayama|ye shan
+1863023	Hatogaya-honchō	Hatogaya-honcho	35.83314	139.7425	PPL	JP	34	53062	18	Asia/Tokyo	Hatagayacho|Hatogaya|Hatogayamachi|hatogayahonchou|jiuke gu ben ding
+1863146	Hara-machida		35.53333	139.45	PPL	JP	19	14257	78	Asia/Tokyo	Haramachida|yuan ting tian
+1863160	Higashiagatsuma		36.57273	138.82639	PPL	JP	10	13349	363	Asia/Tokyo	Hara|Haramachi|yuan ding
+1863173	Hanyū	Hanyu	36.16667	139.53333	PPLA2	JP	34	58686	18	Asia/Tokyo	Hanyu-chhi|Khan'juj|Khanju|hanya|hanyu si|hanyw|hanyw  saytama|yu sheng|yu sheng shi
+1863183	Hannō	Hanno	35.85194	139.31806	PPLA2	JP	34	80361	113	Asia/Tokyo	Channo|Hanno-chhi|Khanno|fan neng|fan neng shi|hanno si|hanw
+1863198	Haneda		35.54913	139.7456	PPLX	JP	40	14885	5	Asia/Tokyo	HND|haneda|yu tian
+1863341	Hakui		36.88333	136.78333	PPLA2	JP	15	24529	6	Asia/Tokyo	Hagui|yu za
+1863356	Hakonegasaki		35.76944	139.35111	PPL	JP	40	31765	138	Asia/Tokyo	Mizuho|xiang genke qi
+1863357	Hakone		35.18945	139.02649	PPL	JP	19	11293	734	Asia/Tokyo	Khakone|ha koanea|hakone jeong|hakwnh|xiang gen|xiang gen ding
+1863431	Hadano		35.37111	139.22361	PPLA2	JP	19	163787	103	Asia/Tokyo	Hadano-chhi|Hatano|Hatano-machi|Khadano|ha da noa|hadano si|hadanw|hadanw  kanagawa|qin ye|qin ye shi
+1863440	Hachiōji	Hachioji	35.65583	139.32389	PPLA2	JP	40	579355	127	Asia/Tokyo	Hachiouji|Haciodzis|Haciogi|Hatiozi|Hatiozi-chhi|Khachiodzhi|Khachiodzi|Khatiodzi|ba wang zi|ba wang zi shi|ha chi xo ci|hachioji si|hatshywwjy
+1863451	Ōmihachiman	Omihachiman	35.12861	136.0976	PPLA2	JP	35	82233	91	Asia/Tokyo	Omi-Khachiman|Omihachiman-shi|Omihatiman-chhi|Omikhatiman|awmyhachyman  shyga|awmyhatshyman|jin jiang ba fan|jin jiang ba fan shi|omihachiman si
+1863482	Gyōda	Gyoda	36.14074	139.46011	PPLA2	JP	34	86343	25	Asia/Tokyo	G'oda|Gjoda|Gyoda-chhi|ghywda|gyoda si|gywda  saytama|xing tian|xing tian shi
+1863528	Gotemba		35.31859	138.94343	PPLA2	JP	37	86614	446	Asia/Tokyo	Gotenba|Kyu-gotemba|yu dian chang
+1863531	Higashigotanda		35.62506	139.72841	PPLX	JP	40	15550	14	Asia/Tokyo	Golanda|Gotanda|dong wu fan tian|wu fan tian
+1863540	Gosen		37.73333	139.16667	PPLA2	JP	29	48458	9	Asia/Tokyo	wu quan
+1863598	Gohyakkoku		36.66411	137.31665	PPL	JP	42	24792	70	Asia/Tokyo	Gohyakkoko|Tateyama|wu bai shi
+1863611	Gōdo	Godo	35.41667	136.6	PPL	JP	09	19361	17	Asia/Tokyo	Goda|Godo-cho|shen hu ding
+1863641	Gifu		35.42291	136.76039	PPLA	JP	09	402557	14	Asia/Tokyo	Gifu City|Gifu-shi|Gihu|gifushi|gihu si|qi fu|qi fu shi
+1863713	Futtsu		35.3108	139.81877	PPLA2	JP	04	51650	5	Asia/Tokyo	Fuccu|Futtso|Huttu-chhi|fu jin|fu jin shi|fut su|futtsu|fwtsw  chyba|fwtsw  tshyba|hus-sseu si
+1863824	Furukawa		36.23333	137.18333	PPL	JP	09	22538	491	Asia/Tokyo	Furukawacho|Hida|Hida-shi|fei tuo|fei tuo shi
+1863905	Honchō	Honcho	35.70129	139.98648	PPLX	JP	04	644668	11	Asia/Tokyo	Funabashi|Funabasi|Furabeshi|Hunabasi|Hunabasi-chhi|ben ding|chuan qiao|chuan qiao shi|fu naba chi|fwnabashy|fwnabashy  chyba|hunabasi si
+1863973	Fukumitsu		36.55751	136.86945	PPL	JP	42	19535	90	Asia/Tokyo	Fukumitsumachi|fu guang
+1863985	Fukui-shi		36.06443	136.22257	PPLA	JP	06	262328	15	Asia/Tokyo	FKJ|Fukui|Fukuj|fu jing|fu jing shi|fukuishi
+1864009	Fukuchiyama		35.3	135.11667	PPLA2	JP	22	77306	20	Asia/Tokyo	Fukuchijama|Fukucijama|Fukutijama|Hukutiyama|fu ku chi ya ma|fu zhi shan|fu zhi shan shi|fwkwtshyama|hukuchiyama si
+1864025	Fukiage-fujimi		36.1	139.45	PPL	JP	34	28334	20	Asia/Tokyo	Fukiage|chui shang ding|chui shang fu shi jian
+1864031	Fukayachō	Fukayacho	36.2	139.28333	PPLH	JP	34	141268	35	Asia/Tokyo	Fukaya|shen gu ding
+1864055	Tōyō	Toyo	35.6698	139.81456	PPL	JP	40	25870	15	Asia/Tokyo	Fukagawa-Hiraicho|Fukagawa-Shiozakicho|Fukagawa-Susakibentencho|Fukagawa-Toyocho|Hiraicho|Susaki|Susakibentencho|Toyocho|dong yang
+1864065	Kiba		35.6706	139.80697	PPLX	JP	40	11058	9	Asia/Tokyo	Fukagawa-Heikyucho|Heikyucho|mu chang
+1864068	Etchūjima	Etchujima	35.66676	139.79448	PPL	JP	40	7025	8	Asia/Tokyo	Etchujimacho|Etchujimamachi|Fukagawa-Eichujimacho|Fukagawa-Etchujima|Fukagawa-Etchujimacho|yue zhong dao
+1864092	Fujisawa		35.34926	139.47666	PPLA2	JP	19	439728	12	Asia/Tokyo	Fudzhisava|Fudzisava|Fujisava|Huzisawa-chhi|Pudyisawa|fu ci sa wa|fwjysawa|fwjysawa  kanagawa|hujisawa si|teng ze|teng ze shi
+1864093	Fujisato		35.05638	136.7447	PPL	JP	23	6023	-2	Asia/Tokyo	Kisosaki
+1864098	Fujioka		36.25	139.65	PPL	JP	38	18335	21	Asia/Tokyo	Fudzioka|Fujioka-machi|teng gang ding
+1864099	Fujioka		36.24624	139.07204	PPLA2	JP	10	64539	94	Asia/Tokyo	Fudzioka|Huzioka-chhi|fwjywka|hujioka si|teng gang|teng gang shi
+1864105	Fujinomiya		35.21667	138.61667	PPLA2	JP	37	132507	116	Asia/Tokyo	Fudzinomija|Fujimiya|Fujinomija|Huzinomiya-chhi|Omiya|Pudyinomiya|fu ci noa mi ya|fu shi gong|fu shi gong shi|fwjynwmya|hujinomiya si
+1864134	Fuji		35.16667	138.68333	PPLA2	JP	37	245392	9	Asia/Tokyo	Foutzi|Fudzhi|Fudzi|Fudzis|Huzi-chhi|fu ci|fu shi|fu shi shi|fwjy|fwjy  shyzwywka|fywjy  shyzwka|huji si|phuji
+1864180	Enzan		35.7	138.73333	PPL	JP	46	25142	393	Asia/Tokyo	Enzan-shi|yan shan shi
+1864231	Egota		35.72552	139.66516	PPLX	JP	40	11547	42	Asia/Tokyo	Egoda|Egotacho|Egotamachi|Ekoda|Ekodacho|egota|jiang gu tian
+1864263	Echigawa		35.16667	136.2	PPL	JP	35	20893	108	Asia/Tokyo	Aisho|Echigawa-cho|Echikawa|ai zhi chuan
+1864381	Den’enchōfu	Den'enchofu	35.59548	139.66535	PPL	JP	40	18952	44	Asia/Tokyo	Den-en-chofu|Denenchofu|Denyenchofu|tian yuan diao bu
+1864518	Chōfu	Chofu	35.65924	139.54837	PPLA2	JP	40	242614	44	Asia/Tokyo	Chofugaoka|diao buke qiu
+1864549	Chiryū	Chiryu	35	137.03333	PPLA2	JP	01	72193	15	Asia/Tokyo	Chirju|Chiryu-cho|Csirju|Tirju|Tiryu-chhi|Tsiryu|chyrw  aychy|chyryw  aychy|jilyu si|tshyryw|zhi li|zhi li shi
+1864557	Chino		35.9944	138.15428	PPLA2	JP	26	56400	801	Asia/Tokyo	Cino|Tino|Tino-chhi|chi noa|chynw  naganw|jino si|mao ye|mao ye shi|tshynw
+1864624	Chigasaki		35.33638	139.40434	PPLA2	JP	19	242798	6	Asia/Tokyo	Chigaraki|Cigasakis|Tigasaki|Tigasaki-chhi|chi nga saki|chygasaky  kanagawa|jigasaki si|mao qi shi|maoke qi|maoke qi shi|tshyghasaky
+1864637	Chichibu		35.99028	139.07639	PPLA2	JP	34	61159	236	Asia/Tokyo	Cicibu|Titibu|Titibu-chhi|Titubunomiya|Tsitsibu|chi chi bu|chychybw  saytama|jichibu si|tshytshybw|zhi fu|zhi fu shi
+1864797	Banshō	Bansho	36	139.3	PPL	JP	34	10540	114	Asia/Tokyo	Tokigawa
+1864808	Bange		37.56444	139.82178	PPL	JP	08	15068	174	Asia/Tokyo	Aizubange|ban xia
+1864873	Ayabe		35.3	135.25	PPLA2	JP	22	31846	46	Asia/Tokyo	Ajabe|Ayabe-chhi|ayabe si|ayabh|ayabh  kywtw|ling bu|ling bu shi
+1864894	Awara		36.22309	136.19236	PPLA2	JP	06	27524	5	Asia/Tokyo	Avara|Awara-chhi|awala si|awara|awara shi|awara  fwkwyy|lu yuan shi
+1864945	Atami		35.08834	139.05325	PPLA2	JP	37	34233	230	Asia/Tokyo	Atami-chhi|Atamis|atami si|atamy|atamy  shyzwywka|re hai|re hai shi|xa ta mi
+1864992	Ashida		36.26983	138.31763	PPL	JP	26	6612	730	Asia/Tokyo	Ashita|Tateshina|lu tian
+1865005	Ashikaga		36.33333	139.45	PPLA2	JP	38	144746	45	Asia/Tokyo	Ashikaga - zu li shi|Asikaga|Asikaga-chhi|ashykaga  twchygy|ashykagha|asikaga si|zu li|zu li shi
+1865047	Asakusa		35.71691	139.79575	PPLX	JP	40	62092	12	Asia/Tokyo	Asakusa-ku|Aszakusza|asakusa|asakwsa|qian cao|qian cao qu|xa sa ku sa
+1865090	Asagaya-minami		35.70206	139.63745	PPL	JP	40	19185	48	Asia/Tokyo	Asagaya|a zuo gu nan|a zuoke gu|asagayaminami
+1865207	Arai		37.00059	138.2259	PPL	JP	29	27481	175	Asia/Tokyo	xin jing
+1865232	Aoto		35.74974	139.85405	PPLX	JP	40	27980	5	Asia/Tokyo	Aodocho|Aotocho|qing hu
+1865290	Annaka		36.33011	138.89585	PPLA2	JP	10	57013	170	Asia/Tokyo	Annaka-chhi|an zhong|an zhong shi|anaka|annaka si|annaka  gwnma
+1865312	Anamizu		37.23333	136.9	PPL	JP	15	17840	1	Asia/Tokyo	Anmizu|xue shui ding
+1865522	Akasaka		35.67135	139.73442	PPLX	JP	40	17603	65	Asia/Tokyo	akasaka|chi ban
+1865559	Akaiwa		36.20742	139.43948	PPL	JP	10	10861	27	Asia/Tokyo	Chiyoda|chi yan
+1865601	Akabane		35.78188	139.72087	PPLX	JP	40	11000	13	Asia/Tokyo	Akabanemachi|akabane|chi yu
+1865624	Ajima		35.51667	137.88333	PPL	JP	26	5973	496	Asia/Tokyo	Ashima|Takagi|a dao
+1865689	Aihara		35.6	139.31667	PPL	JP	19	725493	157	Asia/Tokyo	Aikhara|Sagamihara|xiang yuan
+1865714	Ageo		35.97145	139.61382	PPLA2	JP	34	226940	17	Asia/Tokyo	Ageomura|Ageoshimo|ageoshimo|shang wei|shang wei shi|shang wei xia
+1898046	Seirō	Seiro	37.98333	139.255	PPL	JP	29	14259	5	Asia/Tokyo	Seiro-machi|sheng long ding
+1907123	Hasuda		35.97113	139.6491	PPLA2	JP	34	61540	13	Asia/Tokyo	hasuda|lian tian|lian tian shi
+1907125	Kamifukuoka		35.87266	139.51369	PPL	JP	34	52323	25	Asia/Tokyo	kamifukuoka|shang fu gang|shang fu gang shi
+1907146	Sayama		35.85295	139.41212	PPLA2	JP	34	160843	81	Asia/Tokyo	Irumagawa|Sajama|Sayama-chhi|sayama|sayama si|sayama  saytama|xia shan|xia shan shi
+1907148	Fussa		35.73667	139.32361	PPLA2	JP	40	56786	117	Asia/Tokyo	Fusa|Hussa-chhi|fu sheng|fu sheng shi|fus sa|fwsa|fwsa  twkyw|hus-sa si
+1907190	Minawa		35.52278	139.31944	PPL	JP	19	39869	67	Asia/Tokyo	Aikawa
+1907242	Nihammatsu		35.37278	139.39167	PPL	JP	19	48348	12	Asia/Tokyo	Samukawa
+1907270	Kamiōi	Kamioi	35.32003	139.1582	PPLX	JP	19	17129	30	Asia/Tokyo	Kami-oi|Oi|shang da jing
+1907299	Asaka		35.80472	139.60194	PPLA2	JP	34	141083	25	Asia/Tokyo	Asaka-chhi|asaka si|asaka  saytama|asaky|chao xia|chao xia shi|xa sa ka
+1907300	Wako		35.78944	139.62333	PPLA2	JP	34	83989	24	Asia/Tokyo	Vako|he guang
+1907301	Shimotoda		35.815	139.6853	PPL	JP	34	140899	5	Asia/Tokyo	Toda|shimotoda|xia hu tian
+1907307	Kimitsu		35.35043	139.87029	PPLA2	JP	04	83058	4	Asia/Tokyo	Kimicu|Kimitu-chhi|gimisseu si|jun jin|jun jin shi|khi misu|kimitsu|kymytsw|kymytsw  chyba
+1907309	Miura		35.14	139.61917	PPLA2	JP	19	51483	8	Asia/Tokyo	Miura-chhi|mi xura|miula si|mywra|mywra  kanagawa|san pu|san pu shi
+6419326	Tatsumi		35.64725	139.81304	PPLX	JP	40	10190	8	Asia/Tokyo	chen si
+6419355	Kachidoki		35.65775	139.77489	PPLX	JP	40	27113	7	Asia/Tokyo	shengdoki
+6694821	Nanto-shi		36.56922	136.91162	PPL	JP	42	47976	70	Asia/Tokyo	Nanto|nan li|nan li shi
+6697514	Asahi		35.97259	136.12455	PPLL	JP	06	9800	19	Asia/Tokyo	
+6698269	Owariasahi		35.208	137.03	PPL	JP	01	83144	48	Asia/Tokyo	wei zhang xu
+6822097	Chikusei		36.316	139.98238	PPLA2	JP	14	100753	33	Asia/Tokyo	Chikusej|Tikusei-chhi|Tikusej|chykwsy  aybaraky|jikusei si|tshykwsh|zhu xi|zhu xi shi
+6822106	Bandō	Bando	36.06997	139.86705	PPLA2	JP	14	57128	15	Asia/Tokyo	ban dong
+6822111	Azumino		36.28815	137.88705	PPLA2	JP	26	94222	568	Asia/Tokyo	an tan ye
+6822112	Chikuma		36.52715	138.08943	PPLA2	JP	26	59381	388	Asia/Tokyo	Tikuma|Tikuma-chhi|chi ku ma|chykwma  naganw|jikuma si|qian qu|qian qu shi|tshykwma
+6822114	Minamiashigara		35.31947	139.1096	PPLA2	JP	19	40841	44	Asia/Tokyo	Minami-Ashigara|Minami-Asigara|Minamiasigara|Minamiasigara-chhi|mi na mixa chi nga ra|minamiasigala si|mynamy ashyghara|nan zu bing|nan zu bing shi
+6822115	Rittō	Ritto	35.02745	135.99971	PPLA2	JP	35	70312	107	Asia/Tokyo	li dong
+6822116	Takashima		35.41347	136.01612	PPLA2	JP	35	46976	107	Asia/Tokyo	Takasima|Takasima-chhi|dakasima si|gao dao|gao dao shi|takashyma|takashyma  shyga
+6822123	Nanto		36.51274	136.89352	PPLA2	JP	42	47976	141	Asia/Tokyo	Nanto-chhi|nan li|nan li shi|nanto si|nantw|nantw  twyama
+6822124	Oyabe		36.66667	136.85	PPLA2	JP	42	28983	66	Asia/Tokyo	xiao shi bu
+6822125	Imizu		36.76835	137.12572	PPLA2	JP	42	90742	3	Asia/Tokyo	Imizucho|imizuchou|she shui|she shui ding
+6822126	Kurobe-shi		36.90123	137.44955	PPLA2	JP	42	41564	15	Asia/Tokyo	Kurobe|Kurobeshin|hei bu|hei bu xin
+6822128	Ebina		35.38121	139.39651	PPLA2	JP	19	136516	20	Asia/Tokyo	Ebina-chhi|Ehbina|abyna|abyna  kanagawa|ebina si|hai lao ming|hai lao ming shi|xea bi na
+6822129	Tama		35.6436	139.46844	PPLA2	JP	40	148285	108	Asia/Tokyo	Tama-chhi|dama si|duo mo|duo mo shi|tama|tama  twkyw|tha ma
+6822130	Musashimurayama		35.74242	139.42635	PPLA2	JP	40	70829	99	Asia/Tokyo	Musashimurajama|Musasi-Murajama|Musasimurajama|Musasimurayama|Musasimurayama-chhi|mu sa chi mu raya ma|musasimulayama si|mwsashymwrayama|wu cang cun shan shi|wu zang cun shan|wu zang cun shan shi
+6822132	Akishima		35.72085	139.37999	PPLA2	JP	40	113949	110	Asia/Tokyo	Akisima|Akisima-chhi|akisima si|akyshyma|akyshyma  twkyw|xaki chi ma|zhao dao|zhao dao shi
+6822136	Higashiyamato		35.76298	139.44575	PPLA2	JP	40	83901	78	Asia/Tokyo	Higashi-yamato|Higasijamatas|Higasiyamato-chhi|Higasyiyamato|Hikasiyamato|Khigasi-Jamato|Khigasijamato|dong cun shan|dong da he|dong da he shi|hi nga chi ya ma toa|higasiyamato si|hyghashy yamatw
+6822137	Misato, Saitama		35.84373	139.88347	PPLA2	JP	34	142145	5	Asia/Tokyo	Misato|Misato  Saitama|Misato-chhi|misato si|mysatw|mysatw  saytama|san xiang|san xiang shi
+6822138	Niiza		35.82088	139.55791	PPLA2	JP	34	166017	13	Asia/Tokyo	Niidza|Niisa|Niiza-chhi|Niza|niiza|nija si|nyza|xin zuo|xin zuo shi
+6822139	Tonami		36.62047	136.94321	PPLA2	JP	42	48659	61	Asia/Tokyo	li bo
+6822140	Kahoku		36.75758	136.71162	PPLA2	JP	15	34889	18	Asia/Tokyo	Kahoku-chhi|Kakhoku|gahoku si|he bei shi|kahoku|kahoku shi|kahwkw|kahwkw  ayshykawa
+6822141	Kaga		36.3	136.33333	PPLA2	JP	15	67793	20	Asia/Tokyo	jia he
+6822142	Suzu		37.43459	137.26009	PPLA2	JP	15	12929	6	Asia/Tokyo	Sudzu|Susu|Suzu-chhi|seujeu si|swzw|swzw  ashykawa|swzw  ayshykawa|zhu zhou|zhu zhou shi
+6822143	Nomimachi		36.40969	136.48468	PPL	JP	15	48523	3	Asia/Tokyo	Nomi|neng mei|neng mei ding
+6822148	Aizu-Wakamatsu		37.49142	139.94546	PPLA2	JP	08	118159	238	Asia/Tokyo	Aidzuvakamacu|Aizuwakamatsu|hui jin ruo song|hui jin ruo song 
+6822154	Jōsō	Joso	36.03553	139.96143	PPLA2	JP	14	60834	10	Asia/Tokyo	chang zong|chang zong shi
+6822155	Midori		36.44492	139.28448	PPLA2	JP	10	50266	254	Asia/Tokyo	Midori-chhi|lu shi|mi doa ri|midoli si|midori|midori shi|mydwry|mydwry  gwnma
+6822159	Fujimino		35.90196	139.52489	PPL	JP	34	113597	7	Asia/Tokyo	Fudzimino|Fujimi|fujimi ye
+6822161	Hidaka		35.91664	139.36233	PPLA2	JP	34	55294	56	Asia/Tokyo	Hidaka-chhi|Khidaka|hidaka si|hydaka|hydakh  saytama|ri gao|ri gao shi
+6822162	Higashi-Matsuyama		36.03333	139.41667	PPLA2	JP	34	91791	20	Asia/Tokyo	Higashimatsuyama|dong song shan
+6822163	Iruma		35.818	139.368	PPLA2	JP	34	147166	126	Asia/Tokyo	Iruma-chhi|arwma|ayrwma  saytama|iluma si|ru jian|ru jian shi
+6822164	Kitamoto		36.03322	139.53775	PPLA2	JP	34	66022	29	Asia/Tokyo	bei ben|kitamoto
+6822165	Tsurugashima		35.95996	139.40283	PPLA2	JP	34	70117	33	Asia/Tokyo	heke dao
+6822173	Inabe		35.11344	136.57205	PPLA2	JP	23	44973	78	Asia/Tokyo	inabe|inabe shi
+6822175	Shimotsuke		36.41323	139.86622	PPLA2	JP	38	60274	66	Asia/Tokyo	Simocuke|Simotuke-chhi|shymwtswka|shymwtswkh  twchygy|simosseuke si|xia ye|xia ye shi
+6822177	Tōmi	Tomi	36.35582	138.36093	PPLA2	JP	26	30122	639	Asia/Tokyo	dong yu
+6822178	Komagane		35.71657	137.93745	PPLA2	JP	26	32202	640	Asia/Tokyo	Komagane-chhi|Komagene|gomagane si|ju gen shi|juke gen|juke gen shi|kwmaganh  naganw|kwmaghanh
+6822191	Izunokuni		35.03907	138.95143	PPLA2	JP	37	48579	17	Asia/Tokyo	yi douno guo
+6822195	Susono		35.17388	138.90691	PPLA2	JP	37	51216	133	Asia/Tokyo	Susono-chhi|ju ye|ju ye shi|seusono si|susonoshi|swswnw|swswnw  shyzwywka
+6822198	Nikaho		39.27077	139.93949	PPLA2	JP	02	23435	47	Asia/Tokyo	Nikaho-chhi|Nikakho|nikaho|nikaho shi|nikaho si|nykahw|nykahw  akyta|ren he bao shi
+6822201	Oga		39.871	139.84926	PPLA2	JP	02	25154	6	Asia/Tokyo	Oga-chhi|awga  akyta|awgha|nan lu|nan lu shi|oga si
+6822203	Katagami		39.87869	139.99767	PPLA2	JP	02	31720	10	Asia/Tokyo	xi shang
+6822208	Kitanagoya		35.24702	136.87832	PPLA2	JP	01	86385	8	Asia/Tokyo	bei ming gu wu
+6822209	Nisshin		35.13676	137.05238	PPLA2	JP	01	91795	45	Asia/Tokyo	Nissin|Nissin-chhi|Nissyin|nis-sin si|nyshyn|nysshyn  aychy|ri jin|ri jin shi
+6822210	Toyoake		35.038	136.99931	PPLA2	JP	01	69295	13	Asia/Tokyo	li ming|li ming shi
+6822211	Chita		35.00267	136.8642	PPLA2	JP	01	84364	9	Asia/Tokyo	Cita|Tita|Tita-chhi|chitashi|chyta  aychy|jita si|tshyta|zhi duo|zhi duo shi
+6822212	Aisai		35.16349	136.73222	PPLA2	JP	01	60829	-2	Asia/Tokyo	Aisai-chhi|Aisajus|Aiszai|Ajsaj|ai xi|ai xi shi|aisai|aisai si|aisaishi|aysay|aysay  aychy|aysayy  aychy|xi si
+6822213	Yamagata		35.47619	136.7721	PPL	JP	09	27356	156	Asia/Tokyo	Jamagata Japonija|Yamagata-shi|shan xian|shan xian shi
+6822214	Hashima		35.329	136.68051	PPLA2	JP	09	67909	5	Asia/Tokyo	Hasima|Hasima-chhi|Khasima|hashyma|hashyma  gyfw|hasima si|yu dao|yu dao shi
+6822215	Kaizu		35.20169	136.63505	PPLA2	JP	09	34960	-1	Asia/Tokyo	hai jin
+6822216	Kani		35.40435	137.05595	PPLA2	JP	09	102143	123	Asia/Tokyo	Kani-chhi|gani si|kany ghyfw|kany  gyfw|ke er|ke er shi|ke r shi
+6822217	Minokamo		35.48199	137.02166	PPLA2	JP	09	56972	175	Asia/Tokyo	Mino-Kamo|Minokamo-chhi|mei nong jia mao|mei nong jia mao shi|minokamo si|mynwkamw ghyfw|mynwkamw  gyfw
+6822218	Motosu		35.48384	136.67443	PPLA2	JP	09	32928	35	Asia/Tokyo	Motosu-chhi|ben chao|ben chao shi|motoseu si|mwtsw|mwtwsw  gyfw
+6822219	Gujō	Gujo	35.73691	136.95852	PPLA2	JP	09	41858	314	Asia/Tokyo	Gudyo|Gudz'o|Gudzjo|Gudzyo|Guzyo-chhi|ghwjw ghyfw|gujo si|gwjw  gyfw|jun shang|jun shang shi
+6822220	Ena		35.44722	137.38332	PPLA2	JP	09	48777	358	Asia/Tokyo	Ehna|Ena-chhi|ana  gyfw|ayna|ena si|hui na|hui na shi|xea na
+6825489	Jōetsu	Joetsu	37.14828	138.23642	PPLA2	JP	29	189430	10	Asia/Tokyo	Dz'oecu|Dzjoehcu|Joecu|Joetsu-shi|Zyoetu-chhi|co xeasu|jo-esseu si|jwytsw|jwytsw  nygata|jwyytsw  nygata|shang yue|shang yue shi
+6825490	Minamiuonuma		37.08259	138.87413	PPLA2	JP	29	55354	198	Asia/Tokyo	nan yu zhao
+6825491	Myoko		37.02534	138.25561	PPLA2	JP	29	30383	79	Asia/Tokyo	miao gao
+6825492	Sado		38.02496	138.35931	PPLA2	JP	29	51492	27	Asia/Tokyo	Japonija|SDS|zuo du
+6825493	Tainai		38.06463	139.4056	PPLA2	JP	29	28509	48	Asia/Tokyo	tai nei
+6825494	Uonuma		37.24488	138.96234	PPLA2	JP	29	34483	95	Asia/Tokyo	Juonuma|Uonuma-chhi|awywnwma  nygata|uonuma si|yu zhao|yu zhao shi|ywnwma
+6940394	Saitama		35.90807	139.65657	PPLA	JP	34	1324854	16	Asia/Tokyo	saitama|saytama
+7279570	Higashimurayama		35.75459	139.46852	PPLA2	JP	40	151815	82	Asia/Tokyo	Higashi-Murayama|Higashi-Murayama-shi|Khigasimurajama|dong cun shan|dong cun shan shi
+7281819	Fujikawaguchiko		35.48933	138.68832	PPL	JP	46	26540	1086	Asia/Tokyo	Fudzi-Kavagutiko|Fudzikavaguchiko|Fudzikavagutiko|Fudzsikavagucsiko|Fujikavagutiko|fu ci ka wangu chi koa|fu shi he kou hu ding|hujikawaguchiko jeong
+7303471	Arashiyama		35.01481	135.67755	PPL	JP	22	50000	36	Asia/Tokyo	Arashijama|lan shan
+7451505	Aizu-misato Machi		37.40862	139.81317	PPL	JP	08	19014	389	Asia/Tokyo	Aizumisato|Aizumisato-machi|aidzumisatomachi|hui jin mei li ding
+7522199	Ikebukuro		35.73681	139.70711	PPLX	JP	40	19930	35	Asia/Tokyo	akh-bwkwrw|chi dai|ikebukulo|xi kea bu ku roa
+7522490	Roppongi		35.66322	139.73219	PPLX	JP	40	13417	46	Asia/Tokyo	liu ben mu
+8125829	Kamigyō-ku	Kamigyo-ku	35.02954	135.75666	PPLA3	JP	22	83000	61	Asia/Tokyo	
+8469284	Katsushika		35.73333	139.85	PPLA2	JP	40	453093	1	Asia/Tokyo	Kacushika|Katsushika City|Katsushika-ku|ge shi|ge shi qu
+8469285	Kita		35.75264	139.73348	PPLA2	JP	40	332140	17	Asia/Tokyo	Kita City|Kita-ku|bei|bei qu
+8469289	Ōta	Ota	35.56126	139.71605	PPLA2	JP	40	748081	12	Asia/Tokyo	Ota City|Ota-ku|da tian qu
+8570265	Shinden		35.99971	139.62486	PPL	JP	34	44841	18	Asia/Tokyo	Ina|shinden|xin tian
+8571652	Fuyugi		36.09644	139.74531	PPL	JP	14	8093	13	Asia/Tokyo	Goka|dong mu|fuyugi
+8572218	Washinomiya		36.09916	139.66041	PPL	JP	34	36544	11	Asia/Tokyo	jiu gong
+8572291	Sashiōgi	Sashiogi	35.9141	139.58046	PPL	JP	34	17101	19	Asia/Tokyo	sashiougi|zhi shan
+8572754	Nukui		35.74045	139.63136	PPLX	JP	40	19760	45	Asia/Tokyo	guan jing|nukui
+8572758	HIgashifushimi		35.72525	139.56031	PPL	JP	40	5187	57	Asia/Tokyo	dong fu jian|higashifushimi
+8572855	Sakai		35.70571	139.54381	PPLX	JP	40	15594	64	Asia/Tokyo	jing|sakai
+8572879	Ōizumi-gakuenchō	Oizumi-gakuencho	35.7653	139.58877	PPL	JP	40	34557	46	Asia/Tokyo	Oizumi-gakuen|da quan xue yuan ding|ooizumigakuenchou
+8572880	Ōizumimachi	Oizumimachi	35.76478	139.60216	PPL	JP	40	21916	41	Asia/Tokyo	da quan ding|ooizumimachi
+8572883	Hikarigaoka		35.75739	139.62727	PPLX	JP	40	26127	46	Asia/Tokyo	guangga qiu|hikarigaoka
+8572884	Heiwadai		35.75762	139.65984	PPL	JP	40	13768	37	Asia/Tokyo	heiwadai|ping he tai
+8572885	Hikawadai		35.75512	139.66758	PPL	JP	40	13410	36	Asia/Tokyo	bing chuan tai|hikawadai
+8572886	Sakuradai		35.74405	139.66071	PPLX	JP	40	25537	39	Asia/Tokyo	sakuradai|ying tai
+8572938	Sekimachi-minami		35.72138	139.58077	PPL	JP	40	16504	56	Asia/Tokyo	guan ding nan|sekimachiminami
+8572942	Funado		35.79406	139.68111	PPLX	JP	40	9612	7	Asia/Tokyo	funado|zhou du
+8572943	Shimura		35.77596	139.69037	PPL	JP	40	12853	26	Asia/Tokyo	shimura|zhi cun
+8572948	Akatsuka		35.77735	139.64376	PPLX	JP	40	32253	31	Asia/Tokyo	akatsuka|chi zhong
+8572949	Narimasu		35.78355	139.6323	PPL	JP	40	30203	29	Asia/Tokyo	cheng zeng|narimasu
+8572984	Takashimadaira		35.78611	139.66118	PPLX	JP	40	49646	14	Asia/Tokyo	gao dao ping|takashimadaira
+8572985	Hasune		35.78302	139.67556	PPLX	JP	40	18388	8	Asia/Tokyo	hasune|lian gen
+8572992	Ukima		35.791	139.69777	PPLX	JP	40	24024	6	Asia/Tokyo	fu jian|ukima
+8572994	Toshima		35.76126	139.74491	PPLX	JP	40	301599	8	Asia/Tokyo	Toshima City|li dao|toshima
+8573184	Nagasaki		35.72983	139.68857	PPLX	JP	40	18260	37	Asia/Tokyo	nagasaki|zhang qi
+8573188	Sugamo		35.73484	139.73326	PPLX	JP	40	18637	27	Asia/Tokyo	chao ya|sugamo
+8573477	Yotsuya		35.68972	139.71641	PPLX	JP	40	74800	36	Asia/Tokyo	si gu|sitsu gu|yotsuya
+8573523	Saginomiya		35.72446	139.63724	PPLX	JP	40	16593	41	Asia/Tokyo	lu gong|saginomiya
+8573526	Numabukuro		35.72174	139.66625	PPL	JP	40	13829	42	Asia/Tokyo	numabukuro|zhao dai
+8573531	Sasazuka		35.67552	139.6666	PPLX	JP	40	16792	47	Asia/Tokyo	sasadzuka|ti zhong
+8573533	Hatsudai		35.67729	139.68588	PPL	JP	40	8629	42	Asia/Tokyo	chu tai|hatsudai
+8573577	Kamiigusa		35.72262	139.60639	PPL	JP	40	15773	49	Asia/Tokyo	kamiigusa|shang jing cao
+8573717	Shimoigusa		35.72147	139.62196	PPL	JP	40	18269	44	Asia/Tokyo	shimoigusa|xia jing cao
+8573723	Eifuku		35.6755	139.63992	PPLX	JP	40	15709	46	Asia/Tokyo	eifuku|yong fu
+8576449	Wakabayashi		35.6464	139.65947	PPLX	JP	40	19686	33	Asia/Tokyo	ruo lin
+8576451	Gōtokuji	Gotokuji	35.65028	139.64727	PPLX	JP	40	6550	38	Asia/Tokyo	hao de si
+8576453	Yōga	Yoga	35.6253	139.63891	PPLX	JP	40	15817	51	Asia/Tokyo	yong he
+8576480	Nakanobu		35.60498	139.71011	PPLX	JP	40	15909	25	Asia/Tokyo	zhong yan
+8576482	Ebara		35.61298	139.70315	PPL	JP	40	21232	28	Asia/Tokyo	ren yuan
+8576501	Nakameguro		35.6389	139.70065	PPLX	JP	40	14934	17	Asia/Tokyo	zhong mu hei
+8576507	Ikegami		35.57667	139.70517	PPLX	JP	40	30959	8	Asia/Tokyo	chi shang
+8576625	Noborito		35.62203	139.56051	PPL	JP	19	25662	27	Asia/Tokyo	deng hu
+8576668	Yurigaoka		35.6047	139.51714	PPLX	JP	19	9832	91	Asia/Tokyo	bai he qiu
+8576683	Aobadai		35.54651	139.51723	PPLX	JP	19	39500	46	Asia/Tokyo	qing ye tai
+8604658	Fujimi		35.90087	138.25041	PPL	JP	26	14485	927	Asia/Tokyo	Fujimi-machi|fu shi jian ding
+8604660	Oshino		35.45938	138.85852	PPL	JP	46	9710	945	Asia/Tokyo	Oshino-mura|ren ye cun
+8630153	Hakuba		36.69818	137.86185	PPL	JP	26	9246	702	Asia/Tokyo	Khakuba|bai ma cun|hakuba chon
+8662902	Nakajima		36.46402	136.5871	PPL	JP	15	6135	63	Asia/Tokyo	Kawakita|zhong dao
+8672343	Koshi		36.90591	137.57129	PPL	JP	42	11081	94	Asia/Tokyo	Asahi|yue
+8675224	Kamitakeda		36.17605	137.87481	PPL	JP	26	8400	692	Asia/Tokyo	Yamagata|shang zhu tian
+8715035	Nakano		35.70449	139.66946	PPLA2	JP	40	344880	41	Asia/Tokyo	Kvartalo Nakano|Nakanas|Nakano City|Nakano-khu|Rajon Nakano|na ka noa|nakano|nakano gu|nakanw|nakanw  twkyw|zhong ye|zhong ye qu
+8716504	Sukekawa		38.75225	139.85962	PPL	JP	44	7601	11	Asia/Tokyo	Mikawa|zhu chuan
+8996511	Mizunashi		37.1824	139.80061	PPL	JP	08	14451	606	Asia/Tokyo	Minamiaizu|shui wu
+8997515	Yagoshima		37.26868	139.88718	PPL	JP	08	5264	487	Asia/Tokyo	Shimogo|mi wu dao
+9120296	Nakayama		36.6865	138.36841	PPL	JP	26	6617	566	Asia/Tokyo	Takayama|zhong shan
+9120324	Hirao		36.74655	138.41858	PPL	JP	26	11352	611	Asia/Tokyo	Yamanouchi|ping wen
+9127236	Morishita		36.61324	139.04959	PPL	JP	10	6953	337	Asia/Tokyo	Showa|sen xia
+9183312	Hirobaba		36.42308	138.96974	PPL	JP	10	14216	295	Asia/Tokyo	Shinto|guang ma chang|hirobaba
+9188982	Ōwa	Owa	36.19944	139.49465	PPL	JP	10	25522	22	Asia/Tokyo	Ora|da lun
+9190392	Ogura		36.4569	138.99513	PPL	JP	10	21792	243	Asia/Tokyo	Yoshioka|xiao cang
+9191293	Uetake		36.21442	139.09882	PPL	JP	34	13359	96	Asia/Tokyo	Kamikawa|zhi zhu
+9191703	Nagatoro		36.10311	139.10951	PPL	JP	34	6838	145	Asia/Tokyo	zhang jing
+9192643	Yamata		36.08171	139.37162	PPL	JP	34	19732	74	Asia/Tokyo	Namegawa|shan tian
+9192873	Ōgushi	Ogushi	36.02234	139.4664	PPL	JP	34	18192	15	Asia/Tokyo	Yoshimi|da chuan
+9865313	Iijima		36.09005	136.35994	PPL	JP	06	18965	51	Asia/Tokyo	Eiheiji|fan dao
+10409864	Kanaishima		35.34412	139.11749	PPL	JP	19	18329	60	Asia/Tokyo	Kaisei|jin jing dao
+10412940	Sakai		35.35323	139.21012	PPL	JP	19	9300	136	Asia/Tokyo	Nakai|jing
+10629856	Fujiyoshida		35.44032	138.79586	PPL	JP	46	48782	1055	Asia/Tokyo	Fudziesida|Fudzijosida|fu shi ji tian shi
+10630004	Shonai		38.84846	139.90308	PPL	JP	44	20940	7	Asia/Tokyo	SYO|Shonai-machi|zhuang nei ding
+10630180	Kiso		35.84036	137.69028	PPL	JP	26	10584	755	Asia/Tokyo	
+10642464	Nakatogari		35.13526	138.9028	PPL	JP	37	43336	53	Asia/Tokyo	Nagaizumi|zhong tu shou
+10642471	Fushimi		35.11426	138.89742	PPL	JP	37	31710	25	Asia/Tokyo	fu jian
+10645302	Kamizawa		35.10151	138.95398	PPL	JP	37	36794	28	Asia/Tokyo	Kannami|shang ze
+10797122	Yamanaka		35.42452	138.84208	PPL	JP	46	5179	1022	Asia/Tokyo	Yamanakako|shan zhong
+10862413	Suga-inadazutsumi		35.63498	139.53956	PPL	JP	19	5842	30	Asia/Tokyo	Inadazutsumi|jian dao tian di
+10862483	Azamino		35.5699	139.54482	PPL	JP	19	17682	54	Asia/Tokyo	azami ye
+10865202	Minami-ōi	Minami-oi	35.59283	139.73367	PPLX	JP	40	27201	8	Asia/Tokyo	Minamioi|nan da jing
+10865210	Togoshi		35.61143	139.71736	PPLX	JP	40	16740	27	Asia/Tokyo	hu yue
+10865212	Futaba		35.60463	139.72225	PPLX	JP	40	11771	23	Asia/Tokyo	er ye
+10865290	Azabu-jūban	Azabu-juban	35.65597	139.73534	PPL	JP	40	6394	19	Asia/Tokyo	Azabujuban|ma bu shi fan
+10865982	Waseda-tsurumakichō	Waseda-tsurumakicho	35.7068	139.7245	PPL	JP	40	5614	17	Asia/Tokyo	Waseda|zao dao tian he juan ding
+10865987	Shimo’ochiai	Shimo'ochiai	35.72018	139.702	PPL	JP	40	15583	37	Asia/Tokyo	Shimo-ochiai|Shimoochiai|xia luo he
+10866000	Ōtsuka	Otsuka	35.72403	139.72868	PPLX	JP	40	19081	31	Asia/Tokyo	da zhong
+10866024	Zōshigaya	Zoshigaya	35.71934	139.71839	PPLX	JP	40	9053	28	Asia/Tokyo	za siga gu
+10866030	Mejiro		35.7242	139.70358	PPL	JP	40	14182	39	Asia/Tokyo	mu bai
+10866099	Kaminakazato		35.74502	139.74951	PPL	JP	40	6587	28	Asia/Tokyo	shang zhong li
+10866150	Ōyama-higashichō	Oyama-higashicho	35.74968	139.70607	PPL	JP	40	5832	40	Asia/Tokyo	da shan dong ding
+10866151	Ōyama-kanaichō	Oyama-kanaicho	35.74686	139.70406	PPL	JP	40	5659	34	Asia/Tokyo	da shan jin jing ding
+10866160	Takanodai		35.74648	139.61411	PPL	JP	40	14697	45	Asia/Tokyo	gao ye tai
+10866168	Sekimachi-higashi		35.72568	139.58355	PPL	JP	40	5076	56	Asia/Tokyo	guan ding dong
+10866176	Asahigaoka		35.73458	139.67744	PPLX	JP	40	7259	39	Asia/Tokyo	xu qiu
+10866536	Igusa		35.72718	139.61758	PPLX	JP	40	17284	48	Asia/Tokyo	jing cao
+10866555	Asagayakita		35.71091	139.6372	PPLX	JP	40	24345	41	Asia/Tokyo	a zuo gu bei
+10866689	Yoyogi		35.67855	139.69146	PPLX	JP	40	24125	31	Asia/Tokyo	
+10866730	Ebisu		35.64595	139.7155	PPLX	JP	40	15112	29	Asia/Tokyo	hui bi shou
+10866743	Sendagaya		35.67784	139.70822	PPLX	JP	40	10546	35	Asia/Tokyo	qian tuoke gu
+10866749	Aobadai		35.65149	139.69301	PPLX	JP	40	8357	31	Asia/Tokyo	qing ye tai
+10866784	Jiyūgaoka	Jiyugaoka	35.61099	139.66782	PPLX	JP	40	7503	38	Asia/Tokyo	zi youga qiu
+10867078	Inokashira		35.69313	139.5834	PPLX	JP	40	15853	54	Asia/Tokyo	jingno tou
+10878299	Hibarigaoka		35.74524	139.53611	PPL	JP	40	8956	69	Asia/Tokyo	hibariga qiu
+10913416	Myōden	Myoden	35.69355	139.92902	PPLX	JP	04	14646	11	Asia/Tokyo	miao dian
+10913431	Baraki		35.69798	139.95117	PPL	JP	04	9991	1	Asia/Tokyo	baraki|yuan mu
+10918003	Funabori		35.6821	139.86641	PPLX	JP	40	26811	4	Asia/Tokyo	chuan ku
+10918009	Ichinoe		35.69137	139.88254	PPLX	JP	40	20927	4	Asia/Tokyo	yi zhi jiang
+10918027	Hirai		35.70768	139.8425	PPLX	JP	40	40373	7	Asia/Tokyo	ping jing
+10918042	Mizue		35.69441	139.89482	PPL	JP	40	10827	2	Asia/Tokyo	rui jiang
+10920829	Horikiri		35.74582	139.82737	PPLX	JP	40	28463	3	Asia/Tokyo	ku qie
+10922478	Oshiage		35.71119	139.81718	PPLX	JP	40	10513	4	Asia/Tokyo	ya shang
+10924870	Mabashi		35.81177	139.92074	PPL	JP	04	6894	10	Asia/Tokyo	ma qiao
+10926134	Minaminagareyama		35.8401	139.89864	PPL	JP	04	17064	4	Asia/Tokyo	nan liu shan
+10958441	Daiba		35.62772	139.77326	PPLX	JP	40	5530	23	Asia/Tokyo	tai chang
+10963038	Ōjima	Ojima	35.68917	139.83282	PPLX	JP	40	63254	7	Asia/Tokyo	da dao
+10963041	Sumiyoshi		35.68868	139.81471	PPL	JP	40	5055	7	Asia/Tokyo	zhu ji
+10966283	Asakusabashi		35.69982	139.7841	PPLX	JP	40	7672	12	Asia/Tokyo	qian cao qiao
+10967869	Senzoku		35.72205	139.79206	PPLX	JP	40	11193	14	Asia/Tokyo	qian shu
+10967873	Iriya		35.72104	139.78691	PPLX	JP	40	6226	10	Asia/Tokyo	ru gu
+10968247	Arakawa		35.73825	139.78047	PPLX	JP	40	216900	8	Asia/Tokyo	Arakava|Arakawa City|huang chuan|huang chuan qu
+10971146	Machiya		35.74804	139.78128	PPL	JP	40	29272	9	Asia/Tokyo	ding wu
+10971152	Nakazato		35.74223	139.75193	PPL	JP	40	7109	26	Asia/Tokyo	zhong li
+10971153	Sendagi		35.72812	139.76017	PPLX	JP	40	20906	31	Asia/Tokyo	qian tuo mu
+10971188	Yushima		35.70603	139.76699	PPLX	JP	40	9810	28	Asia/Tokyo	tang dao
+10979195	Matsubushi		35.91898	139.81128	PPL	JP	34	28787	6	Asia/Tokyo	Matsubushi-machi|song fu|song fu ding
+10985971	Gamō	Gamo	35.86514	139.80186	PPL	JP	34	9258	7	Asia/Tokyo	pu sheng
+10987573	Toneri		35.81087	139.7712	PPLX	JP	40	15547	5	Asia/Tokyo	she ren
+10987664	Ōgi	Ogi	35.76666	139.77137	PPL	JP	40	15733	6	Asia/Tokyo	shan
+10987749	Umejima		35.77561	139.79787	PPL	JP	40	12389	4	Asia/Tokyo	mei dao
+10987752	Takenotsuka		35.79357	139.7956	PPL	JP	40	18766	6	Asia/Tokyo	zhuno zhong
+10987759	Rokuchō	Rokucho	35.78341	139.81967	PPL	JP	40	6805	4	Asia/Tokyo	liu ding
+10987894	Aoi		35.77432	139.81654	PPL	JP	40	17422	2	Asia/Tokyo	qing jing
+10987897	Adachi		35.76318	139.80761	PPLX	JP	40	695043	5	Asia/Tokyo	Adachi City|zu li|zu li qu
+10988468	Kosuge		35.75351	139.82163	PPL	JP	40	12395	12	Asia/Tokyo	xiao jian
+11010183	Jūjō-nakahara	Jujo-nakahara	35.76811	139.71898	PPL	JP	40	6006	21	Asia/Tokyo	Jujo|shi tiao zhong yuan
+11010185	Kamiya		35.77031	139.73076	PPLX	JP	40	16109	6	Asia/Tokyo	shen gu
+11010212	Tokiwadai		35.76222	139.68689	PPLX	JP	40	12384	29	Asia/Tokyo	chang pan tai
+11010373	Noshio		35.77731	139.50328	PPL	JP	40	8236	52	Asia/Tokyo	ye yan
+11012851	Miyoshidai		35.83318	139.54437	PPL	JP	34	38434	26	Asia/Tokyo	Miyoshi|miyoshi tai
+11028127	Dōjō	Dojo	35.85612	139.61314	PPL	JP	34	5203	6	Asia/Tokyo	dao chang|doujou
+11029762	Buzō	Buzo	35.84083	139.6711	PPL	JP	34	14678	11	Asia/Tokyo	buzou|wen zang
+11059676	Sugita		35.37609	139.61713	PPL	JP	19	21318	24	Asia/Tokyo	shan tian|sugita
+11071717	Edogawe		35.69225	139.87308	PPLX	JP	40	697932	0	Asia/Tokyo	Edogave|Edogawa|Edogawa City|jiang hu chuan qu
+11079431	Motona		35.14834	139.83581	PPL	JP	04	6993	22	Asia/Tokyo	Kyonan|motona|yuan ming
+11081664	Minatomirai		35.45958	139.6303	PPL	JP	19	8975	3	Asia/Tokyo	minatomirai
+11082924	Shinkoyasu		35.4904	139.65501	PPL	JP	19	8227	18	Asia/Tokyo	shinkoyasu|xin zi an
+11154442	Tagami		37.71133	139.07215	PPL	JP	29	11481	7	Asia/Tokyo	Tagami-machi|tian shang|tian shang ding
+11205269	Minami-Alps		35.616	138.46344	PPLA2	JP	46	71618	298	Asia/Tokyo	nanarupusu
+11350714	Miyota		36.33656	138.51288	PPL	JP	26	15562	928	Asia/Tokyo	Miyota-machi|yu dai tian
+11397286	Nagawa		36.271	138.261	PPL	JP	26	6088	652	Asia/Tokyo	Nagawa-machi|zhang he ding
+11468429	Kuwana		35.05192	136.66958	PPLA2	JP	23	140051	8	Asia/Tokyo	Kuvana|sang ming|sang ming shi
+11524139	Hokuto		35.83458	138.39606	PPLA2	JP	46	46888	715	Asia/Tokyo	bei du|bei du shi
+11611221	Himi		36.84666	136.98355	PPLA2	JP	42	43995	5	Asia/Tokyo	bing jian|bing jian shi
+11611475	Yasu		35.10053	136.01778	PPLA2	JP	35	50695	87	Asia/Tokyo	ye zhou
+11611478	Yamato		35.47276	139.45101	PPLA2	JP	19	242065	53	Asia/Tokyo	Jamato|da he
+11611479	Yamanashi		35.67152	138.69827	PPLA2	JP	46	33435	321	Asia/Tokyo	shan li
+11611487	Tachikawa		35.7091	139.41891	PPLA2	JP	40	183581	93	Asia/Tokyo	Tachikava|li chuan
+11611609	Sagamihara		35.56707	139.24167	PPLA2	JP	19	720780	237	Asia/Tokyo	Sagamikhara|saghamyhara|xiang mo yuan
+11611613	Nagakute		35.17325	137.05667	PPLA2	JP	01	60162	85	Asia/Tokyo	zhang jiu shou
+11611617	Kunitachi		35.6833	139.43848	PPLA2	JP	40	77130	71	Asia/Tokyo	guo li
+11611626	Sakai		36.1473	136.19408	PPLA2	JP	06	92210	5	Asia/Tokyo	ban jing
+11611628	Higashikurume		35.75202	139.51169	PPLA2	JP	40	117020	61	Asia/Tokyo	Khigashikurume|dong jiu liu mi
+11611629	Hamura		35.76232	139.31952	PPLA2	JP	40	54622	154	Asia/Tokyo	yu cun
+11611632	Fuchū	Fuchu	35.67452	139.48216	PPLA2	JP	40	262790	59	Asia/Tokyo	fu zhong
+11611642	Ayase		35.43515	139.4256	PPLA2	JP	19	83913	39	Asia/Tokyo	ling lai
+11611659	Ama		35.18307	136.7997	PPLA2	JP	01	86126	0	Asia/Tokyo	ama
+11611930	Kodaira		35.72603	139.48508	PPLA2	JP	40	198739	79	Asia/Tokyo	xiao ping
+11611937	Hida		36.24483	137.17323	PPLA2	JP	09	22538	486	Asia/Tokyo	fei tuo
+11611938	Kiyose		35.77952	139.53014	PPLA2	JP	40	76208	53	Asia/Tokyo	qing lai
+11611940	Yatomi		35.1053	136.73378	PPLA2	JP	01	43025	0	Asia/Tokyo	mi fu
+11612329	Tsuru		35.54731	138.90959	PPLA2	JP	46	31016	596	Asia/Tokyo	dou liu
+11612336	Kai		35.68463	138.50979	PPLA2	JP	46	75313	340	Asia/Tokyo	jia fei
+11612337	Sakura		36.72072	139.98779	PPLA2	JP	38	44712	190	Asia/Tokyo	sakura
+11612339	Warabi		35.82188	139.68545	PPLA2	JP	34	75614	9	Asia/Tokyo	jue
+11612340	Miyoshi		35.08971	137.08998	PPLA2	JP	01	61952	59	Asia/Tokyo	miyoshi
+11612343	Akiruno		35.72854	139.2318	PPLA2	JP	40	81912	163	Asia/Tokyo	akiru ye
+11612454	Minamibōsō	Minamiboso	35.03126	139.92651	PPLA2	JP	04	35831	66	Asia/Tokyo	nan fang zong
+11612457	Echizen		35.88571	136.17073	PPLA2	JP	06	83078	40	Asia/Tokyo	yue qian
+11612473	Mizuho		35.3943	136.66898	PPLA2	JP	09	56388	7	Asia/Tokyo	rui sui
+11612482	Tanba		35.16034	135.03914	PPLA2	JP	13	62152	91	Asia/Tokyo	dan bo
+11612537	Tōkai	Tokai	35.02269	136.90887	PPLA2	JP	01	113787	7	Asia/Tokyo	dong hai
+11612557	Kyōtango	Kyotango	35.60623	135.04429	PPLA2	JP	22	50860	61	Asia/Tokyo	jing dan hou
+11612558	Nantan		35.1098	135.49164	PPLA2	JP	22	31629	248	Asia/Tokyo	nan dan
+11612578	Inagi		35.63295	139.49967	PPLA2	JP	40	93151	96	Asia/Tokyo	dao cheng
+11612579	Koganei		35.70014	139.51109	PPLA2	JP	40	126074	80	Asia/Tokyo	xiao jin jing
+11612580	Komae		35.63424	139.57546	PPLA2	JP	40	84772	28	Asia/Tokyo	bo jiang
+11612585	Chūō	Chuo	35.59465	138.50275	PPLA2	JP	46	31216	249	Asia/Tokyo	zhong yang qu
+11612588	Fuefuki		35.63526	138.63853	PPLA2	JP	46	69463	268	Asia/Tokyo	di chui
+11612589	Kōshū	Koshu	35.72422	138.77106	PPLA2	JP	46	31526	635	Asia/Tokyo	jia zhou
+11749713	Chiyoda		35.68449	139.75056	PPLX	JP	40	66680	28	Asia/Tokyo	Chiyoda City|qian dai tian qu
+11776849	Yabe		35.57203	139.38638	PPLX	JP	19	11590	119	Asia/Tokyo	shi bu
+11776907	Nogi		36.22787	139.73446	PPLX	JP	38	24913	23	Asia/Tokyo	ye mu
+11776913	Yokoze		35.9845	139.0946	PPLX	JP	34	7979	247	Asia/Tokyo	heng lai
+11776961	Yamabuki		35.57652	137.90026	PPL	JP	26	12811	453	Asia/Tokyo	Takamori|shan chui
+11776964	Kamikatagiri		35.61555	137.90236	PPL	JP	26	12530	615	Asia/Tokyo	Matsukawa|shang pian tong
+11777002	Tanokuchi		35.0554	138.09677	PPL	JP	37	6206	248	Asia/Tokyo	Kawanehon|tian ye kou
+11777018	Haruta		35.1422	136.8121	PPLX	JP	01	32399	-1	Asia/Tokyo	chun tian
+11777028	Sakae		35.17045	136.90753	PPLX	JP	01	10629	12	Asia/Tokyo	rong
+11790342	Setagaya		35.64188	139.64715	PPLX	JP	40	940071	44	Asia/Tokyo	Setagaja|Setagaya City|shi tian gu|shi tian gu qu
+11790353	Shinjuku		35.69115	139.70854	PPLX	JP	40	349385	47	Asia/Tokyo	Shinjuku City|xin su|xin su qu
+11790365	Nezu		35.71886	139.76467	PPLX	JP	40	6519	10	Asia/Tokyo	gen jin
+11790367	Akihabara		35.69848	139.77253	PPLX	JP	40	77200	13	Asia/Tokyo	qiu ye yuan
+11790369	Taito		35.70749	139.7788	PPLX	JP	40	211444	21	Asia/Tokyo	Taito City|tai dong|tai dong qu
+11790374	Meguro		35.6322	139.70174	PPLX	JP	40	288088	29	Asia/Tokyo	Meguro City|mu hei|mu hei qu
+11790488	Minamino		35.62594	139.31956	PPLX	JP	40	9513	162	Asia/Tokyo	minami ye
+11790632	Bunkyo		35.5331	139.4217	PPLX	JP	19	240069	99	Asia/Tokyo	Bunkjo|Bunkyo City|Bunkyo-ku|wen jing
+11807473	Rinkan		35.49836	139.44886	PPLX	JP	19	6453	81	Asia/Tokyo	lin jian
+11808021	Shibuya		35.6589	139.70665	PPLX	JP	40	230609	77	Asia/Tokyo	Shibuja|Shibuya City|se gu|se gu qu
+11809254	Miyashiro		36.02229	139.72951	PPLX	JP	34	34147	10	Asia/Tokyo	gong dai
+11809256	Nishitokorozawa		35.78931	139.45854	PPLX	JP	34	5686	82	Asia/Tokyo	xi suo ze
+11837657	Ichikawa		35.73413	139.9065	PPLX	JP	04	496676	9	Asia/Tokyo	Ichikava|ayshykawa|shi chuan
+11837950	Agano		37.83605	139.22332	PPLA2	JP	29	40696	7	Asia/Tokyo	a he ye
+13118912	Ranzan		36.05528	139.31503	PPLA3	JP	34	17889	74	Asia/Tokyo	lan shan|lan shan ting
+13132738	Toyoyama		35.25048	136.91201	PPL	JP	01	15613	17	Asia/Tokyo	
+13132739	Ōguchi	Oguchi	35.34146	136.91108	PPL	JP	01	24305	41	Asia/Tokyo	
+13132740	Fusō	Fuso	35.35782	136.90983	PPL	JP	01	34133	46	Asia/Tokyo	
+13132743	Ōharu	Oharu	35.17457	136.82014	PPL	JP	01	32399	7	Asia/Tokyo	
+13132758	Tomika		35.48488	136.97983	PPL	JP	09	5626	85	Asia/Tokyo	
+13132759	Sakahogi		35.42666	136.98546	PPL	JP	09	8071	96	Asia/Tokyo	
+13132760	Wanouchi		35.28511	136.63744	PPL	JP	09	9654	11	Asia/Tokyo	
+13132761	Anpachi		35.33539	136.66541	PPL	JP	09	14355	13	Asia/Tokyo	
+13132762	Ginan		35.38834	136.78483	PPL	JP	09	25881	19	Asia/Tokyo	
+13132763	Itakura		36.22295	139.61027	PPL	JP	10	14083	15	Asia/Tokyo	
+13132798	Tamba-Sasayama		35.07318	135.21781	PPL	JP	13	39611	210	Asia/Tokyo	dan bo xiao shan shi
+13132799	Tamba		35.17483	135.03101	PPL	JP	13	61471	97	Asia/Tokyo	dan bo shi
+13132800	Yachiyo		36.18229	139.89096	PPL	JP	14	21026	20	Asia/Tokyo	ba qian dai ting
+13156691	Hōdatsushimizu	Hodatsushimizu	36.86278	136.79753	PPL	JP	15	12121	43	Asia/Tokyo	bao da zhi shui ting
+13156697	Kyōtamba	Kyotamba	35.16436	135.42305	PPL	JP	22	12907	200	Asia/Tokyo	jing dan bo ting
+13156698	Asahi		35.03421	136.66436	PPL	JP	23	11021	45	Asia/Tokyo	chao ri ting
+13156699	Tōin	Toin	35.09466	136.60062	PPL	JP	23	25784	99	Asia/Tokyo	dong yuan ting
+13156705	Minamiminowa		35.87291	137.97503	PPL	JP	26	15797	672	Asia/Tokyo	nan ji lun cun
+13156709	Hatoyama		35.98146	139.33411	PPL	JP	34	13560	49	Asia/Tokyo	jiu shan ting
+13156710	Kōra	Kora	35.20411	136.2612	PPL	JP	35	6362	154	Asia/Tokyo	jia liang ting
+13156711	Toyosato		35.20034	136.22989	PPL	JP	35	7132	115	Asia/Tokyo	li xiang ting
+13156712	Ryūō	Ryuo	35.0608	136.12453	PPL	JP	35	11789	137	Asia/Tokyo	long wang ting
+13156738	Shōwa	Showa	35.62792	138.53514	PPL	JP	46	20909	272	Asia/Tokyo	zhao he ting
+13156739	Minamiarupusu		35.60855	138.46473	PPL	JP	46	69459	297	Asia/Tokyo	nanarupusu shi
+13192008	Akitsu		35.77419	139.49052	PPLX	JP	40	17695	61	Asia/Tokyo	Akitsucho|qiu jin|qiu jin ting
+13353695	Chūō	Chuo	35.67004	139.77544	PPLA2	JP	40	169179	1	Asia/Tokyo	Chuo City|zhong yang qu
+13353696	Minato City		35.6581	139.7515	PPLA2	JP	40	260486	11	Asia/Tokyo	Minato|gang qu
+13665338	Asahi		36.94611	137.56	PPLL	JP	42	9380	58	Asia/Tokyo	

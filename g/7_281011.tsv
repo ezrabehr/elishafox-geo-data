@@ -1,0 +1,974 @@
+JP	028-0301	Miyamoricho Kamimiyamori	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0302	Miyamoricho Kamimasuzawa	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0303	Miyamoricho Shimomasuzawa	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0304	Miyamoricho Shimomiyamori	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0305	Miyamoricho Tassobe	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0392	遠野市　宮守総合支所	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0481	Otomocho	Iwate Ken	16	Tono Shi	39.2505	141.4396	
+JP	028-0500	Tono Shi	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0501	Aozasacho Nukamae	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0502	Aozasacho Nakazawa	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0503	Aozasacho Aozasa	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0511	Uguisuzakicho	Iwate Ken	16	Tono Shi	39.3296	141.5494	
+JP	028-0512	Higashikamikumicho	Iwate Ken	16	Tono Shi	39.3317	141.5402	
+JP	028-0513	Higashikokucho	Iwate Ken	16	Tono Shi	39.3292	141.539	
+JP	028-0514	Tonocho	Iwate Ken	16	Tono Shi	39.3096	141.5294	
+JP	028-0515	Higashidatecho	Iwate Ken	16	Tono Shi	39.326	141.5317	
+JP	028-0516	Kokucho	Iwate Ken	16	Tono Shi	39.3297	141.5348	
+JP	028-0517	Kamikumicho	Iwate Ken	16	Tono Shi	39.3329	141.5371	
+JP	028-0521	Zaimokucho	Iwate Ken	16	Tono Shi	39.3337	141.5316	
+JP	028-0522	Shinkokucho	Iwate Ken	16	Tono Shi	39.3319	141.5309	
+JP	028-0523	Chuodori	Iwate Ken	16	Tono Shi	39.33	141.5295	
+JP	028-0524	Shimmachi	Iwate Ken	16	Tono Shi	39.3296	141.5254	
+JP	028-0525	Muikamachi	Iwate Ken	16	Tono Shi	39.3282	141.5223	
+JP	028-0526	Shimokumicho	Iwate Ken	16	Tono Shi	39.3267	141.5175	
+JP	028-0527	Daikucho	Iwate Ken	16	Tono Shi	39.3325	141.5246	
+JP	028-0531	Ayaoricho Nissato	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0532	Ayaoricho Shimoayaori	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0533	Ayaoricho Kamiayaori	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0534	Ayaoricho Misazaki	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0541	Matsuzakicho Shiraiwa	Iwate Ken	16	Tono Shi	39.3372	141.5272	
+JP	028-0542	Hayasecho	Iwate Ken	16	Tono Shi	39.3372	141.5272	
+JP	028-0543	Matsuzakicho Kokoji	Iwate Ken	16	Tono Shi	39.3372	141.5272	
+JP	028-0544	Matsuzakicho Matsuzaki	Iwate Ken	16	Tono Shi	39.3372	141.5272	
+JP	028-0545	Matsuzakicho Komagi	Iwate Ken	16	Tono Shi	39.3372	141.5272	
+JP	028-0551	Tsuchibuchicho Tochinai	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0552	Tsuchibuchicho Yamaguchi	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0553	Tsuchibuchicho Kashiwazaki	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0554	Tsuchibuchicho Iitoyo	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0555	Tsuchibuchicho Tsuchibuchi	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0592	Chuodori	Iwate Ken	16	Tono Shi	39.3307	141.5316	
+JP	028-0661	Tsukimoshicho Kamitsukimoshi	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0662	Tsukimoshicho Aodai	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0663	Tsukimoshicho Shimotsukimoshi	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0664	Tsukimoshicho Tozenji	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0771	Kamigocho Sahinai	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0772	Kamigocho Hosogoe	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0773	Kamigocho Hiranohara	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0774	Kamigocho Rainai	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0775	Kamigocho Hirakura	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-0776	Kamigocho Itazawa	Iwate Ken	16	Tono Shi	39.7605	141.6445	
+JP	028-3316	Sahinai	Iwate Ken	16	Shiwa Gun 	39.5101	141.252	4
+JP	028-3532	Funakubo	Iwate Ken	16	Shiwa Gun 	39.565	141.256	
+JP	022-0000	Ofunato Shi	Iwate Ken	16	Ofunato Shi	39.0805	141.7066	
+JP	022-0001	Massakicho	Iwate Ken	16	Ofunato Shi	39.0146	141.7077	
+JP	022-0002	Ofunatocho	Iwate Ken	16	Ofunato Shi	39.0532	141.7013	
+JP	022-0003	Sakaricho	Iwate Ken	16	Ofunato Shi	39.0784	141.7021	
+JP	022-0004	Ikawacho	Iwate Ken	16	Ofunato Shi	39.0838	141.6573	
+JP	022-0005	Hikoroichicho	Iwate Ken	16	Ofunato Shi	39.1491	141.6824	
+JP	022-0006	Takkoncho	Iwate Ken	16	Ofunato Shi	39.1267	141.7431	
+JP	022-0007	Akasakicho	Iwate Ken	16	Ofunato Shi	39.0577	141.7526	
+JP	022-0101	Sanrikucho Okirai	Iwate Ken	16	Ofunato Shi	39.0805	141.7066	
+JP	022-0102	Sanrikucho Yoshihama	Iwate Ken	16	Ofunato Shi	39.0805	141.7066	
+JP	022-0211	Sanrikucho Ryori	Iwate Ken	16	Ofunato Shi	39.0805	141.7066	
+JP	022-8501	Sakaricho	Iwate Ken	16	Ofunato Shi	39.0667	141.7167	
+JP	022-8502	Ikawacho	Iwate Ken	16	Ofunato Shi	39.0667	141.7167	
+JP	022-8503	Ofunatocho	Iwate Ken	16	Ofunato Shi	39.0667	141.7167	
+JP	022-8504	Sakaricho	Iwate Ken	16	Ofunato Shi	39.0667	141.7167	
+JP	022-8505	Ofunatocho	Iwate Ken	16	Ofunato Shi	39.0667	141.7167	
+JP	022-8507	Ofunatocho	Iwate Ken	16	Ofunato Shi	39.0667	141.7167	
+JP	022-8508	Akasakimachi	Iwate Ken	16	Ofunato Shi	39.0667	141.7167	
+JP	022-8512	Ofunatocho	Iwate Ken	16	Ofunato Shi	39.0667	141.7167	
+JP	022-8602	Ofunatocho	Iwate Ken	16	Ofunato Shi	39.0667	141.7167	
+JP	020-0311	Yanagawa	Iwate Ken	16	Morioka Shi	39.6708	141.3151	
+JP	020-0312	Isagozawa	Iwate Ken	16	Morioka Shi	39.5979	141.3549	
+JP	020-0313	Nedamo	Iwate Ken	16	Morioka Shi	39.6292	141.2963	
+JP	020-0404	Ogayu	Iwate Ken	16	Morioka Shi	39.6132	141.2589	
+JP	020-0801	Asagishi	Iwate Ken	16	Morioka Shi	39.7371	141.28	
+JP	020-0803	Shinjo	Iwate Ken	16	Morioka Shi	39.704	141.3292	
+JP	020-8501	Atagoshita	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8502	Sambonyanagi	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8504	Honchodori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8505	Uchimaru	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8507	Shimizucho	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8508	Chuodori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8510	Sannomachi	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8511	Matsuocho	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8512	Uchimaru	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8513	Nakanohashidori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8515	Ueta	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8518	Moriokaekimaedori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8520	Uchimaru	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8521	Koyamachi	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8522	Moriokaekinishitori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8523	Moriokaekinishitori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8525	Uchimaru	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8526	Koyamachi	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8527	Koyamachi	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8530	Uchimaru	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8531	Wakasonocho	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8532	Tsushida	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8533	Moriokaekimaedori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8538	東北農政局　盛岡地域センター	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8540	Uchimaru	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8543	Ueta	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8544	Matsuocho	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8550	Ueta	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8551	Ueta	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8553	Nakanohashidori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8555	Ueta	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8557	Nakanohashidori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8558	Chuodori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8560	Sambonyanagi	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8561	Minamiodori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8566	Shikecho	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8567	Haba	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8570	Uchimaru	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8573	Nakanohashidori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8575	Moriokaekinishitori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8577	Iiokashinden	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8580	Kaiumbashidori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8584	Saien	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8585	Kitaiioka	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8586	Nagatacho	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8588	Motomiya	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8601	Nagatacho	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8602	Odori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8605	Odori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8606	Uchimaru	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8610	Saien	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8620	Chuodori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8622	Uchimaru	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8633	Motomiya	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8641	Nakanohashidori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8650	Uchimaru	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8655	Saien	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8666	Chuodori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8667	Yuzawa	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8672	Ryutsusentakita	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8677	Honchodori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8688	Chuodori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	020-8794	Chuodori	Iwate Ken	16	Morioka Shi	39.7455	141.2692	
+JP	028-2711	Yabukawa	Iwate Ken	16	Morioka Shi	39.8181	141.3907	
+JP	028-4124	Tamayamababa	Iwate Ken	16	Morioka Shi	39.8606	141.2513	
+JP	027-0000	Miyako Shi	Iwate Ken	16	Miyako Shi	39.6467	141.9679	
+JP	027-0001	Hitachihamacho	Iwate Ken	16	Miyako Shi	39.6478	141.9761	
+JP	027-0002	Yamanecho	Iwate Ken	16	Miyako Shi	39.6485	141.9701	
+JP	027-0003	Minatomachi	Iwate Ken	16	Miyako Shi	39.6469	141.9693	
+JP	027-0004	Rinkodori	Iwate Ken	16	Miyako Shi	39.6406	141.9682	
+JP	027-0005	Koganji	Iwate Ken	16	Miyako Shi	39.6412	141.9647	
+JP	027-0006	Kuwagasaki	Iwate Ken	16	Miyako Shi	39.6467	141.9679	
+JP	027-0007	Hikagecho	Iwate Ken	16	Miyako Shi	39.6497	141.9607	
+JP	027-0008	Kumanocho	Iwate Ken	16	Miyako Shi	39.6518	141.9643	
+JP	027-0009	Takonohamacho	Iwate Ken	16	Miyako Shi	39.6496	141.9687	
+JP	027-0021	Fujiwarakamimachi	Iwate Ken	16	Miyako Shi	39.6347	141.9568	
+JP	027-0021	Fujiwara	Iwate Ken	16	Miyako Shi	39.6347	141.9568	
+JP	027-0022	Sokei Ishizaki	Iwate Ken	16	Miyako Shi	39.6261	141.9592	
+JP	027-0023	Sokei Oki	Iwate Ken	16	Miyako Shi	39.6261	141.9592	
+JP	027-0024	Sokei	Iwate Ken	16	Miyako Shi	39.6291	141.9523	
+JP	027-0025	Mita	Iwate Ken	16	Miyako Shi	39.6244	141.9553	
+JP	027-0026	Wamura	Iwate Ken	16	Miyako Shi	39.6278	141.9581	
+JP	027-0027	Sokei Nishi	Iwate Ken	16	Miyako Shi	39.6261	141.9592	
+JP	027-0028	Kambayashi	Iwate Ken	16	Miyako Shi	39.6193	141.9635	
+JP	027-0029	Fujinokawa	Iwate Ken	16	Miyako Shi	39.6141	141.959	
+JP	027-0031	Yagisawa	Iwate Ken	16	Miyako Shi	39.6067	141.9293	
+JP	027-0032	Takahama	Iwate Ken	16	Miyako Shi	39.6074	141.9461	
+JP	027-0033	Kanehama	Iwate Ken	16	Miyako Shi	39.5957	141.9394	
+JP	027-0034	Nagasawa	Iwate Ken	16	Miyako Shi	39.5759	141.8409	
+JP	027-0035	Hanawa	Iwate Ken	16	Miyako Shi	39.6012	141.9091	
+JP	027-0036	Takusari	Iwate Ken	16	Miyako Shi	39.6236	141.8977	
+JP	027-0037	Matsuyama	Iwate Ken	16	Miyako Shi	39.6196	141.9148	
+JP	027-0038	Koyamada	Iwate Ken	16	Miyako Shi	39.6287	141.9356	
+JP	027-0039	Kanan	Iwate Ken	16	Miyako Shi	39.6212	141.9515	
+JP	027-0041	Nishigaoka	Iwate Ken	16	Miyako Shi	39.6345	141.917	
+JP	027-0042	Kandazawacho	Iwate Ken	16	Miyako Shi	39.6359	141.9186	
+JP	027-0043	Sentokumachi	Iwate Ken	16	Miyako Shi	39.6363	141.923	
+JP	027-0044	Kampana	Iwate Ken	16	Miyako Shi	39.6319	141.9125	
+JP	027-0045	Roki	Iwate Ken	16	Miyako Shi	39.615	141.8568	
+JP	027-0046	Kebaraichi	Iwate Ken	16	Miyako Shi	39.6374	141.8584	
+JP	027-0047	Neichi	Iwate Ken	16	Miyako Shi	39.6378	141.8833	
+JP	027-0048	Itaya	Iwate Ken	16	Miyako Shi	39.6349	141.9149	
+JP	027-0051	Minamimachi	Iwate Ken	16	Miyako Shi	39.6379	141.9506	
+JP	027-0052	Miyamachi	Iwate Ken	16	Miyako Shi	39.6391	141.9415	
+JP	027-0053	Nagamachi	Iwate Ken	16	Miyako Shi	39.635	141.9249	
+JP	027-0054	Ota	Iwate Ken	16	Miyako Shi	39.6389	141.9264	
+JP	027-0055	Nagane	Iwate Ken	16	Miyako Shi	39.6414	141.9306	
+JP	027-0056	Chikanai	Iwate Ken	16	Miyako Shi	39.6596	141.9068	
+JP	027-0058	Sentoku	Iwate Ken	16	Miyako Shi	39.6491	141.8811	
+JP	027-0061	Nishimachi	Iwate Ken	16	Miyako Shi	39.6468	141.9432	
+JP	027-0062	Izumicho	Iwate Ken	16	Miyako Shi	39.6444	141.9378	
+JP	027-0063	Yamaguchi	Iwate Ken	16	Miyako Shi	39.6618	141.9399	
+JP	027-0064	Miyazono	Iwate Ken	16	Miyako Shi	39.665	141.9336	
+JP	027-0065	Kuromoricho	Iwate Ken	16	Miyako Shi	39.6516	141.9404	
+JP	027-0066	Tanokami	Iwate Ken	16	Miyako Shi	39.6471	141.9387	
+JP	027-0067	Tashiro	Iwate Ken	16	Miyako Shi	39.7065	141.8515	
+JP	027-0071	Kozawa	Iwate Ken	16	Miyako Shi	39.6496	141.946	
+JP	027-0072	Satsukicho	Iwate Ken	16	Miyako Shi	39.6476	141.9461	
+JP	027-0073	Midorigaoka	Iwate Ken	16	Miyako Shi	39.6445	141.945	
+JP	027-0074	Hokuda	Iwate Ken	16	Miyako Shi	39.6437	141.9479	
+JP	027-0075	Wamimachi	Iwate Ken	16	Miyako Shi	39.6436	141.9453	
+JP	027-0076	Sakaecho	Iwate Ken	16	Miyako Shi	39.6413	141.9453	
+JP	027-0077	Tateaicho	Iwate Ken	16	Miyako Shi	39.6416	141.94	
+JP	027-0078	Kamozakicho	Iwate Ken	16	Miyako Shi	39.6437	141.9417	
+JP	027-0081	Shinkawacho	Iwate Ken	16	Miyako Shi	39.6414	141.9562	
+JP	027-0082	Mukaimachi	Iwate Ken	16	Miyako Shi	39.6405	141.954	
+JP	027-0083	Odori	Iwate Ken	16	Miyako Shi	39.6406	141.9509	
+JP	027-0084	Suehirocho	Iwate Ken	16	Miyako Shi	39.6419	141.9491	
+JP	027-0085	Kurotamachi	Iwate Ken	16	Miyako Shi	39.643	141.9507	
+JP	027-0086	Aramachi	Iwate Ken	16	Miyako Shi	39.6429	141.9528	
+JP	027-0087	Yokomachi	Iwate Ken	16	Miyako Shi	39.6461	141.9527	
+JP	027-0088	Sawada	Iwate Ken	16	Miyako Shi	39.6463	141.9561	
+JP	027-0089	Motomachi	Iwate Ken	16	Miyako Shi	39.6433	141.9561	
+JP	027-0091	Tsukiji	Iwate Ken	16	Miyako Shi	39.6421	141.9597	
+JP	027-0092	Atago	Iwate Ken	16	Miyako Shi	39.6435	141.9618	
+JP	027-0093	Nakasatodanchi	Iwate Ken	16	Miyako Shi	39.6473	141.9606	
+JP	027-0094	Hinodecho	Iwate Ken	16	Miyako Shi	39.6514	141.9539	
+JP	027-0095	Sabara	Iwate Ken	16	Miyako Shi	39.6561	141.956	
+JP	027-0096	Sakikuwagasaki	Iwate Ken	16	Miyako Shi	39.6483	141.959	
+JP	027-0097	Sakiyama	Iwate Ken	16	Miyako Shi	39.691	141.939	
+JP	027-0111	Omoe	Iwate Ken	16	Miyako Shi	39.5451	142.0143	
+JP	027-0112	Otobe	Iwate Ken	16	Miyako Shi	39.5915	142.0027	
+JP	027-0201	Shirahama	Iwate Ken	16	Miyako Shi	39.6081	141.9903	
+JP	027-0202	Akamae	Iwate Ken	16	Miyako Shi	39.5841	141.9713	
+JP	027-0203	Tsugaruishi	Iwate Ken	16	Miyako Shi	39.5673	141.9315	
+JP	027-0301	Taro Tategamori	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0302	Taro Tanaka	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0303	Taro Tanosawa	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0304	Taro Kerasu	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0305	Taro Ariya	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0306	Taro Kawamukai	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0307	Taro	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0311	Taro Wano	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0312	Taro Koshida	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0313	Taro Shundatsu	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0321	Taro Otobe	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0322	Taro Aozari	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0323	Taro Nohara	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0324	Taro Mukaiyama	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0325	Taro Sanno	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0331	Taro Nishimukaiyama	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0332	Taro Kashinai	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0333	Taro Furuta	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0341	Taro Yorochi	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0342	Taro Kodashiro	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0343	Taro Kamikodashiro	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0344	Taro Tatsunokuchi	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0345	Taro Shinokura	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0346	Taro Nanataki	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0347	Taro Sasamitaira	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0351	Taro Kobayashi	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0352	Taro Yahatasuijin	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0353	Taro Wamaki	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0354	Taro Morisaki	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0355	Taro Suemae	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0356	Taro Wayama	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0357	Taro Mukaikuwahata	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0358	Taro Tatekoshi	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0359	Taro Aokura	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0361	Taro Koborinai	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0362	Taro Koborinaiminami	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0363	Taro Nagabatake	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0364	Taro Shinden	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0365	Taro Takinosawa	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0366	Taro Nittadaira	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0367	Taro Suzukosawa	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0371	Taro Mizusawa	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0372	Taro Mizusawaminami	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0373	Taro Mukaishinden	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0374	Taro Aonotakikita	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0375	Taro Aonotaki	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0376	Taro Aonotakiminami	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0377	Taro Omotsubekita	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0378	Taro Omotsube	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0379	Taro Otobeno	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0381	Taro Hoshiyama	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0382	Taro Katamaki	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0383	Taro Kamisettai	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0384	Taro Settai	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0385	Taro Shimosettai	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0386	Taro Kurumihata	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0387	Taro Hata	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-0388	Taro Kamioki	Iwate Ken	16	Miyako Shi	39.6663	141.9248	
+JP	027-8501	Shinkawacho	Iwate Ken	16	Miyako Shi	39.6572	141.8514	
+JP	027-8502	岩手県立　宮古病院	Iwate Ken	16	Miyako Shi	39.6572	141.8514	
+JP	027-8503	Ota	Iwate Ken	16	Miyako Shi	39.6572	141.8514	
+JP	028-2101	Moichi	Iwate Ken	16	Miyako Shi	39.624	141.7915	
+JP	028-2102	Hikime	Iwate Ken	16	Miyako Shi	39.6493	141.8223	
+JP	028-2103	Haratai	Iwate Ken	16	Miyako Shi	39.5801	141.7689	
+JP	028-2104	Kariya	Iwate Ken	16	Miyako Shi	39.6631	141.7249	
+JP	028-2105	Wainai	Iwate Ken	16	Miyako Shi	39.7149	141.6868	
+JP	028-2301	Futta	Iwate Ken	16	Miyako Shi	39.5885	141.7287	
+JP	028-2302	Kawai(Sonota)	Iwate Ken	16	Miyako Shi	39.594	141.6832	
+JP	028-2303	Katasu	Iwate Ken	16	Miyako Shi	39.5996	141.6377	
+JP	028-2304	Hakoishi(Sonota)	Iwate Ken	16	Miyako Shi	39.594	141.6832	
+JP	028-2402	Kawai(Dai9-Chiwari-Dai11-Chiwari)	Iwate Ken	16	Miyako Shi	39.5138	141.6498	
+JP	028-2421	Etsunagi	Iwate Ken	16	Miyako Shi	39.5386	141.6423	
+JP	028-2422	Oguni	Iwate Ken	16	Miyako Shi	39.4891	141.6574	
+JP	028-2504	Hakoishi(Dai2-Chiwari<70-136>-Dai4-	Iwate Ken	16	Miyako Shi	39.6415	141.5955	
+JP	028-2511	Natsuya	Iwate Ken	16	Miyako Shi	39.6695	141.6131	
+JP	028-2512	Suzukuna	Iwate Ken	16	Miyako Shi	39.612	141.5905	
+JP	028-2513	Kawauchi	Iwate Ken	16	Miyako Shi	39.6431	141.5828	
+JP	028-2631	Kuzakai	Iwate Ken	16	Miyako Shi	39.6204	141.4996	
+JP	028-2632	Kadoma	Iwate Ken	16	Miyako Shi	39.6129	141.4839	
+JP	028-2633	Hiratsuto	Iwate Ken	16	Miyako Shi	39.6278	141.5154	
+JP	029-2300	Sumita Cho	Iwate Ken	16	Kesen Gun 	39.1518	141.5129	
+JP	029-2311	Setamai	Iwate Ken	16	Kesen Gun 	39.1518	141.5129	4
+JP	029-2396	Setamai	Iwate Ken	16	Kesen Gun 	39.1518	141.5129	
+JP	029-2501	Kamiarisu	Iwate Ken	16	Kesen Gun 	39.2189	141.6315	4
+JP	029-2502	Shimoarisu	Iwate Ken	16	Kesen Gun 	39.2081	141.5226	
+JP	028-1100	Otsuchi Cho	Iwate Ken	16	Kamihei Gun 	39.3615	141.9297	
+JP	028-1101	Kirikiri	Iwate Ken	16	Kamihei Gun 	39.3867	141.928	4
+JP	028-1102	Akahama	Iwate Ken	16	Kamihei Gun 	39.3546	141.9324	
+JP	028-1103	Minatomachi	Iwate Ken	16	Kamihei Gun 	39.3561	141.9155	
+JP	028-1104	Shimminatomachi	Iwate Ken	16	Kamihei Gun 	39.358	141.9132	
+JP	028-1105	Ando	Iwate Ken	16	Kamihei Gun 	39.3602	141.9157	
+JP	028-1111	Shincho	Iwate Ken	16	Kamihei Gun 	39.3615	141.9066	
+JP	028-1112	Omachi	Iwate Ken	16	Kamihei Gun 	39.3589	141.9071	
+JP	028-1113	Sukacho	Iwate Ken	16	Kamihei Gun 	39.3566	141.9059	
+JP	028-1114	Sakaecho	Iwate Ken	16	Kamihei Gun 	39.3551	141.9006	
+JP	028-1115	Kamicho	Iwate Ken	16	Kamihei Gun 	39.3579	141.8993	
+JP	028-1116	Honcho	Iwate Ken	16	Kamihei Gun 	39.3576	141.9019	
+JP	028-1117	Suehirocho	Iwate Ken	16	Kamihei Gun 	39.3611	141.9043	
+JP	028-1121	Kozuchi	Iwate Ken	16	Kamihei Gun 	39.3758	141.8305	
+JP	028-1122	Sakuragicho	Iwate Ken	16	Kamihei Gun 	39.3592	141.8874	
+JP	028-1131	Otsuchi	Iwate Ken	16	Kamihei Gun 	39.3995	141.8646	
+JP	028-1132	Ogakuchi	Iwate Ken	16	Kamihei Gun 	39.3597	141.9142	
+JP	028-1133	Kanezawa	Iwate Ken	16	Kamihei Gun 	39.3597	141.9142	4
+JP	028-1192	Shimmachi	Iwate Ken	16	Kamihei Gun 	39.3597	141.9142	
+JP	026-0000	Kamaishi Shi	Iwate Ken	16	Kamaishi Shi	39.2635	141.8881	
+JP	026-0001	Heita	Iwate Ken	16	Kamaishi Shi	39.2635	141.8881	
+JP	026-0002	Odairacho	Iwate Ken	16	Kamaishi Shi	39.2607	141.8935	
+JP	026-0003	Ureishicho	Iwate Ken	16	Kamaishi Shi	39.264	141.8883	
+JP	026-0004	Matsubaracho	Iwate Ken	16	Kamaishi Shi	39.2659	141.8824	
+JP	026-0005	Heitacho	Iwate Ken	16	Kamaishi Shi	39.2635	141.8881	
+JP	026-0011	Minatomachi	Iwate Ken	16	Kamaishi Shi	39.2692	141.8866	
+JP	026-0012	Uogashi	Iwate Ken	16	Kamaishi Shi	39.2738	141.8925	
+JP	026-0013	Hamacho	Iwate Ken	16	Kamaishi Shi	39.2767	141.8913	
+JP	026-0014	Higashimaecho	Iwate Ken	16	Kamaishi Shi	39.2746	141.8938	
+JP	026-0015	Shinhamacho	Iwate Ken	16	Kamaishi Shi	39.2728	141.9033	
+JP	026-0021	Tadakoecho	Iwate Ken	16	Kamaishi Shi	39.2748	141.885	
+JP	026-0022	Otadakoecho	Iwate Ken	16	Kamaishi Shi	39.2779	141.8807	
+JP	026-0023	Tenjincho	Iwate Ken	16	Kamaishi Shi	39.2784	141.8856	
+JP	026-0024	Omachi	Iwate Ken	16	Kamaishi Shi	39.2739	141.881	
+JP	026-0025	Owataricho	Iwate Ken	16	Kamaishi Shi	39.2734	141.8767	
+JP	026-0026	Kamaishi	Iwate Ken	16	Kamaishi Shi	39.2756	141.8817	
+JP	026-0031	Suzukocho	Iwate Ken	16	Kamaishi Shi	39.2714	141.8702	
+JP	026-0032	Chidoricho	Iwate Ken	16	Kamaishi Shi	39.275	141.8638	
+JP	026-0033	Komagicho	Iwate Ken	16	Kamaishi Shi	39.2764	141.8686	
+JP	026-0034	Nakazumacho	Iwate Ken	16	Kamaishi Shi	39.2707	141.8591	
+JP	026-0035	Yagumocho	Iwate Ken	16	Kamaishi Shi	39.2729	141.8558	
+JP	026-0041	Kaminakashimacho	Iwate Ken	16	Kamaishi Shi	39.266	141.8523	
+JP	026-0042	Gentasawacho	Iwate Ken	16	Kamaishi Shi	39.2619	141.8556	
+JP	026-0043	Shimmachi	Iwate Ken	16	Kamaishi Shi	39.265	141.8452	
+JP	026-0044	Sumiyoshicho	Iwate Ken	16	Kamaishi Shi	39.2668	141.8478	
+JP	026-0045	Kogawacho	Iwate Ken	16	Kamaishi Shi	39.2697	141.8366	
+JP	026-0046	Sakuragicho	Iwate Ken	16	Kamaishi Shi	39.2669	141.8368	
+JP	026-0051	Reigaguchicho	Iwate Ken	16	Kamaishi Shi	39.2617	141.8469	
+JP	026-0052	Kosanocho	Iwate Ken	16	Kamaishi Shi	39.2635	141.8379	
+JP	026-0053	Sadanaicho	Iwate Ken	16	Kamaishi Shi	39.2582	141.8337	
+JP	026-0054	Nodacho	Iwate Ken	16	Kamaishi Shi	39.2586	141.8248	
+JP	026-0055	Kasshicho	Iwate Ken	16	Kamaishi Shi	39.2631	141.7656	
+JP	026-0061	Tonicho (Nabekura)	Iwate Ken	16	Kamaishi Shi	39.2694	141.8669	
+JP	026-0121	Tonicho (Sonota)	Iwate Ken	16	Kamaishi Shi	39.2782	141.864	
+JP	026-0301	Unosumaicho	Iwate Ken	16	Kamaishi Shi	39.332	141.8632	
+JP	026-0302	Katagishicho	Iwate Ken	16	Kamaishi Shi	39.3391	141.8878	
+JP	026-0303	Hakozakicho	Iwate Ken	16	Kamaishi Shi	39.327	141.946	
+JP	026-0304	Ryoishicho	Iwate Ken	16	Kamaishi Shi	39.2928	141.8656	
+JP	026-0411	Hashinocho	Iwate Ken	16	Kamaishi Shi	39.3569	141.7255	
+JP	026-0412	Kuribayashicho	Iwate Ken	16	Kamaishi Shi	39.3387	141.8175	
+JP	026-8550	Kinoinecho	Iwate Ken	16	Kamaishi Shi	39.2875	141.7985	
+JP	026-8567	Suzukocho	Iwate Ken	16	Kamaishi Shi	39.2875	141.7985	
+JP	026-8686	Tadakoecho	Iwate Ken	16	Kamaishi Shi	39.2875	141.7985	
+JP	028-0101	Towacho Kitamaeda	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0102	Towacho Kitakawame	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0103	Towacho Ishihatoka	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0104	Towacho Minamikawame	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0105	Towacho Maeda	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0106	Towacho Sotoyachi	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0107	Towacho Kitaoyamada	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0111	Towacho Momonosawa	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0112	Towacho Shinji	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0113	Towacho Higashiharuyama	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0114	Towacho Tsuchizawa	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0115	Towacho Ahyo	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0116	Towacho Kitanarushima	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0121	Towacho Otomo	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0122	Towacho Taninai	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0123	Towacho Tase	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0131	Towacho Machii	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0132	Towacho Tatehasama	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0133	Towacho Takasudo	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0134	Towacho Isago	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0135	Towacho Kurazawa	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0136	Towacho Obara	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0141	Towacho Shimokita	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0142	Towacho Komagome	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0143	Towacho Kamiukita	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0144	Towacho Miyada	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0151	Towacho Ochiai	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0152	Towacho Dokusawa	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0153	Towacho Nakanai	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0154	Towacho Ishimochi	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0155	Towacho Minaminarushima	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0156	Towacho Kogayo	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-0192	花巻市　東和総合支所	Iwate Ken	16	Hanamaki Shi	39.7605	141.6445	
+JP	028-8200	Noda Mura	Iwate Ken	16	Kunohe Gun 	39.9797	141.8486	
+JP	028-8201	Noda	Iwate Ken	16	Kunohe Gun 	39.9797	141.8486	4
+JP	028-8202	Tamagawa	Iwate Ken	16	Kunohe Gun 	39.9797	141.8486	4
+JP	028-8030	Kawasakicho	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-8031	Shinnakanohashi	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-8040	Asahimachi	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-8042	Yokamachi	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-8601	Yamagatacho Heromachi	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-8602	Yamagatacho Kawai	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-8603	Yamagatacho Nikarube	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-8604	Yamagatacho Hinosawa	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-8605	Yamagatacho Rainai	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-8696	久慈市役所　山形総合支所	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-8711	Yamagatacho Tsunagi	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-8712	Yamagatacho Oguni	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-8713	Yamagatacho Shimohata	Iwate Ken	16	Kuji Shi	39.9797	141.8486	
+JP	028-5403	Ekari	Iwate Ken	16	Iwate Gun 	39.9786	141.51	
+JP	027-0421	Omoto	Iwate Ken	16	Shimohei Gun 	39.8549	141.9556	4
+JP	027-0422	Nakashima	Iwate Ken	16	Shimohei Gun 	39.8328	141.9493	
+JP	027-0423	Nakasato	Iwate Ken	16	Shimohei Gun 	39.8344	141.9271	
+JP	027-0424	Horono	Iwate Ken	16	Shimohei Gun 	39.8385	141.8971	
+JP	027-0500	Iwaizumi Cho	Iwate Ken	16	Shimohei Gun 	39.8144	141.8051	
+JP	027-0501	Iwaizumi	Iwate Ken	16	Shimohei Gun 	39.8616	141.8008	
+JP	027-0502	Otomo	Iwate Ken	16	Shimohei Gun 	39.8441	141.857	4
+JP	027-0503	Sarusawa	Iwate Ken	16	Shimohei Gun 	39.8073	141.8762	
+JP	027-0504	Shimogei	Iwate Ken	16	Shimohei Gun 	39.7796	141.8566	
+JP	027-0505	Kamiugei	Iwate Ken	16	Shimohei Gun 	39.7545	141.7884	
+JP	027-0506	Soiri	Iwate Ken	16	Shimohei Gun 	39.7801	141.752	
+JP	027-0507	Nishoishi	Iwate Ken	16	Shimohei Gun 	39.8558	141.7364	4
+JP	027-0508	Amahitai	Iwate Ken	16	Shimohei Gun 	39.8326	141.7737	4
+JP	027-0595	Iwaizumi	Iwate Ken	16	Shimohei Gun 	39.8144	141.8051	
+JP	027-0611	Akka	Iwate Ken	16	Shimohei Gun 	39.9793	141.6903	
+JP	028-1300	Yamada Machi	Iwate Ken	16	Shimohei Gun 	39.4664	141.9513	
+JP	028-1301	Ishitoge	Iwate Ken	16	Shimohei Gun 	39.5458	141.9196	
+JP	028-1302	Toyomane	Iwate Ken	16	Shimohei Gun 	39.5058	141.8687	4
+JP	028-1303	Arakawa	Iwate Ken	16	Shimohei Gun 	39.5392	141.8353	
+JP	028-1311	Osawa	Iwate Ken	16	Shimohei Gun 	39.5022	141.9779	
+JP	028-1321	Yamada	Iwate Ken	16	Shimohei Gun 	39.474	141.922	4
+JP	028-1331	Kitahamacho	Iwate Ken	16	Shimohei Gun 	39.4717	141.9529	
+JP	028-1332	Chuocho	Iwate Ken	16	Shimohei Gun 	39.4677	141.9527	
+JP	028-1333	Korakucho	Iwate Ken	16	Shimohei Gun 	39.4701	141.9507	
+JP	028-1341	Hachimancho	Iwate Ken	16	Shimohei Gun 	39.4668	141.9493	
+JP	028-1342	Kawamukaicho	Iwate Ken	16	Shimohei Gun 	39.4645	141.9525	
+JP	028-1343	Sakaidacho	Iwate Ken	16	Shimohei Gun 	39.4615	141.9542	
+JP	028-1351	Nagasaki	Iwate Ken	16	Shimohei Gun 	39.4632	141.9476	
+JP	028-1352	Iioka	Iwate Ken	16	Shimohei Gun 	39.4602	141.9381	
+JP	028-1361	Orikasa	Iwate Ken	16	Shimohei Gun 	39.4343	141.9161	4
+JP	028-1371	Funakoshi	Iwate Ken	16	Shimohei Gun 	39.4424	142.0125	4
+JP	028-1392	Hachimancho	Iwate Ken	16	Shimohei Gun 	39.4664	141.9513	
+JP	028-2231	Asanai	Iwate Ken	16	Shimohei Gun 	39.8091	141.712	4
+JP	028-2232	Okawa	Iwate Ken	16	Shimohei Gun 	39.7657	141.6349	
+JP	028-2233	Kamatsuta(Sonota)	Iwate Ken	16	Shimohei Gun 	39.7874	141.6734	
+JP	028-5633	Kamatsuta(Kamikuriyado.Kuriyado.Gon	Iwate Ken	16	Shimohei Gun 	39.8703	141.6369	
+JP	028-5641	Kado	Iwate Ken	16	Shimohei Gun 	39.9026	141.5879	4
+JP	028-5642	Anazawa	Iwate Ken	16	Shimohei Gun 	39.841	141.6271	
+JP	028-5643	Horowata	Iwate Ken	16	Shimohei Gun 	39.8671	141.6958	
+JP	028-8300	Fudai Mura	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8301	Babano	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8302	Horinai	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	4
+JP	028-8303	Sawamukai	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8311	Shirai	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8312	Koyachi	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8313	Tsuchitoriba	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8321	Nogurumi	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8322	Tembaizaka	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8323	Torii	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8331	Urube	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8332	Doya	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8333	Raga	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8334	Nakamura	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8335	Fudai	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	4
+JP	028-8336	Tsutsumi	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8341	Myojin	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8342	Wanoyama	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8343	Uenoyama	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8344	Nakayama	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8345	Otanabe	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8351	Shimomura	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8352	Kamimura	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8353	Kurosaki	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	4
+JP	028-8361	Kitanomata	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8362	Unedori	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8363	Moichi	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8364	Minaminomata	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8365	Ashiwatari	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8366	Ashioi	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8367	Hagyu	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8368	Kashiwagidaira	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8392	普代村役場	Iwate Ken	16	Shimohei Gun 	39.9797	141.8486	
+JP	028-8400	Tanohata Mura	Iwate Ken	16	Shimohei Gun 	39.9389	141.8758	
+JP	028-8401	Okuchimukai	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Takinosawa	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Ichinowatari	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Himematsu	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Sugo	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Nagane	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Negiyashiki	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Senzoku	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Hikage	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Negichi	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Misawa	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Kayakarisawa	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Tashiro	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Hagyu	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Numabukuro	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Senjo	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Okanyo	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Omori	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Okuchi	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8401	Ezomori	Iwate Ken	16	Shimohei Gun 	39.955	141.8377	
+JP	028-8402	Kitayama	Iwate Ken	16	Shimohei Gun 	39.9752	141.9411	
+JP	028-8402	Aketo	Iwate Ken	16	Shimohei Gun 	39.9752	141.9411	
+JP	028-8402	Tsukue	Iwate Ken	16	Shimohei Gun 	39.9752	141.9411	
+JP	028-8403	Raga	Iwate Ken	16	Shimohei Gun 	39.9381	141.9087	
+JP	028-8404	Shimanokoshi	Iwate Ken	16	Shimohei Gun 	39.9049	141.9229	4
+JP	028-8404	Matsumaesawa	Iwate Ken	16	Shimohei Gun 	39.9049	141.9229	
+JP	028-8405	Oashi	Iwate Ken	16	Shimohei Gun 	39.9002	141.9451	
+JP	028-8405	Kiriushi	Iwate Ken	16	Shimohei Gun 	39.9002	141.9451	
+JP	028-8405	Hamaiwaizumi	Iwate Ken	16	Shimohei Gun 	39.9002	141.9451	
+JP	028-8405	Magisawa	Iwate Ken	16	Shimohei Gun 	39.9002	141.9451	
+JP	028-8405	Minamioashi	Iwate Ken	16	Shimohei Gun 	39.9002	141.9451	
+JP	028-8406	Nanataki	Iwate Ken	16	Shimohei Gun 	39.9115	141.8614	
+JP	028-8406	Mena	Iwate Ken	16	Shimohei Gun 	39.9115	141.8614	
+JP	028-8406	Muroba	Iwate Ken	16	Shimohei Gun 	39.9115	141.8614	
+JP	028-8406	Toshirobe	Iwate Ken	16	Shimohei Gun 	39.9115	141.8614	
+JP	028-8406	Saruyama	Iwate Ken	16	Shimohei Gun 	39.9115	141.8614	
+JP	028-8407	Tanohata	Iwate Ken	16	Shimohei Gun 	39.9306	141.9172	
+JP	028-8407	Sugenokubo	Iwate Ken	16	Shimohei Gun 	39.9306	141.9172	
+JP	028-8407	Kawadai	Iwate Ken	16	Shimohei Gun 	39.9306	141.9172	
+JP	028-8407	Wano	Iwate Ken	16	Shimohei Gun 	39.9306	141.9172	4
+JP	023-0171	Esashitawara	Iwate Ken	16	Oshu Shi	39.1339	141.2543	
+JP	023-1341	Esashiyanagawa	Iwate Ken	16	Oshu Shi	39.2806	141.2763	
+JP	023-1551	Esashiyonesato	Iwate Ken	16	Oshu Shi	39.2209	141.3437	
+JP	023-1761	Esashiide	Iwate Ken	16	Oshu Shi	39.1686	141.3236	
+JP	023-1762	Esashifujisato	Iwate Ken	16	Oshu Shi	39.1747	141.2508	
+JP	029-2200	Rikuzentakata Shi	Iwate Ken	16	Rikuzentakata Shi	39.0259	141.63	
+JP	029-2201	Yahagicho	Iwate Ken	16	Rikuzentakata Shi	39.0534	141.5258	
+JP	029-2202	Yokotacho	Iwate Ken	16	Rikuzentakata Shi	39.0805	141.5815	
+JP	029-2203	Takekomacho	Iwate Ken	16	Rikuzentakata Shi	39.0512	141.6226	
+JP	029-2204	Kesencho	Iwate Ken	16	Rikuzentakata Shi	38.9983	141.5963	
+JP	029-2205	Takatacho	Iwate Ken	16	Rikuzentakata Shi	39.0302	141.6446	
+JP	029-2206	Yonesakicho	Iwate Ken	16	Rikuzentakata Shi	39.0337	141.6707	
+JP	029-2207	Otomocho	Iwate Ken	16	Rikuzentakata Shi	38.9979	141.6931	
+JP	029-2208	Hirotacho	Iwate Ken	16	Rikuzentakata Shi	38.9618	141.7057	
+JP	029-2292	Takadacho	Iwate Ken	16	Rikuzentakata Shi	39.0259	141.63	
+JP	029-2293	Takadacho	Iwate Ken	16	Rikuzentakata Shi	39.0259	141.63	
+JP	988-0401	Utatsu Namiita	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0402	Utatsu Minato	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0403	Utatsu Nagaha	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0404	Utatsu Makita	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0405	Utatsu Kusakizawa	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0406	Utatsu Nakano	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0411	Utatsu Tamogawa	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0412	Utatsu Minaminosawa	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0413	Utatsu Kaminoyama	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0414	Utatsu Nagasawa	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0415	Utatsu Tanora	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0421	Utatsu Hiradana	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0422	Utatsu Matsunosaki	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0423	Utatsu Masuzawa	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0424	Utatsu Kitanosawa	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0425	Utatsu Kamiyama	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0426	Utatsu Ishihama	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0431	Utatsu Natari	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0432	Utatsu Nakayama	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0433	Utatsu Baba	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0434	Utatsu Oiso	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0435	Utatsu Konuma	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0436	Utatsu Konagashiba	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0441	Utatsu Tanogashira	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0442	Utatsu Bandokoro	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0443	Utatsu Osaki	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0444	Utatsu Tomarihama	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0445	Utatsu Tatehama	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0446	Utatsu Itabashi	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0447	Utatsu Nagashiba	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0448	Utatsu Onuma	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0451	Utatsu Kudanohama	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0452	Utatsu Machimukai	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0453	Utatsu Isatomae	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0454	Utatsu Minehata	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0455	Utatsu Yoshinosawa	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0456	Utatsu Kawauchi	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0461	Utatsu Yoriki	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0462	Utatsu Sunahama	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0463	Utatsu Omori	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0464	Utatsu Morihata	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0465	Utatsu Niranohama	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0466	Utatsu Hiramatsu	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0467	Utatsu Saragai	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0471	Utatsu Ishizumi	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0472	Utatsu Miyakata	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0473	Utatsu Nakazai	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0474	Utatsu Taomote	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0475	Utatsu Shirayama	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0476	Utatsu Kamisawa	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0477	Utatsu Haraikawa	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0478	Utatsu Hinokuchi	Miyagi Ken	24	Motoyoshi Gun 	38.8964	141.5564	
+JP	988-0000	Kesennuma Shi	Miyagi Ken	24	Kesennuma Shi	38.9125	141.5827	
+JP	988-0001	Higashiminatocho	Miyagi Ken	24	Kesennuma Shi	38.9168	141.5851	
+JP	988-0002	Nishikicho	Miyagi Ken	24	Kesennuma Shi	38.9139	141.5836	
+JP	988-0003	Motohamacho	Miyagi Ken	24	Kesennuma Shi	38.9119	141.5839	
+JP	988-0004	Hamacho	Miyagi Ken	24	Kesennuma Shi	38.9105	141.583	
+JP	988-0005	Shinhamacho	Miyagi Ken	24	Kesennuma Shi	38.9136	141.5803	
+JP	988-0006	Nishiminatocho	Miyagi Ken	24	Kesennuma Shi	38.9178	141.5811	
+JP	988-0007	Nakaminatocho	Miyagi Ken	24	Kesennuma Shi	38.9174	141.5828	
+JP	988-0008	Uohamacho	Miyagi Ken	24	Kesennuma Shi	38.9085	141.5805	
+JP	988-0011	Jinyama	Miyagi Ken	24	Kesennuma Shi	38.9091	141.5779	
+JP	988-0012	Sakaecho	Miyagi Ken	24	Kesennuma Shi	38.9119	141.5772	
+JP	988-0013	Sakanamachi	Miyagi Ken	24	Kesennuma Shi	38.9075	141.5767	
+JP	988-0014	Kashizaki	Miyagi Ken	24	Kesennuma Shi	38.9031	141.5768	
+JP	988-0015	Hamamiyama	Miyagi Ken	24	Kesennuma Shi	38.9034	141.5741	
+JP	988-0016	Sawada	Miyagi Ken	24	Kesennuma Shi	38.9045	141.5698	
+JP	988-0017	Minamimachi	Miyagi Ken	24	Kesennuma Shi	38.9046	141.574	
+JP	988-0018	Minamimachikaigan	Miyagi Ken	24	Kesennuma Shi	38.9055	141.5751	
+JP	988-0021	Minatomachi	Miyagi Ken	24	Kesennuma Shi	38.9023	141.5786	
+JP	988-0022	Kawarada	Miyagi Ken	24	Kesennuma Shi	38.9009	141.5759	
+JP	988-0023	Minamigaoka	Miyagi Ken	24	Kesennuma Shi	38.8996	141.5746	
+JP	988-0024	Nakamachi	Miyagi Ken	24	Kesennuma Shi	38.8966	141.5776	
+JP	988-0025	Nainowaki	Miyagi Ken	24	Kesennuma Shi	38.891	141.579	
+JP	988-0026	Saiwaicho	Miyagi Ken	24	Kesennuma Shi	38.8977	141.5738	
+JP	988-0031	Shiomicho	Miyagi Ken	24	Kesennuma Shi	38.8937	141.583	
+JP	988-0032	Ikkeijima	Miyagi Ken	24	Kesennuma Shi	38.8927	141.5865	
+JP	988-0033	Kawaguchicho	Miyagi Ken	24	Kesennuma Shi	38.8958	141.5814	
+JP	988-0034	Asahicho	Miyagi Ken	24	Kesennuma Shi	38.8888	141.5917	
+JP	988-0036	Bentencho	Miyagi Ken	24	Kesennuma Shi	38.8956	141.5807	
+JP	988-0037	Uoichibamae	Miyagi Ken	24	Kesennuma Shi	38.8992	141.5802	
+JP	988-0041	Kawabata	Miyagi Ken	24	Kesennuma Shi	38.899	141.5674	
+JP	988-0042	Hongo	Miyagi Ken	24	Kesennuma Shi	38.8971	141.5676	
+JP	988-0043	Nango	Miyagi Ken	24	Kesennuma Shi	38.8929	141.5718	
+JP	988-0044	Kamiyama	Miyagi Ken	24	Kesennuma Shi	38.8918	141.5678	
+JP	988-0045	Taya	Miyagi Ken	24	Kesennuma Shi	38.8967	141.5652	
+JP	988-0046	Tayamae	Miyagi Ken	24	Kesennuma Shi	38.9	141.5634	
+JP	988-0051	Joraku	Miyagi Ken	24	Kesennuma Shi	38.8937	141.5578	
+JP	988-0052	Tanaka	Miyagi Ken	24	Kesennuma Shi	38.8898	141.5536	
+JP	988-0053	Tanakamae	Miyagi Ken	24	Kesennuma Shi	38.9052	141.5735	
+JP	988-0054	Komaba	Miyagi Ken	24	Kesennuma Shi	38.9052	141.5735	
+JP	988-0055	Sorimatsu	Miyagi Ken	24	Kesennuma Shi	38.8858	141.5507	
+JP	988-0056	Kamitanaka	Miyagi Ken	24	Kesennuma Shi	38.9052	141.5735	
+JP	988-0057	Tokorozawa	Miyagi Ken	24	Kesennuma Shi	38.897	141.5427	
+JP	988-0058	Tanakaoki	Miyagi Ken	24	Kesennuma Shi	38.9052	141.5735	
+JP	988-0061	Iwagasaki	Miyagi Ken	24	Kesennuma Shi	38.9052	141.5735	
+JP	988-0062	Akedo	Miyagi Ken	24	Kesennuma Shi	38.9019	141.5519	
+JP	988-0063	Shitanda	Miyagi Ken	24	Kesennuma Shi	38.9008	141.558	
+JP	988-0064	Kujo	Miyagi Ken	24	Kesennuma Shi	38.8921	141.5479	
+JP	988-0065	Ushirokujo	Miyagi Ken	24	Kesennuma Shi	38.8942	141.5461	
+JP	988-0066	Higashishinjo	Miyagi Ken	24	Kesennuma Shi	38.9052	141.5735	
+JP	988-0071	Aramachi	Miyagi Ken	24	Kesennuma Shi	38.9067	141.5649	
+JP	988-0072	Keshozaka	Miyagi Ken	24	Kesennuma Shi	38.9044	141.5641	
+JP	988-0073	Sasagajin	Miyagi Ken	24	Kesennuma Shi	38.901	141.5712	
+JP	988-0074	Motomachi	Miyagi Ken	24	Kesennuma Shi	38.902	141.5646	
+JP	988-0075	Akasaka	Miyagi Ken	24	Kesennuma Shi	38.905	141.5633	
+JP	988-0076	Tateyama	Miyagi Ken	24	Kesennuma Shi	38.9054	141.5579	
+JP	988-0077	Furumachi	Miyagi Ken	24	Kesennuma Shi	38.9154	141.5614	
+JP	988-0081	Kurasoko	Miyagi Ken	24	Kesennuma Shi	38.9176	141.5775	
+JP	988-0082	Ota	Miyagi Ken	24	Kesennuma Shi	38.9107	141.5745	
+JP	988-0083	Irisawa	Miyagi Ken	24	Kesennuma Shi	38.9092	141.5733	
+JP	988-0084	Yokamachi	Miyagi Ken	24	Kesennuma Shi	38.9077	141.5708	
+JP	988-0085	Mikkamachi	Miyagi Ken	24	Kesennuma Shi	38.9062	141.5668	
+JP	988-0086	Fukumicho	Miyagi Ken	24	Kesennuma Shi	38.9093	141.5657	
+JP	988-0087	Takinoiri	Miyagi Ken	24	Kesennuma Shi	38.9114	141.5634	
+JP	988-0101	Akaiwa Tateshita	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0102	Akaiwa Tatemori	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0103	Akaiwa Minato	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0104	Akaiwa Godantara	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0105	Akaiwa Oinomatsu	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0111	Matsuzaki Kitasawa	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0112	Matsuzaki Maehama	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0113	Matsuzaki Katahama	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0114	Matsuzaki Urada	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0121	Matsuzaki Kaya	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0122	Matsuzaki Godantara	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0123	Matsuzaki Nakaze	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0124	Matsuzaki Takaya	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0131	Matsuzaki Osaki	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0132	Matsuzaki Baba	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0133	Matsuzaki Shimoakada	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0134	Matsuzaki Kamiakada	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0141	Matsuzaki Yanagisawa	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0142	Matsuzaki Marumori	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0143	Matsuzaki Jisho	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0144	Matsuzaki Tsurumaki	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0151	Matsuzaki Tateishi	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0152	Matsuzaki Sotogasawa	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0153	Matsuzaki Omose	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0154	Matsuzaki Nekobuchi	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0155	Matsuzaki Okaya	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0156	Matsuzaki Shimokanetori	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0157	Matsuzaki Kamikanetori	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0161	Akaiwa Takamaeda	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0162	Akaiwa Maeda	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0163	Akaiwa Mukaemaeda	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0164	Akaiwa Shijuni	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0165	Akaiwa Monomi	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0166	Akaiwa Kamihada	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0167	Akaiwa Hada	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0168	Akaiwa Mizunashi	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0169	Monokurayama	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0171	Akaiwa Makisawa	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0172	Akaiwa Oishikura	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0173	Akaiwa Nagashiba	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0174	Akaiwa Otaki	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0181	Akaiwa Suginosawa	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0182	Akaiwa Ishikabuto	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0183	Akaiwa Doronoki	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0184	Akaiwa Hiragai	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0185	Akaiwa Oda	Miyagi Ken	24	Kesennuma Shi	38.8644	141.5366	
+JP	988-0201	Iwatsuki Senganda	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0202	Iwatsuki Dainosawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0203	Iwatsuki Hoshiya	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0204	Iwatsuki Nagadaira	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0205	Iwatsuki Hokisawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0206	Iwatsuki Terasawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0207	Iwatsuki Takaragasawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0211	Saichi Kawara	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0212	Saichi Moriai	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0213	Saichi Minamisaichi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0214	Saichi Arasawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0215	Saichi Kitasaichi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0221	Nagaiso Shichihanzawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0222	Nagaiso Funahara	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0223	Nagaiso Torikozawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0224	Nagaiso Maebayashi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0225	Nagaiso Okubo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0226	Nagaiso Ushirozawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0227	Nagaiso Mori	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0231	Nagaiso Hama	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0232	Nagaiso Shimobara	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0233	Nagaiso Hara	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0234	Nagaiso Haranosawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0235	Nagaiso Magidori	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0236	Nagaiso Nihommatsu	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0237	Nagaiso Akagai	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0238	Nagaiso Nakahara	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0241	Hajikami Iwaisaki	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0242	Hajikami Sakino	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0243	Hajikami Magi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0244	Hajikami Akedo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0245	Hajikami Suginoshita	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0246	Hajikami Semukai	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0247	Hajikami Uchinuma	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0251	Hajikami Uchida	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0252	Hajikami Ushirobara	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0253	Hajikami Hara	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0254	Hajikami Noda	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0255	Hajikami Mukaida	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0256	Hajikami Mukaibara	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0261	Motoyoshicho Jikiden	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0261	Motoyoshicho Ushiroda	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0261	Motoyoshicho Tsuchidoishita	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0262	Motoyoshicho Okinoda	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0263	Motoyoshicho Horasawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0264	Motoyoshicho Nagane	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0265	Motoyoshicho Kubo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0266	Motoyoshicho Teragai	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0267	Motoyoshicho Terasawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0267	Motoyoshicho Nagahatake	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0268	Motoyoshicho Ishikawara	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0269	Motoyoshicho Domeki	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0269	Motoyoshicho Shobuzawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0271	Motoyoshicho Nonoshita	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0272	Motoyoshicho Oya	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0273	Motoyoshicho Mishima	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0274	Motoyoshicho Takine	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0275	Motoyoshicho Kudamaru	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0276	Motoyoshicho Hikado	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0277	Motoyoshicho Tanosawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0277	Motoyoshicho Amagasawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0278	Motoyoshicho Yamaya	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0278	Motoyoshicho Takasegamori	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0279	Motoyoshicho Saruchi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0281	Motoyoshicho Fuchu	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0282	Motoyoshicho Maehama	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0283	Motoyoshicho Yachi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0283	Motoyoshicho Omori	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0284	Motoyoshicho Akaushi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0285	Motoyoshicho Koganesawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0286	Motoyoshicho Taka	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0287	Motoyoshicho Oboki	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0301	Motoyoshicho Oinosu	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0302	Motoyoshicho Hayashinosawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0303	Motoyoshicho Kodo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0304	Motoyoshicho Osawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0305	Motoyoshicho Tsuyanagane	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0306	Motoyoshicho Okunugi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0307	Motoyoshicho Tsuyatateoka	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0308	Motoyoshicho Tsuyamatsuoka	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0309	Motoyoshicho Tsuyamatsuo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0311	Motoyoshicho Kazakoshi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0312	Motoyoshicho Michisoto	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0313	Motoyoshicho Unazawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0314	Motoyoshicho Hatanosawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0315	Motoyoshicho Shinhatanosawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0316	Motoyoshicho Shinkitaakedo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0317	Motoyoshicho Kitaakedo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0318	Motoyoshicho Toyomazawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0321	Motoyoshicho Kobama	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0322	Motoyoshicho Nijuichihama	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0323	Motoyoshicho Kesaiso	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0324	Motoyoshicho Uto	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0325	Motoyoshicho Kurauchi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0326	Motoyoshicho Yanagisawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0327	Motoyoshicho Nagakubo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0328	Motoyoshicho Sugenosawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0331	Motoyoshicho Nakajima	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0332	Motoyoshicho Shimojuku	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0333	Motoyoshicho Hiragai	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0334	Motoyoshicho Sodeo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0335	Motoyoshicho Warabino	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0336	Motoyoshicho Izumisawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0337	Motoyoshicho Shimminamiakedo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0338	Motoyoshicho Minamiakedo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0339	Motoyoshicho Izumi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0341	Motoyoshicho Tsuyasakurago	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0342	Motoyoshicho Nusakake	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0343	Motoyoshicho Matsugasawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0344	Motoyoshicho Miyauchi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0345	Motoyoshicho Tateshita	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0346	Motoyoshicho Takenoshita	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0347	Motoyoshicho Inohana	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0348	Motoyoshicho Kominezaki	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0351	Motoyoshicho Gounosawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0352	Motoyoshicho Tairakunugi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0353	Motoyoshicho Shinobu	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0354	Motoyoshicho Kanoko	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0355	Motoyoshicho Takisawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0356	Motoyoshicho Oshiba	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0357	Motoyoshicho Nakadaira	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0358	Motoyoshicho Ohigashi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0359	Motoyoshicho Wano	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0361	Motoyoshicho Shimoyogai	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0362	Motoyoshicho Terayogai	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0363	Motoyoshicho Fukahagi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0364	Motoyoshicho Koganeyama	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0365	Motoyoshicho Magomemachi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0366	Motoyoshicho Magomemachigashira	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0367	Motoyoshicho Mukaibata	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0371	Motoyoshicho Urushibara	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0372	Motoyoshicho Oden	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0373	Motoyoshicho Karyo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0374	Motoyoshicho Tsunogara	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0375	Motoyoshicho Nakazawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0381	Motoyoshicho Tsuyashinakedo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0382	Motoyoshicho Tsuyaakedo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0383	Motoyoshicho Bonokura	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0384	Motoyoshicho Takaoka	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0385	Motoyoshicho Shimokawauchi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0386	Motoyoshicho Nishikawauchi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0387	Motoyoshicho Nakakawauchi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0388	Motoyoshicho Kamikawauchi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0389	Motoyoshicho Higashikawauchi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0392	小宮山印刷工業　株式会社　宮城工場	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0393	気仙沼市　本吉総合支所	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0501	Karakuwacho Kamaishishita	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0502	Karakuwacho Dainoshita	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0503	Karakuwacho Arayamae	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0504	Karakuwacho Takenosode	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0505	Karakuwacho Minato	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0506	Karakuwacho Deyama	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0511	Karakuwacho Tate	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0512	Karakuwacho Iwaisawa	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0513	Karakuwacho Nosekagi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0514	Karakuwacho Koda	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0521	Karakuwacho Ohata	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0522	Karakuwacho Kamikawara	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0523	Karakuwacho Sakai	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0524	Karakuwacho Tadakoshi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0525	Karakuwacho Dokaku	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0526	Karakuwacho Tadakoshi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0527	Karakuwacho Nishimone(Sonota)	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0531	Karakuwacho Takaishihama	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0532	Karakuwacho Ishihama	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0533	Karakuwacho Akedo	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0534	Karakuwacho Shukura	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0535	Karakuwacho Baba	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0541	Karakuwacho Kitanaka	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0542	Karakuwacho Naka	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0543	Karakuwacho Konagane	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0544	Karakuwacho Kakehama	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0551	Karakuwacho Matsubatake	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0552	Karakuwacho Tsumoto	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0553	Karakuwacho Kannokura	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0554	Karakuwacho Sakihama	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0561	Karakuwacho Kosaba	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0562	Karakuwacho Kamikosaba	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0563	Karakuwacho Nakai	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0571	Karakuwacho Shibitachi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0572	Karakuwacho Kamishibitachi	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0581	Karakuwacho Ura	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0582	Karakuwacho Higashimone	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-0601	Sotohama	Miyagi Ken	24	Kesennuma Shi	38.8796	141.6245	
+JP	988-0602	Ohatsudaira	Miyagi Ken	24	Kesennuma Shi	38.8697	141.6265	
+JP	988-0603	Sotobatake	Miyagi Ken	24	Kesennuma Shi	38.8636	141.6205	
+JP	988-0604	Mawaridate	Miyagi Ken	24	Kesennuma Shi	38.8595	141.6193	
+JP	988-0605	Uranohama	Miyagi Ken	24	Kesennuma Shi	38.8666	141.6175	
+JP	988-0606	Isokusa	Miyagi Ken	24	Kesennuma Shi	38.8715	141.608	
+JP	988-0607	Kameyama	Miyagi Ken	24	Kesennuma Shi	38.8755	141.6152	
+JP	988-0611	Tajiri	Miyagi Ken	24	Kesennuma Shi	38.862	141.6098	
+JP	988-0612	Omukai	Miyagi Ken	24	Kesennuma Shi	38.8579	141.6094	
+JP	988-0613	Takai	Miyagi Ken	24	Kesennuma Shi	38.8557	141.6129	
+JP	988-0621	Nagasaki	Miyagi Ken	24	Kesennuma Shi	38.8554	141.6219	
+JP	988-0622	Nakayama	Miyagi Ken	24	Kesennuma Shi	38.8469	141.6245	
+JP	988-0623	Asane	Miyagi Ken	24	Kesennuma Shi	38.8509	141.6151	
+JP	988-0631	Misakuhama	Miyagi Ken	24	Kesennuma Shi	38.8414	141.6309	
+JP	988-0632	Yokonuma	Miyagi Ken	24	Kesennuma Shi	38.8361	141.6235	
+JP	988-0633	Komagata	Miyagi Ken	24	Kesennuma Shi	38.843	141.6191	
+JP	988-0634	Yogai	Miyagi Ken	24	Kesennuma Shi	38.8468	141.6151	
+JP	988-0801	Kamihigashigawane	Miyagi Ken	24	Kesennuma Shi	38.9779	141.5669	
+JP	988-0802	Hinokuchi	Miyagi Ken	24	Kesennuma Shi	38.9637	141.5811	
+JP	988-0802	Takahangyoyama	Miyagi Ken	24	Kesennuma Shi	38.9637	141.5811	
+JP	988-0803	Kamihigashigawa	Miyagi Ken	24	Kesennuma Shi	38.9532	141.5728	
+JP	988-0804	Higashinakasai	Miyagi Ken	24	Kesennuma Shi	38.9365	141.5814	
+JP	988-0805	Nishinakasai	Miyagi Ken	24	Kesennuma Shi	38.9359	141.5771	
+JP	988-0806	Kaminishigawa	Miyagi Ken	24	Kesennuma Shi	38.9644	141.552	
+JP	988-0807	Shiraishi	Miyagi Ken	24	Kesennuma Shi	38.9886	141.5444	
+JP	988-0811	Higashihachimammae	Miyagi Ken	24	Kesennuma Shi	38.9219	141.5863	
+JP	988-0812	Otogeyama	Miyagi Ken	24	Kesennuma Shi	38.9302	141.5686	
+JP	988-0812	Oiwaiyama	Miyagi Ken	24	Kesennuma Shi	38.9302	141.5686	
+JP	988-0813	Namiita	Miyagi Ken	24	Kesennuma Shi	38.9085	141.5894	
+JP	988-0814	Oura	Miyagi Ken	24	Kesennuma Shi	38.9001	141.5954	
+JP	988-0815	Kogoshio	Miyagi Ken	24	Kesennuma Shi	38.8946	141.5993	
+JP	988-0816	Ninohama	Miyagi Ken	24	Kesennuma Shi	38.8878	141.6044	
+JP	988-0817	Nishihachimancho	Miyagi Ken	24	Kesennuma Shi	38.9235	141.5808	
+JP	988-0817	Nishihachimammae	Miyagi Ken	24	Kesennuma Shi	38.9235	141.5808	
+JP	988-0818	Sannohama	Miyagi Ken	24	Kesennuma Shi	38.8888	141.6108	
+JP	988-0821	Obayashi	Miyagi Ken	24	Kesennuma Shi	38.9118	141.5376	
+JP	988-0822	Kiridoshi	Miyagi Ken	24	Kesennuma Shi	38.9155	141.5341	
+JP	988-0823	Myogasawa	Miyagi Ken	24	Kesennuma Shi	38.9022	141.5419	
+JP	988-0824	Kawarazaki	Miyagi Ken	24	Kesennuma Shi	38.9071	141.5443	
+JP	988-0825	Tajirizawa	Miyagi Ken	24	Kesennuma Shi	38.9091	141.5343	
+JP	988-0826	Domeki	Miyagi Ken	24	Kesennuma Shi	38.8995	141.5323	
+JP	988-0827	Wano	Miyagi Ken	24	Kesennuma Shi	38.8986	141.5267	
+JP	988-0828	Shimoshinden	Miyagi Ken	24	Kesennuma Shi	38.9114	141.5474	
+JP	988-0829	Shinden	Miyagi Ken	24	Kesennuma Shi	38.9111	141.5498	
+JP	988-0831	Kannarisawa	Miyagi Ken	24	Kesennuma Shi	38.9041	141.5255	
+JP	988-0832	Kobutsuki	Miyagi Ken	24	Kesennuma Shi	38.8838	141.5266	
+JP	988-0833	Watado	Miyagi Ken	24	Kesennuma Shi	38.8854	141.5055	
+JP	988-0834	Kawakami	Miyagi Ken	24	Kesennuma Shi	38.8822	141.4776	
+JP	988-0835	Nagaiwama	Miyagi Ken	24	Kesennuma Shi	38.8874	141.4876	
+JP	988-0836	Koashi	Miyagi Ken	24	Kesennuma Shi	38.8998	141.4868	
+JP	988-0837	Kanokura	Miyagi Ken	24	Kesennuma Shi	38.9043	141.5187	
+JP	988-0841	Yanagizawa	Miyagi Ken	24	Kesennuma Shi	38.9113	141.5257	
+JP	988-0842	Kubo	Miyagi Ken	24	Kesennuma Shi	38.9051	141.5076	
+JP	988-0843	Ochiai	Miyagi Ken	24	Kesennuma Shi	38.9071	141.4979	
+JP	988-0844	Zogahana	Miyagi Ken	24	Kesennuma Shi	38.9111	141.5061	
+JP	988-0845	Maegi	Miyagi Ken	24	Kesennuma Shi	38.9157	141.4937	
+JP	988-0846	Kawasakijiri	Miyagi Ken	24	Kesennuma Shi	38.9161	141.5057	
+JP	988-0847	Ayoizuki	Miyagi Ken	24	Kesennuma Shi	38.9111	141.5061	
+JP	988-0851	Shimoyatsuse	Miyagi Ken	24	Kesennuma Shi	38.9274	141.5208	
+JP	988-0852	Matsukawa	Miyagi Ken	24	Kesennuma Shi	38.9188	141.5465	
+JP	988-0853	Matsukawamae	Miyagi Ken	24	Kesennuma Shi	38.9137	141.5458	
+JP	988-0854	Isozawa	Miyagi Ken	24	Kesennuma Shi	38.922	141.4975	
+JP	988-0855	Nagisawa	Miyagi Ken	24	Kesennuma Shi	38.927	141.4943	
+JP	988-0861	Hoso	Miyagi Ken	24	Kesennuma Shi	38.986	141.5083	
+JP	988-0862	Kakuji	Miyagi Ken	24	Kesennuma Shi	38.9721	141.5049	
+JP	988-0863	Yoshinokuchi	Miyagi Ken	24	Kesennuma Shi	38.9708	141.5302	
+JP	988-0863	Kurosawa	Miyagi Ken	24	Kesennuma Shi	38.9708	141.5302	
+JP	988-0864	Tsukazawa	Miyagi Ken	24	Kesennuma Shi	38.9569	141.5174	
+JP	988-0865	Shinwaseya	Miyagi Ken	24	Kesennuma Shi	38.943	141.5349	
+JP	988-0865	Waseya	Miyagi Ken	24	Kesennuma Shi	38.943	141.5349	
+JP	988-0866	Uchimatsukawa	Miyagi Ken	24	Kesennuma Shi	38.9316	141.5484	
+JP	988-0867	Shindai	Miyagi Ken	24	Kesennuma Shi	38.9379	141.5138	
+JP	988-0867	Dai	Miyagi Ken	24	Kesennuma Shi	38.9379	141.5138	
+JP	988-0868	Sekine	Miyagi Ken	24	Kesennuma Shi	38.9494	141.5123	
+JP	988-0868	Kuroishiyama	Miyagi Ken	24	Kesennuma Shi	38.9494	141.5123	
+JP	988-0868	Shinsekine	Miyagi Ken	24	Kesennuma Shi	38.9494	141.5123	
+JP	988-0927	Karakuwacho Nishimone(200-Banijo)	Miyagi Ken	24	Kesennuma Shi	38.8964	141.5564	
+JP	988-8501	Yokamachi	Miyagi Ken	24	Kesennuma Shi	38.9138	141.5571	
+JP	988-8502	Uoichibamae	Miyagi Ken	24	Kesennuma Shi	38.9138	141.5571	
+JP	988-8555	Yokamachi	Miyagi Ken	24	Kesennuma Shi	38.9138	141.5571	

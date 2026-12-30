@@ -1,0 +1,731 @@
+BG	7559	Честименско / Chestimensko	Добрич / Dobrich	DOB	Тервел / Tervel	43.7833	27.3667	4
+BG	9450	Тервел / Tervel	Добрич / Dobrich	DOB	Тервел / Tervel	43.75	27.4	4
+BG	9474	Мали извор / Mali izvor	Добрич / Dobrich	DOB	Тервел / Tervel	43.7833	27.4667	4
+BG	9479	Гуслар / Guslar	Добрич / Dobrich	DOB	Тервел / Tervel	43.8333	27.45	4
+BG	9480	Безмер / Bezmer	Добрич / Dobrich	DOB	Тервел / Tervel	43.7833	27.4167	4
+BG	9487	Професор Златарски / Profesor Zlatarski	Добрич / Dobrich	DOB	Тервел / Tervel	43.7833	27.3167	4
+BG	9488	Каблешково / Kableshkovo	Добрич / Dobrich	DOB	Тервел / Tervel	43.75	27.3	4
+BG	9499	Главанци / Glavanci	Добрич / Dobrich	DOB	Тервел / Tervel	43.8	27.3667	4
+BG	7324	Сушево / Sushevo	Разград / Razgrad	RAZ	Завет / Zavet	43.8167	26.6333	4
+BG	7325	Прелез / Prelez	Разград / Razgrad	RAZ	Завет / Zavet	43.8333	26.6833	4
+BG	7327	Веселец / Veselec	Разград / Razgrad	RAZ	Завет / Zavet	43.8167	26.7333	4
+BG	7330	Завет / Zavet	Разград / Razgrad	RAZ	Завет / Zavet	43.7667	26.6667	4
+BG	7331	Брестовене / Brestovene	Разград / Razgrad	RAZ	Завет / Zavet	43.7667	26.5833	4
+BG	7342	Иван Шишманово / Ivan Shishmanovo	Разград / Razgrad	RAZ	Завет / Zavet	43.8	26.7667	4
+BG	7422	Вазово / Vazovo	Разград / Razgrad	RAZ	Исперих / Isperikh	43.7667	26.8167	4
+BG	7423	Свещари / Sveshhari	Разград / Razgrad	RAZ	Исперих / Isperikh	43.75	26.7833	4
+BG	7442	Конево / Konevo	Разград / Razgrad	RAZ	Исперих / Isperikh	43.7833	26.8833	4
+BG	7443	Яким Груево / Jakim Gruevo	Разград / Razgrad	RAZ	Исперих / Isperikh	43.75	26.8667	4
+BG	7300	Кубрат / Kubrat	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.8	26.5	4
+BG	7316	Точилари / Tochilari	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.85	26.4667	4
+BG	7317	Задруга / Zadruga	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.85	26.5	4
+BG	7318	Савин / Savin	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.8167	26.55	4
+BG	7319	Медовене / Medovene	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.7667	26.5167	4
+BG	7321	Беловец / Belovec	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.8167	26.3833	4
+BG	7322	Тертер / Terter	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.8833	26.5667	4
+BG	7323	Мъдрево / Mudrevo	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.8667	26.55	4
+BG	7332	Севар / Sevar	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.8333	26.5833	4
+BG	7333	Звънарци / Zvunarci	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.9167	26.4667	4
+BG	7334	Бисерци / Biserci	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.8833	26.5	4
+BG	7335	Божурово / Bozhurovo	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.8833	26.4333	4
+BG	7337	Горичево / Gorichevo	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.85	26.45	4
+BG	7338	Юпер / Juper	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.9167	26.4	4
+BG	7341	Сеслав / Seslav	Разград / Razgrad	RAZ	Кубрат / Kubrat	43.8667	26.3667	4
+BG	7074	Смирненски / Smirnenski	Русе / Ruse	RSE	Ветово / Vetovo	43.7667	26.3	4
+BG	7340	Тетово / Tetovo	Русе / Ruse	RSE	Русе / Ruse	43.8167	26.2833	4
+BG	7061	Юделник / Judelnik	Русе / Ruse	RSE	Сливо поле / Slivo pole	43.85	26.25	4
+BG	7062	Кошарна / Kosharna	Русе / Ruse	RSE	Сливо поле / Slivo pole	43.8833	26.3	4
+BG	7063	Стамболово / Stambolovo	Русе / Ruse	RSE	Сливо поле / Slivo pole	43.9	26.3	4
+BG	7065	Голямо Враново / Goljamo Vranovo	Русе / Ruse	RSE	Сливо поле / Slivo pole	43.95	26.3333	4
+BG	7067	Малко Враново / Malko Vranovo	Русе / Ruse	RSE	Сливо поле / Slivo pole	43.9333	26.3167	4
+BG	7068	Бабово / Babovo	Русе / Ruse	RSE	Сливо поле / Slivo pole	43.9833	26.3	4
+BG	7069	Бръшлен / Brushlen	Русе / Ruse	RSE	Сливо поле / Slivo pole	43.9833	26.3667	4
+BG	7070	Ряхово / Rjakhovo	Русе / Ruse	RSE	Сливо поле / Slivo pole	43.9833	26.25	4
+BG	7339	Черешово / Chereshovo	Русе / Ruse	RSE	Сливо поле / Slivo pole	43.9	26.35	4
+BG	7536	Цар Асен / Car Asen	Силистра / Silistra	SLS	Алфатар / Alfatar	43.8833	27.2833	4
+BG	7555	Алеково / Alekovo	Силистра / Silistra	SLS	Алфатар / Alfatar	43.85	27.35	4
+BG	7557	Бистра / Bistra	Силистра / Silistra	SLS	Алфатар / Alfatar	43.85	27.3833	4
+BG	7558	Кутловица / Kutlovica	Силистра / Silistra	SLS	Алфатар / Alfatar	43.8833	27.3667	4
+BG	7570	Алфатар / Alfatar	Силистра / Silistra	SLS	Алфатар / Alfatar	43.95	27.2833	4
+BG	7571	Васил Левски / Vasil Levski	Силистра / Silistra	SLS	Алфатар / Alfatar	43.9333	27.3833	4
+BG	7678	Чуковец / Chukovec	Силистра / Silistra	SLS	Алфатар / Alfatar	43.85	27.2667	4
+BG	7610	Зафирово / Zafirovo	Силистра / Silistra	SLS	Главиница / Glavinica	44	26.8333	4
+BG	7611	Богданци / Bogdanci	Силистра / Silistra	SLS	Главиница / Glavinica	43.9833	26.7833	4
+BG	7612	Косара / Kosara	Силистра / Silistra	SLS	Главиница / Glavinica	43.9667	26.8	4
+BG	7613	Коларово / Kolarovo	Силистра / Silistra	SLS	Главиница / Glavinica	44.0167	26.8833	4
+BG	7614	Черногор / Chernogor	Силистра / Silistra	SLS	Главиница / Glavinica	43.9333	26.75	4
+BG	7615	Ножарево / Nozharevo	Силистра / Silistra	SLS	Главиница / Glavinica	43.9167	26.8833	4
+BG	7617	Падина / Padina	Силистра / Silistra	SLS	Главиница / Glavinica	43.9	26.9167	4
+BG	7618	Суходол / Sukhodol	Силистра / Silistra	SLS	Главиница / Glavinica	43.9667	26.9167	4
+BG	7619	Бащино / Bashhino	Силистра / Silistra	SLS	Главиница / Glavinica	43.95	26.9333	4
+BG	7620	Малък Преславец / Maluk Preslavec	Силистра / Silistra	SLS	Главиница / Glavinica	44.0667	26.85	4
+BG	7621	Сокол / Sokol	Силистра / Silistra	SLS	Главиница / Glavinica	43.95	26.8667	4
+BG	7624	Долно Ряхово / Dolno Rjakhovo	Силистра / Silistra	SLS	Главиница / Glavinica	44.05	26.8	4
+BG	7625	Дичево / Dichevo	Силистра / Silistra	SLS	Главиница / Glavinica	43.9833	26.9	4
+BG	7630	Главиница / Glavinica	Силистра / Silistra	SLS	Главиница / Glavinica	43.9167	26.8333	4
+BG	7631	Калугерене / Kalugerene	Силистра / Silistra	SLS	Главиница / Glavinica	43.9167	26.8667	4
+BG	7632	Подлес / Podles	Силистра / Silistra	SLS	Главиница / Glavinica	43.8667	26.85	4
+BG	7633	Стефан Караджа / Stefan Karadzha	Силистра / Silistra	SLS	Главиница / Glavinica	43.9	26.7333	4
+BG	7634	Осен / Osen	Силистра / Silistra	SLS	Главиница / Glavinica	43.8833	26.7667	4
+BG	7685	Зебил / Zebil	Силистра / Silistra	SLS	Главиница / Glavinica	43.8167	26.8667	4
+BG	7687	Листец / Listec	Силистра / Silistra	SLS	Главиница / Glavinica	43.8333	26.8833	4
+BG	7688	Вълкан / Vulkan	Силистра / Silistra	SLS	Главиница / Glavinica	43.8333	26.8833	4
+BG	7689	Звенимир / Zvenimir	Силистра / Silistra	SLS	Главиница / Glavinica	43.8167	26.9167	4
+BG	7689	Зарица / Zarica	Силистра / Silistra	SLS	Главиница / Glavinica	43.8333	26.95	4
+BG	7650	Дулово / Dulovo	Силистра / Silistra	SLS	Дулово / Dulovo	43.8167	27.15	4
+BG	7651	Черник / Chernik	Силистра / Silistra	SLS	Дулово / Dulovo	43.8	27.1167	4
+BG	7656	Черковна / Cherkovna	Силистра / Silistra	SLS	Дулово / Dulovo	43.85	27.1833	4
+BG	7657	Водно / Vodno	Силистра / Silistra	SLS	Дулово / Dulovo	43.8667	27.1667	4
+BG	7658	Поройно / Porojno	Силистра / Silistra	SLS	Дулово / Dulovo	43.85	27.1167	4
+BG	7659	Раздел / Razdel	Силистра / Silistra	SLS	Дулово / Dulovo	43.7833	27.1	4
+BG	7670	Вокил / Vokil	Силистра / Silistra	SLS	Дулово / Dulovo	43.7833	27.0667	4
+BG	7671	Овен / Oven	Силистра / Silistra	SLS	Дулово / Dulovo	43.8	27.0667	4
+BG	7672	Межден / Mezhden	Силистра / Silistra	SLS	Дулово / Dulovo	43.8167	27.2167	4
+BG	7673	Козяк / Kozjak	Силистра / Silistra	SLS	Дулово / Dulovo	43.8	27.2	4
+BG	7674	Върбино / Vurbino	Силистра / Silistra	SLS	Дулово / Dulovo	43.8	27.25	4
+BG	7675	Колобър / Kolobur	Силистра / Silistra	SLS	Дулово / Dulovo	43.7833	27.1833	4
+BG	7677	Полковник Таслаково / Polkovnik Taslakovo	Силистра / Silistra	SLS	Дулово / Dulovo	43.7833	27.2167	4
+BG	7680	Окорш / Okorsh	Силистра / Silistra	SLS	Дулово / Dulovo	43.75	27.0333	4
+BG	7681	Паисиево / Paisievo	Силистра / Silistra	SLS	Дулово / Dulovo	43.7833	26.9667	4
+BG	7682	Долец / Dolec	Силистра / Silistra	SLS	Дулово / Dulovo	43.7833	26.9833	4
+BG	7683	Боил / Boil	Силистра / Silistra	SLS	Дулово / Dulovo	43.8	26.9667	4
+BG	7684	Орешене / Oreshene	Силистра / Silistra	SLS	Дулово / Dulovo	43.7833	26.9333	4
+BG	7690	Правда / Pravda	Силистра / Silistra	SLS	Дулово / Dulovo	43.8667	27	4
+BG	7691	Яребица / Jarebica	Силистра / Silistra	SLS	Дулово / Dulovo	43.85	27	4
+BG	7692	Руйно / Rujno	Силистра / Silistra	SLS	Дулово / Dulovo	43.8333	27.0333	4
+BG	7693	Чернолик / Chernolik	Силистра / Silistra	SLS	Дулово / Dulovo	43.8667	27.0833	4
+BG	7694	Златоклас / Zlatoklas	Силистра / Silistra	SLS	Дулово / Dulovo	43.9167	27.05	4
+BG	7551	Войново / Vojnovo	Силистра / Silistra	SLS	Кайнарджа / Kajnardzha	43.9833	27.4333	4
+BG	7560	Средище / Sredishhe	Силистра / Silistra	SLS	Кайнарджа / Kajnardzha	43.9	27.4833	4
+BG	7561	Господиново / Gospodinovo	Силистра / Silistra	SLS	Кайнарджа / Kajnardzha	43.9333	27.4833	4
+BG	7562	Стрелково / Strelkovo	Силистра / Silistra	SLS	Кайнарджа / Kajnardzha	43.9333	27.4333	4
+BG	7563	Давидово / Davidovo	Силистра / Silistra	SLS	Кайнарджа / Kajnardzha	43.8833	27.4667	4
+BG	7564	Попрусаново / Poprusanovo	Силистра / Silistra	SLS	Кайнарджа / Kajnardzha	43.9	27.4167	4
+BG	7567	Посев / Posev	Силистра / Silistra	SLS	Кайнарджа / Kajnardzha	43.8667	27.4167	4
+BG	7500	Силистра / Silistra	Силистра / Silistra	SLS	Силистра / Silistra	44.1167	27.2667	4
+BG	7538	Айдемир / Ajdemir	Силистра / Silistra	SLS	Силистра / Silistra	44.1	27.1667	4
+BG	7539	Калипетрово / Kalipetrovo	Силистра / Silistra	SLS	Силистра / Silistra	44.0833	27.2333	4
+BG	7541	Срацимир / Sracimir	Силистра / Silistra	SLS	Силистра / Silistra	43.9881	27.4762	
+BG	7542	Богорово / Bogorovo	Силистра / Silistra	SLS	Силистра / Silistra	44.0167	27.3667	4
+BG	7543	Главан / Glavan	Силистра / Silistra	SLS	Силистра / Silistra	43.9833	27.4167	4
+BG	7544	Българка / Bulgarka	Силистра / Silistra	SLS	Силистра / Silistra	44.0167	27.3333	4
+BG	7545	Попкралево / Popkralevo	Силистра / Silistra	SLS	Силистра / Silistra	43.9833	27.3833	4
+BG	7568	Брадвари / Bradvari	Силистра / Silistra	SLS	Силистра / Silistra	43.9333	27.1333	4
+BG	7569	Йорданово / Jordanovo	Силистра / Silistra	SLS	Силистра / Silistra	43.9833	27.1	4
+BG	7572	Професор Иширково / Profesor Ishirkovo	Силистра / Silistra	SLS	Силистра / Silistra	44	27.1667	4
+BG	7573	Бабук / Babuk	Силистра / Silistra	SLS	Силистра / Silistra	44.0167	27.25	4
+BG	7574	Казимир / Kazimir	Силистра / Silistra	SLS	Силистра / Silistra	43.9833	27.2	4
+BG	7575	Ценович / Cenovich	Силистра / Silistra	SLS	Силистра / Silistra	44.0167	27.25	4
+BG	7577	Смилец / Smilec	Силистра / Silistra	SLS	Силистра / Silistra	44.0167	27.15	4
+BG	7578	Сърпово / Surpovo	Силистра / Silistra	SLS	Силистра / Silistra	44.0167	27.0833	4
+BG	7579	Полковник Ламбриново / Polkovnik Lambrinovo	Силистра / Silistra	SLS	Силистра / Silistra	44.0333	27.15	4
+BG	7587	Сребърна / Sreburna	Силистра / Silistra	SLS	Силистра / Silistra	44.1	27.05	4
+BG	7588	Ветрен / Vetren	Силистра / Silistra	SLS	Силистра / Silistra	44.1333	27.0333	4
+BG	7580	Искра / Iskra	Силистра / Silistra	SLS	Ситово / Sitovo	44	26.9833	4
+BG	7582	Нова Попина / Nova Popina	Силистра / Silistra	SLS	Ситово / Sitovo	44.0333	26.95	4
+BG	7583	Ситово / Sitovo	Силистра / Silistra	SLS	Ситово / Sitovo	44.0167	27.0167	4
+BG	7584	Поляна / Poljana	Силистра / Silistra	SLS	Ситово / Sitovo	44.0667	26.9833	4
+BG	7585	Слатина / Slatina	Силистра / Silistra	SLS	Ситово / Sitovo	43.9833	27.05	4
+BG	7589	Гарван / Garvan	Силистра / Silistra	SLS	Ситово / Sitovo	44.0833	26.9	4
+BG	7590	Попина / Popina	Силистра / Silistra	SLS	Ситово / Sitovo	44.1167	26.95	4
+BG	7660	Добротица / Dobrotica	Силистра / Silistra	SLS	Ситово / Sitovo	43.8292	27.0875	
+BG	7661	Ирник / Irnik	Силистра / Silistra	SLS	Ситово / Sitovo	43.9333	26.9833	4
+BG	7662	Босна / Bosna	Силистра / Silistra	SLS	Ситово / Sitovo	43.9667	26.9667	4
+BG	7663	Любен / Ljuben	Силистра / Silistra	SLS	Ситово / Sitovo	43.9333	27.05	4
+BG	7664	Ястребна / Jastrebna	Силистра / Silistra	SLS	Ситово / Sitovo	43.9667	27.0667	4
+BG	7600	Тутракан / Tutrakan	Силистра / Silistra	SLS	Тутракан / Tutrakan	44.05	26.6167	4
+BG	7622	Пожарево / Pozharevo	Силистра / Silistra	SLS	Тутракан / Tutrakan	44.05	26.7167	4
+BG	7623	Дунавец / Dunavec	Силистра / Silistra	SLS	Тутракан / Tutrakan	44.0667	26.75	4
+BG	7627	Царев дол / Carev dol	Силистра / Silistra	SLS	Тутракан / Tutrakan	43.9667	26.7333	4
+BG	7628	Антимово / Antimovo	Силистра / Silistra	SLS	Тутракан / Tutrakan	43.9833	26.6833	4
+BG	7629	Търновци / Turnovci	Силистра / Silistra	SLS	Тутракан / Tutrakan	43.9833	26.7167	4
+BG	7635	Преславци / Preslavci	Силистра / Silistra	SLS	Тутракан / Tutrakan	43.9167	26.7	4
+BG	7637	Старо село / Staro selo	Силистра / Silistra	SLS	Тутракан / Tutrakan	43.9833	26.5333	4
+BG	7638	Варненци / Varnenci	Силистра / Silistra	SLS	Тутракан / Tutrakan	43.9333	26.6167	4
+BG	7639	Шуменци / Shumenci	Силистра / Silistra	SLS	Тутракан / Tutrakan	43.9667	26.6	4
+BG	7640	Цар Самуил / Car Samuil	Силистра / Silistra	SLS	Тутракан / Tutrakan	43.9667	26.4	4
+BG	7643	Белица / Belica	Силистра / Silistra	SLS	Тутракан / Tutrakan	43.9167	26.6667	4
+BG	7645	Нова Черна / Nova Cherna	Силистра / Silistra	SLS	Тутракан / Tutrakan	44.0111	26.5	4
+BG	7647	Сяново / Sjanovo	Силистра / Silistra	SLS	Тутракан / Tutrakan	43.95	26.5	4
+BG	7649	Бреница / Brenica	Силистра / Silistra	SLS	Тутракан / Tutrakan	43.8833	26.6167	4
+BG	7660	Добротица / Dobrotica	Търговище / Turgovishhe	TGV	Антоново / Antonovo	43.8292	27.0875	
+RO	817030	Ciocile	Brăila	08		44.8167	27.2333	4
+RO	817031	Chichineţu	Brăila	08		44.8167	27.2833	4
+RO	817032	Chioibăşeşti	Brăila	08		44.7865	27.266	4
+RO	817033	Odăieni	Brăila	08		44.872	27.2186	4
+RO	817035	Cireşu	Brăila	08		44.95	27.35	4
+RO	817036	Batogu	Brăila	08		44.997	27.4303	4
+RO	817038	Scărlăteşti	Brăila	08		44.9478	27.3933	4
+RO	817039	Vultureni	Brăila	08		44.9401	27.3648	4
+RO	817040	Dudeşti	Brăila	08		44.9	27.4333	4
+RO	817041	Bumbăcari	Brăila	08		44.8955	27.454	4
+RO	817042	Tătaru	Brăila	08		44.8448	27.4338	4
+RO	817120	Roşiori	Brăila	08		44.8	27.3833	4
+RO	817121	Colţea	Brăila	08		44.8457	27.3328	4
+RO	817122	Florica	Brăila	08		44.8303	27.3344	4
+RO	817123	Pribeagu	Brăila	08		44.8817	27.314	4
+RO	817190	Ulmu	Brăila	08		44.95	27.3167	4
+RO	817191	Jugureanu	Brăila	08		44.9431	27.2788	4
+RO	817220	Zăvoaia	Brăila	08		44.95	27.4833	4
+RO	817221	Dudescu	Brăila	08		44.9507	27.4326	4
+RO	125200	Pogoanele	Buzău	11		44.9167	27	4
+RO	125201	Căldărăşti	Buzău	11		44.8938	27.034	4
+RO	127005	Amaru	Buzău	11		44.9333	26.5833	4
+RO	127006	Câmpeni	Buzău	11		44.9681	26.633	4
+RO	127007	Dulbanu	Buzău	11		44.9062	26.5974	4
+RO	127008	Lacu Sinaia	Buzău	11		44.9285	26.5568	4
+RO	127009	Lunca (Amaru)	Buzău	11		44.9579	26.6405	4
+RO	127011	Scorţeanca	Buzău	11		44.94	26.5787	4
+RO	127090	Brădeanu	Buzău	11		44.9333	26.85	4
+RO	127091	Mitropolia	Buzău	11		44.9333	26.85	4
+RO	127092	Smârdan	Buzău	11		44.8833	26.8333	4
+RO	127257	Ileana	Buzău	11		44.8607	26.6285	4
+RO	127258	Pitulicea	Buzău	11		44.8915	26.6616	4
+RO	127260	Glodeanu-Siliştea	Buzău	11		44.8333	26.8	4
+RO	127261	Casota	Buzău	11		44.8518	26.7148	4
+RO	127262	Cârligu Mare	Buzău	11		44.8482	26.7521	4
+RO	127263	Cârligu Mic	Buzău	11		44.8406	26.7666	4
+RO	127264	Corbu (Glodeanu-Siliştea)	Buzău	11		44.8566	26.7079	4
+RO	127266	Cotorca	Buzău	11		44.8226	26.8258	4
+RO	127267	Satu Nou (Glodeanu-Siliştea)	Buzău	11		44.8194	26.8392	4
+RO	127268	Văcăreasca	Buzău	11		44.847	26.7303	4
+RO	127290	Largu	Buzău	11		44.9667	27.15	4
+RO	127291	Scărlăteşti	Buzău	11		44.9721	27.1809	4
+RO	127315	Luciu	Buzău	11		44.9667	27.0833	4
+RO	127316	Caragele	Buzău	11		44.9794	27.034	4
+RO	127375	Mihăileşti	Buzău	11		44.9167	26.6667	4
+RO	127376	Colţăneni	Buzău	11		44.9256	26.669	4
+RO	127377	Florica	Buzău	11		44.908	26.7663	4
+RO	127378	Mărgineanu	Buzău	11		44.9401	26.6657	4
+RO	127379	Satu Nou (Mihăileşti)	Buzău	11		44.92	26.6808	4
+RO	127380	Movila Banului	Buzău	11		44.9833	26.6833	4
+RO	127381	Cioranca	Buzău	11		44.987	26.7179	4
+RO	127382	Limpeziş	Buzău	11		44.9536	26.7049	4
+RO	127410	Padina	Buzău	11		44.8333	27.1167	4
+RO	127411	Tătuleşti	Buzău	11		44.906	27.1231	4
+RO	127520	Ruşeţu	Buzău	11		44.95	27.2167	4
+RO	127521	Sergent Ionel Ştefan	Buzău	11		44.9232	27.2196	4
+RO	127538	Vintileanca	Buzău	11		44.985	26.5801	4
+RO	127575	Scutelnici	Buzău	11		44.85	26.9167	4
+RO	127576	Arcanu	Buzău	11		44.8367	26.9885	4
+RO	127577	Brăgăreasa	Buzău	11		44.824	26.9329	4
+RO	127578	Lipănescu	Buzău	11		44.85	26.9	4
+RO	127595	Smeeni	Buzău	11		44.9833	26.85	4
+RO	127596	Albeşti	Buzău	11		44.9902	26.9261	4
+RO	127598	Călţuna	Buzău	11		44.9638	26.9511	4
+RO	127599	Moisica	Buzău	11		44.9969	26.8925	4
+RO	127601	Udaţi-Lucieni	Buzău	11		44.9713	26.9717	4
+RO	127602	Udaţi-Mânzu	Buzău	11		44.9833	26.95	4
+RO	907220	Ostrov	Constanţa	14		44.1167	27.3667	4
+RO	907221	Almălău	Constanţa	14		44.0849	27.3434	4
+RO	907222	Bugeac	Constanţa	14		44.0978	27.4329	4
+RO	907223	Esechioi	Constanţa	14		44.0316	27.4213	4
+RO	907224	Galiţa	Constanţa	14		44.1	27.4912	4
+RO	907226	Gârliţa	Constanţa	14		44.0667	27.4833	4
+RO	920001	Bora	Ialomiţa	22		44.5579	27.3893	4
+RO	920002	Slobozia Nouă	Ialomiţa	22		44.6025	27.3872	4
+RO	920003	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920004	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920005	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920006	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920007	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920012	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920013	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920014	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920015	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920016	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920017	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920018	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920022	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920023	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920024	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920025	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920030	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920031	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920032	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920033	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920034	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920035	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920036	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920041	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920042	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920043	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920044	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920049	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920050	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920051	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920055	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920056	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920057	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920058	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920063	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920064	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920065	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920066	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920072	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920073	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920074	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920075	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920080	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920081	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920082	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920083	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920084	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920085	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920086	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920087	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920092	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920093	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920094	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920095	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	920096	Slobozia	Ialomiţa	22		44.5647	27.3633	4
+RO	925300	Urziceni	Ialomiţa	22		44.7167	26.6333	4
+RO	927005	Adâncata	Ialomiţa	22		44.7667	26.4333	4
+RO	927006	Patru Fraţi	Ialomiţa	22		44.7367	26.4706	4
+RO	927010	Albeşti	Ialomiţa	22		44.5333	27.1333	4
+RO	927011	Bataluri	Ialomiţa	22		44.5274	27.1493	4
+RO	927012	Bueşti	Ialomiţa	22		44.5447	27.1873	4
+RO	927013	Marsilieni	Ialomiţa	22		44.5399	27.0922	4
+RO	927015	Alexeni	Ialomiţa	22		44.6833	26.7	4
+RO	927020	Amara	Ialomiţa	22		44.6167	27.3167	4
+RO	927021	Amara Nouă	Ialomiţa	22		44.614	27.3421	4
+RO	927025	Andrăşeşti	Ialomiţa	22		44.5667	27.1333	4
+RO	927026	Orboeşti	Ialomiţa	22		44.5776	27.1043	4
+RO	927030	Armăşeşti	Ialomiţa	22		44.75	26.5833	4
+RO	927031	Bărbuleşti	Ialomiţa	22		44.7263	26.5993	4
+RO	927032	Malu Roşu	Ialomiţa	22		44.7809	26.5794	4
+RO	927033	Nenişori	Ialomiţa	22		44.7608	26.5761	4
+RO	927035	Axintele	Ialomiţa	22		44.6	26.7833	4
+RO	927036	Bărbătescu	Ialomiţa	22		44.6107	26.8002	4
+RO	927037	Horia	Ialomiţa	22		44.5375	26.8027	4
+RO	927040	Balaciu	Ialomiţa	22		44.6333	26.8833	4
+RO	927041	Copuzu	Ialomiţa	22		44.6028	26.8995	4
+RO	927042	Crăsanii de Jos	Ialomiţa	22		44.6007	26.8781	4
+RO	927043	Crăsanii de Sus	Ialomiţa	22		44.6167	26.8167	4
+RO	927044	Sărăţeni	Ialomiţa	22		44.6342	26.9269	4
+RO	927045	Bărcăneşti	Ialomiţa	22		44.6333	26.65	4
+RO	927046	Condeeşti	Ialomiţa	22		44.6276	26.6915	4
+RO	927055	Brazii	Ialomiţa	22		44.7667	26.35	4
+RO	927056	Maia	Ialomiţa	22		44.7362	26.4015	4
+RO	927057	Movileanca	Ialomiţa	22		44.7842	26.3211	4
+RO	927058	Răsimnicea	Ialomiţa	22		44.7777	26.3389	4
+RO	927060	Bucu	Ialomiţa	22		44.6053	27.4934	4
+RO	927065	Căzăneşti	Ialomiţa	22		44.6167	27.0167	4
+RO	927070	Ciocârlia	Ialomiţa	22		44.8	26.6667	4
+RO	927071	Cotorca	Ialomiţa	22		44.7782	26.6627	4
+RO	927075	Ciochina	Ialomiţa	22		44.5833	27.0667	4
+RO	927076	Borduşelu	Ialomiţa	22		44.5563	27.0425	4
+RO	927077	Orezu	Ialomiţa	22		44.585	26.9945	4
+RO	927078	Piersica	Ialomiţa	22		44.5655	27.0023	4
+RO	927080	Ciulniţa	Ialomiţa	22		44.5333	27.35	4
+RO	927081	Ion Ghica	Ialomiţa	22		44.531	27.3063	4
+RO	927082	Ivăneşti	Ialomiţa	22		44.536	27.2801	4
+RO	927083	Poiana	Ialomiţa	22		44.5489	27.2584	4
+RO	927085	Cocora	Ialomiţa	22		44.7333	27.05	4
+RO	927086	Colelia	Ialomiţa	22		44.7611	27.0069	4
+RO	927090	Cosâmbeşti	Ialomiţa	22		44.5593	27.4344	4
+RO	927091	Gimbăşani	Ialomiţa	22		44.5605	27.4847	4
+RO	927095	Coşereni	Ialomiţa	22		44.6833	26.5667	4
+RO	927096	Borăneşti	Ialomiţa	22		44.6607	26.605	4
+RO	927097	Sinteşti	Ialomiţa	22		44.6664	26.5847	4
+RO	927100	Drăgoeşti	Ialomiţa	22		44.5887	26.5672	4
+RO	927101	Chiroiu-Pământeni	Ialomiţa	22		44.6	26.5	4
+RO	927102	Chiroiu-Satu Nou	Ialomiţa	22		44.5942	26.4914	4
+RO	927103	Chiroiu-Ungureni	Ialomiţa	22		44.5899	26.4989	4
+RO	927104	Valea Bisericii	Ialomiţa	22		44.5887	26.5672	4
+RO	927105	Dridu	Ialomiţa	22		44.7	26.45	4
+RO	927106	Dridu-Snagov	Ialomiţa	22		44.7126	26.453	4
+RO	927107	Moldoveni	Ialomiţa	22		44.7142	26.5188	4
+RO	927115	Fierbinţi-Târg	Ialomiţa	22		44.7	26.35	4
+RO	927116	Fierbinţii de Jos	Ialomiţa	22		44.6952	26.3963	4
+RO	927117	Fierbinţii de Sus	Ialomiţa	22		44.6819	26.402	4
+RO	927118	Grecii de Jos	Ialomiţa	22		44.6723	26.3525	4
+RO	927120	Gârbovi	Ialomiţa	22		44.7833	26.7667	4
+RO	927125	Gheorghe Doja	Ialomiţa	22		44.6162	27.1874	4
+RO	927130	Gheorghe Lazăr	Ialomiţa	22		44.6333	27.45	4
+RO	927140	Grindu	Ialomiţa	22		44.7667	26.9167	4
+RO	927145	Griviţa	Ialomiţa	22		44.7333	27.2833	4
+RO	927146	Smirna	Ialomiţa	22		44.724	27.3548	4
+RO	927147	Traian	Ialomiţa	22		44.7635	27.3434	4
+RO	927150	Ion Roată	Ialomiţa	22		44.6667	26.7667	4
+RO	927151	Broşteni	Ialomiţa	22		44.6719	26.7479	4
+RO	927155	Jilavele	Ialomiţa	22		44.7667	26.5333	4
+RO	927156	Slătioarele	Ialomiţa	22		44.7861	26.5169	4
+RO	927160	Manasia	Ialomiţa	22		44.7	26.6667	4
+RO	927170	Miloşeşti	Ialomiţa	22		44.7333	27.2333	4
+RO	927171	Nicoleşti	Ialomiţa	22		44.7592	27.2125	4
+RO	927172	Tovărăşia	Ialomiţa	22		44.7823	27.1644	4
+RO	927176	Bărăganu	Ialomiţa	22		44.7062	27.3276	1
+RO	927180	Moviliţa	Ialomiţa	22		44.65	26.4833	4
+RO	927181	Biţina-Pământeni	Ialomiţa	22		44.6167	26.4667	4
+RO	927182	Biţina-Ungureni	Ialomiţa	22		44.6059	26.4822	4
+RO	927183	Roşiori	Ialomiţa	22		44.6127	26.535	4
+RO	927185	Munteni-Buzău	Ialomiţa	22		44.6333	26.9833	4
+RO	927190	Perieţi	Ialomiţa	22		44.55	27.2167	4
+RO	927191	Fundata	Ialomiţa	22		44.5884	27.2582	4
+RO	927192	Misleanu	Ialomiţa	22		44.5743	27.2141	4
+RO	927193	Păltinişu	Ialomiţa	22		44.5659	27.3014	4
+RO	927194	Stejaru	Ialomiţa	22		44.5686	27.284	4
+RO	927195	Reviga	Ialomiţa	22		44.7167	27.1	4
+RO	927196	Crunţi	Ialomiţa	22		44.6608	27.1112	4
+RO	927197	Mircea cel Bătrân	Ialomiţa	22		44.6997	27.1261	4
+RO	927198	Rovine	Ialomiţa	22		44.6954	27.0936	4
+RO	927200	Sălcioara	Ialomiţa	22		44.5333	26.8833	4
+RO	927201	Raşi	Ialomiţa	22		44.5353	26.9249	4
+RO	927210	Scânteia	Ialomiţa	22		44.734	27.4659	4
+RO	927211	Iazu	Ialomiţa	22		44.7312	27.4207	4
+RO	927215	Sfântu Gheorghe	Ialomiţa	22		44.65	26.8333	4
+RO	927216	Butoiu	Ialomiţa	22		44.6484	26.8394	4
+RO	927217	Malu	Ialomiţa	22		44.6501	26.8245	4
+RO	927220	Sineşti	Ialomiţa	22		44.5667	26.3833	4
+RO	927221	Boteni	Ialomiţa	22		44.5697	26.4544	4
+RO	927222	Cătruneşti	Ialomiţa	22		44.5569	26.3912	4
+RO	927223	Hagieşti	Ialomiţa	22		44.5451	26.4368	4
+RO	927224	Lilieci	Ialomiţa	22		44.5495	26.3783	4
+RO	927226	Livedea	Ialomiţa	22		44.5879	26.4293	4
+RO	927245	Valea Măcrişului	Ialomiţa	22		44.7438	26.8301	4
+RO	927246	Grindaşi	Ialomiţa	22		44.7273	26.8401	4
+RO	927250	Vlădeni	Ialomiţa	22		44.6089	27.1774	1
+RO	106303	Cherba	Prahova	30		44.9973	26.2936	4
+RO	106305	Mărunţiş	Prahova	30		44.9937	26.2765	4
+RO	106309	Ulmi	Prahova	30		44.9549	26.2554	4
+RO	106311	Valea Crângului	Prahova	30		44.9939	26.2593	4
+RO	107012	Cioceni	Prahova	30		44.9078	26.2856	4
+RO	107035	Baba Ana	Prahova	30		44.9667	26.45	4
+RO	107036	Cireşanu	Prahova	30		44.9803	26.5119	4
+RO	107037	Conduratu	Prahova	30		44.9724	26.4337	4
+RO	107038	Crângurile	Prahova	30		44.9961	26.488	4
+RO	107039	Satu Nou (Baba Ana)	Prahova	30		44.9576	26.5323	4
+RO	107077	Grădiştea	Prahova	30		44.888	26.5152	4
+RO	107156	Cioranii de Sus	Prahova	30		44.8392	26.3947	4
+RO	107160	Cioranii de Jos	Prahova	30		44.8167	26.4167	4
+RO	107170	Colceag	Prahova	30		44.95	26.35	4
+RO	107171	Inoteşti	Prahova	30		44.9615	26.3578	4
+RO	107172	Parepa-Ruşani	Prahova	30		44.9058	26.3548	4
+RO	107173	Vâlcelele	Prahova	30		44.9392	26.3812	4
+RO	107210	Drăgăneşti	Prahova	30		44.8167	26.3	4
+RO	107211	Bărăitaru	Prahova	30		44.8609	26.3501	4
+RO	107213	Cornu de Jos (Drăgăneşti)	Prahova	30		44.8395	26.2702	4
+RO	107214	Hătcărău	Prahova	30		44.81	26.3225	4
+RO	107216	Meri	Prahova	30		44.8337	26.3086	4
+RO	107217	Tufani	Prahova	30		44.7991	26.3256	4
+RO	107260	Fulga	Prahova	30		44.8238	26.3007	1
+RO	107261	Fulga de Jos	Prahova	30		44.8815	26.4426	4
+RO	107262	Fulga de Sus	Prahova	30		44.9	26.45	4
+RO	107265	Gherghiţa	Prahova	30		44.8	26.2667	4
+RO	107268	Malamuc	Prahova	30		44.7962	26.3068	4
+RO	107272	Ungureni (Gherghiţa)	Prahova	30		44.7972	26.2873	4
+RO	107510	Sălciile	Prahova	30		44.8167	26.4833	4
+RO	107615	Tomşani	Prahova	30		44.95	26.2833	4
+RO	107616	Loloiasca	Prahova	30		44.9681	26.2914	4
+RO	107617	Magula	Prahova	30		44.9318	26.3011	4
+RO	107618	Sătucu	Prahova	30		44.9548	26.2958	4
+RO	910001	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910002	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910003	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910004	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910005	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910010	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910011	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910012	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910013	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910014	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910019	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910020	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910021	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910022	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910023	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910024	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910025	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910026	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910027	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910028	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910029	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910030	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910031	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910032	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910033	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910034	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910035	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910036	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910040	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910041	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910042	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910043	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910044	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910045	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910048	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910049	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910050	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910051	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910052	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910053	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910054	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910058	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910059	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910060	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910061	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910062	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910067	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910068	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910069	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910070	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910071	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910077	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910078	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910079	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910080	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910081	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910085	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910086	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910087	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910088	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910089	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910093	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910094	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910095	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910096	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910097	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910098	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910102	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910103	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910104	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910105	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910110	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910111	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910112	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910113	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910114	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910115	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910116	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910117	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910118	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910119	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910120	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910125	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910126	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910127	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910128	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910129	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910130	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910131	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910132	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910134	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910135	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910136	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910137	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910138	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910139	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910144	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910145	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910146	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910147	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910148	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910149	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910153	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910154	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910155	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910156	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910157	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910158	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910160	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910161	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910162	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910163	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910164	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	910165	Călăraşi	Călăraşi	41		44.2051	27.3136	4
+RO	915100	Budeşti	Călăraşi	41		44.2347	26.4658	4
+RO	915101	Aprozi	Călăraşi	41		44.2662	26.5021	4
+RO	915102	Buciumeni	Călăraşi	41		44.2546	26.4164	4
+RO	915103	Crivăţ	Călăraşi	41		44.1934	26.4385	4
+RO	915104	Gruiu	Călăraşi	41		44.2327	26.4182	4
+RO	915200	Fundulea	Călăraşi	41		44.4667	26.5167	4
+RO	915201	Alexandru I. Cuza	Călăraşi	41		44.4278	26.4833	4
+RO	915202	Gostilele	Călăraşi	41		44.5031	26.4974	4
+RO	915300	Lehliu-Gară	Călăraşi	41		44.4333	26.85	4
+RO	915301	Buzoeni	Călăraşi	41		44.414	26.8121	4
+RO	915302	Răzvani	Călăraşi	41		44.4211	26.8809	4
+RO	915303	Valea Seacă	Călăraşi	41		44.4108	26.8977	4
+RO	915400	Olteniţa	Călăraşi	41		44.0833	26.6333	4
+RO	917005	Alexandru Odobescu	Călăraşi	41		44.2667	27.0833	4
+RO	917006	Gălăţui	Călăraşi	41		44.2632	27.1124	4
+RO	917007	Nicolae Bălcescu (Alexandru Odobescu)	Călăraşi	41		44.286	27.0788	4
+RO	917010	Belciugatele	Călăraşi	41		44.4833	26.4333	4
+RO	917011	Cândeasca	Călăraşi	41		44.4871	26.4444	4
+RO	917012	Cojeşti	Călăraşi	41		44.4988	26.4049	4
+RO	917013	Mataraua	Călăraşi	41		44.5513	26.4612	4
+RO	917014	Măriuţa	Călăraşi	41		44.5343	26.4849	4
+RO	917015	Borcea	Călăraşi	41		44.511	26.4457	1
+RO	917020	Căscioarele	Călăraşi	41		44.1261	26.4697	4
+RO	917025	Chirnogi	Călăraşi	41		44.1167	26.5667	4
+RO	917030	Chiselet	Călăraşi	41		44.1833	26.85	4
+RO	917035	Ciocăneşti	Călăraşi	41		44.2	27.0667	4
+RO	917040	Curcani	Călăraşi	41		44.2	26.5833	4
+RO	917041	Sălcioara	Călăraşi	41		44.2057	26.5645	4
+RO	917045	Cuza Vodă	Călăraşi	41		44.2667	27.2667	4
+RO	917046	Călăraşii Vechi	Călăraşi	41		44.271	27.2907	4
+RO	917047	Ceacu	Călăraşi	41		44.2653	27.2521	4
+RO	917051	Coslogeni	Călăraşi	41		44.2264	27.4964	4
+RO	917052	Libertatea	Călăraşi	41		44.2692	27.4993	4
+RO	917055	Dor Mărunt	Călăraşi	41		44.45	26.9167	4
+RO	917056	Dâlga	Călăraşi	41		44.4423	27.073	4
+RO	917057	Dâlga-Gară	Călăraşi	41		44.4333	27.05	4
+RO	917058	Înfrăţirea	Călăraşi	41		44.4073	26.9913	4
+RO	917059	Ogoru	Călăraşi	41		44.4554	26.9043	4
+RO	917061	Pelinu	Călăraşi	41		44.4629	27.0134	4
+RO	917065	Dorobanţu	Călăraşi	41		44.2167	26.95	4
+RO	917066	Boşneagu	Călăraşi	41		44.2384	26.9336	4
+RO	917067	Vărăşti	Călăraşi	41		44.2124	26.9719	4
+RO	917080	Dragalina	Călăraşi	41		44.4333	27.3167	4
+RO	917081	Ciulniţa-Gară	Călăraşi	41		44.446	27.2596	1
+RO	917082	Constantin Brâncoveanu	Călăraşi	41		44.4784	27.4127	4
+RO	917083	Drajna Nouă	Călăraşi	41		44.4226	27.3801	4
+RO	917085	Dragoş Vodă	Călăraşi	41		44.4333	27.15	4
+RO	917086	Bogdana	Călăraşi	41		44.4298	27.1379	4
+RO	917087	Socoalele	Călăraşi	41		44.4786	27.1604	4
+RO	917090	Frăsinet	Călăraşi	41		44.3167	26.8	4
+RO	917091	Curăteşti	Călăraşi	41		44.2778	26.8364	4
+RO	917092	Dăneşti	Călăraşi	41		44.3357	26.8319	4
+RO	917093	Frăsinetu de Jos	Călăraşi	41		44.31	26.8232	4
+RO	917094	Luptători	Călăraşi	41		44.3033	26.8111	4
+RO	917096	Tăriceni	Călăraşi	41		44.2998	26.8297	4
+RO	917100	Frumuşani	Călăraşi	41		44.2961	26.3256	4
+RO	917101	Orăşti	Călăraşi	41		44.3185	26.2845	4
+RO	917102	Pasărea	Călăraşi	41		44.2839	26.33	4
+RO	917103	Pădurişu	Călăraşi	41		44.3163	26.3045	4
+RO	917104	Piţigaia	Călăraşi	41		44.3568	26.3413	4
+RO	917106	Postăvari	Călăraşi	41		44.3303	26.2756	4
+RO	917110	Fundeni	Călăraşi	41		44.3833	26.35	4
+RO	917115	Grădiştea	Călăraşi	41		44.1333	26.75	4
+RO	917116	Bogata	Călăraşi	41		44.2071	27.1144	4
+RO	917117	Cuneşti	Călăraşi	41		44.2223	27.1773	4
+RO	917118	Rasa	Călăraşi	41		44.214	27.1472	4
+RO	917120	Gurbăneşti	Călăraşi	41		44.3833	26.7	4
+RO	917121	Codreni	Călăraşi	41		44.3911	26.6517	4
+RO	917122	Coţofanca	Călăraşi	41		44.3814	26.7024	4
+RO	917123	Preasna	Călăraşi	41		44.3868	26.6696	4
+RO	917124	Preasna Veche	Călăraşi	41		44.3615	26.7184	4
+RO	917126	Valea Presnei	Călăraşi	41		44.3515	26.7198	4
+RO	917130	Ileana	Călăraşi	41		44.5167	26.6667	4
+RO	917131	Arţari	Călăraşi	41		44.5672	26.6716	4
+RO	917132	Florica	Călăraşi	41		44.4935	26.6376	4
+RO	917133	Podari	Călăraşi	41		44.4884	26.6444	4
+RO	917134	Răsurile	Călăraşi	41		44.545	26.7632	4
+RO	917136	Răzoarele	Călăraşi	41		44.5234	26.677	4
+RO	917137	Satu Nou	Călăraşi	41		44.5199	26.7455	4
+RO	917138	Ştefăneşti	Călăraşi	41		44.5113	26.7379	4
+RO	917139	Vlăiculeşti	Călăraşi	41		44.5858	26.6668	4
+RO	917140	Independenţa	Călăraşi	41		44.2833	27.15	4
+RO	917141	Potcoava	Călăraşi	41		44.2633	27.1322	4
+RO	917142	Vişinii	Călăraşi	41		44.2968	27.1863	4
+RO	917150	Lehliu	Călăraşi	41		44.4333	26.85	4
+RO	917151	Săpunari	Călăraşi	41		44.5014	26.8367	4
+RO	917155	Luica	Călăraşi	41		44.2333	26.5833	4
+RO	917156	Valea Stânii	Călăraşi	41		44.2514	26.6164	4
+RO	917160	Lupşanu	Călăraşi	41		44.3833	26.9	4
+RO	917161	Nucetu	Călăraşi	41		44.3949	26.9003	4
+RO	917162	Plevna	Călăraşi	41		44.3637	26.9944	4
+RO	917163	Valea Rusului	Călăraşi	41		44.3717	27.0071	4
+RO	917165	Radu Vodă	Călăraşi	41		44.3856	26.9254	4
+RO	917170	Mânăstirea	Călăraşi	41		44.2167	26.9	4
+RO	917171	Coconi	Călăraşi	41		44.2477	26.8841	4
+RO	917172	Sultana	Călăraşi	41		44.2606	26.8542	4
+RO	917175	Mitreni	Călăraşi	41		44.1667	26.6	4
+RO	917176	Clăteşti	Călăraşi	41		44.1432	26.6001	4
+RO	917177	Valea Roşie	Călăraşi	41		44.1776	26.6346	4
+RO	917180	Modelu	Călăraşi	41		44.1957	27.3872	4
+RO	917181	Radu Negru	Călăraşi	41		44.2637	27.3808	4
+RO	917182	Stoeneşti	Călăraşi	41		44.2686	27.3621	4
+RO	917183	Tonea	Călăraşi	41		44.2053	27.4073	4
+RO	917185	Nana	Călăraşi	41		44.2667	26.5833	4
+RO	917190	Nicolae Bălcescu	Călăraşi	41		44.286	27.0788	4
+RO	917191	Fântâna Doamnei	Călăraşi	41		44.4263	26.7344	4
+RO	917192	Paicu	Călăraşi	41		44.4595	26.7919	4
+RO	917196	Mărculeşti-Gară	Călăraşi	41		44.4248	27.4957	4
+RO	917197	Tudor Vladimirescu	Călăraşi	41		44.4359	27.4637	4
+RO	917200	Plătăreşti	Călăraşi	41		44.35	26.3667	4
+RO	917201	Cucuieţi	Călăraşi	41		44.331	26.394	4
+RO	917202	Dorobanţu (Plătăreşti)	Călăraşi	41		44.3542	26.3934	4
+RO	917203	Podu Pitarului	Călăraşi	41		44.3405	26.3789	4
+RO	917205	Radovanu	Călăraşi	41		44.2	26.5167	4
+RO	917206	Valea Popii	Călăraşi	41		44.1619	26.5473	4
+RO	917210	Roseţi	Călăraşi	41		44.4259	26.6353	1
+RO	917215	Săruleşti	Călăraşi	41		44.4167	26.65	4
+RO	917216	Măgureni	Călăraşi	41		44.4137	26.6287	4
+RO	917217	Polceşti	Călăraşi	41		44.4369	26.6069	4
+RO	917218	Sănduliţa	Călăraşi	41		44.4179	26.6331	4
+RO	917219	Săruleşti-Gară	Călăraşi	41		44.4444	26.6578	4
+RO	917221	Sătucu	Călăraşi	41		44.3843	26.5856	4
+RO	917222	Solacolu	Călăraşi	41		44.3794	26.5576	4
+RO	917225	Sohatu	Călăraşi	41		44.3167	26.5	4
+RO	917226	Progresu	Călăraşi	41		44.3589	26.4611	4
+RO	917230	Spanţov	Călăraşi	41		44.1167	26.7833	4
+RO	917231	Cetatea Veche	Călăraşi	41		44.134	26.7659	4
+RO	917232	Stancea	Călăraşi	41		44.1368	26.8123	4
+RO	917235	Şoldanu	Călăraşi	41		44.2167	26.5167	4
+RO	917236	Negoeşti	Călăraşi	41		44.2306	26.5015	4
+RO	917240	Ştefan Vodă	Călăraşi	41		44.3167	27.3167	4
+RO	917250	Tămădău Mare	Călăraşi	41		44.4667	26.55	4
+RO	917251	Călăreţi	Călăraşi	41		44.4846	26.6063	4
+RO	917252	Dârvari	Călăraşi	41		44.4745	26.5398	4
+RO	917253	Plumbuita	Călăraşi	41		44.4539	26.5772	4
+RO	917254	Săcele	Călăraşi	41		44.4372	26.5907	4
+RO	917256	Şeinoiu	Călăraşi	41		44.4408	26.5787	4
+RO	917257	Tămădău Mic	Călăraşi	41		44.458	26.5706	4
+RO	917260	Ulmeni	Călăraşi	41		44.15	26.7167	4
+RO	917265	Ulmu	Călăraşi	41		44.2667	26.9167	4
+RO	917266	Chirnogi (Ulmu)	Călăraşi	41		44.2725	26.9177	4
+RO	917267	Făurei	Călăraşi	41		44.2934	26.8979	4
+RO	917268	Zimbru	Călăraşi	41		44.3182	26.9359	4
+RO	917275	Valea Argovei	Călăraşi	41		44.35	26.7833	4
+RO	917276	Lunca	Călăraşi	41		44.3426	26.7727	4
+RO	917277	Ostrovu	Călăraşi	41		44.3307	26.7879	4
+RO	917278	Siliştea	Călăraşi	41		44.3656	26.7585	4
+RO	917279	Vlădiceasca	Călăraşi	41		44.3481	26.7982	4
+RO	917280	Vasilaţi	Călăraşi	41		44.2878	26.4475	4
+RO	917281	Nuci	Călăraşi	41		44.2801	26.4158	4
+RO	917282	Popeşti	Călăraşi	41		44.3035	26.4014	4
+RO	917285	Gălbinaşi	Călăraşi	41		44.3172	26.4194	4
+RO	917290	Vâlcelele	Călăraşi	41		44.3883	27.1502	4
+RO	917291	Floroaica	Călăraşi	41		44.3608	27.183	4
+RO	917295	Vlad Ţepeş	Călăraşi	41		44.35	27.0833	4
+RO	917296	Mihai Viteazu	Călăraşi	41		44.3486	27.0736	4
+RO	087120	Greaca	Giurgiu	42		44.1094	26.3394	4
+RO	087121	Puţu Greci	Giurgiu	42		44.1404	26.3501	4
+RO	087122	Zboiu	Giurgiu	42		44.1269	26.3093	4
+RO	087125	Hotarele	Giurgiu	42		44.1725	26.3703	4
+RO	087126	Herăşti	Giurgiu	42		44.2117	26.359	4
+RO	087127	Isvoarele	Giurgiu	42		44.1697	26.3137	4
+RO	087128	Miloşeşti	Giurgiu	42		44.2098	26.3745	4
+RO	087129	Teiuşu	Giurgiu	42		44.1674	26.2797	4
+RO	087240	Valea Dragului	Giurgiu	42		44.2122	26.3036	4
+RO	077010	Afumaţi	Ilfov	43		44.5167	26.2667	4
+RO	077030	Brăneşti	Ilfov	43		44.45	26.3333	4
+RO	077031	Islaz	Ilfov	43		44.4612	26.3872	4
+RO	077032	Pasărea	Ilfov	43		44.4729	26.32	4
+RO	077033	Vadu Anei	Ilfov	43		44.423	26.3553	4
+RO	077035	Cernica	Ilfov	43		44.4167	26.2833	4
+RO	077036	Bălăceanca	Ilfov	43		44.3925	26.2901	4
+RO	077037	Căldăraru	Ilfov	43		44.4131	26.2631	4
+RO	077038	Poşta	Ilfov	43		44.3779	26.3117	4
+RO	077039	Tânganu	Ilfov	43		44.4063	26.3126	4
+RO	077076	Creaţa	Ilfov	43		44.5967	26.2728	4
+RO	077077	Gagu	Ilfov	43		44.6164	26.2595	4
+RO	077100	Găneasa	Ilfov	43		44.4833	26.2833	4
+RO	077101	Cozieni	Ilfov	43		44.4792	26.3039	4
+RO	077102	Moara Domnească	Ilfov	43		44.4936	26.2583	4
+RO	077103	Piteasca	Ilfov	43		44.4934	26.3302	4
+RO	077104	Şindriliţa	Ilfov	43		44.514	26.3194	4
+RO	077105	Glina	Ilfov	43		44.3833	26.25	4
+RO	077110	Grădiştea	Ilfov	43		44.6667	26.2833	4
+RO	077111	Sitaru	Ilfov	43		44.6688	26.3312	4
+RO	077116	Lipia	Ilfov	43		44.71	26.2645	4
+RO	077140	Nuci	Ilfov	43		44.7167	26.3	4
+RO	077141	Balta Neagră	Ilfov	43		44.6975	26.305	4
+RO	077142	Merii Petchii	Ilfov	43		44.7353	26.3005	4
+RO	077143	Micşuneşti-Moară	Ilfov	43		44.7008	26.3288	4
+RO	077144	Micşuneştii Mari	Ilfov	43		44.691	26.3554	4
+RO	077155	Petrăchioaia	Ilfov	43		44.581	26.3127	4
+RO	077156	Măineasca	Ilfov	43		44.5753	26.3506	4
+RO	077157	Surlari	Ilfov	43		44.5707	26.3183	4
+RO	077158	Vânători	Ilfov	43		44.5909	26.2959	4

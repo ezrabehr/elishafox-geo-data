@@ -1,0 +1,916 @@
+BR	69980-000	Cruzeiro do Sul	Acre	01	Cruzeiro do Sul	-8.0159	-72.9298	2
+BR	69960-000	Feijó	Acre	01	Feijó	-8.905	-70.9149	2
+BR	69975-000	Jordão	Acre	01	Jordão	-9.0917	-71.8407	2
+BR	69990-000	Mâncio Lima	Acre	01	Mâncio Lima	-7.5396	-73.4583	2
+BR	69950-000	Manoel Urbano	Acre	01	Manoel Urbano	-9.4895	-70.0124	2
+BR	69983-000	Marechal Thaumaturgo	Acre	01	Marechal Thaumaturgo	-9.1899	-72.5685	2
+BR	69982-000	Porto Walter	Acre	01	Porto Walter	-8.5247	-72.8207	2
+BR	69985-000	Rodrigues Alves	Acre	01	Rodrigues Alves	-7.8529	-73.2361	2
+BR	69955-000	Santa Rosa do Purus	Acre	01	Santa Rosa do Purus	-9.4773	-70.3903	2
+BR	69970-000	Tarauacá	Acre	01	Tarauacá	-8.6552	-71.4234	2
+BR	69650-000	Atalaia do Norte	Amazonas	04	Atalaia do Norte	-5.6645	-71.8278	2
+BR	69630-000	Benjamin Constant	Amazonas	04	Benjamin Constant	-5.6484	-70.4068	2
+BR	69880-000	Eirunepé	Amazonas	04	Eirunepé	-7.1585	-70.4155	2
+BR	69870-000	Envira	Amazonas	04	Envira	-7.6421	-70.1408	2
+BR	69895-000	Guajará	Amazonas	04	Guajará	-7.1365	-72.7151	2
+BR	69890-000	Ipixuna	Amazonas	04	Ipixuna	-7.1191	-71.3759	2
+PE	10250	Boca de Yanayacu	Huanuco	10	Puerto Inca	-9.5459	-74.9922	3
+PE	10250	Pampa Hermosa de Pompeo	Huanuco	10	Puerto Inca	-9.7271	-74.9946	3
+PE	10250	Micaela Bastidas	Huanuco	10	Puerto Inca	-9.5671	-74.8605	3
+PE	10250	Micaela Bastidas de Paujil	Huanuco	10	Puerto Inca	-9.5432	-74.9313	3
+PE	10250	Playa Alta	Huanuco	10	Puerto Inca	-9.4896	-74.9414	3
+PE	10250	Wembo	Huanuco	10	Puerto Inca	-9.6534	-74.9377	3
+PE	10250	Nuevo Nazaret	Huanuco	10	Puerto Inca	-9.6095	-74.895	3
+PE	10250	Yanayaquillo	Huanuco	10	Puerto Inca	-9.5918	-74.9631	3
+PE	10250	Pampas Verdes	Huanuco	10	Puerto Inca	-9.6287	-74.9275	3
+PE	10250	Nuevo Tahuantinsuyo	Huanuco	10	Puerto Inca	-9.6214	-74.9096	4
+PE	10250	Nueva Galilea	Huanuco	10	Puerto Inca	-9.6912	-74.8998	3
+PE	10250	San Juan de Pachitea	Huanuco	10	Puerto Inca	-9.7353	-74.9888	4
+PE	10250	Nueva Palestina	Huanuco	10	Puerto Inca	-9.5909	-74.8998	3
+PE	10250	Dulce Gloria	Huanuco	10	Puerto Inca	-9.4845	-74.8042	3
+PE	10250	Centro Chivitari	Huanuco	10	Puerto Inca	-9.7321	-74.8916	3
+PE	10250	Alto Rio Negro	Huanuco	10	Puerto Inca	-9.4846	-74.7433	3
+PE	10250	La Colmena	Huanuco	10	Puerto Inca	-9.728	-74.9404	3
+PE	10250	Yuyapichis	Huanuco	10	Puerto Inca	-9.6273	-74.9766	4
+PE	10251	Yuyapichis	Huanuco	10	Puerto Inca	-9.6273	-74.9766	4
+PE	10260	Santa Teresa	Huanuco	10	Puerto Inca	-9.1986	-74.8814	3
+PE	10260	Cajon	Huanuco	10	Puerto Inca	-9.1781	-74.8497	4
+PE	10260	San Jose de Limon	Huanuco	10	Puerto Inca	-9.2014	-74.9122	3
+PE	10260	San Antonio	Huanuco	10	Puerto Inca	-9.2785	-74.9825	4
+PE	10260	Buena Vista	Huanuco	10	Puerto Inca	-9.3307	-74.9992	4
+PE	10260	Nuevo Progreso	Huanuco	10	Puerto Inca	-9.2613	-74.8822	4
+PE	10260	Las Palmas	Huanuco	10	Puerto Inca	-9.1113	-74.8463	4
+PE	10260	Nueva Esperanza	Huanuco	10	Puerto Inca	-9.2283	-74.895	4
+PE	10260	Florida	Huanuco	10	Puerto Inca	-9.2267	-74.8443	4
+PE	10260	Santa Clara	Huanuco	10	Puerto Inca	-9.2145	-74.8177	3
+PE	10260	Ciudad de las Palmas	Huanuco	10	Puerto Inca	-9.1564	-74.8065	3
+PE	10260	El Paraiso	Huanuco	10	Puerto Inca	-9.2428	-74.9635	3
+PE	10260	San Juan	Huanuco	10	Puerto Inca	-9.4321	-74.9444	4
+PE	10260	Villa Fuerte	Huanuco	10	Puerto Inca	-9.3904	-74.9981	3
+PE	10260	Rio Seco	Huanuco	10	Puerto Inca	-9.187	-74.8235	3
+PE	10260	San Jose de Pintayacu	Huanuco	10	Puerto Inca	-9.3538	-74.952	3
+PE	10260	San Pablo de Sinai	Huanuco	10	Puerto Inca	-9.3671	-74.8505	3
+PE	10260	Selva Unida	Huanuco	10	Puerto Inca	-9.1578	-74.995	3
+PE	10260	Shebonya	Huanuco	10	Puerto Inca	-9.1438	-74.9132	3
+PE	10260	Trece Tiros	Huanuco	10	Puerto Inca	-9.3997	-74.9725	3
+PE	10260	Union Libertad	Huanuco	10	Puerto Inca	-9.2505	-74.8823	3
+PE	10260	Union Santa Rosa de Shebonya	Huanuco	10	Puerto Inca	-9.1304	-74.8472	3
+PE	10260	Cleyton	Huanuco	10	Puerto Inca	-9.189	-74.9236	3
+PE	10260	Flores Bajo	Huanuco	10	Puerto Inca	-9.2235	-74.7362	3
+PE	10260	Nueva Jerusalen	Huanuco	10	Puerto Inca	-9.1203	-74.9169	3
+PE	10260	Nuevo Monterrico	Huanuco	10	Puerto Inca	-9.4185	-74.8329	3
+PE	10260	Paucarcito	Huanuco	10	Puerto Inca	-9.3604	-74.7591	3
+PE	10260	Quimpichari	Huanuco	10	Puerto Inca	-9.4019	-74.7719	3
+PE	10260	Playa Alta	Huanuco	10	Puerto Inca	-9.4183	-74.9627	3
+PE	10260	Platano Isla	Huanuco	10	Puerto Inca	-9.4887	-74.981	3
+PE	10260	Piedra Pintada	Huanuco	10	Puerto Inca	-9.0893	-74.8324	3
+PE	10260	Churuyacu	Huanuco	10	Puerto Inca	-9.3661	-74.9451	3
+PE	10260	Alianza Baños	Huanuco	10	Puerto Inca	-9.1453	-74.8593	3
+PE	10260	Buenavista	Huanuco	10	Puerto Inca	-9.2593	-74.8578	4
+PE	10260	Valle Olivos	Huanuco	10	Puerto Inca	-9.3157	-74.8488	3
+PE	10260	Flores Alto	Huanuco	10	Puerto Inca	-9.2445	-74.7404	3
+PE	10260	Golondrinas	Huanuco	10	Puerto Inca	-9.3322	-74.7451	3
+PE	10260	Nueva Austria del Sira	Huanuco	10	Puerto Inca	-9.4413	-74.815	3
+PE	10260	Puerto Sira	Huanuco	10	Puerto Inca	-9.2122	-74.8714	3
+PE	10260	Pumayacu	Huanuco	10	Puerto Inca	-9.2454	-74.8159	3
+PE	10260	Cerro Sira	Huanuco	10	Puerto Inca	-9.1742	-74.8156	3
+PE	10261	Puerto Inca	Huanuco	10	Puerto Inca	-9.377	-74.9656	4
+PE	10300	Leoncio Prado	Huanuco	10	Puerto Inca	-8.9142	-74.6887	3
+PE	10300	Independiente	Huanuco	10	Puerto Inca	-8.9862	-74.752	3
+PE	10300	La Union	Huanuco	10	Puerto Inca	-8.9422	-74.6486	4
+PE	10300	Bello Horizonte	Huanuco	10	Puerto Inca	-9.0446	-74.8058	4
+PE	10300	Progreso	Huanuco	10	Puerto Inca	-9.0303	-74.7828	4
+PE	10300	San Juan de Pachitea	Huanuco	10	Puerto Inca	-8.8897	-74.678	4
+PE	10300	La Paz	Huanuco	10	Puerto Inca	-8.9553	-74.7269	3
+PE	10300	San Pedro de Baños	Huanuco	10	Puerto Inca	-9.1427	-74.8343	3
+PE	10300	Monte Horeb	Huanuco	10	Puerto Inca	-9.0254	-74.6747	3
+PE	10300	Nueva Alianza de Baños	Huanuco	10	Puerto Inca	-9.1368	-74.7897	3
+PE	10300	Paraiso Verde de Cashibo	Huanuco	10	Puerto Inca	-8.9129	-74.8756	3
+PE	10300	Pacache	Huanuco	10	Puerto Inca	-9.0943	-74.681	3
+PE	10300	Los Conquistadores	Huanuco	10	Puerto Inca	-8.8635	-74.8613	3
+PE	10300	El Naranjal	Huanuco	10	Puerto Inca	-8.9771	-74.7093	3
+PE	10300	Asociacion de Productores 25 de Agosto	Huanuco	10	Puerto Inca	-8.8443	-74.9151	3
+PE	10300	Agrosilva Pastoril Tournavista	Huanuco	10	Puerto Inca	-8.9043	-74.8424	3
+PE	10300	Las Reliquias (Reliquias)	Huanuco	10	Puerto Inca	-8.9593	-74.6544	3
+PE	10300	Union Carbajal	Huanuco	10	Puerto Inca	-8.88	-74.8476	3
+PE	10300	San Juan de Macuya	Huanuco	10	Puerto Inca	-9.0349	-74.8828	3
+PE	10300	May Pablo	Huanuco	10	Puerto Inca	-8.8754	-74.7128	3
+PE	10300	Principe de Paz	Huanuco	10	Puerto Inca	-8.9852	-74.6711	3
+PE	10300	Huangana	Huanuco	10	Puerto Inca	-8.852	-74.8678	3
+PE	10300	Chonta Isla	Huanuco	10	Puerto Inca	-8.8593	-74.6561	3
+PE	10300	Iparia	Huanuco	10	Puerto Inca	-8.9295	-74.7077	4
+PE	10301	Tournavista	Huanuco	10	Puerto Inca	-8.9295	-74.7077	4
+PE	10350	Antigua Honoria (Honoria)	Huanuco	10	Puerto Inca	-8.7277	-74.6446	3
+PE	10350	Nuevo Amanecer	Huanuco	10	Puerto Inca	-8.6691	-74.7628	3
+PE	10350	Lote Cuatro y Cinco de San Miguel de Se	Huanuco	10	Puerto Inca	-8.7556	-74.8415	3
+PE	10350	Nuevo Belen	Huanuco	10	Puerto Inca	-8.7594	-74.8138	3
+PE	10350	Nueva Independencia	Huanuco	10	Puerto Inca	-8.7655	-74.787	3
+PE	10350	Carachamal	Huanuco	10	Puerto Inca	-8.7194	-74.7412	3
+PE	10350	Alto Agua Dulce	Huanuco	10	Puerto Inca	-8.6848	-74.7639	3
+PE	10350	Andres Avelino Caceres	Huanuco	10	Puerto Inca	-8.7051	-74.8168	3
+PE	10350	Nueva Union	Huanuco	10	Puerto Inca	-8.7071	-74.6221	4
+PE	10350	Pueblo Libre	Huanuco	10	Puerto Inca	-8.714	-74.5698	4
+PE	10350	Nueva Esperanza	Huanuco	10	Puerto Inca	-8.6424	-74.8041	4
+PE	10350	Lote Dos de San Miguel de Semuya	Huanuco	10	Puerto Inca	-8.7376	-74.8162	3
+PE	10350	Villa Mercedes	Huanuco	10	Puerto Inca	-8.6773	-74.7828	3
+PE	10350	Union Porvenir	Huanuco	10	Puerto Inca	-8.6908	-74.8009	3
+PE	10350	Tierra Roja	Huanuco	10	Puerto Inca	-8.6351	-74.7998	3
+PE	10350	Sheborea	Huanuco	10	Puerto Inca	-8.6812	-74.693	3
+PE	10350	Señor de los Milagros	Huanuco	10	Puerto Inca	-8.6531	-74.7785	3
+PE	10350	Segundo Lote	Huanuco	10	Puerto Inca	-8.7134	-74.8012	3
+PE	10350	Sargento Lores	Huanuco	10	Puerto Inca	-8.7191	-74.6286	3
+PE	10350	Alto Agua Blanca	Huanuco	10	Puerto Inca	-8.6839	-74.8121	3
+PE	10350	Lote 2 de Villa Mercedes	Huanuco	10	Puerto Inca	-8.6966	-74.724	3
+PE	10350	Jordania	Huanuco	10	Puerto Inca	-8.7493	-74.5522	3
+PE	10350	Ecologico Pumayacu	Huanuco	10	Puerto Inca	-8.7153	-74.8304	3
+PE	10350	Dos Unidos	Huanuco	10	Puerto Inca	-8.7723	-74.5393	3
+PE	10350	Cedro Pampa	Huanuco	10	Puerto Inca	-8.7469	-74.595	3
+PE	10350	Pumayacu	Huanuco	10	Puerto Inca	-8.7751	-74.8226	3
+PE	10350	Nueva Honoria	Huanuco	10	Puerto Inca	-8.7678	-74.6881	3
+PE	10350	Monte Sinai	Huanuco	10	Puerto Inca	-8.7828	-74.6808	3
+PE	10350	Indoamerica	Huanuco	10	Puerto Inca	-8.7447	-74.8263	3
+PE	10350	San Miguel de Semuya	Huanuco	10	Puerto Inca	-8.752	-74.7952	3
+PE	10350	El Triunfo	Huanuco	10	Puerto Inca	-8.7937	-74.6553	4
+PE	10350	San Antonio	Huanuco	10	Puerto Inca	-8.814	-74.8036	4
+PE	10350	Jose Olaya	Huanuco	10	Puerto Inca	-8.7534	-74.7694	3
+PE	10350	Lote Tres de San Miguel de Semuya	Huanuco	10	Puerto Inca	-8.7566	-74.8252	3
+PE	10350	Nueva Alianza	Huanuco	10	Puerto Inca	-8.7084	-74.6005	3
+PE	10350	Nazareth	Huanuco	10	Puerto Inca	-8.7347	-74.7252	3
+PE	10350	Jerico	Huanuco	10	Puerto Inca	-8.6994	-74.6707	3
+PE	10350	San Antonio de Honoria	Huanuco	10	Puerto Inca	-8.6881	-74.6305	3
+PE	10350	Porvenir	Huanuco	10	Puerto Inca	-8.7877	-74.6609	4
+PE	10350	Nuevo Eden	Huanuco	10	Puerto Inca	-8.6981	-74.6426	3
+PE	10350	Nueva Jerusalen	Huanuco	10	Puerto Inca	-8.6832	-74.6342	3
+PE	10351	Honoria	Huanuco	10	Puerto Inca	-8.7692	-74.7101	4
+PE	16340	Contamanillo	Loreto	16	Requena	-5.045	-73.8831	4
+PE	16340	San Salvador	Loreto	16	Requena	-5.4767	-73.8595	4
+PE	16340	Galicia	Loreto	16	Requena	-5.4194	-73.8633	4
+PE	16340	Callao	Loreto	16	Requena	-5.4927	-73.8523	4
+PE	16340	Yarina	Loreto	16	Requena	-5.1699	-73.8644	4
+PE	16340	Belen de Urco	Loreto	16	Requena	-5.2198	-73.8838	4
+PE	16340	Nuevo Curahuaytillo	Loreto	16	Requena	-5.0621	-73.9459	3
+PE	16340	Avanzada Progreso (Naranjal)	Loreto	16	Requena	-5.2673	-73.8821	3
+PE	16340	Nuevo San Antonio	Loreto	16	Requena	-5.0078	-73.8156	3
+PE	16340	Puerto Rico	Loreto	16	Requena	-5.0339	-73.9569	4
+PE	16340	Magdalena	Loreto	16	Requena	-5.0942	-73.9402	4
+PE	16340	Nuevo Paraiso	Loreto	16	Requena	-5.0402	-73.8337	3
+PE	16340	Fray Martin (La Finca)	Loreto	16	Requena	-5.1271	-74.1056	3
+PE	16340	Huarmi Isla	Loreto	16	Requena	-5.0712	-74.0539	3
+PE	16340	Lago Prado	Loreto	16	Requena	-5.1522	-74.0105	3
+PE	16340	La Odisea	Loreto	16	Requena	-5.0322	-73.8788	3
+PE	16340	Las Malvinas	Loreto	16	Requena	-5.2034	-74.0144	3
+PE	16340	Cristo Redentor	Loreto	16	Requena	-5.319	-73.892	3
+PE	16340	Nueva Reforma	Loreto	16	Requena	-5.2435	-73.8639	3
+PE	16340	Nuevo Caribe	Loreto	16	Requena	-5.0023	-74.0329	3
+PE	16340	Francisco Bolognesi	Loreto	16	Requena	-5.2085	-73.8368	3
+PE	16340	Concordancia	Loreto	16	Requena	-5.3342	-73.8423	3
+PE	16340	Carocurahuaite	Loreto	16	Requena	-5.1199	-74.0484	3
+PE	16340	Buen Samaritano	Loreto	16	Requena	-5.1798	-74.0516	3
+PE	16340	Arica Viejo	Loreto	16	Requena	-5.1054	-74.0996	3
+PE	16340	Cajamarca	Loreto	16	Requena	-5.1534	-74.0747	3
+PE	16340	Alfa y Omega	Loreto	16	Requena	-5.2905	-73.8594	3
+PE	16340	Puerto Peru	Loreto	16	Requena	-5.0565	-74.0098	3
+PE	16340	Nuevo Tarma	Loreto	16	Requena	-5.1155	-74.0747	3
+PE	16340	Nueva Union	Loreto	16	Requena	-5.1952	-73.852	3
+PE	16340	Nuevo Salvador	Loreto	16	Requena	-5.3615	-73.8326	3
+PE	16340	Villa Monte Sinai	Loreto	16	Requena	-5.3227	-73.8651	3
+PE	16340	Sinar	Loreto	16	Requena	-5.1929	-74.013	3
+PE	16340	Luciana	Loreto	16	Requena	-5.0205	-73.8219	3
+PE	16340	Puerto Peru II	Loreto	16	Requena	-5.0579	-74.0175	3
+PE	16340	Yura Cocha	Loreto	16	Requena	-5.0182	-73.9712	3
+PE	16340	Villa Buen Jesus de Paz	Loreto	16	Requena	-5.5381	-73.8397	3
+PE	16340	Nuevo San Juan	Loreto	16	Requena	-5.1574	-74.0464	4
+PE	16340	San Vicente	Loreto	16	Requena	-5.1395	-73.8682	4
+PE	16340	Elmer Faucett	Loreto	16	Requena	-5.1071	-73.9937	4
+PE	16341	Requena	Loreto	16	Requena	-5.0608	-73.8503	4
+PE	16350	Las Malvinas	Loreto	16	Requena	-5.1596	-72.8937	3
+PE	16350	Santa Rosa	Loreto	16	Requena	-5.6106	-72.9838	4
+PE	16350	Buenas Lomas Antigua	Loreto	16	Requena	-5.995	-73.3698	3
+PE	16350	Buenas Lomas Nueva	Loreto	16	Requena	-5.9113	-73.3244	3
+PE	16350	San Ramon	Loreto	16	Requena	-5.8896	-73.3021	4
+PE	16350	Fray Pedro	Loreto	16	Requena	-5.1407	-72.8696	3
+PE	16350	San Roque	Loreto	16	Requena	-5.6174	-72.9967	4
+PE	16350	Nuevo Cashishpi	Loreto	16	Requena	-5.3352	-72.9074	3
+PE	16350	Jorge Chavez	Loreto	16	Requena	-5.2161	-73.0308	4
+PE	16350	Puerto Alegre	Loreto	16	Requena	-5.9387	-73.1888	3
+PE	16350	San Mateo	Loreto	16	Requena	-5.1998	-72.9666	3
+PE	16350	San Jose de Añushi	Loreto	16	Requena	-5.2148	-72.9106	3
+PE	16350	Nuevo Paujil	Loreto	16	Requena	-5.188	-72.9089	3
+PE	16350	Nuevo Estiron	Loreto	16	Requena	-5.6137	-72.9777	3
+PE	16350	Angamos	Loreto	16	Requena	-5.1495	-72.8752	4
+PE	16350	Buen Peru	Loreto	16	Requena	-5.2749	-73.2094	4
+PE	16350	Remoyacu	Loreto	16	Requena	-5.2724	-73.2034	3
+PE	16350	Nuevo San Juan	Loreto	16	Requena	-5.2517	-73.1627	4
+PE	16360	España	Loreto	16	Requena	-5.9224	-73.7266	4
+PE	16360	El Lobo	Loreto	16	Requena	-6.3397	-73.6182	3
+PE	16360	Nuevo Capanahua	Loreto	16	Requena	-6.4441	-73.7997	3
+PE	16360	Nueva Alejandria (Curinga)	Loreto	16	Requena	-6.0051	-73.6912	3
+PE	16360	Nueva Esperanza	Loreto	16	Requena	-5.5779	-73.8838	4
+PE	16360	Progreso	Loreto	16	Requena	-5.593	-73.8852	4
+PE	16360	Frontera	Loreto	16	Requena	-5.8884	-73.7652	4
+PE	16370	Iberia	Loreto	16	Requena	-5.6667	-74.15	4
+PE	16370	Palmera	Loreto	16	Requena	-5.9394	-74.089	4
+PE	16370	Puerto Angel	Loreto	16	Requena	-5.7694	-74.026	3
+PE	16370	Puerto Iberia	Loreto	16	Requena	-5.6955	-74.1413	3
+PE	16370	Nuevo Santa Cruz	Loreto	16	Requena	-5.8354	-74.0403	3
+PE	16370	Palo Verde	Loreto	16	Requena	-5.8791	-74.0706	3
+PE	16370	San Pedro	Loreto	16	Requena	-5.7246	-74.0298	4
+PE	16370	Puerto Arce	Loreto	16	Requena	-5.718	-74.1591	3
+PE	16380	Cancha Lagua	Loreto	16	Requena	-6.0289	-74.0693	3
+PE	16380	San Antonio de Fortaleza	Loreto	16	Requena	-6.7604	-74.4009	3
+PE	16380	Wicungo	Loreto	16	Requena	-6.203	-74.2227	3
+PE	16380	Pacasmayo	Loreto	16	Requena	-6.3536	-74.3614	4
+PE	16380	Frontera Yarina Topal	Loreto	16	Requena	-6.2352	-74.2565	3
+PE	16380	Puesto Lima	Loreto	16	Requena	-6.7285	-74.3825	3
+PE	16380	Morales Bermudes	Loreto	16	Requena	-5.9986	-74.2295	3
+PE	16380	Nueva Esperanza	Loreto	16	Requena	-6.6353	-74.344	4
+PE	16380	Santa Elena	Loreto	16	Requena	-6.0333	-74.0833	4
+PE	16380	Junin	Loreto	16	Requena	-6.9522	-74.2289	3
+PE	16380	Bellavista	Loreto	16	Requena	-6.9276	-74.3376	4
+PE	16380	Limon Cocha	Loreto	16	Requena	-6.6029	-74.3291	3
+PE	16380	Fatima	Loreto	16	Requena	-6.5468	-74.3451	4
+PE	16380	Monte Alegre	Loreto	16	Requena	-6.4692	-74.3899	4
+PE	16400	Flor de Punga	Loreto	16	Requena	-5.4075	-74.1586	4
+PE	16400	Nueva Era	Loreto	16	Requena	-5.3856	-74.1892	3
+PE	16400	Nuevo Zapote	Loreto	16	Requena	-5.1823	-74.1157	3
+PE	16400	Nuevo Bagazan	Loreto	16	Requena	-5.27	-74.08	3
+PE	16400	Leoncio Prado	Loreto	16	Requena	-5.2028	-74.1096	3
+PE	16400	Nuevo San Pedro de Ocumbe	Loreto	16	Requena	-5.4758	-74.1122	3
+PE	16400	Huatapi	Loreto	16	Requena	-5.309	-74.0844	3
+PE	16400	Nuevo Requena	Loreto	16	Requena	-5.4991	-74.1151	3
+PE	16400	Nuevo Iquitos	Loreto	16	Requena	-5.4685	-74.1416	3
+PE	16400	Pintullacta	Loreto	16	Requena	-5.3452	-74.0966	3
+PE	16400	Milan	Loreto	16	Requena	-5.5226	-74.1423	3
+PE	16400	Florida	Loreto	16	Requena	-5.5119	-74.1575	4
+PE	16400	Nueva Buena Vista	Loreto	16	Requena	-5.3715	-74.1914	3
+PE	16410	San Carlos	Loreto	16	Requena	-5.3379	-74.3525	3
+PE	16410	Bellavista	Loreto	16	Requena	-5.4592	-74.3727	4
+PE	16410	Urarinas	Loreto	16	Requena	-5.1519	-74.1551	3
+PE	16410	San Miguel	Loreto	16	Requena	-5.4242	-74.3804	4
+PE	16410	San Jose	Loreto	16	Requena	-5.2012	-74.3428	4
+PE	16410	Las Palmas	Loreto	16	Requena	-5.5394	-74.4803	4
+PE	16410	Huacrachiro	Loreto	16	Requena	-5.4868	-74.4321	3
+PE	16410	San Pedro	Loreto	16	Requena	-5.1562	-74.2423	4
+PE	16410	28 de Julio	Loreto	16	Requena	-5.1324	-74.1371	3
+PE	16410	7 de Junio	Loreto	16	Requena	-5.215	-74.3118	3
+PE	16410	Ancash	Loreto	16	Requena	-5.364	-74.3338	3
+PE	16410	San Juan de Paucar	Loreto	16	Requena	-5.1979	-74.2989	3
+PE	16410	Nueva Independencia	Loreto	16	Requena	-5.5468	-74.5303	3
+PE	16410	Manco Capac	Loreto	16	Requena	-5.1298	-74.2283	3
+PE	16410	Jorge Chavez	Loreto	16	Requena	-5.163	-74.1917	4
+PE	16410	Atun Poza	Loreto	16	Requena	-5.1812	-74.2959	3
+PE	16410	Nuevo Kuwait	Loreto	16	Requena	-5.1372	-74.1697	3
+PE	16411	Bretaña	Loreto	16	Requena	-5.2667	-74.2833	4
+PE	16420	Abtao	Loreto	16	Requena	-5.785	-74.3856	3
+PE	16420	Doce de Octubre	Loreto	16	Requena	-5.6906	-74.254	3
+PE	16420	Jordan	Loreto	16	Requena	-5.7974	-74.3928	3
+PE	16420	Lago San Marcos	Loreto	16	Requena	-5.6969	-74.4286	3
+PE	16420	Sintico	Loreto	16	Requena	-5.5262	-74.1821	3
+PE	16420	Nuevo San Antonio	Loreto	16	Requena	-5.6794	-74.2748	3
+PE	16420	Vista Alegre I Zona	Loreto	16	Requena	-5.7238	-74.4515	3
+PE	16420	Veintiocho de Julio	Loreto	16	Requena	-5.8355	-74.2756	4
+PE	16420	Santa Lucia	Loreto	16	Requena	-6.2553	-74.6105	4
+PE	16420	Loreto	Loreto	16	Requena	-5.7268	-74.2611	3
+PE	16420	Sargento Lores	Loreto	16	Requena	-5.7475	-74.4762	4
+PE	16420	Tupac Amaru	Loreto	16	Requena	-5.7437	-74.3292	4
+PE	16420	Zapapatilla I Zona	Loreto	16	Requena	-5.8606	-74.2931	3
+PE	16420	Lurin	Loreto	16	Requena	-5.7877	-74.3564	3
+PE	16420	Nuevo Acuracay	Loreto	16	Requena	-5.6176	-74.2438	3
+PE	16420	Nuevo Aypena	Loreto	16	Requena	-6.5554	-74.5982	3
+PE	16420	Nuevo Jerusalen	Loreto	16	Requena	-5.5226	-74.2116	3
+PE	16420	Nuevo Miraflores	Loreto	16	Requena	-5.7796	-74.3196	3
+PE	16420	Quince de Julio	Loreto	16	Requena	-5.7805	-74.4203	3
+PE	16420	San Antonio Viejo	Loreto	16	Requena	-5.6752	-74.2226	3
+PE	16420	San Juan de Cumaceba	Loreto	16	Requena	-6.3274	-74.6075	3
+PE	16420	Shevonal	Loreto	16	Requena	-5.7489	-74.3843	3
+PE	16420	Perlita	Loreto	16	Requena	-5.7351	-74.3674	3
+PE	16420	Tahuantinsuyo	Loreto	16	Requena	-5.7647	-74.4347	3
+PE	16420	Vargas Guerra	Loreto	16	Requena	-5.8499	-74.2757	3
+PE	16420	Victor Raul Haya de la Torre	Loreto	16	Requena	-6.5271	-74.579	3
+PE	16420	Vista Alegre Ii Zona	Loreto	16	Requena	-5.7082	-74.4317	3
+PE	16420	Zapatilla II Zona	Loreto	16	Requena	-5.8424	-74.3068	3
+PE	16420	Santa Fe	Loreto	16	Requena	-5.5653	-74.1651	4
+PE	16420	San Juan	Loreto	16	Requena	-5.6915	-74.268	4
+PE	16421	Tamanco	Loreto	16	Requena	-5.85	-74.3167	4
+PE	16430	Condorcanqui	Loreto	16	Requena	-5.9525	-74.6797	3
+PE	16430	Encanto Siuca Caño	Loreto	16	Requena	-5.9657	-74.5177	3
+PE	16430	Las Malvinas	Loreto	16	Requena	-5.8333	-74.7054	3
+PE	16430	Nuevo San Jose	Loreto	16	Requena	-5.9408	-74.6755	3
+PE	16430	Carachama	Loreto	16	Requena	-5.7388	-74.5649	3
+PE	16430	Montevideo	Loreto	16	Requena	-6.0114	-74.6532	3
+PE	16430	Nueva Union	Loreto	16	Requena	-5.8643	-74.6194	3
+PE	16430	Maquia Tipishca	Loreto	16	Requena	-5.9375	-74.6532	3
+PE	16430	Victoria	Loreto	16	Requena	-5.6614	-74.6818	3
+PE	16430	Capitan Clavero	Loreto	16	Requena	-5.8061	-74.6849	4
+PE	16430	Nuevo Santa Maria de Shiari	Loreto	16	Requena	-5.7814	-74.5809	3
+PE	16430	Alegria de Vivir	Loreto	16	Requena	-6.2832	-74.7293	3
+PE	16430	Perla de Camunguy	Loreto	16	Requena	-5.7149	-74.5427	3
+PE	16430	Obrero I Zona	Loreto	16	Requena	-5.767	-74.6266	3
+PE	16430	Obrero Ii Zona	Loreto	16	Requena	-5.7502	-74.6745	3
+PE	16430	Nuevo Trujillo	Loreto	16	Requena	-5.9414	-74.5303	3
+PE	16430	Nuevo Polo Sur	Loreto	16	Requena	-5.5857	-74.6484	3
+PE	16430	Nuevo Liberal	Loreto	16	Requena	-5.6162	-74.6761	3
+PE	16430	Nuevo Junin	Loreto	16	Requena	-5.6972	-74.5046	3
+PE	16430	Nuevo Encanto	Loreto	16	Requena	-5.5516	-74.5501	3
+PE	16430	Nuevo Clavero	Loreto	16	Requena	-5.7835	-74.6752	3
+PE	16430	Bermudez	Loreto	16	Requena	-5.9094	-74.6753	3
+PE	16430	Trece de Mayo	Loreto	16	Requena	-6.1317	-74.7065	3
+PE	16430	San Martin de Piuri Isla	Loreto	16	Requena	-5.8005	-74.5535	3
+PE	16430	Restauracion	Loreto	16	Requena	-5.8156	-74.5778	3
+PE	16430	Talara	Loreto	16	Requena	-5.8391	-74.6019	3
+PE	16430	Palmira	Loreto	16	Requena	-5.874	-74.5549	3
+PE	16430	Arica	Loreto	16	Requena	-6.4401	-74.7621	4
+PE	16430	Rayo	Loreto	16	Requena	-6.22	-74.7613	3
+PE	16430	Puerto Clavero	Loreto	16	Requena	-5.8226	-74.6052	3
+PE	16430	Padre Lopez	Loreto	16	Requena	-5.7291	-74.7024	3
+PE	16430	Bolivar	Loreto	16	Requena	-5.5781	-74.5681	3
+PE	16430	Nuevo San Antonio	Loreto	16	Requena	-5.6261	-74.6837	3
+PE	16430	Nuevo Progreso	Loreto	16	Requena	-5.8881	-74.6478	3
+PE	16430	Nuevo Celendin	Loreto	16	Requena	-6.1096	-74.6844	3
+PE	16430	Santa Clotilde	Loreto	16	Requena	-5.7984	-74.6131	3
+PE	16430	Morro de Arica	Loreto	16	Requena	-6.4088	-74.791	3
+PE	16430	Bellavista	Loreto	16	Requena	-5.9633	-74.6738	4
+PE	16430	Nueva Patria	Loreto	16	Requena	-5.7062	-74.5413	3
+PE	16430	Santa Elena	Loreto	16	Requena	-5.7678	-74.6393	4
+PE	16430	San Roque	Loreto	16	Requena	-5.8546	-74.6152	3
+PE	16430	Buena Vista	Loreto	16	Requena	-6.1587	-74.7386	4
+PE	16430	Nueva Esperanza	Loreto	16	Requena	-5.834	-74.5177	4
+PE	16430	Patria Nueva	Loreto	16	Requena	-5.8829	-74.7886	3
+PE	16431	Santa Isabel	Loreto	16	Requena	-5.7667	-74.5167	4
+PE	16440	Puca Panga	Loreto	16	Ucayali	-6.036	-74.969	3
+PE	16440	Nuevo Berlin	Loreto	16	Ucayali	-6.0549	-74.8534	3
+PE	16440	Nuevo Central	Loreto	16	Ucayali	-6.1357	-74.8218	3
+PE	16440	Puerto Irene	Loreto	16	Ucayali	-5.9644	-74.8883	3
+PE	16440	7 de Junio	Loreto	16	Ucayali	-5.9981	-74.8851	3
+PE	16440	Huañuna	Loreto	16	Ucayali	-5.9203	-74.8517	3
+PE	16440	Oceania	Loreto	16	Ucayali	-5.8865	-74.8973	3
+PE	16440	Nuevo Oriente	Loreto	16	Ucayali	-6.0655	-74.7392	3
+PE	16440	Nuevo Morales	Loreto	16	Ucayali	-6.0864	-74.9514	3
+PE	16440	Curarina	Loreto	16	Ucayali	-5.9339	-74.894	3
+PE	16440	La Pedrera	Loreto	16	Ucayali	-5.9918	-74.7013	3
+PE	16440	Painaco	Loreto	16	Ucayali	-6.0644	-74.8878	3
+PE	16440	El Salvador	Loreto	16	Ucayali	-5.9572	-74.8374	3
+PE	16440	Francisco Bolognesi	Loreto	16	Ucayali	-6.0203	-74.9211	3
+PE	16440	Santa Rosa	Loreto	16	Ucayali	-5.9909	-74.8882	3
+PE	16440	Nueva Florida	Loreto	16	Ucayali	-6.3177	-74.9484	3
+PE	16440	Jordan	Loreto	16	Ucayali	-5.9243	-74.8844	3
+PE	16440	Tres Unidos	Loreto	16	Ucayali	-6.0493	-74.725	3
+PE	16440	Soledad	Loreto	16	Ucayali	-6.0624	-74.7994	4
+PE	16440	Santa Rita	Loreto	16	Ucayali	-5.9697	-74.883	3
+PE	16440	Santa Cruz	Loreto	16	Ucayali	-5.937	-74.7574	4
+PE	16440	Puerto Enrique	Loreto	16	Ucayali	-5.9201	-74.841	3
+PE	16440	San Rafael	Loreto	16	Ucayali	-5.9911	-74.9565	4
+PE	16440	San Raul	Loreto	16	Ucayali	-6.0031	-74.9268	3
+PE	16440	Selva Alegre	Loreto	16	Ucayali	-6.3545	-74.9642	3
+PE	16440	Bolivar	Loreto	16	Ucayali	-5.972	-74.848	3
+PE	16440	13 de Enero	Loreto	16	Ucayali	-6.0819	-74.8826	3
+PE	16440	San Jose	Loreto	16	Ucayali	-6.0523	-74.8774	4
+PE	16450	Alfonso Ugarte	Loreto	16	Ucayali	-6.8541	-74.9853	4
+PE	16450	Victor Andres Belaunde	Loreto	16	Ucayali	-6.7961	-74.998	3
+PE	16480	San Jose	Loreto	16	Ucayali	-7.5052	-74.9269	4
+PE	16480	Contamanillo	Loreto	16	Ucayali	-7.3914	-74.9568	3
+PE	16480	Tumbes	Loreto	16	Ucayali	-7.6377	-74.9801	4
+PE	16480	Canaan de Cachiyacu	Loreto	16	Ucayali	-7.375	-74.9667	3
+PE	16480	Nuevo San Jose	Loreto	16	Ucayali	-7.5208	-74.9211	3
+PE	16480	Puerto Oriente	Loreto	16	Ucayali	-7.3859	-74.9601	4
+PE	16480	Betania	Loreto	16	Ucayali	-7.3424	-74.9325	3
+PE	16480	Holanda	Loreto	16	Ucayali	-7.5745	-74.9887	4
+PE	16480	Santa Clara	Loreto	16	Ucayali	-7.4322	-74.9413	4
+PE	16480	Nuevo Sucre	Loreto	16	Ucayali	-7.3982	-74.9532	3
+PE	16480	Union Gilboa	Loreto	16	Ucayali	-7.4167	-74.9445	3
+PE	16480	Amaquiria	Loreto	16	Ucayali	-7.513	-74.9954	3
+PE	16480	Julio C. Arana	Loreto	16	Ucayali	-7.4506	-74.9289	3
+PE	16480	Nuevo Aaron	Loreto	16	Ucayali	-7.4077	-74.9498	3
+PE	16480	Nuevo Libertador	Loreto	16	Ucayali	-7.4157	-74.9365	3
+PE	16480	Nuevo Paraiso	Loreto	16	Ucayali	-7.3252	-74.9589	3
+PE	16480	San Juan de Amaquiria	Loreto	16	Ucayali	-7.5269	-74.9676	3
+PE	16480	Santa Rosa de Cashiboya	Loreto	16	Ucayali	-7.5378	-74.9157	4
+PE	16490	Nuevo Nazaret	Loreto	16	Ucayali	-7.7614	-74.9902	3
+PE	16490	Nuevo San Martin	Loreto	16	Ucayali	-7.8557	-74.8584	3
+PE	16490	Nuevo Loreto	Loreto	16	Ucayali	-7.8804	-74.7777	4
+PE	16490	Paoyhan	Loreto	16	Ucayali	-7.8569	-74.998	3
+PE	16490	Puerto Islandia	Loreto	16	Ucayali	-7.8868	-74.9383	3
+PE	16490	San Geronimo	Loreto	16	Ucayali	-7.8456	-74.7575	4
+PE	16490	Roaboya Nativa	Loreto	16	Ucayali	-7.7914	-74.9045	3
+PE	16490	Santa Lucita	Loreto	16	Ucayali	-7.8629	-74.6794	3
+PE	16490	Nueva Soledad	Loreto	16	Ucayali	-7.835	-74.8539	3
+PE	16490	San Antonio	Loreto	16	Ucayali	-7.907	-74.7489	4
+PE	16490	San Jose de Vinuya	Loreto	16	Ucayali	-7.8537	-74.7119	4
+PE	16490	San Francisco	Loreto	16	Ucayali	-7.907	-74.7489	4
+PE	16490	Roaboya	Loreto	16	Ucayali	-7.7601	-74.9263	4
+PE	16490	Alfonso Ugarte	Loreto	16	Ucayali	-7.8287	-74.824	4
+PE	16490	Sharamasho	Loreto	16	Ucayali	-7.8727	-74.9047	4
+PE	16490	Mariscal Castilla	Loreto	16	Ucayali	-8.0013	-74.7854	4
+PE	16490	Pueblo Libre	Loreto	16	Ucayali	-7.8983	-74.8309	3
+PE	16490	Porvenir	Loreto	16	Ucayali	-7.8683	-74.9076	3
+PE	16490	Nueva Cunshamay	Loreto	16	Ucayali	-7.7472	-74.9877	3
+PE	16491	Tiruntan	Loreto	16	Ucayali	-7.9475	-74.8397	4
+PE	19310	Puerto Yarina	Pasco	19	Oxapampa	-9.8989	-74.962	4
+PE	19310	Belen	Pasco	19	Oxapampa	-9.9826	-74.7811	4
+PE	19310	Puerto Libre	Pasco	19	Oxapampa	-9.9115	-74.9332	4
+PE	19310	Puerto Victoria	Pasco	19	Oxapampa	-9.8766	-74.9338	4
+PE	19310	Puerto Amistad	Pasco	19	Oxapampa	-9.9182	-74.9311	4
+PE	19310	7 Hermanos	Pasco	19	Oxapampa	-9.8606	-74.7679	4
+PE	19310	Orellana	Pasco	19	Oxapampa	-9.8382	-74.88	4
+PE	19310	Puerto Davis	Pasco	19	Oxapampa	-9.962	-74.7169	4
+PE	25000	San Marcos	Ucayali	25	Coronel Portillo	-8.0907	-74.6274	4
+PE	25000	Chancay	Ucayali	25	Coronel Portillo	-8.2917	-74.4832	4
+PE	25000	Santa Isabel de Bahuanisho	Ucayali	25	Coronel Portillo	-8.5072	-74.3588	3
+PE	25000	San Martin	Ucayali	25	Coronel Portillo	-8.3994	-74.569	4
+PE	25000	Alva Castro	Ucayali	25	Coronel Portillo	-8.4019	-74.412	3
+PE	25000	Palestina	Ucayali	25	Coronel Portillo	-8.2647	-74.5672	3
+PE	25000	Bellavista	Ucayali	25	Coronel Portillo	-8.2913	-74.5483	3
+PE	25000	Milagros	Ucayali	25	Coronel Portillo	-7.6932	-74.4069	4
+PE	25000	Los Angeles	Ucayali	25	Coronel Portillo	-8.7004	-74.3313	3
+PE	25000	Amaquella	Ucayali	25	Coronel Portillo	-8.308	-74.686	3
+PE	25000	Antiguo San Antonio	Ucayali	25	Coronel Portillo	-8.1714	-74.6225	3
+PE	25000	Dos de Mayo	Ucayali	25	Coronel Portillo	-8.6726	-74.0575	3
+PE	25000	Limongena	Ucayali	25	Coronel Portillo	-8.5156	-74.4039	3
+PE	25000	Luz Linda	Ucayali	25	Coronel Portillo	-8.4805	-74.4265	3
+PE	25000	Nuevo Ucayali	Ucayali	25	Coronel Portillo	-8.3807	-74.5003	3
+PE	25000	Nuevo Utuquinia	Ucayali	25	Coronel Portillo	-8.222	-74.3344	3
+PE	25000	Padre Bernardo	Ucayali	25	Coronel Portillo	-8.2818	-74.6275	3
+PE	25000	Palma Real	Ucayali	25	Coronel Portillo	-8.283	-74.4664	3
+PE	25000	Pijuayal	Ucayali	25	Coronel Portillo	-8.1809	-74.3765	3
+PE	25000	Santa Clotilde	Ucayali	25	Coronel Portillo	-8.277	-74.5152	3
+PE	25000	Santa Isabel de Cashibo	Ucayali	25	Coronel Portillo	-8.3739	-74.6463	3
+PE	25000	Santa Luz Rio Abujao	Ucayali	25	Coronel Portillo	-8.4187	-74.0328	3
+PE	25000	Santa Martha	Ucayali	25	Coronel Portillo	-8.3573	-74.5006	3
+PE	25000	Santa Rosa de Abujao	Ucayali	25	Coronel Portillo	-8.4068	-73.9555	3
+PE	25000	Santa Rosa de Capsinay	Ucayali	25	Coronel Portillo	-8.3862	-74.3192	3
+PE	25000	Santa Rosa de Pucaya	Ucayali	25	Coronel Portillo	-7.8728	-74.307	3
+PE	25000	Santa Rosita	Ucayali	25	Coronel Portillo	-8.4513	-74.1201	3
+PE	25000	Sargento Lores	Ucayali	25	Coronel Portillo	-8.425	-73.97	4
+PE	25000	Abujao	Ucayali	25	Coronel Portillo	-8.1833	-73.7667	4
+PE	25000	Panaillo	Ucayali	25	Coronel Portillo	-8.0589	-74.6403	4
+PE	25000	Alfonso Ugarte	Ucayali	25	Coronel Portillo	-8.7004	-74.3313	3
+PE	25000	7 de Junio	Ucayali	25	Coronel Portillo	-8.7004	-74.3313	3
+PE	25000	Cashibo Cocha	Ucayali	25	Coronel Portillo	-8.335	-74.6363	3
+PE	25000	Flor Naciente	Ucayali	25	Coronel Portillo	-8.0772	-74.5945	4
+PE	25000	Padre Bernardo Mercier	Ucayali	25	Coronel Portillo	-8.2521	-74.6506	3
+PE	25000	Nuevo San Juan	Ucayali	25	Coronel Portillo	-8.7004	-74.3313	3
+PE	25000	Nuevo Bagazan	Ucayali	25	Coronel Portillo	-8.5314	-74.3824	4
+PE	25000	Veintiocho	Ucayali	25	Coronel Portillo	-8.4084	-73.8622	4
+PE	25000	Pucallpillo	Ucayali	25	Coronel Portillo	-8.4449	-74.5015	4
+PE	25000	Nuevo Santa Rosa de Capsinay	Ucayali	25	Coronel Portillo	-8.4248	-74.369	3
+PE	25000	Tercera Union	Ucayali	25	Coronel Portillo	-8.5104	-74.398	4
+PE	25000	Mision Suiza	Ucayali	25	Coronel Portillo	-8.39	-74.6686	3
+PE	25000	Nueva Magdalena	Ucayali	25	Coronel Portillo	-7.7616	-74.3934	3
+PE	25000	24 de Setiembre	Ucayali	25	Coronel Portillo	-8.4226	-73.9324	3
+PE	25000	Nuevo San Antonio	Ucayali	25	Coronel Portillo	-8.1629	-74.6052	4
+PE	25000	Flor de Ucayali	Ucayali	25	Coronel Portillo	-8.2438	-74.315	3
+PE	25000	Exito	Ucayali	25	Coronel Portillo	-8.4154	-74.4218	4
+PE	25000	Nuevo Oriente de Chamajao	Ucayali	25	Coronel Portillo	-8.5152	-74.4393	3
+PE	25000	Juan Velasco	Ucayali	25	Coronel Portillo	-8.4686	-74.4303	3
+PE	25000	Nueva Juventud	Ucayali	25	Coronel Portillo	-8.7004	-74.3313	3
+PE	25000	Primavera	Ucayali	25	Coronel Portillo	-8.7004	-74.3313	3
+PE	25000	Chachibai	Ucayali	25	Coronel Portillo	-7.9895	-74.3611	3
+PE	25000	Esperanza	Ucayali	25	Coronel Portillo	-7.8061	-74.328	3
+PE	25000	Jose Olaya	Ucayali	25	Coronel Portillo	-8.7004	-74.3313	3
+PE	25000	Jorge Basadre	Ucayali	25	Coronel Portillo	-8.4566	-74.5109	3
+PE	25000	Pueblo Nuevo	Ucayali	25	Coronel Portillo	-8.3056	-74.5488	3
+PE	25000	Ega	Ucayali	25	Coronel Portillo	-8.4428	-74.4822	3
+PE	25000	Santa Clara	Ucayali	25	Coronel Portillo	-8.6726	-74.0575	3
+PE	25000	Jordan	Ucayali	25	Coronel Portillo	-7.9532	-74.1997	3
+PE	25000	Huacamayo	Ucayali	25	Coronel Portillo	-7.7777	-74.363	4
+PE	25000	Nuevo Saposoa	Ucayali	25	Coronel Portillo	-8.0011	-74.6333	4
+PE	25000	Juan Luis Echegaray	Ucayali	25	Coronel Portillo	-8.1858	-74.7009	3
+PE	25000	Tiwinza	Ucayali	25	Coronel Portillo	-8.287	-74.7127	3
+PE	25000	Nueva Union	Ucayali	25	Coronel Portillo	-8.6726	-74.0575	4
+PE	25000	Ricardo Palma	Ucayali	25	Coronel Portillo	-8.7004	-74.3313	3
+PE	25000	Carmencita	Ucayali	25	Coronel Portillo	-8.4852	-74.3617	3
+PE	25000	Santa Elena	Ucayali	25	Coronel Portillo	-8.7004	-74.3313	3
+PE	25000	San Lorenzo	Ucayali	25	Coronel Portillo	-8.2485	-74.6567	4
+PE	25000	Santa Lucia	Ucayali	25	Coronel Portillo	-8.1847	-74.5448	3
+PE	25000	Libertad	Ucayali	25	Coronel Portillo	-8.4056	-74.3418	4
+PE	25000	San Salvador	Ucayali	25	Coronel Portillo	-8.3234	-74.6249	3
+PE	25000	4 de Julio	Ucayali	25	Coronel Portillo	-8.3882	-74.4096	3
+PE	25000	Independencia	Ucayali	25	Coronel Portillo	-8.4627	-74.432	3
+PE	25000	Union Zapotillo	Ucayali	25	Coronel Portillo	-8.1995	-74.7394	3
+PE	25000	Soledad	Ucayali	25	Coronel Portillo	-8.4754	-74.6118	3
+PE	25000	Hipolito Unanue	Ucayali	25	Coronel Portillo	-8.4111	-74.6613	3
+PE	25000	Gilgal	Ucayali	25	Coronel Portillo	-8.0739	-74.2143	3
+PE	25000	Faienap	Ucayali	25	Coronel Portillo	-8.4015	-74.6664	3
+PE	25000	El Mangual	Ucayali	25	Coronel Portillo	-8.3276	-74.5338	3
+PE	25000	Calleria	Ucayali	25	Coronel Portillo	-8.0724	-74.5577	3
+PE	25000	Cabo Pantoja	Ucayali	25	Coronel Portillo	-8.1261	-74.5148	3
+PE	25000	Betel	Ucayali	25	Coronel Portillo	-8.443	-74.2615	3
+PE	25000	Bello Horizonte Rio Abujao	Ucayali	25	Coronel Portillo	-8.3645	-73.8047	3
+PE	25000	Agua Negra	Ucayali	25	Coronel Portillo	-8.4133	-74.0426	3
+PE	25000	Nueva Fortuna	Ucayali	25	Coronel Portillo	-8.4947	-74.4092	3
+PE	25000	Nueva Alianza	Ucayali	25	Coronel Portillo	-8.4447	-74.3608	3
+PE	25000	Las Mercedes	Ucayali	25	Coronel Portillo	-8.4259	-74.1318	3
+PE	25000	Agricola el Sol	Ucayali	25	Coronel Portillo	-8.2085	-74.7108	3
+PE	25000	Accion Popular	Ucayali	25	Coronel Portillo	-8.4259	-74.3475	3
+PE	25000	Abancay	Ucayali	25	Coronel Portillo	-8.4098	-74.4299	3
+PE	25000	3 de Diciembre	Ucayali	25	Coronel Portillo	-8.3675	-74.6342	3
+PE	25000	Nuevo Liberal	Ucayali	25	Coronel Portillo	-8.1273	-74.5929	3
+PE	25000	Nuevo Jerusalen	Ucayali	25	Coronel Portillo	-8.205	-74.5194	3
+PE	25000	Nuevo Horizonte de Mohena	Ucayali	25	Coronel Portillo	-8.4658	-74.3103	3
+PE	25000	Nuevo Destino	Ucayali	25	Coronel Portillo	-8.2493	-74.6434	3
+PE	25000	Nueva Palestina	Ucayali	25	Coronel Portillo	-8.4175	-74.2522	3
+PE	25000	Nueva Luz de Fatima	Ucayali	25	Coronel Portillo	-8.3246	-74.5718	3
+PE	25000	Nueva Esperanza de Panaillo	Ucayali	25	Coronel Portillo	-8.2365	-74.6892	3
+PE	25000	Nueva Betania	Ucayali	25	Coronel Portillo	-8.4056	-74.2625	3
+PE	25000	Nueva Belgica	Ucayali	25	Coronel Portillo	-8.2608	-74.5366	3
+PE	25000	Nueva Barranca	Ucayali	25	Coronel Portillo	-8.5236	-74.3918	3
+PE	25000	Nueva Alejandria	Ucayali	25	Coronel Portillo	-8.2105	-74.6155	3
+PE	25000	Mision Sam	Ucayali	25	Coronel Portillo	-8.3566	-74.66	3
+PE	25000	Mi Peru	Ucayali	25	Coronel Portillo	-8.3642	-74.5124	3
+PE	25000	Miguel Grau	Ucayali	25	Coronel Portillo	-8.4414	-74.4656	3
+PE	25000	Mazaray	Ucayali	25	Coronel Portillo	-8.4256	-74.2368	3
+PE	25000	Mariscal Sucre	Ucayali	25	Coronel Portillo	-8.3174	-74.5722	3
+PE	25000	Luz y Paz	Ucayali	25	Coronel Portillo	-8.4508	-74.5127	3
+PE	25000	Leoncio Prado	Ucayali	25	Coronel Portillo	-8.3072	-74.5963	3
+PE	25000	San Juan	Ucayali	25	Coronel Portillo	-8.2485	-74.6567	4
+PE	25000	Las Americas	Ucayali	25	Coronel Portillo	-8.3244	-74.6914	3
+PE	25000	Lacre	Ucayali	25	Coronel Portillo	-8.3273	-74.6451	3
+PE	25000	Juan Valer	Ucayali	25	Coronel Portillo	-8.2495	-74.3589	3
+PE	25000	Jose Carlos Mariategui	Ucayali	25	Coronel Portillo	-8.4541	-74.1058	3
+PE	25000	San Francisco de Asis	Ucayali	25	Coronel Portillo	-8.2995	-74.4728	3
+PE	25000	Isla Progreso	Ucayali	25	Coronel Portillo	-8.3276	-74.4975	3
+PE	25000	Las Brisas	Ucayali	25	Coronel Portillo	-8.4445	-74.5574	3
+PE	25000	La Restinga	Ucayali	25	Coronel Portillo	-8.3288	-74.5611	3
+PE	25000	Miraflores	Ucayali	25	Coronel Portillo	-8.4467	-74.3871	3
+PE	25000	Shanabaquia	Ucayali	25	Coronel Portillo	-8.2468	-74.3971	3
+PE	25000	Sargento Lores Rio Abujao	Ucayali	25	Coronel Portillo	-8.3429	-73.7821	3
+PE	25000	Santo Domingo de Mashangay	Ucayali	25	Coronel Portillo	-8.3844	-74.4115	3
+PE	25000	Santa Teresita de Cashibo	Ucayali	25	Coronel Portillo	-8.3555	-74.67	3
+PE	25000	Santa Teresa de Shinuya	Ucayali	25	Coronel Portillo	-8.3788	-74.3832	3
+PE	25000	Santa Carmela de Mashangay	Ucayali	25	Coronel Portillo	-8.3636	-74.3779	3
+PE	25000	San Pedro de Bello Horizonte	Ucayali	25	Coronel Portillo	-8.116	-74.6343	3
+PE	25000	San Miguel de Huitococha	Ucayali	25	Coronel Portillo	-8.1526	-74.7152	3
+PE	25000	San Miguel de Calleria	Ucayali	25	Coronel Portillo	-7.9284	-74.3295	3
+PE	25000	San Martin Rio Abujao	Ucayali	25	Coronel Portillo	-8.4349	-74.0563	3
+PE	25000	Sagrado Corazon de Jesus	Ucayali	25	Coronel Portillo	-8.4538	-74.4999	3
+PE	25000	Saasa	Ucayali	25	Coronel Portillo	-7.8119	-74.074	3
+PE	25000	Ramal	Ucayali	25	Coronel Portillo	-8.2392	-74.3588	3
+PE	25000	Puerto Firmeza	Ucayali	25	Coronel Portillo	-8.2551	-74.6594	3
+PE	25000	Puerto Caridad	Ucayali	25	Coronel Portillo	-8.0057	-74.6828	3
+PE	25000	Puerto Aguila	Ucayali	25	Coronel Portillo	-8.2054	-74.6101	3
+PE	25000	Porvenir de Yarinacocha	Ucayali	25	Coronel Portillo	-8.2883	-74.5592	3
+PE	25000	Pomayo	Ucayali	25	Coronel Portillo	-7.8802	-74.3435	3
+PE	25000	Pilar Nores	Ucayali	25	Coronel Portillo	-8.3702	-74.4579	3
+PE	25000	Perlas del Manantay	Ucayali	25	Coronel Portillo	-8.4735	-74.4414	3
+PE	25000	Patria Nueva de Calleria	Ucayali	25	Coronel Portillo	-8.0883	-74.5366	3
+PE	25000	Nuevo Santa Isabel	Ucayali	25	Coronel Portillo	-8.3281	-74.4749	3
+PE	25000	Nuevo San Martin	Ucayali	25	Coronel Portillo	-8.2157	-74.5475	3
+PE	25000	Nuevo Paraiso de Mashangay	Ucayali	25	Coronel Portillo	-8.3758	-74.3928	3
+PE	25000	Puerto Rico	Ucayali	25	Coronel Portillo	-8.1882	-74.6713	3
+PE	25000	Santa Sofia	Ucayali	25	Coronel Portillo	-8.1661	-74.2637	3
+PE	25000	Nuevo Mexico	Ucayali	25	Coronel Portillo	-8.4455	-74.1315	3
+PE	25000	Zona Agricola	Ucayali	25	Coronel Portillo	-8.4486	-74.5544	3
+PE	25000	Yanamayo	Ucayali	25	Coronel Portillo	-8.3455	-74.5294	3
+PE	25000	Villa Primavera	Ucayali	25	Coronel Portillo	-8.3764	-74.6414	3
+PE	25000	Villa Esther	Ucayali	25	Coronel Portillo	-8.4198	-74.2646	3
+PE	25000	Tupac Amaru	Ucayali	25	Coronel Portillo	-8.5428	-74.6523	3
+PE	25000	Tacshitea	Ucayali	25	Coronel Portillo	-8.0379	-74.649	3
+PE	25000	Vista Alegre	Ucayali	25	Coronel Portillo	-8.3386	-74.4841	4
+PE	25000	Santa Rosa	Ucayali	25	Coronel Portillo	-8.3063	-74.6193	4
+PE	25000	Tres Unidos	Ucayali	25	Coronel Portillo	-8.3027	-74.4961	4
+PE	25000	Señor de los Milagros	Ucayali	25	Coronel Portillo	-8.2008	-74.6624	4
+PE	25000	Pueblo Libre	Ucayali	25	Coronel Portillo	-8.2803	-74.6131	4
+PE	25000	Nueva Vida	Ucayali	25	Coronel Portillo	-8.4365	-74.1357	4
+PE	25000	Tahuantinsuyo	Ucayali	25	Coronel Portillo	-8.3912	-74.4843	3
+PE	25001	San Fernando	Ucayali	25	Coronel Portillo	-8.4028	-74.5612	3
+PE	25001	Pucallpa	Ucayali	25	Coronel Portillo	-8.3791	-74.5539	4
+PE	25002	Pucallpa	Ucayali	25	Coronel Portillo	-8.3791	-74.5539	4
+PE	25002	San Fernando	Ucayali	25	Coronel Portillo	-8.4028	-74.5612	3
+PE	25003	Puerto Callao	Ucayali	25	Coronel Portillo	-8.3581	-74.5736	4
+PE	25003	Pucallpa	Ucayali	25	Coronel Portillo	-8.3791	-74.5539	4
+PE	25004	Pucallpa	Ucayali	25	Coronel Portillo	-8.3791	-74.5539	4
+PE	25004	Puerto Callao	Ucayali	25	Coronel Portillo	-8.3581	-74.5736	4
+PE	25004	Once de Agosto	Ucayali	25	Coronel Portillo	-8.3391	-74.5881	3
+PE	25004	San Jose	Ucayali	25	Coronel Portillo	-8.3372	-74.5996	3
+PE	25006	Pucallpa	Ucayali	25	Coronel Portillo	-8.3791	-74.5539	4
+PE	25006	Puerto Callao	Ucayali	25	Coronel Portillo	-8.3581	-74.5736	4
+PE	25006	Saracocha	Ucayali	25	Coronel Portillo	-8.3617	-74.5434	3
+PE	25100	Nohaya	Ucayali	25	Coronel Portillo	-9.0479	-73.6083	3
+PE	25100	Las Brisas	Ucayali	25	Coronel Portillo	-8.6078	-74.2126	3
+PE	25100	Juventud	Ucayali	25	Coronel Portillo	-8.6311	-74.4087	3
+PE	25100	Doce de Mayo	Ucayali	25	Coronel Portillo	-8.833	-74.1768	3
+PE	25100	El Pacifico	Ucayali	25	Coronel Portillo	-8.8362	-74.2469	3
+PE	25100	Nuevo Egipto	Ucayali	25	Coronel Portillo	-8.8319	-74.1886	3
+PE	25100	Nueva Amazonia de Tomajao	Ucayali	25	Coronel Portillo	-8.9162	-73.778	3
+PE	25100	Villa el Pescador	Ucayali	25	Coronel Portillo	-8.5867	-74.3058	3
+PE	25100	Flor de Ucayali	Ucayali	25	Coronel Portillo	-8.7954	-74.4978	3
+PE	25100	Libertad de Ubuya	Ucayali	25	Coronel Portillo	-8.4914	-73.561	3
+PE	25100	Santa Rosita del Abujao	Ucayali	25	Coronel Portillo	-8.5227	-74.2023	3
+PE	25100	Nueva Generacion	Ucayali	25	Coronel Portillo	-8.8283	-74.3432	3
+PE	25100	Monte Calvario	Ucayali	25	Coronel Portillo	-8.5619	-74.3726	3
+PE	25100	Monte de los Olivos	Ucayali	25	Coronel Portillo	-8.5517	-74.3461	3
+PE	25100	Nueva California	Ucayali	25	Coronel Portillo	-9.1401	-73.5077	3
+PE	25100	Tipishca (Aguas Negras)	Ucayali	25	Coronel Portillo	-8.4777	-74.2253	3
+PE	25100	Tushmo	Ucayali	25	Coronel Portillo	-8.6394	-74.3818	3
+PE	25100	Isla Libertad	Ucayali	25	Coronel Portillo	-8.5324	-74.2731	3
+PE	25100	Vargas Guerra	Ucayali	25	Coronel Portillo	-8.4947	-74.2795	3
+PE	25100	Isla Primavera	Ucayali	25	Coronel Portillo	-8.4757	-74.2712	3
+PE	25100	Jacaya	Ucayali	25	Coronel Portillo	-9.0609	-73.412	3
+PE	25100	Ysuria	Ucayali	25	Coronel Portillo	-9.0803	-73.639	3
+PE	25100	Yucanillo	Ucayali	25	Coronel Portillo	-9.0712	-73.3477	3
+PE	25100	Cayanya	Ucayali	25	Coronel Portillo	-9.0916	-73.0259	3
+PE	25100	La Union	Ucayali	25	Coronel Portillo	-8.4799	-73.6066	3
+PE	25100	Cametsari Quipatsi	Ucayali	25	Coronel Portillo	-8.8953	-73.9637	3
+PE	25100	Belen de Juda	Ucayali	25	Coronel Portillo	-8.5119	-74.2128	3
+PE	25100	Alto Putaya	Ucayali	25	Coronel Portillo	-9.0335	-73.124	3
+PE	25100	Nuevo San Rafael	Ucayali	25	Coronel Portillo	-8.6145	-74.2494	3
+PE	25100	23 de Diciembre	Ucayali	25	Coronel Portillo	-8.8429	-74.3171	3
+PE	25100	Nuevo Progreso	Ucayali	25	Coronel Portillo	-8.7561	-74.4658	3
+PE	25100	Nuevo Porvenir	Ucayali	25	Coronel Portillo	-8.888	-74.0075	3
+PE	25100	Nuevo Paraiso	Ucayali	25	Coronel Portillo	-8.6265	-74.4075	3
+PE	25100	Nuevo Jerusalen	Ucayali	25	Coronel Portillo	-8.4956	-74.2923	3
+PE	25100	Nueva Luz (Providencia)	Ucayali	25	Coronel Portillo	-8.647	-74.3795	3
+PE	25100	Nueva Providencia	Ucayali	25	Coronel Portillo	-8.475	-74.237	3
+PE	25100	Santa Marta	Ucayali	25	Coronel Portillo	-8.7871	-74.478	3
+PE	25100	Nueva Yarina	Ucayali	25	Coronel Portillo	-8.8726	-74.1423	3
+PE	25100	Nuevo Angamos	Ucayali	25	Coronel Portillo	-8.5727	-74.311	3
+PE	25100	Nuevo Ceylan	Ucayali	25	Coronel Portillo	-8.627	-74.2765	3
+PE	25100	Palmeras	Ucayali	25	Coronel Portillo	-8.6419	-74.415	3
+PE	25100	Puerto Purin	Ucayali	25	Coronel Portillo	-8.7687	-74.1937	3
+PE	25100	San Jorge de Inumapuya	Ucayali	25	Coronel Portillo	-8.3707	-73.6041	3
+PE	25100	San Miguel de Chambira	Ucayali	25	Coronel Portillo	-8.9203	-73.7196	3
+PE	25100	San Pedro de Inumapuya	Ucayali	25	Coronel Portillo	-8.4529	-73.6359	3
+PE	25100	Santa Rosa de Chauya	Ucayali	25	Coronel Portillo	-8.8892	-73.8127	3
+PE	25100	Santa Fe de Inumapuya	Ucayali	25	Coronel Portillo	-8.5473	-73.9342	3
+PE	25100	Santa Rosa de Masisea	Ucayali	25	Coronel Portillo	-8.5695	-74.3758	3
+PE	25100	Flor Naciente	Ucayali	25	Coronel Portillo	-8.6995	-74.2205	4
+PE	25100	Naranjal	Ucayali	25	Coronel Portillo	-8.7541	-74.1569	4
+PE	25100	Nueva Union	Ucayali	25	Coronel Portillo	-8.6281	-74.3653	3
+PE	25100	Puerto Putaya	Ucayali	25	Coronel Portillo	-8.9785	-73.1829	4
+PE	25100	Bella Flor	Ucayali	25	Coronel Portillo	-8.8514	-74.2669	4
+PE	25100	Vinoncuro	Ucayali	25	Coronel Portillo	-8.8571	-74.0263	4
+PE	25100	Buenos Aires	Ucayali	25	Coronel Portillo	-8.8414	-74.3961	4
+PE	25100	Charasmana	Ucayali	25	Coronel Portillo	-8.6764	-74.2225	4
+PE	25100	Santa Maria	Ucayali	25	Coronel Portillo	-8.5813	-74.3792	4
+PE	25100	Preferida	Ucayali	25	Coronel Portillo	-8.6669	-74.2421	4
+PE	25100	Puerto Alegre	Ucayali	25	Coronel Portillo	-8.7196	-74.1797	4
+PE	25100	Mario Vargas Llosa	Ucayali	25	Coronel Portillo	-8.546	-74.2741	3
+PE	25100	Nuevo Paraiso (Mahia)	Ucayali	25	Coronel Portillo	-8.8838	-73.831	3
+PE	25100	Pueblo Libre	Ucayali	25	Coronel Portillo	-8.7144	-74.2522	4
+PE	25100	Junin Pablo	Ucayali	25	Coronel Portillo	-8.8512	-74.1996	4
+PE	25100	Nuevo Ancash	Ucayali	25	Coronel Portillo	-8.5704	-74.2487	4
+PE	25100	Puerto Consuelo	Ucayali	25	Coronel Portillo	-8.5062	-74.2736	4
+PE	25100	El Tambo	Ucayali	25	Coronel Portillo	-8.86	-74.1435	4
+PE	25100	Nuevo Loreto	Ucayali	25	Coronel Portillo	-8.8762	-74.3534	4
+PE	25100	Santa Rosa de Dinamarca	Ucayali	25	Coronel Portillo	-8.693	-74.414	4
+PE	25100	Union Vecinal	Ucayali	25	Coronel Portillo	-8.8509	-74.213	4
+PE	25100	Señor de los Milagros	Ucayali	25	Coronel Portillo	-8.7903	-74.2094	4
+PE	25100	Nuevo Horizonte	Ucayali	25	Coronel Portillo	-9.1331	-73.6506	3
+PE	25100	Santa Elisa	Ucayali	25	Coronel Portillo	-8.5738	-74.2385	3
+PE	25100	La Perla	Ucayali	25	Coronel Portillo	-8.8727	-74.3067	3
+PE	25100	Caimito	Ucayali	25	Coronel Portillo	-8.8581	-74.3139	4
+PE	25100	Santa Elena	Ucayali	25	Coronel Portillo	-8.7083	-74.4337	4
+PE	25100	Vista Alegre del Pachitea	Ucayali	25	Coronel Portillo	-8.7679	-74.5189	3
+PE	25100	San Miguel de Aguas Blancas	Ucayali	25	Coronel Portillo	-8.4858	-73.4767	3
+PE	25100	Sol Naciente	Ucayali	25	Coronel Portillo	-8.6316	-74.3139	3
+PE	25100	Santa Clara	Ucayali	25	Coronel Portillo	-8.828	-74.292	3
+PE	25100	Nueva Esperanza	Ucayali	25	Coronel Portillo	-8.899	-73.8981	3
+PE	25100	San Rafael	Ucayali	25	Coronel Portillo	-8.6367	-74.2965	3
+PE	25101	Masisea	Ucayali	25	Coronel Portillo	-8.6053	-74.3047	4
+PE	25230	Ramon Castilla	Ucayali	25	Coronel Portillo	-9.4246	-74.2177	4
+PE	25230	Curiaca	Ucayali	25	Coronel Portillo	-9.3658	-74.2272	3
+PE	25230	Juancito de Sipiria	Ucayali	25	Coronel Portillo	-9.4168	-74.4021	3
+PE	25230	23 de Setiembre	Ucayali	25	Coronel Portillo	-9.3963	-74.5049	3
+PE	25230	Puerto Liberal	Ucayali	25	Coronel Portillo	-8.8393	-74.5356	3
+PE	25230	Parantari Rio Sheshea	Ucayali	25	Coronel Portillo	-9.699	-73.4585	3
+PE	25230	Nuevo Villasol	Ucayali	25	Coronel Portillo	-9.2729	-74.3732	3
+PE	25230	Nuevo San Juan	Ucayali	25	Coronel Portillo	-9.5033	-74.2	3
+PE	25230	Nuevo Samaria	Ucayali	25	Coronel Portillo	-9.1508	-74.4524	3
+PE	25230	Nuevo Peru	Ucayali	25	Coronel Portillo	-9.2888	-74.4351	3
+PE	25230	Nuevo Nazareth	Ucayali	25	Coronel Portillo	-9.4077	-74.3519	3
+PE	25230	Nuevo Ahuaypa	Ucayali	25	Coronel Portillo	-9.0754	-74.4671	3
+PE	25230	Nueva Union Pierola Sheshea	Ucayali	25	Coronel Portillo	-9.4788	-73.7442	3
+PE	25230	Nueva Jerusalen de Sheshea	Ucayali	25	Coronel Portillo	-9.5472	-74.1357	3
+PE	25230	Nueva Islandia	Ucayali	25	Coronel Portillo	-9.4753	-74.5605	3
+PE	25230	Nueva Esperanza de Tabacoa	Ucayali	25	Coronel Portillo	-9.2548	-74.4684	3
+PE	25230	Nueva Esmeralda de los Andes	Ucayali	25	Coronel Portillo	-9.3601	-74.386	3
+PE	25230	Nueva Bellavista de Tabacoa	Ucayali	25	Coronel Portillo	-9.4244	-74.6094	3
+PE	25230	Nueva Alianza de Sheshea	Ucayali	25	Coronel Portillo	-9.5744	-73.9177	3
+PE	25230	San Jose de Pacache	Ucayali	25	Coronel Portillo	-9.0142	-74.4736	3
+PE	25230	San Luis de Contamanillo	Ucayali	25	Coronel Portillo	-9.4789	-74.1799	3
+PE	25230	San Luis de Tabacoa	Ucayali	25	Coronel Portillo	-9.1798	-74.4147	3
+PE	25230	Santa Belita de Sheshea	Ucayali	25	Coronel Portillo	-9.6383	-74.028	3
+PE	25230	Santa Rosa de Runuya	Ucayali	25	Coronel Portillo	-9.684	-74.2687	3
+PE	25230	Santa Rosa de Sheshea	Ucayali	25	Coronel Portillo	-9.5318	-73.8355	3
+PE	25230	Sharara	Ucayali	25	Coronel Portillo	-9.3546	-74.4262	3
+PE	25230	Utucuro	Ucayali	25	Coronel Portillo	-9.2526	-74.3585	3
+PE	25230	Amaquiria	Ucayali	25	Coronel Portillo	-9.4633	-74.3808	3
+PE	25230	Puerto Grau	Ucayali	25	Coronel Portillo	-9.1293	-74.4537	3
+PE	25230	La Selva	Ucayali	25	Coronel Portillo	-9.4677	-74.4089	3
+PE	25230	Jerusalen	Ucayali	25	Coronel Portillo	-9.2445	-74.5225	3
+PE	25230	Caco Macaya	Ucayali	25	Coronel Portillo	-9.3564	-74.2211	3
+PE	25230	Cambio 90	Ucayali	25	Coronel Portillo	-9.7036	-74.2939	3
+PE	25230	Claridad de Bambu	Ucayali	25	Coronel Portillo	-9.7132	-74.18	3
+PE	25230	Puerto Esperanza de Sheshea	Ucayali	25	Coronel Portillo	-9.5024	-73.782	3
+PE	25230	Colonia del Caco	Ucayali	25	Coronel Portillo	-9.3498	-74.3063	3
+PE	25230	Cunchuri	Ucayali	25	Coronel Portillo	-8.8627	-74.5135	3
+PE	25230	Puerto Belen	Ucayali	25	Coronel Portillo	-9.2309	-74.3422	3
+PE	25230	Pueblo Nuevo de Caco	Ucayali	25	Coronel Portillo	-9.4006	-74.1816	3
+PE	25230	Pijuayal	Ucayali	25	Coronel Portillo	-9.6209	-74.3505	3
+PE	25230	Antiguo Ahuaypa	Ucayali	25	Coronel Portillo	-9.0458	-74.443	3
+PE	25230	Atahualpa de Tabacoa	Ucayali	25	Coronel Portillo	-9.2454	-74.4541	3
+PE	25230	Nueva Vida	Ucayali	25	Coronel Portillo	-9.5952	-73.9276	4
+PE	25230	Puerto Libre	Ucayali	25	Coronel Portillo	-9.1385	-74.4652	3
+PE	25230	Roya	Ucayali	25	Coronel Portillo	-9.2174	-74.4076	3
+PE	25230	Runuya	Ucayali	25	Coronel Portillo	-9.5644	-74.2009	3
+PE	25230	Señor de los Milagros	Ucayali	25	Coronel Portillo	-8.9054	-74.4881	4
+PE	25230	Puerto Margarita	Ucayali	25	Coronel Portillo	-9.4345	-74.3744	3
+PE	25230	Santa Cecilia	Ucayali	25	Coronel Portillo	-9.106	-74.6044	3
+PE	25230	Vista Alegre	Ucayali	25	Coronel Portillo	-9.2771	-74.4362	4
+PE	25230	Santa Velita de Tabacoa	Ucayali	25	Coronel Portillo	-9.2265	-74.4559	3
+PE	25230	Valladolid	Ucayali	25	Coronel Portillo	-9.0417	-74.4957	3
+PE	25230	Galilea	Ucayali	25	Coronel Portillo	-9.1368	-74.4555	3
+PE	25230	Puerto Nuevo	Ucayali	25	Coronel Portillo	-9.3657	-74.4254	3
+PE	25230	Fatima	Ucayali	25	Coronel Portillo	-9.6808	-74.1528	3
+PE	25230	Curiaca de Caco	Ucayali	25	Coronel Portillo	-9.3806	-74.2138	3
+PE	25230	26 de Noviembre	Ucayali	25	Coronel Portillo	-9.3135	-74.4332	3
+PE	25230	Dos de Mayo	Ucayali	25	Coronel Portillo	-9.3863	-74.425	4
+PE	25230	Nueva Union	Ucayali	25	Coronel Portillo	-9.4233	-74.2546	4
+PE	25231	Iparia	Ucayali	25	Coronel Portillo	-9.3	-74.5333	4
+PE	25500	Los Pinos	Ucayali	25	Coronel Portillo	-8.5025	-74.8425	3
+PE	25500	Alto Manantay	Ucayali	25	Coronel Portillo	-8.4702	-74.7862	3
+PE	25500	Agua Dulce	Ucayali	25	Coronel Portillo	-8.5358	-74.7721	3
+PE	25500	Abejaico	Ucayali	25	Coronel Portillo	-8.6678	-74.9442	3
+PE	25500	8 de Mayo	Ucayali	25	Coronel Portillo	-8.3863	-74.7894	3
+PE	25500	Los Angeles	Ucayali	25	Coronel Portillo	-8.4912	-74.9308	3
+PE	25500	10 de Julio	Ucayali	25	Coronel Portillo	-8.4425	-74.856	3
+PE	25500	San Jose	Ucayali	25	Coronel Portillo	-8.4348	-74.7554	3
+PE	25500	23 de Octubre	Ucayali	25	Coronel Portillo	-8.5032	-74.9059	3
+PE	25500	La Merced de Neshuya	Ucayali	25	Coronel Portillo	-8.5367	-74.9655	3
+PE	25500	Nuevo Dinamarca	Ucayali	25	Coronel Portillo	-8.5305	-74.9711	3
+PE	25500	Nuevo Jordan	Ucayali	25	Coronel Portillo	-8.3524	-74.9607	3
+PE	25500	Pueblo Libre	Ucayali	25	Coronel Portillo	-8.387	-74.8362	4
+PE	25500	Santa Rosa de Lima	Ucayali	25	Coronel Portillo	-8.5782	-74.9088	3
+PE	25500	Los Milagros	Ucayali	25	Coronel Portillo	-8.4294	-74.6958	4
+PE	25500	Antonio Raimondi	Ucayali	25	Coronel Portillo	-8.4014	-74.7042	3
+PE	25500	El Piñal	Ucayali	25	Coronel Portillo	-8.5236	-74.92	3
+PE	25500	Las Palmeras del Ucayali	Ucayali	25	Coronel Portillo	-8.6015	-74.9349	3
+PE	25500	Simon Bolivar	Ucayali	25	Coronel Portillo	-8.5087	-74.8952	3
+PE	25500	Tierra Buena	Ucayali	25	Coronel Portillo	-8.3768	-74.7141	3
+PE	25500	Tupac Amaru Limon	Ucayali	25	Coronel Portillo	-8.5144	-74.7581	3
+PE	25500	Santa Teresita	Ucayali	25	Coronel Portillo	-8.462	-74.7934	3
+PE	25500	Santa Elvita	Ucayali	25	Coronel Portillo	-8.5463	-74.895	3
+PE	25500	San Martin Mojaral	Ucayali	25	Coronel Portillo	-8.4892	-74.773	3
+PE	25500	Las Mercedes	Ucayali	25	Coronel Portillo	-8.5677	-74.9027	3
+PE	25500	Pimental	Ucayali	25	Coronel Portillo	-8.5217	-74.8054	3
+PE	25500	La Victoria	Ucayali	25	Coronel Portillo	-8.4472	-74.712	3
+PE	25500	Nuevo San Jorge	Ucayali	25	Coronel Portillo	-8.6421	-74.9511	3
+PE	25500	San Jose de Tunuya	Ucayali	25	Coronel Portillo	-8.3659	-74.948	3
+PE	25500	Sais Pachacutec	Ucayali	25	Coronel Portillo	-8.6548	-74.9439	3
+PE	25500	Ramal 24 de Diciembre	Ucayali	25	Coronel Portillo	-8.3492	-74.7589	3
+PE	25500	Nuevo Piura	Ucayali	25	Coronel Portillo	-8.3546	-74.982	3
+PE	25500	Porvenir	Ucayali	25	Coronel Portillo	-8.4085	-74.7729	3
+PE	25500	Pimientacocha	Ucayali	25	Coronel Portillo	-8.4728	-74.7931	3
+PE	25500	Santa Catalina	Ucayali	25	Coronel Portillo	-8.569	-74.9226	3
+PE	25500	Vista Alegre	Ucayali	25	Coronel Portillo	-8.4268	-74.8213	4
+PE	25500	Señor de los Milagros	Ucayali	25	Coronel Portillo	-8.3684	-74.7451	4
+PE	25500	Santa Teresita de Agua Blanca	Ucayali	25	Coronel Portillo	-8.5866	-74.7406	3
+PE	25500	Pampas Verdes	Ucayali	25	Coronel Portillo	-8.4125	-74.7471	3
+PE	25500	Hierbas Buenas	Ucayali	25	Coronel Portillo	-8.5153	-74.8567	3
+PE	25500	Las Palmeras del Sur	Ucayali	25	Coronel Portillo	-8.3682	-74.9359	3
+PE	25500	La Frontera	Ucayali	25	Coronel Portillo	-8.6456	-74.9597	3
+PE	25500	La Union	Ucayali	25	Coronel Portillo	-8.3759	-74.7297	3
+PE	25500	Nuevo San Pedro	Ucayali	25	Coronel Portillo	-8.5631	-74.8951	4
+PE	25500	Nuevo Jerusalen	Ucayali	25	Coronel Portillo	-8.6543	-74.9168	3
+PE	25500	Nuevo Tunuya	Ucayali	25	Coronel Portillo	-8.5154	-74.9613	3
+PE	25500	Juventud	Ucayali	25	Coronel Portillo	-8.3317	-74.9578	3
+PE	25500	San Miguel de Ucayali	Ucayali	25	Coronel Portillo	-8.5419	-74.9517	4
+PE	25500	El Condor	Ucayali	25	Coronel Portillo	-8.6981	-74.9505	3
+PE	25500	Nuevo Primavera	Ucayali	25	Coronel Portillo	-8.3487	-74.7409	3
+PE	25500	Dos de Diciembre	Ucayali	25	Coronel Portillo	-8.6241	-74.8767	3
+PE	25500	Ciudad de los Incas	Ucayali	25	Coronel Portillo	-8.6611	-74.9069	3
+PE	25500	Sais Tupac Amaru	Ucayali	25	Coronel Portillo	-8.5296	-74.8681	3
+PE	25500	San Andres de Neshuya	Ucayali	25	Coronel Portillo	-8.5261	-74.9766	3
+PE	25500	San Cristobal de Agua Blanca	Ucayali	25	Coronel Portillo	-8.5253	-74.7319	3
+PE	25500	Manco Capac	Ucayali	25	Coronel Portillo	-8.5835	-74.7856	3
+PE	25500	Miguel Grau	Ucayali	25	Coronel Portillo	-8.3392	-74.7346	3
+PE	25500	Buenos Aires	Ucayali	25	Coronel Portillo	-8.4815	-74.938	4
+PE	25500	Nueve de Febrero	Ucayali	25	Coronel Portillo	-8.6843	-74.8585	3
+PE	25500	Nuevo Belen	Ucayali	25	Coronel Portillo	-8.4477	-74.6865	3
+PE	25501	Campo Verde	Ucayali	25	Coronel Portillo	-8.475	-74.8057	
+PE	25700	Nuevo Union de Progreso	Ucayali	25	Coronel Portillo	-8.121	-74.7922	3
+PE	25700	Naranjal	Ucayali	25	Coronel Portillo	-8.1	-74.75	4
+PE	25700	Nueve de Febrero	Ucayali	25	Coronel Portillo	-8.3071	-74.8196	3
+PE	25700	Espinar	Ucayali	25	Coronel Portillo	-7.9996	-74.7158	3
+PE	25700	Nuevo Eden	Ucayali	25	Coronel Portillo	-8.2338	-74.9067	3
+PE	25700	Los Angeles	Ucayali	25	Coronel Portillo	-8.314	-74.9412	3
+PE	25700	La Perla de Saja Seca	Ucayali	25	Coronel Portillo	-8.3536	-74.994	3
+PE	25700	Nuevo Israel	Ucayali	25	Coronel Portillo	-8.071	-74.71	3
+PE	25700	20 de Mayo	Ucayali	25	Coronel Portillo	-8.3366	-74.8553	3
+PE	25700	Sarita Colonia	Ucayali	25	Coronel Portillo	-8.3469	-74.8513	3
+PE	25700	Shambo Porvenir	Ucayali	25	Coronel Portillo	-8.1037	-74.7328	3
+PE	25700	Bajo Rayal	Ucayali	25	Coronel Portillo	-8.3223	-74.9529	3
+PE	25700	Cedro Isla	Ucayali	25	Coronel Portillo	-8.3007	-74.909	3
+PE	25700	Nuevo Paraiso	Ucayali	25	Coronel Portillo	-8.364	-74.8458	3
+PE	25700	Nuevo San Juan de Sheshea	Ucayali	25	Coronel Portillo	-8.2954	-74.9213	3
+PE	25700	Nuevo Union de Juantia Tipishca	Ucayali	25	Coronel Portillo	-8.2186	-74.8465	3
+PE	25700	Palmeras de Zapotillo	Ucayali	25	Coronel Portillo	-8.2714	-74.8015	3
+PE	25700	El Caribe	Ucayali	25	Coronel Portillo	-8.127	-74.7959	3
+PE	25700	San Jose  (Trapiche)	Ucayali	25	Coronel Portillo	-8.1126	-74.7812	3
+PE	25700	San Pablo de Juantia	Ucayali	25	Coronel Portillo	-8.2417	-74.8781	3
+PE	25700	Nueva Barranca	Ucayali	25	Coronel Portillo	-8.2603	-74.8356	3
+PE	25700	Santa Clara de Uchunyia	Ucayali	25	Coronel Portillo	-8.2053	-74.8658	3
+PE	25700	Miraflores	Ucayali	25	Coronel Portillo	-8.1712	-74.822	3
+PE	25700	Palestina	Ucayali	25	Coronel Portillo	-8.0971	-74.7843	3
+PE	25700	Esperanza	Ucayali	25	Coronel Portillo	-8.1354	-74.8195	3
+PE	25700	Libertad	Ucayali	25	Coronel Portillo	-8.3099	-74.9433	4
+PE	25700	Tres Islas	Ucayali	25	Coronel Portillo	-8.3061	-74.8926	4
+PE	25700	Puerto Alegre	Ucayali	25	Coronel Portillo	-8.0792	-74.6713	4
+PE	25701	Nueva Requena	Ucayali	25	Coronel Portillo	-8.3062	-74.8654	4
+PE	25220	Flor de Jenepanshea	Ucayali	25	Atalaya	-9.7152	-74.0913	3
+PE	25220	Genepanshea	Ucayali	25	Atalaya	-9.7783	-74.0742	3
+PE	25220	Nueva Fenicia	Ucayali	25	Atalaya	-9.85	-74.0918	3
+PE	25220	Roca Fuerte	Ucayali	25	Atalaya	-9.9375	-73.9216	3
+PE	25220	Mapalja	Ucayali	25	Atalaya	-9.7	-73.8999	3
+PE	25220	Nuevo Rondeo	Ucayali	25	Atalaya	-9.9628	-73.9057	3
+PE	25220	Nazareth de Shahuaya	Ucayali	25	Atalaya	-9.8386	-74.1387	3
+PE	25220	San Antonio de Vinuya	Ucayali	25	Atalaya	-9.9059	-73.9464	3
+PE	25220	Sempaya	Ucayali	25	Atalaya	-9.7448	-74.1642	3
+PE	25220	Tsimepanko	Ucayali	25	Atalaya	-9.7958	-74.0458	3
+PE	25220	Tumbuya	Ucayali	25	Atalaya	-9.8219	-74.0295	3
+PE	25220	Nuevo Auquia	Ucayali	25	Atalaya	-9.954	-74.0462	3
+PE	25220	Nuevo Paraiso	Ucayali	25	Atalaya	-9.8961	-74.1892	3
+PE	25220	Nuevo Progreso	Ucayali	25	Atalaya	-9.9434	-73.8395	3
+PE	25220	Alto Aruya	Ucayali	25	Atalaya	-9.8242	-74.213	3
+PE	25220	Fernando Stall	Ucayali	25	Atalaya	-9.887	-74.1909	3
+PE	25220	Bajo Aruya	Ucayali	25	Atalaya	-9.8481	-74.1943	3
+PE	25220	Tupac Amaru	Ucayali	25	Atalaya	-9.885	-73.948	3
+PE	25220	9 de Octubre	Ucayali	25	Atalaya	-9.7946	-74.1592	3
+PE	25220	Nueva Esperanza	Ucayali	25	Atalaya	-9.9649	-73.7916	3
+PE	25220	San Jose	Ucayali	25	Atalaya	-9.8762	-73.9407	4
+PE	25220	Santa Clara	Ucayali	25	Atalaya	-9.959	-74.0041	4
+PE	25220	Nueva Italia	Ucayali	25	Atalaya	-9.8613	-73.9376	4
+PE	25220	San Fernando de Vainilla	Ucayali	25	Atalaya	-9.8159	-73.9584	3
+PE	25220	Santa Ana	Ucayali	25	Atalaya	-9.8224	-73.9748	3
+PE	25220	Flor de Chengari	Ucayali	25	Atalaya	-9.7569	-73.7387	3
+PE	25220	Cumaria	Ucayali	25	Atalaya	-9.8761	-73.9454	4
+PE	25220	Nueva Jerusalen	Ucayali	25	Atalaya	-9.9213	-74.2243	3
+PE	25300	Santana	Ucayali	25	Atalaya	-9.5195	-72.7439	3
+PE	25300	Shoniro	Ucayali	25	Atalaya	-9.504	-72.7691	3
+PE	25300	Sawawo Hito 40	Ucayali	25	Atalaya	-9.4176	-72.9881	3
+PE	25300	Dulce Gloria	Ucayali	25	Atalaya	-9.7658	-72.6626	3
+PE	25300	Breu	Ucayali	25	Atalaya	-9.4833	-72.7167	4
+PE	25300	Koshireni	Ucayali	25	Atalaya	-9.4942	-72.5013	3
+PE	25300	Doradillo	Ucayali	25	Atalaya	-9.6657	-72.7632	3
+PE	25300	Nueva Bella	Ucayali	25	Atalaya	-9.8348	-72.6926	3
+PE	25300	Puesto Breu	Ucayali	25	Atalaya	-9.4191	-72.7228	3
+PE	25300	Nuevo Eden	Ucayali	25	Atalaya	-9.8149	-72.6001	3
+PE	25300	Paititi	Ucayali	25	Atalaya	-9.8578	-72.7314	3
+PE	25300	San Pablillo	Ucayali	25	Atalaya	-9.7185	-72.7266	3
+PE	25300	Coronel Portillo	Ucayali	25	Atalaya	-9.6732	-72.7513	3
+PE	25300	El Dorado	Ucayali	25	Atalaya	-9.6526	-72.7896	3
+PE	25300	Nueva Luz de Arara	Ucayali	25	Atalaya	-9.85	-72.7899	3
+PE	25300	Boca Dorada	Ucayali	25	Atalaya	-9.6764	-72.7423	3
+PE	25300	Oore	Ucayali	25	Atalaya	-9.4612	-72.6155	3
+PE	25300	Nueva Shawaya	Ucayali	25	Atalaya	-9.4623	-72.9657	3
+PE	25300	Nueva Victoria	Ucayali	25	Atalaya	-9.617	-72.7779	3
+PE	25300	Santa Rosa	Ucayali	25	Atalaya	-9.4963	-72.7524	4
+PE	25300	Onconashari	Ucayali	25	Atalaya	-9.871	-72.8986	4
+PE	25300	Beo	Ucayali	25	Atalaya	-9.5577	-72.6694	3
+PE	25300	San Pablo	Ucayali	25	Atalaya	-9.7003	-72.7168	3
+PE	25530	El Triunfo	Ucayali	25	Padre Abad	-8.6838	-74.9851	3
+PE	25530	Los Olivos	Ucayali	25	Padre Abad	-8.7647	-74.7032	3
+PE	25530	Virgen de Fatima	Ucayali	25	Padre Abad	-8.5873	-74.9871	3
+PE	25530	Sauce	Ucayali	25	Padre Abad	-8.623	-74.9988	3
+PE	25530	Monte de los Olivos	Ucayali	25	Padre Abad	-8.6185	-74.9848	3
+PE	25530	San Martin	Ucayali	25	Padre Abad	-8.6253	-74.9717	4
+PE	25530	Jerusalen	Ucayali	25	Padre Abad	-8.6054	-74.9957	3
+PE	25530	Monte Alegre de Neshuya	Ucayali	25	Padre Abad	-8.6428	-74.9635	3
+PE	25400	Naranjal	Ucayali	25	Purus	-9.5182	-70.5525	3
+PE	25400	Nueva Alianza	Ucayali	25	Purus	-9.552	-70.579	3
+PE	25400	Piquiniki	Ucayali	25	Purus	-9.7934	-70.7832	3
+PE	25400	Pozo San Martin	Ucayali	25	Purus	-9.5315	-70.5564	3
+PE	25400	Peruanita	Ucayali	25	Purus	-9.8623	-70.9033	3
+PE	25400	Pankirensi	Ucayali	25	Purus	-9.7214	-70.6799	3
+PE	25400	Nuevo Progreso	Ucayali	25	Purus	-9.7056	-70.6522	3
+PE	25400	Puerto Betel	Ucayali	25	Purus	-9.8978	-70.9451	3
+PE	25400	Nuevo Jordan	Ucayali	25	Purus	-9.8489	-70.8768	3
+PE	25400	Nuevo Belen	Ucayali	25	Purus	-9.7905	-70.735	3
+PE	25400	Conta	Ucayali	25	Purus	-9.8	-70.7445	3
+PE	25400	Eber	Ucayali	25	Purus	-9.8652	-70.856	3
+PE	25400	Fundo San Juan	Ucayali	25	Purus	-9.9162	-70.8683	3
+PE	25400	Gran Viña	Ucayali	25	Purus	-9.7766	-70.6722	3
+PE	25400	Miguel Grau	Ucayali	25	Purus	-9.947	-70.9243	3
+PE	25400	Mi Peru	Ucayali	25	Purus	-9.7528	-70.7335	3
+PE	25400	Nueva Luz	Ucayali	25	Purus	-9.9536	-71.019	3
+PE	25400	Nueva Esperanza	Ucayali	25	Purus	-9.9261	-70.8874	3
+PE	25400	San Martin de Porres	Ucayali	25	Purus	-9.8141	-70.8557	4
+PE	25400	Cashuera	Ucayali	25	Purus	-9.8035	-70.8173	3
+PE	25400	San Marcos	Ucayali	25	Purus	-9.884	-70.8743	4
+PE	25400	San Francisco	Ucayali	25	Purus	-9.7759	-70.727	4
+PE	25400	Canta Gallo	Ucayali	25	Purus	-9.8059	-70.7897	4
+PE	25400	Jose Pardo	Ucayali	25	Purus	-9.4833	-70.6333	4
+PE	25400	Zapote	Ucayali	25	Purus	-9.8514	-70.8568	3
+PE	25400	San Jose	Ucayali	25	Purus	-9.7953	-70.7242	4
+PE	25400	Esperanza	Ucayali	25	Purus	-9.7967	-70.7435	4
+PE	25400	Renacimiento Ashaninka	Ucayali	25	Purus	-9.7034	-70.7087	3
+PE	25400	San Bernardo	Ucayali	25	Purus	-9.586	-70.6149	3
+PE	25400	Tres Bolas	Ucayali	25	Purus	-9.6863	-70.6559	3
+PE	25400	Sinai	Ucayali	25	Purus	-9.6508	-70.6036	3
+PE	25400	Salon de Shambuyacu	Ucayali	25	Purus	-9.581	-70.5998	3
+PE	25400	Javier	Ucayali	25	Purus	-9.8117	-70.7116	3
+PE	25400	Bola de Oro	Ucayali	25	Purus	-9.7275	-70.6856	3
+PE	25400	Bufeo	Ucayali	25	Purus	-9.7912	-70.8009	3
+PE	25400	Alberto Delgado	Ucayali	25	Purus	-9.6247	-70.6348	3
+PE	25400	Curanjillo	Ucayali	25	Purus	-9.9859	-71.0611	3
+PE	25400	Catay	Ucayali	25	Purus	-9.6765	-70.6428	4

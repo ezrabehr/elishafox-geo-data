@@ -1,0 +1,919 @@
+285	Boneh-ye ‘Alvān	Boneh-ye 'Alvan	32.11171	48.45877	PPL	IR	15	6860	0	Asia/Tehran	Alvan|Boneh Alavan|Boneh Alvan|Boneh-ye `Alvan|`Alvan|alwan
+362	Shahrak-e Qods		35.75936	51.37601	PPLX	IR	26	29774	0	Asia/Tehran	Shahrak-e Gharb|shhrk ghrb|shhrk qds
+490	Lavāsān	Lavasan	35.82159	51.64444	PPL	IR	26	18146	1681	Asia/Tehran	lwasan
+1594	Qoroq		36.59053	53.05488	PPL	IR	35	10704	19	Asia/Tehran	qrq
+3315	Mīrābād	Mirabad	36.4053	45.372	PPLA2	IR	01	6000	0	Asia/Tehran	myr abad
+3766	Āsāvleh	Asavleh	35.29468	47.04331	PPL	IR	16	8009	1433	Asia/Tehran	asawlh
+7944	Kolāksar	Kolaksar	36.49625	52.34397	PPL	IR	35	8843	64	Asia/Tehran	klaksar|klaksr
+7987	Kīā Kolā	Kia Kola	36.68615	51.31444	PPL	IR	35	8040	-20	Asia/Tehran	kya kla
+8571	Tāzehābād	Tazehabad	36.63159	51.48486	PPL	IR	35	5029	7	Asia/Tehran	tazh abad
+8781	Kalārdasht	Kalardasht	36.51094	51.17343	PPLA2	IR	35	13401	1144	Asia/Tehran	Kelardasht|klardsht
+8839	Chamestān	Chamestan	36.47822	52.11835	PPL	IR	35	11194	139	Asia/Tehran	Chamastan|chmastan|chmstan
+10065	Noşratābād	Nosratabad	36.16271	50.10051	PPL	IR	38	13090	0	Asia/Tehran	nsrt abad
+10570	Alvand		36.1893	50.0643	PPLA2	IR	38	90000	0	Asia/Tehran	Alborz|albrz|alwnd
+11515	Khūsh Rūdpey	Khush Rudpey	36.36953	52.5654	PPL	IR	35	5742	85	Asia/Tehran	
+11717	Bāqer Tangeh	Baqer Tangeh	36.70417	52.70288	PPLA4	IR	35	6213	-22	Asia/Tehran	baqr tngh
+11725	Zīr Āb	Zir Ab	36.1797	52.97348	PPL	IR	35	16191	398	Asia/Tehran	Bala Zirab|Zirab|bala zyrab|zyr ab
+14203	Oshtorīnān	Oshtorinan	34.01674	48.64307	PPL	IR	23	5520	1811	Asia/Tehran	Ushtarinan|ashtrynan
+15269	Nīr	Nir	38.0346	47.9986	PPLA2	IR	32	5873	1623	Asia/Tehran	Shahrestan-e Nir|nyr|shhrstan nyr
+17685	Reyḩānābād	Reyhanabad	37.5817	45.1169	PPLX	IR	01	10536	1301	Asia/Tehran	Rahva|ryhan abad
+17861	Lāhījān	Lahijan	37.9849	46.0863	PPL	IR	33	5430	1361	Asia/Tehran	lahyjan
+21173	Nūshīn	Nushin	37.7349	45.0513	PPL	IR	01	8380	1313	Asia/Tehran	Nushin Shar|nwshyn|nwshyn shhr
+21177	Qūlonjī	Qulonji	37.934	44.9911	PPL	IR	01	5192	1367	Asia/Tehran	Ghoolanji|Kulungi|qwlnjy|qwlunjy
+23290	Bostānābād	Bostanabad	37.84633	46.83542	PPLA2	IR	33	21734	1725	Asia/Tehran	bstan abad
+23814	Kahrīz	Kahriz	34.38347	47.05544	PPL	IR	13	6457	1302	Asia/Tehran	khryz
+24851	Nūrābād	Nurabad	34.0734	47.9725	PPLA2	IR	23	65547	1790	Asia/Tehran	nwr abad
+25883	Javānrūd	Javanrud	34.8067	46.4913	PPLA2	IR	13	54354	1317	Asia/Tehran	Juanru|Qal`a Juanrud|Qal`eh Juanrud|Qal`eh-ye Javanrud|jwanrwd
+26018	Fīrūzeh	Firuzeh	37.59791	58.79079	PPL	IR	42	5884	883	Asia/Tehran	fyrwzh
+26652	Maḩmūdābād	Mahmudabad	36.7197	46.5145	PPL	IR	01	6866	1352	Asia/Tehran	Mahmudabad-e Jiq|mhmwd abad jyq
+27301	Kūhnānī	Kuhnani	33.40259	47.3273	PPLA3	IR	23	7768	1011	Asia/Tehran	Konani|Kunani|kwhnany|kwnany
+28611	Sarāvān	Saravan	37.06099	49.65647	PPL	IR	08	5542	75	Asia/Tehran	srawan
+28776	Lūlamān	Lulaman	37.25564	49.81628	PPL	IR	08	7426	0	Asia/Tehran	Lukan|Pir Bast Lulaman|lwlman|pyr bst lwlman
+30400	Eslāmīyeh	Eslamiyeh	34.04565	58.2204	PPLA3	IR	41	7108	1333	Asia/Tehran	Baghestan-e Ferdows|Beheshtabad|aslamyh
+31213	Kashaf		36.36973	59.57793	PPL	IR	42	11459	997	Asia/Tehran	kshf
+31321	Dehrūd	Dehrud	36.35028	59.65657	PPL	IR	42	11869	937	Asia/Tehran	Deh Rud|dh rwd|dhrwd
+32600	Shotor Khār	Shotor Khar	35.4613	51.11396	PPL	IR	26	5360	1020	Asia/Tehran	Rusta-ye Sefidar|Sefid Daleh|Sefidar|Shotor Khan|Shotor Khvar|Shuturkhwar|sfyd dlh|sfydar|shtr khan
+32723	Īstgāh-e Rāh Āhan-e Garmsār	Istgah-e Rah Ahan-e Garmsar	35.23455	52.30942	PPL	IR	25	49491	848	Asia/Tehran	Istgah-e Garmsar|Istgah-e Rah Ahan Garmsar|aystgah grmsar|aystgah rahahn garmsar|ystgahi garmsar|ystgahi rah ahan garmsar|ystgahi rahahani garmsar
+32733	Golzār	Golzar	35.4516	51.7106	PPL	IR	26	5897	1052	Asia/Tehran	Hesar Kalak|Hesar Kalak-e Bala|glzar|hsarklk
+32766	Qeshlāq-e Jītū	Qeshlaq-e Jitu	35.4476	51.60674	PPL	IR	26	7909	979	Asia/Tehran	qshlaq jytw
+32767	Qarchak		35.42873	51.57757	PPLA2	IR	26	251834	962	Asia/Tehran	Garchak|qrchk
+32778	Moḩammadābād-e A‘lā	Mohammadabad-e A'la	35.43128	51.55405	PPL	IR	26	5306	949	Asia/Tehran	Mohammadabad|Mohammadabad-e A`la|mhmd abad
+32843	Ṣāleḥīeh	Salehieh	35.50527	51.19142	PPL	IR	26	58683	1039	Asia/Tehran	Shahrak-e Salehabad|shhrk salh abad
+32895	Khāvar Shahr	Khavar Shahr	35.55597	51.55892	PPL	IR	26	13203	1043	Asia/Tehran	Shahrak-e Khavar Shahr|khawr shhr|shahraki khawar shahr
+32900	Golestān	Golestan	35.5183	51.1819	PPLA2	IR	26	240000	1042	Asia/Tehran	Shahrak-e Golestan|glstan|shhrk glstan
+32904	Shahrak-e Emām Ḩasan	Shahrak-e Emam Hasan	35.48846	51.34567	PPL	IR	26	5394	991	Asia/Tehran	Shahrak-e Emam Hasan-e Mojtaba|shhrk amam hsn|shhrk amam hsn mjtby
+32909	Shahre Jadide Andisheh		35.6803	51.0193	PPL	IR	26	116062	1200	Asia/Tehran	Andishe|Shahrak-e Andisheh|shhr jdyd andyshh
+32918	Sefīdār	Sefidar	35.4724	51.11069	PPL	IR	26	6529	1009	Asia/Tehran	sifydar
+32948	Qeshlāq-e Pā’īn	Qeshlaq-e Pa'in	35.3968	51.5787	PPL	IR	26	6177	942	Asia/Tehran	Qeshlaq-e Davudabad|Qeshlaq-e Mashhadi-ye Mohammad|qshlaq dawd abad|qshlaq mshhdy mhmd|qshlaq payyn
+32973	Parandak		35.512	51.0532	PPL	IR	26	5038	1056	Asia/Tehran	Shahrak-e Parandak|prndk|shahraki parandak
+32996	Morteẕá Gerd	Morteza Gerd	35.6025	51.3496	PPL	IR	26	15506	1082	Asia/Tehran	mrtdy grd
+33054	Hamadānak	Hamadanak	35.5429	51.1398	PPL	IR	26	11216	1067	Asia/Tehran	Hamdang|hmdang|hmdank
+33069	Ferdowsīyeh	Ferdowsiyeh	35.6011	51.0645	PPL	IR	26	34221	1111	Asia/Tehran	Baratabad|Ferdows|brat abad|frdws|frdwsyh
+35017	Hādīshahr	Hadishahr	38.8479	45.6623	PPL	IR	33	34346	977	Asia/Tehran	Alamdal|Alamdam|Alamdar|Aledar|Hadi Shahr|Hadisahr|hady shhr|hadyshhr
+36278	Sharāfat	Sharafat	32.0877	48.7684	PPL	IR	15	11757	86	Asia/Tehran	Shahrak-e Shahid Sharafat|Sharaft|shhrk shhyd shraft|shraft
+36281	Ṣāleḥ Shahr	Saleh Shahr	32.21278	48.67237	PPL	IR	15	7309	86	Asia/Tehran	Shahrak-e Shahid Chamran|shhrk shhyd chmran
+36286	Shahrak-e Salmān Fārsī	Shahrak-e Salman Farsi	32.20208	48.28083	PPL	IR	15	6418	87	Asia/Tehran	Shahrak-e Kurosh|Shahrak-e Salman-e Farsi|shhrk slman farsy
+36574	Gāvmīshābād	Gavmishabad	32.01435	48.84784	PPL	IR	15	5722	44	Asia/Tehran	gawmysh abad
+36607	Eslāmābād	Eslamabad	32.30304	48.51573	PPL	IR	15	5298	103	Asia/Tehran	aslam abad
+39206	‘Aţāābād	'Ataabad	36.98069	54.62096	PPLA4	IR	37	5333	12	Asia/Tehran	'Ata Abad|Gavzan-e Torkaman|`Ataabad
+39227	Sarkhonkalāteh	Sarkhonkalateh	36.89149	54.56875	PPL	IR	37	7589	68	Asia/Tehran	Rostam Kala|Sarkhon Kalateh|Sorkhan Kalateh|srkhnklath
+39590	Jelīn	Jelin	36.85425	54.53792	PPL	IR	37	7417	142	Asia/Tehran	Jelin-e Bala|Jelin-e Pa'in|Jelin-e `Olya|jlyn
+39874	Āq Qāyeh	Aq Qayeh	37.27472	55.15889	PPL	IR	37	8148	37	Asia/Tehran	aq qayih
+40047	Gomīshān	Gomishan	37.0718	54.07654	PPLA2	IR	37	19191	-23	Asia/Tehran	Gish Dafeh|Gomesh Tappeh|Gomish Tappeh|Gomish Tappeh Jik|Gumish Tepe|Gumshan|gmysh tph|gmyshan
+40182	Gadamābād	Gadamabad	37.25913	55.14633	PPL	IR	37	8250	38	Asia/Tehran	Gadmabad|gdm abad
+40537	Haftvān	Haftvan	38.1675	44.7564	PPL	IR	01	8203	1383	Asia/Tehran	hftwan
+41210	Khorramdarreh		36.20777	49.19527	PPLA2	IR	36	50528	1582	Asia/Tehran	Khorramdareh|Khurramdarreh|Khurramdarrekh|khrmdrh
+41428	Pādegān-e Manjīl	Padegan-e Manjil	36.7415	49.4161	PPL	IR	08	17396	362	Asia/Tehran	Ordugah-e Nezami Manjil|padgan mnjyl
+41466	Malekābād	Malekabad	35.8164	50.8228	PPLX	IR	44	15296	1246	Asia/Tehran	Malekabad-e Hammam Lu|mlk abad|mlkabad hmam lw
+41548	Kamālshahr	Kamalshahr	35.86187	50.87424	PPLA4	IR	44	141669	1269	Asia/Tehran	Kamal Shahr|Kamalabad|Kemal'shekhr|Qarantineh-ye Kamalabad|kmal abad|kmal shhr|kmalshhr
+41589	Shahrak-e Mohandesī-ye Zerā‘ī	Shahrak-e Mohandesi-ye Zera'i	35.772	50.956	PPL	IR	44	16104	1268	Asia/Tehran	Agricultural Engineering Town|Shahrak-e Mohandesi-ye Zera`i
+41672	Chahārbāgh	Chaharbagh	35.8389	50.8481	PPL	IR	44	48828	1251	Asia/Tehran	Chahar Bagh|Chahar Dangeh|chhar bagh|chhar dangh
+41979	Qeshlāq-e Malārd	Qeshlaq-e Malard	35.6425	50.9777	PPL	IR	26	5110	1142	Asia/Tehran	Qeshlaq|Qusheh Qeshlaq|Qushen Qeshlaq|qshlaq|qshlaq mlard|qwshih qishlaq|qwshin qishlaq
+41995	Amīrābād	Amirabad	35.68183	50.79536	PPL	IR	26	5221	1143	Asia/Tehran	Shahrak-e Amirabad|amyr abad|shahraki aamyr abad
+42517	‘Eyn-e Do	'Eyn-e Do	31.3456	48.60063	PPL	IR	15	17653	18	Asia/Tehran	Seyyed Karim|`Eyn-e Do|syd krym
+44026	Kūrūnī	Kuruni	29.53297	52.50487	PPL	IR	07	5689	1478	Asia/Tehran	Karuni|Koruni|krwny|kwrwny
+44100	Shabānkāreh	Shabankareh	29.47235	50.99524	PPL	IR	22	7900	36	Asia/Tehran	Deh Kohneh|Deh Kuhneh|Deh-e Kohneh|dh khnh|shbankarh
+44172	Āb Pakhsh	Ab Pakhsh	29.35862	51.07423	PPLA3	IR	22	18913	30	Asia/Tehran	ab pkhsh
+44439	Kavār	Kavar	29.20505	52.69043	PPLA2	IR	07	31711	1555	Asia/Tehran	Kaval|kwar
+45628	Shahrak-e Ţāleqānī	Shahrak-e Taleqani	30.835	50.19873	PPL	IR	15	25808	471	Asia/Tehran	shhrk talqany
+46554	Mehrīān	Mehrian	30.6991	51.56398	PPLX	IR	05	9421	1773	Asia/Tehran	Ab Pakhshkon|Mehraban|Mehreyan|Mehrian-e Sofla|Mehrian-e `Olya|Meryan|Tang-e Mehrian|ab pkhshkn|mhrban|mhryan|mhryan sfly|mryan|tangi mihryan
+46663	Sarāb-e Tāveh	Sarab-e Taveh	30.59808	51.57677	PPLX	IR	05	11195	1822	Asia/Tehran	Sarab Taveh-ye Pa'in|Sarab-e Taveh-ye Sofla|Sarabtaveh|srab tawh sfly|srabtawh
+48464	Nowdezh		27.52728	57.45709	PPLA4	IR	29	5562	468	Asia/Tehran	Dahaneh Now Dezh|Dahaneh-ye Nowdezh|Rudam|Ruram|Ruran|dhnh nw dzh|rwdam|rwram
+48604	Sīrīk	Sirik	26.51424	57.10331	PPLA2	IR	11	5137	8	Asia/Tehran	Bandar-e Sirik|Kaneki|bndr syryk|knky|syryk
+48822	Emām Shahr	Emam Shahr	28.44684	53.15325	PPL	IR	07	5803	705	Asia/Tehran	Shahrak-e Emam|Shahrak-e Emam Khomeyni|amam shhr|shhrk amam
+48918	Ābādeh	Abadeh	28.83168	53.17276	PPL	IR	07	59116	1900	Asia/Tehran	abadh
+66093	Yasuj		30.66824	51.58796	PPLA	IR	05	96786	1841	Asia/Tehran	Jasudz|Jasudzh|YES|Yasooj|Yasuc|Yasudsch|Yesuj|ya su ji|yasuj|yasuja|yasujeu|yasuju|yaswj|yiswj|yswj
+66250	Ashkez̄ar	Ashkezar	31.99679	54.20852	PPLA2	IR	40	19123	1175	Asia/Tehran	Ash Kuzar|Ashk Dez|Ashkakzar|Ashkazar|Askizar|aashkadhar|aaskyzar|ashkakzar|ashkdhr
+69018	Bāzār Jom‘eh-ye Shānderman	Bazar Jom'eh-ye Shanderman	37.40524	49.11934	PPL	IR	08	5729	68	Asia/Tehran	Bazar Jom`eh|Bazar Jom`eh-ye Shanderman|Dzhuma-Bazar
+110829	Ţāqānak	Taqanak	32.22392	50.83904	PPLA4	IR	03	6170	2047	Asia/Tehran	Taganak|Tufang|taqank
+110831	Āzādshahr	Azadshahr	37.08641	55.17222	PPLA2	IR	37	47590	127	Asia/Tehran	Shah Pasand|azad shhr|shah psnd
+111060	Ẕīā’ābād	Zia'abad	35.99325	49.44638	PPL	IR	38	8262	1400	Asia/Tehran	Shahr-e Shaqayeq|Zeya'abad|Ziaabad|Ziya Abad|dya abad
+111130	Zeydābād	Zeydabad	29.59995	55.53697	PPL	IR	29	9112	1724	Asia/Tehran	Zaidabad|Zeid Abad|zyd abad
+111171	Zehkalūt	Zehkalut	27.79245	58.5876	PPL	IR	29	6835	386	Asia/Tehran	Amirabad Zehkalut|Zeh Kalat|amyr abad zhklwt|zhklwt
+111192	Zāviyeh	Zaviyeh	35.38133	50.56764	PPL	IR	34	6027	1249	Asia/Tehran	Shahr-e Zaviyeh|Zariyeh|Zavyeh|zawyh
+111248	Zarrīn Rūd	Zarrin Rud	35.75925	48.47848	PPL	IR	36	5664	1733	Asia/Tehran	Zarin Rud|Zarinrud|Zarrin Abad Binrineh Rood|Zarrinabad|Zarrinrud|Zirinabad|zaryn abad bynrynih rud|zryn abad|zryn rwd|zyryn abad
+111275	Zarnaq		38.0911	47.0828	PPL	IR	33	5343	1594	Asia/Tehran	Zaraq|Zarna|Zerna|zaraq|zarna|zirna|zrnq
+111289	Zarkesh		36.40799	59.50386	PPL	IR	42	5780	1020	Asia/Tehran	zrksh
+111325	Zargān-e Karāneh	Zargan-e Karaneh	31.36588	48.76018	PPL	IR	15	7744	22	Asia/Tehran	Ameriyeh|Shahrak-e Zargan|Zargan|Zargan Buzurg|Zargan Garaneh|Zargan-e Bozorg|`Ameri|shhrk zrgan|zrgan
+111327	Zarqān	Zarqan	29.77237	52.71891	PPL	IR	07	32261	1582	Asia/Tehran	Zargan|Zarghanak|zrqan
+111407	Zārach	Zarach	31.99111	54.23194	PPLA2	IR	40	11691	1181	Asia/Tehran	Ashkezar|Zarej|Zarj|ashkdhr|zarch|zarij|zarj
+111421	Zarand		30.81271	56.56399	PPLA2	IR	29	58983	1656	Asia/Tehran	zrnd
+111453	Zanjan		36.67642	48.49628	PPLA	IR	36	357471	1666	Asia/Tehran	JWN|Zandschan|Zandzan|Zendzhan|Zenjan|znjan
+111475	Zangīābād	Zangiabad	30.4102	56.9172	PPLA4	IR	29	8568	1733	Asia/Tehran	zngy abad
+111613	Zāhed Shahr	Zahed Shahr	28.75001	53.80216	PPLA3	IR	07	9719	1193	Asia/Tehran	Zahedan|Zahidan|Zakhedan|zahd shhr|zahdan
+111822	Yazd		31.89722	54.3675	PPLA	IR	40	477905	1216	Asia/Tehran	AZD|Dakbayan sa Yazd|Giaznt|Isatis|Jasd|Jazd|Jazdo|Jezd|Jezdas|Kath|Yasd|Yezd|iezdi|ya ci de|yajeudeu|yazda|yazudo|yzd
+111904	Yāmchī	Yamchi	38.5234	45.6377	PPL	IR	33	10392	1161	Asia/Tehran	yamchy
+112029	Veys		31.48595	48.87515	PPLA3	IR	15	15312	28	Asia/Tehran	Vais|Wais|wys
+112121	Varazqān	Varazqan	38.67549	46.11205	PPLA2	IR	33	5348	1532	Asia/Tehran	Varezqan|Varzagan|Varzaghan Dezmar|Varzaqan|Verazgan|Verazqan|warzagan|warzaghan dizmar|wirazgan|wrzqan
+112124	Varzaneh		33.54218	50.50106	PPLA2	IR	28	12714	1776	Asia/Tehran	Varzineh|wrznh
+112214	Varāmīn	Varamin	35.3242	51.6457	PPLA2	IR	26	225628	920	Asia/Tehran	Esfandabad|Veramin|varamin|wramyn
+112422	Tūyserkān	Tuyserkan	34.551	48.44353	PPLA2	IR	09	50455	1829	Asia/Tehran	Tooyserkan|Tuisarkan|Tuysarkan|tuysirkan|twysrkan
+112579	Ţūlā	Tula	26.9789	56.2112	PPL	IR	11	5874	7	Asia/Tehran	Shahrak-e Sana`ti-ye Tula|Shahrak-e Tula|Taola|Towla|twla
+112616	Ţorqabeh	Torqabeh	36.3104	59.3735	PPLA2	IR	42	20998	1316	Asia/Tehran	Targhobeh|Toroqbeh|Torqebeh|trqbh
+112634	Torkamān	Torkaman	37.5853	47.3896	PPL	IR	33	7443	1620	Asia/Tehran	Torkaman Chay|Turkmanchai|trkman
+112646	Torbat-e Ḩeydarīyeh	Torbat-e Heydariyeh	35.27401	59.21949	PPLA2	IR	42	140019	1351	Asia/Tehran	Torbat-e-Heydari|Torbete-Khejderie|Turbat-i-Haidari|Turbet-i-Haidari|trbt hydryh
+112656	Tonekābon	Tonekabon	36.81626	50.87376	PPLA2	IR	35	37501	-15	Asia/Tehran	Shahsavar|Shahsawar|tnkabn
+112931	Tehran		35.69439	51.42151	PPLC	IR	26	7153309	1178	Asia/Tehran	THR|Taekhran|Tahran|Techerane|Teera|Teerao|Tegeran|Teheran|Teherana|Teheranas|Teherano|Tehrano|Tekheran|de hei lan|teharan|teharana|tehelan|teheran|tehran|teirani|thran|thrn|thrwn|tihran
+113072	Tasūj	Tasuj	38.31625	45.35953	PPLA3	IR	33	7522	1374	Asia/Tehran	Tasooj|Tasvich|tasuj|taswj|taswych|tswj
+113090	Ābādeh Ţashk	Abadeh Tashk	29.81083	53.7275	PPL	IR	07	7379	1598	Asia/Tehran	Abade-Teshk|Abade-i-Tashk|Abade-je-Tashk|Abadeh Toshk|Abadeh-i-Tashk|Abadeh-ye Tashk|Abadetask|Abadetesk|Abadi-Toshk|Abadi-ye Tashk|Tashk|a ba dai he ta shen ke|abadh tshk|abadt tshk
+113151	Torkālakī	Torkalaki	32.24367	48.84688	PPL	IR	15	5688	66	Asia/Tehran	Tar Kalaki|Torkagaki|Torkakali|Turk Khalagi|trkagky|trkakly|trkalky
+113343	Hashtpar		37.79658	48.90521	PPLA2	IR	08	45305	57	Asia/Tehran	Gashpar|Hashtpar-e Tavalesh|Otak Saray|Otaq Sarai|Otaq Saray|Talesh|hshtpr|hshtpr twalsh
+113491	Tākestān	Takestan	36.07057	49.69571	PPLA2	IR	38	71499	1265	Asia/Tehran	Seyadahan|Siadehan|Siahdehan|Siakh-Degen|Siakhdekhan|Takistan|takstan
+113508	Takāb	Takab	36.4009	47.1133	PPLA2	IR	01	51541	1798	Asia/Tehran	Takan Tepe|tkab
+113514	Tajrīsh	Tajrish	35.8044	51.4256	PPLA2	IR	26	86000	1608	Asia/Tehran	tjrysh
+113556	Herāt	Herat	30.05407	54.37294	PPLA2	IR	40	13032	1595	Asia/Tehran	Burd Harat|Burd Herat|Harat Khowreh|Herat-i-Khurreh|Shahr-e Herat|Tajabad|Tajabad-e Harat|hrat|shhr hrat
+113596	Bandar-e Sīraf	Bandar-e Siraf	27.66573	52.34616	PPLA3	IR	22	6992	9	Asia/Tehran	Bandar-e Taheri|Bandar-i Tahiri|Siraf|Tabiri|Taheri|Tahiri|bandari syraf|bndr tahry|syraf|tahry
+113632	Taft		31.74384	54.20278	PPLA2	IR	40	18464	1549	Asia/Tehran	tft
+113636	Tafresh		34.69307	50.01601	PPLA2	IR	34	16493	1910	Asia/Tehran	tfrsh
+113637	Tafīhān	Tafihan	29.42072	52.66385	PPL	IR	07	6170	1535	Asia/Tehran	Tafhian|Tafium|Tafyun|Tayun|tfhyan|tfyhan|tywn
+113646	Tabriz		38.08	46.2919	PPLA	IR	33	1424641	1396	Asia/Tehran	Davrez|Dawrez|TBZ|Tabrez|Tabreze|Tabrezion|Tabris|Tabrizo|Taebris|Taebriz|Tampriz|Tauris|Tawrez|Tebriz|Tebriza|Tebrizas|Tehbryz|Tewrez|Toewriz|da bu li shi|ta bris|tabareza|tabariza|tabeulijeu|tabris|taburizu|tavrizi|tbryz
+113659	Tabas		33.59586	56.92437	PPL	IR	40	49993	669	Asia/Tehran	Golshan|Gulshan|TCX|Tabas Gilaki|Tebes|ta ba si|tbs
+113684	Sūzā	Suza	26.7807	56.063	PPLA3	IR	11	5707	8	Asia/Tehran	Bandar-e Suza|Shuzeh|Sooza|Sureh|Suzeh|bndr swza|swza
+113723	Surian		30.4551	53.651	PPLA2	IR	07	20000	2182	Asia/Tehran	Bavanat|Sureyan|Suriyan|bwanat|swryan
+113732	Sūreshjān	Sureshjan	32.3164	50.67707	PPL	IR	03	12308	2097	Asia/Tehran	Sooresh Jan|Surshjan|swrshjan
+113760	Sūrak	Surak	36.59488	53.20762	PPLA2	IR	35	9208	38	Asia/Tehran	swrk
+113791	Sūleqān	Suleqan	35.82209	51.26476	PPL	IR	26	5013	1667	Asia/Tehran	Sooleghan|sulighan|swlqan
+113797	Nūr	Nur	36.57168	52.0153	PPLA2	IR	35	26947	-18	Asia/Tehran	Suldeh|Sulehdeh|nwr|swldih|swlihdih
+113839	Sūd Jān	Sud Jan	32.52186	50.39903	PPL	IR	03	5581	2292	Asia/Tehran	Sadkan|Sayid-i-Gan|Sidgan|Sudeh Jan|swd jan
+113848	Sīs	Sis	38.1998	45.8126	PPL	IR	33	6106	1435	Asia/Tehran	Siki|Siz|Sts|sts|syky|sys
+113860	Ṣowme‘eh Sarā	Sowme'eh Sara	37.30134	49.31504	PPLA2	IR	08	47083	7	Asia/Tehran	Somee Sara|Sowma'eh Sara|Sume'eh Sara|Sumehsara|Sumesera
+113902	Sorkhrūd-e Gharbī	Sorkhrud-e Gharbi	36.67881	52.45182	PPL	IR	35	6699	-22	Asia/Tehran	Sokhrun|Sorkh Rud|Sorkhrud|Surkhrud|surkh rwd|surkhrwd|surkhrwdi gharby
+113952	Sorkheh		35.4633	53.214	PPLA2	IR	25	9951	1139	Asia/Tehran	Surkheh|srkhh
+114049	Sonqor		34.78187	47.59945	PPLA2	IR	13	44256	1697	Asia/Tehran	Sanghur|Sunqur|snqr
+114106	Eqbāliyeh	Eqbaliyeh	36.23081	49.92499	PPL	IR	38	55066	1267	Asia/Tehran	Eqbalieh|Soltanabad|Soltanabad-e Eqbaliyeh|Sultanabad|aqbalyh|sltan abad aqbalyh
+114131	Solţānābād	Soltanabad	29.52922	52.54362	PPL	IR	07	8734	1535	Asia/Tehran	Soltan Abad Hoomeh|Soltanabad-e Humeh|sltan abad
+114163	Sojās	Sojas	36.23914	48.54899	PPL	IR	36	7037	1771	Asia/Tehran	Sudzhas|Sujas|sjas
+114196	Şoghād	Soghad	31.19295	52.51802	PPL	IR	07	12582	2124	Asia/Tehran	Seghad|Soqad|Sughat|sghad
+114242	Shīrūd	Shirud	36.85035	50.80322	PPL	IR	35	11377	-18	Asia/Tehran	Pa'in Shirud|Shirrud|Sirud|payyn shyrwd|shyrrwd|shyrwd
+114259	Sirjan		29.45137	55.6809	PPL	IR	29	199704	1744	Asia/Tehran	SYJ|Sa'idabad|Sircan|Sirdschan|Sirdzan|Sirdzhan|sirajana|syrjan|xi er zhan
+114489	Sīāhkal	Siahkal	37.15328	49.87136	PPLA2	IR	08	19924	47	Asia/Tehran	Seyah Kal|Siah Kal|Siahkal Mahalleh|Siyah Kal|syahkl
+114584	Shūshtar	Shushtar	32.04972	48.84843	PPLA2	IR	15	101878	50	Asia/Tehran	Shooshtar|Shushtehr|Shustar|shwshtr
+114593	Shūsh	Shush	32.1942	48.2436	PPLA2	IR	15	77148	71	Asia/Tehran	Shoosh|Susa|Suse|Susy|Suza|Suzo|Suzy|shwsh|susa
+114930	Shīrvān	Shirvan	37.39669	57.92952	PPLA2	IR	43	82790	1093	Asia/Tehran	shyrwan
+114966	Bandar-e Shīrīnū	Bandar-e Shirinu	27.6256	52.47564	PPL	IR	22	9976	12	Asia/Tehran	Mahalleh-ye Shirinu|Shirinu|bndr shyrynw|mhlh shyrynw|shyrynw
+115019	Shiraz		29.61031	52.53113	PPLA	IR	07	1249942	1545	Asia/Tehran	Chimaz|Chiraz|SYZ|Schiras|Sheroz|Shyraz|Siraz|Siraza|Sirazas|Sirazo|Sjiraz|Sziraz|Xiraz|chi ras|she la zi|shirazi|shirazu|shyraz|silajeu
+115247	Shendābād	Shendabad	38.14373	45.62973	PPL	IR	33	8489	1308	Asia/Tehran	Shindevar|Shindivar|Shindiwar|Shindyvar|shind abad|shnd abad|shyndiwar
+115382	Sharīfābād	Sharifabad	36.21167	50.14999	PPL	IR	38	20347	1283	Asia/Tehran	Sharifiyeh|shryf abad|shryfyh
+115388	Sharīfābād	Sharifabad	35.42698	51.78456	PPL	IR	26	8870	1056	Asia/Tehran	sharyf abad|shryf abad
+115456	Shāpūr Jān	Shapur Jan	29.53231	52.46682	PPL	IR	07	10280	1488	Asia/Tehran	Shahpurjan|shahpwrjan|shapwr jan
+115491	Mīānrūd	Mianrud	32.15373	48.4403	PPL	IR	15	10110	65	Asia/Tehran	Meyanrud|Mianrudan|Sasan|Shahrak-e Ayatollah Taleqani|Shahrak-e Taleqani|Sham`un|myanrwd|myanrwdan|sasan|shhrk ayt allh talqany|shhrk talqany
+115532	Shamsābād	Shamsabad	32.29844	48.42913	PPL	IR	15	10858	96	Asia/Tehran	shms abad
+115580	Shalmān	Shalman	37.1551	50.21464	PPL	IR	08	5102	-14	Asia/Tehran	Bijar Posht Mahalleh-ye Shalman|Shaliman|Shalmand|byjar psht mhlh shlman|shlman
+115607	Shalamzār	Shalamzar	32.0465	50.81639	PPLA2	IR	03	6899	2029	Asia/Tehran	shlmzar
+115615	Shāl	Shal	35.89814	49.76906	PPL	IR	38	15290	1273	Asia/Tehran	Chal|Shahr-e Shal|shal
+115765	Shahr-e Pīr	Shahr-e Pir	28.31043	54.33473	PPL	IR	07	8927	1088	Asia/Tehran	Shahr Pir|shhr pyr
+115770	Shahr-e Kord		32.32612	50.8572	PPLA	IR	03	129153	2066	Asia/Tehran	CQD|QHK|Shahr Kord|Shahr Kurd|Shahrekord|Shakhre-Kord|shhr krd
+115781	Shahr-e Bābak	Shahr-e Babak	30.1165	55.1186	PPLA2	IR	29	51620	1846	Asia/Tehran	Shahr Babak|Shahr-i-Babak|shhr babk
+115802	Kīān	Kian	32.28418	50.89202	PPL	IR	03	12948	2050	Asia/Tehran	Shahr-e Kian|Shahrak|Shahre Kian|Sharar|kyan|shhr kyan|shhrk
+115876	Anbār Ālūm	Anbar Alum	37.1331	54.61968	PPL	IR	37	7003	3	Asia/Tehran	Anbar Olom|Anbar Olum|Shah Mazra`eh|anbar alwm
+115960	Shahdād	Shahdad	30.41739	57.7067	PPL	IR	29	5217	448	Asia/Tehran	Khabis|shhdad
+116028	Ja‘farābād	Ja'farabad	39.4346	48.0939	PPLA3	IR	32	7226	183	Asia/Tehran	Ja`farabad|Shahabad|shah abad
+116076	Shaft		37.1702	49.3998	PPLA2	IR	08	8184	45	Asia/Tehran	Bazar Shaft|shft
+116102	Shādegān	Shadegan	30.64924	48.66497	PPLA2	IR	15	41733	10	Asia/Tehran	Fallabiyeh|Fallahiyeh|Fallehiyeh|Shadeganskie|Shadgan|shadgan
+116105	Shādbād-e Mashāyekh	Shadbad-e Mashayekh	37.9891	46.3585	PPL	IR	33	5524	1705	Asia/Tehran	Panbeh Shalvar|Pina Shalvar|Pineh Shalvar|Shadabad-e Mashayekh|Shah Abad-e-Mashayekh|shadbad mshaykh
+116126	Shabestar		38.1804	45.7028	PPLA2	IR	33	22181	1433	Asia/Tehran	Chabiastar|Shabiastar|Shabistar|shbstr
+116243	Seyyedābād	Seyyedabad	36.74818	58.95588	PPL	IR	42	5312	1168	Asia/Tehran	Saiyidabad|syd abad
+116319	Seyyedān	Seyyedan	30.00399	53.00581	PPL	IR	07	8574	1659	Asia/Tehran	Sa`idan|Saidun|Seydan|Sidan|sydan
+116326	Seyah Cheshmeh		39.06508	44.38416	PPLA2	IR	01	17804	1832	Asia/Tehran	Garein|Kara Aineh|Qareh Eyni|Siah Chashmeh|Siah Cheshmeh|Siyah Cheshmeh|qarih ainy|syah chishmih|syh chshmh
+116337	Sarūk	Saruk	30.61539	51.61475	PPLX	IR	05	5130	1841	Asia/Tehran	Seruk|Servak|sirwk|srwk
+116388	Senjān	Senjan	34.05285	49.62144	PPL	IR	34	12249	1859	Asia/Tehran	Fenjan|Fijan|Senijan|Zenjan|fnjan|snjan
+116402	Semnan		35.57691	53.39205	PPLA	IR	25	124826	1148	Asia/Tehran	SNX|smnan
+116406	Semīrom	Semirom	31.41667	51.56667	PPLA2	IR	28	26942	2425	Asia/Tehran	Samirum|Simrom|smyrm
+116667	Sāveh	Saveh	35.0213	50.3566	PPLA2	IR	34	220762	1008	Asia/Tehran	Sava|sawh
+116725	Sarvestān	Sarvestan	29.2735	53.2203	PPLA2	IR	07	18187	1542	Asia/Tehran	Sarvistan|srwstan
+116739	Sarvābād	Sarvabad	35.3126	46.3669	PPLA2	IR	16	5121	1130	Asia/Tehran	Sarrabad|Saulawa|Sulaveh|srw abad
+116996	Sari		36.56332	53.06009	PPLA	IR	35	255396	43	Asia/Tehran	SRY|Sari i Iran|Saris|Sariyo|Shahr-i-Tajan|Shari-i-Tajan|Sori|Szari|sa li shi|sali|sari|sary|sary  ayran
+117048	Sara'eyn		38.15022	48.07068	PPL	IR	33	5459	1671	Asia/Tehran	Sar`ein|sarayiyn
+117096	Sardrūd	Sardrud	38.02613	46.14763	PPL	IR	33	29739	1364	Asia/Tehran	Sard Rood|Sardari|Sardarud|sard rud|sardarwd|srdrwd
+117111	Sardasht		36.1552	45.4788	PPLA2	IR	01	46412	1516	Asia/Tehran	srdsht
+117115	Sardasht		30.3277	50.219	PPL	IR	15	6912	169	Asia/Tehran	Sar Dasht|Sardasht-e Zeydun|srdsht zydwn
+117135	Sardārān	Sardaran	32.02095	48.7906	PPL	IR	15	5240	46	Asia/Tehran	Sardarabad|srdar abad
+117204	Sarbīsheh	Sarbisheh	32.57566	59.79821	PPLA2	IR	41	8715	1824	Asia/Tehran	Sar-bice|srbyshh
+117232	Sarāyān	Sarayan	33.86017	58.52166	PPLA2	IR	41	13795	1449	Asia/Tehran	Sara'ian|Siryan|srayan
+117304	Sarābleh	Sarableh	33.76772	46.56578	PPLA2	IR	10	12393	1027	Asia/Tehran	srablh
+117368	Sarāb	Sarab	37.9408	47.5367	PPLA2	IR	33	45031	1650	Asia/Tehran	srab
+117392	Saqqez		36.24992	46.2735	PPL	IR	16	165258	1520	Asia/Tehran	Saggiz|Saghez|Saghghez|Sakez|Sakezo|Sakiz|Sakkiz|Saqez|Saqqez (2)|Saqqiz|Sekkez|Seqiz|sa gai zi|saghiz|sakkeja|sakyz|saqiz|sqz|sqz (1)|sqz (2)
+117414	Sāq	Saq	35.09746	59.89814	PPL	IR	42	5851	1732	Asia/Tehran	Sagh|saq
+117461	Sangar		37.17938	49.69378	PPL	IR	08	12583	28	Asia/Tehran	Sangi Sar|Shahr-e Sangar|sngr
+117574	Sanandaj		35.31495	46.99883	PPLA	IR	16	349176	1494	Asia/Tehran	SDG|Sanandadsch|Sanandadz|Sanandago|Sanandij|Senendec|Senendedzas|Senendedzh|Senendehdzh|Senna|Senneh|Sinandij|Sine|Sinneh|sa nan da ji|sanandaja|sanandaji|sina|sinih|snndj
+117627	Sāmān	Saman	32.45014	50.91092	PPLA2	IR	03	14192	1953	Asia/Tehran	saman
+117656	Salmās	Salmas	38.1973	44.7653	PPLA2	IR	01	81606	1382	Asia/Tehran	Dilmagan|Dilman|Shahpoor|Shahpur|Shapur|slmas
+117708	Şāleḩābād	Salehabad	34.9237	48.3427	PPLA3	IR	09	7899	1777	Asia/Tehran	Salihabad|salh abad|salih abad|salyh abad
+117741	Salāmī	Salami	34.74384	59.97553	PPLA3	IR	42	7555	1062	Asia/Tehran	Salameh|Salamey|Salman|slamh|slamy
+117773	Rāmsar	Ramsar	36.91796	50.64802	PPLA2	IR	35	35997	-21	Asia/Tehran	RZR|Ransar|Sakht Sar|ramsr|ramusaru
+117792	Şā’īn Qal‘eh	Sa'in Qal'eh	36.30371	49.07453	PPL	IR	36	12989	1687	Asia/Tehran	Khorosan|Sain-Kalekh
+117793	Shāhīn Dezh	Shahin Dezh	36.6793	46.5669	PPLA2	IR	01	41442	1370	Asia/Tehran	Sa'in Dezh|Sa'in Qal`eh|Sahin Dazh|Sain Kaleh|shahyn dzh
+117799	Solţānīyeh	Soltaniyeh	36.43318	48.79471	PPLA2	IR	36	7638	1775	Asia/Tehran	Sa`idiyeh|Soltaneyyeh|Sultaniye|Sultaniyeh|sltanyh
+117814	Sa‘īdābād	Sa'idabad	35.6677	51.1858	PPL	IR	26	16212	1137	Asia/Tehran	Sa`idabad
+117835	Şaḩneh	Sahneh	34.4813	47.6908	PPLA2	IR	13	35508	1364	Asia/Tehran	Sahna|Sehneh|shnh
+117879	Saggez Ābād	Saggez Abad	35.77326	49.93691	PPL	IR	38	5492	1297	Asia/Tehran	Sagezabad|Sagzabad|Sagziabad|Sakezabad|Sangarabad|sgz abad|sngr abad
+118024	Katālem va Sādāt Shahr	Katalem va Sadat Shahr	36.88879	50.6964	PPL	IR	35	20716	-9	Asia/Tehran	Sadat Mahalleh|Sadat Mahalleh-ye Sakht Sar|Sadat Shahr|sadat mhlh|sadat mhlh skht sr|sadat shhr
+118048	Sa‘dābād	Sa'dabad	29.3845	51.1148	PPL	IR	22	8248	43	Asia/Tehran	Sa`dabad
+118063	Sabzevar		36.2126	57.68191	PPL	IR	42	243700	974	Asia/Tehran	AFZ|Sabzawar|Sabzewar|Sabzivor|Sebzevar|sa bo ze wa er|sab si war|sabzevara|sbzwar
+118123	Sa‘ādat Shahr	Sa'adat Shahr	30.07921	53.13464	PPLA2	IR	07	17131	1784	Asia/Tehran	Sa'adat Abad|Sa`adat Shahr|Sa`adatabad
+118153	Rūnīz	Runiz	29.192	53.7687	PPL	IR	07	5760	1587	Asia/Tehran	Rowniz|Rowniz-e Bala|Rowniz-e `Olya|Runiz Bala|Runiz-e Bala|rwnyz
+118191	Rūdsar	Rudsar	37.13696	50.29174	PPLA2	IR	08	47502	-23	Asia/Tehran	Rud-i-Sar|rwdsr
+118223	Rūdehen	Rudehen	35.73338	51.90587	PPL	IR	26	28533	1796	Asia/Tehran	Rud-e Hen|Rudian|rwdhn|rwdi hin|rwdyan
+118244	Khalīlābād	Khalilabad	36.80905	49.41486	PPL	IR	08	10504	183	Asia/Tehran	Gazan|Roudbar|Rudbar|Rudbar-e Kuhpayeh|gzn|khlyl abad|rwdbar|rwdbar kwhpayh
+118302	Rostam Kolā	Rostam Kola	36.67784	53.42859	PPL	IR	35	11686	25	Asia/Tehran	Rostam Kala|Rostam Kula|Rostamkola|Rustam Qal`eh|rstmkla|rustam kala|rustam kwla|rustamkula
+118314	Rostamābād	Rostamabad	36.90222	49.49748	PPL	IR	08	13746	147	Asia/Tehran	Galuraz|Kalooraz|Kaluraz|Kuluruz|Rustamabad|rstm abad
+118323	Narmāshīr	Narmashir	28.95216	58.69773	PPLA2	IR	29	5222	759	Asia/Tehran	Rostamabad|nrmashyr|rstm abad
+118328	Roshtkhvār	Roshtkhvar	34.97512	59.62482	PPLA2	IR	42	7514	1149	Asia/Tehran	Rash Khar|Rashkhvan|Rashtkhvar|Roshkhvar|Roshtehkhvar|Roshtkhar|Rushkar|rshtkhwar
+118367	Robāţ Karīm	Robat Karim	35.4846	51.0829	PPLA2	IR	26	105393	1038	Asia/Tehran	Rebate-Kerim|Shahriar|Shahryar|rbat krym
+118532	Reẕvānshahr	Rezvanshahr	37.54947	49.13736	PPLA2	IR	08	19519	15	Asia/Tehran	Razvand|Rezvandeh|Rizvand|Rizwand|rdwandh|rdwanshhr
+118538	Reẕvān	Rezvan	27.5738	56.0755	PPL	IR	11	5066	344	Asia/Tehran	Rizwan|rdwan
+118681	Razan		35.38625	49.0334	PPLA2	IR	09	14275	1845	Asia/Tehran	rzn
+118696	Rāyen	Rayen	29.5977	57.4386	PPL	IR	29	10286	2193	Asia/Tehran	rayn
+118704	Rāvar	Ravar	31.26562	56.80545	PPLA2	IR	29	40167	1181	Asia/Tehran	rawr
+118705	Ravānsar	Ravansar	34.7153	46.6533	PPLA2	IR	13	24527	1345	Asia/Tehran	Rawansir|rwansr
+118743	Rasht		37.27611	49.58862	PPLA	IR	08	594590	4	Asia/Tehran	RAS|Raixt|Rascht|Rasjt|Rast|Rasto|Raszt|Reshh|Resht|Rest|Restas|la shen te|lasyuteu|rashuto|rasta|reshti|rsht
+118805	Rāmshīr	Ramshir	30.89315	49.40787	PPLA2	IR	15	25009	26	Asia/Tehran	Khalafabad|Khalas Abad|Ram Shahr|khlf abad|ramshyr
+118824	Rāmīān	Ramian	37.01598	55.14123	PPLA2	IR	37	12426	222	Asia/Tehran	Rameyan|Ramiyan|ramyan
+118826	Rāmhormoz	Ramhormoz	31.27997	49.60351	PPLA2	IR	15	74285	160	Asia/Tehran	Ram Hormuz|Ramuz|ramhrmz
+118929	Raḩmatābād	Rahmatabad	28.64462	59.06018	PPL	IR	29	5055	612	Asia/Tehran	Rahmatabad-e Borj|rhmt abad
+118958	Raḩīmābād	Rahimabad	37.03247	50.32647	PPLA3	IR	08	10571	51	Asia/Tehran	rhym abad
+118994	Rafsanjān	Rafsanjan	30.4067	55.9939	PPLA2	IR	29	147680	1514	Asia/Tehran	Bahramabad|RJN|Rafsandzhane|Rafsinjan|rfsnjan
+119010	Rābor	Rabor	29.2912	56.9131	PPLA2	IR	29	13263	2331	Asia/Tehran	Raber|Rabur|Rahbur|rabr
+119115	Qūchān	Quchan	37.106	58.50955	PPLA2	IR	42	111752	1313	Asia/Tehran	Gochan|Kuchan|Qucan|qwchan
+119149	Qoţbābād	Qotbabad	28.64124	53.63835	PPLA3	IR	07	7476	1033	Asia/Tehran	Kowtbabad|Qutbabad|qtb abad
+119160	Qorveh-ye Dargazīn	Qorveh-ye Dargazin	35.30954	49.10023	PPLA2	IR	09	9540	1784	Asia/Tehran	Ghorveh|Orveh Dar Jozin|Qorveh|Qurveh|arwh dr jzyn|ghurwih|qrwh|qwrwih
+119161	Qorveh		35.1664	47.80564	PPLA2	IR	16	87953	1909	Asia/Tehran	Qurve|Qurveh|qrwh
+119171	Qoroq		36.88998	54.71254	PPL	IR	37	6701	136	Asia/Tehran	Qoroq-e Bala|Qoroq-e `Olya|qrq
+119208	Qom		34.6401	50.8764	PPLA	IR	39	900000	935	Asia/Tehran	Dakbayan sa Qom|Ghom|Goyman|Homo|Kom|Kum|Kum shaary|Kumas|QUM|Qum|gomu|koma|ku mu|kum|kuvom|qm|qwm
+119264	Qīr	Qir	28.4825	53.0346	PPLA2	IR	07	20010	774	Asia/Tehran	Qir va Karzin|qyr|qyr w karzyn
+119369	Qīdar	Qidar	36.11472	48.59111	PPL	IR	36	34921	1994	Asia/Tehran	Geydar Palnamnar|Ghaidar Paighambar|Keydar-Peygambar|Qeydar|Qeydar Peyghambar|gidar palnamnar|qidar|qidar pighambar|qydar
+119374	Qeshm		26.9492	56.2691	PPLA2	IR	11	25000	34	Asia/Tehran	Bandar-e Qeshm|Gheshm|Keshm|Qishm|qshm
+119505	Qazvin		36.26877	50.0041	PPLA	IR	38	333635	1300	Asia/Tehran	Dakbayan sa Qazvin|GZW|Gazvin|Kazvin|Kazvinas|Kazwin|Kuazvin|Qazwen|gazuvuin|jia ci wen|kajeubin|kazvina|kxs win|qzwyn
+119586	Qaşr-e Shīrīn	Qasr-e Shirin	34.5156	45.5791	PPLA2	IR	13	18473	363	Asia/Tehran	Ghasr-i-shirin|Ghasr-shirin|Qasr-i-Shirin|qsr shyryn|qsrshyryn
+119730	Qarah Ẕīā’ od Dīn	Qarah Zia' od Din	38.8915	45.0255	PPLA2	IR	01	26767	1090	Asia/Tehran	Ghareh Ziya' Oddin|Qara Zia ud Din|Qaraziadin|Qareh Zeya ed Din|Qareh Zia' od Din|Qareh Ziya 'Eddin
+119860	Qarah Chopoq		37.31549	46.0208	PPL	IR	33	5456	1284	Asia/Tehran	Qareh Chopoq|qrh chpq|qrt tshbq
+120292	Qods		35.7214	51.109	PPLA2	IR	26	309605	1181	Asia/Tehran	Gods|Karaj|Qal'eh Hasan|Qal'eh-ye Hasan Khan|Shahr-e Qods|Shahrak-e Qods|karaj|qds|shhr qds|shhrk qds
+120351	Rūdān	Rudan	27.44194	57.19198	PPLA2	IR	11	36121	193	Asia/Tehran	Bala Shahr|Bala Shahr-e Deh Barez|Deh Barez|Deh Bariz|Deh Dariz|Dehbarez|Qal`eh-ye Deh Barez|Qal`eh-ye Deh-e Barez|Rugan|bala shahr|bala shahri dih bariz|dhbarz|rwdan|rwgan
+120539	Arkavaz		33.3828	46.5983	PPLA2	IR	10	11977	1326	Asia/Tehran	Arakvaz|Arakvaz-e Malekshahi|Arkavazi|Arkvaz|Arkwaz|Qal`eh Darreh|arkwaz|arkwaz mlkshahy
+120577	Dībāj	Dibaj	36.42695	54.2237	PPL	IR	25	5647	1823	Asia/Tehran	Chahardeh|Chardeh|Chehardeh|Qal`eh|chardih|chhardh|chihardih|dybaj
+120678	Farrokh Shahr		32.27174	50.98008	PPL	IR	03	32391	2106	Asia/Tehran	Qahferokh|Qahofrokh|Qatarokh|Qehfarukh|frkh shhr|qahfirukh|qahufrukh|qatarukh
+120694	Qā’en	Qa'en	33.72654	59.18439	PPLA2	IR	41	42323	1447	Asia/Tehran	Qain|Qayen|Shahr-e Qayen|qayn
+120695	Qā’em Shahr	Qa'em Shahr	36.46671	52.86762	PPL	IR	35	204953	43	Asia/Tehran	Kaehmshekhr|Shahabad|Shahi|`Aliabad|qaym shhr
+120724	Qāderābād	Qaderabad	30.2778	53.26569	PPLA3	IR	07	14973	1903	Asia/Tehran	Qadirabad|qadr abad
+120931	Sarpol-e Z̄ahāb	Sarpol-e Zahab	34.46109	45.86264	PPLA2	IR	13	45481	547	Asia/Tehran	Pol-e Zahab|Pol-e Zohab|Sar-e Pol-e Zahab|Sar-i-Pul Zuhab|Sari-Pul|Sarpol|sr pl dhhab
+120934	Pol-e Sharqī	Pol-e Sharqi	27.009	55.7394	PPL	IR	11	5943	9	Asia/Tehran	Pahel|phl|puli sharqy
+120936	Pol-e Sefīd	Pol-e Sefid	36.11787	53.05531	PPLA2	IR	35	8294	560	Asia/Tehran	Pol Sefid|pl sfyd
+120949	Poldokhtar		33.15249	47.71014	PPLA2	IR	23	26352	663	Asia/Tehran	Pol Dokhtar|Pol-e Dokhtar|Pul-i-Dukhtar|pl dkhtr|pldkhtr
+120954	Poldasht		39.348	45.071	PPLA2	IR	01	42170	783	Asia/Tehran	Araplar|Pol Dasht|Pol'desht|Pol-e Dasht|Pul Dasht|aaraplar|pldsht
+120972	Pīshvā	Pishva	35.308	51.7267	PPLA2	IR	26	53856	953	Asia/Tehran	Pichva|Pishyan|pychwa|pyshwa|pyshyan
+120978	Pīshkamar	Pishkamar	37.52982	55.59313	PPL	IR	37	5777	302	Asia/Tehran	Tekcha|pyshkmr|tikcha
+121100	Pīr Bāzār	Pir Bazar	37.3435	49.54807	PPL	IR	08	5373	-20	Asia/Tehran	Pileh Bazar|Pir-i-Bazar|pyr bazar
+121110	Piranshahr		36.701	45.1413	PPL	IR	01	168393	1444	Asia/Tehran	KHA|Khaneh|Okrug Peronsahr|Piran Shahr|Piransaher|Piransahr|Piransar|Piransara|Piranschahr|Piransehr|Piranshekhr|Piransherkh|Piransjahr|Piranszahr|Piranxahr|byranshhr|pi lan sha he er|piranshafuru|pyranshar|pyranshhr
+121240	Pāveh	Paveh	35.0434	46.3565	PPLA2	IR	13	25771	1525	Asia/Tehran	Pawah|Paweh|pawh
+121380	Pārsābād	Parsabad	39.6482	47.9174	PPLA2	IR	32	102996	46	Asia/Tehran	Farsabad|PFQ|fars abad|pars abad
+121411	Pārīz	Pariz	29.87214	55.74964	PPL	IR	29	8005	2316	Asia/Tehran	Bariz|Riz|paryz
+121457	Pardanjān	Pardanjan	32.25283	50.599	PPL	IR	03	8699	2023	Asia/Tehran	Pardenjan|Pordanjan|Vardanjan|prdnjan
+121636	Gatāb	Gatab	36.43277	52.65867	PPL	IR	35	7374	30	Asia/Tehran	Gatab-e Pa'in|Pa'in Gatab|gatabi payyn|payyn gtab
+121780	Emāmzādeh ‘Abdollāh	Emamzadeh 'Abdollah	36.4061	52.30892	PPL	IR	35	5768	172	Asia/Tehran	Emamzadeh `Abdollah|Esku Mahalleh|Oskoo Mahalleh|Osku Mahalieh|Osku Mahalleh|askw mhlh|ausku mahalih|auskw mahalih|auskw mahalyih
+121781	Oskū	Osku	37.91504	46.12258	PPLA2	IR	33	18459	1512	Asia/Tehran	Uzku|Yuzki|askw
+121795	Oshnavīyeh	Oshnaviyeh	37.0397	45.0983	PPLA2	IR	01	50661	1443	Asia/Tehran	Ashnooyeh|Oshnovie|Oshnovieh|Oshnoviyeh|Oshnuje|Ushnu|Ushnuiyeh|ashnwyh
+121801	Orūmīyeh	Orumiyeh	37.55274	45.07605	PPLA	IR	01	577307	1350	Asia/Tehran	OMH|Orumieh|Ourmia|Reza'iyeh|Rezaeyeh|Rezaiyye|Rizaiyeh|Urmia|Urmija|Urmiya|Urmiye|Urumija|Urumiyeh|arwmyh|arwmyt|shhrstan arwmyh
+121816	Ordaklū	Ordaklu	38.4254	45.8077	PPL	IR	33	5985	1315	Asia/Tehran	Erdaglyu|ardklw|aurdaklw
+121826	Ām Ālṭamīr	Am Altamir	31.25026	48.55545	PPL	IR	15	5004	13	Asia/Tehran	Jamshidabad|Omm ol Tomeyr|Omm ot Tomeyr|Omm-e Tomayr|Umm at Tumair|am altmyr
+121861	Omīdīyeh	Omidiyeh	30.76277	49.70226	PPLA2	IR	15	67427	25	Asia/Tehran	Omidiyeh Sherkat-e Naft|Sherkat-e Naft|amydyh|amydyh shrkt nft
+121890	Nūshābād	Nushabad	34.0797	51.4368	PPL	IR	28	11838	898	Asia/Tehran	Gol Ara|Noshabad|gl ara|nwsh abad
+121925	Nūrābād	Nurabad	30.11405	51.52174	PPLA2	IR	07	57058	951	Asia/Tehran	nwr abad
+121934	Nūkān	Nukan	34.3609	47.17148	PPLX	IR	13	10377	1324	Asia/Tehran	Naukan|Nookan|Nowkan|nwkan
+121959	Nowshahr		36.64852	51.49621	PPLA2	IR	35	40000	-17	Asia/Tehran	Bandar-e Now Shahr|NSH|Nau Shahr|nwshhr
+121993	Now Kandeh		36.73743	53.90899	PPL	IR	37	6650	5	Asia/Tehran	Naukandeh|nw kndh
+122095	Noşratābād	Nosratabad	29.85895	59.98055	PPL	IR	04	5238	1120	Asia/Tehran	Nasratabad Sipi|Nosratabad-e Bala|Nosratabad-e Pa'in|nsrt abad
+122183	Nīmvar	Nimvar	33.8871	50.5728	PPL	IR	34	7507	1529	Asia/Tehran	Nimeh Var|Nimehvan|Nimwar|nym wr
+122253	Negīnshahr	Neginshahr	37.13886	55.16441	PPLA4	IR	37	8138	86	Asia/Tehran	Nezamabad|ngyn shhr|nzam abad
+122285	Neyshābūr	Neyshabur	36.21329	58.79575	PPLA2	IR	42	220929	1199	Asia/Tehran	Nejsaburo|Nichapur|Nisabur|Nischapur|Nishabur|Nishapur|Nishopur|nishapu|nysabwr|nyshabwr|nyshapwr
+122289	Neyrīz	Neyriz	29.1988	54.3278	PPLA2	IR	07	45506	1606	Asia/Tehran	Niriz|nyryz
+122369	Narjeh		35.99121	49.62519	PPL	IR	38	5604	1299	Asia/Tehran	Nerjeh|Nirja|nrjh
+122375	Neqāb	Neqab	36.70792	57.42146	PPLA2	IR	42	14783	1073	Asia/Tehran	nqab
+122397	Nekā	Neka	36.65079	53.29905	PPLA2	IR	35	60991	50	Asia/Tehran	Naranj Bagh|Neka'|Nika|naranj bagh|nka|nyka
+122438	Naz̧arābād	Nazarabad	35.95411	50.60607	PPLA2	IR	44	213388	1199	Asia/Tehran	Nazarabad-e Bozorg|nazarabadi buzurg|nzr abad
+122491	Naţanz	Natanz	33.51118	51.91808	PPLA2	IR	28	43977	1637	Asia/Tehran	ntnz
+122515	Sefidshahr		34.1265	51.3518	PPL	IR	28	5804	867	Asia/Tehran	Nasrabad|Nasrabad-e Kharbuzeh|nsr abad|sfydshhr
+122544	Nasirshahr		35.49209	51.13836	PPL	IR	26	28644	1041	Asia/Tehran	Nasirabad|Nasirabad-e Qajar|nsyr abad|nsyr abad qajar
+122560	Nashtārūd	Nashtarud	36.7509	51.02362	PPL	IR	35	5837	-24	Asia/Tehran	Nashta Rud|Nashtarood|Neshta Rud|nshtarwd
+122569	Nāşer od Dīn	Naser od Din	33.50188	49.08392	PPLX	IR	23	9148	1462	Asia/Tehran	Nasirdin|nasr aldyn
+122687	Naqneh		31.93242	51.32933	PPLA4	IR	03	9923	2292	Asia/Tehran	Naghuna|Naqon|nqnh
+122698	Naqadeh		36.9553	45.388	PPLA2	IR	01	81598	1325	Asia/Tehran	Nagadeh|Nagadey|Naghadeh|Naghdeh|Nakhuda|nqdh
+122721	Namīn	Namin	38.4269	48.4839	PPLA2	IR	32	13659	1429	Asia/Tehran	nmyn
+122787	Nakhl-e Taqī	Nakhl-e Taqi	27.49752	52.58653	PPL	IR	22	18837	5	Asia/Tehran	Makhi-i-Taqi|Nakhl Takki|Nakhl Taqi|Nakhl-i-Taqi|Tagi|nkhl tqy
+122860	Maḩalleh-ye Najafābād	Mahalleh-ye Najafabad	30.63158	51.5981	PPLX	IR	05	10742	1780	Asia/Tehran	Najafabad|mhlh njf abad|njf abad
+122864	Najafshahr		29.38575	55.71758	PPL	IR	29	20164	1722	Asia/Tehran	Najafabad|Nejafabad|njf abad
+122869	Nā’īn	Na'in	32.86004	53.08693	PPLA2	IR	28	27379	1564	Asia/Tehran	Naeyn|nayyn
+122914	Khoramdasht		35.92653	49.51525	PPL	IR	38	6554	1381	Asia/Tehran	Khorramdasht|Nahavand|Nahvand|Nehavand|Nehavend|khrmdsht|nhawnd
+122915	Nahāvand	Nahavand	34.19088	48.37446	PPLA2	IR	09	76250	1673	Asia/Tehran	Nachavant|Nagavande|Nehavend|Nihavand|nhawnd|nihavuando
+122926	Nāghān	Naghan	31.93561	50.73176	PPLA4	IR	03	6125	2046	Asia/Tehran	Naghun|naghan|naghwn
+122989	Mūsáābād	Musaabad	31.9339	51.75196	PPL	IR	28	5437	2016	Asia/Tehran	Musa Abad|Musabbad|Musi Abad|mwsy abad
+123179	Salmānshahr	Salmanshahr	36.70338	51.1957	PPL	IR	35	9656	-12	Asia/Tehran	Motel Qu|Salman Shahr|Saqikelayeh|mtl qw|slman shhr|slmanshhr
+123205	Meshkīn Dasht	Meshkin Dasht	35.74988	50.94376	PPL	IR	26	62005	1241	Asia/Tehran	Meshginabad|Meshkinabad|Miskinabad|Moshkinabad|Mushkinabad|mishgyn abad|mshkyn abad|mshkyn dsht|mushkyn abad
+123266	Morghān	Morghan	29.56236	52.65014	PPL	IR	07	5660	1468	Asia/Tehran	Morghun|mrghan
+123485	Mohr		27.5521	52.88157	PPLA2	IR	07	7784	434	Asia/Tehran	Mehr|Mohur|Mohur-i- Saiyidan|Mur|mhr|muhr|shhrstan muhr
+123494	Moḩammad Yār	Mohammad Yar	36.9861	45.5169	PPLA3	IR	01	9313	1292	Asia/Tehran	Mehmedear|Muhammadiar|mhmd yar
+123706	Moghānjūq	Moghanjuq	38.2335	44.7681	PPL	IR	01	5209	1420	Asia/Tehran	Moghanjiq|Muwanjik|mghanjwq
+123718	Mo‘ezzābād-e Jāberī	Mo'ezzabad-e Jaberi	29.4822	53.3682	PPL	IR	07	5785	1578	Asia/Tehran	Mo`ez Abad Korbal|Mo`ezzabad|Mo`ezzabad-e Jaberi|Moez Abad
+123927	Mīnūdasht	Minudasht	37.23015	55.37211	PPLA2	IR	37	30085	156	Asia/Tehran	mynwdsht
+123941	Mīnāb	Minab	27.13104	57.08716	PPLA2	IR	11	97986	43	Asia/Tehran	mynab
+123986	Mīlājerd	Milajerd	34.62206	49.20798	PPL	IR	34	9288	1651	Asia/Tehran	Melajerd|Milajird|mylajrd
+124082	Mīāneh	Mianeh	37.421	47.715	PPLA2	IR	33	106291	1097	Asia/Tehran	Meyaneh|Miane|Miyaneh|myanh
+124085	Mīāndoāb	Miandoab	36.96667	46.10961	PPLA2	IR	01	134425	1294	Asia/Tehran	Meyandoab|Miandow Ab|Miandowab|Mianduab|Miyandoab|Miyanduab|Qosacay|myandwab|qwshachay
+124094	Miyanshahr		28.7175	53.85763	PPL	IR	07	5912	1170	Asia/Tehran	Eslamabad|Meyan Deh|Mian Deh|Miandeh|Miyan Deh|aslam abad|myan dh|myandh
+124101	Bū’īn va Mīāndasht	Bu'in va Miandasht	33.07612	50.16432	PPLA2	IR	28	9889	2414	Asia/Tehran	Bu'in|Bu`in-e Miandasht|Buin and Miandasht|Dum-i-Kamar|Meyandasht|Miandasht|Miyandasht|bwyyn w myandsht|bwyyn wmyandsht|myandsht
+124146	Meymand		28.86907	52.75023	PPLA3	IR	07	10120	1538	Asia/Tehran	Maimand|Meymand-e Olya|mymnd
+124193	Meybod		32.25014	54.01658	PPLA2	IR	40	51874	1071	Asia/Tehran	Maibud|mybd
+124210	Meshgīn Shahr	Meshgin Shahr	38.399	47.682	PPLA2	IR	32	90987	1421	Asia/Tehran	Kheyav|Khiav|Khiov|Khiyav|Khiyov|Meshkin Shahr|Mishgin|mshgyn shhr
+124274	Mahrīz	Mahriz	31.58428	54.4428	PPLA2	IR	40	34237	1475	Asia/Tehran	Mehriz|mhryz|mihryz
+124291	Mehrān	Mehran	33.1222	46.1646	PPLA2	IR	10	11831	150	Asia/Tehran	Mansurabad|manswr abad|mhran
+124298	Mehrabān	Mehraban	38.0813	47.13169	PPLA3	IR	33	12937	1600	Asia/Tehran	Mehravan|Mehrevan|mhrban|mihrawan|mihriwan
+124620	Masjed Soleymān	Masjed Soleyman	31.9364	49.3039	PPLA2	IR	15	100497	240	Asia/Tehran	Masjed Soleiman|Masjed-e Soleyman|Masjid-i-Sulaiman|Mesdzhede-Solejman|msjd slyman|msjdslyman
+124647	Bardsīr	Bardsir	29.92266	56.57433	PPLA2	IR	29	25152	2047	Asia/Tehran	Bardesir|Deh-e Now-e Mashiz|Mashiz|Mshiz|Qal`eh-ye Mashiz|brdsyr
+124665	Mashhad		36.29807	59.60567	PPLA	IR	42	2307177	980	Asia/Tehran	Alexandria|MHD|Masant|Masat|Maschhad|Mashad|Mashado|Mashkhad|Masyhad|Maxhad|Meixad|Meshed|Mesheda|Meshedas|Meshkhed|Meszhed|Mexed|Sanaabad|ma shen ha de|mach had|macukat|masahada|mashuhado|masyuhadeu|meshhedi|mshd|mshhd|snabad
+124667	Mashkat		34.1769	51.2651	PPL	IR	28	5357	867	Asia/Tehran	Mashgan|Maskhan|Meshkat|Moshkan|mshkan|mshkat
+124709	Marzanābād	Marzanabad	36.45249	51.30023	PPLA3	IR	35	6698	507	Asia/Tehran	Marzunabad|Murzanabad|marzwn abad|mrzn abad
+124715	Maryānaj	Maryanaj	34.831	48.4593	PPL	IR	09	10848	1799	Asia/Tehran	Marganeh|Marjan|Marjana|Maryaneh|marjan|marjana|maryanaj|mrganh|mryanh|mryanj
+124721	Marvdasht		29.87407	52.80258	PPLA2	IR	07	148858	1603	Asia/Tehran	Mervdesht|mrwdsht
+124724	Marvast		30.47833	54.21167	PPL	IR	40	9379	1540	Asia/Tehran	Dabestan-e Khvajeh Marvast|Marvas|mrwst
+124775	Marjaghal		37.27975	49.37267	PPL	IR	08	6735	-3	Asia/Tehran	Mardzhagal|Marjaqal|Tulam|Tulam Shahr|mrjghl|twlm shhr
+124778	Marīvān	Marivan	35.51829	46.18298	PPLA2	IR	16	136654	1310	Asia/Tehran	Dezh Shahpur|Dezh Shapoor|Merivan|Qal`eh-ye Marivan|dizh shahpwr|mrywan
+124838	Māhdāsht	Mahdasht	35.7282	50.8134	PPL	IR	26	62910	1163	Asia/Tehran	Mardabad|mahdsht|mard abad
+124862	Marand		38.4329	45.7749	PPLA2	IR	33	124191	1322	Asia/Tehran	Morand|mrnd
+124877	Marāgheh	Maragheh	37.39206	46.23909	PPLA2	IR	33	262604	1455	Asia/Tehran	ACP|Maraga|Maraghen|Merage|mraghh
+124878	Marāgheh	Maragheh	35.82916	59.63324	PPL	IR	42	262604	1477	Asia/Tehran	Maragheb|Maragkhekh|mraghh
+124914	Manūjān	Manujan	27.39893	57.49722	PPLA2	IR	29	15634	354	Asia/Tehran	Jarian|Posht Qalat|Qal`eh-ye Manujan|jaryan|mnwjan
+124925	Manşūrīyeh	Mansuriyeh	30.62942	50.3045	PPL	IR	15	5441	340	Asia/Tehran	Mansurabad|mnswryh
+124967	Manjīl	Manjil	36.74445	49.40082	PPL	IR	08	15630	300	Asia/Tehran	Menjil|mnjyl
+125016	Ma‘mūlān	Ma'mulan	33.3793	47.9596	PPL	IR	23	7656	897	Asia/Tehran	Ma`mulan|Mamulun|mamwlwn
+125035	Mamqān	Mamqan	37.843	45.9757	PPLA3	IR	33	11892	1367	Asia/Tehran	Mamagan|Mamaqan|mamagan|mamaqan|mamqan|mmqan
+125112	Malekān	Malekan	37.14258	46.10345	PPLA2	IR	33	27431	1299	Asia/Tehran	Malek Kandi|Malik Kandi|Malikkand|malik kandy|mlkan
+125185	Malāyer	Malayer	34.30158	48.82166	PPLA2	IR	09	170237	1760	Asia/Tehran	Daulatabad|Dowlatabad|Melajer|mlayr
+125188	Malārd	Malard	35.6659	50.9767	PPLA2	IR	26	56745	1163	Asia/Tehran	Malar|Melard|malar|mlard
+125205	Maku		39.28992	44.46035	PPLA2	IR	01	46581	1304	Asia/Tehran	IMQ|ma ku|makw
+125206	Makū	Maku	27.8486	52.423	PPL	IR	22	46581	428	Asia/Tehran	Mahkuh|Makku|Makon|Makuyeh|mahkwh|makun|makwyh|mkw
+125290	Māhneshān	Mahneshan	36.7444	47.6725	PPLA2	IR	36	5487	1300	Asia/Tehran	Mah Neshan|mah nshan|mahnshan
+125328	Maḩmūdābād	Mahmudabad	36.63191	52.26286	PPLA2	IR	35	31844	-23	Asia/Tehran	mhmwd abad
+125330	Maḩmūdābād Nemūneh	Mahmudabad Nemuneh	36.28967	49.9014	PPL	IR	38	21982	1317	Asia/Tehran	Mahmudabad|Mahmudabad Sheykh ol Eslami|Makhmudabad|Sharis|mhmwd abad nmwnh
+125427	Māhān	Mahan	30.05943	57.29198	PPL	IR	29	19423	1909	Asia/Tehran	Mahun|mahan
+125438	Maḩallāt	Mahallat	33.91108	50.45317	PPLA2	IR	34	43245	1751	Asia/Tehran	Mahallat Bala|Mahallat-e Bala|mhlat
+125443	Mohājerān	Mohajeran	35.07624	48.61632	PPL	IR	09	7331	1669	Asia/Tehran	Mahajeran|Maran-i-Muhajran|Muhajiran|mhajran
+125446	Mahābād	Mahabad	36.7631	45.7222	PPL	IR	01	168393	1324	Asia/Tehran	Makhabad|Mehabad|Saujbulagh|Sovucbulag|mah abad|mhabad|mih abad
+125489	Mādavān	Madavan	30.71525	51.54131	PPLX	IR	05	18078	1775	Asia/Tehran	Jowhavey|Madavan-e Pa'in|Madavan-e Sofla|Madovan Pa`in|Madovan-e Sofla|juhawiy|madawani payyn|maduani suflay|madwan|madwan sfly
+125585	Lowshān	Lowshan	36.62981	49.51282	PPL	IR	08	13032	366	Asia/Tehran	Looshan|Loshan|Pol-e-Lowshan|Pul'-i-Loshan|lwshan
+125609	Lordegān	Lordegan	31.51338	50.82672	PPLA2	IR	03	40528	1764	Asia/Tehran	Lord Jan|Lordagan|Lordajan|Lordakan|Lordgan|Lurdagan|lrdgan|lurd jan
+125671	Līqvān	Liqvan	37.8345	46.43	PPL	IR	33	5122	2292	Asia/Tehran	Livan|lyqwan
+125688	Līkak	Likak	30.8949	50.0931	PPLA2	IR	05	19857	652	Asia/Tehran	Lak Lak|Lakak|Likak-e Bahmani|Lirkak|Qal`eh-i-Likak|Qal`eh-ye Likak|Seh Laklak|lykk|lykk bhmny
+125710	Leylān	Leylan	37.01099	46.2065	PPL	IR	33	6356	1317	Asia/Tehran	Lailan|Laylan|lylan
+125726	Landeh		30.98215	50.4206	PPLA2	IR	05	12772	776	Asia/Tehran	Lendeh|Lindeh|Lindsh|lndh
+125790	Lavandevīl	Lavandevil	38.30954	48.87244	PPL	IR	08	11235	-27	Asia/Tehran	Bazar-e Lavandvil|Landvil-e Sabali|Lavandavil|Lavandvil|Lavandvil-e Sabali|lwndwyl
+125798	Laţīfī	Latifi	27.6901	54.3872	PPL	IR	07	7300	802	Asia/Tehran	ltyfy
+125826	Lasht-e Neshā	Lasht-e Nesha	37.36124	49.86108	PPL	IR	08	10539	-19	Asia/Tehran	Jowrshar|Jowrshar Sarbazar|Lactneca|Lasht Nesha'|Lasht Neshah|Lasht-e Nesha'|Lashtenesha|Lashtinishah|Lashtinshakh|Zalidan Chik|lsht nsha
+125834	Lashkarābād	Lashkarabad	35.85534	50.7462	PPL	IR	44	7198	1249	Asia/Tehran	Lashgarabad|lashkar abad|lshgr abad
+125853	Lārīm	Larim	36.7187	52.93811	PPL	IR	35	5300	-22	Asia/Tehran	larym
+125877	Lār	Lar	27.68336	54.34172	PPLA2	IR	07	62045	818	Asia/Tehran	LRR|Larestan|Shahr-e Qadim-e Lar|lar|shhr qdym lar
+125881	Lapū’ī	Lapu'i	29.80046	52.65291	PPL	IR	07	8985	1585	Asia/Tehran	Kaleh-ye Lapu'i|Lapuyi|Qal'eh-i-Lapui|lpwyy
+125897	Langarūd	Langarud	37.19548	50.15263	PPLA2	IR	08	79445	-19	Asia/Tehran	Langarood|Langerud|Shahr-e Langarud|lngrwd
+125926	Lamerd		27.334	53.179	PPLA2	IR	07	29380	425	Asia/Tehran	LFM|Lamard|lamrd
+125938	Lālī	Lali	32.32981	49.09324	PPLA2	IR	15	18473	381	Asia/Tehran	Dasht-e Lali|Dasht-e Lati|Lali Pelayen|dsht laly|laly
+125961	Lālejīn	Lalejin	34.9746	48.4758	PPL	IR	09	14916	1717	Asia/Tehran	Lalajin|Lalin|Shahr-e Lalejin|lalajyn|lalijyn|laljyn|lalyn
+126015	Lāhījān	Lahijan	37.20416	50.00919	PPLA2	IR	08	101073	4	Asia/Tehran	Lakhidzhan|lahyjan
+126069	Şafīābād	Safiabad	32.26299	48.41865	PPL	IR	15	9879	86	Asia/Tehran	Kootiyan|Kuteyan|Kutian|Kutiyan|Shahrak-e Doktor `Ali Shari`ati|Shahrak-e Shari`ati|sfy abad
+126082	Kūt-e ‘Abdollāh	Kut-e 'Abdollah	31.23917	48.65639	PPLA2	IR	15	56252	36	Asia/Tehran	Kut Abdullah|Kut `Abdollah|Kut-e `Abdollah|Kut-e-Abdollah|Kut-e-`Abd Allah
+126267	Kūmeleh	Kumeleh	37.15495	50.17357	PPL	IR	08	6457	-11	Asia/Tehran	Koomleh|Kowmleh|Kvomleh|kwmlh
+126409	Kūhdasht	Kuhdasht	33.53335	47.60999	PPLA2	IR	23	89091	1190	Asia/Tehran	Kuh-i-Dasht|kwhdsht
+126411	Kūhbanān	Kuhbanan	31.41029	56.28255	PPLA2	IR	29	10761	1990	Asia/Tehran	Koobanan|Kuh Banan|Kuh Baneh|Kuhbonan|kwhbnan
+126435	Kūcheşfahān	Kuchesfahan	37.27818	49.77169	PPL	IR	08	10026	1	Asia/Tehran	Bazar Kuchesfahan|Kuch-i-Isfahan|Kushk-Isfagan|kwchsfhan
+126501	Koshksarāy	Koshksaray	38.45838	45.56708	PPL	IR	33	12250	1154	Asia/Tehran	Kashk Saray|Keshki-Sarai|Koghk Saray|Koshk Saray|Kushg Saray|Kushk Saray|kashk saray|kshk sray|kshksray|kughk saray|kushk saray|kwshg saray|kwshk saray
+126572	Kord Kūy	Kord Kuy	36.79307	54.11214	PPLA2	IR	37	39881	-2	Asia/Tehran	Kord Ku|Kordkuy|Kurd Kui|krd kwy|krdkwy|kurd kw
+126615	Korand		37.9592	55.51709	PPL	IR	37	5616	108	Asia/Tehran	Kuren|krnd
+126640	Golshahr		33.50718	50.46339	PPLA4	IR	28	9904	1781	Asia/Tehran	Konjedjan|Konjid Jan|Kunjidjan|knjdjan
+126656	Kondor		35.21191	58.15159	PPL	IR	42	6460	967	Asia/Tehran	Kondowr|Kundar|kndr
+126715	Komījān	Komijan	34.72142	49.32653	PPLA2	IR	34	7358	1782	Asia/Tehran	Khumajan|Komazan|Komejan|Komeyjan|Komizan|Kumizan|kmyjan
+126734	Kolvānaq	Kolvanaq	38.1002	46.9894	PPL	IR	33	7465	1559	Asia/Tehran	Kalvana|Kilvana|Kolvana|Kolvanag|klwanq
+126838	Kolāhī	Kolahi	27.0607	56.8727	PPL	IR	11	5686	7	Asia/Tehran	klahy
+126914	Kīsh	Kish	26.55778	54.01944	PPL	IR	11	39853	6	Asia/Tehran	KIH|kysh
+126952	Kīāshahr	Kiashahr	37.42047	49.94692	PPL	IR	08	14022	-21	Asia/Tehran	Bandar-e Farahnaz|Bandar-e Kiashahr|Bandar-e-Kiya Shahr|bndr kyashhr|kyashhr
+126959	Kīānābād	Kianabad	29.54473	52.46473	PPL	IR	07	5039	1500	Asia/Tehran	Kainabad|Kinabad|Kiyan-abad|kyan abad
+126962	Kīā Kolā	Kia Kola	36.58028	52.81253	PPLA2	IR	35	8040	-4	Asia/Tehran	Jadid ol Eslam|Kia Kala|Kiya Kala|kya kla
+126972	Khūy	Khuy	38.5503	44.9521	PPLA2	IR	01	198845	1143	Asia/Tehran	Her|KHY|Khoi|Khoj|Khowy|Khoy|Khvoy|Xoy|khwy
+127014	Khūrmūj	Khurmuj	28.6543	51.38	PPLA2	IR	22	40722	56	Asia/Tehran	Khormoj|Khormuj|Khowr Muj|Khowrmuj|Khurmoj|Khurmudj|khwrmwj
+127029	Khūr	Khur	33.77512	55.08329	PPLA2	IR	28	6765	831	Asia/Tehran	Khowr|Khvor|khwr
+127033	Khānsār	Khansar	33.22052	50.31497	PPLA2	IR	28	21883	2230	Asia/Tehran	Khavansar|Khonsar|Khunsar|Khvansar|Khvonsar|Shahr-e Khvonsar|khwansar
+127051	Khājeh Nafas	Khajeh Nafas	36.99437	54.09522	PPL	IR	37	5129	-21	Asia/Tehran	Khvajeh Nafas|khajih nafas|khwajh nfs
+127098	Khūsf	Khusf	32.78108	58.89002	PPLA2	IR	41	5716	1309	Asia/Tehran	Khoosaf|Khusef|khwsf
+127109	Khūrīn	Khurin	35.403	51.6392	PPL	IR	26	7223	972	Asia/Tehran	Khowrin|khwryn
+127131	Khūr	Khur	27.6461	54.34392	PPL	IR	07	7338	809	Asia/Tehran	Khoor|Khowr|khwr
+127166	Khūmeh Zār	Khumeh Zar	30.00909	51.57786	PPL	IR	07	6220	1062	Asia/Tehran	Boneh-ye Khumehzar|Khumehzar-e `Olya|Shapachu|Shib Ju|Shiveh Ju|bnh khwmh zar|khwmh zar
+127219	Khosrowshahr		37.9497	46.0528	PPL	IR	33	21972	1354	Asia/Tehran	Khosrow Shah|Khusraushah|Khusroshah|khsrw shhr
+127243	Shahr-e Emām	Shahr-e Emam	32.22767	48.42596	PPL	IR	15	11393	78	Asia/Tehran	Khosrowabad|Qal`eh Khusrauabad|Qal`eh-ye Khosrowabad|Shahr-e Emam Khomeyni|Shahrak-e Emam Khomeyni|shhr amam khmyny|shhrk amam khmyny
+127269	Khoshkrūd	Khoshkrud	35.3986	50.3341	PPL	IR	34	5246	1368	Asia/Tehran	Khoshg Rood|Khoshkeh Rud|Kushkarut|khshkrwd
+127289	Khoshk Bījār	Khoshk Bijar	37.37389	49.75842	PPL	IR	08	7245	-11	Asia/Tehran	Bazar Khoshk Bechar|Bazar Khoshk Bijar|Bazar-i-Khushk Bidzhar|Bazar-i-Khusk-Bijar|Khoshg Bejar|Khoshgeh Bijar|Khoshk-e Bijar|khshkbyjar
+127319	Khorramshahr		30.44079	48.18428	PPLA2	IR	15	330606	4	Asia/Tehran	Al-Muhammarah|Choremsehras|Chorramsahr|Chorramschahr|Chorramszahr|Horamsaher|Huerremsehr|Jorramchar|Khoramshahr|Khorram Shahr Abadan|Khorramchahre|Khorramxahr|Khorremshekhr|Khunin Shahr|Khurramshahr|Koramshar|Koramsjar|Mohammerah|Muhammerah|alkhrmshhr|bndr khrmshhr|horramushafuru|huo la mu sha he er|khrmshhr|khurramasahara
+127342	Khorramābād	Khorramabad	36.78265	50.87224	PPL	IR	35	11542	13	Asia/Tehran	Khurramabad|khrm abad
+127349	Khorramabad		33.48778	48.35583	PPLA	IR	23	329825	1182	Asia/Tehran	KHD|Khur Ramabad|Khurramobod|khrm abad
+127382	Khonj		27.8913	53.4344	PPLA2	IR	07	19217	670	Asia/Tehran	Khunj|Khunji|khnj
+127389	Khondāb	Khondab	34.3928	49.1841	PPLA2	IR	34	7810	1695	Asia/Tehran	Khandab|khandab|khndab
+127403	Khomeyn		33.63889	50.08003	PPLA2	IR	34	77425	1809	Asia/Tehran	Khomein|Khowmeyn|Khumain|khmyn
+127415	Khomām	Khomam	37.39016	49.65846	PPL	IR	08	20897	-15	Asia/Tehran	Bazar Khomam|Bazar-i-Khuman|Khemam|khmam
+127593	Khasht		27.2346	53.4352	PPL	IR	07	9599	414	Asia/Tehran	Khesht|khsht
+127613	Kherāmeh	Kherameh	29.49896	53.31199	PPLA2	IR	07	18477	1593	Asia/Tehran	Karameh|Kharameh|khramh
+127668	Khātūnābād	Khatunabad	30.008	55.421	PPL	IR	29	5471	1842	Asia/Tehran	khatwn abad
+127855	Khān Laq	Khan Laq	37.42703	57.93913	PPL	IR	43	6518	1139	Asia/Tehran	Khanlog|khan lq
+127955	Khān Bebīn	Khan Bebin	37.01225	54.98772	PPL	IR	37	10878	38	Asia/Tehran	Khan Beben|Khan Behbin|Khan Bin|Khanbeh Bon|khan bbyn|khan byn
+127992	Bandar-e Khamīr	Bandar-e Khamir	26.9521	55.5851	PPLA2	IR	11	15320	16	Asia/Tehran	Khamir|Xamir|bandari khamyr|bndr khmyr|bndrkhmyr|khamyr
+127995	Barf Anbār	Barf Anbar	33.00315	50.19366	PPLA4	IR	28	5382	2354	Asia/Tehran	Khameslu|Khamsloo|Sang Baran|brf anbar|khmslw|sng bar
+128008	Khalkhāl	Khalkhal	37.61837	48.52928	PPLA2	IR	32	51024	1795	Asia/Tehran	Harau|Harowabad|Herau|Herauabad|Heroabad|Herow|Herowabad|Hirabad|hrw abad|khlkhal
+128025	Khalīlābād	Khalilabad	35.25395	58.28566	PPLA2	IR	42	12751	980	Asia/Tehran	khlyl abad
+128226	Kermanshah		34.31417	47.065	PPLA	IR	13	621100	1392	Asia/Tehran	Bahtaran|Bakhtaran|Bit Hamban|KSH|Kampanda|Karmisin|Kermaansjaah|Kermansah|Kermansaho|Kermanschah|Kermanshahan|Kermanshakh|Kirmansah|Kirmasan|Province de Kermanshah|Provincia de Kermanshah|Provinco Kermansah|Qahremanshahr|Qirmisin|astan krmanshah|ke er man sha he|kerumansha|krmanshah
+128234	Kerman		30.28321	57.07879	PPLA	IR	29	577514	1760	Asia/Tehran	Carmana|Dakbayan sa Kerman|KER|Kermanas|Kermano|Kermon|Kirman|Kirmon|karmana|ke er man|keleuman|kermani|keruman|krman
+128252	Kerend-e Gharb		34.2842	46.2423	PPLA2	IR	13	7798	1588	Asia/Tehran	Karand|Karind|Kerend|krnd ghrb
+128321	Kāzerūn	Kazerun	29.61919	51.6535	PPLA2	IR	07	112360	846	Asia/Tehran	Kasrun|Kazarun|Kazeroun|Kazeruna|kazrwn
+128392	Sīmīn Shahr	Simin Shahr	37.01422	54.23004	PPL	IR	37	17205	-18	Asia/Tehran	Katuk|Kotuk|ktwk|symyn shhr
+128447	Kāshmar	Kashmar	35.23831	58.46558	PPLA2	IR	42	131517	1054	Asia/Tehran	Kashmer|Khashmar|Soultanabad|Torshiz|Turshiz|kashmr|trshyz
+128476	Kashan		33.98237	51.42769	PPL	IR	28	304487	942	Asia/Tehran	Cassan|KKS|Kasan|Qashan|kashan
+128664	Kargān	Kargan	26.92316	56.9493	PPL	IR	11	5282	1	Asia/Tehran	kargan
+128665	Karkaj		38.0364	46.4316	PPL	IR	33	8496	1647	Asia/Tehran	Gargaj|Karga|Kargaj|Kargeh|Kiarga|krghj|krkj
+128747	Karaj		35.83266	50.99155	PPLA	IR	44	1448075	1341	Asia/Tehran	Heredi|Karadj|Karadje|Karadsch|Karadz|Karadzs|Karago|Karatz|Karej|Kerec|Keredi|Keredzas|Keredzh|Kerezh|Leredi|PYK|QKC|Qasabeh-e Karaj|ka la ji|kairaija|kalaji|karaj|karaji|kha rac|krj|kyaraji|qasabihi karaj
+128748	Karahrūd	Karahrud	34.06095	49.64462	PPL	IR	34	29721	1810	Asia/Tehran	Kararut|Karehrud|Qara Rud|krhrwd
+128831	Kangāvar	Kangavar	34.5043	47.9653	PPLA2	IR	13	51352	1476	Asia/Tehran	kngawr
+128847	Bandar-e Kangān	Bandar-e Kangan	27.83434	52.06306	PPLA2	IR	22	60187	11	Asia/Tehran	KNR|Kangan|Kangun|bndri kngan|kngan
+128905	Kāmyārān	Kamyaran	34.79535	46.93682	PPLA2	IR	16	57077	1433	Asia/Tehran	kamyaran
+129201	Kaleybar		38.86509	47.03909	PPLA2	IR	33	9324	1148	Asia/Tehran	Kalibar|Kalipar|Keleibar|Keleivar|klybr
+129479	Kelārābād	Kelarabad	36.6998	51.25597	PPLA3	IR	35	6267	-18	Asia/Tehran	Kalarabad|klar abad
+129512	Kalāleh	Kalaleh	37.37899	55.493	PPLA2	IR	37	33700	152	Asia/Tehran	KLM|Kalalah|klalh
+129543	Kalā Chāy	Kala Chay	37.07961	50.39642	PPL	IR	08	12379	-22	Asia/Tehran	Kala Cha|Kela Chay|kla chay
+129569	Kākī	Kaki	28.33861	51.52361	PPL	IR	22	12119	22	Asia/Tehran	kaky
+129610	Kujuvar		38.05993	46.13809	PPL	IR	33	6001	1330	Asia/Tehran	kwjwwar
+129664	Kahrīzak	Kahrizak	35.3465	51.84418	PPL	IR	26	37527	958	Asia/Tehran	Kahrizak-e Mandekan|kahryzak|kahryzaki mandikan|khryzk
+129904	Kabūdarāhang	Kabudarahang	35.20924	48.72341	PPLA2	IR	09	19216	1670	Asia/Tehran	Kaboodrahang|Kabud Rahang|Kabutarahang|kbwdr ahng|kbwdrahng
+129929	Eyvān	Eyvan	33.8272	46.3097	PPLA2	IR	10	31299	1184	Asia/Tehran	Aiwan|Bagh-e Shah|Bagh-i-Shah|Eyvan-e Gharb|Ivan|Juy Zar|aywan|aywan ghrb|baghi shah|jwy zar
+129931	Jūyom	Juyom	28.2548	53.98112	PPLA2	IR	07	8010	861	Asia/Tehran	Juwun|Juyum|Zhoyum|jwym
+129933	Jūybār	Juybar	36.64088	52.91206	PPLA2	IR	35	32924	-7	Asia/Tehran	Baghlu|jwybar
+129945	Jūraqān	Juraqan	34.8849	48.55444	PPL	IR	09	9234	1729	Asia/Tehran	Jaruqan|Jooraghan|Jowraqan|Jurughan|Juzghan|jarwqan|juraghan|juraqan|jwraqan|jwrqan|jwrwghan|jwzghan
+129956	Jūnqān	Junqan	32.15145	50.6875	PPL	IR	03	14433	2031	Asia/Tehran	Jooneghan|Junaqan|Juneqan|Junoqan|jwnqan
+130069	Jenāḩ	Jenah	27.02016	54.28398	PPL	IR	11	6910	318	Asia/Tehran	Chaleh|Faramarzan|Janah|Janna|Jonah|chalih|faramarzan|jnah
+130081	Julfa		38.93788	45.63329	PPL	IR	33	8810	704	Asia/Tehran	Culfa|Dzhulfi|Jolfa|jlfa|julfa
+130091	Joghtāy	Joghtay	36.63619	57.07284	PPLA2	IR	42	9268	1360	Asia/Tehran	Jaghatai|Joghatay|jghtay
+130216	Khārk	Khark	29.26139	50.33056	PPLA3	IR	22	8193	9	Asia/Tehran	Jazireh Khark|Jazireh-ye Khark|Kharg|khark
+130276	Jask		25.64533	57.77552	PPLA2	IR	11	16680	5	Asia/Tehran	Bandar-e Jask|JSK|bndri jask|jask
+130399	Jām Khāneh	Jam Khaneh	36.58932	53.25636	PPL	IR	35	5173	111	Asia/Tehran	jam khanh
+130406	Jamkarān	Jamkaran	34.58566	50.9073	PPLX	IR	39	8368	916	Asia/Tehran	Jam-i-Karan|Jam`karan|Jamgaran|jmkran
+130451	Jam		27.82977	52.32518	PPLA2	IR	22	31436	622	Asia/Tehran	Jam-e Jam|Jamm|Velayat|jami jam|jm|wlayt
+130452	Jannat Makān	Jannat Makan	32.1847	48.81514	PPL	IR	15	5360	62	Asia/Tehran	Jalakan|Jallakan|Jallekan|jnt mkan
+130524	Jājarm	Jajarm	36.95012	56.38005	PPLA2	IR	43	19580	933	Asia/Tehran	jajrm
+130531	Jahrom		28.5	53.5605	PPLA2	IR	07	141634	1050	Asia/Tehran	Do|Dzhekhrom|JAR|Jahrum|dw|jhrm
+130676	Jāydasht	Jaydasht	28.80496	52.63404	PPL	IR	07	5524	1349	Asia/Tehran	Ja Dasht|jaydsht
+130697	Īẕeh	Izeh	31.83027	49.86756	PPLA2	IR	15	119399	825	Asia/Tehran	Ize|Malamir|aydhh
+130702	Īzad Khvāst	Izad Khvast	31.51966	52.12799	PPL	IR	07	5910	2187	Asia/Tehran	Izad Khast|Samirum|Yazd-e Khast|Yazd-e Khvast|Yezd-i-Khast|ayzd khwast
+130802	Īlām	Ilam	33.6374	46.4227	PPLA	IR	10	140940	1403	Asia/Tehran	Elam|IIL|ailam|aylam|ylam
+130809	Īj	Ij	29.0214	54.2459	PPL	IR	07	6246	1467	Asia/Tehran	Eij|ayj
+130821	Hoveyzeh		31.4619	48.074	PPLA2	IR	15	19481	15	Asia/Tehran	Havizeh|Hawiza|Hawizeh|Hovayze|Hovayzeh|Huzgan|hwyzh
+131231	Hormoz		27.095	56.4529	PPL	IR	11	5891	8	Asia/Tehran	Hormuz|Qal`eh-ye Hormoz|hrmz
+131272	Halor		26.9669	56.0834	PPL	IR	11	5828	10	Asia/Tehran	Dehlar|Halu|Holor|hlr|hlw
+131314	Hīv	Hiv	36.0315	50.64704	PPL	IR	44	8697	1462	Asia/Tehran	hyw
+131343	Hīdaj	Hidaj	36.2563	49.13261	PPL	IR	36	13840	1628	Asia/Tehran	Haiyeh|Haya|Khiya|hydj
+131441	Hashatjīn	Hashatjin	37.36885	48.32155	PPL	IR	32	5725	1482	Asia/Tehran	Hashjin|Heshajeyn|Heshajin|Heshiin|Hishen|Shain|Shein|hshtjyn
+131528	Herīs	Heris	38.24816	47.11678	PPLA2	IR	33	10515	1904	Asia/Tehran	Haris|Hiriz|hrys
+131536	Beyẕā	Beyza	30.00871	52.36092	PPLA2	IR	07	7252	1657	Asia/Tehran	Harabal|Harbal|Herabal|hrabal|hrbal
+131559	Hendījān	Hendijan	30.2363	49.7119	PPLA2	IR	15	29015	9	Asia/Tehran	Hendeyan|Hendian|Hendijan Kuchek|Hendijar|Hindian|Hindijan|hndyjan
+131621	Hachīrūd	Hachirud	36.68483	51.34433	PPL	IR	35	10398	-19	Asia/Tehran	Hachrud|Hecherud|Hechrud|Hich Rud|Hijrood|hchyrwd|hych rwd
+131691	Hashtgerd		35.962	50.6799	PPLA2	IR	44	55640	1272	Asia/Tehran	Ashjird|Hashtjerd|Hashtjird|hashtjird|hshtgrd
+131703	Ḩorr	Horr	32.1449	48.39109	PPL	IR	15	9177	73	Asia/Tehran	Ben Khalaf|Hasheyeh Khalaf|Hashiyeh Khalaf|Hashiyeh Sheykh Khalaf|Horr-e Reyahi|Horr-e Riahi|bn khlf|hr|hr ryahy
+131831	Ḩasanābād	Hasanabad	35.36732	51.23498	PPL	IR	26	43922	965	Asia/Tehran	Hasanabad-e Fashafuyeh|hsn abad|hsn abad fshafwyh
+131962	Harsīn	Harsin	34.2721	47.5861	PPLA2	IR	13	57647	1551	Asia/Tehran	hrsyn
+132105	Ḥamīdiyeh	Hamidiyeh	31.48285	48.4332	PPLA2	IR	15	22057	17	Asia/Tehran	Allah|Hamidiya|Illah|hmydyh
+132144	Hamadān	Hamadan	34.79922	48.51456	PPLA	IR	09	528256	1820	Asia/Tehran	Ecbatana|HDM|Hamedan|Khamadan|hmdan
+132380	Ḩājjīābād	Hajjiabad	28.35735	54.42335	PPLA2	IR	07	21675	1033	Asia/Tehran	Hajiabad|hajy abad
+132382	Ḩājjīābād	Hajjiabad	28.3091	55.9017	PPLA2	IR	11	23309	926	Asia/Tehran	hajy abad
+132428	Haftkel		31.44686	49.52951	PPLA2	IR	15	15802	298	Asia/Tehran	Haftgel|hftgl|hftkl
+132458	Hafshejān	Hafshejan	32.22662	50.79314	PPL	IR	03	21352	2049	Asia/Tehran	Hafeshjan|Hosheh Gun|Hushegun|Jasteh Jun|hfshjan
+132513	Gūyom	Guyom	29.82299	52.39455	PPL	IR	07	7297	1814	Asia/Tehran	Guyum|gwym
+132687	Gūjān	Gujan	32.24563	50.54189	PPL	IR	03	6179	2048	Asia/Tehran	Gugun|Gujun|Kujan|gwjan
+132697	Gūged	Guged	33.47558	50.35249	PPL	IR	28	6012	1793	Asia/Tehran	Googad|Gugad|gwgd
+132857	Gorjī Maḩalleh	Gorji Mahalleh	36.6781	53.4448	PPL	IR	35	6129	25	Asia/Tehran	grjy mhlh
+132892	Gorgān	Gorgan	36.8427	54.44391	PPLA	IR	37	244937	140	Asia/Tehran	Asterabad|GBT|Gurgan|Gurgon|Hirkanio|aastir abad|grgan|gwrgan
+132938	Gonbad-e Kāvūs	Gonbad-e Kavus	37.25004	55.16721	PPLA2	IR	37	151910	38	Asia/Tehran	Dashte Gorgan|Gombede-Kavus|Gonbad Qabus|Gonbad Qavoos|Gonbad-e Qabus|Gunbad-i-Kawas|Gunbad-i-Kawus|Gunbad-i-Qabus|gnbd kawws|gnbd qabws
+132961	Gonābād	Gonabad	34.35287	58.68365	PPLA2	IR	42	43465	1095	Asia/Tehran	Gunabad|Juymand|gnabad
+133020	Gol Tappeh Kabīr	Gol Tappeh Kabir	35.48722	51.565	PPL	IR	26	10850	986	Asia/Tehran	Gol Tappeh|Gol Tappeh-ye Kavir|Gul Tepe|gl tph|gl tph kwyr
+133037	Golpāyegān	Golpayegan	33.4537	50.28836	PPLA2	IR	28	58936	1830	Asia/Tehran	Golpayagan|Gulpaigan|Shahr-e Golpayegan|glpaygan
+133051	Golmakān	Golmakan	36.48128	59.15871	PPL	IR	42	8373	1435	Asia/Tehran	Gulmakan|glmkan
+133166	Shahrak-e Goldasteh		35.6044	51.2707	PPL	IR	26	7602	1094	Asia/Tehran	Gol Dasteh|gl dsth|shhrk gldsth
+133345	Gīlān-e Gharb	Gilan-e Gharb	34.1421	45.9203	PPLA2	IR	13	22331	802	Asia/Tehran	Gilan|gylan ghrb
+133439	Gharqābād	Gharqabad	35.10862	49.83181	PPL	IR	34	5375	1533	Asia/Tehran	Gharaqabad|Ghargh Abad|ghrq abad
+133595	Gerāsh	Gerash	27.66966	54.13586	PPLA2	IR	07	34469	923	Asia/Tehran	Girash|grash
+133677	Ja‘farīyeh	Ja'fariyeh	34.7747	50.5169	PPL	IR	39	9387	976	Asia/Tehran	Gazaran|Gazeran|Gazran|Gazrown|Ja`fariyeh|Kazran|gazran
+133831	Gūgān	Gugan	37.7831	45.904	PPLA3	IR	33	11742	1292	Asia/Tehran	Gavgan|Gavkan|gawgan|gawkan|gwgan
+133852	Pārsiān	Parsian	27.2083	53.0361	PPLA2	IR	11	18045	58	Asia/Tehran	Gabandi|Gavbandi|gawbndy
+133884	Gotvand		32.24585	48.81315	PPLA2	IR	15	24216	70	Asia/Tehran	Gatvand|Gutwand|Shahrestan-e Gotvand|gtwnd|shhrstan gtwnd
+133964	Garmsār	Garmsar	35.21824	52.34085	PPLA2	IR	25	48672	860	Asia/Tehran	Qeshlaq|Qishlaq|Shahr-e Qeshlaq|grmsar|qishlaq|shahri qishlaq
+133972	Germī	Germi	39.0215	48.0801	PPLA2	IR	32	28967	854	Asia/Tehran	Garmi|Garmi Ejarood|grmy
+134173	Gandomān	Gandoman	31.86553	51.15435	PPLA3	IR	03	6291	2237	Asia/Tehran	Qal`eh Ganduman|Qal`eh-ye Gandoman|gndman
+134217	Bandar-e Genāveh	Bandar-e Genaveh	29.5791	50.517	PPLA2	IR	22	52750	8	Asia/Tehran	Bandar Ganaveh|Bandar-e Ganaveh|Bandar-e-Gonaveh|Ganaveh|Genaveh|Gonaveh|Kenareh|bndr gnawh
+134255	Galūgāh	Galugah	36.72734	53.80888	PPLA2	IR	35	21352	34	Asia/Tehran	glwgah
+134256	Galūgāh	Galugah	36.31048	52.62621	PPLA4	IR	35	6908	195	Asia/Tehran	galwgah|glwgah
+134282	Gālīkesh	Galikesh	37.27259	55.43394	PPLA2	IR	37	23394	195	Asia/Tehran	Galikash|galyksh
+134296	Galehdār	Galehdar	27.6595	52.6575	PPLA3	IR	07	13448	468	Asia/Tehran	Galleh Dar|Gilehdar|Kaleh Dar|glh dar
+134441	Fūman	Fuman	37.224	49.3125	PPLA2	IR	08	35841	33	Asia/Tehran	Fowman|Fowmen|Fumen|fwmn
+134459	Fīshvar	Fishvar	27.79832	53.68469	PPL	IR	07	5395	672	Asia/Tehran	Fish Var|fysh wr|fyshwr
+134462	Fīrūzkūh	Firuzkuh	35.75674	52.77062	PPLA2	IR	26	17453	1943	Asia/Tehran	Qasabeh-ye Firuz Kuh|fyrwzkwh
+134480	Fīrūzān	Firuzan	34.36078	48.11538	PPLA3	IR	09	5173	1497	Asia/Tehran	Firooz Abad|Firooz Abad Olya|Firuzabad|Firuzabad-e Bala|Firuzabad-e `Olya|fyrwz abad bala|fyrwzan
+134495	Fīrūzābād	Firuzabad	35.5453	51.4844	PPL	IR	26	8756	1019	Asia/Tehran	fyrwz abad
+134518	Fīrūzābād	Firuzabad	28.84459	52.57151	PPLA2	IR	07	65417	1316	Asia/Tehran	fyrwz abad
+134520	Fīrūraq	Firuraq	38.58	44.8359	PPL	IR	01	9190	1279	Asia/Tehran	Faruraq|Firoozfanagh|Firuq|Foruraq|Pereh|Phairas Pira|Pir Foruzan|fyrwrq
+134598	Ferūnābād	Ferunabad	35.5156	51.6232	PPL	IR	26	21682	1003	Asia/Tehran	Farenabad|Farnabad|Farvanabad|Fir`aunabad|Firiniabad|Froonabad|Shahrak-e Ferunabad|farn abad|farwan abad|frwn abad|shhrk frwn abad
+134601	Fereydūnshahr	Fereydunshahr	32.94195	50.11991	PPLA2	IR	28	13603	2540	Asia/Tehran	Fareydunshahr|Phereidan|frydwn shhr|pereidani
+134602	Fereydūn Kenār	Fereydun Kenar	36.68489	52.51917	PPLA2	IR	35	34097	-20	Asia/Tehran	Faridun Kinar|Fereidun Kenar|Fereydunkenar|Qasabeh|frydwn knar|frydwnknar
+134613	Ferdows		34.0185	58.17222	PPLA2	IR	41	28965	1279	Asia/Tehran	Ferdous|Firdaus|Firdavs|Firdevs|Firdovs|Tun|fei er dao si|ferudousu|frdws
+134636	Fāẕelābād	Fazelabad	36.89802	54.74963	PPL	IR	37	19461	197	Asia/Tehran	Feyzabad|fadl abad
+134695	Kārzīn	Karzin	28.40871	53.10752	PPL	IR	07	8841	700	Asia/Tehran	Fathabad|Shahrak-e Fathabad|fth abad|karzyn|shhrk fth abad
+134715	Fasham		35.9306	51.5266	PPL	IR	26	6945	1959	Asia/Tehran	Facham|Fashand|Pasham|facham|fashand|fshm|pasham
+134721	Fasā	Fasa	28.9383	53.6482	PPLA2	IR	07	98061	1366	Asia/Tehran	FAZ|Fassa|fsa
+134743	Fārūq	Faruq	29.96352	53.04509	PPL	IR	07	5860	1659	Asia/Tehran	Paru|farwq
+134745	Fārūj	Faruj	37.23121	58.219	PPLA2	IR	43	12061	1183	Asia/Tehran	Farij|farwj
+134762	Fārsān	Farsan	32.25694	50.56095	PPLA2	IR	03	30504	2039	Asia/Tehran	Farsa|Farsian|Farsun|farsan
+134775	Farrokhābād	Farrokhabad	35.71513	50.91303	PPL	IR	26	5407	1190	Asia/Tehran	Farrukhabad|frkh abad
+134781	Farrāshband	Farrashband	28.86012	52.09452	PPLA2	IR	07	20320	776	Asia/Tehran	Farash|Farashband|Farrash|frashbnd
+134788	Farmahīn	Farmahin	34.50383	49.68437	PPLA2	IR	34	5756	1782	Asia/Tehran	frmhyn
+134809	Farīmān	Fariman	35.70685	59.85006	PPLA2	IR	42	39515	1398	Asia/Tehran	Farimun|fryman
+134894	Fannūj	Fannuj	26.57527	59.64144	PPLA2	IR	04	13000	717	Asia/Tehran	Fanuch|Fanuj|fnwj
+134906	Fāmenīn	Famenin	35.11593	48.97336	PPLA2	IR	09	14208	1637	Asia/Tehran	Famanin|Faminin|famnyn
+134962	Fahraj		28.9502	58.885	PPLA2	IR	29	6876	680	Asia/Tehran	Fahrej|Iranshahr|Narmashir|fhrj|nrmashyr
+134988	Aznāv	Aznav	34.29986	48.8576	PPL	IR	09	5411	1807	Asia/Tehran	Eznav|aznaw
+135053	Evaz		27.7622	54.00417	PPL	IR	07	19987	968	Asia/Tehran	Avaz|Evazeh|`Avaz|`Iwaz|awz
+135094	Estahbān	Estahban	29.1266	54.0421	PPLA2	IR	07	36410	1743	Asia/Tehran	Estahbanat|Estehbanat|Istehbanat|Savanat|Shahr-e Estahbanat|asthban
+135175	Eslāmābād-e Gharb	Eslamabad-e Gharb	34.1089	46.52988	PPLA2	IR	13	90559	1335	Asia/Tehran	Eslamabad|Harunabad|Shahabad|Shahabad-e Gharb|aslam abad ghrb|shah abad ghrb
+135205	Eshtehārd	Eshtehard	35.7255	50.3662	PPLA2	IR	44	29993	1161	Asia/Tehran	Ishtahabad|Ishtahard|ashthard
+135244	Eshkanān	Eshkanan	27.2293	53.6082	PPL	IR	07	9115	391	Asia/Tehran	Ishkanan|`Ishqanan|ashknan
+135298	Esfarāyen	Esfarayen	37.07645	57.51009	PPLA2	IR	43	59490	1253	Asia/Tehran	Meyanabad|Mianabad|Miyanabad|asfrayn
+135355	Eqlīd	Eqlid	30.89885	52.69701	PPLA2	IR	07	44341	2212	Asia/Tehran	Eklid|Iqlid|Shahrestan-e Eqlid|aqlyd
+135423	Shahrud		36.41819	54.97628	PPL	IR	25	165000	1351	Asia/Tehran	Emamshahr|Imamshekhr|RUD|Sharud|aimamshahr|shahrwd|sharwd
+135474	Ekhtīārābād	Ekhtiarabad	30.32683	56.92033	PPLA4	IR	29	9840	1743	Asia/Tehran	Ekhteyarabad|Ekhtiyar Abad|Ikhtiarabad|Ikhtrarabad|akhtyar abad
+135695	Dowzeyn		37.12614	55.57906	PPL	IR	37	5737	991	Asia/Tehran	Dozeyn|Dozin|duzin|duzyn|dwzyn
+135878	Dorūd	Dorud	33.49218	49.0616	PPLA2	IR	23	121638	1454	Asia/Tehran	Dorood Garan|Dow Rud|Durud|dwrwd
+135968	Bahārestān	Baharestan	27.83163	52.35359	PPL	IR	22	5989	643	Asia/Tehran	Do Lengeh|bharstan|dw lngh
+136014	Dogonbadan		30.3586	50.7981	PPL	IR	05	96728	723	Asia/Tehran	Do Gonbadan|Dow Gonbadan|Du Gunbadan|GCH|Gachsaran|du gunbadan|gchsaran
+136132	Dīzaj Dīz	Dizaj Diz	38.4619	45.02447	PPL	IR	01	8282	1161	Asia/Tehran	Diz Jadiz|Dizadiz|Dizaj|Dizayish|Dize|Dizjas|dyz jdyz|dyzj dyz
+136156	Dīvāndarreh	Divandarreh	35.9139	47.0239	PPLA2	IR	16	34007	1838	Asia/Tehran	Divan Darra|Diwan Darreh|dywandrh
+136164	Dīshmūk	Dishmuk	31.29844	50.4011	PPL	IR	05	5791	1722	Asia/Tehran	Dishmok|Dishmook|dyshmk|dyshmuk|dyshmwk
+136256	Dezful		32.38114	48.40581	PPLA2	IR	15	264709	143	Asia/Tehran	DEF|Dezfoul|Dizful|Dizful'|Qantara al-Rum|Qantarat Andamis|des ful|dezaphula|di zi fu lei|dyzfwl|dzfwl
+136280	Bandar-e Deyr		27.8399	51.9378	PPLA2	IR	22	24083	9	Asia/Tehran	Bandar-e Deyyer|Daiyir|Dayer|Dayir|Dayyer|Deyr|Qal'eh Dir|bndr dyr|dyr|qalyih dyr
+136399	Delījān	Delijan	33.9905	50.6838	PPLA2	IR	34	33508	1522	Asia/Tehran	Dalijan|Dilijan|dlyjan
+136422	Delbarān	Delbaran	35.2461	47.9859	PPL	IR	16	6713	1928	Asia/Tehran	Dilbaran|dlbran|dylbaran
+136547	Deh Qā’ed	Deh Qa'ed	29.29843	51.19416	PPL	IR	22	7509	49	Asia/Tehran	Deh Qa`ed|dh qayd
+136556	Deh Pahn		34.34563	47.13817	PPL	IR	13	6548	1306	Asia/Tehran	dh phn
+136682	Deh-e Moḩsen	Deh-e Mohsen	33.4299	48.3298	PPL	IR	23	5216	1172	Asia/Tehran	dh mhsn
+136702	Dehlorān	Dehloran	32.6941	47.2679	PPLA2	IR	10	46002	224	Asia/Tehran	Deh Lovan|Deh Luran|Dekhlorana|dhlran|dih luan|dih lwran
+136983	Dehdez		31.7096	50.28827	PPL	IR	15	5490	1537	Asia/Tehran	Deh Diz|Deh-e Dez|Dehdaz|dhdz
+136987	Dehdasht		30.79337	50.56508	PPLA2	IR	05	57036	806	Asia/Tehran	Dehdast|Kuhgiluyeh|dhdsht|dihdast
+137013	Sīsakht	Sisakht	30.86393	51.4559	PPLA2	IR	05	7855	2267	Asia/Tehran	Deh Bozorg-e Sisakht|Deh-e Bozorg Sisakht|dih buzurgi sysakht|sy skht
+137025	Şafāshahr	Safashahr	30.6131	53.1954	PPLA2	IR	07	26933	2299	Asia/Tehran	Deh Bid|dh byd|sfashhr
+137057	Dehāqān	Dehaqan	31.93986	51.64731	PPLA2	IR	28	17945	2045	Asia/Tehran	dhaqan
+137063	Dehaq		33.10391	50.95855	PPL	IR	28	8272	1949	Asia/Tehran	dhq
+137109	Dāvūdābād	Davudabad	35.39861	51.56111	PPL	IR	26	6399	935	Asia/Tehran	dawd abad
+137110	Dāvūdābād	Davudabad	34.29394	49.8556	PPL	IR	34	5491	1683	Asia/Tehran	Davodabad|dawd abad|dawwd abad
+137202	Dastnā’	Dastna'	32.05834	50.77051	PPL	IR	03	5143	2014	Asia/Tehran	Dasht-e Taneh|Dasht-i-Tana|Dast-e Na|Dastana|dstna
+137268	Sūsangerd	Susangerd	31.5635	48.18958	PPLA2	IR	15	51431	15	Asia/Tehran	Dasht-e Azadegan|Dasht-i-Mishan|Dashte' Mishan|Khafajiyah|Khafajiyaz|Khafajiyeh|Susangird|Susangurd|swsngrd
+137436	Darreh Shahr		33.14447	47.3799	PPLA2	IR	10	24961	667	Asia/Tehran	Dareh sahr|Darre Szahr|Darreh-ye Shahr|Darrehshahr|Darreshekhr|Deresehr|Madakto|drh shhr
+137585	Dargaz		37.44447	59.10809	PPLA2	IR	42	36762	479	Asia/Tehran	Darreh Gaz|Mohammadabad|Mohammadabad Arbab|Muhammadabad|drgz|drh gz
+137724	Dārkhovīn	Darkhovin	30.7445	48.42282	PPLA3	IR	15	5655	5	Asia/Tehran	Dar Khuyeh|Darkhoveyn|Darkhwin|Daurat al Qaiwain|Dorquain|Kut ol `Abid|darkhwyn
+137758	Dārīūn	Dariun	29.56363	52.92917	PPL	IR	07	10037	1583	Asia/Tehran	Darian|Darlyan|darywn
+137782	Dargahān	Dargahan	26.96316	56.06278	PPL	IR	11	14525	10	Asia/Tehran	Bandar-e Dargahan|Dargawan|bndr drghan|drghan
+137850	Darb-e Behesht		29.2359	57.33216	PPLA3	IR	29	10670	2633	Asia/Tehran	Dar Mazar|Dar-i-Mazar|Darb-e Mazar|Darbmazar|Sarduiyeh|drb bhsht|drb mzar
+137929	Dārān	Daran	32.98741	50.4108	PPLA2	IR	28	20078	2312	Asia/Tehran	Darun|Fareydan|Faridan|daran|frydn
+137946	Dārāb Kolā	Darab Kola	36.56148	53.25214	PPL	IR	35	5262	120	Asia/Tehran	Darab Kala|Darab Qal`eh|darab kala|darab kla
+137956	Dārāb	Darab	28.75171	54.54065	PPLA2	IR	07	70232	1125	Asia/Tehran	City of Darius|Darab-e Do|Darabgerd|Darabkert|Darius-town|darab|darab 2
+137985	Dānesfahān	Danesfahan	35.81151	49.74315	PPL	IR	38	9434	1325	Asia/Tehran	Danesfan|Danisfahan|dansfhan
+138025	Dāmghān	Damghan	36.1679	54.34292	PPLA2	IR	25	67694	1154	Asia/Tehran	damghan
+138042	Damāvand	Damavand	35.71842	52.06958	PPLA2	IR	26	29144	1959	Asia/Tehran	Demavend|Qasabeh-e Damavand|dmawnd|qasabihi damawand
+138098	Dālakī	Dalaki	29.4294	51.2931	PPL	IR	22	6436	106	Asia/Tehran	Daliki|dalky
+138226	Dabīrān	Dabiran	28.40612	54.18797	PPL	IR	07	13809	1112	Asia/Tehran	Doboran|Dooban|Dowban|Dowbaran|Dowboran|Duboran|dwbran
+138295	Chūbīn Dar	Chubin Dar	36.22842	49.94955	PPL	IR	38	8083	1263	Asia/Tehran	Choobindar|Chubin|Chundar|Jubin Dar|Kheyrabad|chwbyn dr|jwbyn dr|khyr abad
+138309	Chūbar	Chubar	38.1803	48.893	PPL	IR	08	5554	-18	Asia/Tehran	Chahber|Choobar|Chubor|chwbr
+138381	Choghādak	Choghadak	28.986	51.0364	PPL	IR	22	18702	11	Asia/Tehran	Chagbadak|Chaghadak|Choqabak|Choqadak|chagbadak|chghadk|chuqabak|chuqadak
+138742	Chenārān	Chenaran	36.64546	59.12123	PPLA2	IR	42	53879	1176	Asia/Tehran	Chanaran|Chinaran|chnaran
+138901	Chū’ebdeh-ye Yek	Chu'ebdeh-ye Yek	30.2035	48.5538	PPL	IR	15	7906	0	Asia/Tehran	Cavib-deh|Chavibdeh|Choo Abdeh|Chovideh|Chu'ibdeh|Chubideh|Chuibdeh|Chuybdeh|Chwaibdeh|Covideh|Javibdeh|Kuwaibdeh|Kuyab Deh|chwybdh|chwybdh yk
+138905	Chavār	Chavar	33.6953	46.2979	PPL	IR	10	5831	1037	Asia/Tehran	Chawar|Chuar|Kani Chavar|Kani Chawar|chawar|chwar|kany chawar
+138911	Chatrūd	Chatrud	30.60388	56.91038	PPL	IR	29	5860	1834	Asia/Tehran	chtrwd
+138989	Charām	Charam	30.75561	50.74522	PPLA2	IR	05	15218	788	Asia/Tehran	Cherum|Tal Gard|Tal Gerd|Tal Gerd Choram|Tall Gerd-e Charam|chram|tal gard|tal gird|tal gird churam|tl grd chram
+139116	Chamkhāleh	Chamkhaleh	37.23188	50.25129	PPL	IR	08	8840	-22	Asia/Tehran	Cham Qal`eh|chmkhalh
+139131	Cham Golak		32.44485	48.44249	PPL	IR	15	5446	157	Asia/Tehran	Cham Galak|Cham-e Golak|Chamgolak|Chamgulak|chm glk
+139194	Chamāz Kotī	Chamaz Koti	36.48819	52.87113	PPL	IR	35	5436	26	Asia/Tehran	Chamaz Kati|Chamaz Kola|chmaz kty
+139223	Chālūs	Chalus	36.655	51.4204	PPLA2	IR	35	107490	26	Asia/Tehran	chalws
+139228	Chāleshtar	Chaleshtar	32.37869	50.78663	PPL	IR	03	6720	2079	Asia/Tehran	Chal Shotor|chalshtr
+139706	Chahār Dangeh	Chahar Dangeh	35.6031	51.3098	PPLA3	IR	26	49950	1091	Asia/Tehran	chahar dangih|chhardngh
+139719	Chahār Borj	Chahar Borj	37.1254	45.9782	PPLA2	IR	01	9406	1282	Asia/Tehran	Chahar Borj-e Bala|Chahar Borj-e Qadim|Charbish|Charbysh|chhar brj qdym
+139780	Chādegān	Chadegan	32.76825	50.62873	PPLA2	IR	28	9924	2113	Asia/Tehran	Chadgan|Chadgun|Chadugan|chadgan
+139784	Chāboksar	Chaboksar	36.97372	50.5701	PPL	IR	08	8224	-10	Asia/Tehran	Chabuksar|chabksr
+139817	Bushehr		28.96887	50.83657	PPLA	IR	22	165377	8	Asia/Tehran	Abu Shahr|Abu Shehr|Abuschehr|Antiocheia in Persis|Antiocheia tes Persidos|Antiocheia tis Persidos|BUZ|Bandar Abu Shehr|Bandar Bushehr|Bandar Nadiriya|Bandar-e Busahr|Bandar-e Bushehr|Bouchehr|Boxar|Buschehr|Buschir|Busehr|Busher|Bushir|Bushire|Liyan|Ram Ardashir|Reyshahr|bndr bwshhr|bwshhr|bwshihr
+139879	Būmahen	Bumahen	35.72972	51.86884	PPLA3	IR	26	79034	1700	Asia/Tehran	Bum Hend|Bum-e Hen|Bumahind|Bumehen|bwm hind|bwmhn|bwmi hin
+139889	Būkān	Bukan	36.521	46.2089	PPLA2	IR	01	193501	1365	Asia/Tehran	Bokan|Bowkan|bwkan
+139903	Bū’īn Zahrā	Bu'in Zahra	35.7669	50.0578	PPLA2	IR	38	20823	1217	Asia/Tehran	Bu'in|Buyin|bwyyn zhra
+140023	Bostān	Bostan	31.71945	47.99118	PPL	IR	15	8476	11	Asia/Tehran	Basatin|Bisaitin|Bustan|bstan
+140044	Borūjerd	Borujerd	33.8973	48.7516	PPLA2	IR	23	251958	1574	Asia/Tehran	Borudzherd|Burujird|brwjrd|bwrwjyrd
+140046	Borūjen	Borujen	31.96523	51.2873	PPLA2	IR	03	57071	2197	Asia/Tehran	Amrujan|Beroojen|Borujan|Burujan|Urujan|aamrwjan|birujin|brwjn|burwjan
+140097	Borāzjān	Borazjan	29.2699	51.2188	PPLA2	IR	22	110567	70	Asia/Tehran	Borazdjan|Borazdzhan|Borazjun|brazjan|burazdjan
+140346	Boldājī	Boldaji	31.93759	51.05147	PPLA3	IR	03	11980	2250	Asia/Tehran	Buldaji|bldajy
+140380	Bojnūrd	Bojnurd	37.47473	57.32903	PPLA	IR	43	192041	1069	Asia/Tehran	BJB|Bodzhnurd|Bojnord|Bojnourd|Bujnurd|bjnwrd
+140463	Bīrjand	Birjand	32.86628	59.22114	PPLA	IR	41	196982	1459	Asia/Tehran	Birdjand|Birdschand|Birdzhend|XBJ|byrjnd
+140490	Bīland	Biland	34.3918	58.70066	PPL	IR	42	5004	1058	Asia/Tehran	Bilownd|Bilun|Bilvand|Vilond|bylnd|bylwnd
+140494	Bīleh Savār	Bileh Savar	39.37961	48.35463	PPLA2	IR	32	14000	83	Asia/Tehran	bylh swar
+140511	Bī Kāh	Bi Kah	27.35463	57.17818	PPL	IR	11	7190	170	Asia/Tehran	Bika|Bikah|by kah|byka|bykah
+140521	Bījār	Bijar	35.8668	47.60506	PPL	IR	16	50014	1929	Asia/Tehran	Bidzhar|byjar
+140570	Bīdokht	Bidokht	34.3471	58.75722	PPL	IR	42	5501	1077	Asia/Tehran	Bidukh|bydkht
+140586	Bīdkhūn	Bidkhun	27.47885	52.66722	PPL	IR	22	8886	36	Asia/Tehran	Bid Khoon|Bidakhun|bydkhwn
+140762	Beyram		27.43203	53.51413	PPL	IR	07	7300	501	Asia/Tehran	Bairam|Beyrom|byrm
+140839	Berenţīn	Berentin	27.28317	57.22355	PPLA4	IR	11	5799	156	Asia/Tehran	Birinti|brntyn
+140889	Bonāb	Bonab	37.3404	46.0561	PPLA2	IR	33	85274	1288	Asia/Tehran	Benab|Binab|Bunab|bnab
+140891	Ben		32.54037	50.74515	PPLA2	IR	03	12971	2187	Asia/Tehran	Bain|Ban|bn
+140918	Behshahr		36.69235	53.55262	PPLA2	IR	35	94702	10	Asia/Tehran	Ashraf|Bekhshekhr|aashraf|bhshhr
+140926	Bahnemīr	Bahnemir	36.66822	52.76171	PPL	IR	35	7906	-15	Asia/Tehran	Beh Namir|bhnmyr
+140951	Behbahān	Behbahan	30.5959	50.2417	PPLA2	IR	15	122604	326	Asia/Tehran	Behbehan|Bekhbekhan|bhbhan
+140958	Bahābād	Bahabad	31.87268	56.02348	PPLA2	IR	40	9232	1403	Asia/Tehran	Behabad|Buhabad|Mahabad|bhabad|bwh abad
+140982	Shahbāz	Shahbaz	33.87938	49.53193	PPL	IR	34	7536	1958	Asia/Tehran	Bazaneh|Bazeneh|Bazneh|bazanih|bazinih|baznh
+141011	Bāzargān	Bazargan	39.3915	44.3875	PPLA3	IR	01	9979	1409	Asia/Tehran	Bazergan|bazargan|bazirgan|bazrgan
+141015	Māsāl	Masal	37.3631	49.1329	PPLA2	IR	08	17901	61	Asia/Tehran	Bazar-e Masal|Masal-Bazar|Sar-i-Bazar|Sari Bazar Musar|bazar masal|masal
+141100	Basţām	Bastam	36.48534	54.99959	PPLA3	IR	25	8609	1414	Asia/Tehran	Bustam|bstam
+141104	Bastak		27.19908	54.36676	PPLA2	IR	11	9959	403	Asia/Tehran	Lastak|bstk|lstk
+141111	Bāsmenj	Basmenj	37.9958	46.4748	PPL	IR	33	12692	1791	Asia/Tehran	Basmej|Basminj|basmnj
+141124	Bāsht	Basht	30.361	51.15735	PPLA2	IR	05	10764	807	Asia/Tehran	basht
+141348	Bardestān	Bardestan	27.87327	51.96076	PPL	IR	22	7112	7	Asia/Tehran	Bardbestan|Bardistan|brdbstan|brdstan
+141349	Bardaskan		35.26218	57.97075	PPLA2	IR	42	28233	990	Asia/Tehran	Badar Askan|Badr Eshkand|Bardaskand|Bardeshkand|Bardeskan|Berdesken|Budraskan|ba er da si kan|baradaskana|brdaskn|brdskn
+141407	Baravāt	Baravat	29.0663	58.4046	PPL	IR	29	22761	1003	Asia/Tehran	Barvat|Borunabad|Burabad|brwat
+141584	Bāneh	Baneh	35.9975	45.8853	PPLA2	IR	16	110218	1525	Asia/Tehran	Bane|Bani|banh|bani
+141653	Bandar-e Torkaman		36.90124	54.07195	PPLA2	IR	37	53970	-22	Asia/Tehran	Bandar Shah|Bandar-e Shah|Bandar-e Torkeman|Bandar-e Torkman|bandari shah|bandari turkman|bndr trkmn|bndrtrkmn
+141657	Bandar-e Rīg	Bandar-e Rig	29.4879	50.62698	PPL	IR	22	6252	3	Asia/Tehran	Bandar Rig|Rig|bndr ryg
+141663	Bandar-e Māhshahr	Bandar-e Mahshahr	30.55655	49.18852	PPLA2	IR	15	162797	8	Asia/Tehran	Bandar Ma`sbur|Bandar Ma`shur|Bandar Mah Shahr Terminal|Bandar Mah Sharh|Bandar Mah-Shahr|Bandar Mashur|Bandar-Mashour|Bandar-e Ma`shur|Bandar-mashoor|Bar Andaz|Bender-Makhshekhr|MRX|Mah Shahr|Mahshahr|Markaz-e Bargiri-ye Bandar-e Mah Shahr|Mashur|bndr mahshhr
+141665	Bandar-e Lengeh		26.56207	54.88382	PPLA2	IR	11	30435	10	Asia/Tehran	BDH|Bandar Langeh|Bandar-e-Langeh|Linja|Linjah|bndr lngh
+141666	Bandar-e Kong		26.59775	54.93694	PPL	IR	11	19213	9	Asia/Tehran	Bandar-e Gong|Kong|Kung|bndr gng|bndr kng|kng
+141673	Bandar-e Gaz		36.77409	53.94798	PPLA2	IR	37	20742	-19	Asia/Tehran	Bandar Gaz|Bandar-i-Gaz|Bandar-i-Jaz|Bander Gaz|bndr gz
+141676	Bandar-e Deylam		30.0542	50.159	PPLA2	IR	22	25730	5	Asia/Tehran	Bandar Deilam|Bandar Deylam|Bandar Dilam|Bandar e Deilam|Bandar-e Delam|Deilam|Deylam|Dilam|bndr dylm
+141679	Bandar-e Anzalī	Bandar-e Anzali	37.47318	49.45785	PPLA2	IR	08	118564	-20	Asia/Tehran	Bandar Anzali|Bandar Pahlavi|Bandar Pahlevi|Bandar-e Pahlavi|Bender-Ehnzeli|Enceli|Enzeli|Pahlavi|Pahlevi|Pehlevi|bndr anzly
+141681	Bandar Abbas		27.1865	56.2808	PPLA	IR	11	352173	9	Asia/Tehran	BND|Bandar Abas|Bandar `Abbas|Bandar `Abbasi|Bandar-Abbas|Bandar-Abbasz|Bandar-Abbos|Bandar-e Abbas|Bandar-e `Abbas|Bandare Abasas|Bander Abbas|Bantar Ampas|Bendehr-Abas|Bender Abas|Bender Abbas|Bender Ebbas|Bender-Abbas|Cambarao|Gombroon|Gumrun|Port Comorao|a ba si gang|ban dar xab bas|bandaleuabaseu|bandara abbasa|bandara-e-abbasa|bender-abasi|gumbrun
+141702	Banak		27.871	52.0274	PPLA4	IR	22	14126	28	Asia/Tehran	Banag|Bank|Mahalleh-ye Banak|bng|bnk|mhlh bnk
+141736	Bam		29.106	58.357	PPLA2	IR	29	99268	1061	Asia/Tehran	BXR|bamu|bm
+141833	Vālāshāhr	Valashahr	29.28685	51.94253	PPL	IR	07	5972	762	Asia/Tehran	Bala Deh|bala dh
+141834	Bālā Deh	Bala Deh	27.4023	53.5799	PPL	IR	07	6162	522	Asia/Tehran	bala dh
+141857	Bakhshāyesh	Bakhshayesh	38.1325	46.946	PPL	IR	33	6102	1547	Asia/Tehran	Bakhshaish|Bekhshayesh|bakhshayish|bikhshayish|bkhshaysh
+141971	Bahman		31.19334	52.48373	PPL	IR	07	7568	2142	Asia/Tehran	bhmn
+142000	Bahār	Bahar	34.9072	48.4414	PPLA2	IR	09	28645	1722	Asia/Tehran	Bakhar|bhar
+142049	Bāghīn	Baghin	30.18164	56.80311	PPLA4	IR	29	10407	1715	Asia/Tehran	Bagin|Gachin|baghyn
+142112	Bāgh-e Ma‘rūf	Bagh-e Ma'ruf	38.0427	46.1069	PPL	IR	33	12068	1318	Asia/Tehran	Bagh Ma`ruf|Bagh-e Ma`ruf|Baghe Ma'roof|Bal Marit
+142114	Bāgh-e Malek	Bagh-e Malek	31.52398	49.88558	PPLA2	IR	15	26343	711	Asia/Tehran	Bagh Malek|Bagh-i-Malik|bagh mlk
+142247	Bāft	Baft	29.2331	56.6022	PPLA2	IR	29	34517	2268	Asia/Tehran	baft
+142255	Bāfq	Bafq	31.6035	55.40249	PPLA2	IR	40	45453	991	Asia/Tehran	Bafk|bafq
+142350	Bād Rūd	Bad Rud	33.6908	52.0085	PPL	IR	28	14723	989	Asia/Tehran	Bad|Nasran|bad rwd
+142358	Bābolsar	Babolsar	36.69929	52.65011	PPLA2	IR	35	48051	-21	Asia/Tehran	Babul Sar|Mashhad-i-Sar|Mashhadsar|Meshed-i-Sar|bablsr
+142363	Bābol	Babol	36.55102	52.6786	PPLA2	IR	35	202796	1	Asia/Tehran	Babol'|Babul|Balfrush|Barfarush|Barfrush|Barfurush|babl
+142386	Bāb Anār	Bab Anar	28.9752	53.21667	PPL	IR	07	7061	1316	Asia/Tehran	Bab-e Anar|Baba Anar|Baba Na`am|Baba Najm|Baba Nar|bab anar
+142453	Bābā Ḩeydar	Baba Heydar	32.32932	50.46805	PPL	IR	03	11202	2229	Asia/Tehran	Baba Haidar|Babaheydar|baba hydr
+142496	Aznā	Azna	33.6095	48.9307	PPL	IR	23	47482	1494	Asia/Tehran	azna
+142497	Aznā	Azna	33.45643	49.45646	PPLA2	IR	23	47489	1862	Asia/Tehran	Ezna|azna
+142554	Hashtrūd	Hashtrud	37.4779	47.0508	PPLA2	IR	33	20572	1651	Asia/Tehran	Azaran|Sar Eskand|Sar Eskand Khan|Sar Eskandar|Saraskand|hshtrwd
+142567	Shāzand	Shazand	33.93132	49.40629	PPLA2	IR	34	21181	1906	Asia/Tehran	Azadshahr|Shah Zand|shaznd
+142587	Āyask	Ayask	33.88744	58.38236	PPL	IR	41	5143	1367	Asia/Tehran	Aiaz|Ayaz|Ayesk|aysk
+142676	Āstārā	Astara	38.43084	48.86994	PPLA2	IR	08	39065	-22	Asia/Tehran	astara
+142679	Āstāneh-ye Ashrafīyeh	Astaneh-ye Ashrafiyeh	37.26318	49.94325	PPLA2	IR	08	44941	-8	Asia/Tehran	Astane|Astaneh|astanh ashrfyh
+142681	Āstāneh	Astaneh	33.88346	49.35229	PPL	IR	34	7166	2014	Asia/Tehran	astanh
+142703	Aşlān Dūz	Aslan Duz	39.4439	47.4056	PPL	IR	32	6348	154	Asia/Tehran	Aslandooz|Aslanduz Tepe|aaslanduz|aaslandwz tipi|aslan dwz
+142744	Āshtīān	Ashtian	34.52298	50.00608	PPLA2	IR	34	8763	2073	Asia/Tehran	Ashtiyan|ashtyan
+142768	Āshkhāneh	Ashkhaneh	37.5615	56.92125	PPLA2	IR	43	25104	743	Asia/Tehran	ashkhanh
+142824	Asfarvarīn	Asfarvarin	35.93451	49.74908	PPL	IR	38	12371	1274	Asia/Tehran	Asfarwarin|Esfarvarin|Estarvarin|asfrwryn
+142857	Bandar-e ‘Asalūyah	Bandar-e 'Asaluyah	27.47383	52.60782	PPLA2	IR	22	13557	-9999	Asia/Tehran	Asalu|Bandar-e `Asalu|Bandar-e `Asaluyah|Bandar-e `Asaluyeh|PGU|`Asaluyah|`Asaluyeh
+142859	Asālem	Asalem	37.73312	48.95333	PPL	IR	08	10720	34	Asia/Tehran	asalm
+142872	Asadābād	Asadabad	34.78241	48.12012	PPLA2	IR	09	55703	1596	Asia/Tehran	Asadabada|asd abad
+142902	Orzū’īyeh	Orzu'iyeh	28.45318	56.35994	PPLA2	IR	29	6868	1027	Asia/Tehran	Arzoo'eyeh|Arzu|Arzu'iyeh|Ozu'iyeh|`Orsu'iyeh|arzwyyh
+142958	Arsanjān	Arsanjan	29.9124	53.3085	PPLA2	IR	07	17706	1634	Asia/Tehran	Arsenjan|Arsinjan|arsnjan
+143052	Ardestān	Ardestan	33.37939	52.36981	PPLA2	IR	28	16058	1219	Asia/Tehran	Ardistan|ardstan
+143064	Ardāq	Ardaq	36.05273	49.82412	PPL	IR	38	5043	1233	Asia/Tehran	Aradeq|Ardag|Ardagh|Ordak|Ordaq|aradq|ardaq
+143070	Ardal		31.99969	50.66231	PPLA2	IR	03	10113	1860	Asia/Tehran	Ardel|ardl
+143073	Ardakān	Ardakan	32.31001	54.01747	PPLA2	IR	40	58834	1040	Asia/Tehran	Ardekan|ardkan
+143083	Ardabīl	Ardabil	38.2498	48.2933	PPLA	IR	32	410753	1353	Asia/Tehran	ADU|Adurbadagan|Ardabel|Ardebil|Artawil|Badhan Firuz|Erdebil|Ertepil|Keravil|Qaravol|aardibyl|ardbyl
+143122	Ārān Bīdgol	Aran Bidgol	34.05751	51.48291	PPLA2	IR	28	65404	909	Asia/Tehran	Aran|Aran va Bidgol|Arun|Gol Ara|aran|aran byd gl|aran w bydgl|gl ara
+143127	Arāk	Arak	34.09493	49.69809	PPLA	IR	34	503647	1738	Asia/Tehran	'Iraq|Arak - sawh|Arok|Ehrak|Soltanabad|Sultanabad|arak|sawh|sultan abad
+143129	Ārādān	Aradan	35.24941	52.49422	PPLA2	IR	25	6252	874	Asia/Tehran	Ardan|Azadan|aardan|aradan
+143132	Ard		27.7278	53.62702	PPL	IR	07	5094	608	Asia/Tehran	Arad|Erad|Irad|Ird|ard
+143305	Āqābād	Aqabad	37.29957	55.24229	PPLA4	IR	37	5534	52	Asia/Tehran	aq abad
+143420	Andīmeshk	Andimeshk	32.4615	48.35368	PPLA2	IR	15	135116	147	Asia/Tehran	Andimeshg|Andimishk|Andremeshl|Ehndimeshk|Salehabad|andymshk
+143469	‘Anbarān	'Anbaran	38.4875	48.43194	PPL	IR	32	5757	1530	Asia/Tehran	Alijan|Amin Jan|`Anbaran|amyn jan
+143471	‘Anbarābād	'Anbarabad	28.4759	57.848	PPLA2	IR	29	18185	603	Asia/Tehran	Ambarabad|`Anbarabad
+143499	Anār	Anar	30.87066	55.27025	PPLA2	IR	29	15532	1409	Asia/Tehran	anar
+143505	Ānā Khātūn	Ana Khatun	38.1533	46.2565	PPL	IR	33	8288	1391	Asia/Tehran	Anakhatoon|anakhatwn
+143534	Āmol	Amol	36.46961	52.35072	PPLA2	IR	35	237528	96	Asia/Tehran	Amol'|Amul|aml
+143539	Amlash		37.0966	50.18709	PPLA2	IR	08	15444	30	Asia/Tehran	Amlesh|Amlish|amlsh
+143561	Amīr Kolā	Amir Kola	36.59673	52.6658	PPL	IR	35	30478	-5	Asia/Tehran	Amir Kala|Amir Qal`en|amyr kla
+143739	Alvār-e Pā’īn	Alvar-e Pa'in	38.1446	46.1465	PPL	IR	33	6916	1337	Asia/Tehran	Alvar|Alvar Ashaqi|Alvar Bozorg|Alvar Pa'in|Alvar Sofla|Alvar-e Sofla|Bol'shoy Al'var|alwar payyn|alwar sfly
+143758	Ālūnī	Aluni	31.55303	51.0605	PPL	IR	03	5248	1849	Asia/Tehran	Bakhshi|alwny|bkhshy
+143860	Shahrīār	Shahriar	35.65884	51.05775	PPLA2	IR	26	309607	1159	Asia/Tehran	Ali Shah `Iwaz|Shahreyar|Shahriyar|Shakhrijar|`Ali Shah `Avaz|shhryar
+143921	Alīgūdarz	Aligudarz	33.404	49.69179	PPLA2	IR	23	89268	1985	Asia/Tehran	Aligoodarz|`Ali Gudar|alygwdrz
+144038	'Alī Ābād-e Katūl	'Ali Abad-e Katul	36.91011	54.86737	PPLA2	IR	37	52838	134	Asia/Tehran	Aliabad|`Aliabad|`Aliabad-e Katul
+144222	Elhāyī	Elhayi	31.65373	48.59518	PPL	IR	15	7651	36	Asia/Tehran	Al Ha'i|Al Hayi|Alha'i|alhayy
+144263	Alavijeh		33.0548	51.08331	PPL	IR	28	14550	1857	Asia/Tehran	'Alavijeh
+144269	Aleshtar		33.86419	48.26258	PPLA2	IR	23	27701	1614	Asia/Tehran	Alashtar|Alishtar|Qal`eh Mozaffari|Qal`eh `Alishtar|alshtr
+144273	Ālārd	Alard	35.51296	51.05959	PPL	IR	26	11616	1062	Asia/Tehran	Alard-e Chahar Dang|aalard|alard|alard chhar dang
+144290	Rūyān	Ruyan	36.56892	51.96305	PPL	IR	35	7731	-21	Asia/Tehran	Zowyan|`Alamdeh|rwyan|zwyan
+144364	Akhand		27.4361	52.75	PPL	IR	22	6775	23	Asia/Tehran	Akhownd|Akhund|akhnd|akhwnd
+144410	Akbarābād	Akbarabad	29.24609	52.78081	PPL	IR	07	5817	1505	Asia/Tehran	Akbar Abad Kawar|Akbarabad-e Kavar|akbr abad
+144443	Ajab Shīr	Ajab Shir	37.4776	45.8943	PPLA2	IR	33	29675	1297	Asia/Tehran	Ajabshahr|`Ajab Shir|aajabshahr
+144448	Ahvaz		31.31901	48.6842	PPLA	IR	15	841145	23	Asia/Tehran	AWZ|Ahvaz - ahwaz|Ahvaza|Ahvazas|Ahvazo|Ahvoz|Ahwas|Ahwaz|Akhvaz|Akhvaz shaary|Axvaz|Bandar Nasiri|Bandar-e Naser|Ehvaz|Naseri|Nasiri|a wa shi|abajeu|afuvuazu|ahabaja|ahavaza|ahvazi|ahwaz|akvacu|alahwaz
+144484	Ahram		28.8826	51.2746	PPLA2	IR	22	15198	63	Asia/Tehran	Ahrom|ahrm
+144616	Ahar		38.4774	47.0699	PPLA2	IR	33	100641	1336	Asia/Tehran	Aher|Akhar|Eher|a ha er|ahaleu|ahara|ahr
+144696	Aghajari		30.7006	49.8315	PPL	IR	15	21785	151	Asia/Tehran	AKW|Agha Jari|Aqa Jari|aghajary
+144794	Ābyek	Abyek	36.06667	50.55	PPL	IR	34	55128	1454	Asia/Tehran	Abiak|abyik
+144795	Ābyek	Abyek	36.03993	50.53101	PPLA2	IR	38	60107	1258	Asia/Tehran	Abiak|Abiak Sarai|Abyek Sofla|Abyek-e Pa'in|aabyik sufla|abyiki payyn|abyk
+144853	Abū Ḩomeyz̧eh	Abu Homeyzeh	31.52902	48.2202	PPL	IR	15	5506	14	Asia/Tehran	Abr Homeyteh|Abu Hamizeh|Abu Humaidhah|Abu Humaizah|Sadr-e Abu Homeyzeh|abr hmyth|abw hmyzh
+144916	Āb Sard	Ab Sard	35.62293	52.15323	PPLA4	IR	26	10648	1931	Asia/Tehran	Absard|absrd
+145034	Abhar		36.1468	49.218	PPLA2	IR	36	69889	1541	Asia/Tehran	Abkhar|abhr
+145125	Ābī Beyglū	Abi Beyglu	38.28126	48.55092	PPL	IR	32	6515	1319	Asia/Tehran	Ab-e Beyglu|Abeyglu|Abibeglu|aby byglw|abybglw
+145204	‘Abdolābād	'Abdolabad	35.06807	58.79614	PPL	IR	42	5618	975	Asia/Tehran	Abdowlabad|`Abdolabad|`Abdollahabad|`Abdullahabad
+145233	Ābdānān	Abdanan	32.9926	47.4198	PPLA2	IR	10	23946	889	Asia/Tehran	Awdanan|Qal`a Ab-i-Danan|Qal`eh Ab-i-Danan|Qal`eh-ye Ab Danan|Qal`eh-ye Abdaran|a bo da nan|abadanana|abdanan
+145234	Ābdān	Abdan	28.0799	51.76815	PPL	IR	22	6827	38	Asia/Tehran	Abdoon|Abdun|Au Dan|aabdun|abdan|abdwn
+145303	'Abās Ābād	'Abas Abad	36.72769	51.10574	PPLA2	IR	35	13482	-19	Asia/Tehran	Abassabad|Abbasabad|Varaak|Varsak|`Abbasabad
+145372	‘Abbāsābād-e Sardār	'Abbasabad-e Sardar	28.68295	59.07866	PPL	IR	29	5125	597	Asia/Tehran	'Abbasabad
+145407	Ābbar	Abbar	36.92627	48.95832	PPLA2	IR	36	8091	624	Asia/Tehran	Obar|Ubar|ab br
+145427	Abarkūh	Abarkuh	31.1289	53.2824	PPLA2	IR	40	27524	1508	Asia/Tehran	Abar Qu|Abarghoo|Abarku|Abarquh|aabarghu|aabarkw|aabarqwh|abr qw|abrkwh
+145449	Abadeh		31.1608	52.6506	PPLA2	IR	07	59116	2006	Asia/Tehran	Abade|abadh
+145459	Abadan		30.3392	48.3043	PPL	IR	15	231476	6	Asia/Tehran	ABD|Abadana|Abadanas|Abadano|Ampantan|Obodon|a ba dan|abadan|abadana|abadani
+385048	Kalleh Bast		36.64067	52.62922	PPL	IR	35	7889	-14	Asia/Tehran	Kaleh Bast|klh bst
+385189	Araţeh	Arateh	36.49093	52.95056	PPL	IR	35	10327	30	Asia/Tehran	Abu Kheyl Arateh|Abu Kheyl-e Arateh|Abuheyl-e Arateh|aabwhili aaratih|abw khil aaratih|abw khyl arth
+386346	Zāgh Marz	Zagh Marz	36.80457	53.30256	PPL	IR	35	5932	-19	Asia/Tehran	Zagamarz|zagh mrz|zgmrz
+388686	Şūfīān	Sufian	38.2775	45.9806	PPL	IR	33	9963	1386	Asia/Tehran	Soofian|Sowfyan|Sufiyan|sufyan|swfyan
+389875	Āsmānābād	Asmanabad	33.8531	46.4613	PPLA3	IR	10	6280	1216	Asia/Tehran	asman abad
+400751	Pareh Sar		37.60041	49.07127	PPL	IR	08	8016	22	Asia/Tehran	Bazar Pareh Sar|prh sr
+400756	Parandak		35.36183	50.68209	PPL	IR	34	6886	1189	Asia/Tehran	Rahimabad|Rahimabad-e Parandak|prndk|rhym abad|rhym abad prndk
+400771	Moḩammad Shahr	Mohammad Shahr	35.763	50.9171	PPL	IR	44	119418	1238	Asia/Tehran	Mohammadabad|Mokhammad Shakhr|mhmd abad|mhmd shhr
+400773	Garmdarreh		35.74803	51.06865	PPL	IR	44	22726	1218	Asia/Tehran	Garm Darreh|Garmdarreh-ye Pa'in|grmdrh|grmdrh payyn
+400791	Aḥmad Ābād Mostūfī	Ahmad Abad Mostufi	35.63957	51.21273	PPL	IR	26	14077	1118	Asia/Tehran	Shahrak-e Ahmadabad-e Mostowfi|shhrk ahmd abad mstwfy
+400809	Bāqershahr	Baqershahr	35.53164	51.4048	PPL	IR	26	65388	1023	Asia/Tehran	Baqerabad|Baqerabad-e Baqerof|baqir abad|baqirabadi baqiruf|baqr abad baqraf|baqrshhr
+400833	Qīāmdasht	Qiamdasht	35.5237	51.6505	PPL	IR	26	36446	1033	Asia/Tehran	Qiam Dasht|Shahin Dasht|Shahin Shahr|Shahrak-e Qiamdasht|qyam dsht|shahyn dasht|shahyn shahr|shhrk qyam dsht|shhrk qyamdsht
+401118	Showţ	Showt	39.2192	44.77	PPLA2	IR	01	25381	994	Asia/Tehran	Shot|Shut|shut|shwt
+401202	Pāsārgād	Pasargad	30.20194	53.18	PPL	IR	07	29825	1851	Asia/Tehran	
+401208	Tāzeh Shahr	Tazeh Shahr	38.1757	44.6921	PPL	IR	01	8629	1442	Asia/Tehran	tazh shhr
+403126	Shahrak-e Pābedānā	Shahrak-e Pabedana	31.13444	56.39806	PPL	IR	29	6503	2117	Asia/Tehran	Kian Shahr|Kiyan Shar
+403529	Golbāf	Golbaf	29.885	57.7305	PPL	IR	29	9205	1756	Asia/Tehran	Gowg|Gowk|Guk|glbaf
+403656	Ārdaḵān	Ardakan	30.25961	51.98491	PPLA2	IR	07	14633	2235	Asia/Tehran	Sepidan|ardkan|spydan
+403707	Arvand Kenār	Arvand Kenar	29.97775	48.51777	PPL	IR	15	11173	11	Asia/Tehran	
+404434	Shahrak-e Qamşar	Shahrak-e Qamsar	35.5085	51.4024	PPL	IR	26	5717	1006	Asia/Tehran	Qamsar|qmsr|shhrk qmsr
+404509	Shahrak-e Shāţarreh	Shahrak-e Shatarreh	35.5879	51.2872	PPL	IR	26	7150	1082	Asia/Tehran	Shah Tarreh|Shatareh|shah trh|shatarih|shhrk shatrh
+404592	Vaḩīdīyeh	Vahidiyeh	35.71445	51.47086	PPL	IR	26	33249	1244	Asia/Tehran	Dusha|Vahidieh|Vahidiyeh Gharbi|Vahidiyyeh|dwsha|wahydyyih|whydyh|whydyh ghrby
+404840	Mehrābād	Mehrabad	35.7054	51.9134	PPL	IR	26	5278	1745	Asia/Tehran	Mehrahad|mhr abad|mihrahad
+405225	Sa‘īdābād	Sa'idabad	35.7338	51.7014	PPL	IR	26	7200	1475	Asia/Tehran	Sa'idabad-e Jajrud|Sa`idabad
+405254	Eslāmābād	Eslamabad	35.56047	51.51884	PPL	IR	26	9999	1026	Asia/Tehran	Ashrafabad|aashraf abad|aslam abad
+405265	Qal‘eh Now Khāleseh	Qal'eh Now Khaleseh	35.5125	51.5154	PPL	IR	26	5352	1002	Asia/Tehran	Qal`eh Now|Qal`eh Now-e Ghar|Qal`eh Now-e Khaleseh|Qal`eh-ye Nowghar
+406165	Gahrū	Gahru	32.00319	50.88537	PPL	IR	03	6263	2105	Asia/Tehran	Kahru|ghrw
+406425	Bent		26.29317	59.51825	PPL	IR	04	5822	392	Asia/Tehran	Bint|bnt
+406447	Raẕīābād-e Bālā	Raziabad-e Bala	35.6843	51.0715	PPL	IR	26	5111	1172	Asia/Tehran	Raziabad|Raziabad Bala|rdy abad|rdy abad bala
+406460	Razkān	Razkan	35.6259	51.1005	PPL	IR	26	5460	1116	Asia/Tehran	Qal`eh-ye Razakan|Zarkan|rzkan|zrkan
+406462	Nasir Abaad		35.6102	51.1611	PPL	IR	26	28644	1099	Asia/Tehran	Nasirabad|Nasirabad-e Bader|nasyrabadi badir|nsyr abad
+406472	Shāhedshahr	Shahedshahr	35.5729	51.085	PPL	IR	26	25544	1091	Asia/Tehran	`Aliabad|`Aliabad-e Derazeh|`Aliabad-e Shahidabad|shahdshhr
+406476	Yūsefābād	Yusefabad	35.5813	51.052	PPL	IR	26	5308	1101	Asia/Tehran	Yusefabad-e Seyrafi|ywsf abad|ywsf abad syrfy|ywsifabadi sirafy
+406487	Ovrīn	Ovrin	35.5477	51.1282	PPL	IR	26	17577	1072	Asia/Tehran	Avarin|Orin|auryn|awryn
+406491	Meymanatābād	Meymanatabad	35.499	51.162	PPL	IR	26	5821	1033	Asia/Tehran	Meymunabad|mymnt abad|mymwn abad
+406993	Eqbālīyeh	Eqbaliyeh	35.3022	51.5358	PPL	IR	26	36709	879	Asia/Tehran	aqbalyh
+417472	Shāhīn Shahr	Shahin Shahr	32.85788	51.5529	PPLA2	IR	28	173329	1591	Asia/Tehran	Shakhinshekhr|shahyn shhr
+418416	Zāzerān	Zazeran	32.60368	51.49825	PPL	IR	28	7962	1604	Asia/Tehran	zazran
+418418	Zarrīn Shahr	Zarrin Shahr	32.39057	51.37654	PPLA2	IR	28	55817	1705	Asia/Tehran	Qal`eh Riz|Riz|Riz-e Lanjan|zryn shhr
+418444	Varnāmkhvāst	Varnamkhvast	32.3564	51.3787	PPL	IR	28	18700	1702	Asia/Tehran	Varnam Khavast|Varnamkhast|wrnamkhwast
+418446	Tīrān	Tiran	32.70328	51.15381	PPLA2	IR	28	21703	1839	Asia/Tehran	Tehran|Tihran|Tirun|tyran
+418463	Sīn	Sin	32.85339	51.65636	PPL	IR	28	5495	1581	Asia/Tehran	syn
+418484	Shāhpūrābād	Shahpurabad	32.84343	51.74323	PPL	IR	28	5915	1569	Asia/Tehran	Shapurabad|shahpwr abad
+418500	Sefīd Dasht	Sefid Dasht	32.13244	51.18226	PPL	IR	03	5471	2138	Asia/Tehran	Safid Dasht|sfyd dsht
+418503	Sedeh Lanjān	Sedeh Lanjan	32.37872	51.31601	PPL	IR	28	19101	1709	Asia/Tehran	Sedeh|sdh|sdh lnjan
+418512	Bahārān Shahr	Baharan Shahr	32.51216	51.54243	PPL	IR	28	11284	1619	Asia/Tehran	Sahlavan|Sahlevan|bharan shhr|mhlh shlwan|shlwan
+418513	Sagzī	Sagzi	32.6907	52.1243	PPL	IR	28	5063	1533	Asia/Tehran	Saghzi|Sajzi|Segzi|Sejzi|sgzy|sjzy
+418521	Rehnān	Rehnan	32.68325	51.60158	PPLX	IR	28	49143	1583	Asia/Tehran	Rahnan|Renan|Rohanan|Rohnan|rhnan|rnan
+418533	Shahreẕā	Shahreza	32.00877	51.86407	PPLA2	IR	28	134952	1822	Asia/Tehran	Qomisheh|Qomsheh|Qowmsheh|Qumisheh|Shahriza|Shekhreza|qmshh|shhrda
+418556	Goldasht		32.62837	51.43926	PPL	IR	28	25235	1620	Asia/Tehran	Qal`eh Shah|Qal`eh-ye Shah|gldsht
+418569	Qahjāvarestān	Qahjavarestan	32.70247	51.83882	PPL	IR	28	9712	1555	Asia/Tehran	Qahjavarestaq|Qahjaverestan|Qahjawaristan|qhjawrstan
+418571	Qahderījān	Qahderijan	32.5773	51.45367	PPL	IR	28	29392	1615	Asia/Tehran	Kedargun|Qadrijan|Qadrja|qhdryjan
+418575	Pīr Bakrān	Pir Bakran	32.46786	51.55969	PPL	IR	28	13469	1616	Asia/Tehran	Pir Baqeran|pyr bkran
+418593	Imanshahr		32.47352	51.47704	PPL	IR	28	14633	1618	Asia/Tehran	Iman Shahr|Oshtorjan|ashtrjan|ayman shhr
+418603	Naşrābād	Nasrabad	32.2795	52.0632	PPL	IR	28	6425	1611	Asia/Tehran	Givan|Naserabad|Nasirabad|nasir abad|nasyr abad|nsr abad
+418606	Najafābād	Najafabad	32.63464	51.36525	PPLA2	IR	28	235281	1648	Asia/Tehran	Nadzhafabad|Nejafabad|njf abad
+418625	Mobārakeh	Mobarakeh	32.34612	51.50205	PPLA2	IR	28	69449	1669	Asia/Tehran	Mubarakeh|mbarkh
+418678	Kūshk	Kushk	32.64219	51.49955	PPL	IR	28	13248	1606	Asia/Tehran	kwshk
+418681	Kūhpāyeh	Kuhpayeh	32.71511	52.43892	PPL	IR	28	5518	1796	Asia/Tehran	Kuh Pa|Qohpayeh|kwhpayh
+418689	Komeshcheh		32.9054	51.8098	PPL	IR	28	5100	1580	Asia/Tehran	Gomeshecheh|Gomsheh|Komshehcheh|Kumsheh|Qomsheh|Qumisheh|kmshchh
+418699	Khowrzūq	Khowrzuq	32.778	51.64685	PPL	IR	28	29154	1572	Asia/Tehran	Khorzuq|Khowrzug|Khurzuq|Khuzuq|Khvor Zowq|Khvorzuq|khwrzwq
+418710	Khomeynī Shahr	Khomeyni Shahr	32.6856	51.53609	PPLA2	IR	28	277334	1595	Asia/Tehran	Homayoon Shahr|Homayunshahr|Khomejnishekhr|Khomeynishahr|Mehrbin|Sedeh|Three Castles|khmyny shhr|mhrbyn|sdh
+418723	Kelīshād va Sūdarjān	Kelishad va Sudarjan	32.55118	51.52758	PPL	IR	28	25635	1612	Asia/Tehran	Baba `Abdollah|Gulshad|Kalushad|Kelishad|Kelishad-e Sofla|klyshad|klyshad w swdrjan
+418737	Kahrīz Sang	Kahriz Sang	32.62716	51.48164	PPL	IR	28	10442	1612	Asia/Tehran	`Aliabad-e Kahriz Sang|khryz sng
+418744	Jūjīl	Jujil	32.56571	51.48512	PPL	IR	28	6327	1611	Asia/Tehran	jwjyl
+418748	Jowzdān	Jowzdan	32.55605	51.37297	PPL	IR	28	6998	1628	Asia/Tehran	Jazun|Juzdan|jwzdan
+418820	Ḩabībābād	Habibabad	32.83057	51.77633	PPL	IR	28	9491	1560	Asia/Tehran	Habbad|hbyb abad
+418824	Gorgāb	Gorgab	32.86591	51.59732	PPL	IR	28	9690	1591	Asia/Tehran	Gurgab|Gurgab Karimabad|grgab
+418830	Gaz-e Borkhar		32.80482	51.62087	PPL	IR	28	24433	1581	Asia/Tehran	Gaz|Jaz|gz
+418834	Karkevand		32.34244	51.44584	PPL	IR	28	7058	1666	Asia/Tehran	Garkevand|krkwnd
+418838	Fūlād Shahr	Fulad Shahr	32.48664	51.39673	PPL	IR	28	88426	1660	Asia/Tehran	Arya Shahr|Pulad Shahr|fwlad shhr
+418850	Farādonbeh	Faradonbeh	32.0084	51.2121	PPL	IR	03	13317	2169	Asia/Tehran	Fara Dumbeh|Faradombeh|Farah Dombeh|Para Donbeh|fradnbh
+418851	Falāvarjān	Falavarjan	32.5553	51.50973	PPLA2	IR	28	37704	1609	Asia/Tehran	Falavar Jan|Felavarjan|Mollavarjan|Pol-e Vargan|Pol-e Varqan|Polavarjan|Pul-i-Vargan|flawrjan|mlawrjan
+418863	Isfahan		32.65246	51.67462	PPLA	IR	28	1547164	1578	Asia/Tehran	Aspadana|Dakbayan sa Esfahan|Esfahan|Esfahano|Esfehan|Espahan|Gabai|Gay|IFN|Isbahan|Isfachan|Isfahana|Isfahanas|Isfahanum|Isfahon|Isfakhan|Isfehan|Ispahan|Iszfahan|Kota Isfahan|Spahan|Yahudiya|Yspyhan|al-Yahudiya|asfhan|aysfahan|esaphahana|esufahan|icupakan|isafahana|iseupahan|isfahana|isphahana|xis fa han|yi si fa han
+418868	Dowlatābād	Dowlatabad	32.79978	51.69553	PPLA2	IR	28	33607	1569	Asia/Tehran	Daulatabad|dwlt abad
+418875	Dīzīcheh	Dizicheh	32.38753	51.51022	PPLA4	IR	28	18935	1645	Asia/Tehran	Dizan|Dizi|dyzychh
+418886	Dastgerd		32.80208	51.66361	PPL	IR	28	17775	1573	Asia/Tehran	Dastgird|Dastjerd|dstgrd
+418896	Dorcheh Pīāz	Dorcheh Piaz	32.61528	51.55556	PPL	IR	28	37462	1599	Asia/Tehran	Darcheh Piaz|Dorcheh Peyaz
+418905	Charmahīn	Charmahin	32.33892	51.19474	PPL	IR	28	13732	1798	Asia/Tehran	Cher Mahin|Qal`eh Charmi|chrmhyn
+418911	Chamgordān	Chamgordan	32.39333	51.33943	PPL	IR	28	15574	1717	Asia/Tehran	Cham Gordan|Cham-e Gordan|Cham-e Gordun|Chamagurdan|Chamgardan|chmgrdan
+418943	Bahārestān	Baharestan	32.48814	51.77312	PPL	IR	28	106433	1562	Asia/Tehran	Bahristan|Bekharestan|bharstan
+418949	Bāgh-e Bahādorān	Bagh-e Bahadoran	32.3773	51.1883	PPL	IR	28	10279	1771	Asia/Tehran	Bagh Badaran|Bagh-e Baderan|Bagh-e Bahaderan|Bahadoran|bagh bhadran
+418950	Abrīsham	Abrisham	32.55613	51.57325	PPL	IR	28	20000	1608	Asia/Tehran	Bagh Abrisham|Bagh-e Abrisham|abryshm|bagh abryshm
+418957	Aşgharābād	Asgharabad	32.65236	51.48042	PPL	IR	28	6876	1613	Asia/Tehran	asghr abad
+443190	Badalābād	Badalabad	38.5734	44.9251	PPL	IR	01	9256	1168	Asia/Tehran	badal abad|bdl abad
+449504	Eslamshahr		35.55222	51.23504	PPLA2	IR	26	450000	1063	Asia/Tehran	Eslamchahr|Eslamsaher|Eslamschahr|Islamshekhr|Shadshahr|aslamshhr
+1113217	Zābol	Zabol	31.0306	61.4949	PPLA2	IR	04	121989	483	Asia/Tehran	ACZ|Zabol'|zabl
+1114091	Moḩammadī	Mohammadi	27.3167	62.3796	PPL	IR	04	5606	1136	Asia/Tehran	Dashtak|Dashtuk|Deh-e Mohammadi|Mohammadi Deh|Muhammadi|Poshtak|Poshtok|dh mhmdy|dshtk|dshtwk|mhmdy
+1159301	Zahedan		29.4963	60.8629	PPLA	IR	04	551980	1380	Asia/Tehran	Dowzdab|Duzdab|Duzdap|ZAH|Zahedan-e (Yek)|Zahedanas|Zahedano|Zahidan|Zaidan|Zakhedan|cakitan|jahedan|jahedana|zahdan|zahedan|zahedana|zahedani|zha hei dan
+1159302	Zehak		30.894	61.6804	PPLA2	IR	04	14324	496	Asia/Tehran	Deh-e Zahak|Zahak|zhk
+1159306	Mehrestān	Mehrestan	27.131	61.67445	PPLA2	IR	04	12245	1274	Asia/Tehran	Magas|Qal`eh-ye Zaboli|Zaboli|mhrstan|zably
+1159362	Torbat-e Jām	Torbat-e Jam	35.244	60.6225	PPLA2	IR	42	100449	908	Asia/Tehran	Torbat-e Sheykh Jam|Turbat-i-Shaikh Jam|trbt jam
+1159368	Ţīs	Tis	25.3569	60.6209	PPL	IR	04	6348	10	Asia/Tehran	Tiz|Tiz Post|tys
+1159384	Tāybād	Taybad	34.74	60.7756	PPLA2	IR	42	37513	811	Asia/Tehran	Taiabad|Tayebad|Tayebat|Tayyebat|taybad
+1159713	Sarāvān	Saravan	27.37089	62.33096	PPLA2	IR	04	60014	1177	Asia/Tehran	srawan
+1159716	Sarakhs		36.5449	61.1577	PPLA2	IR	42	46499	276	Asia/Tehran	CKT|Sarahs|Serakhs|srkhs
+1159729	Sangān	Sangan	34.39851	60.25798	PPLA3	IR	42	12443	867	Asia/Tehran	Sangan Pa'in|Sangan-e Pa'in|Sangun-e Pa'in|Sangun-i-Pain|sngan
+1159836	Rāsak	Rasak	26.23682	61.39901	PPLA2	IR	04	10115	405	Asia/Tehran	Rask|Razk|rask
+1159877	Qaşr-e Qand	Qasr-e Qand	26.24833	60.7525	PPL	IR	04	37722	503	Asia/Tehran	Barqan|Borgan|Qasr Qand|Qasr-e-Qand
+1159975	Pīshīn	Pishin	26.07937	61.75403	PPL	IR	04	16011	225	Asia/Tehran	pyshyn
+1160088	Nūkābād	Nukabad	28.5397	60.7595	PPLA2	IR	04	5261	1647	Asia/Tehran	Nok Abad|nwk abad
+1160110	Nīkshahr	Nikshahr	26.2258	60.2143	PPLA2	IR	04	17000	466	Asia/Tehran	Geh|Keh|Nik|nykshhr
+1160120	Nehbandān	Nehbandan	31.54185	60.03648	PPLA2	IR	41	18304	1187	Asia/Tehran	Nah|Neh|nhbndan
+1160121	Negūr	Negur	25.38882	61.13834	PPL	IR	04	5670	29	Asia/Tehran	Ni Kor|Nigor|Nigvar|ngwr
+1160133	Naşrābād	Nasrabad	35.41798	60.31619	PPL	IR	42	7460	1088	Asia/Tehran	Nosratabad|Nusratabad|nsrabad
+1160245	Mohammadān	Mohammadan	27.20015	60.55988	PPL	IR	04	10302	536	Asia/Tehran	Mohammad Abad Bampoor|Mohammadabad|mhmd abad
+1160258	Mīrjāveh	Mirjaveh	29.0148	61.44959	PPLA2	IR	04	9359	852	Asia/Tehran	Mirjawa|myrjawh
+1160301	Mashhad Rīzeh	Mashhad Rizeh	34.7922	60.505	PPL	IR	42	10105	1116	Asia/Tehran	Mashad-i-Riza|Meshed-i-Riza|mshhd ryzh
+1160500	Konārak	Konarak	25.3604	60.3995	PPLA2	IR	04	43258	6	Asia/Tehran	Kenarak|Kumarak|Kunarak|Kunark|knark
+1160544	Khvāf	Khvaf	34.57232	60.14404	PPLA2	IR	42	33189	970	Asia/Tehran	Khaf|Qasabeh-ye Rud|Rud|Rui Khaf|Ruy|khwaf
+1160571	Khāsh	Khash	28.22107	61.21582	PPLA2	IR	04	69603	1413	Asia/Tehran	Kavash|Kwash|Vasht|khash
+1160907	Jālq	Jalq	27.60287	62.71023	PPL	IR	04	18098	840	Asia/Tehran	Jalaq|Jaleq|Jalk|Kashan|Khooshab|Khushab|Khvoshab|khwshab
+1160939	Iranshahr		27.20245	60.68476	PPLA2	IR	04	131232	566	Asia/Tehran	Fahrej|Fehruj|IHR|Iranshekhr|Qal`eh-ye Naseri|ayranshhr
+1161297	Dūst Moḩammad Khān	Dust Mohammad Khan	31.1447	61.7925	PPLA2	IR	04	6621	483	Asia/Tehran	dwst mhmd|dwst mhmd khan
+1161567	Chāh-e Jamāl	Chah-e Jamal	27.23986	60.69415	PPL	IR	04	8144	602	Asia/Tehran	chah jmal
+1161681	Bazmān	Bazman	27.85637	60.18059	PPL	IR	04	5192	964	Asia/Tehran	bzman
+1161724	Chabahar		25.2919	60.643	PPLA2	IR	04	47287	18	Asia/Tehran	Cabahar|Cahbahar|Chabakhar|Chah Bahar|Chakhbekhar|Czabahar|Tschahbahar|ZBR|bndr chabhar|cabahara|chabhar|chah bhar|qia he ba ha er|tshabhar
+1161735	Bampūr	Bampur	27.19439	60.45594	PPL	IR	04	12217	518	Asia/Tehran	Bampoor|bmpwr
+6640345	Daghāgheleh	Daghagheleh	31.3889	48.68882	PPL	IR	15	5116	21	Asia/Tehran	Dagheleh|Daqaqeleh|dghaghlh
+6648094	Shahrak-e Madanī	Shahrak-e Madani	30.54736	49.2593	PPL	IR	15	6089	7	Asia/Tehran	Shahrak-e Ayatollah Madani|Shahrak-e Shahid Madani|shhrk ayt allh mdny|shhrk mdny|shhrk shhyd mdny
+6648117	Chamrān	Chamran	30.70838	49.16266	PPL	IR	15	33505	16	Asia/Tehran	Shahrak-e Shahid Chamran|shhrk shhyd chmran
+6648621	Sheybān	Sheyban	31.40794	48.7946	PPL	IR	15	36374	23	Asia/Tehran	shyban
+6650432	Eslāmābād	Eslamabad	27.3836	57.1619	PPLA4	IR	11	5618	185	Asia/Tehran	aslam abad
+6651758	Vaḩdattīyeh	Vahdattiyeh	29.48431	51.2306	PPL	IR	22	11222	107	Asia/Tehran	Vahdatiyeh|whdtyh
+6653052	Shahr-e Ṣadrā	Shahr-e Sadra	29.79972	52.50215	PPL	IR	07	122226	1839	Asia/Tehran	Sadra|Shahre Jadide Sadra|Shahre sadra|Shakhrak-eh-Shedra|sdra shyraz|shhr jdyd sdra|shhr sdra
+6657205	Fardīs	Fardis	35.7555	50.9967	PPL	IR	26	181174	1272	Asia/Tehran	frdys
+6657461	Māmūnīyeh	Mamuniyeh	35.30454	50.49934	PPLA2	IR	34	21814	1258	Asia/Tehran	mamwnyh
+6659672	Parand		35.47195	50.97547	PPL	IR	26	97464	1113	Asia/Tehran	Mahal-e Ehdas-e Shahrak-e Maskuni-ye Parand|Shahr-e Jadid-e Parand|mhl ahdath shhrk mskwny prnd|shhr jdyd prnd
+6659743	Majlesī	Majlesi	32.19891	51.5	PPL	IR	28	9363	1804	Asia/Tehran	Shahr-e Majlesi|mjlsy|shhr jdyd mjlsy|shhr mjlsy
+6659958	Bīdestān	Bidestan	36.23097	50.12362	PPL	IR	38	18060	1291	Asia/Tehran	bydstan
+6659981	Moḩammadīyeh	Mohammadiyeh	36.22374	50.18247	PPL	IR	38	90513	1321	Asia/Tehran	Shahrak-e Mohammadiyeh|Zibashahr|mhmdyh|shhrk mhmdyh|zybashhr
+6663569	Shahrak-e Pardīsān	Shahrak-e Pardisan	34.55734	50.80201	PPL	IR	39	100000	1005	Asia/Tehran	Shahrak-e Elahiyeh|Shakhrak-E Pardisan|shhrk alhyh|shhrk prdysan
+6672633	Şabbāshahr	Sabbashahr	35.58026	51.11392	PPL	IR	26	53971	1090	Asia/Tehran	Qasemabad|qasm abad|sbashhr
+6672634	Nasīm Shahr	Nasim Shahr	35.56504	51.16332	PPLX	IR	26	200393	1072	Asia/Tehran	Akbarabad|Nasimshakhr|akbr abad|nsym shhr
+6680620	Karūnī	Karuni	29.5362	52.5012	PPL	IR	07	5689	1494	Asia/Tehran	krwny
+6681051	Pardīs	Pardis	35.74687	51.81222	PPLA2	IR	26	114249	1848	Asia/Tehran	Jadid Pardis|Shahr-e Jadid-e Pardis|jdyd prdys|prdys|shhr jdyd prdys
+6686961	Īlkhchī	Ilkhchi	37.9373	45.979	PPLA3	IR	33	16574	1315	Asia/Tehran	aylkhchy
+6686970	Āz̄arshahr	Azarshahr	37.759	45.9783	PPLA2	IR	33	44887	1386	Asia/Tehran	Dehkhvareqan|adhrshhr|dihkhwariqan
+6746932	Mahājerān	Mahajeran	34.05042	49.43498	PPL	IR	34	20346	1919	Asia/Tehran	Mahdudeh-ye Shahr-e Jadid-e Mahajeran|mhajran|mhdwdh shhr jdyd mhajran
+6861211	Kāshān	Kashan	34.00228	51.43879	PPLA2	IR	28	304487	948	Asia/Tehran	Kachan|kashan
+6925362	Jīroft	Jiroft	28.67806	57.74056	PPLA2	IR	29	130429	680	Asia/Tehran	Dzhiroft|JYR|Sabzawaran|Sabzevaran|Sabzevaran-e Jiroft|Sabzvaran|jyrft
+6961608	Kahnūj	Kahnuj	27.94034	57.69983	PPLA2	IR	29	52624	501	Asia/Tehran	khnwj
+6976849	Jannat Shahr		28.65449	54.68495	PPLA3	IR	07	13598	1156	Asia/Tehran	jnt shhr
+7082152	Golbahār	Golbahar	36.56976	59.1904	PPL	IR	42	36877	1205	Asia/Tehran	Sayeban Goli|Shahrak-e Golbahar|sayban gly|shhrk glbhar
+7100777	Mahdishahr		35.71071	53.35394	PPLA2	IR	25	21000	1600	Asia/Tehran	Mehdishahr|Sangsar|mhdyshhr|sngsr
+7102155	Galmūrtī	Galmurti	27.48232	59.44656	PPLA2	IR	04	10292	388	Asia/Tehran	Dalgan|dlgan|glmwrty
+7108455	Shālāsh	Shalash	36.9084	53.92647	PPLQ	IR	35	7384	-29	Asia/Tehran	shalash
+7329764	Moḩammadābād	Mohammadabad	36.89612	54.43163	PPL	IR	37	5192	4	Asia/Tehran	mhmd abad
+7329809	Āq Qalā	Aq Qala	37.0139	54.45504	PPLA2	IR	37	35116	-13	Asia/Tehran	Aq Qal`eh|Pahlavi Dezh|Pahlavi-dej|Pahlevi Diz|aq qla
+7416833	Kūt-e Navāşer	Kut-e Navaser	31.22259	48.66038	PPLX	IR	15	5560	16	Asia/Tehran	Kut on Navaser|kwt alnwasr|kwt nwasr
+7451195	Qā’emīyeh	Qa'emiyeh	29.85176	51.5879	PPL	IR	07	26918	880	Asia/Tehran	Chenar Shahijan|chnar shahyjan|qaymyh
+7465130	Mojtame‘-e Maskūnī-ye Nāmjū	Mojtame'-e Maskuni-ye Namju	35.4723	51.724	PPL	IR	26	22990	1072	Asia/Tehran	Mojtame`-e Maskuni-ye Namju
+7492424	Manz̧arīyeh	Manzariyeh	31.94509	51.87178	PPL	IR	28	7164	1884	Asia/Tehran	`Amrowabad|mnzryh
+7626066	Rūḩābād	Ruhabad	30.80638	56.52093	PPL	IR	29	5708	1646	Asia/Tehran	rwh abad|shah jhan abad
+7637486	Īzad Shahr	Izad Shahr	36.59894	52.12708	PPL	IR	35	7439	-20	Asia/Tehran	Shahrak-e Izad Shahr|shhrk ayzd shhr
+8080737	Shahrak-e ‘Alā’īn	Shahrak-e 'Ala'in	35.58231	51.45559	PPL	IR	26	21594	1048	Asia/Tehran	Shahrak-e `Ala'in|`Ala'in
+8384992	Darvīsheh	Darvisheh	31.24386	48.66603	PPLX	IR	15	11820	15	Asia/Tehran	Darvishabad|Darvishiyeh|drwysh abad|drwyshh|drwyshyh
+8420881	Vaḩīdīyeh	Vahidiyeh	35.60709	51.03457	PPLA3	IR	26	33249	1118	Asia/Tehran	Vahidieh|whydyh
+8421803	Khabarābād	Khabarabad	35.54263	51.14813	PPL	IR	26	17267	1065	Asia/Tehran	Kheyrabad|khbr abad|khyr abad
+8521444	Bandar-e Emam Khomeyni		30.43698	49.10288	PPLA3	IR	15	78353	3	Asia/Tehran	Bandar Imam|Bandar Imam Khomeini|Bandar Jomeiny|Bandar Sahpur|Bandar Shahpur|Bandar-e Chomejni|Bandar-e Homeini|Bandar-e Imam Chomeini|Bandar-e Shahpur|Bandare Chomeinis|Bandare Emm Xomeyni|Bender Imam Humeyni|Bender-Imam-Khomejni|Bender-Khomejni|QBR|bandaleueemamhomeini|bandara-e-imama khumeyani|bndr amam khmyny|bndr shahpwr|bndramam khmyny|huo mei ni gang
+8522943	‘Ālī Shahr	'Ali Shahr	28.93125	51.06571	PPL	IR	22	23178	35	Asia/Tehran	`Ali Shahr
+8535197	Mehestan		35.98907	50.74512	PPL	IR	44	85200	1521	Asia/Tehran	Shahr-e Jadid-e Mehestan|shhr jdyd mhstan
+8717127	Komb-e Morādābād	Komb-e Moradabad	25.284	60.69812	PPL	IR	04	12906	45	Asia/Tehran	Komb Moradabad|Moradabad|Moradabad Komb|kmb mrad abad|mrad abad
+9478811	Pākdasht	Pakdasht	35.47854	51.6834	PPLA2	IR	26	236319	1030	Asia/Tehran	Mamazan|mamazan|pakdsht
+9480732	Boshrūyeh	Boshruyeh	33.86845	57.42885	PPLA2	IR	41	16426	879	Asia/Tehran	Boshruiyeh|Bushruieh|Bushruiyeh|bshrwyh
+9514746	Gīvī	Givi	37.68585	48.34204	PPLA2	IR	32	7101	1360	Asia/Tehran	gywy
+10865375	Andīsheh	Andisheh	35.74708	51.27739	PPLX	IR	26	116062	1333	Asia/Tehran	Andisheh-ye Shomali|Andishekh|Kesht Ejbari|andyshh|andyshh shmaly|ksht ajbary
+10944777	Shahrak-e Ja‘farīyeh	Shahrak-e Ja'fariyeh	35.663	50.997	PPL	IR	26	9452	1161	Asia/Tehran	Shahrak-e Ja`fariyeh
+11980175	Kahrīzak	Kahrizak	35.51718	51.36052	PPL	IR	26	37527	1016	Asia/Tehran	khryzk
+12153294	Ḩoseynābād-e Qorqī	Hoseynabad-e Qorqi	36.39961	59.67709	PPL	IR	42	13644	991	Asia/Tehran	hsyn abad qrqy
+12153299	Qorqī-ye Soflá	Qorqi-ye Sofla	36.39276	59.67332	PPL	IR	42	11952	981	Asia/Tehran	qrqy sfly
+13405749	Nasimshahr		35.56528	51.1583	PPL	IR	26	200393	1064	Asia/Tehran	Nasimshakhr
+13562246	Bāghestān	Baghestan	35.64706	51.13378	PPL	IR	26	83934	1107	Asia/Tehran	
+13590366	Zibashahr		32.38244	51.56779	PPL	IR	28	10200	1666	Asia/Tehran	Khavlanjan|Khulenjan|Khvolenjan|khwlnjan|zybashhr
+13590593	Khalīl Shahr	Khalil Shahr	36.7022	53.64203	PPL	IR	35	11032	44	Asia/Tehran	
+13631338	Sahand		37.95104	46.1103	PPLA2	IR	33	82494	1641	Asia/Tehran	shnd
+13631356	Kuhsar		35.96471	50.79112	PPLA4	IR	26	10940	1405	Asia/Tehran	Chendar|chindar|kwhsar
+13631698	Bavanat		30.48725	53.59348	PPL	IR	07	9776	2258	Asia/Tehran	bwanat
+13645766	Ṣafādasht	Safadasht	35.69244	50.84828	PPL	IR	26	32476	1157	Asia/Tehran	sfadsht
+13664979	Gorjī-ye Soflá	Gorji-ye Sofla	36.35636	59.66004	PPL	IR	42	15163	957	Asia/Tehran	Gorji Pa'in|Gorji Sofla|Gorji-ye Pa'in|grjy payyn|grjy sfly
+13665053	Golsār	Golsar	35.90967	50.77532	PPL	IR	26	13745	1321	Asia/Tehran	glsar
+13665079	Qanavāt	Qanavat	34.61331	51.02563	PPL	IR	39	11667	890	Asia/Tehran	qnwat
+13715519	Ajab Shir Military Garrison		37.49129	45.92604	PPL	IR	33	5423	1325	Asia/Tehran	Padegan 3 'Ajab Shir
+13715521	Kāl Zarkesh	Kal Zarkesh	36.40032	59.50411	PPL	IR	42	6134	1062	Asia/Tehran	kal zrksh
+13715548	Chāh Akramī	Chah Akrami	31.86449	54.40287	PPL	IR	40	10311	1237	Asia/Tehran	chah akrmy

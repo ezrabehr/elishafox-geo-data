@@ -1,0 +1,474 @@
+UA	20501	Катеринопіль	Cherkaska	01	Katerynopilskyi	48.6515	32.2592	1
+UA	20507	Розсохуватка	Cherkaska	01	Katerynopilskyi	48.6515	32.2592	1
+UA	20508	Залізнячка	Cherkaska	01	Katerynopilskyi	48.6515	32.2592	1
+UA	20640	Кримки	Cherkaska	01	Shpolianskyi	48.2555	32.4885	1
+UA	20832	Радиванівка	Cherkaska	01	Kamianskyi	47.7092	32.272	1
+UA	20834	Богданівське	Cherkaska	01	Kamianskyi	47.7092	32.272	1
+UA	20835	Олянине	Cherkaska	01	Kamianskyi	47.7092	32.272	1
+UA	60540	Байраки	Chernivetska	03	Hertsaivskyi	48.6069	32.3369	4
+UA	31074	Веселівка	Khmelnytska	09	Krasylivskyi	48.5643	32.4522	4
+UA	32361	Ходорівці (Ходоровецька сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	48.5154	31.4082	1
+UA	32362	Островчани (Ходоровецька сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	48.5154	31.4082	1
+UA	32363	Княгинин (Ходоровецька сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	48.5154	31.4082	1
+UA	32364	Ластівці (Ластівецька сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	48.5154	31.4082	1
+UA	32366	Руда (Рудянська сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	48.5154	31.4082	1
+UA	32367	Гаврилівці (Рудянська сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	48.5154	31.4082	1
+UA	32368	Цвіклівці (Рудянська сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	48.5154	31.4082	1
+UA	32368	Цвіклівці Другі	Khmelnytska	09	Kamianets-Podilskyi	48.5154	31.4082	1
+UA	25000	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25002	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25004	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25005	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25006	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25009	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25011	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25014	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25015	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25018	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25019	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25019	Сонячне	Kirovohradska	10	Kirovohradskyi	48.4665	32.2877	4
+UA	25020	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25022	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25026	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25030	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	25031	Кропивницький	Kirovohradska	10	Kirovohradska	48.5132	32.2597	4
+UA	26020	Оситняжка	Kirovohradska	10	Novomyrhorodskyi	48.6799	32.192	4
+UA	26030	Йосипівка	Kirovohradska	10	Novomyrhorodskyi	48.5407	31.348	1
+UA	26030	Розлива	Kirovohradska	10	Novomyrhorodskyi	48.5407	31.348	1
+UA	26031	Рівне	Kirovohradska	10	Novomyrhorodskyi	48.2474	31.7543	4
+UA	26032	Кам'янка	Kirovohradska	10	Novomyrhorodskyi	48.5407	31.348	1
+UA	26034	Панчеве	Kirovohradska	10	Novomyrhorodskyi	48.7383	31.8628	4
+UA	26035	Каніж	Kirovohradska	10	Novomyrhorodskyi	48.7214	31.9307	4
+UA	26200	Мала Виска	Kirovohradska	10	Malovyskivskyi	48.6431	31.6366	4
+UA	26227	Новогригорівка	Kirovohradska	10	Malovyskivskyi	48.4964	32.42	4
+UA	26231	Розсохуватка	Kirovohradska	10	Malovyskivskyi	48.5558	32.2314	1
+UA	26232	Злинка	Kirovohradska	10	Malovyskivskyi	48.4852	31.5391	4
+UA	26248	Гаївка	Kirovohradska	10	Malovyskivskyi	48.5073	32.4511	4
+UA	26248	Червона Поляна	Kirovohradska	10	Malovyskivskyi	48.5073	32.4511	3
+UA	26248	Димине	Kirovohradska	10	Malovyskivskyi	48.5073	32.4511	3
+UA	26248	Краснопілка	Kirovohradska	10	Malovyskivskyi	48.5073	32.4511	3
+UA	26300	Гайворон	Kirovohradska	10	Haivoronskyi	48.4692	31.5764	1
+UA	26301	Гайворон	Kirovohradska	10	Haivoronskyi	48.4692	31.5764	1
+UA	26302	Гайворон	Kirovohradska	10	Haivoronskyi	48.4692	31.5764	1
+UA	26303	Садове	Kirovohradska	10	Haivoronskyi	48.4692	31.5764	1
+UA	26324	Покровське	Kirovohradska	10	Haivoronskyi	48.4424	32.4628	4
+UA	26336	Березівка	Kirovohradska	10	Haivoronskyi	48.6082	31.2631	4
+UA	27010	Гаївка	Kirovohradska	10	Dobrovelychkivskyi	48.5073	32.4511	4
+UA	27030	Помічна	Kirovohradska	10	Dobrovelychkivskyi	48.2422	31.4158	4
+UA	27100	Новоукраїнка	Kirovohradska	10	Novoukrainskyi	48.3264	31.5285	4
+UA	27102	Новоукраїнка	Kirovohradska	10	Novoukrainskyi	48.3264	31.5285	4
+UA	27160	Рівне	Kirovohradska	10	Novoukrainskyi	48.2474	31.7543	4
+UA	27161	Рівне	Kirovohradska	10	Novoukrainskyi	48.2474	31.7543	4
+UA	27175	Куликова Балка	Kirovohradska	10	Novoukrainskyi	47.9617	32.0301	1
+UA	27176	В'юнки	Kirovohradska	10	Novoukrainskyi	47.9617	32.0301	1
+UA	27177	Звірівка	Kirovohradska	10	Novoukrainskyi	47.9617	32.0301	1
+UA	27178	Щасливка	Kirovohradska	10	Novoukrainskyi	47.9617	32.0301	1
+UA	27179	Нерубаївка	Kirovohradska	10	Novoukrainskyi	47.9617	32.0301	1
+UA	27233	Бобринка	Kirovohradska	10	Bobrynetskyi	48.0018	31.9878	4
+UA	27246	Береславка	Kirovohradska	10	Bobrynetskyi	47.8927	32.2942	4
+UA	27250	Миколо-Бабанка	Kirovohradska	10	Bobrynetskyi	47.9346	31.8846	4
+UA	27255	Роздолля	Kirovohradska	10	Bobrynetskyi	48.7331	32.2242	4
+UA	27261	Веселівка	Kirovohradska	10	Bobrynetskyi	48.5643	32.4522	4
+UA	27345	Букварка	Kirovohradska	10	Oleksandrivskyi	48.745	32.1849	4
+UA	27345	Роздолля	Kirovohradska	10	Oleksandrivskyi	48.7331	32.2242	4
+UA	27418	Копані	Kirovohradska	10	Znamianskyi	48.7161	32.3849	4
+UA	27423	Топило	Kirovohradska	10	Znamianskyi	48.7361	32.3724	4
+UA	27429	Глибока Балка	Kirovohradska	10	Znamianskyi	48.7013	32.4132	4
+UA	27433	Кучерівка	Kirovohradska	10	Znamianskyi	48.7388	32.422	4
+UA	27434	Нововодяне	Kirovohradska	10	Znamianskyi	48.6375	32.373	4
+UA	27440	Трепівка	Kirovohradska	10	Znamianskyi	48.6893	32.3642	4
+UA	27441	Зелений Гай	Kirovohradska	10	Znamianskyi	48.5845	32.448	4
+UA	27442	Долино-Кам'янка	Kirovohradska	10	Znamianskyi	48.6729	32.3035	4
+UA	27443	Казарня	Kirovohradska	10	Znamianskyi	48.6644	32.4164	4
+UA	27445	Коханівка	Kirovohradska	10	Znamianskyi	48.7085	32.4824	4
+UA	27448	Новополяна	Kirovohradska	10	Znamianskyi	48.6542	32.4943	1
+UA	27449	Мілова Балка	Kirovohradska	10	Znamianskyi	48.6915	32.4647	4
+UA	27458	Барвінівка	Kirovohradska	10	Znamianskyi	48.6325	32.3989	4
+UA	27601	Високі Байраки	Kirovohradska	10	Kirovohradskyi	48.6069	32.3369	4
+UA	27602	Созонівка	Kirovohradska	10	Kirovohradskyi	48.5735	32.3232	4
+UA	27604	Гаївка	Kirovohradska	10	Kirovohradskyi	48.5073	32.4511	4
+UA	27605	Бережинка	Kirovohradska	10	Kirovohradskyi	48.488	32.357	4
+UA	27610	Оситняжка	Kirovohradska	10	Kirovohradskyi	48.6799	32.192	4
+UA	27613	Велика Северинка	Kirovohradska	10	Kirovohradskyi	48.6086	32.225	4
+UA	27615	Новопетрівка	Kirovohradska	10	Kirovohradskyi	48.4582	32.3986	1
+UA	27616	Підгайці	Kirovohradska	10	Kirovohradskyi	48.5928	32.2476	4
+UA	27618	Кандаурове	Kirovohradska	10	Kirovohradskyi	48.6423	32.2567	4
+UA	27625	Макове	Kirovohradska	10	Kirovohradskyi	48.4911	32.3883	4
+UA	27626	Верхівці	Kirovohradska	10	Kirovohradskyi	48.4767	32.383	4
+UA	27627	Демешкове	Kirovohradska	10	Kirovohradskyi	48.4725	32.4881	4
+UA	27632	Грузьке	Kirovohradska	10	Kirovohradskyi	48.1877	32.2103	1
+UA	27633	Овсяниківка	Kirovohradska	10	Kirovohradskyi	48.1877	32.2103	1
+UA	27635	Шостаківка	Kirovohradska	10	Kirovohradskyi	48.516	31.976	4
+UA	27636	Олено-Косогорівка	Kirovohradska	10	Kirovohradskyi	48.1877	32.2103	1
+UA	27637	Неопалимівка	Kirovohradska	10	Kirovohradskyi	48.1877	32.2103	1
+UA	27650	Покровське	Kirovohradska	10	Kirovohradskyi	48.4424	32.4628	4
+UA	27670	Молодецьке	Kirovohradska	10	Kirovohradskyi	48.5768	32.4285	1
+UA	27672	Рожнятівка	Kirovohradska	10	Kirovohradskyi	48.6208	32.3161	4
+UA	27673	Андросове	Kirovohradska	10	Kirovohradskyi	48.5768	32.4285	1
+UA	27674	Червоний Кут	Kirovohradska	10	Kirovohradskyi	48.614	32.2926	4
+UA	27675	Зелений гай	Kirovohradska	10	Kirovohradskyi	48.5845	32.448	4
+UA	27676	Миколаївські Сади	Kirovohradska	10	Kirovohradskyi	48.5768	32.4285	1
+UA	27677	Паращине Поле	Kirovohradska	10	Kirovohradskyi	48.5768	32.4285	1
+UA	27678	Новогригорівка	Kirovohradska	10	Kirovohradskyi	48.4964	32.42	4
+UA	28219	Бережинка	Kirovohradska	10	Novhorodkivskyi	48.488	32.357	4
+UA	28414	Червоновершка	Kirovohradska	10	Kompaniivskyi	48.3216	32.1206	4
+UA	28415	Роздолля	Kirovohradska	10	Kompaniivskyi	48.7331	32.2242	4
+UA	28425	Полтавка	Kirovohradska	10	Kompaniivskyi	48.1644	32.1978	4
+UA	28554	Зелений Гай	Kirovohradska	10	Dolynskyi	48.7051	32.293	4
+UA	08440	Велика Каратуль	Kyivska	12	Pereiaslav-Khmelnytskyi	48.6983	32.3719	1
+UA	08441	Строкова	Kyivska	12	Pereiaslav-Khmelnytskyi	48.6983	32.3719	1
+UA	08443	Виповзки	Kyivska	12	Pereiaslav-Khmelnytskyi	48.6983	32.3719	1
+UA	08444	Дениси	Kyivska	12	Pereiaslav-Khmelnytskyi	48.6983	32.3719	1
+UA	08446	Плескачі	Kyivska	12	Pereiaslav-Khmelnytskyi	48.6983	32.3719	1
+UA	09840	Галайки	Kyivska	12	Tetiivskyi	48.4955	31.6235	1
+UA	09842	Одайпіль	Kyivska	12	Tetiivskyi	48.4955	31.6235	1
+UA	55230	Кінецьпіль	Mykolaivska	16	Pervomaiskyi	48.0128	31.3806	1
+UA	55231	Кам'яний Міст (Кодимська)	Mykolaivska	16	Pervomaiskyi	48.0128	31.3806	1
+UA	55232	Кам'яний Міст (Кам'яномостівська)	Mykolaivska	16	Pervomaiskyi	48.0128	31.3806	1
+UA	55233	Кам'яна Балка	Mykolaivska	16	Pervomaiskyi	48.0128	31.3806	1
+UA	55234	Чаусове	Mykolaivska	16	Pervomaiskyi	48.0128	31.3806	1
+UA	55235	Чаусове Друге (Ленінська)	Mykolaivska	16	Pervomaiskyi	48.0128	31.3806	1
+UA	55236	Підгір'я	Mykolaivska	16	Pervomaiskyi	48.0128	31.3806	1
+UA	55237	Мічуріне (Підгір’ївська)	Mykolaivska	16	Pervomaiskyi	48.0128	31.3806	1
+UA	55239	Новоолександрівка (Тарасівська)	Mykolaivska	16	Pervomaiskyi	48.0128	31.3806	1
+UA	55240	Довга Пристань	Mykolaivska	16	Pervomaiskyi	48.0204	31.8688	1
+UA	55241	Брід (Довгопристанська)	Mykolaivska	16	Pervomaiskyi	48.0204	31.8688	1
+UA	55242	Лукашівка	Mykolaivska	16	Pervomaiskyi	48.0204	31.8688	1
+UA	55245	Єрмолаївка (Лукашівська)	Mykolaivska	16	Pervomaiskyi	48.0204	31.8688	1
+UA	55246	Бандурка (Софіївська с/р)	Mykolaivska	16	Pervomaiskyi	48.0204	31.8688	1
+UA	55247	Бандурка (Тарасівська с/р)	Mykolaivska	16	Pervomaiskyi	48.0204	31.8688	1
+UA	55248	Зелена Левада (Довгопристанська)	Mykolaivska	16	Pervomaiskyi	48.0204	31.8688	1
+UA	55249	Лозуватка (Тарасівська)	Mykolaivska	16	Pervomaiskyi	48.0204	31.8688	1
+UA	55251	Богословка (Софіївська)	Mykolaivska	16	Pervomaiskyi	48.1096	32.4931	1
+UA	55252	Новопавлівка (Лисогірська)	Mykolaivska	16	Pervomaiskyi	48.1096	32.4931	1
+UA	55254	Світоч (Тарасівська)	Mykolaivska	16	Pervomaiskyi	48.1096	32.4931	1
+UA	55255	Шевченко (Тарасівська)	Mykolaivska	16	Pervomaiskyi	48.1096	32.4931	1
+UA	55301	Арбузинка	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	4
+UA	55310	Кавуни (Кавунівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55311	Полянка (Арбузинська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55312	Садове (Садівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55313	Булацелове (Семенівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55314	Виноградний Яр (Садівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55315	Зелена Поляна (Садівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55316	Костянтинівка (Новоселівська с/р)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55317	Новий Ставок (Агрономійська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55318	Новомихайлівка (Садівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55319	Колос Добра (Новоселівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55320	Воєводське (Воєводська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55321	Новогригорівка (Новогригорівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55322	Рябоконеве (Рябоконівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55323	Новокрасне (Новокрасненська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55324	Любоіванівка (Любоіванівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55325	Благодатне (Благодатненська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55326	Остапівка (Семенівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55327	Вишневе (Арбузинська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55329	Шкуратове (Новоселівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55330	Семенівка (Семенівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55332	Іванівка (Іванівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55333	Панкратове (Іванівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55340	Костянтинівка (Костянтинівська с/р)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55347	Бузьке (Констянтинівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55350	Новоселівка (Новоселівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55351	Воля (Новоселівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55352	Мар'янівка (Новоселівська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55353	Агрономія (Агрономійська)	Mykolaivska	16	Arbuzynskyi	47.9097	31.3196	1
+UA	55401	Братське (Братська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55410	Антонове (Братська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55411	Кам'януватка (Братська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55412	Антонопіль (Кривопустоська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55413	Веселий Роздол (Шевченківська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55414	Висока Гора (Братська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55415	Вікторівка (Шевченківська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55416	Воронине (Ганнівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55417	Дарниця (Ганнівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55418	Єгорівка (Миколаївська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55419	Єлизаветівка (Ганнівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55420	Григорівка (Григорівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55421	Зелений Яр (Братська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55422	Кам'янопіль (Кам'яно-Костуватська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55423	Людмилівка (Григорівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55424	Новомар'ївка (Новомар’ївська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55425	Обухівка (Новомар’ївська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55426	Антонівка (Григорівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55427	Красноярка (Миколаївська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55428	Кудрявське (Кривопустоська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55429	Лісове (Миролюбивська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55430	Ганнівка (Ганнівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55431	Макарове (Улянівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55432	Мостове (Ганнівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55433	Мирне (Новоолександрівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55434	Костувате (Костуватське)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55435	Михайлівка (Сергіївська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55436	Михайло-Жукове (Григорівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55437	Надеждівка (Новокостянтинівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55438	Новоолексіївка (Братська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55439	Новопетрівка (Новокостянтинівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55440	Сергіївка (Сергіївська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55441	Новофедорівка (Ганнівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55442	Кам'яно-Костувате (Камяно-Костуватська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55443	Озеринівка (Братська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55444	Миролюбівка (Миролюбівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55445	Орлове Поле (Григорівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55446	П'ятихатки (Кам'яно-Костуватська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55447	Павлодарівка (Миколаївська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55448	Петрівка Друга (Костуватська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55449	Петрівка Перша (Костуватська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55450	Крива Пустош (Кривопустоська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55451	Прищепівка (Кам'яно-Костуватська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55452	Улянівка (Улянівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55453	Соколівка (Улянівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55454	Сергіївське (Сергіївська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55455	Тимофіївка (Григорівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55456	Трудолюбівка (Новокостянтинівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55457	Українець (Петропавлівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55458	Цибульки (Ганнівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55459	Степове (Григорівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55460	Миколаївка (Миколаївська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55461	Юр'ївка (Миролюбивська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55462	Петропавлівка (Петропавлівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55463	Ясна Поляна (Шевченківська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55470	Шевченко (Шевченківська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55472	Іванівка (Іллічівка)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55480	Новоолександрівка (Новоолександрівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55482	Новокостянтинівка (Новокостянтинівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55485	Микільське (Іллічівська)	Mykolaivska	16	Bratskyi	47.8621	31.4887	1
+UA	55501	Єланець (Єланецька)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55508	Братолюбівка (Єланецька)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55510	Ясногородка (Ясногородська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55511	Богодарівка (Маложенівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55512	Бугорок (Ясногородська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55513	Крутоярка (Ясногородська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55514	Велідарівка (Єланецька)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55515	Веселий Поділ (Маложенівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55516	Водяне (Калинівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55517	Гражданка (Ясногородська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55518	Григорівка (Великосербулівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55519	Дружелюбівка (Малоукраїнська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55520	Нововасилівка (Нововасилівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55521	Іванівка (Нововасилівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55522	Кам'янка (Маложенівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55523	Малодворянка (Малодворянська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55524	Ковалівка (Возсіятська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55525	Ольгопіль (Ольгопільська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55527	Михайлівка (Ясногородська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55529	Новоявленка (Ясногородська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55530	Великосербулівка (Великосербулівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55531	Півні (Ясногородська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55533	Нововолодимирівка (Великосербулівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55534	Велика Солона (Куйбишевська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55535	Приют (Малодворянська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55536	Семенівка (Водяно-Лоринська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55537	Уральське (Калинівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55538	Федоро-Михайлівка (Нововасилівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55540	Малоукраїнка (Малоукраїнська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55542	Возсіятське (Возсіятська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55550	Маложенівка (Маложенівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55553	Калинівка (Калинивська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55555	Новоолександрівка (Калинівська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	55560	Водяно-Лорине (Водяно-Лоринська)	Mykolaivska	16	Yelanetskyi	47.8621	31.4887	1
+UA	56203	Березнегувате (Березнегуватська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56209	Березнегувате вокзал (Мурахівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56210	Василівка (Висунська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56211	Велике Артакове (Мурахівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56212	Новоочаків (Новоочаківська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56213	Веселий Кут (Любомирівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56214	Маліївка (Маліївська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56216	Кавказ (Лепетиська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56217	Нововолодимирівка (Нововолодимирівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56218	Калачеве (Березнегуватська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56219	Калинівка (Мурахівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56220	Новоукраїнка (Новоукраїнка)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56222	Маломихайлівське (Березнегуватська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56223	Сергіївка (Сергіївська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56224	Озерівка (Озерівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56225	Новогригорівка (Білокриницька)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56226	Веселе (Лепетиська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56227	Новоросійське (Лепетиська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56228	Новосергіївка (Нововолодимирівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56229	Одрадне (Висунська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56230	Новосевастополь (Новосевастопольська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56231	Добре (Новосевастопольська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56232	Калуга (Калузька)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56233	Новоолександрівка (Озерівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56234	Лепетиха (Лепетиська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56236	Петропавлівка (Новоочаківська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56237	Пришиб (Висунська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56238	Романівка (Федорівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56239	Семенівка (Висунська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56240	Висунськ (Висунська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56241	Соколівка (Калузька)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56242	Тернівка (Мурахівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56243	Мурахівка (Мурахівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56244	Тетянівка (Новосевастопольська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56245	Федорівка (Федорівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56246	Червоний Став (Маліївська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56247	Червоний Яр (Лепетиська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56248	Червонопілля (Березнегуватська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56249	Яковлівка (Любомирівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56250	Любомирівка (Любомирівська)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56254	Біла Криниця (Білокриницька)	Mykolaivska	16	Bereznehuvatskyi	47.6225	32.2193	1
+UA	56301	Врадіївка (Врадіївська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56309	Кумарі (Кумарівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56310	Сирове (Сирівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56311	Біляєве (Новопавлівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56312	Доброжанівка (Доброжанівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56313	Болгарка (Сирівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56314	Богемка (Доброжанівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56315	Новомихайлівське (Жовтнева)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56316	Адамівка (Адамівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56317	Великовеселе (Великовеселівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56318	Захарівка (Іванівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56319	Зимницьке (Краснопільська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56320	Веселий Лан (Краснопільська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56321	Капітанка (Гуляницька)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56322	Федорівка (Краснопільська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56323	Покровське (Покровська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56324	Краснівка (Краснопільська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56325	Йосипівка (Гуляницька)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56326	Краснопіль (Краснопільська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56327	Макієве (Великовеселівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56328	Мала Врадіївка (Жовтнева)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56329	Мар'янівка (Доброжанівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56330	Іванівка (Іванівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56331	Гражданівка (Нововасилівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56332	Нововасилівка (Нововасилівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56333	Михайлівка (Доброжанівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56334	Новогригорівка (Адамівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56335	Новомиколаївське (Доброжанівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56336	Новоолексіївка (Великовеселівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56337	Острогірське (Новопавлівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56338	Тарасівка (Гуляницька)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56339	Ковалівка (Новопавлівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56340	Бобрик (Великовеселівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56341	Новопавлівка (Новопавлівська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56342	Филимонівка (Гуляницька)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56343	Шевченко (Краснопільська)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56344	Юр'ївка (Гуляницька)	Mykolaivska	16	Vradiivskyi	47.6225	32.2193	1
+UA	56401	Доманівка (Доманівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56410	Забари (Доманівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56411	Акмечетські Ставки (Акмечетська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56412	Анетівка (Прибузька)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56413	Антонівка (Маринівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56414	Веселе (Мостівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56415	Щасливка (Щасливська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56416	Виноградний Сад (Богданівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56417	Володимирівка (Щасливська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56418	Кузнецове (Щасливська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56419	Богданівка (Богданівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56420	Воля (Маринівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56421	Горянка (Козубівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56422	Дворянка (Мостівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56423	Довжанка (Маринівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56424	Довженки (Маринівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56425	Маринівка (Маринівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56426	Зброшкове (Доманівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56427	Зелений Гай (Зеленоярська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56428	Івано-Федорівка (Олександрівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56429	Царедарівка (Царедарівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56430	Ізбашівка (Сухобалківська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56431	Казаринське (Доманівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56432	Калинівка (Богданівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56433	Копані (Царедарівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56434	Копи (Володимирівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56435	Петропавлівка (Фрунзенська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56436	Коштове (Зеленоярська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56437	Зелений Яр (Зеленоярська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56438	Бузькі Пороги (Богданівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56439	Вікторівка (Зеленоярська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56440	Богданівське (Зеленоярська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56441	Лідіївка (Сухобалківська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56442	Мар'ївка (Богданівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56443	Цвіткове (Акмечетська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56444	Миколаївка (Мостівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56445	Прибужжя (Прибузька)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56447	Новолікарське (Зеленоярська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56448	Новоселівка (Володимирівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56449	Олександрівка (Володимирівська сільська рада)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56450	Козубівка (Козубівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56451	Новокантакузівка (Козубівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56452	Олександрівка (Олександрівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56453	Олександродар (Фрунзенська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56454	Першотравнівка (Мостівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56455	Володимирівка (Володимирівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56456	Петрівка (Богданівське)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56457	Птиче (Акмечетська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56458	Сила (Фрунзенська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56459	Трудолюбівка (Щасливська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56460	Суха Балка (Сухобалківська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56461	Червона Поляна (Мостівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56462	Іванівка (Сухобалківська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56463	Київ (Богданівське)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56465	Грибоносове (Олександрівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56466	Чернігівка (Мостівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56467	Чорталка (Доманівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56468	Шевченко (Володимирівська сільська рада)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56469	Шевченко (Мостівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56470	Мостове (Мостівське)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56471	Широкі Криниці (Володимирівська)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56472	Щуцьке (Прибузька)	Mykolaivska	16	Domanivskyi	47.6225	32.2193	1
+UA	56500	Вознесенськ	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	4
+UA	56501	Вознесенськ	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	4
+UA	56502	Вознесенськ	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	4
+UA	56503	Вознесенськ	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	4
+UA	56504	Вознесенськ	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	4
+UA	56505	Вознесенськ	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	4
+UA	56507	Вознесенськ	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	4
+UA	56508	Вознесенськ	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	4
+UA	56519	Вознесенськ	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	4
+UA	56520	Таборівка (Таборівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56521	Ракове (Новогригорівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56522	Новогригорівка (Новогригорівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56523	Прибужани (Прибужанівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56524	Андрійчикове (Тімірязєвська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56525	Мартинівське (Прибужанівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56526	Бакай (Дмитрівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56527	Василівка (Григорівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56528	Вільний Яр (Трикратівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56529	Веселий Роздол (Олександрівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56530	Олександрівка (Олександрівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56531	Олександрівка (Олександрівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56532	Вокзал (Тімірязєвська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56534	Трикратне (Олександрівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56535	Трикрати (Трикратівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56536	Зоря (Трикратівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56537	Актове (Трикратівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56538	Кам'яна Балка (Тімірязєвська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56539	Криворучка (Прибужанівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56540	Воронівка (05134)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56541	Бузьке (Бузька)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56542	Манне (Новосілківська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56543	Вознесенське (Вознесенська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56544	Малосолоне (Вознесенська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56545	Мартинівське (Прибужанівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56546	Нове (Новосілківська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56547	Новобілоусівка (Дмитрівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56548	Новопристань (Яструбинівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56549	Новоукраїнка (Щербанівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56550	Григорівське (Григорівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56551	Очаківське (Новосілківська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56552	Щербанівське (Мічурінська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56553	Щербані (Щербанівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56554	Шевченко (Щербанівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56555	Троїцьке (Щербанівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56556	Рацинська Дача (Вознесенська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56557	Рюмівське (Дмитрівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56558	Солдатське (Вознесенська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56559	Степове (Вознесенська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56560	Новосілка (Новосілківська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56561	Трудове (Мічурінська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56562	Вільне (Прибужанівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56564	Яструбинове (Яструбинівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56570	Дорошівка (Дорошівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56571	Дмитрівка (Дмитрівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56575	Тімірязєвка (Тімірязєвська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	56576	Білоусівка (Білоусівська)	Mykolaivska	16	Voznesenskyi	47.5649	31.3308	1
+UA	22249	Веселівка	Vinnytska	23	Pohrebyshchenskyi	48.5643	32.4522	4
+UA	23071	Українське	Vinnytska	23	Barskyi	48.5756	31.7576	1
+UA	23073	Шевченка	Vinnytska	23	Barskyi	48.5756	31.7576	1
+UA	23074	Черешневе	Vinnytska	23	Barskyi	48.5756	31.7576	1
+UA	23075	Шершні	Vinnytska	23	Barskyi	48.5756	31.7576	1
+UA	23076	Широке	Vinnytska	23	Barskyi	48.5756	31.7576	1
+UA	23079	Губачівка	Vinnytska	23	Barskyi	48.5756	31.7576	1
+UA	23850	Веселівка	Vinnytska	23	Teplytskyi	48.5643	32.4522	4
+UA	24067	Садова	Vinnytska	23	Mohyliv-Podilskyi	47.9586	31.2591	4
+UA	24825	Новоукраїнка	Vinnytska	23	Chechelnytskyi	48.3264	31.5285	4

@@ -1,0 +1,842 @@
+FR	75000	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75001	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75002	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75003	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75003	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75004	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75004	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75005	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75005	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75006	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75007	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75008	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75009	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75010	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75010	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75011	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75011	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75012	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75012	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75013	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75013	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75014	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75015	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75016	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75017	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75018	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75018	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75019	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75019	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75020	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75020	Paris	Île-de-France	11	Paris	48.8534	2.3488	5
+FR	75122 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75123 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75124 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75125 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75126 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75127 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75128 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75129 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75130 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75131 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75134 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75139 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75140 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75141 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75142 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75144 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75150 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75151 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75152 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75153 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75154 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75155 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75156 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75157 CEDEX 03	Paris 03	Île-de-France	11	Paris	48.8637	2.3615	5
+FR	75161 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75162 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75163 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75164 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75165 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75166 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75167 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75168 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75169 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75170 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75171 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75180 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75181 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75182 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75184 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75186 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75188 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75189 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75191 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75192 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75194 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75195 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75196 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75197 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75198 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75201 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75204 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75205 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75206 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75210 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75211 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75212 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75214 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75221 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75222 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75223 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75224 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75226 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75227 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75228 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75229 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75230 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75231 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75232 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75233 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75234 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75235 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75236 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75237 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75238 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75239 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75240 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75241 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75243 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75244 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75248 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75250 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75252 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75253 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75256 CEDEX 05	Paris 05	Île-de-France	11	Paris	48.8448	2.3471	5
+FR	75460 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75462 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75463 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75464 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75465 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75466 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75467 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75468 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75470 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75471 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75472 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75473 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75474 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75475 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75476 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75477 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75478 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75479 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75480 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75481 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75482 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75483 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75484 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75485 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75486 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75487 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75488 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75490 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75491 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75492 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75493 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75495 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75496 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75497 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75498 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75499 CEDEX 10	Paris 10	Île-de-France	11	Paris	48.8709	2.3561	5
+FR	75521 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75522 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75523 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75524 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75525 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75526 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75527 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75528 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75533 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75534 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75535 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75536 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75537 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75538 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75540 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75541 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75542 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75543 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75544 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75545 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75546 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75547 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75548 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75550 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75551 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75552 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75553 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75554 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75555 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75556 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75557 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75558 CEDEX 11	Paris 11	Île-de-France	11	Paris	48.8574	2.3795	5
+FR	75560 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75561 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75562 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75563 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75564 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75565 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75566 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75567 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75568 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75569 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75570 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75571 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75572 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75573 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75574 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75575 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75576 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75577 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75578 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75579 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75580 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75581 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75582 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75583 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75584 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75585 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75586 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75587 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75588 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75589 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75591 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75592 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75593 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75594 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75595 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75596 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75597 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75598 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75599 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75601 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75602 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75603 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75604 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75605 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75606 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75607 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75608 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75609 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75610 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75611 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75612 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75613 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75614 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75616 CEDEX 12	Paris 12	Île-de-France	11	Paris	48.8412	2.3876	5
+FR	75619 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75621 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75622 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75623 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75624 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75625 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75626 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75627 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75628 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75629 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75630 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75631 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75632 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75633 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75634 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75635 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75636 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75637 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75638 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75639 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75640 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75641 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75642 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75643 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75644 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75646 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75647 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75648 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75649 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75650 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75651 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75652 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75653 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75654 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75655 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75656 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75657 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75658 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75659 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75701 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75702 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75703 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75705 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75706 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75707 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75708 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75709 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75860 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75861 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75862 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75863 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75864 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75865 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75866 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75867 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75868 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75869 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75870 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75871 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75872 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75874 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75875 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75876 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75877 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75878 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75879 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75880 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75881 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75882 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75883 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75884 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75885 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75886 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75887 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75889 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75890 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75891 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75892 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75893 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75894 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75895 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75897 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75898 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75899 CEDEX 18	Paris 18	Île-de-France	11	Paris	48.8925	2.3444	5
+FR	75913 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75914 CEDEX 13	Paris 13	Île-de-France	11	Paris	48.8322	2.3561	5
+FR	75915 CEDEX 04	Paris 04	Île-de-France	11	Paris	48.8601	2.3507	5
+FR	75916 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75917 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75918 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75919 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75920 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75921 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75922 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75923 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75924 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75925 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75926 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75927 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75928 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75929 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75930 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75931 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75932 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75933 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75934 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75935 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75936 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75937 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75938 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75939 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75940 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75941 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75942 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75943 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75944 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75945 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75946 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75947 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75948 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75949 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75950 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75951 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75952 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75953 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75954 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75955 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75956 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75957 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75958 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75959 CEDEX 19	Paris 19	Île-de-France	11	Paris	48.8817	2.3822	5
+FR	75960 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75961 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75962 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75965 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75966 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75967 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75969 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75970 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75971 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75972 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75973 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75974 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75975 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75976 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75977 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75978 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75979 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75980 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75981 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75983 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75984 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75985 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75986 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75987 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75988 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75989 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75990 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	75991 CEDEX 20	Paris 20	Île-de-France	11	Paris	48.8646	2.3984	5
+FR	93100	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93101 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93102 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93103 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93104 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93105 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93106 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93107 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93108 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93110	Rosny-sous-Bois	Île-de-France	11	Seine-Saint-Denis	48.8702	2.4991	5
+FR	93111 CEDEX	Rosny-sous-Bois	Île-de-France	11	Seine-Saint-Denis	48.8702	2.4991	5
+FR	93112 CEDEX	Rosny-sous-Bois	Île-de-France	11	Seine-Saint-Denis	48.8702	2.4991	5
+FR	93114 CEDEX	Rosny-sous-Bois	Île-de-France	11	Seine-Saint-Denis	48.8702	2.4991	5
+FR	93115 CEDEX	Rosny-sous-Bois	Île-de-France	11	Seine-Saint-Denis	48.8702	2.4991	5
+FR	93116 CEDEX	Rosny-sous-Bois	Île-de-France	11	Seine-Saint-Denis	48.8702	2.4991	5
+FR	93117 CEDEX	Rosny-sous-Bois	Île-de-France	11	Seine-Saint-Denis	48.8702	2.4991	5
+FR	93118 CEDEX	Rosny-sous-Bois	Île-de-France	11	Seine-Saint-Denis	48.8702	2.4991	5
+FR	93130	Noisy-le-Sec	Île-de-France	11	Seine-Saint-Denis	48.8915	2.4645	5
+FR	93131 CEDEX	Noisy-le-Sec	Île-de-France	11	Seine-Saint-Denis	48.8915	2.4645	5
+FR	93133 CEDEX	Noisy-le-Sec	Île-de-France	11	Seine-Saint-Denis	48.8915	2.4645	5
+FR	93134 CEDEX	Noisy-le-Sec	Île-de-France	11	Seine-Saint-Denis	48.8915	2.4645	5
+FR	93135 CEDEX	Noisy-le-Sec	Île-de-France	11	Seine-Saint-Denis	48.8915	2.4645	5
+FR	93136 CEDEX	Noisy-le-Sec	Île-de-France	11	Seine-Saint-Denis	48.8915	2.4645	5
+FR	93140	Bondy	Île-de-France	11	Seine-Saint-Denis	48.9018	2.4893	5
+FR	93141 CEDEX	Bondy	Île-de-France	11	Seine-Saint-Denis	48.9018	2.4893	5
+FR	93142 CEDEX	Bondy	Île-de-France	11	Seine-Saint-Denis	48.9018	2.4893	5
+FR	93143 CEDEX	Bondy	Île-de-France	11	Seine-Saint-Denis	48.9018	2.4893	5
+FR	93144 CEDEX	Bondy	Île-de-France	11	Seine-Saint-Denis	48.9018	2.4893	5
+FR	93145 CEDEX	Bondy	Île-de-France	11	Seine-Saint-Denis	48.9018	2.4893	5
+FR	93146 CEDEX	Bondy	Île-de-France	11	Seine-Saint-Denis	48.9018	2.4893	5
+FR	93147 CEDEX	Bondy	Île-de-France	11	Seine-Saint-Denis	48.9018	2.4893	5
+FR	93148 CEDEX	Bondy	Île-de-France	11	Seine-Saint-Denis	48.9018	2.4893	5
+FR	93149 CEDEX	Bondy	Île-de-France	11	Seine-Saint-Denis	48.9018	2.4893	5
+FR	93170	Bagnolet	Île-de-France	11	Seine-Saint-Denis	48.8667	2.4167	5
+FR	93171 CEDEX	Bagnolet	Île-de-France	11	Seine-Saint-Denis	48.8667	2.4167	5
+FR	93172 CEDEX	Bagnolet	Île-de-France	11	Seine-Saint-Denis	48.8667	2.4167	5
+FR	93174 CEDEX	Bagnolet	Île-de-France	11	Seine-Saint-Denis	48.8667	2.4167	5
+FR	93175 CEDEX	Bagnolet	Île-de-France	11	Seine-Saint-Denis	48.8667	2.4167	5
+FR	93176 CEDEX	Bagnolet	Île-de-France	11	Seine-Saint-Denis	48.8667	2.4167	5
+FR	93177 CEDEX	Bagnolet	Île-de-France	11	Seine-Saint-Denis	48.8667	2.4167	5
+FR	93181 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93182 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93183 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93184 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93186 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93187 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93188 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93189 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93230	Romainville	Île-de-France	11	Seine-Saint-Denis	48.8854	2.4348	5
+FR	93231 CEDEX	Romainville	Île-de-France	11	Seine-Saint-Denis	48.8854	2.4348	5
+FR	93233 CEDEX	Romainville	Île-de-France	11	Seine-Saint-Denis	48.8854	2.4348	5
+FR	93235 CEDEX	Romainville	Île-de-France	11	Seine-Saint-Denis	48.8854	2.4348	5
+FR	93260	Les Lilas	Île-de-France	11	Seine-Saint-Denis	48.8799	2.4206	5
+FR	93261 CEDEX	Les Lilas	Île-de-France	11	Seine-Saint-Denis	48.8799	2.4206	5
+FR	93310	Le Pré-Saint-Gervais	Île-de-France	11	Seine-Saint-Denis	48.8855	2.4042	5
+FR	93311 CEDEX	Le Pré-Saint-Gervais	Île-de-France	11	Seine-Saint-Denis	48.8855	2.4042	5
+FR	93315 CEDEX	Le Pré-Saint-Gervais	Île-de-France	11	Seine-Saint-Denis	48.8855	2.4042	5
+FR	93493 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93500	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93501 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93502 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93503 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93504 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93505 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93506 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93507 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93508 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93511 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93512 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93513 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93514 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93515 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93516 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93517 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93518 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93541 CEDEX	Bagnolet	Île-de-France	11	Seine-Saint-Denis	48.8667	2.4167	5
+FR	93544 CEDEX	Bagnolet	Île-de-France	11	Seine-Saint-Denis	48.8667	2.4167	5
+FR	93545 CEDEX	Bagnolet	Île-de-France	11	Seine-Saint-Denis	48.8667	2.4167	5
+FR	93547 CEDEX	Bagnolet	Île-de-France	11	Seine-Saint-Denis	48.8667	2.4167	5
+FR	93554 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93555 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93556 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93558 CEDEX	Montreuil	Île-de-France	11	Seine-Saint-Denis	48.8642	2.4432	5
+FR	93561 CEDEX	Rosny-sous-Bois	Île-de-France	11	Seine-Saint-Denis	48.8702	2.4991	5
+FR	93562 CEDEX	Rosny-sous-Bois	Île-de-France	11	Seine-Saint-Denis	48.8702	2.4991	5
+FR	93563 CEDEX	Rosny-sous-Bois	Île-de-France	11	Seine-Saint-Denis	48.8702	2.4991	5
+FR	93564 CEDEX	Rosny-sous-Bois	Île-de-France	11	Seine-Saint-Denis	48.8702	2.4991	5
+FR	93691 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93692 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93693 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93694 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93695 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93696 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93697 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93698 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93699 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	93761 CEDEX	Pantin	Île-de-France	11	Seine-Saint-Denis	48.8944	2.4093	5
+FR	94000	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94001 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94002 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94003 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94004 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94005 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94006 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94007 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94008 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94009 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94010 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94011 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94012 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94013 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94014 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94015 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94016 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94017 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94018 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94019 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94020 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94021 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94022 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94023 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94024 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94025 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94026 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94027 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94028 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94029 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94030 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94031 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94032 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94033 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94034 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94035 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94036 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94037 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94038 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94039 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94040 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94041 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94042 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94043 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94044 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94045 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94046 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94047 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94048 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94049 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94051 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94052 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94053 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94054 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94055 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94094 CEDEX	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94100	Saint-Maur-des-Fossés	Île-de-France	11	Val-de-Marne	48.7939	2.4932	5
+FR	94101 CEDEX	Saint-Maur-des-Fossés	Île-de-France	11	Val-de-Marne	48.7939	2.4932	5
+FR	94102 CEDEX	Saint-Maur-des-Fossés	Île-de-France	11	Val-de-Marne	48.7939	2.4932	5
+FR	94103 CEDEX	Saint-Maur-des-Fossés	Île-de-France	11	Val-de-Marne	48.7939	2.4932	5
+FR	94104 CEDEX	Saint-Maur-des-Fossés	Île-de-France	11	Val-de-Marne	48.7939	2.4932	5
+FR	94105 CEDEX	Saint-Maur-des-Fossés	Île-de-France	11	Val-de-Marne	48.7939	2.4932	5
+FR	94106 CEDEX	Saint-Maur-des-Fossés	Île-de-France	11	Val-de-Marne	48.7939	2.4932	5
+FR	94107 CEDEX	Saint-Maur-des-Fossés	Île-de-France	11	Val-de-Marne	48.7939	2.4932	5
+FR	94108 CEDEX	Saint-Maur-des-Fossés	Île-de-France	11	Val-de-Marne	48.7939	2.4932	5
+FR	94109 CEDEX	Saint-Maur-des-Fossés	Île-de-France	11	Val-de-Marne	48.7939	2.4932	5
+FR	94120	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94121 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94122 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94123 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94124 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94125 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94126 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94127 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94128 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94129 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94130	Nogent-sur-Marne	Île-de-France	11	Val-de-Marne	48.8367	2.4825	5
+FR	94131 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94132 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94133 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94134 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94135 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94136 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94137 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94138 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94139 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94140	Alfortville	Île-de-France	11	Val-de-Marne	48.8058	2.4204	5
+FR	94141 CEDEX	Alfortville	Île-de-France	11	Val-de-Marne	48.8058	2.4204	5
+FR	94142 CEDEX	Alfortville	Île-de-France	11	Val-de-Marne	48.8058	2.4204	5
+FR	94143 CEDEX	Alfortville	Île-de-France	11	Val-de-Marne	48.8058	2.4204	5
+FR	94144 CEDEX	Alfortville	Île-de-France	11	Val-de-Marne	48.8058	2.4204	5
+FR	94145 CEDEX	Alfortville	Île-de-France	11	Val-de-Marne	48.8058	2.4204	5
+FR	94146 CEDEX	Alfortville	Île-de-France	11	Val-de-Marne	48.8058	2.4204	5
+FR	94147 CEDEX	Alfortville	Île-de-France	11	Val-de-Marne	48.8058	2.4204	5
+FR	94148 CEDEX	Alfortville	Île-de-France	11	Val-de-Marne	48.8058	2.4204	5
+FR	94149 CEDEX	Alfortville	Île-de-France	11	Val-de-Marne	48.8058	2.4204	5
+FR	94158 CEDEX	Chevilly-Larue	Île-de-France	11	Val-de-Marne	48.7648	2.3503	5
+FR	94160	Saint-Mandé	Île-de-France	11	Val-de-Marne	48.8386	2.4158	5
+FR	94161 CEDEX	Saint-Mandé	Île-de-France	11	Val-de-Marne	48.8386	2.4158	5
+FR	94162 CEDEX	Saint-Mandé	Île-de-France	11	Val-de-Marne	48.8386	2.4158	5
+FR	94163 CEDEX	Saint-Mandé	Île-de-France	11	Val-de-Marne	48.8386	2.4158	5
+FR	94164 CEDEX	Saint-Mandé	Île-de-France	11	Val-de-Marne	48.8386	2.4158	5
+FR	94165 CEDEX	Saint-Mandé	Île-de-France	11	Val-de-Marne	48.8386	2.4158	5
+FR	94166 CEDEX	Saint-Mandé	Île-de-France	11	Val-de-Marne	48.8386	2.4158	5
+FR	94169 CEDEX	Saint-Mandé	Île-de-France	11	Val-de-Marne	48.8386	2.4158	5
+FR	94200	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94201 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94202 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94203 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94204 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94205 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94206 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94207 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94208 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94209 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94210	Saint-Maur-des-Fossés	Île-de-France	11	Val-de-Marne	48.7939	2.4932	5
+FR	94220	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94221 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94222 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94223 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94224 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94225 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94226 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94227 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94228 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94229 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94270	Le Kremlin-Bicêtre	Île-de-France	11	Val-de-Marne	48.8147	2.3607	5
+FR	94271 CEDEX	Le Kremlin-Bicêtre	Île-de-France	11	Val-de-Marne	48.8147	2.3607	5
+FR	94272 CEDEX	Le Kremlin-Bicêtre	Île-de-France	11	Val-de-Marne	48.8147	2.3607	5
+FR	94273 CEDEX	Le Kremlin-Bicêtre	Île-de-France	11	Val-de-Marne	48.8147	2.3607	5
+FR	94274 CEDEX	Le Kremlin-Bicêtre	Île-de-France	11	Val-de-Marne	48.8147	2.3607	5
+FR	94275 CEDEX	Le Kremlin-Bicêtre	Île-de-France	11	Val-de-Marne	48.8147	2.3607	5
+FR	94276 CEDEX	Le Kremlin-Bicêtre	Île-de-France	11	Val-de-Marne	48.8147	2.3607	5
+FR	94277 CEDEX	Le Kremlin-Bicêtre	Île-de-France	11	Val-de-Marne	48.8147	2.3607	5
+FR	94278 CEDEX	Le Kremlin-Bicêtre	Île-de-France	11	Val-de-Marne	48.8147	2.3607	5
+FR	94279 CEDEX	Le Kremlin-Bicêtre	Île-de-France	11	Val-de-Marne	48.8147	2.3607	5
+FR	94281 CEDEX	Le Kremlin-Bicêtre	Île-de-France	11	Val-de-Marne	48.8147	2.3607	5
+FR	94300	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94301 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94302 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94303 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94304 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94305 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94306 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94307 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94308 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94309 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94320	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94321 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94322 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94324 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94327 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94340	Joinville-le-Pont	Île-de-France	11	Val-de-Marne	48.8254	2.4746	5
+FR	94341 CEDEX	Joinville-le-Pont	Île-de-France	11	Val-de-Marne	48.8254	2.4746	5
+FR	94342 CEDEX	Joinville-le-Pont	Île-de-France	11	Val-de-Marne	48.8254	2.4746	5
+FR	94343 CEDEX	Joinville-le-Pont	Île-de-France	11	Val-de-Marne	48.8254	2.4746	5
+FR	94344 CEDEX	Joinville-le-Pont	Île-de-France	11	Val-de-Marne	48.8254	2.4746	5
+FR	94345 CEDEX	Joinville-le-Pont	Île-de-France	11	Val-de-Marne	48.8254	2.4746	5
+FR	94349 CEDEX	Joinville-le-Pont	Île-de-France	11	Val-de-Marne	48.8254	2.4746	5
+FR	94380	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94381 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94382 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94383 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94384 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94385 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94386 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94387 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94388 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94389 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94400	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94401 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94402 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94403 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94404 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94405 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94406 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94407 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94408 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94409 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94410	Saint-Maurice	Île-de-France	11	Val-de-Marne	48.8218	2.4272	5
+FR	94411 CEDEX	Saint-Maurice	Île-de-France	11	Val-de-Marne	48.8218	2.4272	5
+FR	94412 CEDEX	Saint-Maurice	Île-de-France	11	Val-de-Marne	48.8218	2.4272	5
+FR	94413 CEDEX	Saint-Maurice	Île-de-France	11	Val-de-Marne	48.8218	2.4272	5
+FR	94414 CEDEX	Saint-Maurice	Île-de-France	11	Val-de-Marne	48.8218	2.4272	5
+FR	94415 CEDEX	Saint-Maurice	Île-de-France	11	Val-de-Marne	48.8218	2.4272	5
+FR	94417 CEDEX	Saint-Maurice	Île-de-France	11	Val-de-Marne	48.8218	2.4272	5
+FR	94419 CEDEX	Saint-Maurice	Île-de-France	11	Val-de-Marne	48.8218	2.4272	5
+FR	94500	Champigny-sur-Marne	Île-de-France	11	Val-de-Marne	48.8164	2.4937	5
+FR	94501 CEDEX	Champigny-sur-Marne	Île-de-France	11	Val-de-Marne	48.8164	2.4937	5
+FR	94502 CEDEX	Champigny-sur-Marne	Île-de-France	11	Val-de-Marne	48.8164	2.4937	5
+FR	94503 CEDEX	Champigny-sur-Marne	Île-de-France	11	Val-de-Marne	48.8164	2.4937	5
+FR	94504 CEDEX	Champigny-sur-Marne	Île-de-France	11	Val-de-Marne	48.8164	2.4937	5
+FR	94505 CEDEX	Champigny-sur-Marne	Île-de-France	11	Val-de-Marne	48.8164	2.4937	5
+FR	94506 CEDEX	Champigny-sur-Marne	Île-de-France	11	Val-de-Marne	48.8164	2.4937	5
+FR	94507 CEDEX	Champigny-sur-Marne	Île-de-France	11	Val-de-Marne	48.8164	2.4937	5
+FR	94508 CEDEX	Champigny-sur-Marne	Île-de-France	11	Val-de-Marne	48.8164	2.4937	5
+FR	94509 CEDEX	Champigny-sur-Marne	Île-de-France	11	Val-de-Marne	48.8164	2.4937	5
+FR	94511 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94517 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94521 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94527 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94531 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94532 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94550	Chevilly-Larue	Île-de-France	11	Val-de-Marne	48.7648	2.3503	5
+FR	94561 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94600	Choisy-le-Roi	Île-de-France	11	Val-de-Marne	48.7685	2.4187	5
+FR	94601 CEDEX	Choisy-le-Roi	Île-de-France	11	Val-de-Marne	48.7685	2.4187	5
+FR	94602 CEDEX	Choisy-le-Roi	Île-de-France	11	Val-de-Marne	48.7685	2.4187	5
+FR	94603 CEDEX	Choisy-le-Roi	Île-de-France	11	Val-de-Marne	48.7685	2.4187	5
+FR	94604 CEDEX	Choisy-le-Roi	Île-de-France	11	Val-de-Marne	48.7685	2.4187	5
+FR	94606 CEDEX	Choisy-le-Roi	Île-de-France	11	Val-de-Marne	48.7685	2.4187	5
+FR	94607 CEDEX	Choisy-le-Roi	Île-de-France	11	Val-de-Marne	48.7685	2.4187	5
+FR	94609 CEDEX	Choisy-le-Roi	Île-de-France	11	Val-de-Marne	48.7685	2.4187	5
+FR	94627 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94651 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94657 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94661 CEDEX	Thiais	Île-de-France	11	Val-de-Marne	48.765	2.3961	5
+FR	94669 CEDEX	Chevilly-Larue	Île-de-France	11	Val-de-Marne	48.7648	2.3503	5
+FR	94671 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94672 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94673 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94674 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94675 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94676 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94677 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94678 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94679 CEDEX	Charenton-le-Pont	Île-de-France	11	Val-de-Marne	48.8221	2.4122	5
+FR	94681 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94682 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94683 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94684 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94685 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94686 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94687 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94688 CEDEX	Vincennes	Île-de-France	11	Val-de-Marne	48.8486	2.4377	5
+FR	94700	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94701 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94702 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94703 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94704 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94706 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94707 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94709 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94710 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94711 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94712 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94713 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94714 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94715 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94719 CEDEX	Maisons-Alfort	Île-de-France	11	Val-de-Marne	48.8117	2.4394	5
+FR	94721 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94722 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94723 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94724 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94725 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94726 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94727 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94728 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94729 CEDEX	Fontenay-sous-Bois	Île-de-France	11	Val-de-Marne	48.8544	2.4827	5
+FR	94731 CEDEX	Nogent-sur-Marne	Île-de-France	11	Val-de-Marne	48.8367	2.4825	5
+FR	94732 CEDEX	Nogent-sur-Marne	Île-de-France	11	Val-de-Marne	48.8367	2.4825	5
+FR	94733 CEDEX	Nogent-sur-Marne	Île-de-France	11	Val-de-Marne	48.8367	2.4825	5
+FR	94734 CEDEX	Nogent-sur-Marne	Île-de-France	11	Val-de-Marne	48.8367	2.4825	5
+FR	94735 CEDEX	Nogent-sur-Marne	Île-de-France	11	Val-de-Marne	48.8367	2.4825	5
+FR	94736 CEDEX	Nogent-sur-Marne	Île-de-France	11	Val-de-Marne	48.8367	2.4825	5
+FR	94737 CEDEX	Nogent-sur-Marne	Île-de-France	11	Val-de-Marne	48.8367	2.4825	5
+FR	94738 CEDEX	Nogent-sur-Marne	Île-de-France	11	Val-de-Marne	48.8367	2.4825	5
+FR	94739 CEDEX	Nogent-sur-Marne	Île-de-France	11	Val-de-Marne	48.8367	2.4825	5
+FR	94761 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94762 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94763 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94764 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94765 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94766 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94767 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94768 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94781 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94782 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94783 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94784 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94785 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94789 CEDEX	Vitry-sur-Seine	Île-de-France	11	Val-de-Marne	48.7872	2.4033	5
+FR	94800	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94801 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94802 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94803 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94804 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94805 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94806 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94807 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94808 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94809 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94811 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94812 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94813 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94814 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94815 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94816 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94817 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94818 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94819 CEDEX	Villejuif	Île-de-France	11	Val-de-Marne	48.7939	2.3599	5
+FR	94851 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94852 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94853 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94854 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94855 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94856 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94857 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94858 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94859 CEDEX	Ivry-sur-Seine	Île-de-France	11	Val-de-Marne	48.8157	2.3849	5
+FR	94861 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94862 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94863 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94864 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94865 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94866 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94867 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94869 CEDEX	Bonneuil-sur-Marne	Île-de-France	11	Val-de-Marne	48.7695	2.4793	5
+FR	94941 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94942 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94945 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94946 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94947 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94948 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94949 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94951 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94952 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94953 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94954 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94955 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94956 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94958 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94959 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94961 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94962 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94963 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94964 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94965 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94966 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94968 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94971 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94972 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94973 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94974 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94975 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94976 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94977 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+FR	94978 CEDEX 9	Créteil	Île-de-France	11	Val-de-Marne	48.7927	2.4657	5
+US	09777	FPO AE				48.8534	2.3488	

@@ -1,0 +1,704 @@
+3192224	Pula		44.86833	13.84806	PPLA2	HR	04	52220	11	Europe/Zagreb	PUY|Pietas Iulia|Pluj|Pola|Poula|Pul|Pulj|Puola|bwla|pu la|pulla|pura|pwla|pwlh
+3195674	Mali Lošinj	Mali Losinj	44.53056	14.46861	PPLA2	HR	12	5561	14	Europe/Zagreb	LSZ|Lusinpicolo|Lusinpikolo|Lussinpiccolo|Lussinum Minus|Mali Loshin'|Mali Losin|Mali-Loshin'|maly lshyny|xiao luo xi ni
+3163830	Granarolo dell'Emilia e Viadagola		44.55327	11.44291	PPLA3	IT	05	5633	26	Europe/Rome	Granarolo
+3163853	Zola Predosa		44.48967	11.21831	PPLA3	IT	05	15965	82	Europe/Rome	Zola
+3163932	Zagarolo		41.84159	12.8154	PPLA3	IT	07	11509	303	Europe/Rome	zagarolo|zagaroro
+3163948	Vomero		40.84282	14.23075	PPLX	IT	04	44791	197	Europe/Rome	Rione Vomero|Vommero|wo mei luo
+3163962	Volterra		43.40251	10.86152	PPLA3	IT	16	6864	531	Europe/Rome	Vol'terra
+3164024	Vitulazio		41.16302	14.21341	PPLA3	IT	04	6550	57	Europe/Rome	
+3164039	Viterbo		42.41937	12.1056	PPLA2	IT	07	47134	326	Europe/Rome	Viterbe|Viterbium|vuiterubo
+3164115	Villa Verucchio		44.0051	12.43575	PPL	IT	05	6576	91	Europe/Rome	La Villa
+3164153	Villaricca		40.92006	14.19339	PPLA3	IT	04	25074	105	Europe/Rome	Villarikka|vuirrarikka
+3164219	Villa Literno		41.00942	14.07612	PPLA3	IT	04	10027	10	Europe/Rome	
+3164342	Vignola		44.48383	11.01096	PPLA3	IT	05	22397	125	Europe/Rome	Viynola
+3164396	Vicopisano		43.69305	10.58359	PPLA3	IT	16	5593	12	Europe/Rome	Vicopis
+3164407	Vico Equense		40.65977	14.43386	PPLA3	IT	04	12820	90	Europe/Rome	
+3164433	Viareggio		43.86693	10.2502	PPLA3	IT	16	62169	2	Europe/Rome	Viaredzhio|Viareggiu|vuiarejjo
+3164440	Viadana		44.93553	10.51898	PPLA3	IT	09	20013	26	Europe/Rome	Viadena
+3164472	Vetralla		42.31787	12.07323	PPLA3	IT	07	11231	300	Europe/Rome	vuetorarra
+3164533	Vernio		44.04755	11.15052	PPLA3	IT	16	5535	303	Europe/Rome	vuerunio
+3164572	Venturina		43.02883	10.60147	PPL	IT	16	9004	11	Europe/Rome	
+3164621	Venafro		41.48275	14.04773	PPLA3	IT	11	9384	222	Europe/Rome	
+3164630	Velletri		41.68573	12.77753	PPLA3	IT	07	52911	332	Europe/Rome	Velitrae|vuerretori
+3164663	Vecchiano-Nodica		43.78334	10.3844	PPLA3	IT	16	6324	3	Europe/Rome	
+3164672	Vasto		42.1115	14.70649	PPLA3	IT	01	41409	144	Europe/Rome	Istonio
+3164778	Valmontone		41.77323	12.91856	PPLA3	IT	07	13001	303	Europe/Rome	vuarumontone
+3164973	Vaiano		43.96792	11.12374	PPLA3	IT	16	8243	150	Europe/Rome	Vaianu|Vajana|Vajano|Varianum|Vayano|baiano|vuaiano|wa yi a nuo|wayanw
+3165035	Urbino		43.72621	12.63633	PPLA3	IT	10	5858	485	Europe/Rome	Urbin|Urbinu|Urvinum Mataurense|urubino
+3165038	Urbania		43.66832	12.52093	PPLA3	IT	10	5499	273	Europe/Rome	
+3165052	Umbertide		43.30341	12.33749	PPLA3	IT	18	11040	247	Europe/Rome	
+3165083	Tuscania		42.41889	11.86846	PPLA3	IT	07	7226	165	Europe/Rome	tousukania
+3165227	Trescine		41.02256	14.62039	PPLA3	IT	04	9509	284	Europe/Rome	
+3165240	Trentola-Ducenta		40.97517	14.1749	PPLA3	IT	04	17056	42	Europe/Rome	
+3165291	Traversetolo		44.64244	10.38036	PPLA3	IT	05	5406	176	Europe/Rome	
+3165306	Trastevere		41.88333	12.46667	PPLX	IT	07	12962	48	Europe/Rome	Regio Transtiberina|Rione di Trastevere|Trastiber|Zatybrze|te la si ti fu lie|torasutevuere|trstwwrh
+3165314	Trasacco		41.95742	13.5327	PPLA3	IT	01	6144	685	Europe/Rome	
+3165381	Torrita di Siena		43.17245	11.78376	PPLA3	IT	16	5347	325	Europe/Rome	Taryta-dzi-S'ena|Torita di Siena|Torrita|Torrita-di-S'ena|Turrita|tolitadisiena|tuo li ta di xie na
+3165455	Torre del Lago Puccini		43.82887	10.28912	PPL	IT	16	11230	3	Europe/Rome	Torre del Lago
+3165456	Torre del Greco		40.78931	14.36806	PPLA3	IT	04	85332	43	Europe/Rome	Torre d''o Grieco|Torre-del'-Greko
+3165475	Torre Annunziata		40.75337	14.45251	PPLA3	IT	04	43521	9	Europe/Rome	Torre Nunziata|Torre-Annunciata
+3165531	Tor di Quinto		41.94264	12.48356	PPLX	IT	07	20497	16	Europe/Rome	
+3165595	Tolentino		43.20918	13.28524	PPLA3	IT	10	16504	228	Europe/Rome	
+3165612	Todi		42.77881	12.41202	PPLA3	IT	18	15345	400	Europe/Rome	
+3165624	Tivoli		41.95952	12.8016	PPLA3	IT	07	22018	235	Europe/Rome	Remnun|Tiboura|Tibur|Tivolis|tivuori|tybwly
+3165639	Tirrenia		43.62719	10.29204	PPL	IT	16	6790	2	Europe/Rome	Marina di Pisa-Tirrenia-Calambrone|Tirren'ja
+3165685	Tecchiena		41.68822	13.34538	PPL	IT	07	5044	258	Europe/Rome	Ticchiena
+3165737	Terzigno		40.804	14.49309	PPLA3	IT	04	17138	105	Europe/Rome	terutsuinyo
+3165751	Terranuova Bracciolini		43.55081	11.58075	PPLA3	IT	16	5983	156	Europe/Rome	
+3165762	Terracina		41.29174	13.24359	PPLA3	IT	07	30980	22	Europe/Rome	Terrachina|terrachina
+3165771	Terni		42.56335	12.64329	PPLA2	IT	18	111189	130	Europe/Rome	Interamna|teruni
+3165773	Termoli		41.99994	14.99389	PPLA3	IT	11	31044	15	Europe/Rome	
+3165803	Teramo		42.66123	13.69901	PPLA2	IT	01	54338	265	Europe/Rome	Interamnium|QEA|teramo
+3165842	Telese Terme		41.21752	14.52681	PPLA3	IT	04	5120	55	Europe/Rome	Telese
+3165856	Teano		41.25132	14.06652	PPLA3	IT	04	5154	168	Europe/Rome	teano
+3165919	Tarquinia		42.25419	11.75657	PPLA3	IT	07	11949	133	Europe/Rome	Corneto|Cornetum|Tarchonion|Tarchuna|Tarkvinii|Tarkvinija|Tarkviniya|tarukuinia
+3166006	Suzzara		44.99242	10.74407	PPLA3	IT	09	16571	20	Europe/Rome	
+3166034	Sulmona		42.04945	13.92578	PPLA3	IT	01	21086	405	Europe/Rome	QLN|Salmona|Sulmo
+3166052	Subiaco		41.92619	13.08906	PPLA3	IT	07	6025	408	Europe/Rome	Sub'jako|Subiacu|Subiako|Subijako|Subjako|Sublacum|Subyako|su bi ya ke|subiako
+3166096	Striano		40.81543	14.57534	PPLA3	IT	04	7639	22	Europe/Rome	sutoriano
+3166236	Spoleto		42.74071	12.73899	PPLA3	IT	18	19266	396	Europe/Rome	Spoletas|Spolete|Spoletium|Spuletu|sbwlytw|seupolleto|si bo lai tuo|spwltw|suporeto
+3166263	Spilamberto		44.53273	11.01697	PPLA3	IT	05	8770	69	Europe/Rome	
+3166301	Sparanise		41.18788	14.09628	PPLA3	IT	04	7175	65	Europe/Rome	
+3166350	Sorrento		40.62678	14.37771	PPLA3	IT	04	14724	50	Europe/Rome	RRO|Sorrent|Sorrente|Surriento|sorento|swrntw
+3166357	Soriano nel Cimino		42.4182	12.23414	PPLA3	IT	07	5553	480	Europe/Rome	
+3166374	Sorbolo		44.84587	10.44375	PPLA3	IT	05	7137	34	Europe/Rome	
+3166387	Sora		41.71829	13.61356	PPLA3	IT	07	23758	300	Europe/Rome	QXE|sora
+3166404	Somma Vesuviana		40.87329	14.43865	PPLA3	IT	04	32484	165	Europe/Rome	Somma
+3166420	Solofra		40.83343	14.83705	PPLA3	IT	04	11886	400	Europe/Rome	
+3166426	Soliera		44.73387	10.92177	PPLA3	IT	05	8251	28	Europe/Rome	soriera
+3166465	Soccavo		40.8455	14.19262	PPL	IT	04	45314	88	Europe/Rome	Succavo|sokkavuo
+3166516	Sinalunga		43.21492	11.74507	PPLA3	IT	16	6567	364	Europe/Rome	
+3166520	Silvi		42.54984	14.11759	PPLA3	IT	01	12551	2	Europe/Rome	
+3166540	Signa		43.7942	11.1036	PPLA3	IT	16	12602	96	Europe/Rome	
+3166548	Siena		43.31822	11.33064	PPLA2	IT	16	53901	322	Europe/Rome	SAY|Saena Iulia|Saena Julia|Sena|Sien-a|Sienna|Sienne|Sieno|shiena|siyena|syynh
+3166561	Siano		40.80207	14.69334	PPLA3	IT	04	9855	126	Europe/Rome	
+3166571	Sezze		41.50032	13.06176	PPLA3	IT	07	16071	319	Europe/Rome	settsue
+3166601	Sesto Fiorentino		43.83193	11.19924	PPLA3	IT	16	45656	55	Europe/Rome	Sesto
+3166614	Sessa Aurunca		41.23987	13.92966	PPLA3	IT	04	5269	203	Europe/Rome	Suessa
+3166702	Serino		40.85481	14.87224	PPLA3	IT	04	7041	414	Europe/Rome	
+3166740	Senigallia		43.71626	13.20882	PPLA3	IT	10	30882	5	Europe/Rome	Senigallija|senigarria
+3166813	Segni		41.68893	13.01934	PPLA3	IT	07	6713	668	Europe/Rome	Sen'i|Signia|seni
+3166830	Secondigliano		40.9	14.26667	PPL	IT	04	51874	89	Europe/Rome	A Secondigliano andiamo noi|Sekondilijano|Sicundigliano|sai ke di li ya nuo|sekondiryano
+3166850	Seano		43.83035	11.02122	PPL	IT	16	5944	45	Europe/Rome	
+3166955	Scarperia		43.99357	11.35415	PPLA3	IT	16	5163	287	Europe/Rome	Castrum Sancti Barnabae|Skarperia|Skarperija|Skarperyja|si ka er pei li ya|sukaruperia
+3166988	Scandicci		43.75423	11.18794	PPLA3	IT	16	44951	47	Europe/Rome	Scadicci|Skandichchi
+3166989	Scandiano		44.5983	10.69558	PPLA3	IT	05	25896	95	Europe/Rome	
+3167010	Scafati		40.7602	14.53723	PPLA3	IT	04	48702	12	Europe/Rome	
+3167030	Savignano sul Rubicone		44.09009	12.39935	PPLA3	IT	05	14715	32	Europe/Rome	Savignano|Savignano al Rubicone|Savignano di Romagna
+3167035	Saviano		40.90507	14.50498	PPLA3	IT	04	13110	35	Europe/Rome	savuiano
+3167053	Sassuolo		44.5432	10.7848	PPLA3	IT	05	36926	121	Europe/Rome	
+3167062	Sasso Marconi		44.40064	11.25177	PPLA3	IT	05	6115	128	Europe/Rome	Al Sas|Praduro e Sasso|Sasso|Sasso Bolognese
+3167116	Sarno		40.80748	14.62151	PPLA3	IT	04	28837	30	Europe/Rome	
+3167207	San Vincenzo		43.09061	10.54246	PPLA3	IT	16	6178	5	Europe/Rome	
+3167219	San Valentino Torio		40.79109	14.60333	PPLA3	IT	04	9300	22	Europe/Rome	
+3167304	Sant'Ilario d'Enza		44.7589	10.44737	PPLA3	IT	05	8140	59	Europe/Rome	Sant'Ilario
+3167333	Sant'Elpidio a Mare		43.23024	13.68819	PPLA3	IT	10	5365	251	Europe/Rome	San Elpido a Mare
+3167347	Sant'Egidio alla Vibrata		42.81705	13.72164	PPLA3	IT	01	7753	237	Europe/Rome	
+3167368	Sant'Arpino		40.95716	14.25075	PPLA3	IT	04	12028	43	Europe/Rome	S. Arpino
+3167373	Santarcangelo		44.06326	12.44657	PPLA3	IT	05	10934	42	Europe/Rome	Santarcangelo di Romagna
+3167393	Sant'Antonio Abate		40.72152	14.54021	PPLA3	IT	04	18859	20	Europe/Rome	
+3167419	Sant'Antimo		40.94223	14.23476	PPLA3	IT	04	33561	58	Europe/Rome	santantimo
+3167509	Sant'Anastasia		40.86842	14.40196	PPLA3	IT	04	20733	150	Europe/Rome	santanasutajia
+3167520	Santa Marinella		42.03425	11.85416	PPLA3	IT	07	14034	7	Europe/Rome	
+3167529	Santa Maria Maddalena		44.90231	11.60663	PPL	IT	20	8174	5	Europe/Rome	
+3167559	Santa Maria degli Angeli		43.05691	12.57497	PPL	IT	18	7719	218	Europe/Rome	Angeli
+3167561	Santa Maria Capua Vetere		41.08156	14.25342	PPLA3	IT	04	31743	36	Europe/Rome	Santa Maria Capua Vetiri|Santa Marija Kapua Vetere|Santa-Marija-Kapua-Vetere|Villa Sanctae Mariae Maioris|santa marya kabwa fytyry|santamaliakapuabetele|sheng ma li ya ka pu a wei tai lei
+3167562	Santa Maria A Vico		41.02611	14.46515	PPLA3	IT	04	14095	75	Europe/Rome	Santa Maria a Vico
+3167567	Santa Maria a Monte		43.70793	10.69196	PPLA3	IT	16	6438	56	Europe/Rome	
+3167632	Sant'Agnello		40.62942	14.39957	PPLA3	IT	04	7674	67	Europe/Rome	Sant' Agnello-Sorrent|Sant-An'ello|santanyerro
+3167647	Sant'Agata de'Goti		41.08932	14.49743	PPLA3	IT	04	11558	165	Europe/Rome	Fanum Sanctae Agathae Gothorum|Sant'Agata de' Goti|Sant'Agata di Goti|Saticula|Satikola
+3167648	Sant'Agata Bolognese		44.66016	11.13292	PPLA3	IT	05	5591	21	Europe/Rome	Sant'Agata-Bolognese|Sant'Egata
+3167658	Santa Croce sull'Arno		43.71709	10.77242	PPLA3	IT	16	11685	18	Europe/Rome	
+3167732	San Severino Marche		43.23028	13.1799	PPLA3	IT	10	8655	235	Europe/Rome	
+3167736	Sansepolcro		43.57258	12.13858	PPLA3	IT	16	12364	330	Europe/Rome	
+3167742	San Sebastiano al Vesuvio		40.84344	14.36428	PPLA3	IT	04	9167	175	Europe/Rome	
+3167751	San Salvo		42.04413	14.73335	PPLA3	IT	01	17123	100	Europe/Rome	
+3167793	San Prisco		41.08592	14.27675	PPLA3	IT	04	11869	48	Europe/Rome	
+3167824	San Pietro in Casale		44.70079	11.40492	PPLA3	IT	05	8022	17	Europe/Rome	
+3167953	San Miniato		43.67954	10.84975	PPLA3	IT	16	16900	140	Europe/Rome	
+3167954	San Miniato Basso		43.69332	10.84119	PPL	IT	16	26365	28	Europe/Rome	San Miniato|San Miniatu
+3167979	San Mauro Pascoli		44.1089	12.41953	PPLA3	IT	05	8372	21	Europe/Rome	San Mauro|San Mauro di Romagna
+3167996	San Marzano sul Sarno		40.77801	14.58006	PPLA3	IT	04	9449	20	Europe/Rome	
+3168007	San Martino in Rio		44.73368	10.7849	PPLA3	IT	05	6093	36	Europe/Rome	Fanum Sancti Martini ad Rivum|San-Martino-in-Rio|san martynw fy ryw|sheng ma er di nuo yin liao
+3168076	San Marco Evangelista		41.03702	14.33979	PPLA3	IT	04	6296	45	Europe/Rome	
+3168175	San Lazzaro		44.4705	11.40851	PPLA3	IT	05	22350	66	Europe/Rome	San Lazzaro di Savena
+3168209	San Giuseppe Vesuviano		40.8356	14.50487	PPLA3	IT	04	26888	101	Europe/Rome	San Giuseppe
+3168231	San Giovanni Valdarno		43.56757	11.52987	PPLA3	IT	16	16002	134	Europe/Rome	S. Giovanni Valdarno|San Giovanni V.no
+3168239	San Giovanni in Persiceto		44.63838	11.18419	PPLA3	IT	05	15783	21	Europe/Rome	Persiceto
+3168240	San Giovanni in Marignano		43.93989	12.71166	PPLA3	IT	05	5409	29	Europe/Rome	San Giovanni|San Giovanni in Marianano
+3168257	San Giovanni a Teduccio		40.83808	14.30606	PPL	IT	04	23839	4	Europe/Rome	San Giuanne a Teduccio
+3168300	San Giorgio di Piano		44.64724	11.37446	PPLA3	IT	05	5850	21	Europe/Rome	
+3168305	San Giorgio del Sannio		41.06844	14.85322	PPLA3	IT	04	8579	380	Europe/Rome	San Giorgio Montagna
+3168309	San Giorgio a Cremano		40.83261	14.34162	PPLA3	IT	04	45463	56	Europe/Rome	
+3168341	San Gennaro Vesuviano		40.86226	14.52414	PPLA3	IT	04	10684	56	Europe/Rome	
+3168389	San Felice sul Panaro		44.83671	11.13791	PPLA3	IT	05	7156	19	Europe/Rome	San Felice
+3168393	San Felice Circeo		41.23716	13.09416	PPLA3	IT	07	6497	98	Europe/Rome	Circeii|Kerkaiai
+3168485	San Cesareo		41.82113	12.80447	PPLA3	IT	07	10529	312	Europe/Rome	
+3168498	San Casciano in Val di Pesa		43.65975	11.18494	PPLA3	IT	16	6216	310	Europe/Rome	San Casciano Val di Pesa
+3168550	San Benedetto del Tronto		42.9568	13.87676	PPLA3	IT	10	45873	4	Europe/Rome	San-Benedetto-del'-Tronto
+3168673	Salerno		40.67545	14.79328	PPLA2	IT	04	125797	4	Europe/Rome	Irna|QSR|Salern|Salernas|Salerne|Salernon|Salernu|Salernum|Salernus|Salierno|salyrnw|sareruno
+3168764	Sabaudia		41.30025	13.02815	PPLA3	IT	07	19327	17	Europe/Rome	sabaudia
+3168784	Russi		44.37645	12.03335	PPLA3	IT	05	6697	13	Europe/Rome	russhi
+3168820	Rubiera		44.65158	10.7794	PPLA3	IT	05	12001	53	Europe/Rome	
+3168930	Rosignano Solvay-Castiglioncello		43.38946	10.43615	PPL	IT	16	19786	13	Europe/Rome	Rosignano|Rosignano Solvay
+3168931	Rosignano Marittimo		43.40686	10.47231	PPLA3	IT	16	30071	147	Europe/Rome	Rosignano
+3168936	Roseto degli Abruzzi		42.67164	14.01481	PPLA3	IT	01	16538	5	Europe/Rome	Rosburgo
+3169012	Ronciglione		42.28899	12.21479	PPLA3	IT	07	7211	441	Europe/Rome	
+3169070	Rome		41.89193	12.51133	PPLC	IT	07	2318895	20	Europe/Rome	An Roimh|Erroma|Hrom|Lungsod ng Roma|Mji wa Roma|ROM|Ramma|Rhufain|Rim|Roeme|Rom|Roma|Romma|Romo|Rooma|Roum|Rym|Rzym|Urbs|loma|luo ma|luo ma shi|rm|rom|roma|romi|rwm|rwma|rym
+3169147	Roccarainola		40.9725	14.54283	PPLA3	IT	04	6821	102	Europe/Rome	rokkarainora
+3169149	Rocca Priora		41.76585	12.76577	PPLA3	IT	07	9034	768	Europe/Rome	
+3169156	Roccapiemonte		40.76009	14.69089	PPLA3	IT	04	6363	86	Europe/Rome	
+3169181	Rocca di Papa		41.7658	12.70188	PPLA3	IT	07	15036	680	Europe/Rome	
+3169324	Rio Saliceto		44.81147	10.80414	PPLA3	IT	05	5167	24	Europe/Rome	
+3169361	Rimini		44.05755	12.56528	PPLA2	IT	05	148688	5	Europe/Rome	Ariminum|RMI|Remin|rimini|rymyny
+3169395	Rignano Flaminio		42.2055	12.48068	PPLA3	IT	07	6822	250	Europe/Rome	
+3169412	Rieti		42.40476	12.85735	PPLA2	IT	07	39068	405	Europe/Rome	QRT|rieti
+3169424	Riccione		43.99942	12.65689	PPLA3	IT	05	32744	12	Europe/Rome	Arzoe|Richchone|Richione|Richone|li qiao nei|rytshwny
+3169443	Riano		42.09347	12.51462	PPLA3	IT	07	6784	125	Europe/Rome	riano
+3169522	Reggio nell'Emilia		44.69825	10.63125	PPLA2	IT	05	171944	58	Europe/Rome	Redzho-Ehmilija|Reggio|Reggio Emilia|Reggio d'Emilie|ZRO
+3169523	Reggiolo		44.91824	10.81016	PPLA3	IT	05	6753	20	Europe/Rome	
+3169540	Recanati		43.40381	13.55379	PPLA3	IT	10	14337	293	Europe/Rome	Rekanati
+3169541	Recale		41.05702	14.3027	PPLA3	IT	04	7553	43	Europe/Rome	
+3169561	Ravenna		44.41344	12.20121	PPLA2	IT	05	80868	4	Europe/Rome	RAN|Ravena|Ravenne|Rawenna|la wen na|ravenna|ravuen'na|rwwnh
+3169682	Ripa-Pozzi-Querceta-Ponterosso		43.97806	10.20372	PPL	IT	16	9859	22	Europe/Rome	
+3169713	Quarrata		43.84837	10.97888	PPLA3	IT	16	9805	48	Europe/Rome	
+3169724	Qualiano		40.91899	14.15352	PPLA3	IT	04	23752	101	Europe/Rome	kuariano
+3169807	Procida		40.75636	14.01457	PPLA3	IT	04	10228	27	Europe/Rome	Proceta|ZJJ|purochida
+3169811	Priverno		41.47047	13.17867	PPLA3	IT	07	10005	151	Europe/Rome	Piperno|purivueruno
+3169908	Pratola Peligna		42.09701	13.87467	PPLA3	IT	01	7043	342	Europe/Rome	Paatola Peligna|Pratola
+3169921	Prato		43.8805	11.09699	PPLA2	IT	16	195089	61	Europe/Rome	Pratu|Pre|bratw|pu la tuo|purato
+3169984	Pozzuoli		40.84394	14.0952	PPLA3	IT	04	81231	28	Europe/Rome	Pocuoli|Pouzzoles|Puteoli|Puzzuolo|pottsuori
+3170055	Posillipo		40.81279	14.20001	PPL	IT	04	22856	170	Europe/Rome	
+3170070	Porto Tolle		44.94969	12.32453	PPLA3	IT	20	10666	-2	Europe/Rome	
+3170071	Porto Santo Stefano		42.43825	11.11542	PPLA3	IT	16	8892	5	Europe/Rome	
+3170072	Porto Sant'Elpidio		43.25297	13.7597	PPLA3	IT	10	22233	4	Europe/Rome	Porto Sant'Elpidio a Mare
+3170073	Porto San Giorgio		43.17784	13.79411	PPLA3	IT	10	15558	4	Europe/Rome	
+3170075	Porto Recanati		43.43296	13.66165	PPLA3	IT	10	10308	6	Europe/Rome	
+3170076	Porto Potenza Picena		43.35751	13.69746	PPL	IT	10	7596	3	Europe/Rome	Porto di Potenza Picena
+3170082	Portomaggiore		44.69763	11.8076	PPLA3	IT	05	7440	3	Europe/Rome	porutomajjore
+3170094	Portoferraio		42.81233	10.31297	PPLA3	IT	16	8296	4	Europe/Rome	Ferrajo|Port Ferraio|porutoferraio
+3170102	Civitanova Marche		43.30491	13.72068	PPLA3	IT	10	42251	16	Europe/Rome	Chivitanova-Marke|Porto Civitanova
+3170115	Portico di Caserta		41.05562	14.28022	PPLA3	IT	04	7381	31	Europe/Rome	
+3170116	Portici		40.81563	14.33716	PPLA3	IT	04	53801	29	Europe/Rome	Portichi|Puortece|bwrtysh|porutichi
+3170163	Porcari		43.84152	10.61632	PPLA3	IT	16	6732	32	Europe/Rome	
+3170175	Popoli		42.16866	13.82997	PPLA3	IT	01	5394	254	Europe/Rome	
+3170196	Pontinia		41.41097	13.04259	PPLA3	IT	07	6407	4	Europe/Rome	Borgo Pasubio|pontinia
+3170206	Ponticelli		40.8542	14.33038	PPL	IT	04	52284	28	Europe/Rome	Punticielle|peng di qie li|ponticherri
+3170272	Pontedera		43.66141	10.63067	PPLA3	IT	16	19518	14	Europe/Rome	
+3170286	Pontecorvo		41.45861	13.66618	PPLA3	IT	07	7994	97	Europe/Rome	Ponte Corvo
+3170293	Pontecagnano		40.64448	14.87628	PPLA3	IT	04	11211	28	Europe/Rome	Pontekan'jano
+3170305	Ponte a Ema		43.73956	11.2977	PPL	IT	16	8412	92	Europe/Rome	
+3170317	Pontassieve		43.77477	11.43109	PPLA3	IT	16	9890	108	Europe/Rome	Pontass
+3170321	Ponsacco		43.62307	10.62661	PPLA3	IT	16	13683	24	Europe/Rome	
+3170335	Pompei		40.74574	14.49698	PPLA3	IT	04	23902	14	Europe/Rome	Pompeya|Valle di Pompei
+3170341	Pomigliano d'Arco		40.90975	14.38316	PPLA3	IT	04	38921	33	Europe/Rome	
+3170342	Pomezia		41.66931	12.50124	PPLA3	IT	07	22346	100	Europe/Rome	QEZ|pometsuia
+3170441	Poggio Rusco		44.96693	11.10419	PPLA3	IT	09	5769	16	Europe/Rome	
+3170442	Poggio Renatico		44.76581	11.48695	PPLA3	IT	05	5306	10	Europe/Rome	Poggio Reratico
+3170446	Poggioreale		40.86543	14.28877	PPL	IT	04	23654	15	Europe/Rome	
+3170457	Poggiomarino		40.80114	14.54066	PPLA3	IT	04	19451	26	Europe/Rome	pojjomarino
+3170487	Poggio A Caiano		43.81378	11.05186	PPLA3	IT	16	7863	42	Europe/Rome	Poggio a Caiano
+3170504	Poggibonsi		43.47064	11.14804	PPLA3	IT	16	21692	116	Europe/Rome	Podzhibonsi|pojjibonshi
+3170621	Pistoia		43.93064	10.92365	PPLA2	IT	16	73832	67	Europe/Rome	Pistoja|Pistojja|Pistoria|pisutoia
+3170631	Piscinola		40.89299	14.23394	PPL	IT	04	27534	142	Europe/Rome	pisshinora
+3170647	Pisa		43.70853	10.4036	PPLA2	IT	16	109960	4	Europe/Rome	PSA|Pisae|Pise|Piza|Pizo|bi sa|byza|pisa|pyzh
+3170674	Piombino		42.92554	10.52585	PPLA3	IT	16	34041	21	Europe/Rome	P'ombino|pionbino
+3170692	Pineto		42.60879	14.06639	PPLA3	IT	01	5096	4	Europe/Rome	
+3170699	Pimonte		40.67361	14.50984	PPLA3	IT	04	5884	415	Europe/Rome	Locus qui apud Montes|Pimunti|pi meng tai|pimonte
+3170718	Pignataro Maggiore		41.19006	14.16978	PPLA3	IT	04	5783	93	Europe/Rome	
+3170752	Pieve di Cento		44.71293	11.30922	PPLA3	IT	05	6254	18	Europe/Rome	
+3170778	Pietrasanta		43.95952	10.22784	PPLA3	IT	16	18897	14	Europe/Rome	pietorasanta
+3170921	Pianura		40.85907	14.17314	PPL	IT	04	57821	160	Europe/Rome	Chianura|P'janura|pianura
+3170937	Pianoro		44.38893	11.34262	PPLA3	IT	05	8257	200	Europe/Rome	
+3170943	Piano di Sorrento		40.62806	14.41729	PPLA3	IT	04	12317	96	Europe/Rome	Piano 'e Surriento
+3171148	Pescia		43.8871	10.68849	PPLA3	IT	16	11567	62	Europe/Rome	Pesha|Pesia|pesha
+3171168	Pescara		42.4584	14.20283	PPLA2	IT	01	119554	4	Europe/Rome	PSR|Peskara|byskara|pesukara
+3171173	Pesaro		43.90921	12.9164	PPLA2	IT	10	77241	11	Europe/Rome	Pesaru|Pezaro|Pisaurum|pezaro
+3171180	Perugia		43.1122	12.38878	PPLA	IT	18	120137	493	Europe/Rome	PEG|Perosa|Perouse|Perudzha|Perusa|Perusia|byrwdja|pei lu jia|peruja|prwg'h
+3171247	Penne		42.45474	13.92754	PPLA3	IT	01	5985	438	Europe/Rome	Pene|Pinna|byny|pen'ne|peng nei|penne
+3171355	Pavullo nel Frignano		44.33352	10.83544	PPLA3	IT	05	9063	682	Europe/Rome	Paullo nel Frignano|Pavullo|Pavulo Nel Frinjano|pavulo nel frinjano
+3171457	Parma		44.79935	10.32618	PPLA2	IT	05	198292	57	Europe/Rome	PMF|Parme|Perma|barma|parma|paruma
+3171558	Palombara Sabina		42.06909	12.76684	PPLA3	IT	07	6044	372	Europe/Rome	
+3171576	Palma Campania		40.86608	14.5517	PPLA3	IT	04	12689	63	Europe/Rome	
+3171603	Paliano		41.77975	13.07661	PPLA3	IT	07	5748	471	Europe/Rome	
+3171606	Palestrina		41.83274	12.88178	PPLA3	IT	07	14925	450	Europe/Rome	Praeneste|paresutorina
+3171703	Pagani		40.74199	14.61448	PPLA3	IT	04	32835	35	Europe/Rome	pagani
+3171778	Ottaviano		40.85193	14.47826	PPLA3	IT	04	23396	220	Europe/Rome	
+3171848	Osimo		43.48539	13.48222	PPLA3	IT	10	16610	265	Europe/Rome	ojimo
+3171874	Orvieto		42.71924	12.11249	PPLA3	IT	18	5440	325	Europe/Rome	oruvuieto
+3171886	Ortona		42.35087	14.40342	PPLA3	IT	01	13327	72	Europe/Rome	Ortona a Mare
+3171985	Orbetello		42.44158	11.2214	PPLA3	IT	16	5779	3	Europe/Rome	Orbetellu
+3172074	Olevano Romano		41.85869	13.03601	PPLA3	IT	07	5614	571	Europe/Rome	Olevano
+3172172	Novi di Modena		44.88974	10.90027	PPLA3	IT	05	5679	21	Europe/Rome	
+3172177	Novellara		44.84488	10.72745	PPLA3	IT	05	10393	24	Europe/Rome	
+3172217	Nonantola		44.67785	11.03785	PPLA3	IT	05	10867	24	Europe/Rome	Nonantula|nonantora|nuo nan tuo la|nwnatwla
+3172221	Nomentano		41.91667	12.5	PPLX	IT	07	37373	70	Europe/Rome	
+3172227	Nola		40.92606	14.52816	PPLA3	IT	04	24101	34	Europe/Rome	nora
+3172241	Noceto		44.80953	10.1773	PPLA3	IT	05	8076	76	Europe/Rome	
+3172243	Nocera Superiore		40.74248	14.67447	PPLA3	IT	04	23452	70	Europe/Rome	
+3172244	Nocera Inferiore		40.7454	14.64542	PPLA3	IT	04	45608	43	Europe/Rome	Nocera
+3172287	Nettuno		41.45794	12.66393	PPLA3	IT	07	49873	11	Europe/Rome	Neptunium|Nettunu|Netunas|Netuno|nettouno|netuno|nie tu nuo|ntwnw|nytwnw
+3172322	Nepi		42.24221	12.34355	PPLA3	IT	07	6186	227	Europe/Rome	nepi
+3172376	Narni Scalo		42.5362	12.5168	PPL	IT	18	5010	93	Europe/Rome	
+3172377	Narni		42.51956	12.52758	PPLA3	IT	18	5279	240	Europe/Rome	naruni
+3172394	Naples		40.85216	14.26811	PPLA	IT	04	909048	17	Europe/Rome	NAP|Napels|Napoles|Napoli|Napolo|Napols|Napoly|Nappoli|Napul|Napule|Napuli|Napulj|Neapal'|Neapel|Neapelj|Neapol|Neapol'|Neapole|Neapolis|Noapels|Parthenope|na bu lei si|nabwly|napl|napoli|napolli|napori|napwly|nepalasa|nepalsa|nepeils|nyplz
+3172472	Mugnano di Napoli		40.90936	14.20984	PPLA3	IT	04	34231	125	Europe/Rome	Mugnano 'e Napule
+3172473	Mugnano del Cardinale		40.94248	14.6361	PPLA3	IT	04	5312	250	Europe/Rome	
+3172586	Morlupo		42.15002	12.50306	PPLA3	IT	07	6424	207	Europe/Rome	morurupo
+3172614	Morciano di Romagna		43.9144	12.65104	PPLA3	IT	05	6321	83	Europe/Rome	
+3172646	Montorio al Vomano		42.58123	13.63715	PPLA3	IT	01	5107	263	Europe/Rome	Montorio Vomano
+3172669	Montignoso		44.02405	10.17259	PPLA3	IT	16	10023	328	Europe/Rome	Mancinjoza|Mons Tiniosus|Montin'ozo|Montinozo|Muntignusu|meng di ni ao suo|montinyoso|montinyozo|mwntynywzw
+3172718	Montevarchi		43.5252	11.57238	PPLA3	IT	16	18682	144	Europe/Rome	Montevarki
+3172720	Monte Urano		43.19039	13.6618	PPLA3	IT	10	6527	247	Europe/Rome	
+3172729	Montesilvano		42.5114	14.14507	PPLA3	IT	01	53275	5	Europe/Rome	Montesilvano Marina|montejiruvuano
+3172740	Montesarchio		41.06227	14.64096	PPLA3	IT	04	10516	300	Europe/Rome	Caudium
+3172756	Monte San Giusto		43.23565	13.59316	PPLA3	IT	10	6213	236	Europe/Rome	Monte San Giustano
+3172768	Monterotondo		42.05159	12.61969	PPLA3	IT	07	37225	165	Europe/Rome	monterotondo
+3172797	Monte Porzio Catone		41.81585	12.71432	PPLA3	IT	07	6821	451	Europe/Rome	Monte Porzio
+3172821	Montenero di Bisaccia		41.96437	14.78103	PPLA3	IT	11	5508	273	Europe/Rome	
+3172828	Montemurlo		43.92686	11.03718	PPLA3	IT	16	17502	78	Europe/Rome	montemururo
+3172861	Montelupo Fiorentino		43.72958	11.00997	PPLA3	IT	16	11177	35	Europe/Rome	Montelupo
+3172896	Montegranaro		43.23099	13.63047	PPLA3	IT	10	11493	279	Europe/Rome	
+3172921	Monteforte Irpino		40.90246	14.744	PPLA3	IT	04	9189	502	Europe/Rome	
+3172931	Montefiascone		42.54255	12.03192	PPLA3	IT	07	10637	400	Europe/Rome	montefiasukone
+3172946	Monte di Procida		40.79809	14.05023	PPLA3	IT	04	12975	63	Europe/Rome	Monte 'e Proceta
+3172963	Montecorvino Rovella		40.6918	14.97862	PPLA3	IT	04	7972	295	Europe/Rome	
+3172969	Monte Compatri		41.80892	12.73778	PPLA3	IT	07	5821	573	Europe/Rome	
+3172980	Montecchio Emilia		44.69937	10.45211	PPLA3	IT	05	8482	99	Europe/Rome	Montecchio
+3172996	Montecatini-Terme		43.88153	10.7723	PPLA3	IT	16	17954	29	Europe/Rome	Montecatini Terme
+3173093	Montale		43.93486	11.01655	PPLA3	IT	16	6316	85	Europe/Rome	montare
+3173122	Monsummano Terme		43.8672	10.81295	PPLA3	IT	16	12935	20	Europe/Rome	Monsumanno|Monsumanno Terme
+3173160	Mondragone		41.11399	13.89157	PPLA3	IT	04	28683	10	Europe/Rome	Mundragone
+3173276	Molinella		44.61758	11.66719	PPLA3	IT	05	9377	8	Europe/Rome	
+3173331	Modena		44.64783	10.92539	PPLA2	IT	05	184732	34	Europe/Rome	Modene|Modna|Mutina|ZMO|modena|mwdyna
+3173370	Mirandola		44.88515	11.06902	PPLA3	IT	05	17380	18	Europe/Rome	
+3173391	Minturno		41.26294	13.74583	PPLA3	IT	07	16236	141	Europe/Rome	mintouruno
+3173473	Miano		40.88816	14.25339	PPL	IT	04	23896	117	Europe/Rome	miano
+3173524	Meta		40.64081	14.41582	PPLA3	IT	04	7598	111	Europe/Rome	Meta di Sorrento
+3173555	Mercogliano		40.92157	14.74491	PPLA3	IT	04	7392	550	Europe/Rome	
+3173560	Mercato San Severino		40.78468	14.75369	PPLA3	IT	04	11473	260	Europe/Rome	San Severino Rota
+3173561	Mercato		40.71612	14.9401	PPLA3	IT	04	8473	200	Europe/Rome	
+3173582	Mentana		42.03539	12.64413	PPLA3	IT	07	17047	150	Europe/Rome	mentana
+3173614	Melito di Napoli		40.91948	14.23104	PPLA3	IT	04	36933	89	Europe/Rome	Melito 'e Napule
+3173635	Meldola		44.12775	12.0626	PPLA3	IT	05	7011	58	Europe/Rome	merudora
+3173660	Medicina-Buda		44.47867	11.63812	PPLA3	IT	05	8791	27	Europe/Rome	Medicina
+3173722	Matelica		43.25788	13.0075	PPLA3	IT	10	8891	354	Europe/Rome	
+3173754	Massarosa		43.86638	10.34458	PPLA3	IT	16	22435	10	Europe/Rome	Masaroza|Massa Grausa|Massarose|Massaroza|ma sa luo sa|masarwza|massaroza
+3173758	Massa Marittima		43.04779	10.89293	PPLA3	IT	16	5707	380	Europe/Rome	
+3173760	Massa Lubrense		40.60937	14.37202	PPLA3	IT	04	10192	121	Europe/Rome	
+3173761	Massa Lombarda		44.44703	11.82095	PPLA3	IT	05	9253	13	Europe/Rome	
+3173775	Massa		44.03541	10.13927	PPLA2	IT	16	64783	65	Europe/Rome	massa
+3173833	Martinsicuro		42.88031	13.91326	PPLA3	IT	01	10317	2	Europe/Rome	
+3173870	Marsciano		42.92093	12.35066	PPLA3	IT	18	9631	184	Europe/Rome	
+3173877	Marotta		43.76397	13.14772	PPL	IT	10	6465	4	Europe/Rome	
+3173914	Marino		41.76984	12.65917	PPLA3	IT	07	44142	360	Europe/Rome	Castromenio|marino
+3173931	Marina di Massa		44.0038	10.10674	PPL	IT	16	19092	3	Europe/Rome	QMM
+3173935	Marina di Carrara		44.03837	10.04142	PPL	IT	16	25000	6	Europe/Rome	
+3173945	Marigliano		40.9248	14.45612	PPLA3	IT	04	29901	30	Europe/Rome	Maril'jano|maririano
+3173946	Mariglianella		40.92962	14.43703	PPLA3	IT	04	6509	28	Europe/Rome	maririanerra
+3173995	Marcianise		41.03064	14.29868	PPLA3	IT	04	40239	33	Europe/Rome	Marchanize
+3174006	Marcellina		42.02436	12.80445	PPLA3	IT	07	6406	285	Europe/Rome	marucherrina
+3174021	Marano di Napoli		40.8971	14.18824	PPLA3	IT	04	49920	157	Europe/Rome	Marano|Marano 'e Napule
+3174032	Maranello		44.53101	10.86888	PPLA3	IT	05	9228	137	Europe/Rome	Maranelo|maranerro
+3174043	Manziana		42.12998	12.12537	PPLA3	IT	07	6125	369	Europe/Rome	mantsuiana
+3174214	Maiori		40.64848	14.6407	PPLA3	IT	04	5268	5	Europe/Rome	Majori|Majure
+3174273	Magione		43.14179	12.21169	PPLA3	IT	18	6363	299	Europe/Rome	
+3174358	Maddaloni		41.03578	14.3823	PPLA3	IT	04	34546	73	Europe/Rome	
+3174378	Macerata Campania		41.06327	14.2775	PPLA3	IT	04	10558	34	Europe/Rome	
+3174380	Macerata		43.29789	13.45293	PPLA2	IT	10	30842	315	Europe/Rome	Macherata|Province de Macerata|Province of Macerata|Provincia de Macerata|Provincia di Macerata|Provincie Macerata|Provinz Macerata|macherata|mz'rth
+3174494	Lugo		44.42137	11.91094	PPLA3	IT	05	21273	12	Europe/Rome	rugo
+3174508	Lucrezia		43.7731	12.93995	PPL	IT	10	6154	57	Europe/Rome	Borgo Lucrezia
+3174510	Luco dei Marsi		41.95925	13.47349	PPLA3	IT	01	5675	680	Europe/Rome	Luco de Marsi|Luco ne' Marsi
+3174530	Lucca		43.84369	10.50447	PPLA2	IT	16	81748	19	Europe/Rome	LCV|Locca|Luca|Lucques|Luka|Lukka|lu ka|rukka
+3174567	Loreto		43.43617	13.61232	PPLA3	IT	10	7212	127	Europe/Rome	Lauretum|roreto
+3174659	Livorno		43.54427	10.32615	PPLA2	IT	16	157017	3	Europe/Rome	Alikurna|Labro|Leghorn|Levuorno|Liborno|Liorna|Livorn|Livornas|Livornoy|Livornu|Livourne|lybwrnw|lyfwrnw|rivuoruno
+3174741	Lido di Ostia		41.73212	12.27654	PPL	IT	07	85301	1	Europe/Rome	Lido di Roma|Lido-di-Ostija|Lido-di-Roma|Ostia|Ostia Lido
+3174915	Le Grazie di Ancona		43.60081	13.51529	PPLX	IT	10	6385	54	Europe/Rome	Le Grazie
+3175058	Latina		41.46614	12.9043	PPLA2	IT	07	76305	21	Europe/Rome	Littoria|QLT|ratina
+3175074	Lastra a Signa		43.76998	11.11271	PPLA3	IT	16	11504	36	Europe/Rome	
+3175105	Larino		41.80449	14.91843	PPLA3	IT	11	5164	341	Europe/Rome	Larinu|Larinum|Laryna|la li nuo|lalino|larynw|rarino
+3175106	Lariano		41.71847	12.82868	PPLA3	IT	07	12893	350	Europe/Rome	rariano
+3175121	L'Aquila		42.35055	13.39954	PPLA	IT	01	33691	714	Europe/Rome	Aquila|Aquila degli Abruzzi|L'Akvila|QAQ|rakuira
+3175156	Lanuvio		41.67297	12.69403	PPLA3	IT	07	6467	324	Europe/Rome	ranuvuio
+3175163	Langhirano		44.61913	10.26652	PPLA3	IT	05	5894	265	Europe/Rome	
+3175173	Lanciano		42.22718	14.39024	PPLA3	IT	01	34791	265	Europe/Rome	Anxanum|Lanchano
+3175182	Lamporecchio		43.80742	10.87733	PPLA3	IT	16	5179	56	Europe/Rome	
+3175298	Ladispoli		41.95068	12.075	PPLA3	IT	07	34204	2	Europe/Rome	radisupori
+3175392	Itri		41.29034	13.53	PPLA3	IT	07	8360	170	Europe/Rome	itori
+3175427	Isola del Liri		41.68678	13.59679	PPLA3	IT	07	10805	217	Europe/Rome	Isola di Liri
+3175445	Isernia		41.59603	14.23399	PPLA2	IT	11	16945	423	Europe/Rome	Izernija|izerunia
+3175453	Ischia Porto		40.73913	13.951	PPL	IT	04	18192	19	Europe/Rome	Porto d'Ischia
+3175458	Ischia		40.73793	13.94862	PPLA3	IT	04	18564	2	Europe/Rome	Bagni|Bagno|Bagno d'Ischia|ISH|Iscla|Isk'ja|Villa Bagni
+3175537	Imola		44.35916	11.7132	PPLA3	IT	05	69953	47	Europe/Rome	Forum Cornelii|Iommla|imora
+3175628	Jesi		43.52142	13.24368	PPLA3	IT	10	36985	97	Europe/Rome	Aesis|Dzezis|Dzhezi|Ehzi|Ezi|Iesi|Jezi|aysy|ieji|yyzy|yzy
+3175678	Guidonia		41.99232	12.71876	PPLA3	IT	07	20943	105	Europe/Rome	
+3175687	Gubbio		43.34996	12.57309	PPLA3	IT	18	14378	522	Europe/Rome	gubbio|gwbyw
+3175693	Guastalla		44.91172	10.66186	PPLA3	IT	05	11682	25	Europe/Rome	
+3175722	Gualdo Tadino		43.22941	12.77862	PPLA3	IT	18	9748	536	Europe/Rome	
+3175743	Grumo Nevano		40.93591	14.25983	PPLA3	IT	04	17879	53	Europe/Rome	
+3175771	Grottammare		42.98182	13.86765	PPLA3	IT	10	14572	4	Europe/Rome	
+3175775	Grottaferrata		41.78664	12.67144	PPLA3	IT	07	18144	320	Europe/Rome	
+3175786	Grosseto		42.76296	11.10941	PPLA2	IT	16	60922	10	Europe/Rome	GRS
+3175825	Gricignano di Aversa		40.97973	14.23087	PPLA3	IT	04	10559	28	Europe/Rome	Gricignano
+3175856	Grazzanise		41.0897	14.09878	PPLA3	IT	04	5378	12	Europe/Rome	
+3175952	Gragnano		40.68907	14.52036	PPLA3	IT	04	29082	141	Europe/Rome	Gran'jano|guranyano
+3176002	Gonzaga		44.95193	10.81913	PPLA3	IT	09	8584	22	Europe/Rome	gondzaga|gonzaga
+3176053	Giulianova		42.75381	13.9665	PPLA3	IT	01	20490	68	Europe/Rome	
+3176059	Giugliano in Campania		40.92849	14.20197	PPLA3	IT	04	80269	97	Europe/Rome	Giuglian|Giugliano
+3176125	Giffoni Valle Piana		40.71811	14.94235	PPLA3	IT	04	10992	205	Europe/Rome	
+3176203	Genzano di Roma		41.70706	12.68904	PPLA3	IT	07	20582	435	Europe/Rome	Dzhencano-di-Roma|Genzano
+3176334	Gambettola		44.11748	12.33705	PPLA3	IT	05	10034	31	Europe/Rome	
+3176438	Gaeta		41.21408	13.57082	PPLA3	IT	07	19936	2	Europe/Rome	Gaete|Gaieta|gaeta
+3176467	Fusignano		44.46656	11.95636	PPLA3	IT	05	6178	9	Europe/Rome	fujinyano
+3176477	Fuorigrotta		40.83333	14.2	PPL	IT	04	76521	53	Europe/Rome	Forerotta
+3176504	Fucecchio		43.73292	10.79749	PPLA3	IT	16	14479	25	Europe/Rome	Fuchekkio
+3176515	Frosinone		41.63976	13.34109	PPLA2	IT	07	44505	291	Europe/Rome	Fresulone|Frozinone|QFR|furojinone
+3176544	Fregene		41.85051	12.19671	PPL	IT	07	6727	3	Europe/Rome	
+3176560	Frattaminore		40.9558	14.27201	PPLA3	IT	04	15487	36	Europe/Rome	furattaminore
+3176561	Frattamaggiore		40.9414	14.27588	PPLA3	IT	04	29822	44	Europe/Rome	Frattamadzhore|furattamajjore
+3176589	Frascati		41.8091	12.67942	PPLA3	IT	07	20036	320	Europe/Rome	furasukati
+3176605	Francavilla al Mare		42.42158	14.28217	PPLA3	IT	01	21095	3	Europe/Rome	
+3176630	Fossombrone		43.69017	12.81173	PPLA3	IT	10	6808	118	Europe/Rome	
+3176674	Forte dei Marmi		43.96388	10.17478	PPLA3	IT	16	7656	2	Europe/Rome	
+3176718	Fornacette		43.67023	10.58512	PPL	IT	16	5868	13	Europe/Rome	
+3176722	Fornacelle		43.92377	11.03525	PPLA3	IT	16	17278	73	Europe/Rome	
+3176733	Formigine		44.57268	10.84737	PPLA3	IT	05	34328	82	Europe/Rome	Furmezen|forumijine
+3176738	Formia		41.25632	13.60888	PPLA3	IT	07	28521	19	Europe/Rome	forumia
+3176739	Formello		42.06246	12.39435	PPLA3	IT	07	5143	225	Europe/Rome	forumerro
+3176743	Forlimpopoli		44.19107	12.12873	PPLA3	IT	05	9392	30	Europe/Rome	forurinpopori
+3176746	Forlì	Forli	44.22177	12.04144	PPLA2	IT	05	116696	34	Europe/Rome	FRL|Forum Livii|foruri
+3176748	Forio		40.73757	13.86003	PPLA3	IT	04	15969	18	Europe/Rome	Forio d'Ischia|forio
+3176843	Fondi		41.35787	13.42718	PPLA3	IT	07	39762	8	Europe/Rome	Fonda|Fondis|Fundi|Fundia|Phondai|Phoundoi|fondi|pwndy
+3176849	Follonica		42.92779	10.76451	PPLA3	IT	16	21163	4	Europe/Rome	Follonika
+3176854	Foligno		42.95488	12.70268	PPLA3	IT	18	56918	234	Europe/Rome	Folin'o|forinyo
+3176860	Foiano della Chiana		43.25318	11.81647	PPLA3	IT	16	6215	318	Europe/Rome	Foiana della Chiana|Foiano|Fojano della Chiana
+3176923	Fiumicino		41.77093	12.23662	PPLA3	IT	07	80738	1	Europe/Rome	F'jumichino|Fiumicino-Isola Sacra|fiumichino
+3176946	Fiuggi		41.7978	13.22386	PPLA3	IT	07	9325	747	Europe/Rome	pywg'y
+3176959	Florence		43.77925	11.24626	PPLA	IT	16	367150	50	Europe/Rome	FLR|Fflorens|Firenca|Firence|Firense|Firenz|Firenze|Firenzi|Flarehncyja|Florans|Floransa|Florenc|Florenca|Florenceje|Florenci|Florencia|Florencie|Florencij|Florencija|Florencja|Florenco|Florens|Florensa|Florensiya|Florensya|Florenta|Florentia|Florentzia|Florenz|Lungsod ng Florencia|Sciorenza|fei leng cui|firentsue|florensa|flwrans|flwrns|flwrnsa|flxrens|fu luo lun sa|peullolenseu
+3176970	Fiorano		44.53889	10.81166	PPLA3	IT	05	16278	125	Europe/Rome	Fiorano Modenese
+3176983	Finale Emilia		44.83373	11.29378	PPLA3	IT	05	9044	15	Europe/Rome	Finale nell'Emilia
+3176988	Filottrano		43.43553	13.35141	PPLA3	IT	10	5637	270	Europe/Rome	firottorano
+3177009	Figline Valdarno		43.61995	11.47191	PPLA3	IT	16	13287	125	Europe/Rome	Figline e Incisa Valdarno
+3177029	Fidenza		44.86694	10.06039	PPLA3	IT	05	21952	75	Europe/Rome	Fidency|San Donnino
+3177046	Fiano Romano		42.15538	12.59467	PPLA3	IT	07	11417	97	Europe/Rome	
+3177090	Ferrara		44.83804	11.62057	PPLA2	IT	05	132009	9	Europe/Rome	Ferrare|fei la la
+3177099	Fermo		43.16296	13.72274	PPLA2	IT	10	18109	319	Europe/Rome	Firmum Picenum|ferumo
+3177100	Fermignano		43.69311	12.65437	PPLA3	IT	10	7309	200	Europe/Rome	feruminyano
+3177102	Ferentino		41.69119	13.2562	PPLA3	IT	07	12539	395	Europe/Rome	
+3177219	Fano		43.84052	13.01665	PPLA3	IT	10	60978	12	Europe/Rome	Fanu|Fanum Fortunae
+3177250	Falconara Marittima		43.62558	13.39954	PPLA3	IT	10	25948	5	Europe/Rome	Falconara Alta
+3177300	Faenza		44.29007	11.87948	PPLA3	IT	05	41714	35	Europe/Rome	Faenca|faentsua
+3177314	Fabrica di Roma		42.33444	12.29873	PPLA3	IT	07	5108	296	Europe/Rome	
+3177315	Fabriano		43.33941	12.90327	PPLA3	IT	10	23230	325	Europe/Rome	Fabrianum|faburiano
+3177317	Fabbrico		44.87214	10.80893	PPLA3	IT	05	6149	25	Europe/Rome	
+3177363	Ercolano		40.80783	14.35012	PPLA3	IT	04	53576	44	Europe/Rome	Gerkulanum|Resina
+3177400	Empoli		43.71795	10.94758	PPLA3	IT	16	34394	28	Europe/Rome	enpori
+3177640	Decima		44.71045	11.22978	PPL	IT	05	5181	18	Europe/Rome	
+3177814	Crevalcore		44.71966	11.14765	PPLA3	IT	05	9017	20	Europe/Rome	
+3178014	Corridonia		43.24677	13.5069	PPLA3	IT	10	8626	255	Europe/Rome	
+3178019	Correggio		44.76737	10.78345	PPLA3	IT	05	15571	31	Europe/Rome	Coreggio|Coregio|Correggio i Italia|Corrigium|Karehdzha|Knizectvi Correggio|Koredzho|Koredzo|Korredzho|ke lei jiao|korrejjo|kwrjw|kwrydjw
+3178099	Cori		41.64358	12.91121	PPLA3	IT	07	6376	384	Europe/Rome	Cora|Kori|Kory|ke li|koli|kori
+3178116	Corcolle		41.90421	12.73654	PPL	IT	07	5788	47	Europe/Rome	Querquetula
+3178137	Copparo		44.89263	11.82287	PPLA3	IT	05	8903	3	Europe/Rome	
+3178245	Comacchio		44.69478	12.18194	PPLA3	IT	05	8409	0	Europe/Rome	Cumaculum|Komakio|Komakk'o|ke ma ji ao|komakkio|kwmachyw|kwmakyw
+3178263	Colorno		44.92572	10.37361	PPLA3	IT	05	7106	29	Europe/Rome	
+3178398	Colleferro		41.72722	13.00481	PPLA3	IT	07	20736	218	Europe/Rome	Kolleferro|korreferro
+3178402	Colle di Val d'Elsa		43.42107	11.12739	PPLA3	IT	16	16625	141	Europe/Rome	Colle Val d'Elsa|Kole-dzi-Val'-d'Ehl'sa|Kolle-di-Val'-d'Ehl'sa
+3178416	Collecchio		44.75197	10.2154	PPLA3	IT	05	7988	112	Europe/Rome	
+3178505	Codigoro		44.83093	12.11073	PPLA3	IT	05	6752	3	Europe/Rome	
+3178587	Civitavecchia		42.09325	11.79674	PPLA3	IT	07	47543	10	Europe/Rome	Chivitavekija|Chivitavekk'ja|chivuitavuekkia|jbt bkt|tshyfytafykya
+3178595	Civita Castellana		42.29304	12.40885	PPLA3	IT	07	11745	145	Europe/Rome	
+3178619	Città di Castello	Citta di Castello	43.46556	12.2375	PPLA3	IT	18	22497	288	Europe/Rome	Chita Di Kastelo|Chita di Kastelo|Citta di Castello (Perugia)|Citti Di Castello|Tifernum Tiberinum
+3178631	Cisterna di Latina		41.5908	12.82808	PPLA3	IT	07	27362	77	Europe/Rome	Cisterna
+3178670	Capanne-Prato-Cinquale		43.9972	10.15636	PPL	IT	16	8270	6	Europe/Rome	Cinquale|Marina di Montignoso
+3178683	Cimitile		40.94231	14.52558	PPLA3	IT	04	7084	40	Europe/Rome	chimitire
+3178726	Cicciano		40.96402	14.53487	PPLA3	IT	04	12639	50	Europe/Rome	chitchano
+3178738	Ciampino		41.80064	12.60158	PPLA3	IT	07	38277	124	Europe/Rome	Champino|chanpino
+3178796	Chieti		42.34827	14.16494	PPLA2	IT	01	44444	330	Europe/Rome	Chieta|K'eti|Teate|kieti
+3178855	Chiaravalle		43.60114	13.32511	PPLA3	IT	10	13465	22	Europe/Rome	Chiaravalle Marche|kiaravuarre
+3178874	Chianciano Terme		43.04181	11.81205	PPLA3	IT	16	6162	475	Europe/Rome	Bagni di Chianciano|Chianciano|Chianciano Bagni|Il Bagno
+3178956	Cesenatico		44.19987	12.3991	PPLA3	IT	05	18925	2	Europe/Rome	Chezenatiko|chezenatiko
+3178957	Cesena		44.1391	12.24315	PPLA3	IT	05	97137	44	Europe/Rome	Caesena|Cesene|Chezena|Zisena|chezena
+3178974	Cesano		42.07375	12.33711	PPL	IT	07	6549	240	Europe/Rome	
+3178984	Cesa		40.96287	14.23081	PPLA3	IT	04	8496	40	Europe/Rome	
+3178998	Cervia		44.26204	12.34812	PPLA3	IT	05	28700	5	Europe/Rome	Chervia|cheruvuia
+3178999	Cerveteri		41.9908	12.09082	PPLA3	IT	07	15883	81	Europe/Rome	Agylla|Caere|Care|Cerveleri|Cherveteri|Chisra|Cisra|cheruvueteri
+3179024	Certaldo		43.54768	11.03924	PPLA3	IT	16	12981	67	Europe/Rome	
+3179109	Cercola		40.86043	14.35733	PPLA3	IT	04	17821	75	Europe/Rome	cherukora
+3179141	Ceprano		41.54572	13.51473	PPLA3	IT	07	5740	105	Europe/Rome	
+3179162	Cento		44.73099	11.28716	PPLA3	IT	05	18191	15	Europe/Rome	Centas|Centum|Chento|chento|qin tuo|sntw  frara|tshntw|zntw
+3179188	Cellole		41.20338	13.85332	PPLA3	IT	04	5765	19	Europe/Rome	
+3179216	Celano		42.08077	13.517	PPLA3	IT	01	9966	800	Europe/Rome	
+3179235	Cecina		43.30621	10.51729	PPLA3	IT	16	22018	15	Europe/Rome	Chechina|chechina
+3179241	Cecchina		41.70161	12.64972	PPL	IT	07	9141	220	Europe/Rome	Chekina|tshykyna
+3179243	Ceccano		41.57236	13.32901	PPLA3	IT	07	14805	200	Europe/Rome	Chekkano
+3179254	Cavriago		44.69457	10.52591	PPLA3	IT	05	8912	78	Europe/Rome	Capriago|Gavriago
+3179272	Cavezzo		44.835	11.0289	PPLA3	IT	05	5464	24	Europe/Rome	
+3179288	Cave		41.81682	12.94055	PPLA3	IT	07	8210	399	Europe/Rome	kavue
+3179337	Cava Dè Tirreni	Cava De Tirreni	40.69954	14.70773	PPLA3	IT	04	53130	212	Europe/Rome	Cava|Cava de' Tirreni|Cava de'Tirreni|Cava dei Tirreni
+3179347	Cattolica		43.96182	12.73631	PPLA3	IT	05	16189	12	Europe/Rome	kattorika
+3179405	Castiglion Fiorentino		43.34308	11.91995	PPLA3	IT	16	8315	345	Europe/Rome	Castiglione Fiorentino
+3179419	Castiglione del Lago		43.12457	12.03982	PPLA3	IT	18	5344	304	Europe/Rome	
+3179441	Castenaso		44.51398	11.46842	PPLA3	IT	05	8961	42	Europe/Rome	
+3179443	Castel Volturno		41.03288	13.94354	PPLA3	IT	04	21881	3	Europe/Rome	
+3179479	Castel San Pietro Terme		44.39854	11.58546	PPLA3	IT	05	11081	75	Europe/Rome	Castel San Pietro dell'Emilia
+3179488	Castel San Giorgio		40.78198	14.7009	PPLA3	IT	04	7038	90	Europe/Rome	
+3179514	Castelnuovo Rangone		44.54935	10.9335	PPLA3	IT	05	8064	76	Europe/Rome	
+3179546	Castelnovo ne'Monti		44.43556	10.40329	PPLA3	IT	05	10046	711	Europe/Rome	Castelnovo ne Monti|Castelnovo ne' Monti|Castelnuovo ne' Monti
+3179547	Castelnovo di Sotto		44.81253	10.56694	PPLA3	IT	05	7401	27	Europe/Rome	Castelnuovo di sotto
+3179560	Castel Maggiore		44.57707	11.36071	PPLA3	IT	05	16068	29	Europe/Rome	Kastel Madzhore
+3179561	Castel Madama		41.9735	12.86782	PPLA3	IT	07	6037	428	Europe/Rome	
+3179649	Castellarano		44.51825	10.73727	PPLA3	IT	05	9251	149	Europe/Rome	
+3179661	Castellammare di Stabia		40.70211	14.48685	PPLA3	IT	04	66164	6	Europe/Rome	Castellammare|Estabia|Kastelamare di Stabija|Stabiae|Stabie
+3179686	Castelfranco Emilia		44.59445	11.04979	PPLA3	IT	05	17315	42	Europe/Rome	Castelfranco d'Emilia|Castelfranco dell'Emilia
+3179687	Castelfranco di Sotto		43.70368	10.7463	PPLA3	IT	16	8291	16	Europe/Rome	Castelfranco
+3179696	Castelfiorentino		43.60963	10.96772	PPLA3	IT	16	12656	50	Europe/Rome	
+3179697	Castelfidardo		43.45916	13.55044	PPLA3	IT	10	14892	199	Europe/Rome	
+3179703	Castel di Sangro		41.78392	14.10653	PPLA3	IT	01	5891	793	Europe/Rome	
+3179735	Castel Bolognese		44.31981	11.79903	PPLA3	IT	05	7537	42	Europe/Rome	
+3179781	Cassino		41.48581	13.82835	PPLA3	IT	07	21074	40	Europe/Rome	Kassino|kasshino
+3179806	Casoria		40.90751	14.293	PPLA3	IT	04	73918	70	Europe/Rome	kazoria
+3179866	Caserta		41.07262	14.33231	PPLA2	IT	04	72844	68	Europe/Rome	CTJ|Caserte|Kazerta|kazeruta
+3179977	Cascina		43.67557	10.55494	PPLA3	IT	16	40512	8	Europe/Rome	
+3180072	Casapulla		41.07665	14.28927	PPLA3	IT	04	8113	46	Europe/Rome	
+3180110	Casandrino		40.92845	14.24744	PPLA3	IT	04	13179	59	Europe/Rome	kazandorino
+3180161	Casaluce		40.99785	14.19671	PPLA3	IT	04	9969	25	Europe/Rome	Fertilia
+3180172	Casalnuovo di Napoli		40.90969	14.34205	PPLA3	IT	04	45796	26	Europe/Rome	Casalnuovo
+3180177	Casalmaggiore		44.98981	10.42055	PPLA3	IT	09	10438	26	Europe/Rome	Casalis Maior|kazarumajjore
+3180191	Casalgrande		44.58466	10.7355	PPLA3	IT	05	7451	97	Europe/Rome	
+3180224	Casalecchio di Reno		44.47563	11.27495	PPLA3	IT	05	33789	61	Europe/Rome	Casalacc'
+3180240	Casal di Principe		41.00996	14.13013	PPLA3	IT	04	20589	16	Europe/Rome	
+3180247	Casalbordino-Miracoli		42.15354	14.59912	PPLA3	IT	01	5028	152	Europe/Rome	Casalbordino
+3180423	Carrara		44.07926	10.09789	PPLA3	IT	16	58666	100	Europe/Rome	Apuania|Carara|Carrare|Karrara|karrara
+3180445	Carpi		44.78237	10.8777	PPLA3	IT	05	71148	28	Europe/Rome	Cherp|Karpi|karupi
+3180541	Cardito		40.94643	14.29533	PPLA3	IT	04	21458	33	Europe/Rome	karudito
+3180601	Capua		41.10519	14.21269	PPLA3	IT	04	15438	25	Europe/Rome	Capeva|Capoa|Capoue|Capua Nova|Kapua|Kapue|Kapuja|Kapuo|Kapye|ka pu a|kabwa|kapua|kapwa
+3180630	Capri		40.55073	14.24263	PPLA3	IT	04	6770	142	Europe/Rome	Capreae|Capri citta|Capri city|Capri stadt|Ciudad de Capri|Enez Capri|Insula Capri|Isula e Capri|Kapri|Kapris|PRJ|Stadt Capri|Ville de Capri|Vostrau Kapry|ka pri|ka pu li dao|kabry|kapeuli seom|kapry|kapuri dao|kypry
+3180644	Capranica		42.25849	12.17278	PPLA3	IT	07	5271	370	Europe/Rome	kapuranika
+3180682	Capodrise		41.04268	14.30607	PPLA3	IT	04	9654	34	Europe/Rome	
+3180725	Capena		42.14247	12.54513	PPLA3	IT	07	5542	160	Europe/Rome	kapena
+3180733	Capannori		43.84171	10.57271	PPLA3	IT	16	41116	15	Europe/Rome	Kapannori
+3180902	Camucia-Monsigliolo		43.25926	11.97114	PPL	IT	16	6074	251	Europe/Rome	
+3180918	Camposano		40.95242	14.52991	PPLA3	IT	04	5309	43	Europe/Rome	kanpozano
+3180944	Campo Marzio		41.91112	12.47442	PPLX	IT	07	5507	32	Europe/Rome	Campo de Marte|Campus Martius|Kampo Marcio|Kampo-Marcio|qmpw mrzyw|zhan shen guang chang
+3180970	Campogalliano		44.68874	10.84705	PPLA3	IT	05	6234	43	Europe/Rome	kanpogarriano
+3180991	Campobasso		41.55947	14.66737	PPLA	IT	11	49230	701	Europe/Rome	Campobass|Campubbassu|Campus Bassus|Kampobasso|QPB|kanpobasso
+3181018	Campi Bisenzio		43.8245	11.13027	PPLA3	IT	16	32871	38	Europe/Rome	Campo Bisenzio
+3181061	Campagnano di Roma		42.1357	12.37358	PPLA3	IT	07	7179	270	Europe/Rome	Kampan'jano-di-Roma
+3181102	Camerano		43.52774	13.55257	PPLA3	IT	10	5368	231	Europe/Rome	kamerano
+3181125	Camaiore		43.94265	10.29754	PPLA3	IT	16	26746	34	Europe/Rome	Kamajore
+3181140	Calvizzano		40.90782	14.18581	PPLA3	IT	04	11194	135	Europe/Rome	karuvuittsuano
+3181199	Calenzano		43.85447	11.16608	PPLA3	IT	16	12623	68	Europe/Rome	
+3181212	Calderara di Reno		44.56307	11.27111	PPLA3	IT	05	6287	30	Europe/Rome	
+3181222	Calcinelli		43.75398	12.91959	PPL	IT	10	5198	66	Europe/Rome	
+3181258	Caivano		40.95753	14.30591	PPLA3	IT	04	34604	27	Europe/Rome	Kajvano|kaivuano
+3181277	Cagli		43.54771	12.65229	PPLA3	IT	10	5094	276	Europe/Rome	kari
+3181311	Cadelbosco di Sopra		44.76573	10.59898	PPLA3	IT	05	6162	33	Europe/Rome	Cadelbosco
+3181443	Budrio		44.53745	11.53439	PPLA3	IT	05	8941	25	Europe/Rome	
+3181471	Brusciano		40.92237	14.42386	PPLA3	IT	04	15238	27	Europe/Rome	burushano
+3181521	Brisighella		44.22228	11.77358	PPLA3	IT	05	7598	115	Europe/Rome	bryzyglh|burijigerra
+3181622	Bracigliano		40.8188	14.70772	PPLA3	IT	04	5375	327	Europe/Rome	
+3181628	Bracciano		42.10271	12.16565	PPLA3	IT	07	12459	280	Europe/Rome	Brachchano|buratchano
+3181680	Boscotrecase		40.77296	14.46185	PPLA3	IT	04	10331	86	Europe/Rome	bosukotorekaze
+3181683	Boscoreale		40.77274	14.48118	PPLA3	IT	04	26861	65	Europe/Rome	Boskoreale|Buscuriali|Nemus Regale|Vuoscoriale|bo si ke lei ya lai|boseukolealle|bosukoreare|bwskwryalh
+3181754	Borgo San Lorenzo		43.95548	11.38561	PPLA3	IT	16	9716	193	Europe/Rome	
+3181819	Borgo a Buggiano		43.87522	10.73482	PPLA3	IT	16	7302	41	Europe/Rome	Buggiano
+3181854	Boretto		44.90157	10.55147	PPLA3	IT	05	5106	23	Europe/Rome	
+3181891	Bondeno		44.88944	11.41542	PPLA3	IT	05	7519	11	Europe/Rome	
+3181928	Bologna		44.49381	11.33875	PPLA	IT	05	394843	54	Europe/Rome	BLQ|Baljon'ja|Bologne|Bolon'ja|Bolona|Bolonha|Bolonia|Bolonija|Bolonja|Bolonjo|Bolonya|Bononia|Bulaggna|Bulogna|bo luo ni ya|bollonya|boronya|bwlwnya|bwlwnyh
+3181939	Bojano		41.4853	14.47075	PPLA3	IT	11	6014	482	Europe/Rome	Boiano|boviani
+3182040	Bientina		43.70826	10.62116	PPLA3	IT	16	5121	10	Europe/Rome	
+3182059	Bibbiena		43.69876	11.81474	PPLA3	IT	16	6394	425	Europe/Rome	
+3182060	Bibbiano		44.66292	10.47391	PPLA3	IT	05	5571	121	Europe/Rome	
+3182179	Benevento		41.1307	14.77816	PPLA2	IT	04	58418	135	Europe/Rome	Benevent|Beneventum|Beneviento|Benewent|QBV|benevuento
+3182260	Bazzano		44.50176	11.08675	PPLA3	IT	05	6131	88	Europe/Rome	
+3182272	Battipaglia		40.60861	14.98209	PPLA3	IT	04	47104	72	Europe/Rome	
+3182289	Bastia umbra		43.06425	12.54612	PPLA3	IT	18	17831	195	Europe/Rome	
+3182336	Barra		40.84255	14.31849	PPL	IT	04	36642	15	Europe/Rome	
+3182337	Baronissi		40.74817	14.7738	PPLA3	IT	04	12383	226	Europe/Rome	
+3182390	Barberino di Mugello		43.9993	11.23676	PPLA3	IT	16	5680	270	Europe/Rome	Barberino
+3182411	Barano d'Ischia		40.71472	13.92522	PPLA3	IT	04	9044	210	Europe/Rome	Barano
+3182501	Bagnolo in Piano		44.76437	10.67358	PPLA3	IT	05	7663	32	Europe/Rome	Bagnolo
+3182518	Bagnoli		40.81322	14.16807	PPL	IT	04	23333	3	Europe/Rome	Bagnole|Ban'oli|Banoli|banyori
+3182522	Bagno a Ripoli		43.75115	11.32252	PPLA3	IT	16	5121	75	Europe/Rome	
+3182533	Bagni di Tivoli		41.95	12.71667	PPL	IT	07	9418	70	Europe/Rome	Acque Albule|Acque Albule Bagni|Bagni|Bagni Acque Albule|Bagni Albule
+3182552	Bagnacavallo		44.41402	11.97813	PPLA3	IT	05	8550	11	Europe/Rome	banyakavuarro
+3182599	Bacoli		40.79672	14.07349	PPLA3	IT	04	25590	30	Europe/Rome	Bauli|bakori
+3182636	Avezzano		42.02896	13.42641	PPLA3	IT	01	37808	695	Europe/Rome	Aveccano
+3182640	Aversa		40.97259	14.20745	PPLA3	IT	04	52974	39	Europe/Rome	Averza|avuerusa
+3182650	Avellino		40.91494	14.79103	PPLA2	IT	04	48104	348	Europe/Rome	Abellinum|QVN|avuerrino
+3182651	Avella		40.95995	14.60087	PPLA3	IT	04	7372	207	Europe/Rome	
+3182696	Atripalda		40.91867	14.82721	PPLA3	IT	04	8974	294	Europe/Rome	
+3182697	Atri		42.57642	13.98899	PPLA3	IT	01	5854	444	Europe/Rome	
+3182749	Ascoli Piceno		42.85351	13.57395	PPLA2	IT	10	41741	154	Europe/Rome	Ascoli|Askoli Picheno|Askoli-Picheno|QNO
+3182765	Arzano		40.90959	14.26519	PPLA3	IT	04	34933	74	Europe/Rome	arutsuano
+3182778	Artena		41.74126	12.90667	PPLA3	IT	07	10805	420	Europe/Rome	arutena
+3182848	Arienzo		41.02734	14.4977	PPLA3	IT	04	5333	103	Europe/Rome	Arienzo San Felice
+3182851	Ariccia		41.72063	12.6723	PPLA3	IT	07	17487	412	Europe/Rome	Aricia|aritcha
+3182878	Argenta		44.61397	11.83547	PPLA3	IT	05	7064	4	Europe/Rome	Ardzhenta|Argentea|Arjenta|a er zhen ta|argnta|arjnta|arujenta
+3182884	Arezzo		43.46276	11.88068	PPLA2	IT	16	100734	296	Europe/Rome	Arecco
+3182897	Ardea		41.60742	12.54158	PPLA3	IT	07	17078	37	Europe/Rome	Ardea i Italia|Ardeja|a er dai ya|aleudea|ardya|arudea
+3182957	Aprilia		41.59452	12.65419	PPLA3	IT	07	74977	80	Europe/Rome	Aprilia i Lazio|Aprilija|QZR|a pu li li ya|abrylya|apeulillia|apriliya|aprylya|apuriria
+3183002	Anzola dell'Emilia		44.54197	11.20548	PPLA3	IT	05	8927	38	Europe/Rome	Anzola|Anzola d'Emilia
+3183005	Anzio		41.45263	12.62157	PPLA3	IT	07	45403	3	Europe/Rome	Ancio|Antium|antsuio
+3183061	Anguillara Sabazia		42.0792	12.28368	PPLA3	IT	07	14121	195	Europe/Rome	Anguillara|Anquillara Sabazia
+3183063	Angri		40.73815	14.5707	PPLA3	IT	04	31632	32	Europe/Rome	
+3183089	Ancona		43.60717	13.5103	PPLA	IT	10	89994	16	Europe/Rome	AOI|Ancone|Anconn-a|Ankona|an ke na|ankona
+3183098	Anagni		41.7435	13.15542	PPLA3	IT	07	9206	424	Europe/Rome	Anagnia
+3183099	Anacapri		40.5517	14.21225	PPLA3	IT	04	6403	275	Europe/Rome	anakapuri
+3183113	Amelia		42.55177	12.42076	PPLA3	IT	18	5537	405	Europe/Rome	Amelija|Ameria|a mei li ya|amellia|ameria|amylya|amylya  ambrya
+3183147	Altopascio		43.81618	10.67668	PPLA3	IT	16	9413	19	Europe/Rome	
+3183287	Alfonsine		44.50768	12.03743	PPLA3	IT	05	9838	6	Europe/Rome	arufonshine
+3183356	Albano Laziale		41.72748	12.659	PPLA3	IT	07	26684	380	Europe/Rome	Albano
+3183365	Alatri		41.73187	13.3412	PPLA3	IT	07	10308	502	Europe/Rome	
+3183378	Airola		41.05871	14.55924	PPLA3	IT	04	7305	270	Europe/Rome	
+3183412	Agropoli		40.34923	14.99067	PPLA3	IT	04	17335	24	Europe/Rome	Agruopulo
+3183441	Agliana		43.90246	11.00531	PPLA3	IT	16	14561	46	Europe/Rome	ariana
+3183446	Agerola		40.63771	14.53884	PPLA3	IT	04	7348	670	Europe/Rome	Adzherola|ajerora
+3183455	Afragola		40.92298	14.30935	PPLA3	IT	04	64470	43	Europe/Rome	Afravola|afuragora
+3183539	Acilia-Castel Fusano-Ostia Antica		41.76337	12.33078	PPL	IT	07	129362	5	Europe/Rome	Achilia-Kastel Fusano-Ostia Antika
+3183541	Acerra		40.94477	14.3714	PPLA3	IT	04	59910	28	Europe/Rome	Acerrae|acherra
+3183581	Abbadia San Salvatore		42.8812	11.6722	PPLA3	IT	16	6364	822	Europe/Rome	Abbadia San Salvadore
+3215081	Gatteo-Sant'Angelo		44.11194	12.39139	PPLA3	IT	05	5603	15	Europe/Rome	Gati|Gatteo
+3215340	Lido Adriano		44.41673	12.30552	PPL	IT	05	5693	2	Europe/Rome	
+6534227	Monte Argentario		42.43452	11.11954	PPLA3	IT	16	12147	28	Europe/Rome	Manteh-Ardzhehntarya|Mons Argentarius|Monte Ardzhentario|Monte Arjentario|Monte-Ardzhentario|Munti Argintario|meng tai ya er zhen ta liao|montealeujentalio|mwnth arjntaryw
+6534228	Guidonia Montecelio		41.99362	12.72238	PPLA3	IT	07	89165	92	Europe/Rome	Guidonia
+6534229	Cervinara		41.02042	14.61444	PPLA3	IT	04	10150	290	Europe/Rome	
+6534231	Montoro Superiore		40.81699	14.79841	PPL	IT	04	8054	265	Europe/Rome	
+6534242	Pieve a Nievole		43.88119	10.7999	PPLA3	IT	16	8704	28	Europe/Rome	
+6534251	San Cipriano d'Aversa		40.99881	14.13173	PPLA3	IT	04	13416	20	Europe/Rome	
+6534252	San Felice A Cancello		41.01702	14.48736	PPLA3	IT	04	16571	89	Europe/Rome	
+6534253	San Nicola la Strada		41.05237	14.33334	PPLA3	IT	04	21147	58	Europe/Rome	
+6534254	Crispano		40.95263	14.28572	PPLA3	IT	04	11579	37	Europe/Rome	
+6534255	Pollena Trocchia		40.85134	14.37911	PPLA3	IT	04	11880	149	Europe/Rome	
+6534256	Quarto		40.87822	14.14352	PPLA3	IT	04	37683	55	Europe/Rome	Kvarto
+6534261	Ozzano dell'Emilia		44.44427	11.47552	PPLA3	IT	05	8825	66	Europe/Rome	
+6534262	Casagiove		41.07124	14.31163	PPLA3	IT	04	13654	55	Europe/Rome	
+6534263	Frignano		40.99811	14.17913	PPLA3	IT	04	8487	30	Europe/Rome	
+6534264	Orta di Atella		40.96441	14.26854	PPLA3	IT	04	24750	36	Europe/Rome	
+6534265	San Marcellino		40.99001	14.17583	PPLA3	IT	04	12558	36	Europe/Rome	
+6534266	Teverola		40.99561	14.20763	PPLA3	IT	04	12175	25	Europe/Rome	
+6534267	Casavatore		40.89921	14.27663	PPLA3	IT	04	18663	80	Europe/Rome	
+6534268	Volla		40.87363	14.34085	PPLA3	IT	04	22911	25	Europe/Rome	
+6534269	Santa Maria La Carità	Santa Maria La Carita	40.71611	14.50984	PPLA3	IT	04	11210	30	Europe/Rome	
+6534270	Trecase		40.76941	14.43773	PPLA3	IT	04	8446	99	Europe/Rome	
+6534271	Sant'Egidio del Monte Albino		40.73871	14.59454	PPLA3	IT	04	7564	60	Europe/Rome	
+6534272	Bellizzi		40.61981	14.94685	PPLA3	IT	04	10811	60	Europe/Rome	
+6534273	Alba Adriatica		42.83176	13.9259	PPLA3	IT	01	11165	5	Europe/Rome	
+6534277	Lusciano		40.97001	14.19043	PPLA3	IT	04	14107	44	Europe/Rome	
+6534278	Parete		40.95891	14.16193	PPLA3	IT	04	10989	62	Europe/Rome	
+6534279	Piedimonte Matese		41.35082	14.36803	PPLA3	IT	04	11220	170	Europe/Rome	
+6534284	Tor Lupara		41.99771	12.61814	PPLA3	IT	07	20843	125	Europe/Rome	
+6534675	Castel di Lama		42.86435	13.71929	PPLA3	IT	10	7216	81	Europe/Rome	
+6534684	Capraia e Limite		43.74535	10.98342	PPLA3	IT	16	5920	28	Europe/Rome	
+6534685	Tavarnelle Val di Pesa		43.56184	11.17152	PPLA3	IT	16	7153	366	Europe/Rome	
+6534758	Lettere		40.70491	14.54494	PPLA3	IT	04	5605	353	Europe/Rome	
+6534801	Montecorvino Pugliano		40.67921	14.94475	PPLA3	IT	04	7811	363	Europe/Rome	
+6535292	Succivo		40.96801	14.25563	PPLA3	IT	04	8148	35	Europe/Rome	
+6535295	Casamicciola Terme		40.74661	13.91202	PPLA3	IT	04	8011	43	Europe/Rome	
+6535296	Castello di Cisterna		40.91594	14.41117	PPLA3	IT	04	7187	34	Europe/Rome	
+6535297	San Vitaliano		40.92442	14.47463	PPLA3	IT	04	6072	30	Europe/Rome	
+6535626	Carinaro		40.98291	14.21963	PPLA3	IT	04	6875	29	Europe/Rome	
+6535628	Curti		41.07616	14.28039	PPLA3	IT	04	7073	40	Europe/Rome	
+6535630	Villa di Briano		41.00001	14.16073	PPLA3	IT	04	5824	28	Europe/Rome	
+6535632	Casapesenna		40.99151	14.13613	PPLA3	IT	04	6295	25	Europe/Rome	
+6535637	Massa di Somma		40.84551	14.37513	PPLA3	IT	04	5573	166	Europe/Rome	
+6535740	Zuni		41.21722	14.13082	PPLA3	IT	04	5856	118	Europe/Rome	
+6543990	Cantagrillo-Casalguidi		43.86937	10.91386	PPL	IT	16	6532	76	Europe/Rome	
+6545118	Prati		41.90943	12.46819	PPLX	IT	07	14631	27	Europe/Rome	
+6545156	Castro Pretorio		41.90688	12.50381	PPLX	IT	07	5228	72	Europe/Rome	
+6545157	Esquilino		41.89931	12.5139	PPLX	IT	07	21263	56	Europe/Rome	
+6545159	Monti		41.89547	12.49939	PPLX	IT	07	11956	67	Europe/Rome	
+6545164	Testaccio		41.86812	12.48163	PPLX	IT	07	7563	15	Europe/Rome	
+6589958	Tortoreto Lido		42.79956	13.94205	PPL	IT	01	6203	4	Europe/Rome	
+6620312	Torvaianica		41.62112	12.46197	PPL	IT	07	17235	3	Europe/Rome	Torvajanica
+6692061	Rastignano-Carteria di Sesto		44.43623	11.35695	PPL	IT	05	5231	97	Europe/Rome	
+6693938	Marina di Cerveteri		41.97997	12.05295	PPL	IT	07	7720	12	Europe/Rome	
+6694861	Ara Nova		41.933	12.2398	PPL	IT	07	6158	73	Europe/Rome	Aranova
+6698332	Infernetto		41.73456	12.36159	PPLX	IT	07	29838	12	Europe/Rome	
+6698333	Casal Palocco		41.74845	12.34726	PPLX	IT	07	32706	11	Europe/Rome	
+6698334	Vitinia		41.79124	12.4081	PPL	IT	07	5799	43	Europe/Rome	
+6698405	Donoratico		43.16927	10.56744	PPL	IT	16	5046	10	Europe/Rome	
+6946420	Parioli		41.9257	12.4877	PPLX	IT	07	12514	62	Europe/Rome	
+7302105	Lavinio		41.5035	12.58973	PPL	IT	07	20000	25	Europe/Rome	Lavinio - Lido di Enea|Lavinion|Lavinium|Lido di Enea
+7506720	Villa Adriana		41.95499	12.77216	PPL	IT	07	12008	120	Europe/Rome	
+7521542	Della Vittoria		41.90866	12.44588	PPLX	IT	07	33356	0	Europe/Rome	
+7521545	Ostiense		41.87071	12.48141	PPLX	IT	07	58302	0	Europe/Rome	
+7521549	Flaminio		41.92846	12.46948	PPLX	IT	07	11682	0	Europe/Rome	
+7521551	Portuense		41.86905	12.44099	PPLX	IT	07	76162	0	Europe/Rome	
+7521554	Trionfale		41.92131	12.4415	PPLX	IT	07	52970	0	Europe/Rome	
+7521556	Gianicolense		41.87071	12.44837	PPLX	IT	07	84547	0	Europe/Rome	
+7521558	Appio Latino		41.87122	12.52974	PPLX	IT	07	56675	0	Europe/Rome	Appio|Appio-Latino
+7521561	Pinciano		41.91151	12.47935	PPLX	IT	07	19397	0	Europe/Rome	
+8224091	Castrocaro Terme e Terra del Sole		44.18676	11.96068	PPLA3	IT	05	5555	61	Europe/Rome	
+8224092	Bellaria-Igea Marina		44.14255	12.47154	PPLA3	IT	05	17635	3	Europe/Rome	
+8378897	Sambuceto		42.42168	14.18747	PPLA3	IT	01	9596	15	Europe/Rome	
+8378910	Villanova		41.96357	12.75633	PPL	IT	07	15117	70	Europe/Rome	
+8394282	Margine Coperta-Traversagna		43.87977	10.75733	PPL	IT	16	6690	22	Europe/Rome	
+8394392	Marina di Ardea-Tor San Lorenzo		41.55439	12.54115	PPL	IT	07	20216	4	Europe/Rome	Tor San Lorenzo
+8394394	Villalba		41.95387	12.72938	PPL	IT	07	8831	70	Europe/Rome	
+8410825	Marco Simone		41.95544	12.64775	PPL	IT	07	6839	75	Europe/Rome	
+8426434	Latina Scalo		41.53157	12.94567	PPL	IT	07	6883	18	Europe/Rome	
+8449950	Villa Pigna		42.83324	13.63446	PPL	IT	10	5077	216	Europe/Rome	
+8468835	Centobuchi		42.89521	13.84809	PPL	IT	10	8384	17	Europe/Rome	
+8616976	Santa Lucia		41.9824	12.65625	PPL	IT	07	7053	35	Europe/Rome	
+8948704	Monterusciello		40.86874	14.08276	PPL	IT	04	29125	117	Europe/Rome	
+8948708	Arpino		40.88882	14.32015	PPL	IT	04	17760	28	Europe/Rome	
+8948729	Progresso		44.56892	11.3642	PPLA3	IT	05	12441	24	Europe/Rome	
+8948733	La Massimina-Casal Lumbroso		41.87332	12.35694	PPL	IT	07	11112	47	Europe/Rome	
+8948749	Chiugiana-La Commenda		43.09823	12.30818	PPL	IT	18	10604	247	Europe/Rome	
+8948752	Spicchio-Sovigliana		43.73016	10.93921	PPL	IT	16	8249	32	Europe/Rome	
+8948754	Piattoni-Villa Sant'Antonio		42.8663	13.7112	PPLA3	IT	10	7733	148	Europe/Rome	
+8948757	Colombiera-Molicciara		44.0875	10.01037	PPL	IT	08	6945	24	Europe/Rome	
+8948759	Selcetta		41.76529	12.47533	PPL	IT	07	6772	66	Europe/Rome	
+8948761	Casano-Dogana-Isola		44.07565	10.03381	PPLA3	IT	08	6704	40	Europe/Rome	
+8948764	Sala		40.85536	14.87343	PPLA3	IT	04	6237	412	Europe/Rome	
+8948766	Pontasserchio		43.77953	10.41673	PPL	IT	16	6132	5	Europe/Rome	
+8948767	Veggia-Villalunga		44.5607	10.75621	PPL	IT	05	6110	132	Europe/Rome	
+8948771	Lancusi-Penta-Bolano		40.76125	14.78524	PPL	IT	04	5839	224	Europe/Rome	
+8948774	San Donnino		43.79547	11.14654	PPL	IT	16	5772	37	Europe/Rome	
+8948776	Piazza del Galdo-Sant'Angelo		40.7739	14.71696	PPL	IT	04	5742	107	Europe/Rome	
+8948777	Lanzara		40.77473	14.67619	PPL	IT	04	5673	74	Europe/Rome	
+8948781	San Nicolò a Tordino	San Nicolo a Tordino	42.69648	13.79708	PPL	IT	01	5092	138	Europe/Rome	
+8948782	Villa Raspa		42.45542	14.18457	PPL	IT	01	5059	23	Europe/Rome	
+9036385	Ponte Sasso		43.79893	13.09452	PPL	IT	10	6060	3	Europe/Rome	Marotta
+9036386	Calvi Risorta		41.21598	14.13092	PPLA3	IT	04	5499	110	Europe/Rome	
+9610494	Labaro		41.99395	12.48476	PPL	IT	07	16305	56	Europe/Rome	
+10294260	Stella		40.86027	14.25223	PPLX	IT	04	30483	65	Europe/Rome	Stella (Rione Sanita)
+10295350	San Carlo All'Arena		40.86511	14.26291	PPLX	IT	04	69094	49	Europe/Rome	
+11257324	Spinaceto		41.77861	12.44236	PPLL	IT	07	24219	50	Europe/Rome	
+11838560	Quartieri Spagnoli		40.8409	14.24645	PPLX	IT	04	14000	53	Europe/Rome	Quartieri Spagnuoli
+12023071	Malafede		41.77451	12.37739	PPLX	IT	07	16844	59	Europe/Rome	
+12023195	Campo di Marte		43.77693	11.27707	PPLX	IT	16	88588	54	Europe/Rome	
+12070058	Chiaia		40.83255	14.22677	PPLX	IT	04	40730	6	Europe/Rome	
+12070059	Chiaiano		40.88101	14.20759	PPLX	IT	04	23396	229	Europe/Rome	
+12070060	Vicaria		40.86151	14.27328	PPLX	IT	04	15062	21	Europe/Rome	
+12070061	San Ferdinando		40.83342	14.24751	PPLX	IT	04	18404	53	Europe/Rome	
+12070062	Mercato		40.84512	14.27241	PPLX	IT	04	9352	3	Europe/Rome	
+12070063	Pendino		40.84708	14.26321	PPLX	IT	04	16848	21	Europe/Rome	
+12070064	Arenella		40.85734	14.2228	PPLX	IT	04	67634	233	Europe/Rome	
+12070065	Avvocata		40.85432	14.24325	PPLX	IT	04	33001	104	Europe/Rome	
+12070066	Montecalvario		40.84436	14.24555	PPLX	IT	04	23050	74	Europe/Rome	
+12070067	Scampia		40.90347	14.23736	PPLX	IT	04	23377	114	Europe/Rome	
+12070068	San Giuseppe		40.84507	14.2517	PPLX	IT	04	5191	35	Europe/Rome	
+12070069	San Pietro a Patierno		40.88566	14.29008	PPLX	IT	04	17324	85	Europe/Rome	
+12070070	San Lorenzo		40.85686	14.26481	PPLX	IT	04	48078	29	Europe/Rome	
+12070071	Zona Industriale		40.84788	14.28355	PPLX	IT	04	6241	7	Europe/Rome	
+12188855	Casal de' Pazzi		41.92884	12.56582	PPLX	IT	07	27206	37	Europe/Rome	
+12188856	Tor Tre Teste		41.88233	12.58518	PPLX	IT	07	11417	46	Europe/Rome	
+12188858	Giardinetti-Tor Vergata		41.85305	12.61853	PPLX	IT	07	20680	64	Europe/Rome	
+12188859	Casal Bertone		41.89821	12.53413	PPLX	IT	07	16273	37	Europe/Rome	
+13607980	Chieti Scalo		42.35904	14.13867	PPLX	IT	01	22500	38	Europe/Rome	
+13734305	Pablo		44.80566	10.30789	PPLX	IT	05	15680	51	Europe/Rome	
+3166645	Serravalle		43.96897	12.48167	PPLA	SM	09	9258	119	Europe/San_Marino	Olnanum|Seravale|sai la wa lai|sairavale|selaballe|serabhala|seravale|seravile|seravuarre|srwalh|syrafalh|syrafally
+3168070	San Marino		43.93667	12.44639	PPLC	SM	07	4500	683	Europe/San_Marino	Agios Marinos|Altepetl San Marino|Cathair San Mairine|Ceety o San Marino|Cidade de San Marino|Cita e San Marino|Citad da San Marino|Citta di San Marino|City of San Marino|Ciuda de San Marino|Ciudad de San Marino|Ciutat de San Marino|Civitas Sancti Marini|Dinas San Marino|Ilu San Marino|Ker San Marino|Orasul San Marino|Saint-Marin|San Marinas|San Marino Citta|San Marino by|San Marino i San Marino|San Marino sehri|San Marins|San-Marino|San-Maryna|Sanmarino|Sant Marin|Sao Marino|Sen Maren|Sita de San Marin|Sita ed San Marin|Stadt San Marino|Thanh pho San Marino|Ville de Saint-Marin|ceyint marino nakaram|san ma ri no|san marynw almdynt|san-marino|sanmalino
+3170472	Poggio di Chiesanuova		43.90451	12.42142	PPLA	SM	02	951	475	Europe/San_Marino	Chiesanuova|Ciesanova|Ecclesia Nova|K'ezanuova|Kiezanuova|Kjezanuova|Podzhio K'ezanuova|Podzho di K'ezanuova|Poggio Chiesanuova|Puggiu Cresianova|bwjyw dy kyyzanwfa|ji ai sa nu ou wa|kiesanuoba|kiezanuovua|kyyzanwwa|kyzanwwa|poggiyo di ci'esanu'ova|poji'o di ci'esanu'ova|poji'o di ciyesanu'obha|pwjyw dy chyzanwya
+3172906	Monte Giardino		43.90878	12.48201	PPLA	SM	08	910	372	Europe/San_Marino	Mondesciardine|Mons Viridarium|Monte Dzhardino|Montedzardinas|Montedzhardino|Montegiardino|Montehdzhardyna|Montejardin|Montejardino|mante giyardino|meng tai ji a di nuo|monite jiyaridino|monte gi'aradino|monte giyardino|montejaleudino|montejarudino|mwnty jyardynw
+3176966	Fiorentino		43.91001	12.45738	PPLA	SM	05	2510	468	Europe/San_Marino	F'jorehntyna|F'orentino|Fiorendine|Fiorentin|Fiorentinas|Fjorentino|Florentinum|fei ao lun di nuo|fiorentino|fywrntynw|phi'oratino|phi'orentino|phiyorentino|piolentino|pywrntynw
+3177299	Faetano		43.92831	12.49798	PPLA	SM	04	1177	254	Europe/San_Marino	Faehtana|Faehtano|Faetan|Faetanas|Faetanum|fa er qi ya nuo|faetano|faytanw|fayytanw|pa-etano|pha'etano|phayetano
+3177542	Domagnano		43.94961	12.46828	PPLA	SM	03	3161	341	Europe/San_Marino	Doman'jano|Montelupo|domaganano|domagnano|domani'ano|domanyano|dwmajnanw|dwmanyanw
+3177564	Dogana		43.98034	12.49051	PPL	SM	09	7000	69	Europe/San_Marino	Ntonkana|do kana|dwgana
+3181793	Borgo Maggiore		43.94193	12.44738	PPLA	SM	06	6424	481	Europe/San_Marino	Borga-Madzhoreh|Borgo Madzhore|Borgo Madzore|Borgo Majore|Borgo-Madzhore|Burgus Maior|Mercatale|Merkatale|boleugomajole|borago maiji'ore|borgo maigi'ore|borgo maji'ore|borigo majiri|bwrgw majywrh|bwrgw mg'wrh|bwrjw majywry
+3183500	Acquaviva		43.94593	12.4185	PPLA	SM	01	1530	289	Europe/San_Marino	Akkvavviva|akavaviva|akkuavuivua|akuyabhibha|akwafyfa|akwwywa|ekvaviva
+8199071	Valdragone		43.94021	12.45622	PPL	SM	06	6983	466	Europe/San_Marino	
+6691831	Vatican City		41.90268	12.45414	PPLC	VA		829	55	Europe/Vatican	Acqua Santa|Citta del Vaticano|Ciudad del Vaticano|Etat de la Cite du Vatican|Grad Vatikan|Staat Vatikanstadt|Staat der Vatikanstadt|Vaticaan-Stad|Vatican|Vatican City State|Vaticano|Vatikan|Vatikanas|Vatikanstaden|Vatikanstadt|batikan|batikan si

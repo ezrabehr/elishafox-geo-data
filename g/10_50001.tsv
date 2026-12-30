@@ -1,0 +1,782 @@
+UA	20383	Городниця	Cherkaska	01	Umanskyi	50.807	27.3168	4
+UA	60321	Бояни	Chernivetska	03	Novoselytskyi	50.089	26.5898	1
+UA	60322	Малинівка	Chernivetska	03	Novoselytskyi	50.089	26.5898	1
+UA	60324	Ревківці	Chernivetska	03	Novoselytskyi	50.089	26.5898	1
+UA	60325	Припруття	Chernivetska	03	Novoselytskyi	50.089	26.5898	1
+UA	60326	Прут	Chernivetska	03	Novoselytskyi	50.089	26.5898	1
+UA	60327	Боянівка	Chernivetska	03	Novoselytskyi	50.7087	26.3533	4
+UA	60328	Гай	Chernivetska	03	Novoselytskyi	50.089	26.5898	1
+UA	77721	Хмелівка	Ivano-Frankivska	06	Bohorodchanskyi	50.7773	26.9893	4
+UA	78140	Городниця	Ivano-Frankivska	06	Horodenkivskyi	50.807	27.3168	4
+UA	78341	Вовчківці	Ivano-Frankivska	06	Sniatynskyi	50.2983	26.2924	1
+UA	78342	Олешків	Ivano-Frankivska	06	Sniatynskyi	50.2983	26.2924	1
+UA	78343	Любківці	Ivano-Frankivska	06	Sniatynskyi	50.2983	26.2924	1
+UA	78344	Устя	Ivano-Frankivska	06	Sniatynskyi	50.7956	27.2084	4
+UA	78345	Орелець	Ivano-Frankivska	06	Sniatynskyi	50.2983	26.2924	1
+UA	78346	Будилів	Ivano-Frankivska	06	Sniatynskyi	50.2983	26.2924	1
+UA	78349	Видинів	Ivano-Frankivska	06	Sniatynskyi	50.2983	26.2924	1
+UA	30000	Новий Кривин	Khmelnytska	09	Slavutskyi	50.3838	26.7001	4
+UA	30000	Нижні Головлі	Khmelnytska	09	Slavutskyi	50.4116	26.8025	4
+UA	30000	Славута	Khmelnytska	09	Slavutskyi	50.3016	26.8651	4
+UA	30002	Славута	Khmelnytska	09	Slavutskyi	50.3016	26.8651	4
+UA	30005	Славута	Khmelnytska	09	Slavutskyi	50.3016	26.8651	4
+UA	30007	Славута	Khmelnytska	09	Slavutskyi	50.3016	26.8651	4
+UA	30014	Цвітоха	Khmelnytska	09	Slavutskyi	50.2473	26.9438	4
+UA	30015	Кам'янка	Khmelnytska	09	Slavutskyi	50.2586	26.9372	1
+UA	30016	Варварівка	Khmelnytska	09	Slavutskyi	50.2098	26.8882	4
+UA	30017	Голики	Khmelnytska	09	Slavutskyi	50.2186	26.8927	4
+UA	30018	Шевченко (Миньковецька сільська рада)	Khmelnytska	09	Slavutskyi	50.2586	26.9372	1
+UA	30018	Миньківці	Khmelnytska	09	Slavutskyi	50.2586	26.9372	1
+UA	30018	Романіни (Миньковецька сільська рада)	Khmelnytska	09	Slavutskyi	50.2586	26.9372	1
+UA	30019	Бачманівка	Khmelnytska	09	Slavutskyi	50.3585	27.0243	4
+UA	30020	Малий Скнит	Khmelnytska	09	Slavutskyi	50.4731	26.9409	4
+UA	30021	Шатерники	Khmelnytska	09	Slavutskyi	50.4672	26.9294	4
+UA	30022	Довжки	Khmelnytska	09	Slavutskyi	50.5028	26.9045	4
+UA	30023	Великий Скнит	Khmelnytska	09	Slavutskyi	50.4801	26.8438	4
+UA	30023	Нараївка (Великоскнитська сільська рада)	Khmelnytska	09	Slavutskyi	50.4801	26.8438	3
+UA	30024	Рівки	Khmelnytska	09	Slavutskyi	50.4735	26.8822	4
+UA	30028	Марачівка (Марачівська сільська рада)	Khmelnytska	09	Slavutskyi	50.4794	26.9002	1
+UA	30030	Досін (Ганнопільська сільська рада)	Khmelnytska	09	Slavutskyi	50.4636	26.8822	1
+UA	30030	Соснівка (Ганнопільська сільська рада)	Khmelnytska	09	Slavutskyi	50.4636	26.8822	1
+UA	30030	Ганнопіль	Khmelnytska	09	Slavutskyi	50.4636	26.8822	1
+UA	30031	Глинники	Khmelnytska	09	Slavutskyi	50.4488	26.9041	4
+UA	30032	Хоросток (Ганнопільська сільська рада)	Khmelnytska	09	Slavutskyi	50.4636	26.8822	1
+UA	30033	Пр Улашанівка (Хоняківська сільська рада)	Khmelnytska	09	Slavutskyi	50.4497	26.7864	3
+UA	30033	Хоняків	Khmelnytska	09	Slavutskyi	50.4497	26.7864	4
+UA	30034	Понора (Хоняківська сільська Рада)	Khmelnytska	09	Slavutskyi	50.4636	26.8822	1
+UA	30035	Пашуки (Хоровецька сільська Рада)	Khmelnytska	09	Slavutskyi	50.4636	26.8822	1
+UA	30036	Клепачі	Khmelnytska	09	Slavutskyi	50.4923	26.956	4
+UA	30040	Веселинівка (Піддубецька сільська Рада)	Khmelnytska	09	Slavutskyi	50.5228	27.1219	1
+UA	30040	Тростянець (Піддубецька сільська Рада)	Khmelnytska	09	Slavutskyi	50.5228	27.1219	1
+UA	30040	Піддубці (Піддубецька сільська Рада)	Khmelnytska	09	Slavutskyi	50.5228	27.1219	1
+UA	30040	Шагове (Печиводська)	Khmelnytska	09	Slavutskyi	50.5228	27.1219	1
+UA	30041	Печиводи	Khmelnytska	09	Slavutskyi	50.5423	27.0971	4
+UA	30042	Киликіїв	Khmelnytska	09	Slavutskyi	50.5316	27.0525	4
+UA	30043	Ульянівка (Мухарівська сільська Рада)	Khmelnytska	09	Slavutskyi	50.5409	27.1458	3
+UA	30043	Мухарів	Khmelnytska	09	Slavutskyi	50.5409	27.1458	4
+UA	30045	Кутки	Khmelnytska	09	Slavutskyi	50.5082	27.1156	4
+UA	30045	Ставичани (Ставичанська сільська Рада)	Khmelnytska	09	Slavutskyi	50.5082	27.1156	3
+UA	30046	Хвощівка	Khmelnytska	09	Slavutskyi	50.491	27.1986	4
+UA	30046	Бесідки (Хвощівська сільська Рада)	Khmelnytska	09	Slavutskyi	50.491	27.1986	3
+UA	30051	Мирутин	Khmelnytska	09	Slavutskyi	50.4833	27.05	4
+UA	30051	Плоска (Мирутинська сільська Рада)	Khmelnytska	09	Slavutskyi	50.4833	27.05	3
+UA	30053	Михайлівка (Берездівська сільська Рада)	Khmelnytska	09	Slavutskyi	50.4626	27.1176	3
+UA	30053	Зубовщина (Берездівська сільська Рада)	Khmelnytska	09	Slavutskyi	50.4626	27.1176	3
+UA	30053	Селичів (Берездівська сільська Рада)	Khmelnytska	09	Slavutskyi	50.4626	27.1176	3
+UA	30053	Модестівка (Берездівська сільська Рада)	Khmelnytska	09	Slavutskyi	50.4626	27.1176	3
+UA	30053	Берездів	Khmelnytska	09	Slavutskyi	50.4626	27.1176	4
+UA	30055	Великий Правутин	Khmelnytska	09	Slavutskyi	50.4787	27.2589	4
+UA	30055	Комарівка (Полянська сільська Рада)	Khmelnytska	09	Slavutskyi	50.4787	27.2589	3
+UA	30056	Малий Правутин	Khmelnytska	09	Slavutskyi	50.4577	27.2207	4
+UA	30057	Красносілка (Дяківська сільська Рада)	Khmelnytska	09	Slavutskyi	50.4586	27.0328	3
+UA	30057	Дяків	Khmelnytska	09	Slavutskyi	50.4586	27.0328	4
+UA	30060	Головлі	Khmelnytska	09	Slavutskyi	50.4225	26.7868	4
+UA	30061	Лисиче	Khmelnytska	09	Slavutskyi	50.394	26.7669	4
+UA	30061	Потереба (Лисичанська сільська Рада)	Khmelnytska	09	Slavutskyi	50.394	26.7669	3
+UA	30061	Д Гора (Лисичанська сільська Рада)	Khmelnytska	09	Slavutskyi	50.394	26.7669	3
+UA	30063	Кривин	Khmelnytska	09	Slavutskyi	50.3472	26.7049	4
+UA	30065	Хоровиця (Полянська сільська Рада)	Khmelnytska	09	Slavutskyi	50.3258	26.7214	3
+UA	30065	Полянь	Khmelnytska	09	Slavutskyi	50.3258	26.7214	4
+UA	30066	Колом'є (Полянська сільська Рада)	Khmelnytska	09	Slavutskyi	50.3724	26.745	1
+UA	30066	Колом'є (Полнянська сільська Рада)	Khmelnytska	09	Slavutskyi	50.3724	26.745	1
+UA	30068	Крупець	Khmelnytska	09	Slavutskyi	50.3724	26.745	1
+UA	30069	Стригани (Крупецька сільська Рада)	Khmelnytska	09	Slavutskyi	50.3724	26.745	1
+UA	30070	Улашанівка	Khmelnytska	09	Slavutskyi	50.3402	26.8761	4
+UA	30071	Губельці	Khmelnytska	09	Slavutskyi	50.3924	26.8793	4
+UA	30071	Волиця (Волицька сільська рада)	Khmelnytska	09	Slavutskyi	50.3924	26.8793	3
+UA	30073	Вачів (Улашанівська сільська Рада)	Khmelnytska	09	Slavutskyi	50.3504	26.9221	3
+UA	30073	Перемишель	Khmelnytska	09	Slavutskyi	50.3504	26.9221	4
+UA	30074	Іванівка	Khmelnytska	09	Slavutskyi	50.3829	26.9237	4
+UA	30074	Пузирки (Іівнівська сільська Рада)	Khmelnytska	09	Slavutskyi	50.3829	26.9237	3
+UA	30075	Жуків	Khmelnytska	09	Slavutskyi	50.4019	26.9773	4
+UA	30080	Дятилівка (Сьомаківська сільська Рада)	Khmelnytska	09	Slavutskyi	50.432	27.0312	3
+UA	30080	Ногачівка	Khmelnytska	09	Slavutskyi	50.432	27.0312	4
+UA	30081	Сьомаки	Khmelnytska	09	Slavutskyi	50.4109	27.1489	1
+UA	30082	Гута (Хоровецька сільська Рада)	Khmelnytska	09	Slavutskyi	50.3829	27.1204	3
+UA	30082	Хоровець	Khmelnytska	09	Slavutskyi	50.3829	27.1204	4
+UA	30084	Гориця	Khmelnytska	09	Slavutskyi	50.4229	27.1508	4
+UA	30085	Красностав (Горицька сільська Рада)	Khmelnytska	09	Slavutskyi	50.4109	27.1489	1
+UA	30086	Манятин	Khmelnytska	09	Slavutskyi	50.4261	27.2249	4
+UA	30087	Яблунівка	Khmelnytska	09	Slavutskyi	50.3909	27.217	4
+UA	30100	Нетішин	Khmelnytska	09	Netishyn	50.34	26.6417	4
+UA	30200	Закіт	Khmelnytska	09	Bilohirskyi	50.3538	27.0972	3
+UA	30200	Загірці	Khmelnytska	09	Bilohirskyi	50.3538	27.0972	3
+UA	30200	Гурщина	Khmelnytska	09	Bilohirskyi	50.3538	27.0972	3
+UA	30200	Білогір'я	Khmelnytska	09	Bilohirskyi	50.3538	27.0972	3
+UA	30200	Карасиха	Khmelnytska	09	Bilohirskyi	50.0438	26.3531	4
+UA	30207	Синютки	Khmelnytska	09	Bilohirskyi	50.3538	27.0972	1
+UA	30207	Жижниківці	Khmelnytska	09	Bilohirskyi	50.3538	27.0972	1
+UA	30207	Гулівці	Khmelnytska	09	Bilohirskyi	50.3538	27.0972	1
+UA	30208	Мокроволя	Khmelnytska	09	Bilohirskyi	50.3538	27.0972	1
+UA	30209	Жемелинці	Khmelnytska	09	Bilohirskyi	50.3538	27.0972	1
+UA	30210	Мала Боровиця	Khmelnytska	09	Bilohirskyi	50.3689	26.6261	3
+UA	30210	Загребля	Khmelnytska	09	Bilohirskyi	50.4488	26.275	4
+UA	30210	Іванівка	Khmelnytska	09	Bilohirskyi	50.3829	26.9237	4
+UA	30211	Велика Боровиця	Khmelnytska	09	Bilohirskyi	50.3706	27.1592	1
+UA	30213	Йосипівці	Khmelnytska	09	Bilohirskyi	50.3706	27.1592	1
+UA	30214	Козин	Khmelnytska	09	Bilohirskyi	50.201	26.5551	3
+UA	30214	Держаки	Khmelnytska	09	Bilohirskyi	50.201	26.5551	3
+UA	30214	Шимківці	Khmelnytska	09	Bilohirskyi	50.201	26.5551	3
+UA	30214	Червоне	Khmelnytska	09	Bilohirskyi	50.1	27.3333	4
+UA	30215	Кур'янки	Khmelnytska	09	Bilohirskyi	50.3706	27.1592	1
+UA	30216	Надешень	Khmelnytska	09	Bilohirskyi	50.3706	27.1592	1
+UA	30216	Дзвінки	Khmelnytska	09	Bilohirskyi	50.3706	27.1592	1
+UA	30216	Вікнини	Khmelnytska	09	Bilohirskyi	50.3706	27.1592	1
+UA	30225	Шуньки	Khmelnytska	09	Bilohirskyi	50.0783	26.3685	4
+UA	30230	Вільшаниця	Khmelnytska	09	Bilohirskyi	50.3474	26.6118	1
+UA	30231	Ямпіль	Khmelnytska	09	Bilohirskyi	50.3474	26.6118	1
+UA	30232	Паньківці	Khmelnytska	09	Bilohirskyi	50.3474	26.6118	1
+UA	30233	Лепесівка	Khmelnytska	09	Bilohirskyi	50.3474	26.6118	1
+UA	30244	Весняне	Khmelnytska	09	Bilohirskyi	50.6837	27.2253	4
+UA	30245	Соснівка	Khmelnytska	09	Bilohirskyi	50.4413	26.9705	4
+UA	30300	Зарічча	Khmelnytska	09	Iziaslavskyi	50.0905	26.8692	3
+UA	30300	Хотень Другий	Khmelnytska	09	Iziaslavskyi	50.0905	26.8692	3
+UA	30300	Сошне	Khmelnytska	09	Iziaslavskyi	50.0905	26.8692	3
+UA	30300	Ізяслав	Khmelnytska	09	Iziaslavskyi	50.1195	26.8213	4
+UA	30300	Путринці	Khmelnytska	09	Iziaslavskyi	50.1546	26.8219	4
+UA	30309	Васьківці	Khmelnytska	09	Iziaslavskyi	50.0738	26.8399	3
+UA	30309	Ревуха	Khmelnytska	09	Iziaslavskyi	50.0738	26.8399	4
+UA	30311	Кам'янка	Khmelnytska	09	Iziaslavskyi	50.0039	26.7715	1
+UA	30312	Сивер	Khmelnytska	09	Iziaslavskyi	50.2185	26.4634	4
+UA	30312	Михайлівка	Khmelnytska	09	Iziaslavskyi	50.4746	27.1632	4
+UA	30312	Дертка	Khmelnytska	09	Iziaslavskyi	50.2314	26.4634	4
+UA	30312	Півнева Гора	Khmelnytska	09	Iziaslavskyi	50.271	26.5839	4
+UA	30312	Комини	Khmelnytska	09	Iziaslavskyi	50.0846	26.6391	3
+UA	30312	Лісна	Khmelnytska	09	Iziaslavskyi	50.0846	26.6391	3
+UA	30314	М'якоти	Khmelnytska	09	Iziaslavskyi	50.0039	26.7715	1
+UA	30315	Велика Радогощ	Khmelnytska	09	Iziaslavskyi	50.0039	26.7715	1
+UA	30315	Мала Радагощ	Khmelnytska	09	Iziaslavskyi	50.0039	26.7715	1
+UA	30315	Закриничне	Khmelnytska	09	Iziaslavskyi	50.0039	26.7715	1
+UA	30316	Добрин	Khmelnytska	09	Iziaslavskyi	50.1503	26.4875	4
+UA	30317	Шекеринці	Khmelnytska	09	Iziaslavskyi	50.0039	26.7715	1
+UA	30317	Старе Гутисько	Khmelnytska	09	Iziaslavskyi	50.0039	26.7715	1
+UA	30317	Нове Гутисько	Khmelnytska	09	Iziaslavskyi	50.0039	26.7715	1
+UA	30320	Ульянівка	Khmelnytska	09	Iziaslavskyi	50.3214	26.5182	1
+UA	30320	Плужне	Khmelnytska	09	Iziaslavskyi	50.3214	26.5182	1
+UA	30321	Хотень	Khmelnytska	09	Iziaslavskyi	50.2	26.5167	4
+UA	30322	Білотин	Khmelnytska	09	Iziaslavskyi	50.3214	26.5182	1
+UA	30324	Мокрець	Khmelnytska	09	Iziaslavskyi	50.3619	26.5187	3
+UA	30324	Лютарка	Khmelnytska	09	Iziaslavskyi	50.1602	26.771	4
+UA	30324	Михля	Khmelnytska	09	Iziaslavskyi	50.1605	26.8111	4
+UA	30326	Стороничи	Khmelnytska	09	Iziaslavskyi	50.3214	26.5182	1
+UA	30326	Борисів	Khmelnytska	09	Iziaslavskyi	50.3214	26.5182	1
+UA	30330	Радошівка	Khmelnytska	09	Iziaslavskyi	50.1827	26.8817	4
+UA	30334	Калитинці	Khmelnytska	09	Iziaslavskyi	50.0463	26.7866	1
+UA	30334	Дібровка	Khmelnytska	09	Iziaslavskyi	50.0463	26.7866	1
+UA	30334	Заваденці	Khmelnytska	09	Iziaslavskyi	50.0463	26.7866	1
+UA	30340	Поліське	Khmelnytska	09	Iziaslavskyi	50.8446	26.8099	4
+UA	30341	Білиженці	Khmelnytska	09	Iziaslavskyi	50.2732	26.9143	1
+UA	30341	Двірець	Khmelnytska	09	Iziaslavskyi	50.2732	26.9143	1
+UA	30344	Іванівка	Khmelnytska	09	Iziaslavskyi	50.3829	26.9237	4
+UA	30344	Криволука	Khmelnytska	09	Iziaslavskyi	50.0872	26.74	4
+UA	30346	Покощівка	Khmelnytska	09	Iziaslavskyi	50.2732	26.9143	1
+UA	30346	Михнів	Khmelnytska	09	Iziaslavskyi	50.2732	26.9143	1
+UA	30346	Закружці	Khmelnytska	09	Iziaslavskyi	50.2732	26.9143	1
+UA	30350	Клубівка	Khmelnytska	09	Iziaslavskyi	50.0807	26.7755	4
+UA	30352	Білево	Khmelnytska	09	Iziaslavskyi	50.1152	26.8983	3
+UA	30352	Кіндратка	Khmelnytska	09	Iziaslavskyi	50.1152	26.8983	3
+UA	30352	Припутенка	Khmelnytska	09	Iziaslavskyi	50.1152	26.8983	4
+UA	30353	Припутні	Khmelnytska	09	Iziaslavskyi	50.1067	26.9216	4
+UA	30354	Тишевичі	Khmelnytska	09	Iziaslavskyi	50.068	26.9739	4
+UA	30356	Зубарі	Khmelnytska	09	Iziaslavskyi	50.0557	26.9329	4
+UA	30356	Ріпки	Khmelnytska	09	Iziaslavskyi	50.051	26.8959	4
+UA	30356	Нечаївка	Khmelnytska	09	Iziaslavskyi	50.0486	26.9764	4
+UA	30360	Щурівці	Khmelnytska	09	Iziaslavskyi	50.0379	26.7936	4
+UA	30360	Сохуженць	Khmelnytska	09	Iziaslavskyi	50.0075	26.8261	3
+UA	30360	Щурівчики	Khmelnytska	09	Iziaslavskyi	50.0115	26.8218	4
+UA	30360	Забрід	Khmelnytska	09	Iziaslavskyi	50.029	26.8345	4
+UA	30362	Топірчики	Khmelnytska	09	Iziaslavskyi	50.0208	26.8715	4
+UA	30362	Топори	Khmelnytska	09	Iziaslavskyi	50.0367	26.8583	4
+UA	30400	Шепетівка	Khmelnytska	09	Shepetivskyi	50.2	27.0833	4
+UA	30401	Шепетівка	Khmelnytska	09	Shepetivskyi	50.2	27.0833	4
+UA	30403	Шепетівка	Khmelnytska	09	Shepetivskyi	50.2	27.0833	4
+UA	30404	Шепетівка	Khmelnytska	09	Shepetivskyi	50.2	27.0833	4
+UA	30405	Шепетівка	Khmelnytska	09	Shepetivskyi	50.2	27.0833	4
+UA	30410	Круглик (Рилівська сільська рада)	Khmelnytska	09	Shepetivskyi	50.3617	27.2572	3
+UA	30410	Рилівка	Khmelnytska	09	Shepetivskyi	50.3617	27.2861	4
+UA	30410	Сенігів	Khmelnytska	09	Shepetivskyi	50.3616	27.2282	4
+UA	30411	Романів	Khmelnytska	09	Shepetivskyi	50.3108	27.1401	4
+UA	30411	Корчик	Khmelnytska	09	Shepetivskyi	50.3307	27.1391	4
+UA	30412	Хутір	Khmelnytska	09	Shepetivskyi	50.3258	27.0949	4
+UA	30413	Городнявка	Khmelnytska	09	Shepetivskyi	50.2997	27.2653	4
+UA	30414	Заморочення	Khmelnytska	09	Shepetivskyi	50.3088	27.3001	4
+UA	30414	Дубіївка	Khmelnytska	09	Shepetivskyi	50.3233	27.3262	4
+UA	30415	Червоний Цвіт	Khmelnytska	09	Shepetivskyi	50.27	27.2319	4
+UA	30416	Михайлючка	Khmelnytska	09	Shepetivskyi	50.2911	27.3113	4
+UA	30416	Майданлабунь	Khmelnytska	09	Shepetivskyi	50.2911	27.3113	3
+UA	30417	Коса Рішнівка	Khmelnytska	09	Shepetivskyi	50.0662	27.1505	4
+UA	30418	Цмівка	Khmelnytska	09	Shepetivskyi	50.2562	27.3081	4
+UA	30420	Пліщин	Khmelnytska	09	Shepetivskyi	50.1707	26.9676	4
+UA	30421	Плесна	Khmelnytska	09	Shepetivskyi	50.1448	27.0032	4
+UA	30422	Жилинці	Khmelnytska	09	Shepetivskyi	50.1045	26.9873	4
+UA	30423	Городище	Khmelnytska	09	Shepetivskyi	50.1208	27.0649	4
+UA	30423	Красносілка	Khmelnytska	09	Shepetivskyi	50.1547	27.0892	4
+UA	30423	Пашуки	Khmelnytska	09	Shepetivskyi	50.0934	27.0634	4
+UA	30425	Вовківчики	Khmelnytska	09	Shepetivskyi	50.077	27.0218	4
+UA	30426	Серединці	Khmelnytska	09	Shepetivskyi	50.0948	27.1347	4
+UA	30426	Березна	Khmelnytska	09	Shepetivskyi	50.0482	27.4324	4
+UA	30427	Сошки	Khmelnytska	09	Shepetivskyi	50.0897	27.2317	4
+UA	30430	Судилків	Khmelnytska	09	Shepetivskyi	50.1722	27.1252	4
+UA	30430	Лозичне	Khmelnytska	09	Shepetivskyi	50.1461	27.1235	4
+UA	30432	Білокриниччя	Khmelnytska	09	Shepetivskyi	50.1363	27.1633	4
+UA	30433	Рудня-Новенька	Khmelnytska	09	Shepetivskyi	50.2205	27.1857	4
+UA	30433	Купино	Khmelnytska	09	Shepetivskyi	50.2228	27.2338	4
+UA	30434	Хролин	Khmelnytska	09	Shepetivskyi	50.1538	27.2482	4
+UA	30435	Велика Медведівка	Khmelnytska	09	Shepetivskyi	50.117	27.2507	4
+UA	30436	Траулин	Khmelnytska	09	Shepetivskyi	50.1643	27.2142	4
+UA	30437	Новичі	Khmelnytska	09	Shepetivskyi	50.1313	27.294	4
+UA	30438	Поляна	Khmelnytska	09	Shepetivskyi	50.1452	27.3488	4
+UA	30438	Романів	Khmelnytska	09	Shepetivskyi	50.3108	27.1401	4
+UA	30443	Степ	Khmelnytska	09	Shepetivskyi	50.0207	27.1069	4
+UA	30443	Ленківці	Khmelnytska	09	Shepetivskyi	50.0131	27.0677	4
+UA	30450	Велика Рішнівка	Khmelnytska	09	Shepetivskyi	50.0917	27.2044	4
+UA	30452	Устянівка	Khmelnytska	09	Shepetivskyi	50.0383	27.2155	4
+UA	30452	Орлинці	Khmelnytska	09	Shepetivskyi	50.0333	27.25	4
+UA	30452	Рожичне	Khmelnytska	09	Shepetivskyi	50.0358	27.2327	3
+UA	30453	Саверці	Khmelnytska	09	Shepetivskyi	50.0273	27.1662	4
+UA	30453	Лотівка	Khmelnytska	09	Shepetivskyi	50.0118	27.1768	4
+UA	30459	Конотоп	Khmelnytska	09	Shepetivskyi	50.2371	27.3149	4
+UA	30460	Судимонд	Khmelnytska	09	Shepetivskyi	50.2024	27.2647	1
+UA	30461	Хмелівка	Khmelnytska	09	Shepetivskyi	50.2609	27.3701	4
+UA	30464	Кліментовичі	Khmelnytska	09	Shepetivskyi	50.2374	27.1174	4
+UA	30466	Савичі	Khmelnytska	09	Shepetivskyi	50.2062	27.222	4
+UA	30467	Жолудки	Khmelnytska	09	Shepetivskyi	50.1241	27.3093	4
+UA	30468	Мальованка	Khmelnytska	09	Shepetivskyi	50.1833	27.3046	4
+UA	30478	Кропилівка (Грицівська сільска рада)	Khmelnytska	09	Shepetivskyi	50.1494	27.1824	1
+UA	30501	Радгоспне	Khmelnytska	09	Polonskyi	50.0027	27.4916	4
+UA	30510	Буртин	Khmelnytska	09	Polonskyi	50.2209	27.4224	4
+UA	30510	Новаки	Khmelnytska	09	Polonskyi	50.2622	27.3993	4
+UA	30510	Лісне	Khmelnytska	09	Polonskyi	50.1909	27.4527	4
+UA	30511	Залісся	Khmelnytska	09	Polonskyi	50.229	27.4848	4
+UA	30521	Малі Каленичі	Khmelnytska	09	Polonskyi	50.0749	27.2823	4
+UA	30521	Коханівка	Khmelnytska	09	Polonskyi	50.0671	27.3414	4
+UA	30521	Великі Каленичі	Khmelnytska	09	Polonskyi	50.0747	27.3111	4
+UA	30522	Новолабунь	Khmelnytska	09	Polonskyi	50.0127	27.3474	4
+UA	30522	Троєщина	Khmelnytska	09	Polonskyi	50.0187	27.3671	4
+UA	30522	Юровщина	Khmelnytska	09	Polonskyi	50.0157	27.3573	3
+UA	30523	Титьків	Khmelnytska	09	Polonskyi	50.0274	27.3194	1
+UA	30530	Адамів	Khmelnytska	09	Polonskyi	50.0831	27.4051	4
+UA	30530	Велика Березна	Khmelnytska	09	Polonskyi	50.0482	27.4324	4
+UA	30532	Варварівка	Khmelnytska	09	Polonskyi	50.0193	27.495	4
+UA	30611	Кривовілька	Khmelnytska	09	Teofipolskyi	50.5306	26.4947	3
+UA	30611	Кривовільна	Khmelnytska	09	Teofipolskyi	50.5306	26.4947	3
+UA	30611	Новоставці	Khmelnytska	09	Teofipolskyi	50.5306	26.4947	4
+UA	30618	Вовківці	Khmelnytska	09	Teofipolskyi	50.0849	26.9953	4
+UA	31032	Жовтневе	Khmelnytska	09	Krasylivskyi	50.4586	27.0328	4
+UA	31036	Улянівка	Khmelnytska	09	Krasylivskyi	50.5458	27.1945	4
+UA	31062	Вереміївка	Khmelnytska	09	Krasylivskyi	50.059	26.9704	3
+UA	31062	Хотьківці	Khmelnytska	09	Krasylivskyi	50.059	26.9704	3
+UA	31220	Іванівка	Khmelnytska	09	Volochyskyi	50.3829	26.9237	4
+UA	31235	Бубнівка	Khmelnytska	09	Volochyskyi	50.4298	26.4079	4
+UA	31235	Новоленськ	Khmelnytska	09	Volochyskyi	50.4298	26.4079	3
+UA	31244	Поляни	Khmelnytska	09	Volochyskyi	51.0537	26.6468	4
+UA	31431	Залісся	Khmelnytska	09	Starosyniavskyi	50.229	27.4848	4
+UA	31432	Подоляни	Khmelnytska	09	Starosyniavskyi	50.643	26.583	4
+UA	31542	Терлівка	Khmelnytska	09	Letychivskyi	50.0738	26.8399	3
+UA	31542	Ревуха	Khmelnytska	09	Letychivskyi	50.0738	26.8399	4
+UA	31564	Майдан	Khmelnytska	09	Letychivskyi	50.305	27.3855	4
+UA	31651	Михайлівка	Khmelnytska	09	Chemerovetskyi	50.4746	27.1632	4
+UA	31654	Почапинці (Почапинецька сільська рада)	Khmelnytska	09	Chemerovetskyi	50.7094	26.6435	3
+UA	31654	Садове	Khmelnytska	09	Chemerovetskyi	50.7094	26.6435	4
+UA	32011	Бубнівка	Khmelnytska	09	Horodotskyi	50.4298	26.4079	4
+UA	32011	Калинівка (Бубнівська)	Khmelnytska	09	Horodotskyi	50.3326	26.9817	3
+UA	32021	Хмелівка	Khmelnytska	09	Horodotskyi	50.2609	27.3701	4
+UA	32125	Михалківці	Khmelnytska	09	Yarmolynetskyi	50.491	26.5643	4
+UA	32131	Жилинці	Khmelnytska	09	Yarmolynetskyi	50.1045	26.9873	4
+UA	32140	Михайлівка	Khmelnytska	09	Yarmolynetskyi	50.4746	27.1632	4
+UA	32142	Борбухи	Khmelnytska	09	Yarmolynetskyi	50.0793	27.4888	1
+UA	32142	Лебедівка	Khmelnytska	09	Yarmolynetskyi	50.0793	27.4888	1
+UA	32142	Вербка-Мурована	Khmelnytska	09	Yarmolynetskyi	50.0793	27.4888	1
+UA	32145	Видошня	Khmelnytska	09	Yarmolynetskyi	50.0793	27.4888	1
+UA	32146	Іванівка	Khmelnytska	09	Yarmolynetskyi	50.3829	26.9237	4
+UA	32149	Микитинці	Khmelnytska	09	Yarmolynetskyi	50.0793	27.4888	1
+UA	32154	Соснівка	Khmelnytska	09	Yarmolynetskyi	50.4413	26.9705	4
+UA	32221	Городище	Khmelnytska	09	Derazhnianskyi	50.1208	27.0649	4
+UA	32223	Садове	Khmelnytska	09	Derazhnianskyi	50.7094	26.6435	4
+UA	32302	Подоляни	Khmelnytska	09	Kamianets-Podilskyi	50.643	26.583	4
+UA	32340	Улянівка	Khmelnytska	09	Kamianets-Podilskyi	50.5458	27.1945	4
+UA	32340	Голосків (Голосківська сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	50.5458	27.1945	3
+UA	32355	Княжпіль (Княжпільська сільська рада)	Khmelnytska	09	Kamianets-Podilskyi	50.2325	26.8885	1
+UA	32356	Дерев'яне (Дерев’янська сільька рада)	Khmelnytska	09	Kamianets-Podilskyi	50.2325	26.8885	1
+UA	32356	Привітне	Khmelnytska	09	Kamianets-Podilskyi	50.2325	26.8885	1
+UA	32356	Гелетина	Khmelnytska	09	Kamianets-Podilskyi	50.2325	26.8885	1
+UA	32356	Бровари	Khmelnytska	09	Kamianets-Podilskyi	50.2325	26.8885	1
+UA	32357	Зубрівка	Khmelnytska	09	Kamianets-Podilskyi	50.2325	26.8885	1
+UA	32358	Цибулівка	Khmelnytska	09	Kamianets-Podilskyi	50.2325	26.8885	1
+UA	32359	Кам'янка	Khmelnytska	09	Kamianets-Podilskyi	50.2325	26.8885	1
+UA	32435	Пільний Мукарів	Khmelnytska	09	Dunaievetskyi	50.0193	27.495	3
+UA	32435	Варварівка	Khmelnytska	09	Dunaievetskyi	50.0193	27.495	4
+UA	32435	Підлісний Мукарів	Khmelnytska	09	Dunaievetskyi	50.0193	27.495	3
+UA	32454	Михайлівка	Khmelnytska	09	Dunaievetskyi	50.4746	27.1632	4
+UA	32465	Соснівка	Khmelnytska	09	Dunaievetskyi	50.4413	26.9705	4
+UA	32600	Іванівка	Khmelnytska	09	Novoushytskyi	50.3829	26.9237	4
+UA	32640	Косиківці	Khmelnytska	09	Novoushytskyi	50.2975	26.3129	1
+UA	32640	Шелестяни	Khmelnytska	09	Novoushytskyi	50.2975	26.3129	1
+UA	32641	Бучая	Khmelnytska	09	Novoushytskyi	50.2975	26.3129	1
+UA	32642	Садове	Khmelnytska	09	Novoushytskyi	50.7094	26.6435	4
+UA	32643	Березівка	Khmelnytska	09	Novoushytskyi	50.2975	26.3129	1
+UA	32643	Загоряни	Khmelnytska	09	Novoushytskyi	50.2975	26.3129	1
+UA	32644	Шебутинці	Khmelnytska	09	Novoushytskyi	50.2975	26.3129	1
+UA	32645	Куча	Khmelnytska	09	Novoushytskyi	50.2975	26.3129	1
+UA	07055	Вересня	Kyivska	12	Poliskyi	50.3829	27.3061	4
+UA	07521	Селище	Kyivska	12	Baryshivskyi	51.1953	26.9041	4
+UA	07840	Пилиповичі	Kyivska	12	Borodianskyi	50.6009	27.4807	4
+UA	08020	Комарівка	Kyivska	12	Makarivskyi	51.07	26.3342	4
+UA	08078	Ферма (Бишівська сільська рада)	Kyivska	12	Makarivskyi	50.6416	27.3031	1
+UA	08143	Жорнівка	Kyivska	12	Kyievo-Sviatoshynskyi	50.7487	26.8184	4
+UA	08806	Ведмедівка	Kyivska	12	Myronivskyi	50.8001	26.8856	4
+UA	80342	Сарнівка	Lvivska	15	Zhovkivskyi	51.1104	27.4633	4
+UA	80355	Поляни	Lvivska	15	Zhovkivskyi	51.0537	26.6468	4
+UA	80361	Могиляни	Lvivska	15	Zhovkivskyi	50.426	26.5619	4
+UA	80392	Забрід	Lvivska	15	Zhovkivskyi	50.029	26.8345	4
+UA	80569	Стовпин	Lvivska	15	Buskyi	50.6365	26.9059	4
+UA	80582	Забрід	Lvivska	15	Buskyi	50.029	26.8345	4
+UA	80653	Черниця	Lvivska	15	Brodivskyi	50.5639	26.9995	4
+UA	80752	Поляни	Lvivska	15	Zolochivskyi	51.0537	26.6468	4
+UA	80798	Розваж	Lvivska	15	Zolochivskyi	50.3714	26.5127	4
+UA	81057	Липино	Lvivska	15	Yavorivskyi	50.9098	27.3961	4
+UA	81373	Підліскі	Lvivska	15	Mostyskyi	50.5784	26.4597	4
+UA	81578	Мальованка	Lvivska	15	Horodotskyi	50.1833	27.3046	4
+UA	81765	Підліски	Lvivska	15	Zhydachivskyi	50.5784	26.4597	4
+UA	34225	Старики	Rivnenska	19	Rokytnivskyi	51.2413	27.1043	4
+UA	34251	Будки-Сновидовицькі	Rivnenska	19	Rokytnivskyi	51.2464	27.4553	4
+UA	34253	Масевичі	Rivnenska	19	Rokytnivskyi	51.2387	27.2248	4
+UA	34260	Кисоричі	Rivnenska	19	Rokytnivskyi	51.1981	27.2593	4
+UA	34261	Дерть	Rivnenska	19	Rokytnivskyi	51.2087	27.3338	4
+UA	34262	Карпилівка	Rivnenska	19	Rokytnivskyi	51.1541	27.2047	4
+UA	34263	Борове	Rivnenska	19	Rokytnivskyi	51.1007	27.2234	4
+UA	34264	Нетреба	Rivnenska	19	Rokytnivskyi	51.114	27.3165	4
+UA	34271	Буда	Rivnenska	19	Rokytnivskyi	51.242	27.2781	4
+UA	34274	Олександрівка	Rivnenska	19	Rokytnivskyi	51.2026	27.2309	4
+UA	34514	Убереж	Rivnenska	19	Sarnenskyi	51.2403	26.5383	4
+UA	34516	Волоша	Rivnenska	19	Sarnenskyi	51.127	26.4142	4
+UA	34517	Підгірник	Rivnenska	19	Sarnenskyi	51.0858	26.4469	4
+UA	34529	Грушівка	Rivnenska	19	Sarnenskyi	51.15	26.3833	4
+UA	34530	Кричильськ	Rivnenska	19	Sarnenskyi	51.2354	26.3631	4
+UA	34531	Велике Вербче	Rivnenska	19	Sarnenskyi	51.2118	26.2545	4
+UA	34532	Корост	Rivnenska	19	Sarnenskyi	51.2089	26.3375	4
+UA	34533	Мале Вербче	Rivnenska	19	Sarnenskyi	51.2129	26.3009	4
+UA	34536	Труди	Rivnenska	19	Sarnenskyi	51.1665	26.2531	4
+UA	34541	Катеринівка	Rivnenska	19	Sarnenskyi	51.2167	26.6167	4
+UA	34542	Чудель	Rivnenska	19	Sarnenskyi	51.2484	26.7248	4
+UA	34543	Кам'яне-Случанське	Rivnenska	19	Sarnenskyi	51.2167	26.7833	4
+UA	34544	Тинне	Rivnenska	19	Sarnenskyi	51.1677	26.77	4
+UA	34545	Зносичі	Rivnenska	19	Sarnenskyi	51.2148	26.6975	4
+UA	34548	Поляна	Rivnenska	19	Sarnenskyi	51.2371	26.3854	4
+UA	34549	Зарів'я	Rivnenska	19	Sarnenskyi	51.241	26.7179	4
+UA	34551	Вири	Rivnenska	19	Sarnenskyi	51.2423	26.9463	4
+UA	34552	Селище	Rivnenska	19	Sarnenskyi	51.1953	26.9041	4
+UA	34553	Ясногірка	Rivnenska	19	Sarnenskyi	51.202	26.945	4
+UA	34554	Олексіївка	Rivnenska	19	Sarnenskyi	51.2427	26.8909	4
+UA	34558	Гута-Перейма	Rivnenska	19	Sarnenskyi	51.2109	26.5806	4
+UA	34560	Степань	Rivnenska	19	Sarnenskyi	51.1296	26.3005	4
+UA	34561	Кузьмівка	Rivnenska	19	Sarnenskyi	51.1136	26.4586	4
+UA	34562	Яблунька	Rivnenska	19	Sarnenskyi	51.154	26.4176	1
+UA	34563	Немовичі (Немовицька сільська рада)	Rivnenska	19	Sarnenskyi	51.154	26.4176	1
+UA	34564	Угли	Rivnenska	19	Sarnenskyi	51.2189	26.4937	4
+UA	34574	Калинівка	Rivnenska	19	Sarnenskyi	51.1248	26.3239	4
+UA	34575	Одринки	Rivnenska	19	Sarnenskyi	51.1953	26.3719	4
+UA	34579	Чабель	Rivnenska	19	Sarnenskyi	51.1606	26.9313	4
+UA	34600	Березне	Rivnenska	19	Bereznivskyi	51.0009	26.7511	4
+UA	34607	Городище	Rivnenska	19	Bereznivskyi	51.021	26.7383	4
+UA	34608	Орлівка	Rivnenska	19	Bereznivskyi	51.0643	26.7212	4
+UA	34609	Зірне	Rivnenska	19	Bereznivskyi	50.9745	26.7221	4
+UA	34610	Малинськ	Rivnenska	19	Bereznivskyi	51.0962	26.5518	4
+UA	34611	Бронне	Rivnenska	19	Bereznivskyi	51.0839	26.6333	4
+UA	34612	Поляни	Rivnenska	19	Bereznivskyi	51.0537	26.6468	4
+UA	34613	Яринівка	Rivnenska	19	Bereznivskyi	51.0229	26.549	4
+UA	34614	Ялинівка	Rivnenska	19	Bereznivskyi	50.7772	26.7848	4
+UA	34615	Мочулянка	Rivnenska	19	Bereznivskyi	50.8895	27.1114	4
+UA	34616	Антонівка	Rivnenska	19	Bereznivskyi	50.9841	26.5672	4
+UA	34617	Грушівська Гута	Rivnenska	19	Bereznivskyi	50.7994	26.8458	4
+UA	34618	Карачун	Rivnenska	19	Bereznivskyi	51.1301	26.5435	4
+UA	34619	Більчаки	Rivnenska	19	Bereznivskyi	50.8074	27.1534	4
+UA	34620	Тишиця	Rivnenska	19	Bereznivskyi	51.0869	26.7295	4
+UA	34621	Богуші	Rivnenska	19	Bereznivskyi	51.1088	26.7435	4
+UA	34622	Вітковичі	Rivnenska	19	Bereznivskyi	51.0502	26.7693	4
+UA	34623	Іванівка	Rivnenska	19	Bereznivskyi	50.8548	26.9284	4
+UA	34624	Вілля	Rivnenska	19	Bereznivskyi	50.8644	26.9624	4
+UA	34625	Сівки	Rivnenska	19	Bereznivskyi	50.9755	27.2051	4
+UA	34626	Підгало	Rivnenska	19	Bereznivskyi	50.9244	26.7392	4
+UA	34627	Велика Купля	Rivnenska	19	Bereznivskyi	50.892	26.5936	4
+UA	34628	Замостище	Rivnenska	19	Bereznivskyi	50.9268	26.6171	4
+UA	34629	Ведмедівка	Rivnenska	19	Bereznivskyi	50.8001	26.8856	4
+UA	34630	Кам'янка	Rivnenska	19	Bereznivskyi	50.879	26.8092	1
+UA	34631	Велике Поле	Rivnenska	19	Bereznivskyi	50.9073	26.6097	4
+UA	34632	Голубне	Rivnenska	19	Bereznivskyi	50.8928	26.6925	4
+UA	34633	Білка	Rivnenska	19	Bereznivskyi	50.94	26.7486	4
+UA	34634	Моквин	Rivnenska	19	Bereznivskyi	50.9583	26.8044	4
+UA	34635	Новий Моквин	Rivnenska	19	Bereznivskyi	50.9277	26.7828	4
+UA	34636	Вільхівка	Rivnenska	19	Bereznivskyi	50.8131	26.7821	4
+UA	34637	Озірці	Rivnenska	19	Bereznivskyi	50.8516	26.8655	4
+UA	34638	Адамівка	Rivnenska	19	Bereznivskyi	50.8403	26.9434	4
+UA	34639	Глибочок	Rivnenska	19	Bereznivskyi	50.7795	27.0539	4
+UA	34640	Балашівка	Rivnenska	19	Bereznivskyi	50.9971	26.9541	4
+UA	34641	Яцьковичі	Rivnenska	19	Bereznivskyi	50.9574	26.9681	4
+UA	34642	Прислуч	Rivnenska	19	Bereznivskyi	50.9333	26.8667	4
+UA	34643	Друхів	Rivnenska	19	Bereznivskyi	50.8956	26.801	4
+UA	34644	Бистричі	Rivnenska	19	Bereznivskyi	50.8861	26.9128	4
+UA	34650	Поліське	Rivnenska	19	Bereznivskyi	50.8446	26.8099	4
+UA	34651	Грушівка	Rivnenska	19	Bereznivskyi	50.8178	26.8246	4
+UA	34652	Соснове	Rivnenska	19	Bereznivskyi	50.8254	26.9987	4
+UA	34653	Великі Селища	Rivnenska	19	Bereznivskyi	50.8288	26.9792	4
+UA	34654	Губків	Rivnenska	19	Bereznivskyi	50.828	27.0457	4
+UA	34655	Маринин	Rivnenska	19	Bereznivskyi	50.8084	27.1133	4
+UA	34656	Хмелівка	Rivnenska	19	Bereznivskyi	50.7773	26.9893	4
+UA	34657	Совпа	Rivnenska	19	Bereznivskyi	50.7743	26.9427	4
+UA	34661	Колодязне	Rivnenska	19	Bereznivskyi	50.9167	26.8833	4
+UA	34662	Князівка	Rivnenska	19	Bereznivskyi	51.1167	26.7837	4
+UA	34663	Кургани	Rivnenska	19	Bereznivskyi	51.0071	26.6455	4
+UA	34664	Лінчин	Rivnenska	19	Bereznivskyi	51.1045	26.9574	4
+UA	34665	Малушка	Rivnenska	19	Bereznivskyi	51.1567	26.5959	4
+UA	34666	Михалин	Rivnenska	19	Bereznivskyi	51.0328	26.9353	4
+UA	34667	Хотин	Rivnenska	19	Bereznivskyi	50.941	26.8381	4
+UA	34668	Яблунне	Rivnenska	19	Bereznivskyi	50.9554	26.6339	4
+UA	34700	Корець	Rivnenska	19	Koretskyi	50.6165	27.1606	4
+UA	34705	Новий Корець	Rivnenska	19	Koretskyi	50.6148	27.1416	4
+UA	34706	Гвіздів	Rivnenska	19	Koretskyi	50.6349	27.1462	4
+UA	34707	Жадківка	Rivnenska	19	Koretskyi	50.6018	27.1538	4
+UA	34708	Старий Корець	Rivnenska	19	Koretskyi	50.5822	27.1903	4
+UA	34709	Морозівка	Rivnenska	19	Koretskyi	50.6629	27.1932	4
+UA	34710	Устя	Rivnenska	19	Koretskyi	50.7956	27.2084	4
+UA	34711	Велика Клецька	Rivnenska	19	Koretskyi	50.7424	27.0824	4
+UA	34712	Топча	Rivnenska	19	Koretskyi	50.7249	27.0539	4
+UA	34713	Весняне	Rivnenska	19	Koretskyi	50.6837	27.2253	4
+UA	34714	Сторожів	Rivnenska	19	Koretskyi	50.7249	27.2692	4
+UA	34715	Новини	Rivnenska	19	Koretskyi	50.607	26.9658	4
+UA	34716	Жорнівка	Rivnenska	19	Koretskyi	50.7487	26.8184	4
+UA	34717	Ганнівка	Rivnenska	19	Koretskyi	50.6505	27.0683	4
+UA	34718	Козак	Rivnenska	19	Koretskyi	50.6766	27.1384	4
+UA	34719	Копитів	Rivnenska	19	Koretskyi	50.6611	27.0742	4
+UA	34720	Щекичин	Rivnenska	19	Koretskyi	50.7107	26.8854	4
+UA	34721	Невірків	Rivnenska	19	Koretskyi	50.7088	26.83	4
+UA	34722	Коловерти	Rivnenska	19	Koretskyi	50.6925	26.9463	4
+UA	34723	Харалуг	Rivnenska	19	Koretskyi	50.7122	27.0112	4
+UA	34724	Залізниця	Rivnenska	19	Koretskyi	50.6815	26.9725	4
+UA	34725	Великі Межирічі	Rivnenska	19	Koretskyi	50.6543	26.8663	4
+UA	34726	Дивень	Rivnenska	19	Koretskyi	50.6783	26.8554	4
+UA	34727	Городище	Rivnenska	19	Koretskyi	50.6323	26.877	4
+UA	34728	Бокшин	Rivnenska	19	Koretskyi	50.616	26.859	4
+UA	34729	Бранів	Rivnenska	19	Koretskyi	50.6023	26.8481	4
+UA	34730	Світанок	Rivnenska	19	Koretskyi	50.6286	26.8287	4
+UA	34731	Стовпин	Rivnenska	19	Koretskyi	50.6365	26.9059	4
+UA	34732	Самостріли	Rivnenska	19	Koretskyi	50.6148	26.9141	4
+UA	34733	Сапожин	Rivnenska	19	Koretskyi	50.5831	26.8805	4
+UA	34734	Іванівка	Rivnenska	19	Koretskyi	50.6667	26.9167	4
+UA	34735	Мала Клецька	Rivnenska	19	Koretskyi	50.7697	27.0349	4
+UA	34736	Річечина	Rivnenska	19	Koretskyi	50.6983	27.0705	4
+UA	34737	Дерманка	Rivnenska	19	Koretskyi	50.7923	27.1533	4
+UA	34738	Франкопіль	Rivnenska	19	Koretskyi	50.757	27.2519	4
+UA	34739	Колодіївка	Rivnenska	19	Koretskyi	50.6767	26.8859	4
+UA	34740	Користь	Rivnenska	19	Koretskyi	50.6134	27.0389	1
+UA	34741	Даничів	Rivnenska	19	Koretskyi	50.6673	26.9946	4
+UA	34742	Головниця	Rivnenska	19	Koretskyi	50.6255	27.0864	4
+UA	34743	Бриків	Rivnenska	19	Koretskyi	50.5839	27.0235	4
+UA	34744	Богданівка	Rivnenska	19	Koretskyi	50.5761	27.051	4
+UA	34745	Річки	Rivnenska	19	Koretskyi	50.6691	27.1016	4
+UA	34746	Крилів	Rivnenska	19	Koretskyi	50.5519	26.9653	4
+UA	34747	Забара	Rivnenska	19	Koretskyi	50.6009	27.0822	4
+UA	34748	Калинівка	Rivnenska	19	Koretskyi	50.5944	27.1094	4
+UA	34749	Березівка	Rivnenska	19	Koretskyi	50.6512	26.9364	4
+UA	34751	Голичівка	Rivnenska	19	Koretskyi	50.6668	27.1728	4
+UA	34752	Застав'я	Rivnenska	19	Koretskyi	50.6575	27.0192	1
+UA	34753	Мала Совпа	Rivnenska	19	Koretskyi	50.7418	26.8852	4
+UA	34754	Черниця	Rivnenska	19	Koretskyi	50.5639	26.9995	4
+UA	35000	Костопіль	Rivnenska	19	Kostopilskyi	50.8784	26.4519	4
+UA	35001	Костопіль	Rivnenska	19	Kostopilskyi	50.8784	26.4519	4
+UA	35009	Мала Любаша	Rivnenska	19	Kostopilskyi	50.8386	26.5193	4
+UA	35016	Золотолин	Rivnenska	19	Kostopilskyi	51.0753	26.3117	4
+UA	35020	Пеньків	Rivnenska	19	Kostopilskyi	51.0281	26.4573	4
+UA	35021	Яполоть	Rivnenska	19	Kostopilskyi	50.9874	26.2674	4
+UA	35022	Жалин	Rivnenska	19	Kostopilskyi	50.9604	26.3003	4
+UA	35023	Підлужне	Rivnenska	19	Kostopilskyi	50.9495	26.3446	4
+UA	35024	Велика Любаша	Rivnenska	19	Kostopilskyi	50.9525	26.3656	4
+UA	35026	Новий Берестовець	Rivnenska	19	Kostopilskyi	50.8488	26.3459	4
+UA	35027	Моквинські Хутори	Rivnenska	19	Kostopilskyi	50.9747	26.5051	4
+UA	35028	Тихе	Rivnenska	19	Kostopilskyi	50.9646	26.5499	4
+UA	35029	Яснобір	Rivnenska	19	Kostopilskyi	50.987	26.484	4
+UA	35030	Мирне	Rivnenska	19	Kostopilskyi	50.9333	26.55	4
+UA	35031	Моквин	Rivnenska	19	Kostopilskyi	50.9886	26.5192	4
+UA	35032	Пісків	Rivnenska	19	Kostopilskyi	50.9482	26.4732	4
+UA	35033	Рокитне	Rivnenska	19	Kostopilskyi	50.9168	26.4817	4
+UA	35034	Брюшків	Rivnenska	19	Kostopilskyi	51.0394	26.4256	4
+UA	35035	Мар'янівка	Rivnenska	19	Kostopilskyi	50.9644	26.3628	1
+UA	35036	Олександрівка	Rivnenska	19	Kostopilskyi	51.009	26.446	4
+UA	35041	Головин	Rivnenska	19	Kostopilskyi	50.8946	26.2872	4
+UA	35044	Маща	Rivnenska	19	Kostopilskyi	50.8403	26.3933	4
+UA	35045	Глажева	Rivnenska	19	Kostopilskyi	50.8216	26.3284	4
+UA	35056	Космачів	Rivnenska	19	Kostopilskyi	51.0097	26.3388	4
+UA	35057	Трубиці	Rivnenska	19	Kostopilskyi	50.9279	26.3074	4
+UA	35060	Садки	Rivnenska	19	Kostopilskyi	50.8909	26.3334	4
+UA	35061	Борщівка	Rivnenska	19	Kostopilskyi	50.8637	26.5405	4
+UA	35062	Данчиміст	Rivnenska	19	Kostopilskyi	50.9164	26.5438	4
+UA	35063	Іваничі	Rivnenska	19	Kostopilskyi	50.8923	26.376	4
+UA	35064	Корчів'я	Rivnenska	19	Kostopilskyi	50.9147	26.4146	4
+UA	35065	Лісопіль	Rivnenska	19	Kostopilskyi	50.8405	26.4446	4
+UA	35068	Збуж	Rivnenska	19	Kostopilskyi	50.9825	26.3155	4
+UA	35070	Комарівка	Rivnenska	19	Kostopilskyi	51.07	26.3342	4
+UA	35301	Шпанів	Rivnenska	19	Rivnenskyi	50.6633	26.2586	4
+UA	35304	Корнин	Rivnenska	19	Rivnenskyi	50.5597	26.2868	4
+UA	35305	Загороща	Rivnenska	19	Rivnenskyi	50.5319	26.2792	4
+UA	35306	Колоденка	Rivnenska	19	Rivnenskyi	50.5856	26.316	4
+UA	35308	Глинки	Rivnenska	19	Rivnenskyi	50.5798	26.4123	4
+UA	35320	Олександрія	Rivnenska	19	Rivnenskyi	50.7352	26.3442	4
+UA	35321	Нова Любомирка	Rivnenska	19	Rivnenskyi	50.7723	26.3813	4
+UA	35322	Кустин	Rivnenska	19	Rivnenskyi	50.7048	26.3162	4
+UA	35323	Нова Українка	Rivnenska	19	Rivnenskyi	50.689	26.4157	4
+UA	35324	Забороль	Rivnenska	19	Rivnenskyi	50.6978	26.3463	4
+UA	35325	Шубків	Rivnenska	19	Rivnenskyi	50.6995	26.5232	4
+UA	35326	Гориньград Перший	Rivnenska	19	Rivnenskyi	50.6586	26.5067	4
+UA	35327	Радиславка	Rivnenska	19	Rivnenskyi	50.6554	26.4034	4
+UA	35340	Великий Житин	Rivnenska	19	Rivnenskyi	50.6586	26.3427	4
+UA	35341	Городище	Rivnenska	19	Rivnenskyi	50.6397	26.3657	4
+UA	35342	Біла Криниця	Rivnenska	19	Rivnenskyi	50.6044	26.3869	4
+UA	35343	Гориньград Другий	Rivnenska	19	Rivnenskyi	50.6438	26.4328	4
+UA	35344	Рисв'янка	Rivnenska	19	Rivnenskyi	50.6662	26.4693	4
+UA	35345	Кругле	Rivnenska	19	Rivnenskyi	50.6091	26.3552	4
+UA	35350	Квасилів	Rivnenska	19	Rivnenskyi	50.5623	26.2594	4
+UA	35351	Тайкури	Rivnenska	19	Rivnenskyi	50.5338	26.369	4
+UA	35354	Боянівка	Rivnenska	19	Rivnenskyi	50.7087	26.3533	4
+UA	35367	Решуцьк	Rivnenska	19	Rivnenskyi	50.7158	26.2773	4
+UA	35368	Сергіївка	Rivnenska	19	Rivnenskyi	50.7177	26.3017	4
+UA	35371	Антопіль	Rivnenska	19	Rivnenskyi	50.6027	26.4306	4
+UA	35372	Бармаки	Rivnenska	19	Rivnenskyi	50.6357	26.3041	4
+UA	35374	Козлин	Rivnenska	19	Rivnenskyi	50.7219	26.4291	4
+UA	35375	Котів	Rivnenska	19	Rivnenskyi	50.69	26.4465	4
+UA	35376	Малий Житин	Rivnenska	19	Rivnenskyi	50.6743	26.34	4
+UA	35383	Три Копці	Rivnenska	19	Rivnenskyi	50.7828	26.4224	4
+UA	35384	Ремель	Rivnenska	19	Rivnenskyi	50.7245	26.3924	4
+UA	35386	Волошки	Rivnenska	19	Rivnenskyi	50.73	26.2727	4
+UA	35387	Пухова	Rivnenska	19	Rivnenskyi	50.74	26.3853	4
+UA	35388	Свяття	Rivnenska	19	Rivnenskyi	50.7308	26.3063	4
+UA	35391	Порозове	Rivnenska	19	Rivnenskyi	50.55	26.348	4
+UA	35393	Дуби	Rivnenska	19	Rivnenskyi	50.6924	26.4858	4
+UA	35400	Гоща	Rivnenska	19	Hoshchanskyi	50.6003	26.6743	4
+UA	35408	Симонів	Rivnenska	19	Hoshchanskyi	50.574	26.6296	4
+UA	35409	Бочаниця	Rivnenska	19	Hoshchanskyi	50.5313	26.7073	4
+UA	35410	Кринички	Rivnenska	19	Hoshchanskyi	50.7197	26.5804	4
+UA	35411	Садове	Rivnenska	19	Hoshchanskyi	50.7094	26.6435	4
+UA	35412	Вовкошів	Rivnenska	19	Hoshchanskyi	50.6906	26.7953	4
+UA	35413	Малятин	Rivnenska	19	Hoshchanskyi	50.7109	26.7481	4
+UA	35414	Пустомити	Rivnenska	19	Hoshchanskyi	50.7183	26.7159	4
+UA	35415	Тучин	Rivnenska	19	Hoshchanskyi	50.7037	26.5727	4
+UA	35416	Дроздів	Rivnenska	19	Hoshchanskyi	50.6495	26.5586	4
+UA	35417	Жалянка	Rivnenska	19	Hoshchanskyi	50.7459	26.65	4
+UA	35418	Воронів	Rivnenska	19	Hoshchanskyi	50.6893	26.691	4
+UA	35419	М'ятин	Rivnenska	19	Hoshchanskyi	50.7041	26.6617	1
+UA	35420	Липки	Rivnenska	19	Hoshchanskyi	50.6791	26.7685	4
+UA	35421	Андрусіїв	Rivnenska	19	Hoshchanskyi	50.6576	26.7777	4
+UA	35422	Малинівка	Rivnenska	19	Hoshchanskyi	50.6667	26.6833	4
+UA	35423	Воскодави	Rivnenska	19	Hoshchanskyi	50.6505	26.6445	4
+UA	35424	Красносілля	Rivnenska	19	Hoshchanskyi	50.6361	26.6984	4
+UA	35425	Чудниця	Rivnenska	19	Hoshchanskyi	50.629	26.6536	4
+UA	35426	Синів	Rivnenska	19	Hoshchanskyi	50.6177	26.7471	4
+UA	35427	Олексіївка	Rivnenska	19	Hoshchanskyi	50.5519	26.3919	4
+UA	35428	Сергіївка	Rivnenska	19	Hoshchanskyi	50.543	26.4578	4
+UA	35429	Ясне	Rivnenska	19	Hoshchanskyi	50.5453	26.472	4
+UA	35430	Рясники	Rivnenska	19	Hoshchanskyi	50.635	26.5307	4
+UA	35431	Бабин	Rivnenska	19	Hoshchanskyi	50.6016	26.525	4
+UA	35432	Підліски	Rivnenska	19	Hoshchanskyi	50.5784	26.4597	4
+UA	35433	Горбаків	Rivnenska	19	Hoshchanskyi	50.6026	26.6268	4
+UA	35434	Дорогобуж	Rivnenska	19	Hoshchanskyi	50.621	26.5681	4
+UA	35435	Томахів	Rivnenska	19	Hoshchanskyi	50.575	26.5911	4
+UA	35436	Мичів	Rivnenska	19	Hoshchanskyi	50.7378	26.7843	4
+UA	35437	Мощони	Rivnenska	19	Hoshchanskyi	50.6999	26.7326	4
+UA	35438	Пашуки	Rivnenska	19	Hoshchanskyi	50.5413	26.8539	4
+UA	35439	Франівка	Rivnenska	19	Hoshchanskyi	50.568	26.6727	4
+UA	35440	Посягва	Rivnenska	19	Hoshchanskyi	50.5488	26.4401	4
+UA	35441	Полівці	Rivnenska	19	Hoshchanskyi	50.6855	26.602	4
+UA	35442	Бугрин	Rivnenska	19	Hoshchanskyi	50.5447	26.5345	4
+UA	35443	Новоставці	Rivnenska	19	Hoshchanskyi	50.5306	26.4947	4
+UA	35444	Вільгір	Rivnenska	19	Hoshchanskyi	50.5078	26.5246	4
+UA	35445	Ючин	Rivnenska	19	Hoshchanskyi	50.711	26.6175	4
+UA	35446	Башине	Rivnenska	19	Hoshchanskyi	50.5298	26.57	4
+UA	35447	Зарічне	Rivnenska	19	Hoshchanskyi	50.556	26.5409	4
+UA	35448	Угільці	Rivnenska	19	Hoshchanskyi	50.5252	26.5575	4
+UA	35449	Колесники	Rivnenska	19	Hoshchanskyi	50.496	26.5126	4
+UA	35450	Федорівка	Rivnenska	19	Hoshchanskyi	50.5915	26.7907	4
+UA	35451	Курозвани	Rivnenska	19	Hoshchanskyi	50.5749	26.7381	4
+UA	35452	Русивель	Rivnenska	19	Hoshchanskyi	50.5527	26.8163	4
+UA	35453	Майків	Rivnenska	19	Hoshchanskyi	50.5239	26.7898	4
+UA	35454	Жаврів	Rivnenska	19	Hoshchanskyi	50.5095	26.7189	4
+UA	35455	Подоляни	Rivnenska	19	Hoshchanskyi	50.643	26.583	4
+UA	35456	Горбів	Rivnenska	19	Hoshchanskyi	50.6599	26.5858	4
+UA	35457	Глибочок	Rivnenska	19	Hoshchanskyi	50.5001	26.7194	4
+UA	35458	Матіївка	Rivnenska	19	Hoshchanskyi	50.7492	26.7531	4
+UA	35461	Витків	Rivnenska	19	Hoshchanskyi	50.6304	26.7167	4
+UA	35462	Дмитрівка	Rivnenska	19	Hoshchanskyi	50.6163	26.4679	4
+UA	35463	Дуліби	Rivnenska	19	Hoshchanskyi	50.5389	26.7458	4
+UA	35464	Дружне	Rivnenska	19	Hoshchanskyi	50.65	26.75	4
+UA	35465	Іллін	Rivnenska	19	Hoshchanskyi	50.5808	26.5489	4
+UA	35466	Люцинів	Rivnenska	19	Hoshchanskyi	50.7213	26.6802	4
+UA	35471	Микулин	Rivnenska	19	Hoshchanskyi	50.6671	26.5232	4
+UA	35472	Мнишин	Rivnenska	19	Hoshchanskyi	50.635	26.629	4
+UA	35473	Річиця	Rivnenska	19	Hoshchanskyi	50.7329	26.5183	4
+UA	35474	Терентіїв	Rivnenska	19	Hoshchanskyi	50.6071	26.7203	4
+UA	35475	Шкарів	Rivnenska	19	Hoshchanskyi	50.5891	26.6167	4
+UA	35529	Адамівка	Rivnenska	19	Radyvylivskyi	50.8403	26.9434	4
+UA	35544	Михайлівка	Rivnenska	19	Radyvylivskyi	50.3833	26.4	4
+UA	35556	Гай	Rivnenska	19	Radyvylivskyi	50.4336	26.345	4
+UA	35558	Іванівка	Rivnenska	19	Radyvylivskyi	50.8548	26.9284	4
+UA	35576	Старики	Rivnenska	19	Radyvylivskyi	51.2413	27.1043	4
+UA	35683	Миньківці	Rivnenska	19	Dubenskyi	50.412	26.4103	3
+UA	35683	Тур'я	Rivnenska	19	Dubenskyi	50.412	26.4103	3
+UA	35683	Сапанівчик	Rivnenska	19	Dubenskyi	50.412	26.4103	3
+UA	35683	Комарівка	Rivnenska	19	Dubenskyi	51.07	26.3342	4
+UA	35720	Копиткове	Rivnenska	19	Zdolbunivskyi	50.4772	26.3695	4
+UA	35721	Миротин	Rivnenska	19	Zdolbunivskyi	50.4404	26.3238	4
+UA	35722	Івачків	Rivnenska	19	Zdolbunivskyi	50.4915	26.28	1
+UA	35723	Новосілки	Rivnenska	19	Zdolbunivskyi	50.4989	26.4352	4
+UA	35726	Лідаво	Rivnenska	19	Zdolbunivskyi	50.4915	26.28	1
+UA	35728	Мар'янівка	Rivnenska	19	Zdolbunivskyi	50.4915	26.28	1
+UA	35729	Степанівка	Rivnenska	19	Zdolbunivskyi	50.5081	26.3522	4
+UA	35733	В'юнівщина	Rivnenska	19	Zdolbunivskyi	50.4191	26.3027	4
+UA	35745	Загребля	Rivnenska	19	Zdolbunivskyi	50.4488	26.275	4
+UA	35747	Замлинок	Rivnenska	19	Zdolbunivskyi	50.4128	26.2508	4
+UA	35761	Гільча Перша	Rivnenska	19	Zdolbunivskyi	50.4271	26.2766	4
+UA	35762	Гільча Друга	Rivnenska	19	Zdolbunivskyi	50.4329	26.2531	4
+UA	35763	Новомильськ	Rivnenska	19	Zdolbunivskyi	50.5067	26.2972	4
+UA	35800	Острог	Rivnenska	19	Ostrozkyi	50.3294	26.5143	4
+UA	35801	Острог	Rivnenska	19	Ostrozkyi	50.3294	26.5143	4
+UA	35808	Межиріч	Rivnenska	19	Ostrozkyi	50.3059	26.4846	4
+UA	35809	Вельбівно	Rivnenska	19	Ostrozkyi	50.3216	26.5044	1
+UA	35810	Тесів	Rivnenska	19	Ostrozkyi	50.5089	26.6377	4
+UA	35811	Бухарів	Rivnenska	19	Ostrozkyi	50.512	26.5697	4
+UA	35812	Сіянці	Rivnenska	19	Ostrozkyi	50.483	26.6347	4
+UA	35813	Шлях	Rivnenska	19	Ostrozkyi	50.391	26.348	4
+UA	35816	Лебеді	Rivnenska	19	Ostrozkyi	50.3959	26.267	4
+UA	35817	Батьківці	Rivnenska	19	Ostrozkyi	50.2857	26.258	4
+UA	35818	Данилівка	Rivnenska	19	Ostrozkyi	50.2618	26.2788	4
+UA	35819	Ілляшівка	Rivnenska	19	Ostrozkyi	50.2769	26.2963	4
+UA	35820	Оженин	Rivnenska	19	Ostrozkyi	50.4426	26.4883	4
+UA	35821	Оженин	Rivnenska	19	Ostrozkyi	50.4426	26.4883	4
+UA	35823	Країв	Rivnenska	19	Ostrozkyi	50.4743	26.4752	4
+UA	35824	Українка	Rivnenska	19	Ostrozkyi	50.443	26.3829	4
+UA	35825	Верхів	Rivnenska	19	Ostrozkyi	50.3856	26.316	4
+UA	35826	Плоске	Rivnenska	19	Ostrozkyi	50.4221	26.3854	4
+UA	35827	Волосківці	Rivnenska	19	Ostrozkyi	50.3959	26.5974	4
+UA	35828	Кургани	Rivnenska	19	Ostrozkyi	50.3927	26.5402	4
+UA	35829	Черняхів	Rivnenska	19	Ostrozkyi	50.4415	26.5606	4
+UA	35830	Почапки	Rivnenska	19	Ostrozkyi	50.4459	26.6517	4
+UA	35831	Бродів	Rivnenska	19	Ostrozkyi	50.427	26.5381	4
+UA	35832	Могиляни	Rivnenska	19	Ostrozkyi	50.426	26.5619	4
+UA	35833	Мощаниця	Rivnenska	19	Ostrozkyi	50.4117	26.643	4
+UA	35834	Завидів	Rivnenska	19	Ostrozkyi	50.4095	26.3282	4
+UA	35835	Кураж	Rivnenska	19	Ostrozkyi	50.4548	26.7146	4
+UA	35836	Садки	Rivnenska	19	Ostrozkyi	50.4763	26.6804	4
+UA	35837	Хрінів	Rivnenska	19	Ostrozkyi	50.5141	26.6487	4
+UA	35838	Бубнівка	Rivnenska	19	Ostrozkyi	50.4298	26.4079	4
+UA	35839	Вишеньки	Rivnenska	19	Ostrozkyi	50.4529	26.3979	4
+UA	35840	Хорів	Rivnenska	19	Ostrozkyi	50.396	26.4837	4
+UA	35841	Грем'яче	Rivnenska	19	Ostrozkyi	50.3745	26.4274	1
+UA	35842	Білашів	Rivnenska	19	Ostrozkyi	50.3406	26.4014	4
+UA	35843	Новомалин	Rivnenska	19	Ostrozkyi	50.3004	26.3677	4
+UA	35844	Дубини	Rivnenska	19	Ostrozkyi	50.4502	26.4238	4
+UA	35845	Дерев'янче	Rivnenska	19	Ostrozkyi	50.3323	26.3993	4
+UA	35846	Радужне	Rivnenska	19	Ostrozkyi	50.3351	26.4253	4
+UA	35847	Точевики	Rivnenska	19	Ostrozkyi	50.3504	26.3539	4
+UA	35848	Завизів	Rivnenska	19	Ostrozkyi	50.3745	26.4274	1
+UA	35849	Михалківці	Rivnenska	19	Ostrozkyi	50.491	26.5643	4
+UA	35850	Посива	Rivnenska	19	Ostrozkyi	50.3562	26.4689	1
+UA	35850	Кутянка	Rivnenska	19	Ostrozkyi	50.3562	26.4689	1
+UA	35851	Новородчиці	Rivnenska	19	Ostrozkyi	50.3562	26.4689	1
+UA	35852	Вілія	Rivnenska	19	Ostrozkyi	50.3562	26.4689	1
+UA	35853	Бадівка	Rivnenska	19	Ostrozkyi	50.3782	26.6076	4
+UA	35855	Прикордонне	Rivnenska	19	Ostrozkyi	50.279	26.4908	4
+UA	35856	Гай	Rivnenska	19	Ostrozkyi	50.4336	26.345	4
+UA	35857	Михайлівка	Rivnenska	19	Ostrozkyi	50.3833	26.4	4
+UA	35858	Слобідка	Rivnenska	19	Ostrozkyi	50.307	26.5009	4
+UA	35861	Болотківці	Rivnenska	19	Ostrozkyi	50.3884	26.4999	1
+UA	35862	Бродівське	Rivnenska	19	Ostrozkyi	50.3884	26.4999	1
+UA	35863	Грозів	Rivnenska	19	Ostrozkyi	50.3501	26.43	4
+UA	35864	Лючин	Rivnenska	19	Ostrozkyi	50.3029	26.4217	4
+UA	35865	Милятин	Rivnenska	19	Ostrozkyi	50.453	26.6161	4
+UA	35866	Розваж	Rivnenska	19	Ostrozkyi	50.3714	26.5127	4
+UA	35867	Стадники	Rivnenska	19	Ostrozkyi	50.4648	26.5188	4
+UA	22562	Берестівка	Vinnytska	23	Lypovetskyi	50.3415	27.4785	4
+UA	23738	Щурівці	Vinnytska	23	Haisynskyi	50.0379	26.7936	4
+UA	23744	Бубнівка	Vinnytska	23	Haisynskyi	50.4298	26.4079	4
+UA	24010	Жеребилівка	Vinnytska	23	Mohyliv-Podilskyi	50.6221	27.2896	4
+UA	24453	Устя	Vinnytska	23	Bershadskyi	50.7956	27.2084	4
+UA	10430	Партизанське	Zhytomyrska	27	Novohrad-Volynskyi	50.6989	27.3424	4
+UA	10436	Дібрівське	Zhytomyrska	27	Novohrad-Volynskyi	50.6992	27.4631	4
+UA	10436	Перелісянка	Zhytomyrska	27	Novohrad-Volynskyi	50.9615	27.2913	4
+UA	10437	Майдан	Zhytomyrska	27	Yemilchynskyi	51.0801	27.4022	4
+UA	11028	Лісове	Zhytomyrska	27	Olevskyi	51.1381	27.4276	4
+UA	11036	Майдан	Zhytomyrska	27	Olevskyi	51.0801	27.4022	4
+UA	11045	Джерело	Zhytomyrska	27	Olevskyi	51.0635	27.4438	4
+UA	11048	Ліски	Zhytomyrska	27	Olevskyi	51.0549	27.4744	4
+UA	11053	Сарнівка	Zhytomyrska	27	Olevskyi	51.1104	27.4633	4
+UA	11206	Ситне	Zhytomyrska	27	Yemilchynskyi	50.84	27.4478	4
+UA	11227	Дібрівка	Zhytomyrska	27	Yemilchynskyi	50.9546	27.4974	4
+UA	11228	Забаро-Давидівка	Zhytomyrska	27	Yemilchynskyi	50.9693	27.4586	4
+UA	11229	Адамове	Zhytomyrska	27	Yemilchynskyi	50.8294	27.4824	4
+UA	11233	Березники	Zhytomyrska	27	Yemilchynskyi	50.8647	27.4868	4
+UA	11239	Лісове	Zhytomyrska	27	Yemilchynskyi	51.1381	27.4276	4
+UA	11710	Червона Воля	Zhytomyrska	27	Novohrad-Volynskyi	50.9833	27.25	4
+UA	11711	Броницька Гута	Zhytomyrska	27	Novohrad-Volynskyi	50.9316	27.319	4
+UA	11711	Прихід	Zhytomyrska	27	Novohrad-Volynskyi	50.9698	27.3652	4
+UA	11712	Кленова	Zhytomyrska	27	Novohrad-Volynskyi	50.9135	27.2976	4
+UA	11713	Дубники	Zhytomyrska	27	Novohrad-Volynskyi	50.8707	27.3509	4
+UA	11714	Анастасівка	Zhytomyrska	27	Novohrad-Volynskyi	50.7752	27.3606	4
+UA	11714	Перелісок	Zhytomyrska	27	Novohrad-Volynskyi	50.7542	27.3532	4
+UA	11714	Городниця	Zhytomyrska	27	Novohrad-Volynskyi	50.807	27.3168	4
+UA	11715	Лучиця	Zhytomyrska	27	Novohrad-Volynskyi	50.7976	27.2667	4
+UA	11717	Анета	Zhytomyrska	27	Novohrad-Volynskyi	50.6221	27.4955	4
+UA	11719	Брониця	Zhytomyrska	27	Novohrad-Volynskyi	50.945	27.3484	4
+UA	11720	Курчиця	Zhytomyrska	27	Novohrad-Volynskyi	50.7595	27.438	4
+UA	11721	Ходурки	Zhytomyrska	27	Novohrad-Volynskyi	50.7686	27.4752	4
+UA	11723	Красилівка	Zhytomyrska	27	Novohrad-Volynskyi	50.6728	27.4407	4
+UA	11730	Повчине	Zhytomyrska	27	Novohrad-Volynskyi	50.6292	27.2269	4
+UA	11731	Суховоля	Zhytomyrska	27	Novohrad-Volynskyi	50.6795	27.2922	4
+UA	11732	Калинівка	Zhytomyrska	27	Novohrad-Volynskyi	50.6213	27.2558	4
+UA	11733	Піщів	Zhytomyrska	27	Novohrad-Volynskyi	50.6065	27.317	4
+UA	11734	Жеребилівка	Zhytomyrska	27	Novohrad-Volynskyi	50.6221	27.2896	4
+UA	11735	Дублинки	Zhytomyrska	27	Novohrad-Volynskyi	50.5855	27.3093	4
+UA	11736	Дідовичі	Zhytomyrska	27	Novohrad-Volynskyi	50.61	27.3604	4
+UA	11737	Борисівка	Zhytomyrska	27	Novohrad-Volynskyi	50.5667	27.35	4
+UA	11748	Михіївка	Zhytomyrska	27	Novohrad-Volynskyi	50.7221	27.4449	4
+UA	11749	Груд	Zhytomyrska	27	Novohrad-Volynskyi	50.5737	27.4032	4
+UA	11750	Середня Деражня	Zhytomyrska	27	Novohrad-Volynskyi	50.5885	27.2439	4
+UA	11751	Велика Деражня	Zhytomyrska	27	Novohrad-Volynskyi	50.6021	27.2626	4
+UA	11752	Крайня Деражня	Zhytomyrska	27	Novohrad-Volynskyi	50.5611	27.2573	4
+UA	11753	Косенів	Zhytomyrska	27	Novohrad-Volynskyi	50.5482	27.2321	4
+UA	11754	Токарів	Zhytomyrska	27	Novohrad-Volynskyi	50.5274	27.3182	4
+UA	11755	Камянка	Zhytomyrska	27	Novohrad-Volynskyi	50.6142	27.4971	1
+UA	11756	Забаро-Давидівка	Zhytomyrska	27	Yemilchynskyi	50.9693	27.4586	4
+UA	11757	Морозівка	Zhytomyrska	27	Novohrad-Volynskyi	50.6722	27.4582	4
+UA	11760	Пилиповичі	Zhytomyrska	27	Novohrad-Volynskyi	50.6009	27.4807	4
+UA	11761	Великий Молодьків	Zhytomyrska	27	Novohrad-Volynskyi	50.5835	27.4202	4
+UA	11761	Багате	Zhytomyrska	27	Novohrad-Volynskyi	50.5895	27.3938	4
+UA	11762	Ярунь	Zhytomyrska	27	Novohrad-Volynskyi	50.549	27.4677	4
+UA	11763	Гірки	Zhytomyrska	27	Novohrad-Volynskyi	50.5162	27.4567	4
+UA	11765	Жолобне	Zhytomyrska	27	Novohrad-Volynskyi	50.4857	27.3499	4
+UA	11766	Коритища	Zhytomyrska	27	Novohrad-Volynskyi	50.464	27.3365	4
+UA	11767	Велика Горбаша	Zhytomyrska	27	Novohrad-Volynskyi	50.455	27.4224	4
+UA	11768	Мала Горбаша	Zhytomyrska	27	Novohrad-Volynskyi	50.476	27.4367	4
+UA	11769	Мала Анастасівка	Zhytomyrska	27	Novohrad-Volynskyi	50.7891	27.3267	4
+UA	11770	Зелений Гай	Zhytomyrska	27	Baranivskyi	50.3957	27.4133	4
+UA	11778	Будища	Zhytomyrska	27	Novohrad-Volynskyi	50.4822	27.316	4
+UA	11779	Городище	Zhytomyrska	27	Novohrad-Volynskyi	50.6197	27.4962	4
+UA	11785	Тернівка	Zhytomyrska	27	Novohrad-Volynskyi	50.4762	27.4803	4
+UA	11789	Степове	Zhytomyrska	27	Novohrad-Volynskyi	50.5776	27.4685	4
+UA	11790	Колодянка	Zhytomyrska	27	Novohrad-Volynskyi	50.4343	27.4911	4
+UA	11794	Красилівське	Zhytomyrska	27	Novohrad-Volynskyi	50.6704	27.3949	4
+UA	11795	Курчицька Гута	Zhytomyrska	27	Novohrad-Volynskyi	50.7883	27.4715	4
+UA	11798	Липине	Zhytomyrska	27	Novohrad-Volynskyi	50.9098	27.3961	4
+UA	12112	Добринь	Zhytomyrska	27	Horoshivskiy	50.1503	26.4875	4
+UA	12710	Мокре	Zhytomyrska	27	Baranivskyi	50.4318	27.3372	4
+UA	12711	Закриниччя	Zhytomyrska	27	Baranivskyi	50.4045	27.2829	4
+UA	12712	Хижівка	Zhytomyrska	27	Baranivskyi	50.4345	27.4232	4
+UA	12713	Стовпи	Zhytomyrska	27	Baranivskyi	50.4143	27.3898	4
+UA	12715	Смолка	Zhytomyrska	27	Baranivskyi	50.4089	27.443	1
+UA	12716	Радулин	Zhytomyrska	27	Baranivskyi	50.4067	27.4668	4
+UA	12718	Вересня	Zhytomyrska	27	Baranivskyi	50.3829	27.3061	4
+UA	12734	Берестівка	Zhytomyrska	27	Baranivskyi	50.3415	27.4785	4
+UA	12735	Мирославль	Zhytomyrska	27	Baranivskyi	50.3794	27.4771	4
+UA	12736	Дубрівка	Zhytomyrska	27	Baranivskyi	50.345	27.4153	4
+UA	12740	Жари	Zhytomyrska	27	Baranivskyi	50.286	27.4617	4
+UA	12748	Деревищина	Zhytomyrska	27	Baranivskyi	50.2873	27.4272	4
+UA	12750	Зірка	Zhytomyrska	27	Baranivskyi	50.3466	27.3471	4
+UA	12753	Красуля	Zhytomyrska	27	Baranivskyi	50.3677	27.3447	4
+UA	12771	Забара	Zhytomyrska	27	Baranivskyi	50.4435	27.295	4

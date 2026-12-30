@@ -1,0 +1,340 @@
+CA	V0B	East Kootenays (Fernie)	British Columbia	BC		49.6775	-115.5636	6
+CA	V0H	South Okanagan (Summerland)	British Columbia	BC		49.4089	-119.0054	6
+CA	V1A	Kimberley	British Columbia	BC		49.6832	-115.9855	4
+CA	V1C	Cranbrook	British Columbia	BC		49.4999	-115.7688	4
+CA	V1L	Nelson	British Columbia	BC		49.4999	-117.2855	4
+CA	V1N	Castlegar	British Columbia	BC		49.2998	-117.6689	4
+CA	V1P	Kelowna East	British Columbia	BC	Kelowna	49.8959	-119.1724	1
+CA	V1R	Trail	British Columbia	BC		49.0998	-117.7022	4
+CA	V1V	Kelowna North	British Columbia	BC	Kelowna	49.9497	-119.4339	1
+CA	V1W	Kelowna Southwest	British Columbia	BC	Kelowna	49.812	-119.5076	1
+CA	V1Y	Kelowna Central	British Columbia	BC	Kelowna	49.8928	-119.4852	1
+CA	V1Z	Kelowna West	British Columbia	BC	Kelowna	49.8625	-119.5833	4
+CA	V2A	Penticton	British Columbia	BC		49.4806	-119.5858	4
+CA	V4T	Westbank	British Columbia	BC		49.866	-119.7387	1
+US	83824	Desmet	Idaho	ID	Benewah	47.126	-116.8937	1
+US	83830	Fernwood	Idaho	ID	Benewah	47.116	-116.3831	4
+US	83851	Plummer	Idaho	ID	Benewah	47.3278	-116.8662	4
+US	83861	Saint Maries	Idaho	ID	Benewah	47.2977	-116.5681	4
+US	83866	Santa	Idaho	ID	Benewah	47.1544	-116.431	4
+US	83870	Tensed	Idaho	ID	Benewah	47.1707	-116.9027	4
+US	83804	Blanchard	Idaho	ID	Bonner	48.0223	-116.9909	4
+US	83809	Careywood	Idaho	ID	Bonner	48.0482	-116.5939	4
+US	83811	Clark Fork	Idaho	ID	Bonner	48.1405	-116.1699	4
+US	83813	Cocolalla	Idaho	ID	Bonner	48.1248	-116.6571	4
+US	83821	Coolin	Idaho	ID	Bonner	48.5228	-116.8408	4
+US	83822	Oldtown	Idaho	ID	Bonner	48.1552	-116.9781	4
+US	83825	Dover	Idaho	ID	Bonner	48.2516	-116.611	4
+US	83836	Hope	Idaho	ID	Bonner	48.2444	-116.2795	4
+US	83840	Kootenai	Idaho	ID	Bonner	48.3102	-116.5135	4
+US	83841	Laclede	Idaho	ID	Bonner	48.1702	-116.756	4
+US	83848	Nordman	Idaho	ID	Bonner	48.6339	-116.9473	4
+US	83852	Ponderay	Idaho	ID	Bonner	48.3055	-116.5338	4
+US	83856	Priest River	Idaho	ID	Bonner	48.1664	-116.9066	4
+US	83860	Sagle	Idaho	ID	Bonner	48.2035	-116.5455	4
+US	83864	Sandpoint	Idaho	ID	Bonner	48.312	-116.5332	4
+US	83865	Colburn	Idaho	ID	Bonner	48.3633	-116.6256	4
+US	83805	Bonners Ferry	Idaho	ID	Boundary	48.7306	-116.3322	4
+US	83826	Eastport	Idaho	ID	Boundary	48.9994	-116.1813	4
+US	83845	Moyie Springs	Idaho	ID	Boundary	48.7464	-116.1796	4
+US	83847	Naples	Idaho	ID	Boundary	48.6049	-116.3196	4
+US	83853	Porthill	Idaho	ID	Boundary	48.992	-116.4775	4
+US	83520	Ahsahka	Idaho	ID	Clearwater	46.5394	-116.3233	4
+US	83541	Lenore	Idaho	ID	Clearwater	46.5354	-116.513	4
+US	83544	Orofino	Idaho	ID	Clearwater	46.4952	-116.2404	4
+US	83546	Pierce	Idaho	ID	Clearwater	46.4924	-115.8071	4
+US	83553	Weippe	Idaho	ID	Clearwater	46.3807	-115.9386	4
+US	83827	Elk River	Idaho	ID	Clearwater	46.7835	-116.1799	4
+US	83522	Cottonwood	Idaho	ID	Idaho	46.0448	-116.3733	4
+US	83525	Elk City	Idaho	ID	Idaho	45.7896	-115.5024	4
+US	83526	Ferdinand	Idaho	ID	Idaho	46.1349	-116.3982	4
+US	83530	Grangeville	Idaho	ID	Idaho	45.9272	-116.1076	4
+US	83531	Fenn	Idaho	ID	Idaho	45.9632	-116.2563	4
+US	83533	Greencreek	Idaho	ID	Idaho	46.1155	-116.2724	4
+US	83539	Kooskia	Idaho	ID	Idaho	46.116	-115.9459	4
+US	83542	Lucile	Idaho	ID	Idaho	45.557	-116.2669	4
+US	83547	Pollock	Idaho	ID	Idaho	45.3068	-116.3517	4
+US	83549	Riggins	Idaho	ID	Idaho	45.397	-116.3006	4
+US	83552	Stites	Idaho	ID	Idaho	46.002	-115.9269	4
+US	83554	White Bird	Idaho	ID	Idaho	45.7521	-116.2889	4
+US	83671	Warren	Idaho	ID	Idaho	45.2641	-115.6765	4
+US	83801	Athol	Idaho	ID	Kootenai	47.9267	-116.7318	4
+US	83803	Bayview	Idaho	ID	Kootenai	47.9822	-116.5494	4
+US	83810	Cataldo	Idaho	ID	Kootenai	47.5522	-116.4431	4
+US	83814	Coeur d'Alene	Idaho	ID	Kootenai	47.6928	-116.785	4
+US	83815	Coeur d'Alene	Idaho	ID	Kootenai	47.7248	-116.789	4
+US	83816	Coeur d'Alene	Idaho	ID	Kootenai	47.6777	-116.7805	4
+US	83833	Harrison	Idaho	ID	Kootenai	47.5017	-116.7446	4
+US	83835	Hayden	Idaho	ID	Kootenai	47.7989	-116.7423	4
+US	83842	Medimont	Idaho	ID	Kootenai	47.4625	-116.5683	4
+US	83854	Post Falls	Idaho	ID	Kootenai	47.7205	-116.9353	4
+US	83858	Rathdrum	Idaho	ID	Kootenai	47.8241	-116.8873	4
+US	83869	Spirit Lake	Idaho	ID	Kootenai	47.9657	-116.868	4
+US	83876	Worley	Idaho	ID	Kootenai	47.4292	-116.9056	4
+US	83877	Post Falls	Idaho	ID	Kootenai	47.718	-116.9516	4
+US	83535	Juliaetta	Idaho	ID	Latah	46.5754	-116.7188	4
+US	83537	Kendrick	Idaho	ID	Latah	46.6286	-116.6049	4
+US	83806	Bovill	Idaho	ID	Latah	46.8588	-116.3935	4
+US	83823	Deary	Idaho	ID	Latah	46.8061	-116.5238	4
+US	83832	Genesee	Idaho	ID	Latah	46.5714	-116.929	4
+US	83834	Harvard	Idaho	ID	Latah	46.9376	-116.7025	4
+US	83843	Moscow	Idaho	ID	Latah	46.7309	-116.9897	4
+US	83844	Moscow	Idaho	ID	Latah	46.7324	-117.0002	4
+US	83855	Potlatch	Idaho	ID	Latah	46.9448	-116.9141	4
+US	83857	Princeton	Idaho	ID	Latah	46.8996	-116.8287	4
+US	83871	Troy	Idaho	ID	Latah	46.7426	-116.7681	4
+US	83872	Viola	Idaho	ID	Latah	46.8583	-116.9732	4
+US	83523	Craigmont	Idaho	ID	Lewis	46.2453	-116.4677	4
+US	83536	Kamiah	Idaho	ID	Lewis	46.2186	-116.0347	4
+US	83543	Nezperce	Idaho	ID	Lewis	46.2475	-116.2393	4
+US	83548	Reubens	Idaho	ID	Lewis	46.3361	-116.5333	4
+US	83555	Winchester	Idaho	ID	Lewis	46.2383	-116.6204	4
+US	83501	Lewiston	Idaho	ID	Nez Perce	46.3646	-116.8609	4
+US	83524	Culdesac	Idaho	ID	Nez Perce	46.378	-116.6536	4
+US	83540	Lapwai	Idaho	ID	Nez Perce	46.4124	-116.7902	4
+US	83545	Peck	Idaho	ID	Nez Perce	46.4807	-116.4114	4
+US	83802	Avery	Idaho	ID	Shoshone	47.2714	-115.866	4
+US	83808	Calder	Idaho	ID	Shoshone	47.3219	-116.0703	4
+US	83812	Clarkia	Idaho	ID	Shoshone	47.0107	-116.2529	4
+US	83837	Kellogg	Idaho	ID	Shoshone	47.5431	-116.1253	4
+US	83839	Kingston	Idaho	ID	Shoshone	47.5509	-116.2887	4
+US	83846	Mullan	Idaho	ID	Shoshone	47.4709	-115.7926	4
+US	83849	Osburn	Idaho	ID	Shoshone	47.5211	-116.021	4
+US	83850	Pinehurst	Idaho	ID	Shoshone	47.5018	-116.2647	4
+US	83867	Silverton	Idaho	ID	Shoshone	47.4981	-115.9657	4
+US	83868	Smelterville	Idaho	ID	Shoshone	47.5362	-116.2062	4
+US	83873	Wallace	Idaho	ID	Shoshone	47.4908	-115.962	4
+US	83874	Murray	Idaho	ID	Shoshone	47.6271	-115.8585	4
+US	59917	Eureka	Montana	MT	Lincoln	48.8428	-115.0049	4
+US	59923	Libby	Montana	MT	Lincoln	48.3773	-115.5391	4
+US	59930	Rexford	Montana	MT	Lincoln	48.9179	-115.2129	4
+US	59935	Troy	Montana	MT	Lincoln	48.4791	-115.8817	4
+US	59830	De Borgia	Montana	MT	Mineral	47.3888	-115.3479	4
+US	59842	Haugan	Montana	MT	Mineral	47.3833	-115.3996	4
+US	59866	Saint Regis	Montana	MT	Mineral	47.3369	-115.1703	4
+US	59867	Saltese	Montana	MT	Mineral	47.4102	-115.5096	4
+US	59844	Heron	Montana	MT	Sanders	48.0537	-115.9407	4
+US	59853	Noxon	Montana	MT	Sanders	48.0768	-115.8582	1
+US	59873	Thompson Falls	Montana	MT	Sanders	47.6016	-115.3602	4
+US	59874	Trout Creek	Montana	MT	Sanders	47.8111	-115.5592	4
+US	97818	Boardman	Oregon	OR	Morrow	45.8272	-119.7206	4
+US	97836	Heppner	Oregon	OR	Morrow	45.3486	-119.5369	4
+US	97839	Lexington	Oregon	OR	Morrow	45.4264	-119.7464	4
+US	97843	Ione	Oregon	OR	Morrow	45.5403	-119.769	4
+US	97844	Irrigon	Oregon	OR	Morrow	45.8877	-119.507	4
+US	97801	Pendleton	Oregon	OR	Umatilla	45.6605	-118.7831	4
+US	97810	Adams	Oregon	OR	Umatilla	45.7674	-118.5625	4
+US	97813	Athena	Oregon	OR	Umatilla	45.8289	-118.4971	4
+US	97826	Echo	Oregon	OR	Umatilla	45.7411	-119.1949	4
+US	97835	Helix	Oregon	OR	Umatilla	45.8665	-118.7222	4
+US	97838	Hermiston	Oregon	OR	Umatilla	45.845	-119.2849	4
+US	97859	Meacham	Oregon	OR	Umatilla	45.5215	-118.4335	4
+US	97862	Milton Freewater	Oregon	OR	Umatilla	45.9486	-118.3912	4
+US	97868	Pilot Rock	Oregon	OR	Umatilla	45.4227	-118.8483	4
+US	97875	Stanfield	Oregon	OR	Umatilla	45.786	-119.2116	4
+US	97880	Ukiah	Oregon	OR	Umatilla	45.0836	-118.894	4
+US	97882	Umatilla	Oregon	OR	Umatilla	45.8998	-119.3553	4
+US	97886	Weston	Oregon	OR	Umatilla	45.8074	-118.3733	4
+US	97824	Cove	Oregon	OR	Union	45.3199	-117.8147	4
+US	97827	Elgin	Oregon	OR	Union	45.5941	-117.9112	4
+US	97841	Imbler	Oregon	OR	Union	45.4599	-117.9544	4
+US	97850	La Grande	Oregon	OR	Union	45.3304	-118.0852	4
+US	97867	North Powder	Oregon	OR	Union	45.0317	-117.9337	4
+US	97876	Summerville	Oregon	OR	Union	45.5077	-118.027	4
+US	97883	Union	Oregon	OR	Union	45.2019	-117.8536	4
+US	97828	Enterprise	Oregon	OR	Wallowa	45.437	-117.2888	4
+US	97842	Imnaha	Oregon	OR	Wallowa	45.5137	-116.8257	4
+US	97846	Joseph	Oregon	OR	Wallowa	45.3494	-117.2128	4
+US	97857	Lostine	Oregon	OR	Wallowa	45.4939	-117.4359	4
+US	97885	Wallowa	Oregon	OR	Wallowa	45.5717	-117.5357	4
+US	99105	Benge	Washington	WA	Adams	46.8591	-118.1611	4
+US	99169	Ritzville	Washington	WA	Adams	47.1315	-118.3958	4
+US	99341	Lind	Washington	WA	Adams	46.956	-118.7061	4
+US	99344	Othello	Washington	WA	Adams	46.8527	-118.9932	4
+US	99371	Washtucna	Washington	WA	Adams	46.8209	-118.2862	4
+US	99401	Anatone	Washington	WA	Asotin	46.1285	-117.0883	4
+US	99402	Asotin	Washington	WA	Asotin	46.1343	-117.0015	4
+US	99403	Clarkston	Washington	WA	Asotin	46.3946	-117.0645	4
+US	99320	Benton City	Washington	WA	Benton	46.2806	-119.4913	4
+US	99336	Kennewick	Washington	WA	Benton	46.2109	-119.168	4
+US	99337	Kennewick	Washington	WA	Benton	46.1814	-119.1383	4
+US	99338	Kennewick	Washington	WA	Benton	46.156	-119.264	4
+US	99345	Paterson	Washington	WA	Benton	45.9911	-119.7559	4
+US	99346	Plymouth	Washington	WA	Benton	45.9301	-119.4023	4
+US	99350	Prosser	Washington	WA	Benton	46.2232	-119.771	4
+US	99352	Richland	Washington	WA	Benton	46.2522	-119.288	4
+US	99353	West Richland	Washington	WA	Benton	46.3153	-119.3714	4
+US	99354	Richland	Washington	WA	Benton	46.3257	-119.3067	4
+US	98817	Chelan Falls	Washington	WA	Chelan	47.8015	-119.9859	4
+US	99328	Dayton	Washington	WA	Columbia	46.3075	-117.9738	4
+US	99359	Starbuck	Washington	WA	Columbia	46.5128	-118.1024	4
+US	98813	Bridgeport	Washington	WA	Douglas	48.0082	-119.6712	4
+US	98830	Mansfield	Washington	WA	Douglas	47.9021	-119.4053	4
+US	98845	Palisades	Washington	WA	Douglas	47.419	-119.9145	4
+US	98858	Waterville	Washington	WA	Douglas	47.6295	-119.9887	4
+US	99107	Boyds	Washington	WA	Ferry	48.8427	-118.1828	4
+US	99118	Curlew	Washington	WA	Ferry	48.9108	-118.6452	4
+US	99121	Danville	Washington	WA	Ferry	48.9725	-118.4884	4
+US	99138	Inchelium	Washington	WA	Ferry	48.2924	-118.3552	4
+US	99140	Keller	Washington	WA	Ferry	48.0236	-118.6547	4
+US	99146	Laurier	Washington	WA	Ferry	48.9753	-118.2208	4
+US	99150	Malo	Washington	WA	Ferry	48.811	-118.6044	4
+US	99160	Orient	Washington	WA	Ferry	48.866	-118.2028	4
+US	99166	Republic	Washington	WA	Ferry	48.6704	-118.6999	4
+US	99301	Pasco	Washington	WA	Franklin	46.2492	-119.1044	4
+US	99302	Pasco	Washington	WA	Franklin	46.235	-119.0943	4
+US	99326	Connell	Washington	WA	Franklin	46.6643	-118.8545	4
+US	99330	Eltopia	Washington	WA	Franklin	46.475	-119.1013	4
+US	99335	Kahlotus	Washington	WA	Franklin	46.6779	-118.5337	4
+US	99343	Mesa	Washington	WA	Franklin	46.5782	-119.1373	4
+US	99347	Pomeroy	Washington	WA	Garfield	46.4698	-117.5993	4
+US	98823	Ephrata	Washington	WA	Grant	47.2771	-119.5336	4
+US	98824	George	Washington	WA	Grant	47.0792	-119.8601	4
+US	98832	Marlin	Washington	WA	Grant	47.3014	-119.064	4
+US	98837	Moses Lake	Washington	WA	Grant	47.1374	-119.2891	4
+US	98848	Quincy	Washington	WA	Grant	47.1976	-119.8459	4
+US	98851	Soap Lake	Washington	WA	Grant	47.383	-119.486	4
+US	98853	Stratford	Washington	WA	Grant	47.4268	-119.2816	4
+US	98857	Warden	Washington	WA	Grant	46.977	-119.0539	4
+US	98860	Wilson Creek	Washington	WA	Grant	47.4739	-119.1847	4
+US	99115	Coulee City	Washington	WA	Grant	47.5966	-119.2758	4
+US	99123	Electric City	Washington	WA	Grant	47.9131	-119.0426	4
+US	99133	Grand Coulee	Washington	WA	Grant	47.9385	-118.9978	4
+US	99135	Hartline	Washington	WA	Grant	47.6115	-119.0841	4
+US	99321	Beverly	Washington	WA	Grant	46.8484	-119.9121	4
+US	99349	Mattawa	Washington	WA	Grant	46.731	-119.7783	4
+US	99357	Royal City	Washington	WA	Grant	46.9156	-119.5815	4
+US	98950	Vantage	Washington	WA	Kittitas	46.8714	-119.9859	4
+US	99008	Edwall	Washington	WA	Lincoln	47.5379	-117.9071	4
+US	99032	Sprague	Washington	WA	Lincoln	47.3247	-117.9897	4
+US	99103	Almira	Washington	WA	Lincoln	47.7632	-118.9123	4
+US	99117	Creston	Washington	WA	Lincoln	47.7977	-118.5307	4
+US	99122	Davenport	Washington	WA	Lincoln	47.6809	-118.1667	4
+US	99134	Harrington	Washington	WA	Lincoln	47.4555	-118.2778	4
+US	99144	Lamona	Washington	WA	Lincoln	47.3778	-118.5043	4
+US	99147	Lincoln	Washington	WA	Lincoln	47.8396	-118.4426	4
+US	99154	Mohler	Washington	WA	Lincoln	47.3897	-118.3659	4
+US	99159	Odessa	Washington	WA	Lincoln	47.3395	-118.6983	4
+US	99185	Wilbur	Washington	WA	Lincoln	47.741	-118.7063	4
+US	98812	Brewster	Washington	WA	Okanogan	48.1206	-119.772	4
+US	98819	Conconully	Washington	WA	Okanogan	48.5469	-119.7526	4
+US	98827	Loomis	Washington	WA	Okanogan	48.8696	-119.6427	4
+US	98829	Malott	Washington	WA	Okanogan	48.248	-119.7525	4
+US	98840	Okanogan	Washington	WA	Okanogan	48.3513	-119.6046	4
+US	98841	Omak	Washington	WA	Okanogan	48.4143	-119.5272	4
+US	98844	Oroville	Washington	WA	Okanogan	48.9397	-119.4032	4
+US	98846	Pateros	Washington	WA	Okanogan	48.034	-119.9785	4
+US	98849	Riverside	Washington	WA	Okanogan	48.4876	-119.5803	4
+US	98855	Tonasket	Washington	WA	Okanogan	48.7194	-119.3943	4
+US	98859	Wauconda	Washington	WA	Okanogan	48.8224	-118.9469	4
+US	99116	Coulee Dam	Washington	WA	Okanogan	48.0379	-118.9419	4
+US	99124	Elmer City	Washington	WA	Okanogan	47.9979	-118.9545	4
+US	99155	Nespelem	Washington	WA	Okanogan	48.1434	-119.0094	4
+US	99119	Cusick	Washington	WA	Pend Oreille	48.3915	-117.3295	4
+US	99139	Ione	Washington	WA	Pend Oreille	48.741	-117.4172	4
+US	99152	Metaline	Washington	WA	Pend Oreille	48.8496	-117.3963	4
+US	99153	Metaline Falls	Washington	WA	Pend Oreille	48.8597	-117.3633	4
+US	99156	Newport	Washington	WA	Pend Oreille	48.1695	-117.1508	4
+US	99180	Usk	Washington	WA	Pend Oreille	48.296	-117.3189	4
+US	99001	Airway Heights	Washington	WA	Spokane	47.6438	-117.5921	4
+US	99003	Chattaroy	Washington	WA	Spokane	47.9192	-117.2921	4
+US	99004	Cheney	Washington	WA	Spokane	47.4943	-117.5834	4
+US	99005	Colbert	Washington	WA	Spokane	47.8411	-117.3759	4
+US	99006	Deer Park	Washington	WA	Spokane	47.9543	-117.4769	4
+US	99009	Elk	Washington	WA	Spokane	48.0205	-117.2963	4
+US	99011	Fairchild Air Force Base	Washington	WA	Spokane	47.6332	-117.6546	4
+US	99012	Fairfield	Washington	WA	Spokane	47.3987	-117.1921	4
+US	99014	Four Lakes	Washington	WA	Spokane	47.5599	-117.5958	4
+US	99016	Greenacres	Washington	WA	Spokane	47.6584	-117.1568	4
+US	99018	Latah	Washington	WA	Spokane	47.2999	-117.1395	4
+US	99019	Liberty Lake	Washington	WA	Spokane	47.6517	-117.0838	4
+US	99020	Marshall	Washington	WA	Spokane	47.5649	-117.4994	4
+US	99021	Mead	Washington	WA	Spokane	47.7933	-117.3117	4
+US	99022	Medical Lake	Washington	WA	Spokane	47.615	-117.704	4
+US	99023	Mica	Washington	WA	Spokane	47.5538	-117.1637	4
+US	99025	Newman Lake	Washington	WA	Spokane	47.7274	-117.064	4
+US	99026	Nine Mile Falls	Washington	WA	Spokane	47.8019	-117.5894	4
+US	99027	Otis Orchards	Washington	WA	Spokane	47.7027	-117.1121	4
+US	99029	Reardan	Washington	WA	Spokane	47.7054	-117.8663	4
+US	99030	Rockford	Washington	WA	Spokane	47.4528	-117.1318	4
+US	99031	Spangle	Washington	WA	Spokane	47.4338	-117.3827	4
+US	99036	Valleyford	Washington	WA	Spokane	47.5292	-117.2686	4
+US	99037	Veradale	Washington	WA	Spokane	47.6421	-117.1977	4
+US	99039	Waverly	Washington	WA	Spokane	47.3427	-117.228	4
+US	99201	Spokane	Washington	WA	Spokane	47.6665	-117.4365	4
+US	99202	Spokane	Washington	WA	Spokane	47.6547	-117.381	4
+US	99203	Spokane	Washington	WA	Spokane	47.6294	-117.4041	4
+US	99204	Spokane	Washington	WA	Spokane	47.6501	-117.4298	4
+US	99205	Spokane	Washington	WA	Spokane	47.6964	-117.4399	4
+US	99206	Spokane	Washington	WA	Spokane	47.6496	-117.2581	4
+US	99207	Spokane	Washington	WA	Spokane	47.6977	-117.3746	4
+US	99208	Spokane	Washington	WA	Spokane	47.7374	-117.4352	4
+US	99209	Spokane	Washington	WA	Spokane	47.6597	-117.4291	4
+US	99210	Spokane	Washington	WA	Spokane	47.6536	-117.4317	4
+US	99211	Spokane	Washington	WA	Spokane	47.6536	-117.4317	4
+US	99212	Spokane	Washington	WA	Spokane	47.6686	-117.3049	4
+US	99213	Spokane	Washington	WA	Spokane	47.6567	-117.2825	4
+US	99214	Spokane	Washington	WA	Spokane	47.6536	-117.4317	4
+US	99215	Spokane	Washington	WA	Spokane	47.6536	-117.4317	4
+US	99216	Spokane	Washington	WA	Spokane	47.6634	-117.2193	4
+US	99217	Spokane	Washington	WA	Spokane	47.738	-117.2557	4
+US	99218	Spokane	Washington	WA	Spokane	47.7556	-117.4146	4
+US	99219	Spokane	Washington	WA	Spokane	47.6536	-117.4317	4
+US	99220	Spokane	Washington	WA	Spokane	47.6536	-117.4317	4
+US	99223	Spokane	Washington	WA	Spokane	47.6156	-117.3622	4
+US	99224	Spokane	Washington	WA	Spokane	47.6289	-117.5513	4
+US	99228	Spokane	Washington	WA	Spokane	47.6536	-117.4317	4
+US	99251	Spokane	Washington	WA	Spokane	47.6536	-117.4317	4
+US	99252	Spokane	Washington	WA	Spokane	47.6536	-117.4317	4
+US	99256	Spokane	Washington	WA	Spokane	47.6536	-117.4317	4
+US	99258	Spokane	Washington	WA	Spokane	47.6536	-117.4317	4
+US	99260	Spokane	Washington	WA	Spokane	47.6536	-117.4317	4
+US	99013	Ford	Washington	WA	Stevens	47.9169	-117.8119	4
+US	99034	Tumtum	Washington	WA	Stevens	47.8941	-117.7536	4
+US	99040	Wellpinit	Washington	WA	Stevens	47.8697	-117.9856	4
+US	99101	Addy	Washington	WA	Stevens	48.3364	-117.9579	4
+US	99109	Chewelah	Washington	WA	Stevens	48.2876	-117.7754	4
+US	99110	Clayton	Washington	WA	Stevens	48.0071	-117.5579	4
+US	99114	Colville	Washington	WA	Stevens	48.578	-117.8645	4
+US	99126	Evans	Washington	WA	Stevens	48.7458	-118.0001	1
+US	99129	Fruitland	Washington	WA	Stevens	47.9797	-118.2159	4
+US	99131	Gifford	Washington	WA	Stevens	48.2685	-118.1136	4
+US	99137	Hunters	Washington	WA	Stevens	48.1333	-118.1525	4
+US	99141	Kettle Falls	Washington	WA	Stevens	48.6364	-118.0548	4
+US	99148	Loon Lake	Washington	WA	Stevens	48.0784	-117.6325	4
+US	99151	Marcus	Washington	WA	Stevens	48.6632	-118.0683	4
+US	99157	Northport	Washington	WA	Stevens	48.9247	-117.7931	4
+US	99167	Rice	Washington	WA	Stevens	48.4062	-118.1249	4
+US	99173	Springdale	Washington	WA	Stevens	48.0022	-117.829	4
+US	99181	Valley	Washington	WA	Stevens	48.1351	-117.761	4
+US	99323	Burbank	Washington	WA	Walla Walla	46.1966	-118.9017	4
+US	99324	College Place	Washington	WA	Walla Walla	46.0471	-118.4093	4
+US	99329	Dixie	Washington	WA	Walla Walla	46.1408	-118.1531	4
+US	99348	Prescott	Washington	WA	Walla Walla	46.3539	-118.4097	4
+US	99360	Touchet	Washington	WA	Walla Walla	46.0903	-118.663	4
+US	99361	Waitsburg	Washington	WA	Walla Walla	46.2691	-118.1447	4
+US	99362	Walla Walla	Washington	WA	Walla Walla	46.0614	-118.3315	4
+US	99363	Wallula	Washington	WA	Walla Walla	46.0846	-118.9061	4
+US	99017	Lamont	Washington	WA	Whitman	47.1887	-117.8755	4
+US	99033	Tekoa	Washington	WA	Whitman	47.2271	-117.0819	4
+US	99102	Albion	Washington	WA	Whitman	46.792	-117.2503	4
+US	99104	Belmont	Washington	WA	Whitman	47.0793	-117.177	4
+US	99111	Colfax	Washington	WA	Whitman	46.88	-117.367	4
+US	99113	Colton	Washington	WA	Whitman	46.5901	-117.1692	4
+US	99125	Endicott	Washington	WA	Whitman	46.9364	-117.723	4
+US	99128	Farmington	Washington	WA	Whitman	47.0847	-117.0763	4
+US	99130	Garfield	Washington	WA	Whitman	46.9946	-117.1523	4
+US	99136	Hay	Washington	WA	Whitman	46.6973	-117.9417	4
+US	99143	Lacrosse	Washington	WA	Whitman	46.7717	-117.7703	1
+US	99149	Malden	Washington	WA	Whitman	47.2288	-117.4727	4
+US	99158	Oakesdale	Washington	WA	Whitman	47.1282	-117.2427	4
+US	99161	Palouse	Washington	WA	Whitman	46.9076	-117.0855	4
+US	99163	Pullman	Washington	WA	Whitman	46.7352	-117.1729	4
+US	99164	Pullman	Washington	WA	Whitman	46.7313	-117.1796	4
+US	99170	Rosalia	Washington	WA	Whitman	47.2218	-117.4147	4
+US	99171	Saint John	Washington	WA	Whitman	47.0755	-117.573	4
+US	99174	Steptoe	Washington	WA	Whitman	47.006	-117.356	4
+US	99176	Thornton	Washington	WA	Whitman	47.1253	-117.3864	4
+US	99179	Uniontown	Washington	WA	Whitman	46.5258	-117.0908	4
+US	99333	Hooper	Washington	WA	Whitman	46.7543	-118.148	4
+US	98930	Grandview	Washington	WA	Yakima	46.2538	-119.9157	4

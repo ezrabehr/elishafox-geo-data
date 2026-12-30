@@ -1,0 +1,885 @@
+CZ	503 15	Podoliby	Královéhradecký kraj	82	Hradec Králové	50.2779	15.5551	4
+CZ	503 15	Chmelovice	Královéhradecký kraj	82	Hradec Králové	50.2734	15.5601	4
+CZ	503 15	Lodín	Královéhradecký kraj	82	Hradec Králové	50.2709	15.6104	4
+CZ	503 15	Staré Nechanice	Královéhradecký kraj	82	Hradec Králové	50.243	15.6179	4
+CZ	503 15	Budín	Královéhradecký kraj	82	Hradec Králové	50.2136	15.5998	4
+CZ	503 15	Pšánky	Královéhradecký kraj	82	Hradec Králové	50.2941	15.6209	4
+CZ	503 15	Trnava	Královéhradecký kraj	82	Hradec Králové	50.1917	15.6026	4
+CZ	503 15	Myštěves	Královéhradecký kraj	82	Hradec Králové	50.2976	15.5574	4
+CZ	503 15	Kanice	Královéhradecký kraj	82	Hradec Králové	50.2988	15.5783	4
+CZ	503 15	Zvíkov	Královéhradecký kraj	82	Hradec Králové	50.2119	15.6089	4
+CZ	503 15	Janatov	Královéhradecký kraj	82	Hradec Králové	50.2714	15.5783	4
+CZ	503 24	Kratonohy	Královéhradecký kraj	82	Hradec Králové	50.1691	15.6069	4
+CZ	503 51	Stará Voda	Královéhradecký kraj	82	Hradec Králové	50.1503	15.5306	4
+CZ	503 51	Kladruby	Královéhradecký kraj	82	Hradec Králové	50.1475	15.4669	4
+CZ	503 51	Obědovice	Královéhradecký kraj	82	Hradec Králové	50.1611	15.582	4
+CZ	503 51	Zadražany	Královéhradecký kraj	82	Hradec Králové	50.1984	15.4728	4
+CZ	503 51	Olešnice	Královéhradecký kraj	82	Hradec Králové	50.1403	15.448	4
+CZ	503 51	Babice	Královéhradecký kraj	82	Hradec Králové	50.1921	15.5855	4
+CZ	503 51	Michnovka	Královéhradecký kraj	82	Hradec Králové	50.1416	15.6103	4
+CZ	503 51	Pamětník	Královéhradecký kraj	82	Hradec Králové	50.1227	15.4503	4
+CZ	503 51	Lišice	Královéhradecký kraj	82	Hradec Králové	50.181	15.4081	4
+CZ	503 51	Nové Město	Královéhradecký kraj	82	Hradec Králové	50.1477	15.4951	4
+CZ	503 51	Kosice	Královéhradecký kraj	82	Hradec Králové	50.1797	15.5348	4
+CZ	503 51	Luková	Královéhradecký kraj	82	Hradec Králové	50.19	15.4833	4
+CZ	503 51	Klamoš	Královéhradecký kraj	82	Hradec Králové	50.1256	15.5013	4
+CZ	503 51	Chudeřice	Královéhradecký kraj	82	Hradec Králové	50.149	15.5509	4
+CZ	503 51	Žantov	Královéhradecký kraj	82	Hradec Králové	50.2416	15.3951	4
+CZ	503 51	Lučice	Královéhradecký kraj	82	Hradec Králové	50.1379	15.4596	4
+CZ	503 51	Písek	Královéhradecký kraj	82	Hradec Králové	50.1554	15.5017	4
+CZ	503 51	Skochovice	Královéhradecký kraj	82	Hradec Králové	50.2271	15.3963	4
+CZ	503 51	Chlumec nad Cidlinou	Královéhradecký kraj	82	Hradec Králové	50.1544	15.4603	4
+CZ	503 51	Štít	Královéhradecký kraj	82	Hradec Králové	50.1174	15.4758	4
+CZ	503 51	Mlékosrby	Královéhradecký kraj	82	Hradec Králové	50.1917	15.5015	4
+CZ	503 51	Levín	Královéhradecký kraj	82	Hradec Králové	50.1335	15.4296	4
+CZ	503 51	Převýšov	Královéhradecký kraj	82	Hradec Králové	50.1515	15.4104	4
+CZ	503 52	Skřivany	Královéhradecký kraj	82	Hradec Králové	50.2685	15.4992	4
+CZ	503 53	Smidarská Lhota	Královéhradecký kraj	82	Hradec Králové	50.2865	15.4574	4
+CZ	503 53	Červeněves	Královéhradecký kraj	82	Hradec Králové	50.2841	15.4903	4
+CZ	503 53	Vinary	Královéhradecký kraj	82	Hradec Králové	50.2895	15.4289	4
+CZ	503 53	Chotělice	Královéhradecký kraj	82	Hradec Králové	50.3051	15.4648	4
+CZ	503 53	Smidary	Královéhradecký kraj	82	Hradec Králové	50.2915	15.4772	4
+CZ	503 53	Loučná Hora	Královéhradecký kraj	82	Hradec Králové	50.3023	15.5016	4
+CZ	503 53	Sloupno	Královéhradecký kraj	82	Hradec Králové	50.2573	15.502	4
+CZ	503 53	Šaplava	Královéhradecký kraj	82	Hradec Králové	50.315	15.542	4
+CZ	503 54	Ohnišťany	Královéhradecký kraj	82	Hradec Králové	50.3295	15.511	4
+CZ	503 55	Petrovice	Královéhradecký kraj	82	Hradec Králové	50.2898	15.5985	4
+CZ	503 56	Janovice	Královéhradecký kraj	82	Hradec Králové	50.2743	15.4223	4
+CZ	503 56	Hlušičky	Královéhradecký kraj	82	Hradec Králové	50.2604	15.3957	4
+CZ	503 56	Hlušice	Královéhradecký kraj	82	Hradec Králové	50.2646	15.4033	4
+CZ	503 57	Starý Bydžov	Královéhradecký kraj	82	Hradec Králové	50.2584	15.4523	4
+CZ	503 61	Lovčice	Královéhradecký kraj	82	Hradec Králové	50.1652	15.3846	4
+CZ	503 62	Lužec nad Cidlinou	Královéhradecký kraj	82	Hradec Králové	50.2135	15.4119	4
+CZ	503 63	Nepolisy	Královéhradecký kraj	82	Hradec Králové	50.1922	15.4633	4
+CZ	503 64	Měník	Královéhradecký kraj	82	Hradec Králové	50.2154	15.5282	4
+CZ	503 65	Kosičky	Královéhradecký kraj	82	Hradec Králové	50.1786	15.5557	4
+CZ	503 66	Káranice	Královéhradecký kraj	82	Hradec Králové	50.153	15.5575	4
+CZ	504 01	Vysočany	Královéhradecký kraj	82	Hradec Králové	50.2163	15.4961	4
+CZ	504 01	Stará Skřeněř	Královéhradecký kraj	82	Hradec Králové	50.2466	15.4403	4
+CZ	504 01	Humburky	Královéhradecký kraj	82	Hradec Králové	50.226	15.5115	4
+CZ	504 01	Nová Skřeněř	Královéhradecký kraj	82	Hradec Králové	50.2417	15.425	4
+CZ	504 01	Barchůvek	Královéhradecký kraj	82	Hradec Králové	50.2167	15.55	4
+CZ	504 01	Králíky	Královéhradecký kraj	82	Hradec Králové	50.2594	15.5366	4
+CZ	504 01	Libeň	Královéhradecký kraj	82	Hradec Králové	50.2256	15.5393	4
+CZ	504 01	Chudonice	Královéhradecký kraj	82	Hradec Králové	50.2317	15.4906	4
+CZ	504 01	Barchov	Královéhradecký kraj	82	Hradec Králové	50.1976	15.5676	4
+CZ	504 01	Kobylice	Královéhradecký kraj	82	Hradec Králové	50.2458	15.5871	4
+CZ	504 01	Prasek	Královéhradecký kraj	82	Hradec Králové	50.2387	15.5486	4
+CZ	504 01	Nový Bydžov	Královéhradecký kraj	82	Hradec Králové	50.2415	15.4908	4
+CZ	504 01	Zachrašťany	Královéhradecký kraj	82	Hradec Králové	50.2111	15.483	4
+CZ	504 01	Bydžovská Lhotka	Královéhradecký kraj	82	Hradec Králové	50.203	15.5344	4
+CZ	504 01	Zdechovice	Královéhradecký kraj	82	Hradec Králové	50.2247	15.5617	4
+CZ	504 01	Křičov	Královéhradecký kraj	82	Hradec Králové	50.2667	15.4667	4
+CZ	504 01	Zábědov	Královéhradecký kraj	82	Hradec Králové	50.2308	15.5143	3
+CZ	504 01	Řehoty	Královéhradecký kraj	82	Hradec Králové	50.2308	15.5143	3
+CZ	507 03	Kozojídky	Královéhradecký kraj	82	Hradec Králové	50.2924	15.4089	4
+CZ	506 01	Jičín-Valdické Předměstí	Královéhradecký kraj	82	Jičín	50.4322	15.3193	3
+CZ	506 01	Hlásná Lhota	Královéhradecký kraj	82	Jičín	50.4305	15.3008	4
+CZ	506 01	Všeliby	Královéhradecký kraj	82	Jičín	50.4062	15.4136	3
+CZ	506 01	Malá Lhota	Královéhradecký kraj	82	Jičín	50.5067	15.1674	4
+CZ	506 01	Kamenice	Královéhradecký kraj	82	Jičín	50.413	15.4782	4
+CZ	506 01	Samšina	Královéhradecký kraj	82	Jičín	50.4593	15.2349	4
+CZ	506 01	Jinolice	Královéhradecký kraj	82	Jičín	50.4787	15.3297	4
+CZ	506 01	Vokšice	Královéhradecký kraj	82	Jičín	50.4278	15.3221	4
+CZ	506 01	Kacákova Lhota	Královéhradecký kraj	82	Jičín	50.4095	15.4192	4
+CZ	506 01	Dolany	Královéhradecký kraj	82	Jičín	50.3768	15.3153	4
+CZ	506 01	Horní Lochov	Královéhradecký kraj	82	Jičín	50.4612	15.2947	4
+CZ	506 01	Keteň	Královéhradecký kraj	82	Jičín	50.3692	15.3037	4
+CZ	506 01	Náchodsko	Královéhradecký kraj	82	Jičín	50.4142	15.4084	4
+CZ	506 01	Robousy	Královéhradecký kraj	82	Jičín	50.4271	15.3994	4
+CZ	506 01	Malechovice	Královéhradecký kraj	82	Jičín	50.4946	15.1907	4
+CZ	506 01	Křelina	Královéhradecký kraj	82	Jičín	50.4222	15.2845	4
+CZ	506 01	Řeheč	Královéhradecký kraj	82	Jičín	50.4213	15.4261	4
+CZ	506 01	Dobšice	Královéhradecký kraj	82	Jičín	50.5091	15.1424	4
+CZ	506 01	Dolní Lochov	Královéhradecký kraj	82	Jičín	50.4526	15.2865	4
+CZ	506 01	Nadslav	Královéhradecký kraj	82	Jičín	50.4221	15.2614	4
+CZ	506 01	Kněžnice	Královéhradecký kraj	82	Jičín	50.4932	15.3224	4
+CZ	506 01	Zámostí	Královéhradecký kraj	82	Jičín	50.4709	15.2458	4
+CZ	506 01	Jičín-Moravčice	Královéhradecký kraj	82	Jičín	50.4264	15.3796	4
+CZ	506 01	Jičín-Dvorce	Královéhradecký kraj	82	Jičín	50.4377	15.4045	4
+CZ	506 01	Drštěkryje	Královéhradecký kraj	82	Jičín	50.4062	15.4136	4
+CZ	506 01	Hubojedy	Královéhradecký kraj	82	Jičín	50.4699	15.2301	4
+CZ	506 01	Žitětín	Královéhradecký kraj	82	Jičín	50.3545	15.3311	4
+CZ	506 01	Podhradí	Královéhradecký kraj	82	Jičín	50.4185	15.3105	4
+CZ	506 01	Jičín-Soudná	Královéhradecký kraj	82	Jičín	50.4453	15.3667	4
+CZ	506 01	Kostelec	Královéhradecký kraj	82	Jičín	50.3812	15.3273	4
+CZ	506 01	Jičín-Robousy	Královéhradecký kraj	82	Jičín	50.4271	15.3994	4
+CZ	506 01	Liběšice	Královéhradecký kraj	82	Jičín	50.345	15.36	4
+CZ	506 01	Češov	Královéhradecký kraj	82	Jičín	50.3391	15.3603	4
+CZ	506 01	Jičín-Popovice	Královéhradecký kraj	82	Jičín	50.4147	15.3726	4
+CZ	506 01	Ohaveč	Královéhradecký kraj	82	Jičín	50.4496	15.3087	4
+CZ	506 01	Bartoušov	Královéhradecký kraj	82	Jičín	50.3565	15.3088	4
+CZ	506 01	Čejkovice	Královéhradecký kraj	82	Jičín	50.4173	15.3471	4
+CZ	506 01	Soudná	Královéhradecký kraj	82	Jičín	50.4453	15.3667	4
+CZ	506 01	Brada	Královéhradecký kraj	82	Jičín	50.4675	15.3306	4
+CZ	506 01	Dvorce	Královéhradecký kraj	82	Jičín	50.4377	15.4045	4
+CZ	506 01	Vitiněves	Královéhradecký kraj	82	Jičín	50.3933	15.3782	4
+CZ	506 01	Štidla	Královéhradecký kraj	82	Jičín	50.434	15.2563	4
+CZ	506 01	Kovač	Královéhradecký kraj	82	Jičín	50.3961	15.4708	4
+CZ	506 01	Nepřívěc	Královéhradecký kraj	82	Jičín	50.4841	15.1693	4
+CZ	506 01	Pařízek	Královéhradecký kraj	82	Jičín	50.4322	15.3193	3
+CZ	506 01	Rytířova Lhota	Královéhradecký kraj	82	Jičín	50.5033	15.1503	4
+CZ	506 01	Kbelnice	Královéhradecký kraj	82	Jičín	50.4548	15.3506	4
+CZ	506 01	Podůlší	Královéhradecký kraj	82	Jičín	50.4761	15.3428	4
+CZ	506 01	Plhov	Královéhradecký kraj	82	Jičín	50.4649	15.2125	4
+CZ	506 01	Prachov	Královéhradecký kraj	82	Jičín	50.4634	15.3076	4
+CZ	506 01	Hubálov	Královéhradecký kraj	82	Jičín	50.4009	15.3934	4
+CZ	506 01	Jičín-Nové Město	Královéhradecký kraj	82	Jičín	50.4322	15.3193	3
+CZ	506 01	Roveň	Královéhradecký kraj	82	Jičín	50.4962	15.1996	4
+CZ	506 01	Šlikova Ves	Královéhradecký kraj	82	Jičín	50.414	15.3272	4
+CZ	506 01	Jičín-Pražské Předměstí	Královéhradecký kraj	82	Jičín	50.4322	15.3193	3
+CZ	506 01	Střeleč	Královéhradecký kraj	82	Jičín	50.4844	15.2537	4
+CZ	506 01	Březina	Královéhradecký kraj	82	Jičín	50.4343	15.3133	4
+CZ	506 01	Ostružno	Královéhradecký kraj	82	Jičín	50.4433	15.2896	4
+CZ	506 01	Betlem	Královéhradecký kraj	82	Jičín	50.4322	15.3193	3
+CZ	506 01	Sedličky	Královéhradecký kraj	82	Jičín	50.4322	15.3193	3
+CZ	506 01	Libunec	Královéhradecký kraj	82	Jičín	50.5	15.2667	4
+CZ	506 01	Chyjice	Královéhradecký kraj	82	Jičín	50.3876	15.2955	4
+CZ	506 01	Popovice	Královéhradecký kraj	82	Jičín	50.4147	15.3726	4
+CZ	506 01	Vesec u Sobotky	Královéhradecký kraj	82	Jičín	50.4322	15.3193	3
+CZ	506 01	Podkost	Královéhradecký kraj	82	Jičín	50.4905	15.1387	4
+CZ	506 01	Meziluží	Královéhradecký kraj	82	Jičín	50.5118	15.1399	4
+CZ	506 01	Moravčice	Královéhradecký kraj	82	Jičín	50.4264	15.3796	4
+CZ	506 01	Slatiny	Královéhradecký kraj	82	Jičín	50.3668	15.3814	4
+CZ	506 01	Rybníček	Královéhradecký kraj	82	Jičín	50.4062	15.4136	3
+CZ	506 01	Holín	Královéhradecký kraj	82	Jičín	50.4516	15.3207	4
+CZ	506 01	Jičín-Staré Město	Královéhradecký kraj	82	Jičín	50.4322	15.3193	3
+CZ	506 01	Loveč	Královéhradecký kraj	82	Jičín	50.4789	15.2415	4
+CZ	506 01	Pařezská Lhota	Královéhradecký kraj	82	Jičín	50.4802	15.2833	4
+CZ	506 01	Javornice	Královéhradecký kraj	82	Jičín	50.4062	15.4136	3
+CZ	506 01	Nové Město	Královéhradecký kraj	82	Jičín	50.4062	15.4136	4
+CZ	506 01	Staré Místo	Královéhradecký kraj	82	Jičín	50.405	15.3422	4
+CZ	506 01	Tuř	Královéhradecký kraj	82	Jičín	50.395	15.4169	4
+CZ	506 01	Březka	Královéhradecký kraj	82	Jičín	50.4794	15.296	4
+CZ	506 01	Valdické Předměstí	Královéhradecký kraj	82	Jičín	50.4322	15.3193	3
+CZ	506 01	Jivany	Královéhradecký kraj	82	Jičín	50.5123	15.2974	4
+CZ	506 01	Nemyčeves	Královéhradecký kraj	82	Jičín	50.3844	15.37	4
+CZ	506 01	Bukvice	Královéhradecký kraj	82	Jičín	50.4125	15.2945	4
+CZ	506 01	Holínské Předměstí	Královéhradecký kraj	82	Jičín	50.4322	15.3193	3
+CZ	506 01	Butoves	Královéhradecký kraj	82	Jičín	50.3865	15.4274	4
+CZ	506 01	Milíčeves	Královéhradecký kraj	82	Jičín	50.3776	15.3937	4
+CZ	506 01	Dílce	Královéhradecký kraj	82	Jičín	50.4672	15.3593	4
+CZ	506 01	Ohařice	Královéhradecký kraj	82	Jičín	50.4543	15.2584	4
+CZ	506 01	Bacov	Královéhradecký kraj	82	Jičín	50.4833	15.2167	4
+CZ	506 01	Pražské Předměstí	Královéhradecký kraj	82	Jičín	50.4062	15.4136	4
+CZ	506 01	Jičín-Holínské Předměstí	Královéhradecký kraj	82	Jičín	50.4322	15.3193	3
+CZ	506 01	Blata	Královéhradecký kraj	82	Jičín	50.4707	15.2625	4
+CZ	506 01	Staré Město	Královéhradecký kraj	82	Jičín	50.4062	15.4136	3
+CZ	506 01	Kozlov	Královéhradecký kraj	82	Jičín	50.4322	15.3193	3
+CZ	507 02	Žeretice	Královéhradecký kraj	82	Jičín	50.3535	15.4117	4
+CZ	507 03	Stříbrnice	Královéhradecký kraj	82	Jičín	50.3576	15.4506	4
+CZ	507 03	Sekeřice	Královéhradecký kraj	82	Jičín	50.2864	15.3807	4
+CZ	507 03	Veselská Lhota	Královéhradecký kraj	82	Jičín	50.3414	15.439	4
+CZ	507 03	Kozojedy	Královéhradecký kraj	82	Jičín	50.3164	15.3748	4
+CZ	507 03	Volanice	Královéhradecký kraj	82	Jičín	50.3355	15.3983	4
+CZ	507 03	Vysoké Veselí	Královéhradecký kraj	82	Jičín	50.331	15.4363	4
+CZ	507 03	Velešice	Královéhradecký kraj	82	Jičín	50.3207	15.431	4
+CZ	507 03	Vrbice	Královéhradecký kraj	82	Jičín	50.369	15.4288	4
+CZ	507 03	Hrobičany	Královéhradecký kraj	82	Jičín	50.3086	15.4347	4
+CZ	507 03	Vlhošť	Královéhradecký kraj	82	Jičín	50.3464	15.4212	4
+CZ	507 03	Sběř	Královéhradecký kraj	82	Jičín	50.3201	15.4244	4
+CZ	507 03	Hradíšťko	Královéhradecký kraj	82	Jičín	50.35	15.4231	4
+CZ	507 04	Třtěnice	Královéhradecký kraj	82	Jičín	50.3774	15.4691	4
+CZ	507 05	Konecchlumí	Královéhradecký kraj	82	Jičín	50.4022	15.4802	4
+CZ	507 06	Lužany	Královéhradecký kraj	82	Jičín	50.4311	15.4703	4
+CZ	507 07	Úlibice	Královéhradecký kraj	82	Jičín	50.434	15.4373	4
+CZ	507 11	Valdice	Královéhradecký kraj	82	Jičín	50.455	15.3849	4
+CZ	507 11	Jičín-Sedličky	Královéhradecký kraj	82	Jičín	50.455	15.3849	3
+CZ	507 12	Radim	Královéhradecký kraj	82	Jičín	50.4588	15.4286	4
+CZ	507 13	Soběraz	Královéhradecký kraj	82	Jičín	50.4634	15.402	4
+CZ	507 13	Zámezí	Královéhradecký kraj	82	Jičín	50.4773	15.3558	4
+CZ	507 13	Těšín	Královéhradecký kraj	82	Jičín	50.4677	15.3777	4
+CZ	507 13	Kyje	Královéhradecký kraj	82	Jičín	50.4943	15.378	4
+CZ	507 13	Dolánky	Královéhradecký kraj	82	Jičín	50.4062	15.4136	4
+CZ	507 13	Železnice	Královéhradecký kraj	82	Jičín	50.4727	15.3846	4
+CZ	507 13	Lháň	Královéhradecký kraj	82	Jičín	50.4713	15.4177	4
+CZ	507 13	Pekloves	Královéhradecký kraj	82	Jičín	50.499	15.3395	4
+CZ	507 13	Tužín	Královéhradecký kraj	82	Jičín	50.4672	15.4398	4
+CZ	507 13	Cidlina	Královéhradecký kraj	82	Jičín	50.4937	15.3477	4
+CZ	507 13	Doubravice	Královéhradecký kraj	82	Jičín	50.4908	15.3607	4
+CZ	507 13	Březka	Královéhradecký kraj	82	Jičín	50.4794	15.296	4
+CZ	507 13	Studeňany	Královéhradecký kraj	82	Jičín	50.4497	15.418	4
+CZ	507 13	Podhájí	Královéhradecký kraj	82	Jičín	50.4062	15.4136	4
+CZ	507 13	Dřevěnice	Královéhradecký kraj	82	Jičín	50.4523	15.4471	4
+CZ	507 15	Libuň	Královéhradecký kraj	82	Jičín	50.4982	15.2985	4
+CZ	507 21	Vesec	Královéhradecký kraj	82	Jičín	50.3998	15.3225	4
+CZ	507 21	Veliš	Královéhradecký kraj	82	Jičín	50.4075	15.3176	4
+CZ	507 22	Batín	Královéhradecký kraj	82	Jičín	50.42	15.23	4
+CZ	507 22	Střevač	Královéhradecký kraj	82	Jičín	50.4044	15.2745	4
+CZ	507 23	Dolní Rokytňany	Královéhradecký kraj	82	Jičín	50.3774	15.1271	4
+CZ	507 23	Záhuby	Královéhradecký kraj	82	Jičín	50.3974	15.1703	4
+CZ	507 23	Křešice	Královéhradecký kraj	82	Jičín	50.3392	15.2023	4
+CZ	507 23	Zelenecká Lhota	Královéhradecký kraj	82	Jičín	50.4016	15.1788	4
+CZ	507 23	Sedliště	Královéhradecký kraj	82	Jičín	50.3941	15.219	4
+CZ	507 23	Bystřice	Královéhradecký kraj	82	Jičín	50.3929	15.2441	4
+CZ	507 23	Zliv	Královéhradecký kraj	82	Jičín	50.3598	15.2327	4
+CZ	507 23	Lično	Královéhradecký kraj	82	Jičín	50.3842	15.1708	4
+CZ	507 23	Únětice	Královéhradecký kraj	82	Jičín	50.3605	15.2654	4
+CZ	507 23	Brodek	Královéhradecký kraj	82	Jičín	50.357	15.1669	4
+CZ	507 23	Hřmenín	Královéhradecký kraj	82	Jičín	50.4087	15.2123	4
+CZ	507 23	Psinice	Královéhradecký kraj	82	Jičín	50.3518	15.2136	4
+CZ	507 23	Važice	Královéhradecký kraj	82	Jičín	50.4038	15.2335	4
+CZ	507 23	Horní Rokytňany	Královéhradecký kraj	82	Jičín	50.3774	15.1271	4
+CZ	507 23	Osenice	Královéhradecký kraj	82	Jičín	50.3717	15.1582	4
+CZ	507 23	Libáň	Královéhradecký kraj	82	Jičín	50.3754	15.2168	4
+CZ	507 23	Kozodírky	Královéhradecký kraj	82	Jičín	50.3789	15.1983	3
+CZ	507 23	Staré Hrady	Královéhradecký kraj	82	Jičín	50.386	15.213	4
+CZ	507 23	Údrnice	Královéhradecký kraj	82	Jičín	50.3744	15.2616	4
+CZ	507 23	Bačalky	Královéhradecký kraj	82	Jičín	50.3849	15.1534	4
+CZ	507 24	Dětenice	Královéhradecký kraj	82	Jičín	50.3681	15.1705	4
+CZ	507 31	Jičíněves	Královéhradecký kraj	82	Jičín	50.3731	15.3373	4
+CZ	507 32	Nečas	Královéhradecký kraj	82	Jičín	50.296	15.2341	4
+CZ	507 32	Pševes	Královéhradecký kraj	82	Jičín	50.3491	15.2918	4
+CZ	507 32	Židovice	Královéhradecký kraj	82	Jičín	50.2954	15.3205	4
+CZ	507 32	Ledkov	Královéhradecký kraj	82	Jičín	50.3452	15.2343	4
+CZ	507 32	Kopidlno	Královéhradecký kraj	82	Jičín	50.3309	15.2703	4
+CZ	507 32	Bílsko	Královéhradecký kraj	82	Jičín	50.35	15.27	4
+CZ	507 32	Běchary	Královéhradecký kraj	82	Jičín	50.314	15.2925	4
+CZ	507 32	Běchárky	Královéhradecký kraj	82	Jičín	50.3	15.3	4
+CZ	507 32	Budčeves	Královéhradecký kraj	82	Jičín	50.3085	15.2545	4
+CZ	507 32	Mlýnec	Královéhradecký kraj	82	Jičín	50.3147	15.2264	4
+CZ	507 32	Slavhostice	Královéhradecký kraj	82	Jičín	50.3088	15.3494	4
+CZ	507 32	Cholenice	Královéhradecký kraj	82	Jičín	50.3247	15.2807	4
+CZ	507 32	Drahoraz	Královéhradecký kraj	82	Jičín	50.3582	15.287	4
+CZ	507 33	Labouň	Královéhradecký kraj	82	Jičín	50.3467	15.3213	4
+CZ	507 33	Vršce	Královéhradecký kraj	82	Jičín	50.3239	15.323	4
+CZ	507 34	Žlunice	Královéhradecký kraj	82	Jičín	50.3021	15.382	4
+CZ	507 42	Markvartice	Královéhradecký kraj	82	Jičín	50.4308	15.1961	4
+CZ	507 43	Netolice	Královéhradecký kraj	82	Jičín	50.4381	15.19	3
+CZ	507 43	Staňkova Lhota	Královéhradecký kraj	82	Jičín	50.4657	15.1954	4
+CZ	507 43	Zajakury	Královéhradecký kraj	82	Jičín	50.4381	15.19	3
+CZ	507 43	Mrkvojedy	Královéhradecký kraj	82	Jičín	50.4243	15.1846	4
+CZ	507 43	Čálovice	Královéhradecký kraj	82	Jičín	50.4739	15.1841	4
+CZ	507 43	Skuřina	Královéhradecký kraj	82	Jičín	50.4147	15.1817	4
+CZ	507 43	Rakov	Královéhradecký kraj	82	Jičín	50.4281	15.2209	4
+CZ	507 43	Trní	Královéhradecký kraj	82	Jičín	50.4062	15.4136	4
+CZ	507 43	Příchvoj	Královéhradecký kraj	82	Jičín	50.4411	15.2259	4
+CZ	507 43	Spařence	Královéhradecký kraj	82	Jičín	50.4328	15.1793	4
+CZ	507 43	Leština	Královéhradecký kraj	82	Jičín	50.4286	15.2335	4
+CZ	507 43	Spyšova	Královéhradecký kraj	82	Jičín	50.4564	15.1838	4
+CZ	507 43	Osek	Královéhradecký kraj	82	Jičín	50.4638	15.1595	4
+CZ	507 43	Sobotka	Královéhradecký kraj	82	Jičín	50.4674	15.1762	4
+CZ	507 43	Lavice	Královéhradecký kraj	82	Jičín	50.4551	15.211	4
+CZ	507 43	Stéblovice	Královéhradecký kraj	82	Jičín	50.4836	15.202	4
+CZ	507 43	Kdanice	Královéhradecký kraj	82	Jičín	50.453	15.1628	4
+CZ	507 44	Libošovice	Královéhradecký kraj	82	Jičín	50.4906	15.1628	4
+CZ	507 45	Mladějov	Královéhradecký kraj	82	Jičín	50.4821	15.2326	4
+CZ	507 52	Ostroměř	Královéhradecký kraj	82	Jičín	50.3725	15.5495	4
+CZ	507 53	Chomutice	Královéhradecký kraj	82	Jičín	50.3593	15.4962	4
+CZ	507 53	Chomutičky	Královéhradecký kraj	82	Jičín	50.3627	15.4845	4
+CZ	507 54	Podhorní Újezd	Královéhradecký kraj	82	Jičín	50.3885	15.5211	4
+CZ	507 58	Mlázovice	Královéhradecký kraj	82	Jičín	50.4119	15.5216	4
+CZ	507 59	Šárovcova Lhota	Královéhradecký kraj	82	Jičín	50.4075	15.5623	4
+CZ	507 73	Kouty	Královéhradecký kraj	82	Jičín	50.4062	15.4136	1
+CZ	507 73	Dobrá Voda u Hořic	Královéhradecký kraj	82	Jičín	50.4062	15.4136	1
+CZ	507 81	Uhlíře	Královéhradecký kraj	82	Jičín	50.4647	15.5694	4
+CZ	507 81	Dolní Mezihoří	Královéhradecký kraj	82	Jičín	50.4369	15.5453	3
+CZ	507 81	Lázně Bělohrad	Královéhradecký kraj	82	Jičín	50.4287	15.5827	4
+CZ	507 81	Mezihoří	Královéhradecký kraj	82	Jičín	50.4369	15.5453	3
+CZ	507 81	Brtev	Královéhradecký kraj	82	Jičín	50.4373	15.6044	4
+CZ	507 81	Lány	Královéhradecký kraj	82	Jičín	50.4463	15.5563	4
+CZ	507 81	Dolní Nová Ves	Královéhradecký kraj	82	Jičín	50.4167	15.5	4
+CZ	507 81	Dolní Javoří	Královéhradecký kraj	82	Jičín	50.4625	15.5809	4
+CZ	507 81	Horní Nová Ves	Královéhradecký kraj	82	Jičín	50.45	15.5	4
+CZ	507 81	Choteč	Královéhradecký kraj	82	Jičín	50.4329	15.5159	4
+CZ	507 81	Libín	Královéhradecký kraj	82	Jičín	50.3956	15.5546	4
+CZ	507 81	Svatojanský Újezd	Královéhradecký kraj	82	Jičín	50.426	15.5429	4
+CZ	507 81	Prostřední Nová Ves	Královéhradecký kraj	82	Jičín	50.4333	15.5	4
+CZ	507 81	Hřídelec	Královéhradecký kraj	82	Jičín	50.4495	15.5365	4
+CZ	507 82	Bělá u Pecky	Královéhradecký kraj	82	Jičín	50.4742	15.5831	4
+CZ	507 82	Pecka	Královéhradecký kraj	82	Jičín	50.4803	15.6082	4
+CZ	507 82	Stupná	Královéhradecký kraj	82	Jičín	50.4961	15.5854	4
+CZ	507 82	Bukovina u Pecky	Královéhradecký kraj	82	Jičín	50.4551	15.6101	4
+CZ	507 82	Horní Javoří	Královéhradecký kraj	82	Jičín	50.4676	15.5944	4
+CZ	507 82	Arnoštov	Královéhradecký kraj	82	Jičín	50.4626	15.6027	4
+CZ	507 91	Ústí	Královéhradecký kraj	82	Jičín	50.518	15.4492	4
+CZ	507 91	Roškopov	Královéhradecký kraj	82	Jičín	50.5164	15.4754	4
+CZ	507 91	Karlov	Královéhradecký kraj	82	Jičín	50.5364	15.4941	4
+CZ	507 91	Stará Paka	Královéhradecký kraj	82	Jičín	50.5103	15.4944	4
+CZ	507 92	Úbislavice	Královéhradecký kraj	82	Jičín	50.4729	15.4703	4
+CZ	508 01	Čenice 2.díl	Královéhradecký kraj	82	Jičín	50.3508	15.6037	3
+CZ	508 01	Chloumky	Královéhradecký kraj	82	Jičín	50.3508	15.6037	3
+CZ	508 01	Lukavec u Hořic	Královéhradecký kraj	82	Jičín	50.3957	15.6169	4
+CZ	508 01	Lískovice	Královéhradecký kraj	82	Jičín	50.3369	15.5549	4
+CZ	508 01	Nevratice	Královéhradecký kraj	82	Jičín	50.3469	15.4929	4
+CZ	508 01	Svatogothardská Lhota	Královéhradecký kraj	82	Jičín	50.3508	15.6037	3
+CZ	508 01	Holovousy	Královéhradecký kraj	82	Jičín	50.3753	15.5774	4
+CZ	508 01	Sobčice	Královéhradecký kraj	82	Jičín	50.3723	15.5148	4
+CZ	508 01	Vinice	Královéhradecký kraj	82	Jičín	50.4062	15.4136	4
+CZ	508 01	Sylvárův Újezd	Královéhradecký kraj	82	Jičín	50.35	15.55	4
+CZ	508 01	Bašnice	Královéhradecký kraj	82	Jičín	50.3345	15.605	4
+CZ	508 01	Chlum	Královéhradecký kraj	82	Jičín	50.3813	15.6036	4
+CZ	508 01	Staré Smrkovice	Královéhradecký kraj	82	Jičín	50.3366	15.4945	4
+CZ	508 01	Chodovice	Královéhradecký kraj	82	Jičín	50.3759	15.5879	4
+CZ	508 01	Petrovičky	Královéhradecký kraj	82	Jičín	50.299	15.6073	4
+CZ	508 01	Nové Smrkovice	Královéhradecký kraj	82	Jičín	50.3597	15.5423	4
+CZ	508 01	Bříšťany	Královéhradecký kraj	82	Jičín	50.3162	15.6208	4
+CZ	508 01	Obora	Královéhradecký kraj	82	Jičín	50.3596	15.5065	4
+CZ	508 01	Černín	Královéhradecký kraj	82	Jičín	50.3508	15.6037	3
+CZ	508 01	Sukorady	Královéhradecký kraj	82	Jičín	50.3254	15.5827	4
+CZ	508 01	Libonice	Královéhradecký kraj	82	Jičín	50.3508	15.6037	3
+CZ	508 01	Domoslavice	Královéhradecký kraj	82	Jičín	50.3596	15.5563	4
+CZ	508 01	Tikov	Královéhradecký kraj	82	Jičín	50.3508	15.6037	3
+CZ	508 01	Bertoldka	Královéhradecký kraj	82	Jičín	50.3508	15.6037	3
+CZ	508 01	Vojice	Královéhradecký kraj	82	Jičín	50.3922	15.5088	4
+CZ	508 01	Bílsko u Hořic	Královéhradecký kraj	82	Jičín	50.3508	15.6037	3
+CZ	508 01	Tereziny Dary	Královéhradecký kraj	82	Jičín	50.3413	15.5269	4
+CZ	509 01	Kumburský Újezd	Královéhradecký kraj	82	Jičín	50.4696	15.4931	4
+CZ	509 01	Vrchovina	Královéhradecký kraj	82	Jičín	50.5055	15.537	4
+CZ	509 01	Studénka	Královéhradecký kraj	82	Jičín	50.4765	15.5089	4
+CZ	509 01	Česká Proseč	Královéhradecký kraj	82	Jičín	50.4809	15.4801	4
+CZ	509 01	Pustá Proseč	Královéhradecký kraj	82	Jičín	50.4603	15.5137	4
+CZ	509 01	Štikov	Královéhradecký kraj	82	Jičín	50.4863	15.5364	4
+CZ	509 01	Chloumek	Královéhradecký kraj	82	Jičín	50.4829	15.4384	4
+CZ	509 01	Podlevín	Královéhradecký kraj	82	Jičín	50.5122	15.5178	4
+CZ	509 01	Vlkov	Královéhradecký kraj	82	Jičín	50.4811	15.504	4
+CZ	509 01	Stav	Královéhradecký kraj	82	Jičín	50.4656	15.4733	4
+CZ	509 01	Valdov	Královéhradecký kraj	82	Jičín	50.4658	15.5328	4
+CZ	509 01	Zboží	Královéhradecký kraj	82	Jičín	50.4846	15.4529	4
+CZ	509 01	Heřmanice	Královéhradecký kraj	82	Jičín	50.4738	15.5226	4
+CZ	509 01	Štěpanice	Královéhradecký kraj	82	Jičín	50.4841	15.5062	3
+CZ	509 01	Přibyslav	Královéhradecký kraj	82	Jičín	50.4725	15.5463	4
+CZ	509 01	Vidochov	Královéhradecký kraj	82	Jičín	50.5125	15.5658	4
+CZ	509 01	Radkyně	Královéhradecký kraj	82	Jičín	50.4753	15.5593	4
+CZ	509 01	Nová Paka	Královéhradecký kraj	82	Jičín	50.4945	15.515	4
+CZ	509 01	Brdo	Královéhradecký kraj	82	Jičín	50.4945	15.469	4
+CZ	509 01	Krsmol	Královéhradecký kraj	82	Jičín	50.5036	15.4521	4
+CZ	512 63	Čímyšl	Královéhradecký kraj	82	Jičín	50.5041	15.2861	4
+CZ	512 63	Hrdoňovice	Královéhradecký kraj	82	Jičín	50.4965	15.2583	4
+CZ	512 63	Újezd pod Troskami	Královéhradecký kraj	82	Jičín	50.5065	15.2625	4
+CZ	512 63	Semínova Lhota	Královéhradecký kraj	82	Jičín	50.5152	15.2791	4
+CZ	543 03	Liščí Kopec	Královéhradecký kraj	82	Trutnov	50.604	15.6233	4
+CZ	543 03	Podhůří	Královéhradecký kraj	82	Trutnov	50.6	15.6167	4
+CZ	543 61	Kunčice nad Labem	Královéhradecký kraj	82	Trutnov	50.5843	15.6168	4
+CZ	543 62	Dolní Branná	Královéhradecký kraj	82	Trutnov	50.5932	15.5938	4
+CZ	543 71	Horní Kalná	Královéhradecký kraj	82	Trutnov	50.5687	15.613	4
+CZ	544 77	Borovnice	Královéhradecký kraj	82	Trutnov	50.5092	15.6172	4
+CZ	468 22	Borek	Liberecký kraj	83	Jablonec nad Nisou	50.6244	15.1735	4
+CZ	468 22	Koberovy	Liberecký kraj	83	Jablonec nad Nisou	50.6247	15.2282	4
+CZ	468 22	Michovka	Liberecký kraj	83	Jablonec nad Nisou	50.6237	15.2076	4
+CZ	463 44	Sedlíšťka	Liberecký kraj	83	Liberec	50.6222	15.0359	4
+CZ	463 44	Zásada	Liberecký kraj	83	Liberec	50.6188	15.0665	4
+CZ	463 44	Vlastibořice	Liberecký kraj	83	Liberec	50.6187	15.052	4
+CZ	463 44	Kamení	Liberecký kraj	83	Liberec	50.62	15.0727	4
+CZ	463 44	Paceřice	Liberecký kraj	83	Liberec	50.6192	15.1135	4
+CZ	463 45	Lažany	Liberecký kraj	83	Liberec	50.6009	15.1097	4
+CZ	463 45	Padařovice	Liberecký kraj	83	Liberec	50.6028	15.0486	3
+CZ	463 45	Pěnčín	Liberecký kraj	83	Liberec	50.5949	15.0761	4
+CZ	463 45	Doubí	Liberecký kraj	83	Liberec	50.6035	15.0996	4
+CZ	463 45	Albrechtice	Liberecký kraj	83	Liberec	50.6047	15.0698	4
+CZ	463 45	Soběslavice	Liberecký kraj	83	Liberec	50.6049	15.0341	4
+CZ	463 45	Jirsko 2.díl	Liberecký kraj	83	Liberec	50.6028	15.0486	3
+CZ	463 45	Vitanovice	Liberecký kraj	83	Liberec	50.5992	15.0657	4
+CZ	463 45	Kobyly	Liberecký kraj	83	Liberec	50.6102	15.0043	4
+CZ	463 45	Močítka	Liberecký kraj	83	Liberec	50.6028	15.0486	3
+CZ	463 45	Svijanský Újezd	Liberecký kraj	83	Liberec	50.5872	15.0433	4
+CZ	463 45	Střížovice	Liberecký kraj	83	Liberec	50.6015	15.0573	4
+CZ	463 45	Vorklebice	Liberecký kraj	83	Liberec	50.6212	15.0121	4
+CZ	463 45	Havlovice	Liberecký kraj	83	Liberec	50.5981	15.0212	4
+CZ	463 45	Čtveřín	Liberecký kraj	83	Liberec	50.5925	15.1002	4
+CZ	463 46	Příšovice	Liberecký kraj	83	Liberec	50.5781	15.0839	4
+CZ	463 46	Svijany	Liberecký kraj	83	Liberec	50.5726	15.0639	4
+CZ	506 01	Holenice	Liberecký kraj	83	Semily	50.5204	15.3004	4
+CZ	507 13	Bradlecká Lhota	Liberecký kraj	83	Semily	50.4886	15.3962	4
+CZ	507 91	Ždírec	Liberecký kraj	83	Semily	50.6173	15.3922	4
+CZ	507 91	Žďár	Liberecký kraj	83	Semily	50.5337	15.5144	4
+CZ	507 91	Tample	Liberecký kraj	83	Semily	50.5479	15.4672	4
+CZ	507 91	Svojek	Liberecký kraj	83	Semily	50.5534	15.4556	4
+CZ	511 01	Sedmihorky	Liberecký kraj	83	Semily	50.5547	15.1962	4
+CZ	511 01	Sekerkovy Loučky	Liberecký kraj	83	Semily	50.578	15.2109	4
+CZ	511 01	Bohuslav	Liberecký kraj	83	Semily	50.5225	15.2043	4
+CZ	511 01	Prackov	Liberecký kraj	83	Semily	50.6063	15.2525	4
+CZ	511 01	Stebno	Liberecký kraj	83	Semily	50.5821	15.1962	4
+CZ	511 01	Klokočí	Liberecký kraj	83	Semily	50.5997	15.2216	4
+CZ	511 01	Bukovina	Liberecký kraj	83	Semily	50.5921	15.2012	4
+CZ	511 01	Malý Rohozec	Liberecký kraj	83	Semily	50.6108	15.1465	4
+CZ	511 01	Mírová pod Kozákovem	Liberecký kraj	83	Semily	50.5921	15.2012	4
+CZ	511 01	Radvánovice	Liberecký kraj	83	Semily	50.5527	15.2204	4
+CZ	511 01	Mokrý	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Loktuše	Liberecký kraj	83	Semily	50.5892	15.2382	4
+CZ	511 01	Hrachovice	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Turnov	Liberecký kraj	83	Semily	50.5836	15.1519	4
+CZ	511 01	Pohoří	Liberecký kraj	83	Semily	50.5536	15.1273	4
+CZ	511 01	Rakousy	Liberecký kraj	83	Semily	50.6203	15.1875	4
+CZ	511 01	Chloumek	Liberecký kraj	83	Semily	50.5852	15.1839	4
+CZ	511 01	Krčkovice	Liberecký kraj	83	Semily	50.5247	15.1866	4
+CZ	511 01	Ploukonice	Liberecký kraj	83	Semily	50.5615	15.087	4
+CZ	511 01	Drahoňovice	Liberecký kraj	83	Semily	50.5371	15.1752	4
+CZ	511 01	Roudný	Liberecký kraj	83	Semily	50.5598	15.2323	4
+CZ	511 01	Olešnice	Liberecký kraj	83	Semily	50.5449	15.1192	4
+CZ	511 01	Loučky	Liberecký kraj	83	Semily	50.578	15.2109	4
+CZ	511 01	Mladostov	Liberecký kraj	83	Semily	50.5417	15.1459	4
+CZ	511 01	Hrubý Rohozec	Liberecký kraj	83	Semily	50.5969	15.1559	4
+CZ	511 01	Lažany	Liberecký kraj	83	Semily	50.5171	15.1758	4
+CZ	511 01	Svatoňovice	Liberecký kraj	83	Semily	50.567	15.2273	4
+CZ	511 01	Smrčí	Liberecký kraj	83	Semily	50.6081	15.2348	4
+CZ	511 01	Skalany	Liberecký kraj	83	Semily	50.5397	15.1433	4
+CZ	511 01	Pelešany	Liberecký kraj	83	Semily	50.6173	15.3922	4
+CZ	511 01	Bělá	Liberecký kraj	83	Semily	50.5918	15.183	4
+CZ	511 01	Vesec	Liberecký kraj	83	Semily	50.6018	15.233	4
+CZ	511 01	Ohrazenice	Liberecký kraj	83	Semily	50.5976	15.126	4
+CZ	511 01	Daliměřice	Liberecký kraj	83	Semily	50.5938	15.148	4
+CZ	511 01	Doubravice	Liberecký kraj	83	Semily	50.5423	15.2144	4
+CZ	511 01	Vazovec	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Dolánky u Turnova	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Kadeřavec	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Želejov	Liberecký kraj	83	Semily	50.6173	15.3922	4
+CZ	511 01	Loužek	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Kobylka	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Modřišice	Liberecký kraj	83	Semily	50.5741	15.1193	4
+CZ	511 01	Hrubá Skála	Liberecký kraj	83	Semily	50.5461	15.2092	4
+CZ	511 01	Poddoubí	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Chutnovka	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Mašov	Liberecký kraj	83	Semily	50.5733	15.1506	4
+CZ	511 01	Rohliny	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Kvítkovice	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Mokřiny	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Kacanovy	Liberecký kraj	83	Semily	50.5507	15.1453	4
+CZ	511 01	Dubecko	Liberecký kraj	83	Semily	50.5657	15.1944	3
+CZ	511 01	Karlovice	Liberecký kraj	83	Semily	50.5617	15.2072	4
+CZ	512 01	Hořensko	Liberecký kraj	83	Semily	50.5777	15.3166	4
+CZ	512 01	Světlá	Liberecký kraj	83	Semily	50.6173	15.3922	3
+CZ	512 01	Sutice	Liberecký kraj	83	Semily	50.5804	15.3347	3
+CZ	512 01	Bořkov	Liberecký kraj	83	Semily	50.5871	15.3479	4
+CZ	512 01	Nedvězí	Liberecký kraj	83	Semily	50.5758	15.3446	4
+CZ	512 01	Slaná	Liberecký kraj	83	Semily	50.5808	15.3297	4
+CZ	512 02	Košťálov	Liberecký kraj	83	Semily	50.5717	15.404	4
+CZ	512 03	Libštát	Liberecký kraj	83	Semily	50.5594	15.4159	4
+CZ	512 04	Mříčná	Liberecký kraj	83	Semily	50.6007	15.4688	4
+CZ	512 04	Peřimov	Liberecký kraj	83	Semily	50.6186	15.4545	4
+CZ	512 06	Benešov u Semil	Liberecký kraj	83	Semily	50.6032	15.3684	4
+CZ	512 31	Roztoky u Jilemnice	Liberecký kraj	83	Semily	50.5638	15.4997	4
+CZ	512 32	Martinice v Krkonoších	Liberecký kraj	83	Semily	50.5808	15.5337	4
+CZ	512 33	Studenec	Liberecký kraj	83	Semily	50.5534	15.5494	4
+CZ	512 34	Horka u Staré Paky	Liberecký kraj	83	Semily	50.5261	15.5757	4
+CZ	512 35	Čistá u Horek	Liberecký kraj	83	Semily	50.6034	15.548	1
+CZ	512 36	Horní Branná	Liberecký kraj	83	Semily	50.6083	15.5715	4
+CZ	512 51	Čikvásky	Liberecký kraj	83	Semily	50.5852	15.3782	4
+CZ	512 51	Želechy	Liberecký kraj	83	Semily	50.5524	15.383	4
+CZ	512 51	Syřenov	Liberecký kraj	83	Semily	50.4988	15.4277	4
+CZ	512 51	Valdice	Liberecký kraj	83	Semily	50.5835	15.4125	4
+CZ	512 51	Morcinov	Liberecký kraj	83	Semily	50.5205	15.3405	4
+CZ	512 51	Stružinec	Liberecký kraj	83	Semily	50.5508	15.358	4
+CZ	512 51	Nové Dvory	Liberecký kraj	83	Semily	50.5461	15.368	4
+CZ	512 51	Košov	Liberecký kraj	83	Semily	50.5211	15.3473	4
+CZ	512 51	Pohoří	Liberecký kraj	83	Semily	50.5688	15.3652	4
+CZ	512 51	Žďár u Kumburku	Liberecký kraj	83	Semily	50.5007	15.4054	4
+CZ	512 51	Újezdec	Liberecký kraj	83	Semily	50.4883	15.4188	4
+CZ	512 51	Rváčov	Liberecký kraj	83	Semily	50.5366	15.3384	4
+CZ	512 51	Chlum	Liberecký kraj	83	Semily	50.5127	15.3751	4
+CZ	512 51	Černá	Liberecký kraj	83	Semily	50.5311	15.336	4
+CZ	512 51	Tuhaň	Liberecký kraj	83	Semily	50.5629	15.3299	4
+CZ	512 51	Skuhrov	Liberecký kraj	83	Semily	50.6173	15.3922	4
+CZ	512 51	Ploužnice	Liberecký kraj	83	Semily	50.5119	15.3853	4
+CZ	512 51	Dráčov	Liberecký kraj	83	Semily	50.5432	15.3642	3
+CZ	512 51	Lomnice nad Popelkou	Liberecký kraj	83	Semily	50.5306	15.3734	4
+CZ	512 52	Veselá	Liberecký kraj	83	Semily	50.5466	15.3089	4
+CZ	512 52	Vranovsko	Liberecký kraj	83	Semily	50.5507	15.3125	3
+CZ	512 52	Bezděčín	Liberecký kraj	83	Semily	50.5549	15.3161	4
+CZ	512 53	Radostná pod Kozákovem	Liberecký kraj	83	Semily	50.5774	15.247	4
+CZ	512 53	Tatobity	Liberecký kraj	83	Semily	50.5712	15.2732	4
+CZ	512 61	Přepeře	Liberecký kraj	83	Semily	50.5829	15.1128	4
+CZ	512 63	Žlábek	Liberecký kraj	83	Semily	50.5678	15.2962	4
+CZ	512 63	Žernov	Liberecký kraj	83	Semily	50.5567	15.2696	4
+CZ	512 63	Proseč	Liberecký kraj	83	Semily	50.6173	15.3922	4
+CZ	512 63	Rokytnice	Liberecký kraj	83	Semily	50.5259	15.2141	4
+CZ	512 63	Rovensko pod Troskami	Liberecký kraj	83	Semily	50.5353	15.2594	4
+CZ	512 63	Blatec	Liberecký kraj	83	Semily	50.5492	15.2463	4
+CZ	512 63	Jivina	Liberecký kraj	83	Semily	50.6173	15.3922	4
+CZ	512 63	Sýkořice	Liberecký kraj	83	Semily	50.5504	15.2443	3
+CZ	512 63	Křečovice 2.díl	Liberecký kraj	83	Semily	50.5504	15.2443	3
+CZ	512 63	Křečovice 1.díl	Liberecký kraj	83	Semily	50.5504	15.2443	3
+CZ	512 63	Podtýn	Liberecký kraj	83	Semily	50.5504	15.2443	3
+CZ	512 63	Křenovy	Liberecký kraj	83	Semily	50.5004	15.2223	4
+CZ	512 63	Liščí Kotce	Liberecký kraj	83	Semily	50.5504	15.2443	3
+CZ	512 63	Borek	Liberecký kraj	83	Semily	50.6244	15.1735	4
+CZ	512 63	Štěpánovice	Liberecký kraj	83	Semily	50.5454	15.242	4
+CZ	512 63	Tikov	Liberecký kraj	83	Semily	50.5504	15.2443	3
+CZ	512 63	Lestkov	Liberecký kraj	83	Semily	50.5774	15.247	4
+CZ	512 63	Žďár	Liberecký kraj	83	Semily	50.5337	15.5144	4
+CZ	512 63	Ktová	Liberecký kraj	83	Semily	50.5198	15.2467	4
+CZ	512 63	Kotelsko	Liberecký kraj	83	Semily	50.5519	15.2938	4
+CZ	512 63	Bítouchov	Liberecký kraj	83	Semily	50.5323	15.303	4
+CZ	512 63	Václaví	Liberecký kraj	83	Semily	50.5652	15.2497	4
+CZ	512 63	Troskovice	Liberecký kraj	83	Semily	50.5116	15.2223	4
+CZ	512 63	Volavec	Liberecký kraj	83	Semily	50.569	15.2425	4
+CZ	512 63	Tachov	Liberecký kraj	83	Semily	50.5176	15.2221	4
+CZ	512 63	Kozákov	Liberecký kraj	83	Semily	50.586	15.2655	4
+CZ	512 63	Hnanice	Liberecký kraj	83	Semily	50.5438	15.2217	4
+CZ	512 64	Vyskeř	Liberecký kraj	83	Semily	50.5293	15.1579	4
+CZ	512 65	Všeň	Liberecký kraj	83	Semily	50.5575	15.1052	4
+CZ	512 71	Nová Ves nad Popelkou	Liberecký kraj	83	Semily	50.5203	15.4118	4
+CZ	513 01	Smrčí	Liberecký kraj	83	Semily	50.622	15.2702	4
+CZ	513 01	Semily	Liberecký kraj	83	Semily	50.6019	15.3355	4
+CZ	513 01	Podmoklice	Liberecký kraj	83	Semily	50.6053	15.3255	4
+CZ	513 01	Příkrý	Liberecký kraj	83	Semily	50.6249	15.3645	4
+CZ	513 01	Lhota	Liberecký kraj	83	Semily	50.5822	15.2981	4
+CZ	513 01	Loukov	Liberecký kraj	83	Semily	50.6136	15.4055	4
+CZ	513 01	Rybnice	Liberecký kraj	83	Semily	50.6158	15.3995	4
+CZ	513 01	Bystrá nad Jizerou	Liberecký kraj	83	Semily	50.6047	15.4019	4
+CZ	513 01	Komárov	Liberecký kraj	83	Semily	50.589	15.2794	4
+CZ	513 01	Bítouchov	Liberecký kraj	83	Semily	50.6167	15.3156	4
+CZ	513 01	Dolní Sytová	Liberecký kraj	83	Semily	50.6225	15.4382	4
+CZ	513 01	Chuchelna	Liberecký kraj	83	Semily	50.6023	15.3003	4
+CZ	513 01	Záhoří	Liberecký kraj	83	Semily	50.6115	15.2741	4
+CZ	513 01	Proseč	Liberecký kraj	83	Semily	50.6173	15.3922	4
+CZ	513 01	Pipice	Liberecký kraj	83	Semily	50.6155	15.2661	4
+CZ	514 01	Jestřabí v Krkonoších	Liberecký kraj	83	Semily	50.6099	15.5201	3
+CZ	514 01	Jilemnice	Liberecký kraj	83	Semily	50.6089	15.5065	4
+CZ	514 01	Zálesní Lhota	Liberecký kraj	83	Semily	50.5674	15.5722	4
+CZ	514 01	Javorek	Liberecký kraj	83	Semily	50.5981	15.5366	4
+CZ	514 01	Levínská Olešnice	Liberecký kraj	83	Semily	50.5282	15.5407	4
+CZ	514 01	Rychlov	Liberecký kraj	83	Semily	50.6099	15.5201	3
+CZ	514 01	Kundratice	Liberecký kraj	83	Semily	50.5833	15.4441	4
+CZ	514 01	Bukovina u Čisté	Liberecký kraj	83	Semily	50.5426	15.5838	4
+CZ	514 01	Bělá	Liberecký kraj	83	Semily	50.5339	15.4449	4
+CZ	514 01	Nedaříž	Liberecký kraj	83	Semily	50.5284	15.5628	4
+CZ	514 01	Hrabačov	Liberecký kraj	83	Semily	50.6219	15.5074	4
+CZ	514 01	Valteřice	Liberecký kraj	83	Semily	50.6213	15.5578	4
+CZ	514 01	Kruh	Liberecký kraj	83	Semily	50.5655	15.4801	4
+CZ	514 01	Rovnáčov	Liberecký kraj	83	Semily	50.5662	15.5439	4
+CZ	281 26	Labské Chrčice	Pardubický kraj	86	Pardubice	50.0514	15.4102	4
+CZ	533 11	Zdechovice	Pardubický kraj	86	Pardubice	50.0129	15.4695	4
+CZ	533 11	Zbraněves	Pardubický kraj	86	Pardubice	50.0129	15.4695	3
+CZ	533 12	Hornická Čtvrť	Pardubický kraj	86	Pardubice	50.0387	15.4025	3
+CZ	533 12	Chvaletice	Pardubický kraj	86	Pardubice	50.0344	15.4185	4
+CZ	533 12	Kojice	Pardubický kraj	86	Pardubice	50.043	15.3866	4
+CZ	533 13	Řečany nad Labem	Pardubický kraj	86	Pardubice	50.0359	15.4773	4
+CZ	533 14	Kladruby nad Labem	Pardubický kraj	86	Pardubice	50.0577	15.4871	4
+CZ	533 15	Hlavečník	Pardubický kraj	86	Pardubice	50.0755	15.4265	4
+CZ	533 16	Tetov	Pardubický kraj	86	Pardubice	50.0805	15.4456	4
+CZ	533 16	Vápno	Pardubický kraj	86	Pardubice	50.1042	15.5329	4
+CZ	533 16	Sopřeč	Pardubický kraj	86	Pardubice	50.0936	15.5567	4
+CZ	533 16	Přepychy	Pardubický kraj	86	Pardubice	50.1064	15.5199	4
+CZ	533 16	Chýšť	Pardubický kraj	86	Pardubice	50.1282	15.5413	4
+CZ	533 16	Újezd u Přelouče	Pardubický kraj	86	Pardubice	50.1036	15.4921	4
+CZ	533 16	Malé Výkleky	Pardubický kraj	86	Pardubice	50.1193	15.5385	4
+CZ	533 16	Strašov	Pardubický kraj	86	Pardubice	50.0875	15.5227	4
+CZ	533 16	Bílé Vchynice	Pardubický kraj	86	Pardubice	50.0978	15.4362	4
+CZ	533 16	Žáravice	Pardubický kraj	86	Pardubice	50.1058	15.5571	4
+CZ	533 41	Vyšehněvice	Pardubický kraj	86	Pardubice	50.1023	15.5836	4
+CZ	533 41	Voleč	Pardubický kraj	86	Pardubice	50.1173	15.5727	4
+CZ	533 41	Kasaličky	Pardubický kraj	86	Pardubice	50.1237	15.6005	4
+CZ	533 41	Kasalice	Pardubický kraj	86	Pardubice	50.118	15.6097	4
+CZ	533 41	Vlčí Habřina	Pardubický kraj	86	Pardubice	50.0858	15.5959	4
+CZ	533 41	Pravy	Pardubický kraj	86	Pardubice	50.1318	15.6242	4
+CZ	533 41	Přelovice	Pardubický kraj	86	Pardubice	50.0728	15.6148	4
+CZ	533 43	Rohovládova Bělá	Pardubický kraj	86	Pardubice	50.1062	15.6062	4
+CZ	535 01	Morašice	Pardubický kraj	86	Pardubice	50.0019	15.486	4
+CZ	535 01	Benešovice	Pardubický kraj	86	Pardubice	50.0175	15.558	4
+CZ	535 01	Kolesa	Pardubický kraj	86	Pardubice	50.0863	15.4786	4
+CZ	535 01	Selmice	Pardubický kraj	86	Pardubice	50.0501	15.4408	4
+CZ	535 01	Trnávka	Pardubický kraj	86	Pardubice	50.0327	15.461	4
+CZ	535 01	Klenovka	Pardubický kraj	86	Pardubice	50.0247	15.5994	4
+CZ	535 01	Kozašice	Pardubický kraj	86	Pardubice	50.0128	15.5236	4
+CZ	535 01	Loděnice	Pardubický kraj	86	Pardubice	50.0042	15.5809	4
+CZ	535 01	Mělice	Pardubický kraj	86	Pardubice	50.0365	15.619	4
+CZ	535 01	Jankovice	Pardubický kraj	86	Pardubice	50.0076	15.5292	4
+CZ	535 01	Spytovice	Pardubický kraj	86	Pardubice	50.0211	15.495	4
+CZ	535 01	Semín	Pardubický kraj	86	Pardubice	50.0531	15.5197	4
+CZ	535 01	Přelouč	Pardubický kraj	86	Pardubice	50.0398	15.5603	4
+CZ	535 01	Lohenice	Pardubický kraj	86	Pardubice	50.0445	15.5967	4
+CZ	535 01	Labětín	Pardubický kraj	86	Pardubice	50.0367	15.4996	4
+CZ	535 01	Škudly	Pardubický kraj	86	Pardubice	50.0251	15.5268	4
+CZ	535 01	Štěpánov	Pardubický kraj	86	Pardubice	50.0166	15.5865	4
+CZ	535 01	Valy	Pardubický kraj	86	Pardubice	50.0296	15.6168	4
+CZ	535 01	Podhorky	Pardubický kraj	86	Pardubice	50.0054	15.5607	3
+CZ	535 01	Veselí	Pardubický kraj	86	Pardubice	50.0111	15.6188	4
+CZ	535 01	Komárov	Pardubický kraj	86	Pardubice	50.0888	15.4904	4
+CZ	535 01	Brloh	Pardubický kraj	86	Pardubice	50.0006	15.5573	4
+CZ	535 01	Dolní Raškovice	Pardubický kraj	86	Pardubice	50.0054	15.5607	3
+CZ	535 01	Mokošín	Pardubický kraj	86	Pardubice	50.0148	15.5719	4
+CZ	535 01	Břehy	Pardubický kraj	86	Pardubice	50.0519	15.5775	4
+CZ	280 02	Býchory	Středočeský kraj	88	Kolín	50.0676	15.2735	4
+CZ	280 02	Chocenice	Středočeský kraj	88	Kolín	50.0297	15.0975	4
+CZ	280 02	Hluboký Důl	Středočeský kraj	88	Kolín	50	15.2167	4
+CZ	280 02	Přebozy	Středočeský kraj	88	Kolín	50.0251	15.0263	4
+CZ	280 02	Bělušice	Středočeský kraj	88	Kolín	50.0691	15.3219	4
+CZ	280 02	Polepy	Středočeský kraj	88	Kolín	50.0047	15.206	4
+CZ	280 02	Štítary	Středočeský kraj	88	Kolín	50.0189	15.1748	4
+CZ	280 02	Sendražice	Středočeský kraj	88	Kolín	50.0523	15.2129	4
+CZ	280 02	Nová Ves I	Středočeský kraj	88	Kolín	50.021	15.1678	3
+CZ	280 02	Blinka	Středočeský kraj	88	Kolín	50.0396	15.0606	4
+CZ	280 02	Radovesnice I	Středočeský kraj	88	Kolín	50.0108	15.1516	4
+CZ	280 02	Poboří	Středočeský kraj	88	Kolín	50.0245	15.0488	4
+CZ	280 02	Zalešany	Středočeský kraj	88	Kolín	50.0357	15.0078	4
+CZ	280 02	Jestřabí Lhota	Středočeský kraj	88	Kolín	50.0898	15.2617	4
+CZ	280 02	Volárna	Středočeský kraj	88	Kolín	50.0918	15.2404	4
+CZ	280 02	Hradišťko I	Středočeský kraj	88	Kolín	50.021	15.1678	3
+CZ	280 02	Zibohlavy	Středočeský kraj	88	Kolín	50.0018	15.1577	4
+CZ	280 02	Dománovice	Středočeský kraj	88	Kolín	50.1119	15.3225	4
+CZ	280 02	Ovčáry	Středočeský kraj	88	Kolín	50.0628	15.2395	4
+CZ	280 02	Kamhajek	Středočeský kraj	88	Kolín	50.021	15.1678	3
+CZ	280 02	Ohrada	Středočeský kraj	88	Kolín	50.045	15.158	4
+CZ	280 02	Křečhoř	Středočeský kraj	88	Kolín	50.0255	15.127	4
+CZ	280 02	Kutlíře	Středočeský kraj	88	Kolín	50.0294	15.1423	4
+CZ	280 02	Krychnov	Středočeský kraj	88	Kolín	50.006	15.0577	4
+CZ	280 02	Vítězov	Středočeský kraj	88	Kolín	50.0478	15.12	4
+CZ	280 02	Libodřice	Středočeský kraj	88	Kolín	50.0043	15.0883	4
+CZ	280 02	Žabonosy	Středočeský kraj	88	Kolín	50.0354	15.0272	4
+CZ	280 02	Šťáralka	Středočeský kraj	88	Kolín	50.021	15.1678	3
+CZ	280 02	Nová Ves III	Středočeský kraj	88	Kolín	50.021	15.1678	3
+CZ	280 02	Břežany I	Středočeský kraj	88	Kolín	50.021	15.1678	3
+CZ	280 02	Miškovice	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	280 02	Veltruby	Středočeský kraj	88	Kolín	50.0706	15.1845	4
+CZ	280 02	Veletov	Středočeský kraj	88	Kolín	50.0282	15.3051	4
+CZ	280 02	Tři Dvory	Středočeský kraj	88	Kolín	50.032	15.2565	4
+CZ	280 02	Kolín	Středočeský kraj	88	Kolín	50.0281	15.1998	4
+CZ	280 02	Hradenín	Středočeský kraj	88	Kolín	50.0306	15.0425	4
+CZ	280 02	Cerhýnky	Středočeský kraj	88	Kolín	50.0672	15.0534	4
+CZ	280 02	Polní Chrčice	Středočeský kraj	88	Kolín	50.11	15.2967	4
+CZ	280 02	Němčice	Středočeský kraj	88	Kolín	50.0844	15.294	4
+CZ	281 01	Velim	Středočeský kraj	88	Kolín	50.0597	15.1071	4
+CZ	281 02	Cerhenice	Středočeský kraj	88	Kolín	50.0713	15.072	4
+CZ	281 03	Radim	Středočeský kraj	88	Kolín	50.0701	15.0124	4
+CZ	281 04	Plaňany	Středočeský kraj	88	Kolín	50.0501	15.0294	4
+CZ	281 07	Svojšice	Středočeský kraj	88	Kolín	50.0027	15.0415	4
+CZ	281 23	Bašta	Středočeský kraj	88	Kolín	50.0098	15.2939	3
+CZ	281 23	Starý Kolín	Středočeský kraj	88	Kolín	50.0098	15.2939	4
+CZ	281 25	Konárovice	Středočeský kraj	88	Kolín	50.0415	15.2842	4
+CZ	281 26	Kundratice	Středočeský kraj	88	Kolín	50.1059	15.4239	4
+CZ	281 26	Loukonosy	Středočeský kraj	88	Kolín	50.1265	15.4236	4
+CZ	281 26	Zbraň	Středočeský kraj	88	Kolín	50.1401	15.3638	4
+CZ	281 26	Rasochy	Středočeský kraj	88	Kolín	50.0898	15.4084	4
+CZ	281 26	Rozehnaly	Středočeský kraj	88	Kolín	50.1167	15.3833	4
+CZ	281 26	Týnec nad Labem	Středočeský kraj	88	Kolín	50.042	15.3584	4
+CZ	281 26	Hradišťko II	Středočeský kraj	88	Kolín	50.0829	15.3844	3
+CZ	281 26	Lipec	Středočeský kraj	88	Kolín	50.085	15.3646	4
+CZ	281 26	Vinařice	Středočeský kraj	88	Kolín	50.037	15.3611	4
+CZ	281 26	Lžovice	Středočeský kraj	88	Kolín	50.0381	15.3398	4
+CZ	281 26	Uhlířská Lhota	Středočeský kraj	88	Kolín	50.0789	15.391	4
+CZ	281 27	Božec	Středočeský kraj	88	Kolín	50.0753	15.3628	4
+CZ	281 27	Krakovany	Středočeský kraj	88	Kolín	50.0661	15.3689	4
+CZ	281 28	Radovesnice II	Středočeský kraj	88	Kolín	50.1042	15.3671	4
+CZ	281 29	Žiželice	Středočeský kraj	88	Kolín	50.1319	15.3932	4
+CZ	281 29	Končice	Středočeský kraj	88	Kolín	50.1341	15.385	4
+CZ	281 30	Ohaře	Středočeský kraj	88	Kolín	50.0978	15.295	4
+CZ	281 51	Velký Osek	Středočeský kraj	88	Kolín	50.0987	15.1863	4
+CZ	281 62	Oleška	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Oplany	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Kostelec nad Černými Lesy	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Borek	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Nučice	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Svatbín	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Černé Voděrady	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Štíhlice	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Výžerky	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Hradové Střimelice	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Kostelní Střimelice	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Vlkančice	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Vyžlovka	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Prusice	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Pyskočely	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Království	Středočeský kraj	88	Kolín	50.0351	15.0845	3
+CZ	281 63	Bošice	Středočeský kraj	88	Kolín	50.0159	15.032	4
+CZ	281 63	Hradec	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Konojedy	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Brník	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 63	Kozojedy	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 66	Jevany	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 67	Stříbrná Skalice	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	281 72	Horka	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	289 11	Dobřichov	Středočeský kraj	88	Kolín	50.0796	15.0324	4
+CZ	289 11	Velké Chvalovice	Středočeský kraj	88	Kolín	50.0989	15.0133	4
+CZ	289 11	Pečky	Středočeský kraj	88	Kolín	50.0904	15.0302	4
+CZ	289 11	Ratenice	Středočeský kraj	88	Kolín	50.0916	15.0593	4
+CZ	289 11	Vrbová Lhota	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+CZ	284 01	Bernardov	Středočeský kraj	88	Kutná Hora	50.0141	15.3986	4
+CZ	284 01	Svatá Kateřina	Středočeský kraj	88	Kutná Hora	50.0035	15.3372	4
+CZ	284 01	Sulovice	Středočeský kraj	88	Kutná Hora	50.001	15.406	4
+CZ	284 01	Kobylnice	Středočeský kraj	88	Kutná Hora	50.0063	15.3757	4
+CZ	285 74	Záboří nad Labem	Středočeský kraj	88	Kutná Hora	50.0252	15.3499	4
+CZ	294 01	Dolánky	Středočeský kraj	88	Mladá Boleslav	50.3937	15.0058	4
+CZ	294 02	Branžež	Středočeský kraj	88	Mladá Boleslav	50.5076	15.0579	4
+CZ	294 02	Zakopaná	Středočeský kraj	88	Mladá Boleslav	50.5115	15.0777	4
+CZ	294 02	Srbsko	Středočeský kraj	88	Mladá Boleslav	50.5063	15.0995	4
+CZ	294 02	Soleček	Středočeský kraj	88	Mladá Boleslav	50.4764	15.06	4
+CZ	294 02	Nová Ves	Středočeský kraj	88	Mladá Boleslav	50.5038	15.0668	4
+CZ	294 02	Koprník	Středočeský kraj	88	Mladá Boleslav	50.4694	15.013	4
+CZ	294 02	Chlumín	Středočeský kraj	88	Mladá Boleslav	50.4605	15.0262	4
+CZ	294 02	Malobratřice	Středočeský kraj	88	Mladá Boleslav	50.4732	15.0787	4
+CZ	294 02	Lítkovice	Středočeský kraj	88	Mladá Boleslav	50.4644	15.0461	4
+CZ	294 02	Solec	Středočeský kraj	88	Mladá Boleslav	50.4753	15.0724	4
+CZ	294 02	Kněžmost	Středočeský kraj	88	Mladá Boleslav	50.4892	15.0383	4
+CZ	294 02	Suhrovice	Středočeský kraj	88	Mladá Boleslav	50.4907	15.0584	4
+CZ	294 02	Žantov	Středočeský kraj	88	Mladá Boleslav	50.4857	15.0431	4
+CZ	294 02	Čížovka	Středočeský kraj	88	Mladá Boleslav	50.4878	15.0841	4
+CZ	294 02	Býčina	Středočeský kraj	88	Mladá Boleslav	50.4841	15.0184	4
+CZ	294 03	Obruby	Středočeský kraj	88	Mladá Boleslav	50.4601	15.0823	4
+CZ	294 04	Dobšín	Středočeský kraj	88	Mladá Boleslav	50.4833	15.1167	4
+CZ	294 04	Střehom	Středočeský kraj	88	Mladá Boleslav	50.4739	15.134	4
+CZ	294 04	Dolní Bousov	Středočeský kraj	88	Mladá Boleslav	50.4382	15.1281	4
+CZ	294 04	Ujkovice	Středočeský kraj	88	Mladá Boleslav	50.3668	15.0996	4
+CZ	294 04	Řitonice	Středočeský kraj	88	Mladá Boleslav	50.4082	15.1079	4
+CZ	294 04	Petkovy	Středočeský kraj	88	Mladá Boleslav	50.4132	15.0768	4
+CZ	294 04	Obora	Středočeský kraj	88	Mladá Boleslav	50.4482	15.0637	4
+CZ	294 04	Rohatsko	Středočeský kraj	88	Mladá Boleslav	50.4403	15.1047	4
+CZ	294 04	Veselice	Středočeský kraj	88	Mladá Boleslav	50.396	15.1271	4
+CZ	294 04	Bechov	Středočeský kraj	88	Mladá Boleslav	50.44	15.088	4
+CZ	294 04	Vlčí Pole	Středočeský kraj	88	Mladá Boleslav	50.4143	15.137	4
+CZ	294 04	Přepeře	Středočeský kraj	88	Mladá Boleslav	50.4676	15.1019	4
+CZ	294 04	Skyšice	Středočeský kraj	88	Mladá Boleslav	50.4213	15.1051	4
+CZ	294 04	Obrubce	Středočeský kraj	88	Mladá Boleslav	50.4482	15.0637	4
+CZ	294 04	Rabakov	Středočeský kraj	88	Mladá Boleslav	50.3856	15.1015	4
+CZ	294 04	Horní Bousov	Středočeský kraj	88	Mladá Boleslav	50.4625	15.1169	4
+CZ	294 04	Ošťovice	Středočeský kraj	88	Mladá Boleslav	50.4266	15.124	3
+CZ	294 04	Svobodín	Středočeský kraj	88	Mladá Boleslav	50.4355	15.0877	4
+CZ	294 04	Prodašice	Středočeský kraj	88	Mladá Boleslav	50.35	15.1167	4
+CZ	294 05	Dlouhá Lhota	Středočeský kraj	88	Mladá Boleslav	50.4201	15.0541	4
+CZ	294 06	Sukorady	Středočeský kraj	88	Mladá Boleslav	50.4262	15.029	4
+CZ	294 06	Čížovky	Středočeský kraj	88	Mladá Boleslav	50.4026	15.0798	4
+CZ	294 06	Nová Telib	Středočeský kraj	88	Mladá Boleslav	50.3912	15.0329	4
+CZ	294 06	Husí Lhota	Středočeský kraj	88	Mladá Boleslav	50.4355	15.0047	4
+CZ	294 06	Březno	Středočeský kraj	88	Mladá Boleslav	50.4062	15.0055	4
+CZ	294 06	Lhotky	Středočeský kraj	88	Mladá Boleslav	50.3963	15.0528	4
+CZ	294 06	Dolánky	Středočeský kraj	88	Mladá Boleslav	50.3937	15.0058	4
+CZ	294 06	Kladěruby	Středočeský kraj	88	Mladá Boleslav	50.4114	15.029	3
+CZ	294 06	Řehnice	Středočeský kraj	88	Mladá Boleslav	50.3782	15.0695	4
+CZ	294 06	Martinovice	Středočeský kraj	88	Mladá Boleslav	50.4354	15.0414	4
+CZ	294 06	Úhelnice	Středočeský kraj	88	Mladá Boleslav	50.448	15.0036	4
+CZ	294 11	Březina	Středočeský kraj	88	Mladá Boleslav	50.5485	15.0328	4
+CZ	294 11	Olšina	Středočeský kraj	88	Mladá Boleslav	50.5366	15.0308	4
+CZ	294 11	Jirsko 1.díl	Středočeský kraj	88	Mladá Boleslav	50.5401	15.0741	3
+CZ	294 11	Loukov	Středočeský kraj	88	Mladá Boleslav	50.5613	15.0356	4
+CZ	294 11	Loukovec	Středočeský kraj	88	Mladá Boleslav	50.5619	15.0157	4
+CZ	294 11	Koryta	Středočeský kraj	88	Mladá Boleslav	50.572	15.0117	4
+CZ	294 11	Sezemice	Středočeský kraj	88	Mladá Boleslav	50.5855	15.0051	4
+CZ	294 11	Doubrava	Středočeský kraj	88	Mladá Boleslav	50.5538	15.0673	4
+CZ	294 12	Příhrazy	Středočeský kraj	88	Mladá Boleslav	50.531	15.0729	4
+CZ	294 12	Žehrov	Středočeský kraj	88	Mladá Boleslav	50.5311	15.1002	4
+CZ	294 12	Skokovy	Středočeský kraj	88	Mladá Boleslav	50.5352	15.0845	3
+CZ	294 12	Žďár	Středočeský kraj	88	Mladá Boleslav	50.5437	15.0803	4
+CZ	294 13	Hradec	Středočeský kraj	88	Mladá Boleslav	50.5559	15.016	4
+CZ	294 13	Kruhy	Středočeský kraj	88	Mladá Boleslav	50.55	15	4
+CZ	294 45	Chudíř	Středočeský kraj	88	Mladá Boleslav	50.3088	15.0138	4
+CZ	294 45	Jabkenice	Středočeský kraj	88	Mladá Boleslav	50.3241	15.0148	4
+CZ	294 46	Pěčice	Středočeský kraj	88	Mladá Boleslav	50.3511	15.004	4
+CZ	294 46	Žerčice	Středočeský kraj	88	Mladá Boleslav	50.3742	15.0359	4
+CZ	294 46	Kobylnice	Středočeský kraj	88	Mladá Boleslav	50.3716	15.0539	4
+CZ	294 46	Semčice	Středočeský kraj	88	Mladá Boleslav	50.3682	15.0069	4
+CZ	294 47	Ledce	Středočeský kraj	88	Mladá Boleslav	50.3559	15.082	4
+CZ	294 48	Domousnice	Středočeský kraj	88	Mladá Boleslav	50.3942	15.1016	4
+CZ	295 01	Dobrá Voda	Středočeský kraj	88	Mladá Boleslav	50.5085	15.004	4
+CZ	295 01	Dneboh	Středočeský kraj	88	Mladá Boleslav	50.5265	15.0203	4
+CZ	295 01	Boseň	Středočeský kraj	88	Mladá Boleslav	50.5041	15.0228	4
+CZ	295 01	Zásadka	Středočeský kraj	88	Mladá Boleslav	50.5146	15.0239	4
+CZ	295 01	Mužský	Středočeský kraj	88	Mladá Boleslav	50.5233	15.0416	4
+CZ	288 02	Budiměřice	Středočeský kraj	88	Nymburk	50.1953	15.0988	4
+CZ	288 02	Drahelice	Středočeský kraj	88	Nymburk	50.1762	15.014	4
+CZ	288 02	Šlotava	Středočeský kraj	88	Nymburk	50.1987	15.0978	4
+CZ	288 02	Kovanice	Středočeský kraj	88	Nymburk	50.1695	15.0708	4
+CZ	288 02	Rašovice	Středočeský kraj	88	Nymburk	50.2054	15.1165	4
+CZ	288 02	Veleliby	Středočeský kraj	88	Nymburk	50.2105	15.0219	4
+CZ	288 02	Draho	Středočeský kraj	88	Nymburk	50.2093	15.0893	4
+CZ	288 02	Krchleby	Středočeský kraj	88	Nymburk	50.2392	15.0227	4
+CZ	288 02	Netřebice	Středočeský kraj	88	Nymburk	50.2131	15.1428	4
+CZ	288 02	Všejanská Zavadilka	Středočeský kraj	88	Nymburk	50.2066	15.05	3
+CZ	288 02	Všechlapy	Středočeský kraj	88	Nymburk	50.2211	15.0284	4
+CZ	288 02	Nymburk	Středočeský kraj	88	Nymburk	50.1861	15.0417	4
+CZ	288 02	Chvalovice	Středočeský kraj	88	Nymburk	50.1618	15.083	4
+CZ	289 01	Činěves	Středočeský kraj	88	Nymburk	50.23	15.2139	4
+CZ	289 01	Černá Hora	Středočeský kraj	88	Nymburk	50.2497	15.179	4
+CZ	289 01	Velenice	Středočeský kraj	88	Nymburk	50.2144	15.2264	4
+CZ	289 01	Chotěšice	Středočeský kraj	88	Nymburk	50.2786	15.2731	4
+CZ	289 01	Dymokury	Středočeský kraj	88	Nymburk	50.2457	15.2025	4
+CZ	289 01	Svídnice	Středočeský kraj	88	Nymburk	50.2649	15.1817	4
+CZ	289 01	Nouzov	Středočeský kraj	88	Nymburk	50.2726	15.2473	4
+CZ	289 02	Chroustov	Středočeský kraj	88	Nymburk	50.2866	15.3472	4
+CZ	289 02	Dvořiště	Středočeský kraj	88	Nymburk	50.2782	15.3556	4
+CZ	289 02	Nová Ves	Středočeský kraj	88	Nymburk	50.2728	15.2999	4
+CZ	289 02	Osek	Středočeský kraj	88	Nymburk	50.2684	15.3655	4
+CZ	289 02	Dubečno	Středočeský kraj	88	Nymburk	50.273	15.3233	4
+CZ	289 02	Kněžice	Středočeský kraj	88	Nymburk	50.2572	15.3354	4
+CZ	289 03	Městec Králové	Středočeský kraj	88	Nymburk	50.2072	15.2976	4
+CZ	289 03	Poušť	Středočeský kraj	88	Nymburk	50.2394	15.2547	4
+CZ	289 03	Vinice	Středočeský kraj	88	Nymburk	50.2254	15.2887	4
+CZ	289 03	Malá Strana	Středočeský kraj	88	Nymburk	50.2681	15.2791	4
+CZ	289 03	Střihov	Středočeský kraj	88	Nymburk	50.2257	15.3689	4
+CZ	289 03	Sloveč	Středočeský kraj	88	Nymburk	50.2298	15.3268	4
+CZ	289 03	Dlouhopolsko	Středočeský kraj	88	Nymburk	50.1752	15.3061	4
+CZ	289 03	Kamilov	Středočeský kraj	88	Nymburk	50.2344	15.3568	4
+CZ	289 03	Nový	Středočeský kraj	88	Nymburk	50.2153	15.3417	4
+CZ	289 03	Záhornice	Středočeský kraj	88	Nymburk	50.2476	15.2909	4
+CZ	289 04	Srbce	Středočeský kraj	88	Nymburk	50.1686	15.2099	4
+CZ	289 04	Opočnice	Středočeský kraj	88	Nymburk	50.1725	15.2577	4
+CZ	289 04	Vlkov pod Oškobrhem	Středočeský kraj	88	Nymburk	50.156	15.2204	4
+CZ	289 04	Podmoky	Středočeský kraj	88	Nymburk	50.1915	15.2322	4
+CZ	289 04	Vrbice	Středočeský kraj	88	Nymburk	50.1809	15.2305	4
+CZ	289 04	Kolaje	Středočeský kraj	88	Nymburk	50.1554	15.2384	4
+CZ	289 05	Žehuň	Středočeský kraj	88	Nymburk	50.2044	15.0896	4
+CZ	289 05	Choťovice	Středočeský kraj	88	Nymburk	50.2044	15.0896	4
+CZ	289 05	Hradčany	Středočeský kraj	88	Nymburk	50.158	15.2699	4
+CZ	289 05	Dobšice	Středočeský kraj	88	Nymburk	50.1324	15.2686	4
+CZ	289 06	Sány	Středočeský kraj	88	Nymburk	50.1247	15.2476	4
+CZ	289 06	Opolánky	Středočeský kraj	88	Nymburk	50.2044	15.0896	4
+CZ	289 06	Oškobrh	Středočeský kraj	88	Nymburk	50.1439	15.2424	4
+CZ	289 07	Opolany	Středočeský kraj	88	Nymburk	50.1307	15.217	4
+CZ	289 07	Libice nad Cidlinou	Středočeský kraj	88	Nymburk	50.1268	15.1782	4
+CZ	289 07	Odřepsy	Středočeský kraj	88	Nymburk	50.1441	15.1887	4
+CZ	289 07	Kanín	Středočeský kraj	88	Nymburk	50.1235	15.2012	4
+CZ	289 08	Kněžičky	Středočeský kraj	88	Nymburk	50.1739	15.3448	4
+CZ	289 08	Slibovice	Středočeský kraj	88	Nymburk	50.1804	15.3694	4
+CZ	289 08	Běruničky	Středočeský kraj	88	Nymburk	50.1961	15.3313	4
+CZ	289 08	Velké Výkleky	Středočeský kraj	88	Nymburk	50.1888	15.3438	4
+CZ	289 08	Běrunice	Středočeský kraj	88	Nymburk	50.1857	15.3336	4
+CZ	289 11	Tatce	Středočeský kraj	88	Nymburk	50.2044	15.0896	4
+CZ	289 12	Kostelní Lhota	Středočeský kraj	88	Nymburk	50.1293	15.0242	4
+CZ	289 13	Hořátev	Středočeský kraj	88	Nymburk	50.1497	15.0398	4
+CZ	289 13	Zvěřínek	Středočeský kraj	88	Nymburk	50.1532	15.0057	4
+CZ	289 13	Písty	Středočeský kraj	88	Nymburk	50.1645	15.0013	4
+CZ	289 21	Kostomlátky	Středočeský kraj	88	Nymburk	50.2044	15.0896	4
+CZ	289 31	Kovansko	Středočeský kraj	88	Nymburk	50.206	15.0594	4
+CZ	289 31	Chleby	Středočeský kraj	88	Nymburk	50.2228	15.0894	4
+CZ	289 31	Bobnice	Středočeský kraj	88	Nymburk	50.2196	15.0535	4
+CZ	289 32	Oskořínek	Středočeský kraj	88	Nymburk	50.2401	15.084	4
+CZ	289 32	Hrubý Jeseník	Středočeský kraj	88	Nymburk	50.2511	15.094	4
+CZ	289 32	Jíkev	Středočeský kraj	88	Nymburk	50.2644	15.06	4
+CZ	289 32	Nový Dvůr	Středočeský kraj	88	Nymburk	50.2321	15.1109	4
+CZ	289 33	Sovenice	Středočeský kraj	88	Nymburk	50.2848	15.1001	4
+CZ	289 33	Zábrdovice	Středočeský kraj	88	Nymburk	50.2602	15.1477	4
+CZ	289 33	Vestec	Středočeský kraj	88	Nymburk	50.2397	15.1461	4
+CZ	289 33	Křinec	Středočeský kraj	88	Nymburk	50.2645	15.1378	4
+CZ	289 33	Bošín	Středočeský kraj	88	Nymburk	50.2809	15.1136	4
+CZ	289 33	Mečíř	Středočeský kraj	88	Nymburk	50.2692	15.0958	4
+CZ	289 33	Nové Zámky	Středočeský kraj	88	Nymburk	50.2789	15.1653	4
+CZ	289 34	Zámostí	Středočeský kraj	88	Nymburk	50.2987	15.1699	4
+CZ	289 34	Pojedy	Středočeský kraj	88	Nymburk	50.2902	15.1317	4
+CZ	289 34	Doubravany	Středočeský kraj	88	Nymburk	50.3069	15.1284	4
+CZ	289 34	Podolí	Středočeský kraj	88	Nymburk	50.3167	15.1667	4
+CZ	289 34	Viničná Lhota	Středočeský kraj	88	Nymburk	50.2834	15.188	4
+CZ	289 34	Hasina	Středočeský kraj	88	Nymburk	50.3268	15.1776	4
+CZ	289 34	Rožďalovice	Středočeský kraj	88	Nymburk	50.3048	15.1696	4
+CZ	289 34	Břístev	Středočeský kraj	88	Nymburk	50.287	15.2299	4
+CZ	289 34	Podlužany	Středočeský kraj	88	Nymburk	50.287	15.1663	4
+CZ	289 34	Sovolusky	Středočeský kraj	88	Nymburk	50.3284	15.1131	4
+CZ	289 34	Žitovlice	Středočeský kraj	88	Nymburk	50.294	15.137	4
+CZ	289 34	Seletice	Středočeský kraj	88	Nymburk	50.3203	15.097	4
+CZ	289 34	Ledečky	Středočeský kraj	88	Nymburk	50.284	15.1762	4
+CZ	289 35	Košík	Středočeský kraj	88	Nymburk	50.3183	15.134	4
+CZ	289 35	Tuchom	Středočeský kraj	88	Nymburk	50.3273	15.1415	4
+CZ	289 36	Mcely	Středočeský kraj	88	Nymburk	50.2943	15.0759	4
+CZ	289 37	Studečky	Středočeský kraj	88	Nymburk	50.2837	15.0534	4
+CZ	289 37	Studce	Středočeský kraj	88	Nymburk	50.2925	15.0497	4
+CZ	289 37	Loučeň	Středočeský kraj	88	Nymburk	50.2854	15.0205	4
+CZ	289 37	Patřín	Středočeský kraj	88	Nymburk	50.2786	15.0136	4
+CZ	289 41	Klipec	Středočeský kraj	88	Nymburk	50.2044	15.0896	4
+CZ	289 41	Oseček	Středočeský kraj	88	Nymburk	50.1015	15.1486	4
+CZ	289 41	Pňov-Předhradí	Středočeský kraj	88	Nymburk	50.2044	15.0896	3
+CZ	289 41	Předhradí	Středočeský kraj	88	Nymburk	50.2044	15.0896	4
+CZ	289 41	Pňov	Středočeský kraj	88	Nymburk	50.2044	15.0896	4
+CZ	290 01	Kouty	Středočeský kraj	88	Nymburk	50.1931	15.1487	4
+CZ	290 01	Polabec	Středočeský kraj	88	Nymburk	50.1424	15.1036	4
+CZ	290 01	Písková Lhota	Středočeský kraj	88	Nymburk	50.1313	15.0658	4
+CZ	290 01	Poděbrady	Středočeský kraj	88	Nymburk	50.1424	15.1188	4
+CZ	290 01	Křečkov	Středočeský kraj	88	Nymburk	50.18	15.1143	4
+CZ	290 01	Ostrov	Středočeský kraj	88	Nymburk	50.1931	15.1818	4
+CZ	290 01	Úmyslovice	Středočeský kraj	88	Nymburk	50.2034	15.1776	4
+CZ	290 01	Pátek	Středočeský kraj	88	Nymburk	50.1655	15.1585	4
+CZ	290 01	Choťánky	Středočeský kraj	88	Nymburk	50.1382	15.1624	4
+CZ	290 01	Sokoleč	Středočeský kraj	88	Nymburk	50.0984	15.1069	4
+CZ	290 01	Přední Lhota	Středočeský kraj	88	Nymburk	50.135	15.0901	4
+CZ	290 01	Okřínek	Středočeský kraj	88	Nymburk	50.1643	15.1923	4
+CZ	290 01	Kluk	Středočeský kraj	88	Nymburk	50.1297	15.1128	4
+CZ	290 01	Senice	Středočeský kraj	88	Nymburk	50.1842	15.2076	4
+CZ	290 01	Velké Zboží	Středočeský kraj	88	Nymburk	50.1623	15.1026	4
+CZ	503 51	Vlkov nad Lesy	Středočeský kraj	88	Nymburk	50.2052	15.3853	4
