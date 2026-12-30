@@ -1,0 +1,935 @@
+100 00	Malešice	Hlavní město Praha	52	Hlavní město Praha	50.0847	14.5094	4
+101 00	Michle	Hlavní město Praha	52	Hlavní město Praha	50.048	14.4622	4
+108 00	Malešice	Hlavní město Praha	52	Hlavní město Praha	50.0847	14.5094	4
+118 00	Malá Strana	Hlavní město Praha	52	Hlavní město Praha	50.0877	14.4045	4
+130 00	Malešice	Hlavní město Praha	52	Hlavní město Praha	50.0847	14.5094	4
+140 00	Michle	Hlavní město Praha	52	Hlavní město Praha	50.048	14.4622	4
+141 00	Michle	Hlavní město Praha	52	Hlavní město Praha	50.048	14.4622	4
+142 00	Modřany	Hlavní město Praha	52	Hlavní město Praha	50.0112	14.4096	4
+143 00	Modřany	Hlavní město Praha	52	Hlavní město Praha	50.0112	14.4096	4
+150 00	Motol	Hlavní město Praha	52	Hlavní město Praha	50.0699	14.3283	4
+150 00	Malá Strana	Hlavní město Praha	52	Hlavní město Praha	50.0877	14.4045	4
+152 00	Malá Chuchle	Hlavní město Praha	52	Hlavní město Praha	50.023	14.3931	4
+159 00	Malá Chuchle	Hlavní město Praha	52	Hlavní město Praha	50.023	14.3931	4
+169 00	Motol	Hlavní město Praha	52	Hlavní město Praha	50.0699	14.3283	4
+190 00	Malešice	Hlavní město Praha	52	Hlavní město Praha	50.0847	14.5094	4
+196 00	Miškovice	Hlavní město Praha	52	Hlavní město Praha	50.1559	14.542	4
+679 01	Mladkov	Jihomoravský kraj	78	Blansko	49.4887	16.6178	4
+679 06	Marianín	Jihomoravský kraj	78	Blansko	49.3906	16.8364	4
+679 13	Molenburk	Jihomoravský kraj	78	Blansko	49.4329	16.8126	4
+679 21	Malá Lhota	Jihomoravský kraj	78	Blansko	49.3919	16.5495	4
+679 22	Milonice	Jihomoravský kraj	78	Blansko	49.3673	16.5666	4
+679 61	Meziříčko	Jihomoravský kraj	78	Blansko	49.5661	16.5561	4
+679 61	Míchov	Jihomoravský kraj	78	Blansko	49.524	16.6158	4
+679 63	Malá Roudka	Jihomoravský kraj	78	Blansko	49.6017	16.6445	4
+679 72	Makov	Jihomoravský kraj	78	Blansko	49.5191	16.4837	4
+614 00	Maloměřice	Jihomoravský kraj	78	Brno-město	49.2222	16.6582	4
+621 00	Medlánky	Jihomoravský kraj	78	Brno-město	49.24	16.5708	4
+621 00	Mokrá Hora	Jihomoravský kraj	78	Brno-město	49.2618	16.5911	4
+664 04	Mokrá	Jihomoravský kraj	78	Brno-venkov	49.2333	16.75	4
+664 04	Mokrá-Horákov	Jihomoravský kraj	78	Brno-venkov	49.2296	16.7498	3
+664 34	Moravské Knínice	Jihomoravský kraj	78	Brno-venkov	49.2933	16.5017	4
+664 42	Modřice	Jihomoravský kraj	78	Brno-venkov	49.1193	16.6045	4
+664 48	Moravany	Jihomoravský kraj	78	Brno-venkov	49.1478	16.5803	4
+664 55	Moutnice	Jihomoravský kraj	78	Brno-venkov	49.0492	16.7374	4
+664 57	Měnín	Jihomoravský kraj	78	Brno-venkov	49.0824	16.6942	4
+664 64	Mělčany	Jihomoravský kraj	78	Brno-venkov	49.0761	16.4922	4
+664 64	Moravské Bránice	Jihomoravský kraj	78	Brno-venkov	49.0833	16.4363	4
+664 65	Malešovice	Jihomoravský kraj	78	Brno-venkov	49.0236	16.5013	4
+664 66	Medlov	Jihomoravský kraj	78	Brno-venkov	49.0351	16.5224	4
+664 71	Maršov	Jihomoravský kraj	78	Brno-venkov	49.2837	16.3597	4
+666 03	Malhostovice	Jihomoravský kraj	78	Brno-venkov	49.3336	16.5022	4
+691 01	Moravský Žižkov	Jihomoravský kraj	78	Břeclav	48.8329	16.9314	4
+691 55	Moravská Nová Ves	Jihomoravský kraj	78	Břeclav	48.803	17.0137	4
+691 72	Morkůvky	Jihomoravský kraj	78	Břeclav	48.9661	16.8622	4
+691 88	Milovice	Jihomoravský kraj	78	Břeclav	48.8525	16.6981	4
+692 01	Mikulov	Jihomoravský kraj	78	Břeclav	48.8056	16.6378	4
+696 04	Mistřín	Jihomoravský kraj	78	Hodonín	48.9705	17.0836	4
+696 05	Milotice	Jihomoravský kraj	78	Hodonín	48.9553	17.1424	4
+696 11	Mutěnice	Jihomoravský kraj	78	Hodonín	48.9041	17.0292	4
+696 19	Mikulčice	Jihomoravský kraj	78	Hodonín	48.8164	17.0511	4
+696 50	Moravany	Jihomoravský kraj	78	Hodonín	49.0401	17.169	4
+696 73	Malá Vrbka	Jihomoravský kraj	78	Hodonín	48.8694	17.4592	4
+696 85	Moravský Písek	Jihomoravský kraj	78	Hodonín	48.9902	17.3327	4
+698 01	Milokošť	Jihomoravský kraj	78	Hodonín	48.966	17.3949	4
+682 01	Medlovice	Jihomoravský kraj	78	Vyškov	49.2744	17.0929	4
+682 01	Moravské Prusy	Jihomoravský kraj	78	Vyškov	49.2542	17.0584	4
+682 01	Moravské Málkovice	Jihomoravský kraj	78	Vyškov	49.2569	17.0907	4
+683 33	Malínky	Jihomoravský kraj	78	Vyškov	49.1593	17.1602	4
+683 33	Milonice	Jihomoravský kraj	78	Vyškov	49.1594	17.0711	4
+683 33	Mouchnice	Jihomoravský kraj	78	Vyškov	49.2423	16.9667	4
+683 41	Manerov	Jihomoravský kraj	78	Vyškov	49.2308	17.0253	4
+683 54	Milešovice	Jihomoravský kraj	78	Vyškov	49.0827	16.8542	4
+685 01	Marefy	Jihomoravský kraj	78	Vyškov	49.1463	16.9711	4
+685 01	Mouřínov	Jihomoravský kraj	78	Vyškov	49.1215	16.9785	4
+669 02	Milíčovice	Jihomoravský kraj	78	Znojmo	48.8916	15.9323	4
+669 02	Mašovice	Jihomoravský kraj	78	Znojmo	48.8574	15.9735	4
+671 07	Mešovice	Jihomoravský kraj	78	Znojmo	48.9167	15.75	4
+671 29	Micmanice	Jihomoravský kraj	78	Znojmo	48.8	16.1833	4
+671 33	Mikulovice	Jihomoravský kraj	78	Znojmo	48.9568	16.0947	4
+671 40	Medlice	Jihomoravský kraj	78	Znojmo	49.003	16.1213	4
+671 51	Mramotice	Jihomoravský kraj	78	Znojmo	48.9036	15.9999	4
+671 65	Mackovice	Jihomoravský kraj	78	Znojmo	48.8836	16.3093	4
+671 71	Míšovice	Jihomoravský kraj	78	Znojmo	48.9667	16.2667	4
+671 71	Morašice	Jihomoravský kraj	78	Znojmo	48.9575	16.2089	4
+671 72	Miroslavské Knínice	Jihomoravský kraj	78	Znojmo	48.9778	16.3223	4
+671 72	Miroslav	Jihomoravský kraj	78	Znojmo	48.9477	16.3125	4
+672 01	Moravský Krumlov	Jihomoravský kraj	78	Znojmo	49.0489	16.3117	4
+370 01	Mokré	Jihočeský kraj	79	České Budějovice	48.965	14.4179	4
+370 07	Milíkovice	Jihočeský kraj	79	České Budějovice	48.8724	14.4388	4
+373 33	Meziluží	Jihočeský kraj	79	České Budějovice	48.7474	14.7059	4
+373 41	Munice	Jihočeský kraj	79	České Budějovice	49.0624	14.4064	4
+373 41	Malé Chrášťany	Jihočeský kraj	79	České Budějovice	49.0427	14.3004	4
+373 49	Mydlovary	Jihočeský kraj	79	České Budějovice	49.0911	14.3543	4
+373 63	Mazelov	Jihočeský kraj	79	České Budějovice	49.1029	14.6178	4
+374 01	Mokrý Lom	Jihočeský kraj	79	České Budějovice	48.8448	14.5141	4
+374 01	Mohuřice	Jihočeský kraj	79	České Budějovice	48.8118	14.6147	4
+374 01	Mezilesí	Jihočeský kraj	79	České Budějovice	48.8114	14.6462	4
+375 01	Modrá Hůrka	Jihočeský kraj	79	České Budějovice	49.18	14.5257	4
+375 01	Malá Strana	Jihočeský kraj	79	České Budějovice	49.2167	14.4167	4
+375 01	Malešice	Jihočeský kraj	79	České Budějovice	49.1603	14.3256	4
+379 01	Mladošovice	Jihočeský kraj	79	České Budějovice	48.9405	14.6992	4
+381 01	Mýto	Jihočeský kraj	79	Český Krumlov	48.7753	14.1629	4
+381 01	Mezipotočí	Jihočeský kraj	79	Český Krumlov	48.7844	14.2414	4
+382 03	Mříč	Jihočeský kraj	79	Český Krumlov	48.9083	14.3267	4
+382 26	Mokrá	Jihočeský kraj	79	Český Krumlov	48.7589	14.1311	4
+382 26	Milná	Jihočeský kraj	79	Český Krumlov	48.6949	14.1505	4
+382 26	Muckov	Jihočeský kraj	79	Český Krumlov	48.7376	14.1534	4
+382 31	Mirkovice	Jihočeský kraj	79	Český Krumlov	48.811	14.3913	4
+382 32	Mojné	Jihočeský kraj	79	Český Krumlov	48.8347	14.4073	4
+382 32	Markvartice	Jihočeský kraj	79	Český Krumlov	48.8156	14.4261	4
+382 32	Malčice	Jihočeský kraj	79	Český Krumlov	48.7936	14.3904	4
+382 41	Michnice	Jihočeský kraj	79	Český Krumlov	48.7136	14.4039	4
+382 41	Meziříčí	Jihočeský kraj	79	Český Krumlov	48.6992	14.598	4
+382 41	Mostky	Jihočeský kraj	79	Český Krumlov	48.723	14.5163	4
+382 41	Malče	Jihočeský kraj	79	Český Krumlov	48.7138	14.5327	3
+382 73	Malšín	Jihočeský kraj	79	Český Krumlov	48.6732	14.2893	4
+382 91	Malonty	Jihočeský kraj	79	Český Krumlov	48.6861	14.5768	4
+377 01	Matná	Jihočeský kraj	79	Jindřichův Hradec	49.143	14.9416	4
+377 01	Malíkov nad Nežárkou	Jihočeský kraj	79	Jindřichův Hradec	49.0948	15.0112	4
+377 01	Malý Ratmírov	Jihočeský kraj	79	Jindřichův Hradec	49.1436	15.1223	4
+377 01	Mutyněves	Jihočeský kraj	79	Jindřichův Hradec	49.1639	15.1248	4
+378 03	Majdalena	Jihočeský kraj	79	Jindřichův Hradec	48.9607	14.8613	4
+378 04	Mirochov	Jihočeský kraj	79	Jindřichův Hradec	49.009	14.9419	4
+378 04	Mníšek	Jihočeský kraj	79	Jindřichův Hradec	49.0297	14.9131	4
+378 21	Mnich	Jihočeský kraj	79	Jindřichův Hradec	49.1634	14.8851	4
+378 21	Mostečný	Jihočeský kraj	79	Jindřichův Hradec	49.236	14.9228	4
+378 42	Malá Rosička	Jihočeský kraj	79	Jindřichův Hradec	49.2514	15.0474	4
+378 42	Matějovec	Jihočeský kraj	79	Jindřichův Hradec	49.1777	15.0851	4
+378 53	Maršov	Jihočeský kraj	79	Jindřichův Hradec	49.1451	15.2825	4
+378 53	Malý Jeníkov	Jihočeský kraj	79	Jindřichův Hradec	49.1505	15.2349	4
+378 53	Mosty	Jihočeský kraj	79	Jindřichův Hradec	49.1106	15.2359	4
+378 81	Mutišov	Jihočeský kraj	79	Jindřichův Hradec	49.0143	15.375	4
+378 81	Mutná	Jihočeský kraj	79	Jindřichův Hradec	49.0164	15.4041	4
+378 81	Modletice	Jihočeský kraj	79	Jindřichův Hradec	48.9766	15.4557	4
+378 81	Matějovec	Jihočeský kraj	79	Jindřichův Hradec	49.0616	15.267	4
+378 81	Markéta	Jihočeský kraj	79	Jindřichův Hradec	48.9766	15.4802	4
+378 81	Maříž	Jihočeský kraj	79	Jindřichův Hradec	48.9864	15.3179	4
+379 01	Mláka	Jihočeský kraj	79	Jindřichův Hradec	49.0607	14.8423	4
+380 01	Manešovice	Jihočeský kraj	79	Jindřichův Hradec	49.0617	15.5201	4
+380 01	Markvarec	Jihočeský kraj	79	Jindřichův Hradec	49.0897	15.3172	4
+380 01	Malý Pěčín	Jihočeský kraj	79	Jindřichův Hradec	49.1076	15.4588	4
+397 01	Mladotice	Jihočeský kraj	79	Písek	49.3379	14.0685	4
+397 01	Malé Nepodřice	Jihočeský kraj	79	Písek	49.3075	14.0937	4
+397 01	Malčice	Jihočeský kraj	79	Písek	49.3897	14.0444	4
+398 01	Mirotice	Jihočeský kraj	79	Písek	49.4291	14.037	4
+398 04	Mišovice	Jihočeský kraj	79	Písek	49.4953	14.0049	4
+398 04	Myslín	Jihočeský kraj	79	Písek	49.5321	14.0273	4
+398 04	Minice	Jihočeský kraj	79	Písek	49.4898	14.0121	4
+398 06	Mirovice	Jihočeský kraj	79	Písek	49.5156	14.0358	4
+398 11	Myšenec	Jihočeský kraj	79	Písek	49.2234	14.2084	4
+398 11	Maletice	Jihočeský kraj	79	Písek	49.2353	14.1856	4
+398 11	Milenovice	Jihočeský kraj	79	Písek	49.1746	14.2144	4
+399 01	Mezný	Jihočeský kraj	79	Písek	49.5511	14.4114	4
+399 01	Mlčkov	Jihočeský kraj	79	Písek	49.4731	14.4174	4
+399 01	Milevsko	Jihočeský kraj	79	Písek	49.4509	14.36	4
+383 01	Malý Bor	Jihočeský kraj	79	Prachatice	49.0831	14.1098	4
+383 01	Městská Lhotka	Jihočeský kraj	79	Prachatice	49.0323	14.0221	4
+383 01	Miletínky	Jihočeský kraj	79	Prachatice	48.9231	14.0858	4
+383 01	Mičovice	Jihočeský kraj	79	Prachatice	48.9835	14.1251	4
+383 01	Milešice	Jihočeský kraj	79	Prachatice	48.9833	13.8833	4
+383 01	Markov	Jihočeský kraj	79	Prachatice	48.9026	14.0625	4
+384 11	Malovice	Jihočeský kraj	79	Prachatice	49.0912	14.2258	4
+384 11	Malovičky	Jihočeský kraj	79	Prachatice	49.0957	14.2332	4
+384 11	Mahouš	Jihočeský kraj	79	Prachatice	49.0478	14.256	4
+384 21	Mojkov	Jihočeský kraj	79	Prachatice	49.0641	13.9059	4
+384 51	Mlynářovice	Jihočeský kraj	79	Prachatice	48.9629	13.8975	4
+384 73	Milíkov	Jihočeský kraj	79	Prachatice	49.1211	13.7015	3
+384 73	Mladíkov	Jihočeský kraj	79	Prachatice	49.1211	13.7015	3
+384 73	Masákova Lhota	Jihočeský kraj	79	Prachatice	49.0866	13.68	4
+384 86	Miřetice	Jihočeský kraj	79	Prachatice	49.1329	13.7345	4
+385 01	Modlenice	Jihočeský kraj	79	Prachatice	49.0391	13.7352	3
+385 01	Michlova Huť	Jihočeský kraj	79	Prachatice	49.0179	13.7093	4
+386 01	Mutěnice	Jihočeský kraj	79	Strakonice	49.2397	13.8965	4
+386 01	Miloňovice	Jihočeský kraj	79	Strakonice	49.2206	13.9584	4
+386 01	Mladějovice	Jihočeský kraj	79	Strakonice	49.2269	14.0512	4
+386 01	Malá Turná	Jihočeský kraj	79	Strakonice	49.33	13.9647	4
+386 01	Modlešovice	Jihočeský kraj	79	Strakonice	49.2513	13.969	4
+386 01	Mnichov	Jihočeský kraj	79	Strakonice	49.3021	13.8301	4
+387 01	Marčovice	Jihočeský kraj	79	Strakonice	49.1384	13.9467	4
+387 01	Milejovice	Jihočeský kraj	79	Strakonice	49.1881	13.9301	4
+387 01	Milíkovice	Jihočeský kraj	79	Strakonice	49.2088	13.932	4
+387 06	Malenice	Jihočeský kraj	79	Strakonice	49.1264	13.8828	4
+387 16	Mladotice	Jihočeský kraj	79	Strakonice	49.2168	13.79	4
+387 16	Milčice	Jihočeský kraj	79	Strakonice	49.2337	13.7979	4
+387 16	Makarov	Jihočeský kraj	79	Strakonice	49.2446	13.8083	4
+387 36	Mečichov	Jihočeský kraj	79	Strakonice	49.3478	13.812	4
+387 42	Metly	Jihočeský kraj	79	Strakonice	49.5016	13.7635	4
+387 73	Měkynec	Jihočeský kraj	79	Strakonice	49.1583	14.0294	4
+388 01	Mračov	Jihočeský kraj	79	Strakonice	49.403	13.8278	4
+388 01	Myštice	Jihočeský kraj	79	Strakonice	49.4532	13.9701	4
+388 01	Mačkov	Jihočeský kraj	79	Strakonice	49.4043	13.8861	4
+388 01	Mužetice	Jihočeský kraj	79	Strakonice	49.3873	13.9818	4
+388 01	Míreč	Jihočeský kraj	79	Strakonice	49.432	13.985	4
+388 01	Milčice	Jihočeský kraj	79	Strakonice	49.3661	13.8706	4
+391 16	Myslkovice	Jihočeský kraj	79	Tábor	49.2991	14.7456	4
+391 31	Makov	Jihočeský kraj	79	Tábor	49.4586	14.5493	4
+391 31	Meziříčí	Jihočeský kraj	79	Tábor	49.4365	14.575	4
+391 37	Moraveč	Jihočeský kraj	79	Tábor	49.4833	14.6529	4
+391 43	Malenín	Jihočeský kraj	79	Tábor	49.525	14.8122	3
+391 43	Mladá Vožice	Jihočeský kraj	79	Tábor	49.5331	14.8086	4
+391 43	Malý Ježov	Jihočeský kraj	79	Tábor	49.5369	14.9089	4
+391 43	Mutice	Jihočeský kraj	79	Tábor	49.5322	14.7327	4
+391 43	Moraveč	Jihočeský kraj	79	Tábor	49.5717	14.7718	4
+391 43	Mostek	Jihočeský kraj	79	Tábor	49.5	14.8167	4
+391 55	Malešín	Jihočeský kraj	79	Tábor	49.455	14.9062	4
+391 55	Mašovice	Jihočeský kraj	79	Tábor	49.4463	14.8146	4
+391 56	Měšice	Jihočeský kraj	79	Tábor	49.4052	14.703	4
+391 75	Maršov	Jihočeský kraj	79	Tábor	49.3488	14.6313	4
+391 75	Malšice	Jihočeský kraj	79	Tábor	49.3639	14.5787	4
+391 81	Mažice	Jihočeský kraj	79	Tábor	49.2135	14.6128	4
+392 01	Mlýny	Jihočeský kraj	79	Tábor	49.3362	14.877	4
+392 01	Mokrá	Jihočeský kraj	79	Tábor	49.2557	14.6733	4
+392 01	Mezná	Jihočeský kraj	79	Tábor	49.2581	14.8007	4
+399 01	Modlíkov	Jihočeský kraj	79	Tábor	49.4893	14.4657	4
+399 01	Mozolov	Jihočeský kraj	79	Tábor	49.5068	14.4596	4
+393 01	Milotice	Kraj Vysočina	80	Pelhřimov	49.5	15.2833	4
+393 01	Milotičky	Kraj Vysočina	80	Pelhřimov	49.4825	15.1483	4
+393 01	Myslov	Kraj Vysočina	80	Pelhřimov	49.3943	15.1134	4
+393 01	Myslotín	Kraj Vysočina	80	Pelhřimov	49.4035	15.1988	4
+393 01	Mezná	Kraj Vysočina	80	Pelhřimov	49.347	15.2114	4
+393 01	Moraveč	Kraj Vysočina	80	Pelhřimov	49.4091	15.0769	4
+394 21	Mašovice	Kraj Vysočina	80	Pelhřimov	49.4957	15.128	4
+394 22	Mohelnice	Kraj Vysočina	80	Pelhřimov	49.5886	15.0348	4
+394 22	Martinice u Onšova	Kraj Vysočina	80	Pelhřimov	49.5798	15.1154	4
+394 43	Mladé Bříště	Kraj Vysočina	80	Pelhřimov	49.4915	15.3352	4
+394 70	Markvarec	Kraj Vysočina	80	Pelhřimov	49.3776	15.0903	4
+394 70	Mirotín	Kraj Vysočina	80	Pelhřimov	49.3081	14.9856	4
+394 70	Metánov	Kraj Vysočina	80	Pelhřimov	49.2947	15.1702	4
+394 92	Mnich	Kraj Vysočina	80	Pelhřimov	49.2984	14.9657	4
+395 01	Moudrov	Kraj Vysočina	80	Pelhřimov	49.3915	14.9723	4
+395 01	Malá Černá	Kraj Vysočina	80	Pelhřimov	49.5155	14.977	4
+395 01	Mezilesí	Kraj Vysočina	80	Pelhřimov	49.5409	14.9491	4
+396 01	Malý Budíkov	Kraj Vysočina	80	Pelhřimov	49.5919	15.3901	4
+396 01	Mysletín	Kraj Vysočina	80	Pelhřimov	49.4766	15.3682	4
+396 01	Miletín	Kraj Vysočina	80	Pelhřimov	49.5686	15.2493	4
+396 01	Močidla	Kraj Vysočina	80	Pelhřimov	49.538	15.295	4
+580 01	Mozerov	Kraj Vysočina	80	Havlíčkův Brod	49.5757	15.4407	4
+580 01	Mírovka	Kraj Vysočina	80	Havlíčkův Brod	49.5798	15.6179	4
+580 01	Michalovice	Kraj Vysočina	80	Havlíčkův Brod	49.5769	15.5243	4
+582 22	Macourov	Kraj Vysočina	80	Havlíčkův Brod	49.6215	15.7232	4
+582 22	Modlíkov	Kraj Vysočina	80	Havlíčkův Brod	49.6082	15.7703	4
+582 55	Mikulášov	Kraj Vysočina	80	Havlíčkův Brod	49.5088	15.4185	4
+582 76	Maleč	Kraj Vysočina	80	Havlíčkův Brod	49.772	15.6768	4
+582 82	Miřátky	Kraj Vysočina	80	Havlíčkův Brod	49.7419	15.5277	4
+582 91	Meziklasí	Kraj Vysočina	80	Havlíčkův Brod	49.6396	15.3535	4
+582 91	Mrzkovice	Kraj Vysočina	80	Havlíčkův Brod	49.6625	15.3721	4
+582 91	Malčín	Kraj Vysočina	80	Havlíčkův Brod	49.6886	15.4652	4
+583 01	Modletín	Kraj Vysočina	80	Havlíčkův Brod	49.7918	15.7126	4
+583 01	Marieves	Kraj Vysočina	80	Havlíčkův Brod	49.6925	15.7055	4
+583 01	Malochyně	Kraj Vysočina	80	Havlíčkův Brod	49.7096	15.748	4
+584 01	Mstislavice	Kraj Vysočina	80	Havlíčkův Brod	49.6604	15.3056	4
+586 01	Měšín	Kraj Vysočina	80	Jihlava	49.4373	15.657	4
+586 03	Malý Beranov	Kraj Vysočina	80	Jihlava	49.3965	15.6377	4
+588 05	Milíčov	Kraj Vysočina	80	Jihlava	49.3955	15.393	4
+588 05	Mirošov	Kraj Vysočina	80	Jihlava	49.3894	15.4634	4
+588 27	Meziříčko	Kraj Vysočina	80	Jihlava	49.3248	15.5577	4
+588 32	Malé	Kraj Vysočina	80	Jihlava	49.3306	15.7038	4
+588 54	Mrákotín	Kraj Vysočina	80	Jihlava	49.1895	15.3761	4
+588 56	Markvartice	Kraj Vysočina	80	Jihlava	49.1782	15.6171	4
+588 56	Myslůvka	Kraj Vysočina	80	Jihlava	49.1333	15.45	4
+588 56	Mysletice	Kraj Vysočina	80	Jihlava	49.1426	15.3894	4
+588 62	Mysliboř	Kraj Vysočina	80	Jihlava	49.2107	15.4806	4
+675 03	Mihoukovice	Kraj Vysočina	80	Třebíč	49.2704	16.028	4
+675 22	Markvartice	Kraj Vysočina	80	Třebíč	49.2009	15.7673	4
+675 22	Mikulovice	Kraj Vysočina	80	Třebíč	49.1617	15.8466	4
+675 22	Mastník	Kraj Vysočina	80	Třebíč	49.1802	15.8278	4
+675 26	Meziříčko	Kraj Vysočina	80	Třebíč	49.1093	15.6602	4
+675 31	Menhartice	Kraj Vysočina	80	Třebíč	48.99	15.5525	4
+675 32	Mladoňovice	Kraj Vysočina	80	Třebíč	49.0101	15.6436	4
+675 44	Martínkov	Kraj Vysočina	80	Třebíč	49.0967	15.7114	4
+675 60	Myslibořice	Kraj Vysočina	80	Třebíč	49.1029	15.9846	4
+675 75	Mohelno	Kraj Vysočina	80	Třebíč	49.1141	16.1902	4
+676 02	Moravské Budějovice	Kraj Vysočina	80	Třebíč	49.0521	15.8086	4
+569 94	Mrhov	Kraj Vysočina	80	Žďár nad Sázavou	49.4992	16.0742	3
+591 01	Mělkovice	Kraj Vysočina	80	Žďár nad Sázavou	49.5593	15.9844	4
+592 02	Moravské Křižánky	Kraj Vysočina	80	Žďár nad Sázavou	49.6794	16.0751	4
+592 02	Milovy	Kraj Vysočina	80	Žďár nad Sázavou	49.6672	16.094	4
+592 02	Moravská Svratka	Kraj Vysočina	80	Žďár nad Sázavou	49.6992	16.0222	4
+592 02	Moravská Cikánka	Kraj Vysočina	80	Žďár nad Sázavou	49.7075	16.0317	4
+592 03	Mrhov	Kraj Vysočina	80	Žďár nad Sázavou	49.6621	16.0936	3
+592 11	Malá Losenice	Kraj Vysočina	80	Žďár nad Sázavou	49.5999	15.7966	4
+592 12	Matějov	Kraj Vysočina	80	Žďár nad Sázavou	49.5286	15.863	4
+592 31	Maršovice	Kraj Vysočina	80	Žďár nad Sázavou	49.5803	16.0791	4
+592 42	Míchov	Kraj Vysočina	80	Žďár nad Sázavou	49.6057	16.1875	4
+592 51	Milasín	Kraj Vysočina	80	Žďár nad Sázavou	49.4662	16.2288	4
+592 53	Mitrov	Kraj Vysočina	80	Žďár nad Sázavou	49.4418	16.2187	4
+592 53	Meziboří	Kraj Vysočina	80	Žďár nad Sázavou	49.4104	16.2209	4
+592 53	Moravecké Janovice	Kraj Vysočina	80	Žďár nad Sázavou	49.4113	16.2452	4
+592 54	Moravec	Kraj Vysočina	80	Žďár nad Sázavou	49.4401	16.1433	4
+592 55	Mirošov	Kraj Vysočina	80	Žďár nad Sázavou	49.4656	16.1555	4
+592 61	Maňová	Kraj Vysočina	80	Žďár nad Sázavou	49.4992	16.0742	4
+592 62	Moravecké Pavlovice	Kraj Vysočina	80	Žďár nad Sázavou	49.4254	16.2563	4
+592 65	Malé Tresné	Kraj Vysočina	80	Žďár nad Sázavou	49.566	16.3688	4
+594 01	Mostiště	Kraj Vysočina	80	Žďár nad Sázavou	49.3788	16.0143	4
+594 01	Martinice	Kraj Vysočina	80	Žďár nad Sázavou	49.3717	16.0382	4
+594 42	Milíkov	Kraj Vysočina	80	Žďár nad Sázavou	49.4316	15.8795	4
+594 42	Měřín	Kraj Vysočina	80	Žďár nad Sázavou	49.3932	15.8838	4
+594 51	Milešín	Kraj Vysočina	80	Žďár nad Sázavou	49.3684	16.2016	4
+350 02	Mokřina	Karlovarský kraj	81	Cheb	50.08	12.5381	4
+350 02	Malá Šitboř	Karlovarský kraj	81	Cheb	50.0557	12.5318	4
+350 02	Mostov	Karlovarský kraj	81	Cheb	50.1133	12.4895	4
+350 02	Milhostov	Karlovarský kraj	81	Cheb	50.156	12.4532	4
+350 02	Mýtina	Karlovarský kraj	81	Cheb	50.0029	12.4442	4
+350 02	Milíkov	Karlovarský kraj	81	Cheb	50.0558	12.5476	4
+350 02	Mechová	Karlovarský kraj	81	Cheb	50.0827	12.4438	3
+351 01	Mýtinka	Karlovarský kraj	81	Cheb	50.1456	12.3038	4
+351 34	Mlýnek	Karlovarský kraj	81	Cheb	50.1896	12.4477	4
+352 01	Mokřiny	Karlovarský kraj	81	Cheb	50.208	12.2141	4
+353 01	Mariánské Lázně	Karlovarský kraj	81	Cheb	49.9646	12.7012	4
+353 01	Martinov	Karlovarský kraj	81	Cheb	49.9388	12.7508	4
+353 01	Milhostov	Karlovarský kraj	81	Cheb	49.9586	12.7589	4
+353 01	Mnichov	Karlovarský kraj	81	Cheb	50.0369	12.7869	4
+353 01	Malá Hleďsebe	Karlovarský kraj	81	Cheb	49.9469	12.6513	4
+357 35	Mírová	Karlovarský kraj	81	Karlovy Vary	50.2333	12.7667	4
+362 25	Mezirolí	Karlovarský kraj	81	Karlovy Vary	50.2724	12.8247	4
+362 34	Merklín	Karlovarský kraj	81	Karlovy Vary	50.3281	12.8635	4
+363 01	Mariánská	Karlovarský kraj	81	Karlovy Vary	50.3561	12.8952	4
+363 01	Mořičov	Karlovarský kraj	81	Karlovy Vary	50.2981	12.9861	4
+363 01	Maroltov	Karlovarský kraj	81	Karlovy Vary	50.3393	12.981	4
+363 01	Malý Hrzín	Karlovarský kraj	81	Karlovy Vary	50.3756	13.0744	4
+364 52	Močidlec	Karlovarský kraj	81	Karlovy Vary	50.0557	13.2247	4
+364 52	Mostec	Karlovarský kraj	81	Karlovy Vary	50.0737	13.1105	4
+364 53	Mokrá	Karlovarský kraj	81	Karlovy Vary	50.1231	13.2182	4
+364 61	Mrázov	Karlovarský kraj	81	Karlovy Vary	50.2184	12.9891	4
+364 64	Měchov	Karlovarský kraj	81	Karlovy Vary	50.0536	12.8775	4
+364 71	Mirotice	Karlovarský kraj	81	Karlovy Vary	50.1111	12.9982	4
+358 01	Mlýnská	Karlovarský kraj	81	Sokolov	50.2879	12.4827	4
+500 06	Moravské Předměstí	Královéhradecký kraj	82	Hradec Králové	50.1819	15.8539	3
+500 09	Malšovice	Královéhradecký kraj	82	Hradec Králové	50.2025	15.8551	4
+500 09	Malšova Lhota	Královéhradecký kraj	82	Hradec Králové	50.2084	15.8866	4
+500 11	Moravské Předměstí	Královéhradecký kraj	82	Hradec Králové	50.1819	15.8318	3
+500 12	Moravské Předměstí	Královéhradecký kraj	82	Hradec Králové	50.1819	15.8318	1
+503 03	Máslojedy	Královéhradecký kraj	82	Hradec Králové	50.2969	15.7588	4
+503 15	Mokrovousy	Královéhradecký kraj	82	Hradec Králové	50.275	15.6858	4
+503 15	Mžany	Královéhradecký kraj	82	Hradec Králové	50.2964	15.6758	4
+503 15	Myštěves	Královéhradecký kraj	82	Hradec Králové	50.2976	15.5574	4
+503 51	Michnovka	Královéhradecký kraj	82	Hradec Králové	50.1416	15.6103	4
+503 51	Mlékosrby	Královéhradecký kraj	82	Hradec Králové	50.1917	15.5015	4
+503 64	Měník	Královéhradecký kraj	82	Hradec Králové	50.2154	15.5282	4
+506 01	Malá Lhota	Královéhradecký kraj	82	Jičín	50.5067	15.1674	4
+506 01	Malechovice	Královéhradecký kraj	82	Jičín	50.4946	15.1907	4
+506 01	Meziluží	Královéhradecký kraj	82	Jičín	50.5118	15.1399	4
+506 01	Moravčice	Královéhradecký kraj	82	Jičín	50.4264	15.3796	4
+506 01	Milíčeves	Královéhradecký kraj	82	Jičín	50.3776	15.3937	4
+507 32	Mlýnec	Královéhradecký kraj	82	Jičín	50.3147	15.2264	4
+507 42	Markvartice	Královéhradecký kraj	82	Jičín	50.4308	15.1961	4
+507 43	Mrkvojedy	Královéhradecký kraj	82	Jičín	50.4243	15.1846	4
+507 45	Mladějov	Královéhradecký kraj	82	Jičín	50.4821	15.2326	4
+507 58	Mlázovice	Královéhradecký kraj	82	Jičín	50.4119	15.5216	4
+507 71	Miletín	Královéhradecký kraj	82	Jičín	50.4038	15.6823	4
+507 81	Mezihoří	Královéhradecký kraj	82	Jičín	50.4369	15.5453	3
+508 01	Milovice u Hořic	Královéhradecký kraj	82	Jičín	50.3283	15.6325	4
+547 01	Malé Poříčí	Královéhradecký kraj	82	Náchod	50.45	16.2	4
+549 23	Mezilesí	Královéhradecký kraj	82	Náchod	50.3561	16.217	4
+549 31	Maršov nad Metují	Královéhradecký kraj	82	Náchod	50.5301	16.1909	4
+549 31	Machovská Lhota	Královéhradecký kraj	82	Náchod	50.498	16.2917	4
+549 31	Malá Čermná	Královéhradecký kraj	82	Náchod	50.4474	16.2313	4
+549 41	Mstětín	Královéhradecký kraj	82	Náchod	50.4591	16.0648	4
+549 63	Machov	Královéhradecký kraj	82	Náchod	50.4993	16.2769	4
+549 73	Martínkovice	Královéhradecký kraj	82	Náchod	50.5475	16.342	4
+549 81	Meziměstí	Královéhradecký kraj	82	Náchod	50.6246	16.2421	4
+551 01	Městec	Královéhradecký kraj	82	Náchod	50.352	16.0534	4
+552 03	Malá Skalice	Královéhradecký kraj	82	Náchod	50.3982	16.0373	4
+552 04	Malá Bukovina	Královéhradecký kraj	82	Náchod	50.4201	15.9612	4
+552 04	Miskolezy	Královéhradecký kraj	82	Náchod	50.4086	15.9937	4
+552 05	Mečov	Královéhradecký kraj	82	Náchod	50.4647	16.0151	4
+552 05	Mezilečí	Královéhradecký kraj	82	Náchod	50.4534	15.9832	4
+517 25	Malá Čermná	Královéhradecký kraj	82	Rychnov nad Kněžnou	50.0762	16.1329	4
+517 54	Merklovice	Královéhradecký kraj	82	Rychnov nad Kněžnou	50.1094	16.304	4
+517 71	Mokré	Královéhradecký kraj	82	Rychnov nad Kněžnou	50.2592	16.0664	4
+517 71	Městec	Královéhradecký kraj	82	Rychnov nad Kněžnou	50.2451	16.0505	4
+518 01	Mělčany	Královéhradecký kraj	82	Rychnov nad Kněžnou	50.2757	16.1661	4
+518 01	Masty	Královéhradecký kraj	82	Rychnov nad Kněžnou	50.2508	16.2311	4
+542 23	Mladé Buky	Královéhradecký kraj	82	Trutnov	50.6064	15.8335	4
+542 32	Maršov u Úpice	Královéhradecký kraj	82	Trutnov	50.485	15.9794	4
+542 32	Markoušovice	Královéhradecký kraj	82	Trutnov	50.5604	16.0074	4
+542 34	Malé Svatoňovice	Královéhradecký kraj	82	Trutnov	50.5339	16.0498	4
+544 01	Miřejov	Královéhradecký kraj	82	Trutnov	50.3815	15.7571	4
+544 75	Mostek	Královéhradecký kraj	82	Trutnov	50.4862	15.6962	4
+471 11	Manušice	Liberecký kraj	83	Česká Lípa	50.7167	14.5088	4
+471 13	Mistrovice	Liberecký kraj	83	Česká Lípa	50.7578	14.4289	4
+471 24	Mimoň VI	Liberecký kraj	83	Česká Lípa	50.6435	14.7509	3
+471 24	Mimoň	Liberecký kraj	83	Česká Lípa	50.6587	14.7247	4
+471 25	Markvartice	Liberecký kraj	83	Česká Lípa	50.656	14.6239	4
+471 52	Maxov	Liberecký kraj	83	Česká Lípa	50.75	14.6	4
+471 56	Mařenice	Liberecký kraj	83	Česká Lípa	50.8074	14.6785	4
+471 56	Mařeničky	Liberecký kraj	83	Česká Lípa	50.7947	14.6718	4
+471 61	Maršovice	Liberecký kraj	83	Česká Lípa	50.5877	14.568	4
+466 04	Mšeno nad Nisou	Liberecký kraj	83	Jablonec nad Nisou	50.743	15.1694	4
+468 01	Maršovice	Liberecký kraj	83	Jablonec nad Nisou	50.6964	15.1985	4
+468 03	Milíře	Liberecký kraj	83	Jablonec nad Nisou	50.7113	15.1128	4
+468 22	Mukařov	Liberecký kraj	83	Jablonec nad Nisou	50.6676	15.1902	4
+468 22	Malá Skála	Liberecký kraj	83	Jablonec nad Nisou	50.6463	15.1954	4
+468 22	Malá Horka	Liberecký kraj	83	Jablonec nad Nisou	50.6412	15.2801	4
+468 22	Michovka	Liberecký kraj	83	Jablonec nad Nisou	50.6237	15.2076	4
+468 43	Mariánská Hora	Liberecký kraj	83	Jablonec nad Nisou	50.7693	15.281	4
+460 01	Machnín-Liberec XXXIII	Liberecký kraj	83	Liberec	50.7754	14.9592	3
+463 12	Minkovice	Liberecký kraj	83	Liberec	50.7211	15.0534	4
+463 31	Mlýnice	Liberecký kraj	83	Liberec	50.8452	15.0315	4
+463 31	Mníšek	Liberecký kraj	83	Liberec	50.8316	15.0563	4
+463 43	Modlibohov	Liberecký kraj	83	Liberec	50.6845	14.9819	4
+463 43	Malý Dub	Liberecký kraj	83	Liberec	50.6676	14.9836	4
+463 45	Močítka	Liberecký kraj	83	Liberec	50.6028	15.0486	3
+463 48	Malčice	Liberecký kraj	83	Liberec	50.63	14.9549	4
+464 01	Minkovice	Liberecký kraj	83	Liberec	50.9533	15.028	4
+511 01	Malý Rohozec	Liberecký kraj	83	Semily	50.6108	15.1465	4
+511 01	Mírová pod Kozákovem	Liberecký kraj	83	Semily	50.5921	15.2012	4
+511 01	Mokrý	Liberecký kraj	83	Semily	50.5657	15.1944	3
+511 01	Mladostov	Liberecký kraj	83	Semily	50.5417	15.1459	4
+511 01	Modřišice	Liberecký kraj	83	Semily	50.5741	15.1193	4
+511 01	Mašov	Liberecký kraj	83	Semily	50.5733	15.1506	4
+511 01	Mokřiny	Liberecký kraj	83	Semily	50.5657	15.1944	3
+512 04	Mříčná	Liberecký kraj	83	Semily	50.6007	15.4688	4
+512 32	Martinice v Krkonoších	Liberecký kraj	83	Semily	50.5808	15.5337	4
+512 46	Mýtiny	Liberecký kraj	83	Semily	50.7712	15.4346	3
+512 51	Morcinov	Liberecký kraj	83	Semily	50.5205	15.3405	4
+514 01	Mrklov	Liberecký kraj	83	Semily	50.6457	15.5587	4
+798 02	Mostkovice	Olomoucký kraj	84	Prostějov	49.4721	17.0521	4
+798 05	Myslejovice	Olomoucký kraj	84	Prostějov	49.4064	17.0276	4
+798 28	Mořice	Olomoucký kraj	84	Prostějov	49.3305	17.1969	4
+798 44	Maleny	Olomoucký kraj	84	Prostějov	49.5515	16.9175	4
+798 49	Malé Hradisko	Olomoucký kraj	84	Prostějov	49.4933	16.8766	4
+798 55	Milkov	Olomoucký kraj	84	Prostějov	49.6566	16.879	4
+751 03	Majetín	Olomoucký kraj	84	Olomouc	49.4981	17.3331	4
+783 06	Město Libavá	Olomoucký kraj	84	Olomouc	49.7216	17.5201	4
+783 13	Moravská Huzová	Olomoucký kraj	84	Olomouc	49.6942	17.2443	4
+783 21	Mladeč	Olomoucký kraj	84	Olomouc	49.7058	17.0195	4
+783 21	Myslechovice	Olomoucký kraj	84	Olomouc	49.6754	17.0398	4
+783 21	Měník	Olomoucký kraj	84	Olomouc	49.7108	16.9835	4
+783 24	Měrotín	Olomoucký kraj	84	Olomouc	49.6925	17.0017	4
+783 32	Mezice	Olomoucký kraj	84	Olomouc	49.6615	17.1196	4
+783 65	Mariánské Údolí	Olomoucký kraj	84	Olomouc	49.6176	17.3977	3
+783 65	Mrsklesy	Olomoucký kraj	84	Olomouc	49.6026	17.4015	4
+783 91	Medlov	Olomoucký kraj	84	Olomouc	49.7875	17.0626	4
+785 01	Mladějovice	Olomoucký kraj	84	Olomouc	49.7524	17.2314	4
+793 51	Mutkov	Olomoucký kraj	84	Olomouc	49.8019	17.2847	4
+752 01	Měrovice nad Hanou	Olomoucký kraj	84	Přerov	49.3416	17.2458	4
+753 53	Malhotice	Olomoucký kraj	84	Přerov	49.49	17.7642	4
+753 61	Milenov	Olomoucký kraj	84	Přerov	49.5626	17.667	4
+753 67	Milotice nad Bečvou	Olomoucký kraj	84	Přerov	49.5365	17.8398	4
+788 01	Mostkov	Olomoucký kraj	84	Šumperk	49.8823	17.1268	4
+788 03	Mladoňov	Olomoucký kraj	84	Šumperk	49.9221	17.0846	4
+788 15	Maršíkov	Olomoucký kraj	84	Šumperk	50.0367	17.071	4
+788 33	Malá Morava	Olomoucký kraj	84	Šumperk	50.0965	16.8274	4
+789 01	Maletín	Olomoucký kraj	84	Šumperk	49.871	16.8543	3
+789 01	Mírov	Olomoucký kraj	84	Šumperk	49.7981	16.8475	4
+789 82	Mitrovice	Olomoucký kraj	84	Šumperk	49.7412	16.9807	4
+789 82	Moravičany	Olomoucký kraj	84	Šumperk	49.7569	16.9604	4
+789 85	Mohelnice	Olomoucký kraj	84	Šumperk	49.777	16.9195	4
+790 69	Městys Bílá Voda	Olomoucký kraj	84	Jeseník	50.4419	16.9157	4
+790 84	Mikulovice	Olomoucký kraj	84	Jeseník	50.2985	17.3216	4
+792 01	Moravský Kočov	Moravskoslezský kraj	85	Bruntál	49.9558	17.4412	4
+792 01	Mezina	Moravskoslezský kraj	85	Bruntál	49.9585	17.4771	4
+792 01	Moravskoslezský Kočov	Moravskoslezský kraj	85	Bruntál	49.9785	17.4627	3
+792 01	Milotice nad Opavou	Moravskoslezský kraj	85	Bruntál	49.9785	17.4627	3
+793 05	Moravský Beroun	Moravskoslezský kraj	85	Bruntál	50.0417	17.4604	4
+793 26	Mnichov	Moravskoslezský kraj	85	Bruntál	50.1439	17.3782	4
+793 36	Malá Morávka	Moravskoslezský kraj	85	Bruntál	50.0152	17.3148	4
+793 44	Mirotínek	Moravskoslezský kraj	85	Bruntál	49.8831	17.1598	4
+793 68	Májůvka	Moravskoslezský kraj	85	Bruntál	49.85	17.55	4
+793 95	Město Albrechtice	Moravskoslezský kraj	85	Bruntál	50.1629	17.5748	4
+793 97	Matějovice	Moravskoslezský kraj	85	Bruntál	50.235	17.7517	4
+795 01	Malá Štáhle	Moravskoslezský kraj	85	Bruntál	49.9514	17.3415	4
+738 01	Místek	Moravskoslezský kraj	85	Frýdek-Místek	49.6667	18.3333	4
+739 04	Morávka	Moravskoslezský kraj	85	Frýdek-Místek	49.5961	18.5247	4
+739 11	Malenovice	Moravskoslezský kraj	85	Frýdek-Místek	49.5796	18.4103	4
+739 41	Myslík	Moravskoslezský kraj	85	Frýdek-Místek	49.6169	18.2695	4
+739 47	Měrkovice	Moravskoslezský kraj	85	Frýdek-Místek	49.6011	18.2407	4
+739 49	Metylovice	Moravskoslezský kraj	85	Frýdek-Místek	49.6067	18.3391	4
+739 81	Milíkov	Moravskoslezský kraj	85	Frýdek-Místek	49.5857	18.7194	4
+739 98	Mosty u Jablunkova	Moravskoslezský kraj	85	Frýdek-Místek	49.5274	18.7542	4
+734 01	Mizerov	Moravskoslezský kraj	85	Karviná	49.8572	18.5604	4
+735 62	Mosty	Moravskoslezský kraj	85	Karviná	49.7513	18.5917	4
+735 62	Mistřovice	Moravskoslezský kraj	85	Karviná	49.7476	18.58	4
+742 21	Mniší	Moravskoslezský kraj	85	Nový Jičín	49.6012	18.1994	4
+742 35	Mankovice	Moravskoslezský kraj	85	Nový Jičín	49.6375	17.8801	4
+742 51	Mošnov	Moravskoslezský kraj	85	Nový Jičín	49.689	18.1325	4
+742 72	Mořkov	Moravskoslezský kraj	85	Nový Jičín	49.5368	18.0597	4
+746 01	Milostovice	Moravskoslezský kraj	85	Opava	49.8929	17.8873	3
+747 05	Malé Hoštice	Moravskoslezský kraj	85	Opava	49.9396	17.945	4
+747 14	Markvartovice	Moravskoslezský kraj	85	Opava	49.906	18.236	4
+747 54	Mladecko	Moravskoslezský kraj	85	Opava	49.8982	17.7082	4
+747 62	Mokré Lazce	Moravskoslezský kraj	85	Opava	49.9046	18.0295	4
+747 75	Malé Heraltice	Moravskoslezský kraj	85	Opava	49.9819	17.6868	4
+747 84	Mikolajice	Moravskoslezský kraj	85	Opava	49.8772	17.7933	4
+747 84	Melč	Moravskoslezský kraj	85	Opava	49.8499	17.7578	4
+747 84	Moravice	Moravskoslezský kraj	85	Opava	49.8578	17.7201	4
+702 00	Moravská Ostrava	Moravskoslezský kraj	85	Ostrava-město	49.8425	18.2673	4
+709 00	Mariánské Hory	Moravskoslezský kraj	85	Ostrava-město	49.8324	18.2541	4
+712 00	Muglinov	Moravskoslezský kraj	85	Ostrava-město	49.8587	18.3063	4
+715 00	Michálkovice	Moravskoslezský kraj	85	Ostrava-město	49.8452	18.3621	4
+723 00	Martinov	Moravskoslezský kraj	85	Ostrava-město	49.8567	18.1784	4
+538 02	Morašice	Pardubický kraj	86	Chrudim	49.9347	15.709	4
+538 03	Míčov	Pardubický kraj	86	Chrudim	49.904	15.6048	4
+538 03	Míčov-Sušice	Pardubický kraj	86	Chrudim	49.9226	15.6533	3
+538 21	Mladoňovice	Pardubický kraj	86	Chrudim	49.8871	15.7235	4
+538 21	Mýtka	Pardubický kraj	86	Chrudim	49.9053	15.7382	4
+538 31	Medlešice	Pardubický kraj	86	Chrudim	49.9794	15.7714	4
+538 43	Moravany	Pardubický kraj	86	Chrudim	49.846	15.5431	4
+538 43	Mladotice	Pardubický kraj	86	Chrudim	49.8676	15.5465	4
+538 51	Mezihoří	Pardubický kraj	86	Chrudim	49.8744	15.9159	4
+538 54	Mravín	Pardubický kraj	86	Chrudim	49.9427	16.0562	4
+538 63	Městec	Pardubický kraj	86	Chrudim	49.9744	16.0076	4
+538 63	Mentour	Pardubický kraj	86	Chrudim	49.9504	16.0328	4
+538 64	Martinice	Pardubický kraj	86	Chrudim	49.9281	16.0234	4
+539 01	Mrákotín	Pardubický kraj	86	Chrudim	49.8146	15.9567	4
+539 01	Milesimov	Pardubický kraj	86	Chrudim	49.7512	15.8459	4
+539 01	Medkovy Kopce	Pardubický kraj	86	Chrudim	49.7769	15.9404	4
+539 01	Možděnice	Pardubický kraj	86	Chrudim	49.7667	15.7963	4
+539 44	Miřetín	Pardubický kraj	86	Chrudim	49.8072	16.052	4
+539 44	Martinice	Pardubický kraj	86	Chrudim	49.7799	16.103	4
+539 44	Mokrá Lhota	Pardubický kraj	86	Chrudim	49.8581	15.8513	4
+539 55	Miřetice	Pardubický kraj	86	Chrudim	49.8413	15.8847	4
+539 73	Malinné	Pardubický kraj	86	Chrudim	49.825	15.9703	4
+539 73	Mokrýšov	Pardubický kraj	86	Chrudim	49.83	15.9375	4
+530 02	Moravanský	Pardubický kraj	86	Pardubice	50.0122	15.9185	4
+530 02	Mikulovice	Pardubický kraj	86	Pardubice	49.9894	15.7754	4
+530 02	Malolánské	Pardubický kraj	86	Pardubice	50.0096	15.8269	3
+530 02	Mnětice	Pardubický kraj	86	Pardubice	50.0138	15.835	4
+533 16	Malé Výkleky	Pardubický kraj	86	Pardubice	50.1193	15.5385	4
+533 72	Moravany	Pardubický kraj	86	Pardubice	50.001	15.9407	4
+535 01	Morašice	Pardubický kraj	86	Pardubice	50.0019	15.486	4
+535 01	Mělice	Pardubický kraj	86	Pardubice	50.0365	15.619	4
+535 01	Mokošín	Pardubický kraj	86	Pardubice	50.0148	15.5719	4
+568 02	Mikuleč	Pardubický kraj	86	Svitavy	49.8058	16.4225	4
+569 04	Moravská Chrastová	Pardubický kraj	86	Svitavy	49.6217	16.5268	4
+569 35	Mladějov na Moravě	Pardubický kraj	86	Svitavy	49.8259	16.5999	4
+569 41	Městečko Trnávka	Pardubický kraj	86	Svitavy	49.7093	16.7274	4
+569 51	Morašice	Pardubický kraj	86	Svitavy	49.8677	16.2336	4
+569 92	Manova Lhota	Pardubický kraj	86	Svitavy	49.638	16.4008	4
+570 01	Mladočov	Pardubický kraj	86	Svitavy	49.8069	16.199	4
+570 01	Makov	Pardubický kraj	86	Svitavy	49.855	16.1911	4
+570 01	Mendryka	Pardubický kraj	86	Svitavy	49.8344	16.4073	4
+571 01	Malíkov	Pardubický kraj	86	Svitavy	49.7309	16.6952	4
+571 01	Moravská Třebová-Město	Pardubický kraj	86	Svitavy	49.7465	16.7194	3
+571 01	Moravská Třebová (Předměstí)	Pardubický kraj	86	Svitavy	49.7465	16.7194	3
+571 01	Mezihoří	Pardubický kraj	86	Svitavy	49.7062	16.7425	4
+572 01	Modřec	Pardubický kraj	86	Svitavy	49.6863	16.3049	4
+561 64	Mistrovice	Pardubický kraj	86	Ústí nad Orlicí	50.0237	16.5715	4
+561 67	Mladkov	Pardubický kraj	86	Ústí nad Orlicí	50.0969	16.6269	4
+561 69	Mlýnický Dvůr	Pardubický kraj	86	Ústí nad Orlicí	50	16.75	4
+561 69	Mlýnice	Pardubický kraj	86	Ústí nad Orlicí	50.0126	16.7442	4
+561 69	Moravský Karlov	Pardubický kraj	86	Ústí nad Orlicí	50.0282	16.7769	4
+562 01	Malá Skrovnice	Pardubický kraj	86	Ústí nad Orlicí	50.0383	16.309	4
+563 01	Mezilesí	Pardubický kraj	86	Ústí nad Orlicí	49.9333	16.6833	4
+565 01	Mostek	Pardubický kraj	86	Ústí nad Orlicí	50.0094	16.265	4
+344 01	Mlýneček	Plzeňský kraj	87	Domažlice	49.373	12.9547	4
+344 01	Milavče	Plzeňský kraj	87	Domažlice	49.467	12.9807	4
+344 01	Maxov	Plzeňský kraj	87	Domažlice	49.3535	12.9302	4
+345 01	Mrákov	Plzeňský kraj	87	Domažlice	49.4031	12.9512	4
+345 06	Modlín	Plzeňský kraj	87	Domažlice	49.3819	13.0644	3
+345 06	Mezholezy	Plzeňský kraj	87	Domažlice	49.4115	13.1044	4
+345 21	Meclov	Plzeňský kraj	87	Domažlice	49.5056	12.8808	4
+345 22	Mnichov	Plzeňský kraj	87	Domažlice	49.4967	12.7644	4
+345 25	Mělnice	Plzeňský kraj	87	Domažlice	49.5935	12.8138	4
+345 25	Mírkovice	Plzeňský kraj	87	Domažlice	49.5795	12.7933	4
+345 25	Mutěnín	Plzeňský kraj	87	Domažlice	49.5447	12.7446	4
+345 35	Mlýnec	Plzeňský kraj	87	Domažlice	49.4609	12.803	4
+345 61	Močerady	Plzeňský kraj	87	Domažlice	49.5038	13.0917	4
+345 61	Mimov	Plzeňský kraj	87	Domažlice	49.5015	13.0585	4
+345 61	Malý Malahov	Plzeňský kraj	87	Domažlice	49.5697	13.0047	4
+346 01	Mrchojedy	Plzeňský kraj	87	Domažlice	49.4934	12.957	4
+346 01	Medná	Plzeňský kraj	87	Domažlice	49.5366	12.851	4
+346 01	Mračnice	Plzeňský kraj	87	Domažlice	49.4987	12.9004	4
+346 01	Mířkov	Plzeňský kraj	87	Domažlice	49.5894	12.8808	4
+346 01	Mezholezy (dříve okres Horšovský Týn)	Plzeňský kraj	87	Domažlice	49.5419	12.9303	3
+346 01	Mezholezy	Plzeňský kraj	87	Domažlice	49.6242	12.9048	4
+346 01	Mašovice	Plzeňský kraj	87	Domažlice	49.5145	12.8979	4
+346 01	Malé Předměstí	Plzeňský kraj	87	Domažlice	49.5419	12.9303	3
+346 01	Malonice	Plzeňský kraj	87	Domažlice	49.4898	13.0191	4
+334 01	Mstice	Plzeňský kraj	87	Klatovy	49.5327	13.2802	4
+339 01	Malá Víska	Plzeňský kraj	87	Klatovy	49.3524	13.2973	4
+339 01	Makov	Plzeňský kraj	87	Klatovy	49.4488	13.3908	4
+339 01	Malechov	Plzeňský kraj	87	Klatovy	49.4556	13.2578	4
+339 01	Mlýnec	Plzeňský kraj	87	Klatovy	49.4127	13.1624	4
+339 01	Mlýnské Struhadlo	Plzeňský kraj	87	Klatovy	49.4315	13.47	4
+339 01	Mochtín	Plzeňský kraj	87	Klatovy	49.3604	13.3569	4
+339 01	Myslovice	Plzeňský kraj	87	Klatovy	49.4068	13.387	4
+339 01	Mlynářovice	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+339 01	Makalovy	Plzeňský kraj	87	Klatovy	49.3765	13.3053	3
+339 01	Měcholupy	Plzeňský kraj	87	Klatovy	49.4422	13.3747	4
+340 12	Měčín	Plzeňský kraj	87	Klatovy	49.4801	13.4029	4
+340 12	Mezihoří	Plzeňský kraj	87	Klatovy	49.4884	13.2546	4
+340 21	Mladotice	Plzeňský kraj	87	Klatovy	49.273	13.4106	3
+340 21	Miletice	Plzeňský kraj	87	Klatovy	49.356	13.1662	4
+340 22	Milence	Plzeňský kraj	87	Klatovy	49.2748	13.1592	4
+340 22	Městiště	Plzeňský kraj	87	Klatovy	49.2457	13.2375	4
+340 22	Matějovice	Plzeňský kraj	87	Klatovy	49.2598	13.1769	4
+341 01	Milčice	Plzeňský kraj	87	Klatovy	49.4086	13.6049	4
+341 01	Myslív	Plzeňský kraj	87	Klatovy	49.4142	13.5724	4
+341 01	Malé Hydčice	Plzeňský kraj	87	Klatovy	49.3026	13.6624	4
+341 01	Miřenice	Plzeňský kraj	87	Klatovy	49.3093	13.5564	4
+341 01	Malý Bor	Plzeňský kraj	87	Klatovy	49.3305	13.6523	4
+341 01	Maňovice	Plzeňský kraj	87	Klatovy	49.393	13.6538	4
+341 42	Malonice	Plzeňský kraj	87	Klatovy	49.2889	13.3784	4
+341 42	Mlázovy	Plzeňský kraj	87	Klatovy	49.3138	13.4086	4
+341 42	Milínov	Plzeňský kraj	87	Klatovy	49.2418	13.388	4
+341 42	Mladice	Plzeňský kraj	87	Klatovy	49.3306	13.4957	4
+341 92	Malý Kozí Hřbet	Plzeňský kraj	87	Klatovy	49.1117	13.5341	3
+341 92	Modrava	Plzeňský kraj	87	Klatovy	49.0241	13.4993	4
+342 01	Malý Radkov	Plzeňský kraj	87	Klatovy	49.1453	13.4821	4
+342 01	Mochov	Plzeňský kraj	87	Klatovy	49.1876	13.3934	4
+342 01	Milčice	Plzeňský kraj	87	Klatovy	49.273	13.4106	4
+342 01	Maršovice	Plzeňský kraj	87	Klatovy	49.2165	13.5526	3
+342 01	Mokrosuky	Plzeňský kraj	87	Klatovy	49.2754	13.4548	4
+342 01	Maleč	Plzeňský kraj	87	Klatovy	49.1737	13.6768	4
+342 01	Mačice	Plzeňský kraj	87	Klatovy	49.2258	13.6778	4
+332 01	Mokrouše	Plzeňský kraj	87	Plzeň-jih	49.5648	13.4558	4
+332 04	Milínov	Plzeňský kraj	87	Plzeň-jih	49.6431	13.5659	4
+333 01	Mířovice	Plzeňský kraj	87	Plzeň-jih	49.6552	13.0822	4
+333 01	Mantov	Plzeňský kraj	87	Plzeň-jih	49.6484	13.2095	4
+334 52	Merklín	Plzeňský kraj	87	Plzeň-jih	49.5604	13.1979	4
+335 01	Maňovice	Plzeňský kraj	87	Plzeň-jih	49.4533	13.5985	4
+335 01	Mileč	Plzeňský kraj	87	Plzeň-jih	49.4695	13.6044	4
+335 01	Mladý Smolivec	Plzeňský kraj	87	Plzeň-jih	49.5063	13.7353	4
+335 01	Měrčín	Plzeňský kraj	87	Plzeň-jih	49.5199	13.6832	4
+335 01	Mohelnice	Plzeňský kraj	87	Plzeň-jih	49.4808	13.6417	4
+335 51	Měcholupy	Plzeňský kraj	87	Plzeň-jih	49.5195	13.5326	4
+335 63	Mítov	Plzeňský kraj	87	Plzeň-jih	49.5922	13.6685	4
+335 63	Míšov	Plzeňský kraj	87	Plzeň-jih	49.6197	13.7283	4
+336 01	Myť	Plzeňský kraj	87	Plzeň-jih	49.5518	13.5723	4
+340 12	Malinec	Plzeňský kraj	87	Plzeň-jih	49.4856	13.3735	4
+340 12	Mečkov	Plzeňský kraj	87	Plzeň-jih	49.4823	13.364	4
+330 23	Myslinka	Plzeňský kraj	87	Plzeň-sever	49.748	13.219	4
+330 33	Město Touškov	Plzeňský kraj	87	Plzeň-sever	49.7759	13.2511	4
+330 33	Malesice	Plzeňský kraj	87	Plzeň-sever	49.8962	13.284	4
+330 35	Mostice	Plzeňský kraj	87	Plzeň-sever	49.8772	13.2179	4
+330 36	Málkovice	Plzeňský kraj	87	Plzeň-sever	49.8545	13.1115	4
+331 41	Mladotice	Plzeňský kraj	87	Plzeň-sever	49.9852	13.3644	4
+331 41	Mariánský Týnec	Plzeňský kraj	87	Plzeň-sever	49.9859	13.465	4
+331 52	Mrtník	Plzeňský kraj	87	Plzeň-sever	49.8954	13.3122	4
+331 62	Manětín	Plzeňský kraj	87	Plzeň-sever	49.9918	13.2332	4
+331 62	Mezí	Plzeňský kraj	87	Plzeň-sever	50.0052	13.1585	4
+349 52	Mydlovary	Plzeňský kraj	87	Plzeň-sever	49.8483	13.0397	4
+337 01	Medový Újezd	Plzeňský kraj	87	Rokycany	49.7738	13.7191	4
+338 05	Mýto	Plzeňský kraj	87	Rokycany	49.789	13.7346	4
+338 08	Mlečice	Plzeňský kraj	87	Rokycany	49.9203	13.696	4
+338 28	Mostiště	Plzeňský kraj	87	Rokycany	49.8761	13.6306	4
+338 43	Mešno	Plzeňský kraj	87	Rokycany	49.6558	13.6219	4
+338 43	Mirošov	Plzeňský kraj	87	Rokycany	49.6878	13.6581	4
+338 43	Myť	Plzeňský kraj	87	Rokycany	49.6774	13.6748	4
+347 01	Mýto	Plzeňský kraj	87	Tachov	49.7941	12.5785	4
+347 01	Milíře	Plzeňský kraj	87	Tachov	49.7963	12.5504	4
+347 01	Malý Rapotín	Plzeňský kraj	87	Tachov	49.7858	12.6564	4
+348 01	Maršovy Chody	Plzeňský kraj	87	Tachov	49.7532	12.6489	4
+348 01	Mchov	Plzeňský kraj	87	Tachov	49.7242	12.7172	4
+348 02	Muckov	Plzeňský kraj	87	Tachov	49.6915	12.7394	4
+348 02	Málkovice	Plzeňský kraj	87	Tachov	49.7424	12.8374	4
+348 02	Malovice	Plzeňský kraj	87	Tachov	49.7381	12.8183	4
+348 06	Milíře	Plzeňský kraj	87	Tachov	49.6652	12.6196	4
+348 06	Málkov	Plzeňský kraj	87	Tachov	49.6479	12.6796	4
+348 06	Malé Dvorce	Plzeňský kraj	87	Tachov	49.6574	12.7204	4
+348 06	Mlýnec	Plzeňský kraj	87	Tachov	49.7004	12.7009	4
+348 15	Michalovy Hory	Plzeňský kraj	87	Tachov	49.8975	12.7824	4
+349 01	Malovice	Plzeňský kraj	87	Tachov	49.79	13.0577	4
+349 01	Milevo	Plzeňský kraj	87	Tachov	49.6821	12.9565	4
+349 01	Milíkov	Plzeňský kraj	87	Tachov	49.7507	12.9347	4
+256 01	Mezihoří	Středočeský kraj	88	Benešov	49.8355	14.7329	4
+256 01	Mariánovice	Středočeský kraj	88	Benešov	49.7903	14.7377	3
+256 01	Myslíč	Středočeský kraj	88	Benešov	49.767	14.7245	4
+257 01	Mokliny	Středočeský kraj	88	Benešov	49.7111	14.7671	3
+257 01	Miroslav	Středočeský kraj	88	Benešov	49.7045	14.7174	4
+257 01	Milovanice	Středočeský kraj	88	Benešov	49.7145	14.7923	4
+257 01	Městečko	Středočeský kraj	88	Benešov	49.7305	14.8181	4
+257 01	Mladovice	Středočeský kraj	88	Benešov	49.7092	14.7577	4
+257 21	Mrač	Středočeský kraj	88	Benešov	49.8297	14.6905	4
+257 22	Mačovice	Středočeský kraj	88	Benešov	49.8488	14.7786	4
+257 22	Městečko	Středočeský kraj	88	Benešov	49.7305	14.8181	4
+257 24	Mžižovice	Středočeský kraj	88	Benešov	49.8344	14.8214	4
+257 26	Moravsko	Středočeský kraj	88	Benešov	49.7709	14.85	4
+257 26	Měchnov	Středočeský kraj	88	Benešov	49.7956	14.8995	4
+257 44	Maskovice	Středočeský kraj	88	Benešov	49.8247	14.5008	4
+257 44	Měřín	Středočeský kraj	88	Benešov	49.7893	14.4307	4
+257 51	Mlýny	Středočeský kraj	88	Benešov	49.7169	14.7767	4
+257 51	Mokrá Lhota	Středočeský kraj	88	Benešov	49.7489	14.6912	4
+257 53	Mrvice	Středočeský kraj	88	Benešov	49.6814	14.5585	4
+257 53	Minartice	Středočeský kraj	88	Benešov	49.6681	14.5353	4
+257 53	Manělovice	Středočeský kraj	88	Benešov	49.6909	14.5841	4
+257 55	Maršovice	Středočeský kraj	88	Benešov	49.7136	14.5645	4
+257 56	Mstětice	Středočeský kraj	88	Benešov	49.7333	14.7167	4
+257 56	Mlékovice	Středočeský kraj	88	Benešov	49.776	14.5153	4
+257 65	Malá Paseka	Středočeský kraj	88	Benešov	49.6043	15.0577	4
+257 65	Mnichovice	Středočeský kraj	88	Benešov	49.6686	15.0396	4
+257 65	Miřetice	Středočeský kraj	88	Benešov	49.6589	14.9765	4
+257 68	Martinice u Dolních Kralovic	Středočeský kraj	88	Benešov	49.6401	15.2042	4
+257 86	Mitrovice	Středočeský kraj	88	Benešov	49.5371	14.6712	4
+257 86	Malovice	Středočeský kraj	88	Benešov	49.5733	14.7137	4
+257 86	Mezno	Středočeský kraj	88	Benešov	49.5345	14.6449	4
+257 86	Miličín	Středočeský kraj	88	Benešov	49.5707	14.6614	4
+257 89	Mrákotice	Středočeský kraj	88	Benešov	49.7169	14.7767	4
+257 91	Moninec	Středočeský kraj	88	Benešov	49.7169	14.7767	3
+257 91	Matějov	Středočeský kraj	88	Benešov	49.7169	14.7767	3
+257 91	Měšetice	Středočeský kraj	88	Benešov	49.7169	14.7767	4
+257 91	Malkovice	Středočeský kraj	88	Benešov	49.7169	14.7767	3
+257 91	Monín	Středočeský kraj	88	Benešov	49.7169	14.7767	4
+257 91	Milhostice	Středočeský kraj	88	Benešov	49.5496	14.6123	4
+257 91	Myslkov	Středočeský kraj	88	Benešov	49.7169	14.7767	4
+258 01	Malovidy	Středočeský kraj	88	Benešov	49.6667	14.9667	4
+259 01	Mokřany	Středočeský kraj	88	Benešov	49.7169	14.7767	4
+259 01	Mladoušov	Středočeský kraj	88	Benešov	49.6563	14.6384	4
+259 01	Mysletice	Středočeský kraj	88	Benešov	49.6225	14.6651	4
+259 01	Martinice	Středočeský kraj	88	Benešov	49.6327	14.5781	4
+266 01	Malé Přílepy	Středočeský kraj	88	Beroun	50.0122	14.1156	4
+267 01	Málkov	Středočeský kraj	88	Beroun	49.8882	14.0235	4
+267 17	Mořina	Středočeský kraj	88	Beroun	49.9528	14.2086	4
+267 18	Mezouň	Středočeský kraj	88	Beroun	50.0043	14.2142	4
+267 18	Mořinka	Středočeský kraj	88	Beroun	49.939	14.2372	4
+267 24	Malý Chlumec	Středočeský kraj	88	Beroun	49.8208	14.0865	4
+267 27	Měňany	Středočeský kraj	88	Beroun	49.91	14.1177	4
+267 62	Malá Víska	Středočeský kraj	88	Beroun	49.776	13.8755	4
+267 62	Mrtník	Středočeský kraj	88	Beroun	49.7993	13.8724	4
+273 24	Malá Bučina	Středočeský kraj	88	Kladno	50.2566	14.2523	4
+273 24	Miletice	Středočeský kraj	88	Kladno	50.2002	14.0826	3
+273 29	Mozolín	Středočeský kraj	88	Kladno	50.1955	14.2288	3
+273 51	Malé Přítočno	Středočeský kraj	88	Kladno	50.1077	14.1356	4
+273 51	Malé Kyšice	Středočeský kraj	88	Kladno	50.0611	14.0903	4
+273 54	Makotřasy	Středočeský kraj	88	Kladno	50.1445	14.2147	4
+273 77	Malíkovice	Středočeský kraj	88	Kladno	50.2114	13.9825	4
+280 02	Miškovice	Středočeský kraj	88	Kolín	50.0351	15.0845	4
+281 44	Mančice	Středočeský kraj	88	Kolín	49.9833	15.0933	4
+281 44	Mlékovice	Středočeský kraj	88	Kolín	49.9814	15.027	4
+281 63	Molitorov	Středočeský kraj	88	Kolín	49.9952	14.9603	4
+281 63	Malotice	Středočeský kraj	88	Kolín	49.9652	14.9776	4
+281 63	Močedník	Středočeský kraj	88	Kolín	50.0187	14.9106	4
+282 01	Mrzky	Středočeský kraj	88	Kolín	50.0446	14.81	4
+282 01	Masojedy	Středočeský kraj	88	Kolín	50.026	14.7779	4
+284 01	Maxovna	Středočeský kraj	88	Kutná Hora	49.8936	15.2228	4
+284 01	Mezholezy	Středočeský kraj	88	Kutná Hora	49.9377	15.192	4
+284 01	Malenovice	Středočeský kraj	88	Kutná Hora	49.9451	15.1338	4
+284 01	Malá Skalice	Středočeský kraj	88	Kutná Hora	49.8195	15.1566	4
+285 01	Miskovice	Středočeský kraj	88	Kutná Hora	49.9461	15.2047	4
+285 04	Miletice	Středočeský kraj	88	Kutná Hora	49.8746	15.1581	4
+285 04	Malejovice	Středočeský kraj	88	Kutná Hora	49.8471	15.0365	4
+285 04	Mitrov	Středočeský kraj	88	Kutná Hora	49.855	15.0487	4
+285 04	Mančice	Středočeský kraj	88	Kutná Hora	49.8975	15.0909	4
+285 04	Miletín	Středočeský kraj	88	Kutná Hora	49.916	15.1276	4
+285 06	Malovidy	Středočeský kraj	88	Kutná Hora	49.8303	14.9448	4
+285 06	Mirošovice	Středočeský kraj	88	Kutná Hora	49.8556	15.0097	4
+285 06	Mělník	Středočeský kraj	88	Kutná Hora	49.9	14.9167	4
+285 06	Mrchojedy	Středočeský kraj	88	Kutná Hora	49.8658	14.9407	4
+285 06	Makolusky	Středočeský kraj	88	Kutná Hora	49.8397	15.0105	4
+285 22	Milošovice	Středočeský kraj	88	Kutná Hora	49.7159	15.1581	4
+285 22	Machovice	Středočeský kraj	88	Kutná Hora	49.7543	15.1982	4
+285 22	Měchonice	Středočeský kraj	88	Kutná Hora	49.7446	15.1574	4
+285 22	Milotice	Středočeský kraj	88	Kutná Hora	49.8171	15.1039	4
+285 22	Milanovice	Středočeský kraj	88	Kutná Hora	49.7593	15.1904	4
+285 22	Morány	Středočeský kraj	88	Kutná Hora	49.816	15.1195	4
+285 22	Michalovice	Středočeský kraj	88	Kutná Hora	49.7873	15.2905	4
+285 41	Malešov	Středočeský kraj	88	Kutná Hora	49.911	15.2243	4
+286 01	Močovice	Středočeský kraj	88	Kutná Hora	49.9063	15.3482	4
+276 01	Mělník	Středočeský kraj	88	Mělník	50.3505	14.4741	4
+277 07	Mlčechvosty	Středočeský kraj	88	Mělník	50.3182	14.3399	4
+277 11	Mlékojedy	Středočeský kraj	88	Mělník	50.2594	14.5324	4
+277 13	Martinov	Středočeský kraj	88	Mělník	50.348	14.4992	4
+277 21	Medonosy	Středočeský kraj	88	Mělník	50.4942	14.4869	4
+277 31	Malý Újezd	Středočeský kraj	88	Mělník	50.3325	14.5296	4
+277 31	Mělnická Vrutice	Středočeský kraj	88	Mělník	50.3467	14.5521	4
+277 35	Mšeno	Středočeský kraj	88	Mělník	50.4381	14.6325	4
+277 38	Mělnické Vtelno	Středočeský kraj	88	Mělník	50.3523	14.6951	4
+277 51	Miřejovice	Středočeský kraj	88	Mělník	50.2828	14.32	4
+278 01	Mikovice	Středočeský kraj	88	Mělník	50.2306	14.2927	4
+278 01	Minice	Středočeský kraj	88	Mělník	50.2258	14.2981	4
+293 01	Mladá Boleslav I	Středočeský kraj	88	Mladá Boleslav	50.4118	14.9158	3
+293 01	Mladá Boleslav II	Středočeský kraj	88	Mladá Boleslav	50.4118	14.9158	3
+293 01	Mladá Boleslav III	Středočeský kraj	88	Mladá Boleslav	50.4118	14.9158	3
+293 01	Michalovice	Středočeský kraj	88	Mladá Boleslav	50.4346	14.8884	4
+293 01	Mladá Boleslav IV	Středočeský kraj	88	Mladá Boleslav	50.4118	14.9158	3
+294 01	Malá Bělá	Středočeský kraj	88	Mladá Boleslav	50.4687	14.9411	3
+294 01	Malý Rečkov	Středočeský kraj	88	Mladá Boleslav	50.4687	14.9411	3
+294 02	Malobratřice	Středočeský kraj	88	Mladá Boleslav	50.4732	15.0787	4
+294 06	Martinovice	Středočeský kraj	88	Mladá Boleslav	50.4354	15.0414	4
+294 13	Mohelnice nad Jizerou	Středočeský kraj	88	Mladá Boleslav	50.5598	14.9775	4
+294 26	Malé Všelisy	Středočeský kraj	88	Mladá Boleslav	50.3842	14.7485	4
+294 30	Malé Horky	Středočeský kraj	88	Mladá Boleslav	50.3966	14.8249	4
+294 77	Mečeříž	Středočeský kraj	88	Mladá Boleslav	50.2904	14.7368	4
+295 01	Mnichovo Hradiště	Středočeský kraj	88	Mladá Boleslav	50.5272	14.9713	4
+295 01	Mukařov	Středočeský kraj	88	Mladá Boleslav	50.5691	14.9257	4
+295 01	Maníkovice	Středočeský kraj	88	Mladá Boleslav	50.5119	14.9262	4
+295 01	Mužský	Středočeský kraj	88	Mladá Boleslav	50.5233	15.0416	4
+289 03	Městec Králové	Středočeský kraj	88	Nymburk	50.2072	15.2976	4
+289 03	Malá Strana	Středočeský kraj	88	Nymburk	50.2681	15.2791	4
+289 11	Milčice	Středočeský kraj	88	Nymburk	50.1054	14.9917	4
+289 23	Milovice	Středočeský kraj	88	Nymburk	50.226	14.8886	4
+289 23	Mladá	Středočeský kraj	88	Nymburk	50.226	14.8886	3
+289 33	Mečíř	Středočeský kraj	88	Nymburk	50.2692	15.0958	4
+289 36	Mcely	Středočeský kraj	88	Nymburk	50.2943	15.0759	4
+250 63	Mírovice	Středočeský kraj	88	Praha-východ	50.1679	14.5419	4
+250 63	Mratín	Středočeský kraj	88	Praha-východ	50.203	14.551	4
+250 64	Měšice	Středočeský kraj	88	Praha-východ	50.198	14.5199	4
+250 69	Máslovice	Středočeský kraj	88	Praha-východ	50.2086	14.3789	4
+250 87	Mochov	Středočeský kraj	88	Praha-východ	50.1418	14.795	4
+250 91	Mstětice	Středočeský kraj	88	Praha-východ	50.1427	14.6969	4
+251 01	Modletice	Středočeský kraj	88	Praha-východ	49.9702	14.5911	4
+251 62	Mukařov	Středočeský kraj	88	Praha-východ	49.9912	14.7415	4
+251 63	Menčice	Středočeský kraj	88	Praha-východ	49.9545	14.7008	4
+251 64	Myšlín	Středočeský kraj	88	Praha-východ	50.063	14.6764	3
+251 64	Mnichovice	Středočeský kraj	88	Praha-východ	49.936	14.7091	4
+251 66	Mirošovice	Středočeský kraj	88	Praha-východ	49.9098	14.7112	4
+251 67	Malešín	Středočeský kraj	88	Praha-východ	49.8788	14.6651	3
+251 69	Mokřany	Středočeský kraj	88	Praha-východ	49.8939	14.6346	4
+252 06	Měchenice	Středočeský kraj	88	Praha-západ	49.9082	14.3893	4
+252 07	Masečín	Středočeský kraj	88	Praha-západ	49.8515	14.3795	4
+252 10	Mníšek pod Brdy	Středočeský kraj	88	Praha-západ	49.8665	14.2618	4
+262 03	Malá Lečice	Středočeský kraj	88	Praha-západ	49.8221	14.3359	4
+261 01	Milín	Středočeský kraj	88	Příbram	49.6319	14.046	4
+262 03	Mokrovraty	Středočeský kraj	88	Příbram	49.7741	14.3214	3
+262 03	Malá Hraštice	Středočeský kraj	88	Příbram	49.8075	14.2799	4
+262 03	Mokrsko	Středočeský kraj	88	Příbram	49.7448	14.3378	4
+262 31	Mýšlovice	Středočeský kraj	88	Příbram	49.6079	14.0682	4
+262 42	Modřovice	Středočeský kraj	88	Příbram	49.6174	13.9564	4
+262 55	Mašov	Středočeský kraj	88	Příbram	49.5331	14.3402	4
+262 55	Mezihoří	Středočeský kraj	88	Příbram	49.594	14.326	4
+262 56	Milešov	Středočeský kraj	88	Příbram	49.5892	14.2214	4
+262 56	Mokřice	Středočeský kraj	88	Příbram	49.5749	14.2807	4
+262 72	Martinice	Středočeský kraj	88	Příbram	49.5406	13.9584	4
+264 01	Mezné	Středočeský kraj	88	Příbram	49.6199	14.479	4
+264 01	Mokřany	Středočeský kraj	88	Příbram	49.6624	14.1506	4
+264 01	Martinice	Středočeský kraj	88	Příbram	49.5921	14.4791	4
+270 04	Milostín	Středočeský kraj	88	Rakovník	50.1937	13.6691	4
+270 07	Mutějovice	Středočeský kraj	88	Rakovník	50.1942	13.7095	4
+270 23	Městečko	Středočeský kraj	88	Rakovník	50.0506	13.8636	4
+270 23	Malá Buková	Středočeský kraj	88	Rakovník	50.0355	13.8123	4
+270 34	Milíčov	Středočeský kraj	88	Rakovník	50.0019	13.616	4
+270 35	Malinová	Středočeský kraj	88	Rakovník	50.0478	13.6669	4
+270 41	Malé Slabce	Středočeský kraj	88	Rakovník	49.9979	13.7271	3
+270 41	Modřejovice	Středočeský kraj	88	Rakovník	49.9932	13.6907	4
+270 54	Milý	Středočeský kraj	88	Rakovník	50.2327	13.867	4
+270 64	Mšecké Žehrovice	Středočeský kraj	88	Rakovník	50.179	13.9231	4
+270 64	Mšec	Středočeský kraj	88	Rakovník	50.2052	13.8983	4
+405 02	Malšovice	Ústecký kraj	89	Děčín	50.7352	14.1697	4
+405 02	Maxičky-Děčín XVIII	Ústecký kraj	89	Děčín	50.7323	14.1524	3
+407 01	Martiněves	Ústecký kraj	89	Děčín	50.7715	14.1222	4
+407 01	Modrá	Ústecký kraj	89	Děčín	50.762	14.1058	4
+407 17	Mezná	Ústecký kraj	89	Děčín	50.8684	14.297	4
+407 22	Malá Veleň	Ústecký kraj	89	Děčín	50.7415	14.2706	4
+407 22	Mlatce	Ústecký kraj	89	Děčín	50.7333	14.3	4
+407 23	Malý Šachov	Ústecký kraj	89	Děčín	50.7167	14.3688	4
+407 25	Merboltice	Ústecký kraj	89	Děčín	50.6831	14.3398	4
+407 29	Malá Bukovina	Ústecký kraj	89	Děčín	50.7457	14.3753	4
+407 42	Markvartice	Ústecký kraj	89	Děčín	50.7755	14.3553	4
+407 45	Mlýny	Ústecký kraj	89	Děčín	50.8113	14.5031	4
+407 78	Malý Šenov	Ústecký kraj	89	Děčín	50.9891	14.3968	4
+407 79	Mikulášovice	Ústecký kraj	89	Děčín	50.9651	14.3637	4
+407 79	Mikulášovičky	Ústecký kraj	89	Děčín	50.9655	14.3598	3
+407 82	Marketa	Ústecký kraj	89	Děčín	51.0041	14.3047	4
+430 01	Mezihoří	Ústecký kraj	89	Chomutov	50.5396	13.3669	4
+430 01	Menhartice	Ústecký kraj	89	Chomutov	50.5053	13.2897	4
+430 01	Málkov	Ústecký kraj	89	Chomutov	50.4462	13.3334	4
+431 51	Miřetice u Klášterce nad Ohří	Ústecký kraj	89	Chomutov	50.3832	13.1913	4
+431 51	Mikulovice	Ústecký kraj	89	Chomutov	50.3955	13.2273	4
+431 55	Miřetice u Vintířova	Ústecký kraj	89	Chomutov	50.3143	13.2832	4
+431 56	Mašťov	Ústecký kraj	89	Chomutov	50.2623	13.2805	4
+431 58	Místo	Ústecký kraj	89	Chomutov	50.447	13.2673	4
+431 84	Měděnec	Ústecký kraj	89	Chomutov	50.4216	13.1154	4
+431 84	Mýtinka	Ústecký kraj	89	Chomutov	50.4052	13.0804	4
+431 91	Mezilesí	Ústecký kraj	89	Chomutov	50.442	13.1054	4
+432 01	Meziříčí	Ústecký kraj	89	Chomutov	50.337	13.2736	3
+438 01	Malé Krhovice	Ústecký kraj	89	Chomutov	50.3376	13.3765	4
+410 02	Malé Žernoseky	Ústecký kraj	89	Litoměřice	50.534	14.0547	4
+411 08	Mošnice	Ústecký kraj	89	Litoměřice	50.5267	14.456	4
+411 08	Malešov	Ústecký kraj	89	Litoměřice	50.5107	14.3219	4
+411 15	Mrsklesy	Ústecký kraj	89	Litoměřice	50.508	13.9259	4
+411 15	Medvědice	Ústecký kraj	89	Litoměřice	50.5174	13.9253	4
+411 19	Martiněves	Ústecký kraj	89	Litoměřice	50.3727	14.1528	4
+411 19	Mšené-lázně	Ústecký kraj	89	Litoměřice	50.364	14.1224	3
+411 32	Milešov	Ústecký kraj	89	Litoměřice	50.5391	13.9355	4
+411 45	Mladé	Ústecký kraj	89	Litoměřice	50.5735	14.2592	4
+411 45	Mukařov	Ústecký kraj	89	Litoměřice	50.647	14.2968	4
+412 01	Michalovice	Ústecký kraj	89	Litoměřice	50.5366	14.0819	4
+412 01	Miřejovice	Ústecký kraj	89	Litoměřice	50.5532	14.1089	4
+412 01	Malíč	Ústecký kraj	89	Litoměřice	50.5435	14.082	4
+412 01	Mlékojedy	Ústecký kraj	89	Litoměřice	50.5269	14.1192	4
+412 01	Myštice	Ústecký kraj	89	Litoměřice	50.5722	14.1837	4
+412 01	Maškovice	Ústecký kraj	89	Litoměřice	50.5586	14.1864	4
+413 01	Mastířovice	Ústecký kraj	89	Litoměřice	50.4857	14.3092	4
+413 01	Mnetěš	Ústecký kraj	89	Litoměřice	50.3655	14.2817	4
+438 01	Mory	Ústecký kraj	89	Louny	50.2803	13.4129	4
+438 01	Malá Černoc	Ústecký kraj	89	Louny	50.2058	13.5492	4
+438 01	Milčeves	Ústecký kraj	89	Louny	50.2735	13.5076	4
+438 01	Milošice	Ústecký kraj	89	Louny	50.2838	13.5287	4
+438 01	Minice	Ústecký kraj	89	Louny	50.3899	13.5743	4
+439 31	Měcholupy	Ústecký kraj	89	Louny	50.2667	13.5374	4
+440 01	Mnichov	Ústecký kraj	89	Louny	50.4191	13.8086	4
+440 01	Markvarec	Ústecký kraj	89	Louny	50.2772	13.6939	4
+440 01	Mnichovský Týnec	Ústecký kraj	89	Louny	50.4172	13.8418	4
+440 01	Malnice	Ústecký kraj	89	Louny	50.3344	13.7162	4
+440 01	Mradice	Ústecký kraj	89	Louny	50.3311	13.6742	4
+441 01	Mukoděly	Ústecký kraj	89	Louny	50.1483	13.3956	4
+441 01	Malměřice	Ústecký kraj	89	Louny	50.1165	13.3849	4
+441 01	Mlýnce	Ústecký kraj	89	Louny	50.1604	13.3165	4
+434 01	Milá	Ústecký kraj	89	Most	50.43	13.7516	4
+434 01	Moravěves	Ústecký kraj	89	Most	50.4242	13.6117	4
+434 01	Most	Ústecký kraj	89	Most	50.503	13.6362	4
+434 01	Malé Březno	Ústecký kraj	89	Most	50.5482	13.6015	4
+435 13	Meziboří	Ústecký kraj	89	Most	50.6212	13.5987	4
+435 32	Mariánské Radčice	Ústecký kraj	89	Most	50.574	13.665	4
+435 43	Mariánské Údolí	Ústecký kraj	89	Most	50.5648	13.526	3
+435 45	Mníšek	Ústecký kraj	89	Most	50.6262	13.505	4
+435 45	Mikulovice	Ústecký kraj	89	Most	50.5918	13.4884	4
+435 46	Malý Háj	Ústecký kraj	89	Most	50.5865	13.4191	4
+417 03	Mstišov	Ústecký kraj	89	Teplice	50.6656	13.7779	4
+417 04	Mlýny	Ústecký kraj	89	Teplice	50.6231	13.7941	4
+417 13	Modlany	Ústecký kraj	89	Teplice	50.6505	13.8953	4
+417 43	Maršov	Ústecký kraj	89	Teplice	50.6802	13.892	4
+417 57	Mirošovice	Ústecký kraj	89	Teplice	50.5053	13.7829	4
+417 57	Měrunice	Ústecký kraj	89	Teplice	50.4804	13.818	4
+417 57	Mukov	Ústecký kraj	89	Teplice	50.5045	13.8373	4
+417 57	Mrzlice	Ústecký kraj	89	Teplice	50.512	13.8112	4
+417 62	Malhostice	Ústecký kraj	89	Teplice	50.612	13.9229	4
+417 63	Mošnov	Ústecký kraj	89	Teplice	50.5829	13.9019	3
+417 81	Moldava	Ústecký kraj	89	Teplice	50.7206	13.6572	4
+418 01	Mostecké Předměstí	Ústecký kraj	89	Teplice	50.6231	13.7941	3
+419 01	Mikulov	Ústecký kraj	89	Teplice	50.6876	13.7216	4
+400 02	Mírkov	Ústecký kraj	89	Ústí nad Labem	50.6955	14.115	4
+400 02	Malé Chvojno	Ústecký kraj	89	Ústí nad Labem	50.7406	14.0282	4
+400 02	Mnichov	Ústecký kraj	89	Ústí nad Labem	50.7223	14.0769	4
+400 04	Moravany	Ústecký kraj	89	Ústí nad Labem	50.6023	14.025	4
+400 04	Milbohov	Ústecký kraj	89	Ústí nad Labem	50.6233	14.0181	4
+403 23	Malé Březno	Ústecký kraj	89	Ústí nad Labem	50.6726	14.1723	4
+403 27	Malečov	Ústecký kraj	89	Ústí nad Labem	50.6319	14.1194	4
+403 31	Mojžíř	Ústecký kraj	89	Ústí nad Labem	50.6808	14.1143	4
+760 01	Mladcová	Zlínský kraj	90	Zlín	49.2363	17.6443	4
+763 01	Mysločovice	Zlínský kraj	90	Zlín	49.256	17.5661	4
+763 01	Machová	Zlínský kraj	90	Zlín	49.2543	17.5449	4
+763 02	Malenovice	Zlínský kraj	90	Zlín	49.2074	17.5943	4
+766 01	Mirošov	Zlínský kraj	90	Zlín	49.1487	17.9794	4
+767 01	Měrůtky	Zlínský kraj	90	Kroměříž	49.3	17.3333	4
+768 02	Milovice	Zlínský kraj	90	Kroměříž	49.2228	17.3567	4
+768 02	Medlov	Zlínský kraj	90	Kroměříž	49.2606	17.2668	4
+768 33	Morkovice-Slížany	Zlínský kraj	90	Kroměříž	49.2473	17.2113	4
+768 33	Morkovice	Zlínský kraj	90	Kroměříž	49.25	17.2167	4
+768 52	Míškovice	Zlínský kraj	90	Kroměříž	49.2766	17.549	4
+768 61	Mrlínek	Zlínský kraj	90	Kroměříž	49.4284	17.6783	4
+769 01	Martinice	Zlínský kraj	90	Kroměříž	49.3103	17.6011	4
+686 04	Míkovice	Zlínský kraj	90	Uherské Hradiště	49.0371	17.5045	4
+686 05	Mařatice	Zlínský kraj	90	Uherské Hradiště	49.0629	17.4793	4
+687 06	Modrá	Zlínský kraj	90	Uherské Hradiště	49.112	17.4034	4
+687 12	Mistřice	Zlínský kraj	90	Uherské Hradiště	49.0867	17.536	4
+687 41	Medlovice	Zlínský kraj	90	Uherské Hradiště	49.049	17.2718	4
+688 01	Maršov	Zlínský kraj	90	Uherské Hradiště	49.0743	17.6766	4
+756 06	Malé Karlovice	Zlínský kraj	90	Vsetín	49.3471	18.2985	4
+756 24	Mikulůvka	Zlínský kraj	90	Vsetín	49.4135	17.9251	4
+756 27	Malá Bystřice	Zlínský kraj	90	Vsetín	49.4094	18.0485	4
+757 01	Mštěnovice	Zlínský kraj	90	Vsetín	49.5074	17.9574	4
+757 01	Malá Lhota	Zlínský kraj	90	Vsetín	49.4593	17.8051	4

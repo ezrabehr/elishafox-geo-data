@@ -1,0 +1,835 @@
+99612	King Cove	Alaska	AK	Aleutians East	55.0628	-162.3056	1
+99545	Kongiganak	Alaska	AK	Bethel Census Area	59.9599	-162.8919	1
+99607	Kalskag	Alaska	AK	Bethel Census Area	61.541	-160.3261	1
+99609	Kasigluk	Alaska	AK	Bethel Census Area	60.8956	-162.5181	1
+99614	Kipnuk	Alaska	AK	Bethel Census Area	59.9232	-164.101	1
+99621	Kwethluk	Alaska	AK	Bethel Census Area	60.8122	-161.4358	4
+99622	Kwigillingok	Alaska	AK	Bethel Census Area	59.8644	-163.1342	1
+99613	King Salmon	Alaska	AK	Bristol Bay	58.6883	-156.6614	1
+99610	Kasilof	Alaska	AK	Kenai Peninsula	60.3164	-151.2896	4
+99611	Kenai	Alaska	AK	Kenai Peninsula	60.6145	-151.2546	4
+99901	Ketchikan	Alaska	AK	Ketchikan Gateway	55.372	-131.6832	4
+99950	Ketchikan	Alaska	AK	Ketchikan Gateway	55.3422	-131.6478	4
+99608	Karluk	Alaska	AK	Kodiak Island	57.5689	-154.4551	1
+99615	Kodiak	Alaska	AK	Kodiak Island	57.6036	-153.3751	1
+99619	Kodiak	Alaska	AK	Kodiak Island	57.79	-152.4072	1
+99697	Kodiak	Alaska	AK	Kodiak Island	57.79	-152.4072	1
+99620	Kotlik	Alaska	AK	Kusilvak	63.0295	-163.5542	1
+99753	Koyuk	Alaska	AK	Nome (CA)	64.9319	-161.1569	4
+99747	Kaktovik	Alaska	AK	North Slope	70.1319	-143.6239	1
+99749	Kiana	Alaska	AK	Northwest Arctic	66.975	-160.4228	1
+99750	Kivalina	Alaska	AK	Northwest Arctic	67.7269	-164.5333	1
+99751	Kobuk	Alaska	AK	Northwest Arctic	66.9072	-156.8811	1
+99752	Kotzebue	Alaska	AK	Northwest Arctic	66.8985	-162.5981	1
+99830	Kake	Alaska	AK	Petersburg	56.9736	-133.936	4
+99925	Klawock	Alaska	AK	Prince of Wales-Hyder	55.5526	-133.0555	4
+99748	Kaltag	Alaska	AK	Yukon-Koyukuk (CA)	64.3305	-158.7243	1
+99754	Koyukuk	Alaska	AK	Yukon-Koyukuk (CA)	64.8803	-157.7008	4
+36453	Kinston	Alabama	AL	Coffee	31.1926	-86.1514	4
+35089	Kellyton	Alabama	AL	Coosa	32.9791	-86.0484	4
+36045	Kent	Alabama	AL	Elmore	32.619	-85.9486	4
+35469	Knoxville	Alabama	AL	Greene	32.9824	-87.7919	4
+35091	Kimberly	Alabama	AL	Jefferson	33.7684	-86.8084	4
+35574	Kennedy	Alabama	AL	Lamar	33.6153	-87.9948	4
+35645	Killen	Alabama	AL	Lauderdale	34.9016	-87.5082	4
+35468	Kellerman	Alabama	AL	Tuscaloosa	33.3407	-87.3047	4
+35573	Kansas	Alabama	AL	Walker	33.9018	-87.552	4
+72435	Knobel	Arkansas	AR	Clay	36.3176	-90.599	4
+71652	Kingsland	Arkansas	AR	Cleveland	33.86	-92.3014	4
+72845	Knoxville	Arkansas	AR	Johnson	35.3749	-93.3618	4
+72083	Keo	Arkansas	AR	Lonoke	34.6041	-92.0078	4
+72742	Kingston	Arkansas	AR	Madison	36.0485	-93.5044	4
+72351	Keiser	Arkansas	AR	Mississippi	35.6737	-90.0963	4
+71950	Kirby	Arkansas	AR	Pike	34.2513	-93.741	4
+72082	Kensett	Arkansas	AR	White	35.2388	-91.6731	4
+86053	Kaibeto	Arizona	AZ	Coconino	36.4025	-111.3518	1
+86401	Kingman	Arizona	AZ	Mohave	35.1328	-113.7033	4
+86402	Kingman	Arizona	AZ	Mohave	35.2632	-114.0637	4
+86409	Kingman	Arizona	AZ	Mohave	35.2633	-114.0223	4
+86033	Kayenta	Arizona	AZ	Navajo	36.6883	-110.2652	4
+86034	Keams Canyon	Arizona	AZ	Navajo	35.8082	-110.2845	4
+86039	Kykotsmovi Village	Arizona	AZ	Navajo	35.8742	-110.6235	4
+85137	Kearny	Arizona	AZ	Pinal	33.0594	-110.9123	4
+86332	Kirkland	Arizona	AZ	Yavapai	34.4541	-112.8966	4
+95646	Kirkwood	California	CA	Alpine	38.6918	-120.0736	4
+95644	Kit Carson	California	CA	Amador	38.6707	-120.1135	4
+94548	Knightsen	California	CA	Contra Costa	37.9726	-121.6652	4
+95548	Klamath	California	CA	Del Norte	41.5804	-124.0387	4
+95720	Kyburz	California	CA	El Dorado	38.7825	-120.2569	4
+93630	Kerman	California	CA	Fresno	36.7306	-120.0724	4
+93631	Kingsburg	California	CA	Fresno	36.508	-119.5433	4
+95549	Kneeland	California	CA	Humboldt	40.6405	-123.8826	4
+95550	Korbel	California	CA	Humboldt	40.7775	-123.8486	4
+93530	Keeler	California	CA	Inyo	36.4886	-117.8741	4
+93238	Kernville	California	CA	Kern	35.755	-118.4047	4
+93531	Keene	California	CA	Kern	35.2375	-118.6076	4
+93239	Kettleman City	California	CA	Kings	36.0083	-119.9618	4
+95451	Kelseyville	California	CA	Lake	38.9421	-122.7777	4
+94914	Kentfield	California	CA	Marin	37.9521	-122.5572	4
+93930	King City	California	CA	Monterey	36.2028	-121.1273	4
+96143	Kings Beach	California	CA	Placer	39.2401	-120.0233	4
+96050	Klamath River	California	CA	Siskiyou	41.8637	-122.8197	4
+95452	Kenwood	California	CA	Sonoma	38.4168	-122.5547	4
+95328	Keyes	California	CA	Stanislaus	37.5591	-120.9148	4
+93237	Kaweah	California	CA	Tulare	36.4727	-118.9029	4
+93633	Kings Canyon National Pk	California	CA	Tulare	36.7341	-118.9588	1
+95645	Knights Landing	California	CA	Yolo	38.8517	-121.7334	4
+80825	Kit Carson	Colorado	CO	Cheyenne	38.804	-102.8198	4
+80117	Kiowa	Colorado	CO	Elbert	39.324	-104.4523	4
+80459	Kremmling	Colorado	CO	Grand	40.0632	-106.3955	4
+80457	Kittredge	Colorado	CO	Jefferson	39.6481	-105.2782	4
+81049	Kim	Colorado	CO	Las Animas	37.3328	-103.3736	4
+80823	Karval	Colorado	CO	Lincoln	38.7119	-103.5006	4
+80643	Keenesburg	Colorado	CO	Weld	40.0958	-104.4464	4
+80644	Kersey	Colorado	CO	Weld	40.3963	-104.5288	4
+80824	Kirk	Colorado	CO	Yuma	39.6171	-102.4776	4
+06419	Killingworth	Connecticut	CT	Lower Connecticut River Valley	41.3696	-72.5712	4
+06757	Kent	Connecticut	CT	Northwest Hills	41.7316	-73.4583	4
+19955	Kenton	Delaware	DE	Kent	39.2256	-75.6642	4
+19708	Kirkwood	Delaware	DE	New Castle	39.5776	-75.6901	4
+32656	Keystone Heights	Florida	FL	Clay	29.7976	-81.9899	4
+33149	Key Biscayne	Florida	FL	Miami-Dade	25.6921	-80.1625	4
+33037	Key Largo	Florida	FL	Monroe	25.0865	-80.4473	4
+33040	Key West	Florida	FL	Monroe	24.5552	-81.7816	4
+33041	Key West	Florida	FL	Monroe	24.5552	-81.7816	4
+33045	Key West	Florida	FL	Monroe	24.5552	-81.7816	4
+33051	Key Colony Beach	Florida	FL	Monroe	24.7234	-81.0203	4
+34740	Killarney	Florida	FL	Orange	28.5454	-81.6507	4
+34739	Kenansville	Florida	FL	Osceola	27.8767	-81.05	4
+34741	Kissimmee	Florida	FL	Osceola	28.3051	-81.4242	4
+34742	Kissimmee	Florida	FL	Osceola	28.3047	-81.4167	4
+34743	Kissimmee	Florida	FL	Osceola	28.3306	-81.3544	4
+34744	Kissimmee	Florida	FL	Osceola	28.3078	-81.3681	4
+34745	Kissimmee	Florida	FL	Osceola	28.3047	-81.4167	4
+34746	Kissimmee	Florida	FL	Osceola	28.268	-81.4675	4
+34747	Kissimmee	Florida	FL	Osceola	28.3037	-81.5898	4
+34758	Kissimmee	Florida	FL	Osceola	28.1984	-81.487	4
+33849	Kathleen	Florida	FL	Polk	28.1975	-82.0396	4
+34759	Kissimmee	Florida	FL	Polk	28.0946	-81.499	4
+30145	Kingston	Georgia	GA	Bartow	34.2501	-84.9973	4
+30816	Keysville	Georgia	GA	Burke	33.1719	-82.1834	4
+31547	Kings Bay	Georgia	GA	Camden	30.7906	-81.5607	4
+31548	Kingsland	Georgia	GA	Camden	30.7977	-81.7075	4
+30144	Kennesaw	Georgia	GA	Cobb	34.0287	-84.6047	4
+30152	Kennesaw	Georgia	GA	Cobb	33.9951	-84.6544	4
+30156	Kennesaw	Georgia	GA	Cobb	34.0177	-84.625	4
+30160	Kennesaw	Georgia	GA	Cobb	34.0177	-84.625	4
+31144	Kennesaw	Georgia	GA	Cobb	34.0233	-84.6156	
+31050	Knoxville	Georgia	GA	Crawford	32.7243	-83.9977	4
+31047	Kathleen	Georgia	GA	Houston	32.4672	-83.6128	4
+31049	Kite	Georgia	GA	Johnson	32.7078	-82.5274	4
+96739	Keauhou	Hawaii	HI	Hawaii	19.5606	-155.9623	4
+96740	Kailua Kona	Hawaii	HI	Hawaii	19.6531	-155.9798	4
+96743	Kamuela	Hawaii	HI	Hawaii	20.0081	-155.7052	1
+96745	Kailua Kona	Hawaii	HI	Hawaii	19.5935	-155.438	1
+96749	Keaau	Hawaii	HI	Hawaii	19.5893	-154.9926	4
+96750	Kealakekua	Hawaii	HI	Hawaii	19.5261	-155.93	4
+96755	Kapaau	Hawaii	HI	Hawaii	20.2183	-155.799	1
+96760	Kurtistown	Hawaii	HI	Hawaii	19.5693	-155.0349	1
+96707	Kapolei	Hawaii	HI	Honolulu	21.3453	-158.087	4
+96709	Kapolei	Hawaii	HI	Honolulu	21.3233	-158.0058	1
+96730	Kaaawa	Hawaii	HI	Honolulu	21.5481	-157.8495	4
+96731	Kahuku	Hawaii	HI	Honolulu	21.675	-157.9725	4
+96734	Kailua	Hawaii	HI	Honolulu	21.4063	-157.7448	4
+96744	Kaneohe	Hawaii	HI	Honolulu	21.4228	-157.8115	4
+96759	Kunia	Hawaii	HI	Honolulu	21.463	-158.0639	1
+96741	Kalaheo	Hawaii	HI	Kauai	21.9259	-159.5303	1
+96746	Kapaa	Hawaii	HI	Kauai	22.0868	-159.3448	4
+96747	Kaumakani	Hawaii	HI	Kauai	21.9213	-159.6241	4
+96751	Kealia	Hawaii	HI	Kauai	22.106	-159.3085	4
+96752	Kekaha	Hawaii	HI	Kauai	21.9735	-159.7199	4
+96754	Kilauea	Hawaii	HI	Kauai	22.2073	-159.3954	1
+96756	Koloa	Hawaii	HI	Kauai	21.9083	-159.4749	1
+96732	Kahului	Hawaii	HI	Maui	20.8814	-156.4783	4
+96733	Kahului	Hawaii	HI	Maui	20.8895	-156.4743	4
+96742	Kalaupapa	Hawaii	HI	Maui	21.1929	-156.9835	4
+96748	Kaunakakai	Hawaii	HI	Maui	21.0905	-156.969	1
+96753	Kihei	Hawaii	HI	Maui	20.7441	-156.4475	1
+96757	Kualapuu	Hawaii	HI	Maui	21.1601	-157.0277	1
+96790	Kula	Hawaii	HI	Maui	20.7534	-156.326	1
+51543	Kimballton	Iowa	IA	Audubon	41.6352	-95.0553	4
+52249	Keystone	Iowa	IA	Benton	42.0156	-92.2179	4
+50649	Kesley	Iowa	IA	Butler	42.6626	-92.9112	4
+50552	Knierim	Iowa	IA	Calhoun	42.4555	-94.4569	4
+51448	Kiron	Iowa	IA	Crawford	42.1794	-95.3115	4
+50132	Kamrar	Iowa	IA	Hamilton	42.3945	-93.7279	4
+50447	Kanawha	Iowa	IA	Hancock	42.9434	-93.7728	4
+50449	Klemme	Iowa	IA	Hancock	43.0136	-93.5879	4
+50135	Kellogg	Iowa	IA	Jasper	41.7184	-92.9114	4
+50137	Killduff	Iowa	IA	Jasper	41.608	-92.9046	4
+50136	Keswick	Iowa	IA	Keokuk	41.4613	-92.2395	4
+52248	Keota	Iowa	IA	Keokuk	41.3504	-91.9641	4
+52632	Keokuk	Iowa	IA	Lee	40.4094	-91.3982	4
+50138	Knoxville	Iowa	IA	Marion	41.3164	-93.0954	4
+51028	Kingsley	Iowa	IA	Plymouth	42.6191	-95.9762	4
+50133	Kellerton	Iowa	IA	Ringgold	40.6861	-94.0607	4
+51447	Kirkman	Iowa	IA	Shelby	41.7308	-95.2671	4
+50134	Kelley	Iowa	IA	Story	41.9488	-93.6644	4
+52565	Keosauqua	Iowa	IA	Van Buren	40.7424	-91.9704	4
+52566	Kirkville	Iowa	IA	Wapello	41.1438	-92.5006	4
+52247	Kalona	Iowa	IA	Washington	41.4823	-91.7057	4
+50448	Kensett	Iowa	IA	Worth	43.3536	-93.2105	4
+83634	Kuna	Idaho	ID	Ada	43.487	-116.3819	4
+83340	Ketchum	Idaho	ID	Blaine	43.6692	-114.4858	4
+83840	Kootenai	Idaho	ID	Bonner	48.3102	-116.5135	4
+83633	King Hill	Idaho	ID	Elmore	42.9799	-115.1899	4
+83539	Kooskia	Idaho	ID	Idaho	46.116	-115.9459	4
+83537	Kendrick	Idaho	ID	Latah	46.6286	-116.6049	4
+83536	Kamiah	Idaho	ID	Lewis	46.2186	-116.0347	4
+83837	Kellogg	Idaho	ID	Shoshone	47.5431	-116.1253	4
+83839	Kingston	Idaho	ID	Shoshone	47.5509	-116.2887	4
+83341	Kimberly	Idaho	ID	Twin Falls	42.5287	-114.3657	4
+61328	Kasbeer	Illinois	IL	Bureau	41.505	-89.4634	4
+62053	Kampsville	Illinois	IL	Calhoun	39.3064	-90.6269	4
+62540	Kincaid	Illinois	IL	Christian	39.5838	-89.4185	4
+62253	Keyesport	Illinois	IL	Clinton	38.7769	-89.2975	4
+60043	Kenilworth	Illinois	IL	Cook	42.0884	-87.7165	4
+60145	Kingston	Illinois	IL	DeKalb	42.1057	-88.7695	4
+60146	Kirkland	Illinois	IL	DeKalb	42.1014	-88.8685	4
+61749	Kenney	Illinois	IL	De Witt	40.0967	-89.0859	4
+61933	Kansas	Illinois	IL	Edgar	39.5525	-87.9352	4
+60946	Kempton	Illinois	IL	Ford	40.9126	-88.209	4
+62054	Kane	Illinois	IL	Greene	39.2037	-90.3719	4
+60437	Kinsman	Illinois	IL	Grundy	41.1631	-88.5535	4
+62955	Karbers Ridge	Illinois	IL	Hardin	37.5008	-88.2383	4
+61443	Kewanee	Illinois	IL	Henry	41.2411	-89.9274	4
+60144	Kaneville	Illinois	IL	Kane	41.8353	-88.522	4
+60901	Kankakee	Illinois	IL	Kankakee	41.1166	-87.8696	4
+61448	Knoxville	Illinois	IL	Knox	40.9107	-90.2871	4
+62853	Kell	Illinois	IL	Marion	38.5147	-88.9127	4
+62854	Kinmundy	Illinois	IL	Marion	38.7559	-88.813	4
+62655	Kilbourne	Illinois	IL	Mason	40.1587	-90.0043	4
+61442	Keithsburg	Illinois	IL	Mercer	41.1043	-90.9263	4
+61539	Kingston Mines	Illinois	IL	Peoria	40.5571	-89.7685	4
+62345	Kinderhook	Illinois	IL	Pike	39.6953	-91.1637	4
+62956	Karnak	Illinois	IL	Pulaski	37.2911	-88.9739	4
+61044	Kent	Illinois	IL	Stephenson	42.3155	-89.9195	4
+62852	Keensburg	Illinois	IL	Wabash	38.3514	-87.8661	4
+61447	Kirkwood	Illinois	IL	Warren	40.8638	-90.7457	4
+62851	Keenes	Illinois	IL	Wayne	38.3691	-88.6481	4
+47857	Knightsville	Indiana	IN	Clay	39.5269	-87.0869	4
+46050	Kirklin	Indiana	IN	Clinton	40.2031	-86.3324	4
+47952	Kingman	Indiana	IN	Fountain	40.0174	-87.2569	4
+46939	Kewanna	Indiana	IN	Fulton	41.0087	-86.4061	4
+47439	Koleen	Indiana	IN	Greene	39.0371	-86.9616	4
+46148	Knightstown	Indiana	IN	Henry	39.806	-85.5261	4
+47351	Kennard	Indiana	IN	Henry	39.904	-85.5205	4
+46901	Kokomo	Indiana	IN	Howard	40.4988	-86.1453	4
+46902	Kokomo	Indiana	IN	Howard	40.4509	-86.1352	4
+46903	Kokomo	Indiana	IN	Howard	40.4696	-86.1189	4
+46904	Kokomo	Indiana	IN	Howard	40.4696	-86.1189	4
+47249	Kurtz	Indiana	IN	Jackson	38.9606	-86.2033	4
+46345	Kingsbury	Indiana	IN	LaPorte	41.526	-86.6997	4
+46346	Kingsford Heights	Indiana	IN	LaPorte	41.4802	-86.6919	4
+47951	Kentland	Indiana	IN	Newton	40.7877	-87.4471	4
+46755	Kendallville	Indiana	IN	Noble	41.4482	-85.2609	4
+46760	Kimmell	Indiana	IN	Noble	41.3953	-85.5483	4
+46347	Kouts	Indiana	IN	Porter	41.3091	-87.024	4
+46534	Knox	Indiana	IN	Starke	41.2809	-86.6082	4
+46049	Kempton	Indiana	IN	Tipton	40.2884	-86.2297	4
+46759	Keystone	Indiana	IN	Wells	40.5897	-85.2767	4
+66039	Kincaid	Kansas	KS	Anderson	38.1104	-95.1886	4
+67070	Kiowa	Kansas	KS	Barber	37.0172	-98.4859	4
+67547	Kinsley	Kansas	KS	Edwards	37.9247	-99.4116	4
+67454	Kanopolis	Kansas	KS	Ellsworth	38.7091	-98.1575	4
+67857	Kendall	Kansas	KS	Hamilton	37.9347	-101.546	4
+67068	Kingman	Kansas	KS	Kingman	37.5964	-98.1304	4
+67644	Kirwin	Kansas	KS	Phillips	39.6717	-99.1204	4
+67067	Kechi	Kansas	KS	Sedgwick	37.7934	-97.2737	4
+67859	Kismet	Kansas	KS	Seward	37.2042	-100.7014	4
+67741	Kanorado	Kansas	KS	Sherman	39.3438	-102.0015	4
+66951	Kensington	Kansas	KS	Smith	39.7692	-99.0308	4
+66101	Kansas City	Kansas	KS	Wyandotte	39.1157	-94.6271	4
+66102	Kansas City	Kansas	KS	Wyandotte	39.1132	-94.6693	4
+66103	Kansas City	Kansas	KS	Wyandotte	39.0668	-94.6282	4
+66104	Kansas City	Kansas	KS	Wyandotte	39.1375	-94.6792	4
+66105	Kansas City	Kansas	KS	Wyandotte	39.085	-94.6356	4
+66106	Kansas City	Kansas	KS	Wyandotte	39.0694	-94.7178	4
+66109	Kansas City	Kansas	KS	Wyandotte	39.1434	-94.7856	4
+66110	Kansas City	Kansas	KS	Wyandotte	39.0966	-94.7495	4
+66111	Kansas City	Kansas	KS	Wyandotte	39.0803	-94.7806	4
+66112	Kansas City	Kansas	KS	Wyandotte	39.116	-94.764	4
+66115	Kansas City	Kansas	KS	Wyandotte	39.1364	-94.616	4
+66117	Kansas City	Kansas	KS	Wyandotte	39.1142	-94.6275	4
+66118	Kansas City	Kansas	KS	Wyandotte	39.1011	-94.6144	4
+66119	Kansas City	Kansas	KS	Wyandotte	39.0966	-94.7495	4
+66160	Kansas City	Kansas	KS	Wyandotte	39.0966	-94.7495	4
+42753	Knifley	Kentucky	KY	Adair	37.2313	-85.172	4
+40958	Kettle Island	Kentucky	KY	Bell	36.8093	-83.5892	4
+42054	Kirksey	Kentucky	KY	Calloway	36.6731	-88.4238	4
+40847	Kenvir	Kentucky	KY	Harlan	36.8537	-83.1571	4
+40339	Keene	Kentucky	KY	Jessamine	37.9434	-84.6419	4
+41226	Keaton	Kentucky	KY	Johnson	37.9856	-82.9602	4
+41053	Kenton	Kentucky	KY	Kenton	38.8684	-84.4561	4
+41828	Kite	Kentucky	KY	Knott	37.3136	-82.7975	4
+40737	Keavy	Kentucky	KY	Laurel	37.0156	-84.1436	4
+40442	Kings Mountain	Kentucky	KY	Lincoln	37.3818	-84.7148	4
+42055	Kuttawa	Kentucky	KY	Lyon	37.0619	-88.1498	4
+42053	Kevil	Kentucky	KY	McCracken	37.0872	-88.8764	4
+42154	Knob Lick	Kentucky	KY	Metcalfe	37.0556	-85.6985	4
+41754	Krypton	Kentucky	KY	Perry	37.3003	-83.3219	4
+41539	Kimper	Kentucky	KY	Pike	37.5068	-82.3271	4
+70648	Kinder	Louisiana	LA	Allen	30.4607	-92.8693	4
+71047	Keithville	Louisiana	LA	Caddo Parish	32.3161	-93.8881	4
+71441	Kelly	Louisiana	LA	Caldwell	31.9648	-92.1825	4
+71046	Keatchie	Louisiana	LA	De Soto	32.1622	-93.951	4
+70062	Kenner	Louisiana	LA	Jefferson Parish	29.9912	-90.2479	4
+70063	Kenner	Louisiana	LA	Jefferson Parish	29.9941	-90.2417	4
+70064	Kenner	Louisiana	LA	Jefferson Parish	29.9941	-90.2417	4
+70065	Kenner	Louisiana	LA	Jefferson Parish	30.0252	-90.2522	4
+70097	Kenner	Louisiana	LA	Jefferson Parish	29.9565	-90.2635	4
+70371	Kraemer	Louisiana	LA	Lafourche	29.8652	-90.5962	4
+70750	Krotz Springs	Louisiana	LA	St. Landry	30.5379	-91.7563	4
+70444	Kentwood	Louisiana	LA	Tangipahoa	30.8892	-90.4728	4
+70548	Kaplan	Louisiana	LA	Vermilion	29.9771	-92.3025	4
+71443	Kurthwood	Louisiana	LA	Vernon	31.3374	-93.1657	4
+71253	Kilbourne	Louisiana	LA	West Carroll	32.9946	-91.3162	4
+02364	Kingston	Massachusetts	MA	Plymouth	41.995	-70.741	4
+21087	Kingsville	Maryland	MD	Baltimore	39.4558	-76.4147	4
+21757	Keymar	Maryland	MD	Carroll	39.5656	-77.2817	4
+21758	Knoxville	Maryland	MD	Frederick	39.3479	-77.6513	4
+21538	Kitzmiller	Maryland	MD	Garrett	39.4169	-79.2222	4
+21645	Kennedyville	Maryland	MD	Kent	39.2978	-75.9818	4
+20891	Kensington	Maryland	MD	Montgomery	39.0257	-77.0764	4
+20895	Kensington	Maryland	MD	Montgomery	39.0298	-77.0793	4
+21756	Keedysville	Maryland	MD	Washington	39.4563	-77.6944	4
+04947	Kingfield	Maine	ME	Franklin	44.9854	-70.1832	4
+04349	Kents Hill	Maine	ME	Kennebec	44.4383	-70.0748	4
+04450	Kenduskeag	Maine	ME	Penobscot	44.9183	-68.9342	4
+04451	Kingman	Maine	ME	Penobscot	45.5984	-68.2366	4
+03904	Kittery	Maine	ME	York	43.0921	-70.7429	4
+03905	Kittery Point	Maine	ME	York	43.0976	-70.7121	4
+04043	Kennebunk	Maine	ME	York	43.3881	-70.5478	4
+04046	Kennebunkport	Maine	ME	York	43.3923	-70.4729	4
+49648	Kewadin	Michigan	MI	Antrim	45.0126	-85.3539	4
+48631	Kawkawlin	Michigan	MI	Bay	43.6794	-83.9927	4
+49752	Kinross	Michigan	MI	Chippewa	46.275	-84.5148	4
+49784	Kincheloe	Michigan	MI	Chippewa	46.4108	-84.3365	1
+49785	Kincheloe	Michigan	MI	Chippewa	46.1815	-84.4054	1
+49786	Kincheloe	Michigan	MI	Chippewa	46.4108	-84.3365	1
+49788	Kincheloe	Michigan	MI	Chippewa	46.2627	-84.4626	1
+49802	Kingsford	Michigan	MI	Dickinson	45.8006	-88.0773	4
+49649	Kingsley	Michigan	MI	Grand Traverse	44.5756	-85.5262	4
+49942	Kearsarge	Michigan	MI	Houghton	47.2694	-88.4184	4
+48445	Kinde	Michigan	MI	Huron	43.948	-82.9755	4
+49001	Kalamazoo	Michigan	MI	Kalamazoo	42.2736	-85.5457	4
+49003	Kalamazoo	Michigan	MI	Kalamazoo	42.2454	-85.5299	4
+49004	Kalamazoo	Michigan	MI	Kalamazoo	42.3518	-85.5621	4
+49005	Kalamazoo	Michigan	MI	Kalamazoo	42.2917	-85.5872	4
+49006	Kalamazoo	Michigan	MI	Kalamazoo	42.2922	-85.633	4
+49007	Kalamazoo	Michigan	MI	Kalamazoo	42.3024	-85.5882	4
+49008	Kalamazoo	Michigan	MI	Kalamazoo	42.2624	-85.6096	4
+49009	Kalamazoo	Michigan	MI	Kalamazoo	42.2809	-85.6863	4
+49019	Kalamazoo	Michigan	MI	Kalamazoo	42.2454	-85.5299	4
+49048	Kalamazoo	Michigan	MI	Kalamazoo	42.3189	-85.5152	4
+49646	Kalkaska	Michigan	MI	Kalkaska	44.7355	-85.1207	4
+49330	Kent City	Michigan	MI	Kent	43.2362	-85.7399	4
+49645	Kaleva	Michigan	MI	Manistee	44.3692	-86.0467	4
+48320	Keego Harbor	Michigan	MI	Oakland	42.6114	-83.3356	4
+48741	Kingston	Michigan	MI	Tuscola	43.3982	-83.1847	4
+49062	Kendall	Michigan	MI	Van Buren	42.3618	-85.8141	4
+56650	Kelliher	Minnesota	MN	Beltrami	47.9272	-94.5382	4
+55757	Kettle River	Minnesota	MN	Carlton	46.5029	-92.9047	4
+55944	Kasson	Minnesota	MN	Dodge	44.024	-92.7464	4
+56343	Kensington	Minnesota	MN	Douglas	45.8176	-95.6945	4
+56051	Kiester	Minnesota	MN	Faribault	43.5414	-93.7102	4
+55946	Kenyon	Minnesota	MN	Goodhue	44.2552	-93.0197	4
+55753	Keewatin	Minnesota	MN	Itasca	47.398	-93.0784	4
+56251	Kandiyohi	Minnesota	MN	Kandiyohi	45.1426	-94.9183	4
+56732	Karlstad	Minnesota	MN	Kittson	48.5916	-96.5511	4
+56733	Kennedy	Minnesota	MN	Kittson	48.6337	-96.9614	4
+56669	Kabetogama	Minnesota	MN	Koochiching	48.2463	-93.7842	4
+55609	Knife River	Minnesota	MN	Lake	46.9539	-91.778	4
+56050	Kasota	Minnesota	MN	Le Sueur	44.2842	-93.9453	4
+56052	Kilkenny	Minnesota	MN	Le Sueur	44.3133	-93.5741	4
+55756	Kerrick	Minnesota	MN	Pine	46.3792	-92.578	4
+56146	Kanaranzi	Minnesota	MN	Rock	43.5758	-96.0945	4
+56147	Kenneth	Minnesota	MN	Rock	43.7637	-96.1089	4
+55758	Kinney	Minnesota	MN	St. Louis	47.5121	-92.7402	4
+55353	Kimball	Minnesota	MN	Stearns	45.3436	-94.3028	4
+56252	Kerkhoven	Minnesota	MN	Swift	45.2096	-95.3115	4
+55945	Kellogg	Minnesota	MN	Wabasha	44.2739	-92.1095	4
+56553	Kent	Minnesota	MN	Wilkin	46.4378	-96.6852	4
+63501	Kirksville	Missouri	MO	Adair	40.1908	-92.5856	4
+64649	Kidder	Missouri	MO	Caldwell	39.7803	-94.1024	4
+64650	Kingston	Missouri	MO	Caldwell	39.6508	-94.0827	4
+65262	Kingdom City	Missouri	MO	Callaway	38.9551	-91.952	4
+65261	Keytesville	Missouri	MO	Chariton	39.4794	-92.9302	4
+63445	Kahoka	Missouri	MO	Clark	40.4266	-91.725	4
+64060	Kearney	Missouri	MO	Clay	39.3652	-94.3621	4
+64116	Kansas City	Missouri	MO	Clay	39.1479	-94.568	1
+64117	Kansas City	Missouri	MO	Clay	39.1651	-94.5256	1
+64118	Kansas City	Missouri	MO	Clay	39.2133	-94.5743	1
+64119	Kansas City	Missouri	MO	Clay	39.1979	-94.5199	1
+64144	Kansas City	Missouri	MO	Clay	39.2829	-94.409	1
+64155	Kansas City	Missouri	MO	Clay	39.2758	-94.5704	1
+64156	Kansas City	Missouri	MO	Clay	39.2901	-94.5336	1
+64157	Kansas City	Missouri	MO	Clay	39.2767	-94.4595	1
+64158	Kansas City	Missouri	MO	Clay	39.2284	-94.472	1
+64161	Kansas City	Missouri	MO	Clay	39.1661	-94.464	1
+64162	Kansas City	Missouri	MO	Clay	39.1562	-94.4797	1
+64165	Kansas City	Missouri	MO	Clay	39.3113	-94.5431	1
+64166	Kansas City	Missouri	MO	Clay	39.3294	-94.5199	1
+64167	Kansas City	Missouri	MO	Clay	39.32	-94.4877	1
+63857	Kennett	Missouri	MO	Dunklin	36.2407	-90.0491	4
+64463	King City	Missouri	MO	Gentry	40.0652	-94.5234	4
+64101	Kansas City	Missouri	MO	Jackson	39.1024	-94.5986	4
+64102	Kansas City	Missouri	MO	Jackson	39.0861	-94.6066	4
+64105	Kansas City	Missouri	MO	Jackson	39.1025	-94.5901	4
+64106	Kansas City	Missouri	MO	Jackson	39.1052	-94.5699	4
+64108	Kansas City	Missouri	MO	Jackson	39.0837	-94.5868	4
+64109	Kansas City	Missouri	MO	Jackson	39.0663	-94.5674	4
+64110	Kansas City	Missouri	MO	Jackson	39.0361	-94.5722	4
+64111	Kansas City	Missouri	MO	Jackson	39.0565	-94.5929	4
+64112	Kansas City	Missouri	MO	Jackson	39.0382	-94.5929	4
+64113	Kansas City	Missouri	MO	Jackson	39.0123	-94.5938	4
+64114	Kansas City	Missouri	MO	Jackson	38.9621	-94.5959	4
+64120	Kansas City	Missouri	MO	Jackson	39.1222	-94.5487	4
+64121	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64123	Kansas City	Missouri	MO	Jackson	39.1136	-94.5235	4
+64124	Kansas City	Missouri	MO	Jackson	39.1068	-94.5394	4
+64125	Kansas City	Missouri	MO	Jackson	39.1042	-94.4923	4
+64126	Kansas City	Missouri	MO	Jackson	39.0923	-94.5047	4
+64127	Kansas City	Missouri	MO	Jackson	39.0883	-94.5366	4
+64128	Kansas City	Missouri	MO	Jackson	39.0659	-94.5386	4
+64129	Kansas City	Missouri	MO	Jackson	39.0401	-94.4951	4
+64130	Kansas City	Missouri	MO	Jackson	39.0351	-94.5467	4
+64131	Kansas City	Missouri	MO	Jackson	38.9713	-94.5774	4
+64132	Kansas City	Missouri	MO	Jackson	38.9911	-94.5522	4
+64133	Kansas City	Missouri	MO	Jackson	39.0323	-94.47	4
+64134	Kansas City	Missouri	MO	Jackson	38.9296	-94.5009	4
+64136	Kansas City	Missouri	MO	Jackson	39.0187	-94.4008	4
+64137	Kansas City	Missouri	MO	Jackson	38.9299	-94.5405	4
+64138	Kansas City	Missouri	MO	Jackson	38.9528	-94.4705	4
+64139	Kansas City	Missouri	MO	Jackson	38.9659	-94.4061	4
+64141	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64145	Kansas City	Missouri	MO	Jackson	38.8977	-94.5976	4
+64146	Kansas City	Missouri	MO	Jackson	38.8973	-94.5764	4
+64147	Kansas City	Missouri	MO	Jackson	38.8549	-94.5568	4
+64148	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64149	Kansas City	Missouri	MO	Jackson	38.8606	-94.4636	4
+64170	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64171	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64179	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64180	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64184	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64187	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64188	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64191	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64196	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64197	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64198	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64199	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+64999	Kansas City	Missouri	MO	Jackson	39.0997	-94.5786	4
+63053	Kimmswick	Missouri	MO	Jefferson	38.3653	-90.3629	4
+64061	Kingsville	Missouri	MO	Johnson	38.8178	-94.0462	4
+65336	Knob Noster	Missouri	MO	Johnson	38.7667	-93.5585	4
+63446	Knox City	Missouri	MO	Knox	40.1384	-92.0077	4
+65047	Kaiser	Missouri	MO	Miller	38.1637	-92.5799	4
+63860	Kewanee	Missouri	MO	New Madrid	36.6726	-89.5639	4
+65692	Koshkonong	Missouri	MO	Oregon	36.6056	-91.6304	4
+65048	Koeltztown	Missouri	MO	Osage	38.3615	-92.0468	4
+64151	Kansas City	Missouri	MO	Platte	39.2127	-94.6383	4
+64152	Kansas City	Missouri	MO	Platte	39.2176	-94.7238	4
+64153	Kansas City	Missouri	MO	Platte	39.2627	-94.697	4
+64154	Kansas City	Missouri	MO	Platte	39.2547	-94.6354	4
+64163	Kansas City	Missouri	MO	Platte	39.3402	-94.6908	4
+64164	Kansas City	Missouri	MO	Platte	39.3426	-94.6446	4
+64168	Kansas City	Missouri	MO	Platte	39.3432	-94.8516	4
+64190	Kansas City	Missouri	MO	Platte	39.3432	-94.8516	4
+64195	Kansas City	Missouri	MO	Platte	39.3432	-94.8516	4
+63651	Knob Lick	Missouri	MO	St. Francois	37.6754	-90.3677	4
+63758	Kelso	Missouri	MO	Scott	37.1858	-89.5575	4
+65686	Kimberling City	Missouri	MO	Stone	36.6393	-93.4372	4
+65679	Kirbyville	Missouri	MO	Taney	36.5792	-93.1263	4
+65680	Kissee Mills	Missouri	MO	Taney	36.6704	-93.0377	4
+39090	Kosciusko	Mississippi	MS	Attala	33.0446	-89.5724	4
+39556	Kiln	Mississippi	MS	Hancock	30.4875	-89.4187	4
+39643	Kokomo	Mississippi	MS	Marion	31.244	-90.0194	4
+39747	Kilmichael	Mississippi	MS	Montgomery	33.4165	-89.5696	4
+59338	Kinsey	Montana	MT	Custer	46.5708	-105.6569	4
+59901	Kalispell	Montana	MT	Flathead	48.2028	-114.3039	4
+59903	Kalispell	Montana	MT	Flathead	48.2237	-114.4296	4
+59904	Kalispell	Montana	MT	Flathead	48.2404	-114.2561	4
+59920	Kila	Montana	MT	Flathead	48.0744	-114.5104	4
+59532	Kremlin	Montana	MT	Hill	48.56	-110.0513	4
+59454	Kevin	Montana	MT	Toole	48.7508	-111.9708	4
+27847	Kelford	North Carolina	NC	Bertie	36.1871	-77.1898	4
+28448	Kelly	North Carolina	NC	Bladen	34.4591	-78.2942	4
+28081	Kannapolis	North Carolina	NC	Cabarrus	35.502	-80.6359	4
+28082	Kannapolis	North Carolina	NC	Cabarrus	35.3463	-80.5411	4
+28083	Kannapolis	North Carolina	NC	Cabarrus	35.4848	-80.6015	4
+28086	Kings Mountain	North Carolina	NC	Cleveland	35.2516	-81.3806	4
+27950	Knotts Island	North Carolina	NC	Currituck	36.5232	-75.9702	4
+27948	Kill Devil Hills	North Carolina	NC	Dare	36.0088	-75.6757	4
+27949	Kitty Hawk	North Carolina	NC	Dare	36.0646	-75.7057	4
+28349	Kenansville	North Carolina	NC	Duplin	35.0152	-77.8969	4
+27284	Kernersville	North Carolina	NC	Forsyth	36.1165	-80.0831	4
+27285	Kernersville	North Carolina	NC	Forsyth	36.1199	-80.0737	4
+27543	Kipling	North Carolina	NC	Harnett	35.4799	-78.8211	4
+27542	Kenly	North Carolina	NC	Johnston	35.6077	-78.1382	4
+28501	Kinston	North Carolina	NC	Lenoir	35.2783	-77.586	4
+28502	Kinston	North Carolina	NC	Lenoir	35.2627	-77.5816	4
+28503	Kinston	North Carolina	NC	Lenoir	35.3191	-77.595	4
+28504	Kinston	North Carolina	NC	Lenoir	35.206	-77.6576	4
+28449	Kure Beach	North Carolina	NC	New Hanover	33.9927	-77.9099	4
+27021	King	North Carolina	NC	Stokes	36.295	-80.356	4
+27544	Kittrell	North Carolina	NC	Vance	36.2042	-78.4241	4
+27545	Knightdale	North Carolina	NC	Wake	35.7789	-78.4898	4
+58049	Kathryn	North Dakota	ND	Barnes	46.7177	-97.9763	4
+58343	Knox	North Dakota	ND	Benson	48.3388	-99.6713	4
+58748	Kramer	North Dakota	ND	Bottineau	48.6867	-100.6716	4
+58051	Kindred	North Dakota	ND	Cass	46.6543	-97.0049	4
+58640	Killdeer	North Dakota	ND	Dunn	47.4109	-102.7762	4
+58549	Kintyre	North Dakota	ND	Emmons	46.5736	-99.9705	4
+58456	Kulm	North Dakota	ND	LaMoure	46.3073	-98.9427	4
+58744	Karlsruhe	North Dakota	ND	McHenry	48.1009	-100.5742	4
+58847	Keene	North Dakota	ND	McKenzie	47.9405	-102.8906	4
+58455	Kensal	North Dakota	ND	Stutsman	47.2726	-98.7206	4
+58746	Kenmare	North Dakota	ND	Ward	48.7182	-102.0852	4
+68956	Kenesaw	Nebraska	NE	Adams	40.6165	-98.6572	4
+68845	Kearney	Nebraska	NE	Buffalo	40.7514	-99.1291	4
+68847	Kearney	Nebraska	NE	Buffalo	40.7136	-99.0779	4
+68848	Kearney	Nebraska	NE	Buffalo	40.6861	-99.0693	4
+68849	Kearney	Nebraska	NE	Buffalo	40.8497	-99.0741	4
+69216	Kilgore	Nebraska	NE	Cherry	42.9146	-100.9884	4
+69144	Keystone	Nebraska	NE	Keith	41.2621	-101.6282	4
+69145	Kimball	Nebraska	NE	Kimball	41.2321	-103.6602	4
+68034	Kennard	Nebraska	NE	Washington	41.4526	-96.1903	4
+03847	Kearsarge	New Hampshire	NH	Carroll	44.0753	-71.1176	4
+03431	Keene	New Hampshire	NH	Cheshire	42.9627	-72.2955	4
+03435	Keene	New Hampshire	NH	Cheshire	42.9337	-72.2781	4
+03848	Kingston	New Hampshire	NH	Rockingham	42.9133	-71.0639	4
+07032	Kearny	New Jersey	NJ	Hudson	40.7647	-74.1471	4
+07099	Kearny	New Jersey	NJ	Hudson	40.7328	-74.0755	4
+08824	Kendall Park	New Jersey	NJ	Middlesex	40.4208	-74.5529	4
+08832	Keasbey	New Jersey	NJ	Middlesex	40.5192	-74.3021	4
+07734	Keansburg	New Jersey	NJ	Monmouth	40.4414	-74.1306	4
+07735	Keyport	New Jersey	NJ	Monmouth	40.4332	-74.1996	4
+07847	Kenvil	New Jersey	NJ	Morris	40.8819	-74.621	4
+08528	Kingston	New Jersey	NJ	Somerset	40.3828	-74.6096	4
+07033	Kenilworth	New Jersey	NJ	Union	40.6759	-74.2944	4
+87117	Kirtland Afb	New Mexico	NM	Bernalillo	35.0203	-106.5503	1
+88122	Kenna	New Mexico	NM	Roosevelt	33.8423	-103.7719	4
+87417	Kirtland	New Mexico	NM	San Juan	36.741	-108.351	4
+12107	Knox	New York	NY	Albany	42.66	-74.1168	4
+13794	Killawog	New York	NY	Broome	42.4006	-76.0208	4
+13795	Kirkwood	New York	NY	Broome	42.0695	-75.7967	4
+14748	Kill Buck	New York	NY	Cattaraugus	42.145	-78.6466	4
+13081	King Ferry	New York	NY	Cayuga	42.6635	-76.6216	4
+14747	Kennedy	New York	NY	Chautauqua	42.1508	-79.0964	4
+12911	Keeseville	New York	NY	Clinton	44.505	-73.4801	4
+12924	Keeseville	New York	NY	Clinton	44.4777	-73.5843	4
+12106	Kinderhook	New York	NY	Columbia	42.3767	-73.7183	4
+12942	Keene	New York	NY	Essex	44.2555	-73.7915	4
+12943	Keene Valley	New York	NY	Essex	44.2024	-73.7731	4
+12944	Keeseville	New York	NY	Essex	44.4999	-73.4745	4
+13362	Knoxboro	New York	NY	Oneida	42.9803	-75.5186	4
+13082	Kirkville	New York	NY	Onondaga	43.0981	-75.955	4
+14476	Kendall	New York	NY	Orleans	43.3284	-78.0304	4
+14477	Kent	New York	NY	Orleans	43.3341	-78.1355	4
+14479	Knowlesville	New York	NY	Orleans	43.2363	-78.3138	4
+11415	Kew Gardens	New York	NY	Queens	40.7069	-73.8297	4
+14856	Kanona	New York	NY	Steuben	42.3742	-77.3648	4
+11754	Kings Park	New York	NY	Suffolk	40.8861	-73.2438	4
+12749	Kauneonga Lake	New York	NY	Sullivan	41.6874	-74.8358	4
+12750	Kenoza Lake	New York	NY	Sullivan	41.7296	-74.9611	4
+12751	Kiamesha Lake	New York	NY	Sullivan	41.6838	-74.6724	4
+12401	Kingston	New York	NY	Ulster	41.9697	-74.0668	4
+12402	Kingston	New York	NY	Ulster	41.927	-73.9974	4
+12446	Kerhonkson	New York	NY	Ulster	41.7939	-74.3035	4
+12844	Kattskill Bay	New York	NY	Warren	43.4754	-73.6272	1
+10536	Katonah	New York	NY	Westchester	41.2709	-73.6841	4
+14478	Keuka Park	New York	NY	Yates	42.5708	-77.1226	4
+44048	Kingsville	Ohio	OH	Ashtabula	41.8723	-80.6601	4
+44427	Kensington	Ohio	OH	Columbiana	40.7142	-80.9381	4
+43828	Keene	Ohio	OH	Coshocton	40.3513	-81.8736	4
+43032	Kilbourne	Ohio	OH	Delaware	40.3286	-82.9588	4
+43438	Kelleys Island	Ohio	OH	Erie	41.6008	-82.7068	4
+45643	Kerr	Ohio	OH	Gallia	38.8683	-82.2562	4
+43749	Kimbolton	Ohio	OH	Guernsey	40.1589	-81.549	4
+43750	Kipling	Ohio	OH	Guernsey	39.9945	-81.5006	4
+43326	Kenton	Ohio	OH	Hardin	40.6404	-83.6111	4
+44637	Killbuck	Ohio	OH	Holmes	40.4933	-81.9837	4
+45645	Kitts Hill	Ohio	OH	Lawrence	38.5649	-82.5489	4
+43033	Kirkersville	Ohio	OH	Licking	39.961	-82.5998	4
+44049	Kipton	Ohio	OH	Lorain	41.2664	-82.3064	4
+44240	Kent	Ohio	OH	Portage	41.1449	-81.3498	4
+44242	Kent	Ohio	OH	Portage	41.1537	-81.3579	4
+44243	Kent	Ohio	OH	Portage	41.1475	-81.3415	4
+45853	Kalida	Ohio	OH	Putnam	40.9828	-84.1994	4
+45644	Kingston	Ohio	OH	Ross	39.4414	-82.8488	4
+44841	Kansas	Ohio	OH	Seneca	41.2512	-83.306	4
+45336	Kettlersville	Ohio	OH	Shelby	40.4413	-84.2626	4
+44428	Kinsman	Ohio	OH	Trumbull	41.4354	-80.5765	4
+45034	Kings Mills	Ohio	OH	Warren	39.358	-84.2473	4
+44636	Kidron	Ohio	OH	Wayne	40.7384	-81.7428	4
+43531	Kunkle	Ohio	OH	Williams	41.6367	-84.4952	4
+43330	Kirby	Ohio	OH	Wyandot	40.813	-83.4196	4
+74747	Kemp	Oklahoma	OK	Bryan	33.773	-96.3555	4
+74748	Kenefic	Oklahoma	OK	Bryan	34.1481	-96.3622	4
+73946	Kenton	Oklahoma	OK	Cimarron	36.9031	-102.9653	4
+73947	Keyes	Oklahoma	OK	Cimarron	36.8003	-102.2361	4
+74039	Kellyville	Oklahoma	OK	Creek	35.9171	-96.218	4
+74041	Kiefer	Oklahoma	OK	Creek	35.9528	-96.061	4
+74347	Kansas	Oklahoma	OK	Delaware	36.2161	-94.8114	4
+73753	Kremlin	Oklahoma	OK	Garfield	36.5207	-97.8542	4
+74552	Kinta	Oklahoma	OK	Haskell	35.1193	-95.2377	4
+74941	Keota	Oklahoma	OK	Haskell	35.2645	-94.9028	4
+74641	Kaw City	Oklahoma	OK	Kay	36.8382	-96.8833	4
+73750	Kingfisher	Oklahoma	OK	Kingfisher	35.8636	-97.9473	4
+73439	Kingston	Oklahoma	OK	Marshall	33.9517	-96.712	4
+74349	Ketchum	Oklahoma	OK	Mayes	36.5245	-95.0239	4
+74553	Kiowa	Oklahoma	OK	Pittsburg	34.7278	-95.9328	4
+74554	Krebs	Oklahoma	OK	Pittsburg	34.9255	-95.7216	4
+74849	Konawa	Oklahoma	OK	Seminole	34.9708	-96.7343	4
+97848	Kimberly	Oregon	OR	Grant	44.7226	-119.5965	4
+97531	Kerby	Oregon	OR	Josephine	42.2093	-123.6573	4
+97601	Klamath Falls	Oregon	OR	Klamath	42.2933	-121.8169	4
+97602	Klamath Falls	Oregon	OR	Klamath	42.2249	-121.7817	4
+97603	Klamath Falls	Oregon	OR	Klamath	42.1919	-121.7241	4
+97627	Keno	Oregon	OR	Klamath	42.1265	-121.93	4
+97307	Keizer	Oregon	OR	Marion	44.9901	-123.0262	4
+97033	Kent	Oregon	OR	Sherman	45.0838	-120.6649	4
+16201	Kittanning	Pennsylvania	PA	Armstrong	40.8155	-79.5107	4
+16136	Koppel	Pennsylvania	PA	Beaver	40.8348	-80.328	4
+19529	Kempton	Pennsylvania	PA	Berks	40.6328	-75.8513	4
+19530	Kutztown	Pennsylvania	PA	Berks	40.5214	-75.7774	4
+18930	Kintnersville	Pennsylvania	PA	Bucks	40.531	-75.2117	4
+16041	Karns City	Pennsylvania	PA	Butler	41.0022	-79.716	4
+19346	Kelton	Pennsylvania	PA	Chester	39.8087	-75.878	4
+19347	Kemblesville	Pennsylvania	PA	Chester	39.749	-75.8241	4
+19348	Kennett Square	Pennsylvania	PA	Chester	39.855	-75.7	4
+19442	Kimberton	Pennsylvania	PA	Chester	40.1307	-75.5721	4
+16232	Knox	Pennsylvania	PA	Clarion	41.2245	-79.5194	4
+16331	Kossuth	Pennsylvania	PA	Clarion	41.2926	-79.5655	4
+16845	Karthaus	Pennsylvania	PA	Clearfield	41.1136	-78.0875	4
+16847	Kylertown	Pennsylvania	PA	Clearfield	40.9934	-78.1672	4
+15846	Kersey	Pennsylvania	PA	Elk	41.3563	-78.6015	4
+15449	Keisterville	Pennsylvania	PA	Fayette	39.9636	-79.7853	4
+15752	Kent	Pennsylvania	PA	Indiana	40.5412	-79.282	1
+15847	Knox Dale	Pennsylvania	PA	Jefferson	41.0862	-79.0264	4
+17535	Kinzers	Pennsylvania	PA	Lancaster	40.0053	-76.0493	4
+17536	Kirkwood	Pennsylvania	PA	Lancaster	39.8257	-76.0933	4
+17039	Kleinfeltersville	Pennsylvania	PA	Lebanon	40.3005	-76.2584	4
+18704	Kingston	Pennsylvania	PA	Luzerne	41.2742	-75.8903	4
+16735	Kane	Pennsylvania	PA	McKean	41.6619	-78.7978	4
+18058	Kunkletown	Pennsylvania	PA	Monroe	40.8999	-75.476	4
+18333	Kresgeville	Pennsylvania	PA	Monroe	40.8982	-75.5074	4
+19406	King Of Prussia	Pennsylvania	PA	Montgomery	40.0956	-75.3737	4
+19443	Kulpsville	Pennsylvania	PA	Montgomery	40.241	-75.3439	4
+17834	Kulpmont	Pennsylvania	PA	Northumberland	40.7933	-76.4744	4
+17941	Klingerstown	Pennsylvania	PA	Schuylkill	40.6676	-76.6507	4
+18231	Kelayres	Pennsylvania	PA	Schuylkill	40.9002	-76.0054	4
+17833	Kreamer	Pennsylvania	PA	Snyder	40.8031	-76.9639	4
+15548	Kantner	Pennsylvania	PA	Somerset	40.1011	-78.9387	4
+18826	Kingsley	Pennsylvania	PA	Susquehanna	41.7659	-75.7831	4
+16928	Knoxville	Pennsylvania	PA	Tioga	41.9596	-77.4357	4
+16374	Kennerdell	Pennsylvania	PA	Venango	41.2848	-79.7393	4
+02836	Kenyon	Rhode Island	RI	Washington	41.4474	-71.6204	4
+02881	Kingston	Rhode Island	RI	Washington	41.4803	-71.5292	4
+29067	Kershaw	South Carolina	SC	Lancaster	34.5578	-80.5546	4
+29355	Kinards	South Carolina	SC	Newberry	34.3804	-81.7773	4
+29556	Kingstree	South Carolina	SC	Williamsburg	33.6878	-79.7832	4
+57355	Kimball	South Dakota	SD	Brule	43.7467	-98.9584	4
+57245	Kranzburg	South Dakota	SD	Codington	44.8923	-96.9174	4
+57634	Keldron	South Dakota	SD	Corson	45.7528	-101.8843	4
+57354	Kaylor	South Dakota	SD	Hutchinson	43.3341	-97.7569	4
+57543	Kadoka	South Dakota	SD	Jackson	43.8446	-101.5523	4
+57544	Kennebec	South Dakota	SD	Lyman	43.8921	-99.8502	4
+57752	Kyle	South Dakota	SD	Oglala Lakota County	43.425	-102.1765	4
+57751	Keystone	South Dakota	SD	Pennington	43.8848	-103.3995	4
+37082	Kingston Springs	Tennessee	TN	Cheatham	36.0953	-87.1156	4
+38233	Kenton	Tennessee	TN	Gibson	36.1906	-89.0229	4
+37765	Kyles Ford	Tennessee	TN	Hancock	36.5721	-83.0507	4
+37901	Knoxville	Tennessee	TN	Knox	36.0323	-83.8848	4
+37902	Knoxville	Tennessee	TN	Knox	35.9625	-83.9209	4
+37909	Knoxville	Tennessee	TN	Knox	35.946	-84.0235	4
+37912	Knoxville	Tennessee	TN	Knox	36.0055	-83.9773	4
+37914	Knoxville	Tennessee	TN	Knox	35.9918	-83.8496	4
+37915	Knoxville	Tennessee	TN	Knox	35.9721	-83.901	4
+37916	Knoxville	Tennessee	TN	Knox	35.9556	-83.9336	4
+37917	Knoxville	Tennessee	TN	Knox	35.998	-83.9152	4
+37918	Knoxville	Tennessee	TN	Knox	36.0501	-83.9226	4
+37919	Knoxville	Tennessee	TN	Knox	35.9244	-84.0015	4
+37920	Knoxville	Tennessee	TN	Knox	35.8929	-83.9387	4
+37921	Knoxville	Tennessee	TN	Knox	35.9793	-84.003	4
+37922	Knoxville	Tennessee	TN	Knox	35.858	-84.1194	4
+37923	Knoxville	Tennessee	TN	Knox	35.9331	-84.0761	4
+37924	Knoxville	Tennessee	TN	Knox	36.032	-83.8021	4
+37927	Knoxville	Tennessee	TN	Knox	35.9901	-83.9622	4
+37928	Knoxville	Tennessee	TN	Knox	35.9901	-83.9622	4
+37929	Knoxville	Tennessee	TN	Knox	35.9606	-83.9207	4
+37930	Knoxville	Tennessee	TN	Knox	35.9029	-83.9536	4
+37931	Knoxville	Tennessee	TN	Knox	35.9924	-84.1201	4
+37932	Knoxville	Tennessee	TN	Knox	35.9335	-84.1481	4
+37933	Knoxville	Tennessee	TN	Knox	35.9901	-83.9622	4
+37934	Knoxville	Tennessee	TN	Knox	35.8762	-84.1746	4
+37938	Knoxville	Tennessee	TN	Knox	36.1055	-83.946	4
+37939	Knoxville	Tennessee	TN	Knox	35.9901	-83.9622	4
+37940	Knoxville	Tennessee	TN	Knox	35.9901	-83.9622	4
+37950	Knoxville	Tennessee	TN	Knox	35.9901	-83.9622	4
+37995	Knoxville	Tennessee	TN	Knox	35.9606	-83.9207	4
+37996	Knoxville	Tennessee	TN	Knox	35.9901	-83.9622	4
+37997	Knoxville	Tennessee	TN	Knox	35.9901	-83.9622	4
+37998	Knoxville	Tennessee	TN	Knox	35.9351	-83.7503	4
+37348	Kelso	Tennessee	TN	Lincoln	35.1024	-86.4683	4
+37763	Kingston	Tennessee	TN	Roane	35.8528	-84.4971	4
+37764	Kodak	Tennessee	TN	Sevier	35.9722	-83.6171	4
+37660	Kingsport	Tennessee	TN	Sullivan	36.5484	-82.5618	4
+37662	Kingsport	Tennessee	TN	Sullivan	36.5484	-82.5618	4
+37663	Kingsport	Tennessee	TN	Sullivan	36.4715	-82.4834	4
+37664	Kingsport	Tennessee	TN	Sullivan	36.5208	-82.5168	4
+37665	Kingsport	Tennessee	TN	Sullivan	36.5799	-82.5733	4
+37669	Kingsport	Tennessee	TN	Sullivan	36.5484	-82.5618	4
+77452	Kenney	Texas	TX	Austin	30.0477	-96.3269	4
+76540	Killeen	Texas	TX	Bell	31.1171	-97.7278	4
+76541	Killeen	Texas	TX	Bell	31.1164	-97.7278	4
+76542	Killeen	Texas	TX	Bell	31.0376	-97.6809	4
+76543	Killeen	Texas	TX	Bell	31.1172	-97.6651	4
+76547	Killeen	Texas	TX	Bell	31.1171	-97.7278	4
+76549	Killeen	Texas	TX	Bell	31.0065	-97.841	4
+76652	Kopperl	Texas	TX	Bosque	32.1035	-97.5421	4
+77862	Kurten	Texas	TX	Brazos	30.7871	-96.2641	4
+75562	Kildare	Texas	TX	Cass	32.9468	-94.2539	4
+79051	Kerrick	Texas	TX	Dallam	36.4956	-102.2427	1
+75448	Klondike	Texas	TX	Delta	33.3034	-95.8018	4
+76249	Krum	Texas	TX	Denton	33.2734	-97.2675	4
+77451	Kendleton	Texas	TX	Fort Bend	29.447	-96.0036	4
+75848	Kirvin	Texas	TX	Freestone	31.7666	-96.3303	4
+77565	Kemah	Texas	TX	Galveston	29.5236	-95.0276	4
+75662	Kilgore	Texas	TX	Gregg	32.3836	-94.8653	4
+75663	Kilgore	Texas	TX	Gregg	32.387	-94.8951	4
+78638	Kingsbury	Texas	TX	Guadalupe	29.6726	-97.8306	4
+77625	Kountze	Texas	TX	Hardin	30.3703	-94.3259	4
+77325	Kingwood	Texas	TX	Harris	30.0569	-95.1835	4
+77339	Kingwood	Texas	TX	Harris	30.0569	-95.1835	4
+77345	Kingwood	Texas	TX	Harris	30.0336	-95.261	4
+77449	Katy	Texas	TX	Harris	29.8323	-95.736	4
+77450	Katy	Texas	TX	Harris	29.745	-95.7326	4
+77491	Katy	Texas	TX	Harris	29.7858	-95.8244	4
+77492	Katy	Texas	TX	Harris	29.7858	-95.8244	4
+77493	Katy	Texas	TX	Harris	29.8678	-95.8298	4
+77494	Katy	Texas	TX	Harris	29.7404	-95.8304	4
+75661	Karnack	Texas	TX	Harrison	32.6205	-94.2001	4
+78640	Kyle	Texas	TX	Hays	29.9966	-97.8335	4
+75143	Kemp	Texas	TX	Henderson	32.2486	-96.2161	4
+75847	Kennard	Texas	TX	Houston	31.3384	-95.1541	4
+79748	Knott	Texas	TX	Howard	32.4125	-101.6517	4
+75956	Kirbyville	Texas	TX	Jasper	30.6583	-93.8984	4
+76059	Keene	Texas	TX	Johnson	32.3937	-97.3287	4
+78118	Karnes City	Texas	TX	Karnes	28.8828	-97.9071	4
+78119	Kenedy	Texas	TX	Karnes	28.8046	-97.8456	4
+75142	Kaufman	Texas	TX	Kaufman	32.546	-96.2852	4
+78027	Kendalia	Texas	TX	Kendall	29.9406	-98.5166	4
+78028	Kerrville	Texas	TX	Kerr	30.0416	-99.1408	4
+78029	Kerrville	Texas	TX	Kerr	30.0332	-99.141	4
+78363	Kingsville	Texas	TX	Kleberg	27.4229	-97.8407	4
+78364	Kingsville	Texas	TX	Kleberg	27.5159	-97.8561	4
+79529	Knox City	Texas	TX	Knox	33.4183	-99.8137	4
+76539	Kempner	Texas	TX	Lampasas	31.0887	-98.0099	4
+76653	Kosse	Texas	TX	Limestone	31.3147	-96.6195	4
+78639	Kingsland	Texas	TX	Llano	30.6662	-98.4475	4
+75144	Kerens	Texas	TX	Navarro	32.1275	-96.2298	4
+79052	Kress	Texas	TX	Swisher	34.3737	-101.737	4
+76060	Kennedale	Texas	TX	Tarrant	32.6432	-97.2139	4
+76244	Keller	Texas	TX	Tarrant	32.931	-97.2843	4
+76248	Keller	Texas	TX	Tarrant	32.9276	-97.2489	4
+76939	Knickerbocker	Texas	TX	Tom Green	31.2501	-100.592	4
+78870	Knippa	Texas	TX	Uvalde	29.2911	-99.6372	4
+76369	Kamay	Texas	TX	Wichita	33.8579	-98.8081	4
+79745	Kermit	Texas	TX	Winkler	31.855	-103.0913	4
+84529	Kenilworth	Utah	UT	Carbon	39.6884	-110.8073	4
+84037	Kaysville	Utah	UT	Davis	41.0375	-111.9326	4
+84742	Kanarraville	Utah	UT	Iron	37.5389	-113.1841	4
+84741	Kanab	Utah	UT	Kane	37.0475	-112.5263	4
+84637	Kanosh	Utah	UT	Millard	38.8318	-112.4561	4
+84743	Kingston	Utah	UT	Piute	38.2158	-112.2049	4
+84744	Koosharem	Utah	UT	Sevier	38.5103	-111.8813	4
+84036	Kamas	Utah	UT	Summit	40.6414	-111.2619	4
+23401	Keller	Virginia	VA	Accomack	37.6193	-75.7638	4
+22946	Keene	Virginia	VA	Albemarle	37.856	-78.5699	4
+22947	Keswick	Virginia	VA	Albemarle	38.0531	-78.3396	4
+24624	Keen Mountain	Virginia	VA	Buchanan	37.2023	-81.9862	4
+23947	Keysville	Virginia	VA	Charlotte	37.0411	-78.4699	4
+23084	Kents Store	Virginia	VA	Fluvanna	37.8942	-78.1208	4
+23085	King And Queen Court House	Virginia	VA	King and Queen	37.6699	-76.8775	4
+22485	King George	Virginia	VA	King George	38.2811	-77.126	4
+23086	King William	Virginia	VA	King William	37.7202	-77.0998	4
+22482	Kilmarnock	Virginia	VA	Lancaster	37.7162	-76.382	4
+24265	Keokee	Virginia	VA	Lee	36.8239	-82.9772	4
+23944	Kenbridge	Virginia	VA	Lunenburg	36.933	-78.1242	4
+24566	Keeling	Virginia	VA	Pittsylvania	36.7156	-79.2783	4
+22832	Keezletown	Virginia	VA	Rockingham	38.4659	-78.7499	4
+22488	Kinsale	Virginia	VA	Westmoreland	38.0505	-76.5855	4
+05751	Killington	Vermont	VT	Rutland	43.6634	-72.7963	4
+99336	Kennewick	Washington	WA	Benton	46.2109	-119.168	4
+99337	Kennewick	Washington	WA	Benton	46.1814	-119.1383	4
+99338	Kennewick	Washington	WA	Benton	46.156	-119.264	4
+98625	Kalama	Washington	WA	Cowlitz	46.0112	-122.8166	4
+98626	Kelso	Washington	WA	Cowlitz	46.1485	-122.887	4
+99140	Keller	Washington	WA	Ferry	48.0236	-118.6547	4
+99335	Kahlotus	Washington	WA	Franklin	46.6779	-118.5337	4
+98028	Kenmore	Washington	WA	King	47.7542	-122.2475	4
+98030	Kent	Washington	WA	King	47.3866	-122.2109	4
+98031	Kent	Washington	WA	King	47.388	-122.1932	4
+98032	Kent	Washington	WA	King	47.3776	-122.2854	4
+98033	Kirkland	Washington	WA	King	47.6786	-122.1894	4
+98034	Kirkland	Washington	WA	King	47.7188	-122.1966	4
+98035	Kent	Washington	WA	King	47.3809	-122.2348	4
+98042	Kent	Washington	WA	King	47.368	-122.1206	4
+98064	Kent	Washington	WA	King	47.3809	-122.2348	4
+98083	Kirkland	Washington	WA	King	47.6815	-122.2087	4
+98089	Kent	Washington	WA	King	47.3871	-122.2023	4
+98345	Keyport	Washington	WA	Kitsap	47.698	-122.6255	4
+98346	Kingston	Washington	WA	Kitsap	47.8108	-122.5255	4
+98934	Kittitas	Washington	WA	Kittitas	46.9806	-120.4163	4
+98628	Klickitat	Washington	WA	Klickitat	45.8171	-121.1526	4
+98344	Kapowsin	Washington	WA	Pierce	46.9899	-122.2226	4
+99141	Kettle Falls	Washington	WA	Stevens	48.6364	-118.0548	4
+54749	Knapp	Wisconsin	WI	Dunn	44.9545	-92.0752	4
+53812	Kieler	Wisconsin	WI	Grant	42.5814	-90.6026	4
+53939	Kingston	Wisconsin	WI	Green Lake	43.6911	-89.1302	4
+53140	Kenosha	Wisconsin	WI	Kenosha	42.6052	-87.8299	4
+53141	Kenosha	Wisconsin	WI	Kenosha	42.5847	-87.8212	4
+53142	Kenosha	Wisconsin	WI	Kenosha	42.556	-87.8705	4
+53143	Kenosha	Wisconsin	WI	Kenosha	42.5617	-87.8301	4
+53144	Kenosha	Wisconsin	WI	Kenosha	42.6058	-87.8762	4
+54216	Kewaunee	Wisconsin	WI	Kewaunee	44.4401	-87.5594	4
+53042	Kiel	Wisconsin	WI	Manitowoc	43.9341	-87.9956	4
+54215	Kellnersville	Wisconsin	WI	Manitowoc	44.2226	-87.8017	4
+54135	Keshena	Wisconsin	WI	Menominee	44.9146	-88.6357	4
+54638	Kendall	Wisconsin	WI	Monroe	43.7922	-90.3685	4
+54130	Kaukauna	Wisconsin	WI	Outagamie	44.2956	-88.2717	4
+54136	Kimberly	Wisconsin	WI	Outagamie	44.2701	-88.3384	4
+54537	Kennan	Wisconsin	WI	Price	45.535	-90.591	4
+53139	Kansasville	Wisconsin	WI	Racine	42.7012	-88.118	4
+54137	Krakow	Wisconsin	WI	Shawano	44.7635	-88.2593	4
+53044	Kohler	Wisconsin	WI	Sheboygan	43.7381	-87.7867	4
+53040	Kewaskum	Wisconsin	WI	Washington	43.5214	-88.1925	4
+54946	King	Wisconsin	WI	Waupaca	44.3365	-89.1463	4
+25115	Kanawha Falls	West Virginia	WV	Fayette	38.1426	-81.2065	4
+25118	Kimberly	West Virginia	WV	Fayette	38.1249	-81.3217	4
+25119	Kincaid	West Virginia	WV	Fayette	38.0407	-81.2701	4
+25248	Kenna	West Virginia	WV	Jackson	38.6232	-81.6217	4
+25430	Kearneysville	West Virginia	WV	Jefferson	39.322	-77.9588	4
+25628	Kistler	West Virginia	WV	Logan	37.7562	-81.8601	4
+24853	Kimball	West Virginia	WV	McDowell	37.4421	-81.512	4
+24855	Kyle	West Virginia	WV	McDowell	37.4082	-81.4257	4
+26578	Kingmont	West Virginia	WV	Marion	39.4466	-80.1762	4
+24731	Kegley	West Virginia	WV	Mercer	37.3971	-81.1318	4
+24732	Kellysville	West Virginia	WV	Mercer	37.3448	-80.9279	4
+26726	Keyser	West Virginia	WV	Mineral	39.4527	-78.8926	4
+25674	Kermit	West Virginia	WV	Mingo	37.8642	-82.3741	4
+26675	Keslers Cross Lanes	West Virginia	WV	Nicholas	38.2354	-80.9357	4
+26537	Kingwood	West Virginia	WV	Preston	39.4819	-79.7063	4
+26276	Kerens	West Virginia	WV	Randolph	39.0299	-79.7754	4
+26228	Kanawha Head	West Virginia	WV	Upshur	38.7618	-80.3727	4
+25530	Kenova	West Virginia	WV	Wayne	38.3569	-82.5255	4
+25534	Kiahsville	West Virginia	WV	Wayne	38.0915	-82.3274	4
+24854	Kopperston	West Virginia	WV	Wyoming	37.744	-81.575	4
+82516	Kinnear	Wyoming	WY	Fremont	43.2678	-108.9334	4
+82430	Kirby	Wyoming	WY	Hot Springs	43.8042	-108.1805	4
+82639	Kaycee	Wyoming	WY	Johnson	43.7236	-106.5632	4
+83101	Kemmerer	Wyoming	WY	Lincoln	41.7887	-110.5283	4
+83011	Kelly	Wyoming	WY	Teton	43.6094	-110.5442	4

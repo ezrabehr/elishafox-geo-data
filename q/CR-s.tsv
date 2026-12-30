@@ -1,0 +1,138 @@
+20102	San José	Provincia de Alajuela	01	Alajuela	10.0075	-84.2475	6
+20104	San Antonio	Provincia de Alajuela	01	Alajuela	9.9894	-84.2443	6
+20106	San Isidro	Provincia de Alajuela	01	Alajuela	10.0882	-84.1937	6
+20107	Sabanilla	Provincia de Alajuela	01	Alajuela	10.0732	-84.2143	6
+20108	San Rafael	Provincia de Alajuela	01	Alajuela	9.9598	-84.2278	6
+20114	Sarapiquí	Provincia de Alajuela	01	Alajuela	10.2655	-84.1878	6
+20201	San Ramón	Provincia de Alajuela	01	San Ramón	10.0873	-84.4699	6
+20202	Santiago	Provincia de Alajuela	01	San Ramón	10.0384	-84.5285	6
+20203	San Juan	Provincia de Alajuela	01	San Ramón	10.1061	-84.4622	6
+20206	San Rafael	Provincia de Alajuela	01	San Ramón	10.0267	-84.4748	6
+20207	San Isidro	Provincia de Alajuela	01	San Ramón	10.0869	-84.4501	6
+20302	San Isidro	Provincia de Alajuela	01	Grecia	10.1245	-84.2683	6
+20303	San José	Provincia de Alajuela	01	Grecia	10.0887	-84.2758	6
+20304	San Roque	Provincia de Alajuela	01	Grecia	10.1229	-84.2876	6
+20401	San Mateo	Provincia de Alajuela	01	San Mateo	9.9669	-84.5313	6
+20504	San Isidro	Provincia de Alajuela	01	Atenas	9.9955	-84.4332	6
+20506	San José	Provincia de Alajuela	01	Atenas	10.0146	-84.4042	6
+20507	Santa Eulalia	Provincia de Alajuela	01	Atenas	10.0149	-84.3753	6
+20602	San Miguel	Provincia de Alajuela	01	Naranjo	10.0714	-84.395	6
+20603	San José	Provincia de Alajuela	01	Naranjo	10.1517	-84.4044	6
+20605	San Jerónimo	Provincia de Alajuela	01	Naranjo	10.1241	-84.355	6
+20606	San Juan	Provincia de Alajuela	01	Naranjo	10.1198	-84.4155	6
+20704	Santiago	Provincia de Alajuela	01	Palmares	10.021	-84.4473	6
+20801	San Pedro	Provincia de Alajuela	01	Poás	10.0775	-84.2453	6
+20802	San Juan	Provincia de Alajuela	01	Poás	10.1333	-84.2357	6
+20803	San Rafael	Provincia de Alajuela	01	Poás	10.0985	-84.2578	6
+20805	Sabana Redonda	Provincia de Alajuela	01	Poás	10.1427	-84.2144	6
+21201	Sarchí Norte	Provincia de Alajuela	01	Valverde Vega	10.1403	-84.3273	6
+21202	Sarchí Sur	Provincia de Alajuela	01	Valverde Vega	10.0772	-84.3438	6
+21204	San Pedro	Provincia de Alajuela	01	Valverde Vega	10.1102	-84.3288	6
+21303	San José o Pizote	Provincia de Alajuela	01	Upala	10.9617	-85.1734	6
+21404	San Jorge	Provincia de Alajuela	01	Los Chiles	10.7187	-84.6101	6
+21501	San Rafael	Provincia de Alajuela	01	Guatuso	10.6806	-84.7883	6
+30104	San Nicolás	Provincia de Cartago	02	Cartago	9.8953	-83.9403	6
+30202	Santiago	Provincia de Cartago	02	Paraíso	9.8655	-83.8102	6
+30302	San Diego	Provincia de Cartago	02	La Unión	9.8929	-83.9956	6
+30303	San Juan	Provincia de Cartago	02	La Unión	9.9116	-84.0063	6
+30304	San Rafael	Provincia de Cartago	02	La Unión	9.9055	-83.9689	6
+30307	San Ramón	Provincia de Cartago	02	La Unión	9.938	-83.9899	6
+30504	Santa Cruz	Provincia de Cartago	02	Turrialba	10.0086	-83.7555	6
+30505	Santa Teresita	Provincia de Cartago	02	Turrialba	9.9879	-83.6658	6
+30509	Santa Rosa	Provincia de Cartago	02	Turrialba	9.9418	-83.7127	6
+30701	San Rafael	Provincia de Cartago	02	Oreamuno	9.8713	-83.8958	6
+30705	Santa Rosa	Provincia de Cartago	02	Oreamuno	10.0453	-83.864	6
+30802	San Isidro	Provincia de Cartago	02	El Guarco	9.7284	-83.9133	6
+50203	San Antonio	Provincia de Guanacaste	03	Nicoya	10.2594	-85.4006	6
+50205	Sámara	Provincia de Guanacaste	03	Nicoya	9.9109	-85.538	6
+50301	Santa Cruz	Provincia de Guanacaste	03	Santa Cruz	10.2388	-85.5991	6
+50503	Sardinal	Provincia de Guanacaste	03	Carrillo	10.5179	-85.6751	6
+50603	San Miguel	Provincia de Guanacaste	03	Cañas	10.3438	-85.0659	6
+50702	Sierra	Provincia de Guanacaste	03	Abangares	10.3222	-84.8996	6
+50703	San Juan	Provincia de Guanacaste	03	Abangares	10.2303	-84.9226	6
+50804	Santa Rosa	Provincia de Guanacaste	03	Tilarán	10.5062	-85.0004	6
+50902	Santa Rita	Provincia de Guanacaste	03	Nandayure	10.0392	-85.2838	6
+50904	San Pablo	Provincia de Guanacaste	03	Nandayure	10.018	-85.203	6
+51002	Santa Cecilia	Provincia de Guanacaste	03	La Cruz	11.0489	-85.372	6
+51004	Santa Elena	Provincia de Guanacaste	03	La Cruz	10.8938	-85.6968	6
+40103	San Francisco	Provincia de Heredia	04	Heredia	9.9925	-84.1312	6
+40202	San Pedro	Provincia de Heredia	04	Barva	10.0435	-84.1316	6
+40203	San Pablo	Provincia de Heredia	04	Barva	10.0421	-84.1145	6
+40204	San Roque	Provincia de Heredia	04	Barva	10.0153	-84.1367	6
+40205	Santa Lucía	Provincia de Heredia	04	Barva	10.0237	-84.1129	6
+40206	San José de la Montaña	Provincia de Heredia	04	Barva	10.0955	-84.1106	6
+40301	Santo Domingo	Provincia de Heredia	04	Santo Domingo	9.9798	-84.0908	6
+40302	San Vicente	Provincia de Heredia	04	Santo Domingo	9.9899	-84.08	6
+40303	San Miguel	Provincia de Heredia	04	Santo Domingo	9.9812	-84.0549	6
+40305	Santo Tomás	Provincia de Heredia	04	Santo Domingo	9.9795	-84.0763	6
+40306	Santa Rosa	Provincia de Heredia	04	Santo Domingo	9.9707	-84.1002	6
+40401	Santa Bárbara	Provincia de Heredia	04	Santa Bárbara	10.0376	-84.1587	6
+40402	San Pedro	Provincia de Heredia	04	Santa Bárbara	10.032	-84.1682	6
+40403	San Juan	Provincia de Heredia	04	Santa Bárbara	10.0213	-84.159	6
+40405	Santo Domingo	Provincia de Heredia	04	Santa Bárbara	10.113	-84.1485	6
+40501	San Rafael	Provincia de Heredia	04	San Rafael	10.0161	-84.0994	6
+40502	San Josecito	Provincia de Heredia	04	San Rafael	10.0113	-84.1113	6
+40503	Santiago	Provincia de Heredia	04	San Rafael	10.0068	-84.1008	6
+40601	San Isidro	Provincia de Heredia	04	San Isidro	10.0125	-84.0533	6
+40602	San José	Provincia de Heredia	04	San Isidro	10.0293	-84.0275	6
+40604	San Francisco	Provincia de Heredia	04	San Isidro	10.0091	-84.0661	6
+40701	San Antonio	Provincia de Heredia	04	Belén	9.9782	-84.1861	6
+40801	San Joaquín	Provincia de Heredia	04	Flores	10.0064	-84.1556	6
+40901	San Pablo	Provincia de Heredia	04	San Pablo	9.9994	-84.0905	6
+70301	Siquirres	Provincia de Limón	06	Siquirres	10.1589	-83.4546	6
+70402	Sixaola	Provincia de Limón	06	Talamanca	9.5628	-82.6645	6
+60202	San Juan Grande	Provincia de Puntarenas	07	Esparza	9.9313	-84.6793	6
+60204	San Rafael	Provincia de Puntarenas	07	Esparza	9.981	-84.6013	6
+60205	San Jerónimo	Provincia de Puntarenas	07	Esparza	10.0634	-84.6562	6
+60403	San Isidro	Provincia de Puntarenas	07	Montes de Oro	10.053	-84.7213	6
+60503	Sierpe	Provincia de Puntarenas	07	Osa	8.75	-83.5377	6
+60602	Savegre	Provincia de Puntarenas	07	Quepos	9.3562	-83.9455	6
+60801	San Vito	Provincia de Puntarenas	07	Coto Brus	8.8653	-82.95	6
+60802	Sabalito	Provincia de Puntarenas	07	Coto Brus	8.8165	-82.9015	6
+10106	San Francisco de Dos Ríos	Provincia de San José	08	San José	9.9082	-84.0592	6
+10111	San Sebastián	Provincia de San José	08	San José	9.9106	-84.0823	6
+10202	San Antonio	Provincia de San José	08	Escazú	9.894	-84.14	6
+10203	San Rafael	Provincia de San José	08	Escazú	9.9405	-84.1507	6
+10302	San Miguel	Provincia de San José	08	Desamparados	9.8393	-84.0517	6
+10303	San Juan de Dios	Provincia de San José	08	Desamparados	9.878	-84.0886	6
+10304	San Rafael Arriba	Provincia de San José	08	Desamparados	9.8759	-84.0735	6
+10305	San Antonio	Provincia de San José	08	Desamparados	9.899	-84.0464	6
+10308	San Cristóbal	Provincia de San José	08	Desamparados	9.7544	-83.9985	6
+10311	San Rafael Abajo	Provincia de San José	08	Desamparados	9.8952	-84.0829	6
+10401	Santiago	Provincia de San José	08	Puriscal	9.8202	-84.3063	6
+10405	San Rafael	Provincia de San José	08	Puriscal	9.8259	-84.2783	6
+10408	San Antonio	Provincia de San José	08	Puriscal	9.8636	-84.3015	6
+10501	San Marcos	Provincia de San José	08	Tarrazú	9.6724	-84.0048	6
+10502	San Lorenzo	Provincia de San José	08	Tarrazú	9.5591	-84.0333	6
+10503	San Carlos	Provincia de San José	08	Tarrazú	9.6097	-84.1129	6
+10604	San Gabriel	Provincia de San José	08	Aserrí	9.7861	-84.1101	6
+10607	Salitrillos	Provincia de San José	08	Aserrí	9.8446	-84.0828	6
+10802	San Francisco	Provincia de San José	08	Goicoechea	9.9417	-84.0728	6
+10901	Santa Ana	Provincia de San José	08	Santa Ana	9.931	-84.1759	6
+10902	Salitral	Provincia de San José	08	Santa Ana	9.8922	-84.1705	6
+11002	San Josecito	Provincia de San José	08	Alajuelita	9.8897	-84.1043	6
+11003	San Antonio	Provincia de San José	08	Alajuelita	9.874	-84.1238	6
+11005	San Felipe	Provincia de San José	08	Alajuelita	9.9093	-84.1149	6
+11101	San Isidro	Provincia de San José	08	Vázquez de Coronado	9.9726	-83.9922	6
+11102	San Rafael	Provincia de San José	08	Vázquez de Coronado	9.9785	-83.9515	6
+11201	San Ignacio	Provincia de San José	08	Acosta	9.7993	-84.1632	6
+11205	Sabanillas	Provincia de San José	08	Acosta	9.702	-84.2647	6
+11301	San Juan	Provincia de San José	08	Tibás	9.9634	-84.076	6
+11401	San Vicente	Provincia de San José	08	Moravia	9.9636	-84.0486	6
+11402	San Jerónimo	Provincia de San José	08	Moravia	10.0313	-84.0055	6
+11501	San Pedro	Provincia de San José	08	Montes de Oca	9.9337	-84.046	6
+11502	Sabanilla	Provincia de San José	08	Montes de Oca	9.9442	-84.0319	6
+11504	San Rafael	Provincia de San José	08	Montes de Oca	9.9465	-83.9934	6
+11601	San Pablo	Provincia de San José	08	Turrubares	9.9073	-84.4508	6
+11602	San Pedro	Provincia de San José	08	Turrubares	9.8751	-84.4491	6
+11603	San Juan de Mata	Provincia de San José	08	Turrubares	9.8242	-84.5248	6
+11604	San Luis	Provincia de San José	08	Turrubares	9.8354	-84.4664	6
+11701	Santa María	Provincia de San José	08	Dota	9.5874	-83.9699	6
+11803	Sánchez	Provincia de San José	08	Curridabat	9.9146	-84.0179	6
+11901	San Isidro de El General	Provincia de San José	08	Pérez Zeledón	9.3215	-83.7195	6
+11905	San Pedro	Provincia de San José	08	Pérez Zeledón	9.3267	-83.5132	6
+12001	San Pablo	Provincia de San José	08	León Cortés	9.6847	-84.0464	6
+12002	San Andrés	Provincia de San José	08	León Cortés	9.7223	-84.0782	6
+12004	San Isidro	Provincia de San José	08	León Cortés	9.6771	-84.082	6
+12005	Santa Cruz	Provincia de San José	08	León Cortés	9.7253	-84.0129	6
+12006	San Antonio	Provincia de San José	08	León Cortés	9.7233	-84.0521	6

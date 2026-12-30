@@ -1,0 +1,84 @@
+T0G	North Central Alberta (Slave Lake)	Alberta	AB		55.6993	-114.4529	6
+T0H	Northwestern Alberta (High Level)	Alberta	AB		57.5403	-116.9153	6
+T0P	Northeastern Alberta (Fort Chipewyan)	Alberta	AB		58.2626	-110.7467	5
+V7G	North Vancouver Outer East	British Columbia	BC	Vancouver	49.3678	-122.9278	6
+V7H	North Vancouver Inner East	British Columbia	BC	Vancouver	49.3551	-122.9802	6
+V7J	North Vancouver East Central	British Columbia	BC	Vancouver	49.3622	-123.0178	6
+V7K	North Vancouver North Central	British Columbia	BC	Vancouver	49.3597	-123.0377	6
+V7L	North Vancouver South Central	British Columbia	BC	Vancouver	49.316	-123.0576	6
+V7M	North Vancouver Southwest Central	British Columbia	BC	Vancouver	49.3222	-123.0834	6
+V7N	North Vancouver Northwest Central	British Columbia	BC	Vancouver	49.35	-123.0679	6
+V7P	North Vancouver Southwest	British Columbia	BC	Vancouver	49.322	-123.1149	6
+V7R	North Vancouver Northwest	British Columbia	BC	Vancouver	49.3775	-123.0862	6
+V0C	Northern British Columbia (Fort Nelson)	British Columbia	BC		58.3874	-125.7167	6
+V0N	North Island, Sunshine Coast, and Southern Gulf Islands (Whistler)	British Columbia	BC		51.2944	-126.0745	5
+V0P	North Central Island and Bute Inlet Region (Gold River)	British Columbia	BC		49.8866	-126.2673	5
+V1L	Nelson	British Columbia	BC		49.4999	-117.2855	4
+V3L	New Westminster Northeast	British Columbia	BC	New Westminster 	49.2201	-122.8998	1
+V3M	New Westminster Southwest (Includes Annacis Island)	British Columbia	BC	New Westminster 	49.1886	-122.9384	1
+V9R	Nanaimo South	British Columbia	BC	Nanaimo	49.1609	-123.9825	1
+V9S	Nanaimo Central	British Columbia	BC	Nanaimo	49.1886	-123.963	1
+V9T	Nanaimo North	British Columbia	BC	Nanaimo	49.2146	-124.02	4
+V9V	Nanaimo Northwest	British Columbia	BC	Nanaimo	49.2391	-124.0227	1
+R0B	Northern Manitoba (Norway House)	Manitoba	MB		56.2701	-96.9118	6
+R0C	North Interlake (Stonewall)	Manitoba	MB		51.4132	-97.8525	6
+R1C	Narol	Manitoba	MB		50.055	-96.9781	4
+E5T	Norton	New Brunswick	NB		45.6508	-65.7302	4
+E6G	Nackawic	New Brunswick	NB		45.9967	-67.2403	4
+E9G	Neguac	New Brunswick	NB		47.2489	-65.0741	4
+A0G	Northeast Newfoundland (Lewisporte)	Newfoundland and Labrador	NL		48.8657	-54.7296	6
+A0J	Northern Newfoundland (Springdale)	Newfoundland and Labrador	NL		49.5067	-56.2616	5
+A0K	Northwest Newfoundland/Eastern Labrador (Mary's Harbour)	Newfoundland and Labrador	NL		52.7359	-57.9825	5
+A0R	North/Western Labrador (Churchill Falls)	Newfoundland and Labrador	NL		53.54	-65.112	6
+B0C	North Victoria County (Dingwall)	Nova Scotia	NS		46.6482	-60.5396	6
+B1H	New Waterford	Nova Scotia	NS		46.2501	-60.0817	4
+B1V	North Sydney North	Nova Scotia	NS		46.2437	-60.2313	1
+B2A	North Sydney South Central	Nova Scotia	NS		46.1169	-60.3769	1
+B2H	New Glasgow	Nova Scotia	NS		45.5834	-62.6486	4
+K0A	National Capital Region (Almonte)	Ontario	ON		45.2557	-76.2754	5
+K2E	Nepean East	Ontario	ON	Nepean	45.3438	-75.7157	1
+K2G	Nepean (Davidson Heights)	Ontario	ON	Nepean	45.3211	-75.7391	1
+K2H	Nepean (Bells Corners)	Ontario	ON	Nepean	45.3433	-75.8265	1
+K2J	Nepean (Barrhaven)	Ontario	ON	Nepean	45.2691	-75.7518	1
+K2R	Nepean (Fallowfield Village / Cedarhill Estates / Orchard Estates)	Ontario	ON	Nepean	45.2899	-75.8126	1
+K7R	Napanee	Ontario	ON		44.2501	-76.9494	4
+L0J	North Peel Regional Municipality (Kleinburg)	Ontario	ON		43.8566	-79.6485	6
+L0S	Niagara Regional Municipality (Fonthill)	Ontario	ON		42.9071	-79.0832	5
+L2E	Niagara Falls Central	Ontario	ON	Niagara Falls 	43.0537	-79.1018	1
+L2G	Niagara Falls Southeast	Ontario	ON	Niagara Falls 	43.0696	-79.0818	1
+L2H	Niagara Falls West	Ontario	ON	Niagara Falls 	43.1009	-79.1379	1
+L2J	Niagara Falls North	Ontario	ON	Niagara Falls 	43.1296	-79.1034	4
+L3X	Newmarket Southwest	Ontario	ON	Newmarket	44.0433	-79.4912	5
+L3Y	Newmarket Northeast	Ontario	ON	Newmarket	44.0565	-79.4555	1
+M2H	North York (Hillcrest Village)	Ontario	ON	North York 	43.8015	-79.3577	6
+M2J	North York (Fairview / Henry Farm / Oriole)	Ontario	ON	North York 	43.7801	-79.3479	6
+M2K	North York (Bayview Village)	Ontario	ON	North York 	43.7797	-79.3813	6
+M2L	North York (York Mills / Silver Hills)	Ontario	ON	North York 	43.7547	-79.3764	6
+M2P	North York (York Mills West)	Ontario	ON	North York 	43.75	-79.3978	6
+M3A	North York (York Heights / Victoria Village / Parkway East)	Ontario	ON	North York 	43.7545	-79.33	1
+M3H	North York (Armour Heights / Wilson Heights / Downsview North)	Ontario	ON	North York 	43.7535	-79.4472	1
+M3J	North York (Northwood Park / York University)	Ontario	ON	North York 	43.7694	-79.4921	1
+M3N	North York (Jane and Finch)	Ontario	ON	North York 	43.7568	-79.521	1
+M4A	North York (Sweeney Park / Wigmore Park)	Ontario	ON		43.7276	-79.3148	6
+M5M	North York (Bedford Park / Lawrence Park West / Lawrence Manor East)	Ontario	ON		43.7335	-79.4177	6
+M6A	North York (Lawrence Manor / Lawrence Heights)	Ontario	ON	North York 	43.7223	-79.4504	6
+M6B	North York (Glencairn)	Ontario	ON	North York 	43.7081	-79.4479	6
+M6L	North York (North Park / Maple Leaf Park / Upwood Park)	Ontario	ON	North York 	43.7137	-79.4869	6
+M9L	North York (Humber Summit)	Ontario	ON	North York 	43.7598	-79.5565	6
+M9M	North York (Humberlea / Emery)	Ontario	ON	North York 	43.7366	-79.5401	6
+P0A	Nipissing Central (Burk's Falls)	Ontario	ON	Nipissing	45.5881	-79.3546	6
+P0B	Nipissing South (Utterson)	Ontario	ON	Nipissing	45.1863	-79.4115	6
+P0H	Nipissing North (Callander)	Ontario	ON	Nipissing	46.3109	-79.3617	6
+P0V	Northwestern Ontario (Red Lake)	Ontario	ON		52.9648	-90.1505	6
+P1A	North Bay South	Ontario	ON	North Bay 	46.2801	-79.4502	1
+P1B	North Bay Central	Ontario	ON	North Bay 	46.3364	-79.583	1
+P1C	North Bay North	Ontario	ON	North Bay 	46.3397	-79.4223	1
+P7L	Neebing	Ontario	ON		48.1668	-89.4168	4
+J3T	Nicolet	Quebec	QC	Centre-du-Québec	46.2168	-72.6158	4
+H4A	Notre-Dame-de-Grâce Northeast	Quebec	QC	Notre-Dame-de-Grâce	45.4717	-73.6149	1
+H4B	Notre-Dame-de-Grâce Southwest	Quebec	QC	Notre-Dame-de-Grâce	45.4604	-73.6303	1
+J0M	Nunavik (Kuujjuaq)	Quebec	QC		58.3269	-72.1637	1
+S0J	Northern Saskatchewan (La Ronge)	Saskatchewan	SK		57.1992	-105.8242	6
+S0M	Northwestern Saskatchewan (Battleford)	Saskatchewan	SK		54.9235	-108.9572	6
+S0P	Northeastern Saskatchewan (Creighton)	Saskatchewan	SK		55.0162	-102.7415	6
+S9A	North Battleford	Saskatchewan	SK		52.7834	-108.2847	4

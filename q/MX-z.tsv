@@ -1,0 +1,987 @@
+20000	Zona Centro	Aguascalientes	01	Aguascalientes	21.8734	-102.2806	1
+20170	Zona Militar	Aguascalientes	01	Aguascalientes	21.8066	-102.2016	3
+20802	Zona Militar XIV	Aguascalientes	01	Calvillo	21.8797	-102.7142	3
+20470	Zacatequillas	Aguascalientes	01	Cosío	22.4431	-102.3106	4
+20670	Zona Centro	Aguascalientes	01	Pabellón de Arteaga	22.1918	-102.1492	1
+20305	Zacatenco	Aguascalientes	01	San Francisco de los Romo	22.0375	-102.3039	4
+22920	Zarahembla	Baja California	02	Ensenada	30.7769	-116.0435	3
+21010	Zona Industrial	Baja California	02	Mexicali	31.4225	-114.9991	3
+21070	Zacatecas	Baja California	02	Mexicali	31.7497	-115.1105	1
+21070	Zona Industrial	Baja California	02	Mexicali	31.7497	-115.1105	1
+21090	Zona Industrial	Baja California	02	Mexicali	31.7497	-115.1105	1
+21090	Zacatecas	Baja California	02	Mexicali	31.7497	-115.1105	1
+21324	Zaragoza	Baja California	02	Mexicali	32.6019	-115.533	4
+21325	Zona Progreso	Baja California	02	Mexicali	32.5709	-115.3834	1
+21355	Zona Urbana del Ejido Xochimilco	Baja California	02	Mexicali	32.5566	-115.4195	1
+21600	Zona del Canal	Baja California	02	Mexicali	32.3876	-115.0661	4
+21604	Zaragoza	Baja California	02	Mexicali	32.6019	-115.533	4
+21800	Zacatecas	Baja California	02	Mexicali	32.3666	-115.0052	3
+21450	Zorrilla	Baja California	02	Tecate	32.3479	-116.5672	1
+22000	Zona Centro	Baja California	02	Tijuana	32.4041	-116.8198	1
+22000	Zona Este	Baja California	02	Tijuana	32.4248	-116.8983	1
+22000	Zona Norte	Baja California	02	Tijuana	32.4248	-116.8983	1
+22010	Zona Urbana Río Tijuana	Baja California	02	Tijuana	32.5431	-116.7812	1
+22120	Zermeño (Mérida)	Baja California	02	Tijuana	32.4355	-116.9168	1
+22163	Zona Cerril General	Baja California	02	Tijuana	32.3915	-116.9576	1
+23600	Zona Centro	Baja California Sur	03	Comondú	25.0719	-111.5692	3
+23000	Zona Central	Baja California Sur	03	La Paz	24.1244	-110.2964	4
+23006	Zona Comercial	Baja California Sur	03	La Paz	24.1244	-110.2964	1
+23029	Zona Militar	Baja California Sur	03	La Paz	24.1629	-110.2981	1
+23050	Zona Industrial	Baja California Sur	03	La Paz	24.1244	-110.2964	4
+23089	Zona Antiguo Aeropuerto	Baja California Sur	03	La Paz	24.0844	-110.3274	3
+23405	Zona Hotelera San José del Cabo	Baja California Sur	03	Los Cabos	23.0437	-109.7423	3
+23427	Zacatal Zona Norte	Baja California Sur	03	Los Cabos	23.0993	-109.7173	3
+23430	Zacatal	Baja California Sur	03	Los Cabos	23.1422	-109.6714	1
+23454	Zona Hotelera	Baja California Sur	03	Los Cabos	22.909	-109.8769	3
+23880	Zaragoza	Baja California Sur	03	Loreto	25.793	-111.5507	3
+24500	Zona Industrial	Campeche	04	Campeche	19.7969	-90.5897	3
+24644	Zoh-laguna (alvaro Obregón)	Campeche	04	Calakmul	18.5931	-89.4171	4
+27905	Zaragoza	Coahuila de Zaragoza	05	Francisco I. Madero	25.6697	-103.337	1
+27442	Zaragoza	Coahuila de Zaragoza	05	Matamoros	25.5521	-103.2222	1
+25756	Zona Industrial	Coahuila de Zaragoza	05	Monclova	26.8969	-101.1944	1
+26517	Zeferino Garza de Hoyos	Coahuila de Zaragoza	05	Morelos	28.4106	-100.9113	3
+26010	Zaragoza	Coahuila de Zaragoza	05	Piedras Negras	28.6929	-100.5759	1
+25930	Zertuche	Coahuila de Zaragoza	05	Ramos Arizpe	25.654	-100.9887	4
+25020	Zapaliname	Coahuila de Zaragoza	05	Saltillo	25.0291	-101.1251	4
+25045	Zapateros	Coahuila de Zaragoza	05	Saltillo	25.0291	-101.1251	1
+25160	Zamora	Coahuila de Zaragoza	05	Saltillo	25.0291	-101.1251	1
+25220	Zona Industrial	Coahuila de Zaragoza	05	Saltillo	25.0291	-101.1251	1
+25333	Zacatera	Coahuila de Zaragoza	05	Saltillo	24.9135	-100.9795	4
+26809	Zona Industrial	Coahuila de Zaragoza	05	San Juan de Sabinas	28.064	-101.3898	1
+26860	Zaragoza	Coahuila de Zaragoza	05	San Juan de Sabinas	27.9167	-101.2167	1
+26930	Zaragoza	Coahuila de Zaragoza	05	San Juan de Sabinas	27.9058	-101.2043	1
+27277	Zaragoza	Coahuila de Zaragoza	05	Torreón	25.5238	-103.3548	4
+27277	Zaragoza Norte	Coahuila de Zaragoza	05	Torreón	25.5295	-103.3899	4
+27297	Zaragoza Sur	Coahuila de Zaragoza	05	Torreón	25.5388	-103.3319	1
+27370	Zacatecas	Coahuila de Zaragoza	05	Torreón	25.3664	-103.3401	1
+26450	Zaragoza Centro	Coahuila de Zaragoza	05	Zaragoza	28.4786	-100.9693	1
+26459	Zaragoza	Coahuila de Zaragoza	05	Zaragoza	28.4932	-100.9223	4
+28340	Zorrillos	Colima	06	Armería	18.9819	-104.0631	4
+28450	Zacualpan	Colima	06	Comala	19.3632	-103.8243	4
+28730	Zinacamitlán (Los Chicos)	Colima	06	Ixtlahuacán	18.9794	-103.696	4
+28800	Zona Centro El Colomo	Colima	06	Manzanillo	19.041	-104.1094	3
+30580	Zacualpita	Chiapas	07	Acapetahua	15.2758	-92.6697	4
+30584	Zacapulco la Bondad	Chiapas	07	Acapetahua	15.2536	-92.7081	3
+30584	Zacapulco	Chiapas	07	Acapetahua	15.2094	-92.6821	4
+30587	Zacatonal	Chiapas	07	Acapetahua	15.2436	-92.7694	4
+30940	Zapotal	Chiapas	07	Amatenango de la Frontera	15.6127	-92.0381	3
+30945	Zacatonal	Chiapas	07	Amatenango de la Frontera	15.5733	-92.1803	4
+30137	Zaragoza	Chiapas	07	Bella Vista	15.5928	-92.3058	4
+29776	Zitetic	Chiapas	07	Bochil	17.0439	-92.9924	3
+30412	Zapote Negro	Chiapas	07	Cintalapa	16.7129	-93.8674	3
+30420	Zacualpa	Chiapas	07	Cintalapa	16.5139	-93.9672	4
+30099	Zona Militar 15 Regimiento	Chiapas	07	Comitán de Domínguez	16.229	-92.1372	3
+30103	Zaragoza La Montaña	Chiapas	07	Comitán de Domínguez	16.4165	-92.2051	4
+30363	Zapata Vive	Chiapas	07	La Concordia	16.107	-92.9224	4
+30123	Zacualpa	Chiapas	07	Chicomuselo	15.6925	-92.3102	4
+30616	Zacualpa II (El Vergel)	Chiapas	07	Escuintla	15.2411	-92.6252	3
+29972	Zaragoza 1a Secc	Chiapas	07	La Libertad	17.6353	-91.7298	1
+29972	Zaragoza 2a Secc	Chiapas	07	La Libertad	17.6353	-91.7298	1
+30565	Zapata	Chiapas	07	Mapastepec	15.3561	-92.9577	3
+30919	Zaragoza	Chiapas	07	Motozintla	15.3892	-92.2556	4
+29954	Zapotal	Chiapas	07	Ocosingo	16.6634	-91.5593	3
+30975	Zapotillo	Chiapas	07	El Porvenir	15.4278	-92.2846	4
+30627	Zacualpa	Chiapas	07	Villa Comaltitlán	15.1682	-92.6271	4
+30630	Zapaluta	Chiapas	07	Villa Comaltitlán	15.2842	-92.5831	4
+30635	Zapote Mocho	Chiapas	07	Villa Comaltitlán	15.2413	-92.5318	4
+29500	Zona Industrial PEMEX	Chiapas	07	Reforma	17.8601	-93.1558	4
+29504	Zapotal 1a Sección	Chiapas	07	Reforma	17.8326	-93.1754	3
+30357	Zacualpa	Chiapas	07	Las Rosas	16.3036	-92.3806	4
+29300	Zacualpan de Ecatepec	Chiapas	07	San Cristóbal de las Casas	16.724	-92.6719	3
+29835	Zacatón Santa Teresa	Chiapas	07	Simojovel	17.0975	-92.6344	4
+30800	Zaragoza	Chiapas	07	Tapachula	15.131	-92.3055	4
+30812	Zapopan	Chiapas	07	Tapachula	15.0794	-92.2964	4
+30812	Zaragoza	Chiapas	07	Tapachula	15.131	-92.3055	4
+29734	Zaquinguez	Chiapas	07	Tapilula	17.2736	-92.9973	4
+29600	Zona C	Chiapas	07	Tecpatán	17.1419	-93.5769	3
+29600	Zona Comercial	Chiapas	07	Tecpatán	17.1419	-93.5769	3
+29410	Zaragoza	Chiapas	07	Teopisca	16.5444	-92.4903	4
+30500	Zanatenco	Chiapas	07	Tonalá	16.0458	-93.7241	3
+29050	Zavaleta	Chiapas	07	Tuxtla Gutiérrez	16.7523	-93.1646	3
+29073	Zocotumbak	Chiapas	07	Tuxtla Gutiérrez	16.6863	-93.0747	3
+29096	Zona Galáctica	Chiapas	07	Tuxtla Gutiérrez	16.7259	-93.1591	3
+29350	Zinacantán	Chiapas	07	Zinacantán	16.7602	-92.7226	4
+29369	Zequentic Bajo	Chiapas	07	Zinacantán	16.7183	-92.83	3
+29369	Zequentic	Chiapas	07	Zinacantán	16.7169	-92.8267	4
+30182	Zacualtipan	Chiapas	07	Maravilla Tenejapa	16.1892	-91.3444	4
+29957	Zamora Pico de Oro	Chiapas	07	Marqués de Comillas	16.9034	-91.8662	1
+30383	Zapata	Chiapas	07	Montecristo de Guerrero	15.6498	-92.7058	3
+31606	Zamaloapan	Chihuahua	08	Cuauhtémoc	28.5192	-106.6575	4
+31000	Zona Centro	Chihuahua	08	Chihuahua	29.0004	-106.2325	3
+31020	Zarco	Chihuahua	08	Chihuahua	29.0004	-106.2325	3
+31100	Zaragoza	Chihuahua	08	Chihuahua	29.0004	-106.2325	3
+31105	Zona Industrial Nombre de Dios	Chihuahua	08	Chihuahua	28.3289	-106.0318	1
+31453	Zootecnia	Chihuahua	08	Chihuahua	28.9347	-107.4011	1
+33364	Zapote del Cura	Chihuahua	08	Chínipas	27.2763	-108.5271	3
+33367	Zaguaripa	Chihuahua	08	Chínipas	27.6219	-108.3366	4
+33186	Zapareachi	Chihuahua	08	Guachochi	26.8802	-107.0369	3
+33186	Zapareachi [Aserradero]	Chihuahua	08	Guachochi	26.7799	-106.9752	4
+33188	Zaparichi	Chihuahua	08	Guachochi	27.2322	-107.441	4
+33190	Zapareachi	Chihuahua	08	Guachochi	27.3772	-107.146	4
+33194	Zaparichi	Chihuahua	08	Guachochi	27.2322	-107.441	4
+33195	Zapareachi	Chihuahua	08	Guachochi	27.3772	-107.146	4
+33195	Zitarabo	Chihuahua	08	Guachochi	27.4537	-107.3943	3
+33197	Zapareachi	Chihuahua	08	Guachochi	27.3772	-107.146	4
+33474	Zapori	Chihuahua	08	Guadalupe y Calvo	25.8944	-106.9632	4
+33490	Zape Chico	Chihuahua	08	Guadalupe y Calvo	26.1056	-106.6015	4
+33818	Zona Industrial Parral	Chihuahua	08	Hidalgo del Parral	26.9952	-105.7109	1
+33903	Zapateros	Chihuahua	08	Hidalgo del Parral	26.9811	-105.6287	4
+33970	Zaragoza	Chihuahua	08	Jiménez	27.0883	-104.9764	4
+33970	Zaragoza Dos	Chihuahua	08	Jiménez	27.2174	-104.8819	3
+32130	Zacatecas	Chihuahua	08	Juárez	31.4496	-106.5642	3
+32546	Zuri	Chihuahua	08	Juárez	31.6963	-106.3771	3
+32590	Zaragoza	Chihuahua	08	Juárez	31.65	-106.3333	4
+31777	Zapata	Chihuahua	08	Nuevo Casas Grandes	30.5328	-107.7292	4
+31643	Zubía	Chihuahua	08	Riva Palacio	28.4712	-106.46	4
+33500	Zacatecas	Chihuahua	08	San Francisco del Oro	26.8703	-105.8475	4
+31984	Zaguaroachi	Chihuahua	08	Temósachic	28.7427	-108.236	4
+04336	Zapata	Distrito Federal	09	Coyoacán	19.3378	-99.1523	1
+05010	Zentlapatl	Distrito Federal	09	Cuajimalpa de Morelos	19.3482	-99.3103	4
+07230	Zona Escolar	Distrito Federal	09	Gustavo A. Madero	19.5402	-99.1489	4
+07239	Zona Escolar Oriente	Distrito Federal	09	Gustavo A. Madero	19.5391	-99.143	4
+07280	Zona Militar	Distrito Federal	09	Gustavo A. Madero	19.5264	-99.1429	3
+08610	Zapotla	Distrito Federal	09	Iztacalco	19.3956	-99.122	4
+09440	Zacahuitzco	Distrito Federal	09	Iztapalapa	19.3729	-99.1361	4
+01220	Zenón Delgado	Distrito Federal	09	Álvaro Obregón	19.3886	-99.2155	4
+13209	Zapotitlán	Distrito Federal	09	Tláhuac	19.2994	-99.0353	4
+13310	Zapotitla	Distrito Federal	09	Tláhuac	19.3456	-99.1329	1
+13440	Zacatenco	Distrito Federal	09	Tláhuac	19.277	-99.0028	1
+14038	Zapote 1	Distrito Federal	09	Tlalpan	19.4291	-99.1889	1
+14266	Zacayucan Peña Pobre	Distrito Federal	09	Tlalpan	19.2852	-99.2091	1
+14734	Zacatón	Distrito Federal	09	Tlalpan	19.2637	-99.2426	4
+03550	Zacahuitzco	Distrito Federal	09	Benito Juárez	19.3729	-99.1361	4
+15100	Zona Centro	Distrito Federal	09	Venustiano Carranza	19.4318	-99.1035	1
+15720	Zaragoza Bahía	Distrito Federal	09	Venustiano Carranza	19.4153	-99.0829	1
+34513	Zapotes de Valencia	Durango	10	Canelas	25.1529	-106.6538	4
+34514	Zapote de Rodríguez	Durango	10	Canelas	25.1388	-106.573	3
+35078	Zona Industrial y Secciones	Durango	10	Gómez Palacio	25.6894	-103.4861	1
+35424	Zape Chico	Durango	10	Guanaceví	25.8128	-105.7921	4
+34980	Zapotes	Durango	10	Mezquital	22.8329	-104.7968	4
+34980	Zacatecas	Durango	10	Mezquital	22.8978	-104.3697	4
+34985	Zopilotes	Durango	10	Mezquital	22.7942	-104.6491	4
+34985	Zapotes	Durango	10	Mezquital	22.8329	-104.7968	4
+34986	Zacatecas Chalchihuitillo	Durango	10	Mezquital	23.0617	-104.7914	4
+34986	Zacatecas (Chalchihuitillo)	Durango	10	Mezquital	23.0617	-104.7914	4
+34986	Zancudo Dos	Durango	10	Mezquital	23.085	-104.8116	4
+34987	Zopilotes	Durango	10	Mezquital	22.7942	-104.6491	4
+34994	Zalatita	Durango	10	Mezquital	22.7423	-104.3833	4
+34994	Zapotes	Durango	10	Mezquital	22.7317	-104.5433	4
+34995	Zapotes (Rancho Viejo)	Durango	10	Mezquital	22.7317	-104.5433	4
+34654	Zapotes	Durango	10	Otáez	24.7042	-106.1517	4
+34575	Zapotillo	Durango	10	Tamazula	25.3541	-107.1226	4
+35646	Zapiguri (Rancho Zapiguri)	Durango	10	Tepehuanes	25.3755	-105.8854	4
+35257	Zaragoza	Durango	10	Tlahualilo	26.122	-103.4576	1
+34544	Zapotito	Durango	10	Topia	25.2712	-106.4826	4
+36983	Zapote de la Esperanza	Guanajuato	11	Abasolo	20.6608	-101.5429	4
+36986	Zenzontle	Guanajuato	11	Abasolo	20.4747	-101.4744	4
+36986	Zapote de Peralta	Guanajuato	11	Abasolo	20.4507	-101.3948	4
+37749	Zirándaro	Guanajuato	11	San Miguel de Allende	20.9063	-100.7212	1
+38170	Zapote el Alto	Guanajuato	11	Apaseo el Grande	20.6678	-100.5921	3
+38016	Zona de Oro del Bajío	Guanajuato	11	Celaya	20.3825	-100.8662	3
+38023	Zona de Oro	Guanajuato	11	Celaya	20.4877	-100.7839	1
+38050	Zempoala	Guanajuato	11	Celaya	20.5375	-100.7878	3
+36497	Zapote de Adjuntas	Guanajuato	11	Manuel Doblado	20.6681	-101.852	4
+36964	Zarcihuil	Guanajuato	11	Cuerámaro	20.6217	-101.7289	4
+36090	Zapote	Guanajuato	11	Guanajuato	21.0085	-101.2437	4
+36267	Zangarro (Zangarro Nuevo)	Guanajuato	11	Guanajuato	20.8581	-101.2728	4
+36998	Zapote de Aguirre	Guanajuato	11	Huanímaro	20.3321	-101.5317	4
+36998	Zapotito de Mancilla	Guanajuato	11	Huanímaro	20.3342	-101.5522	4
+36660	Zona Dorada	Guanajuato	11	Irapuato	20.6783	-101.3896	1
+38486	Zempoala	Guanajuato	11	Jaral del Progreso	20.3173	-101.0782	4
+38487	Zoromuta	Guanajuato	11	Jaral del Progreso	20.3944	-101.0658	4
+38576	Zomayo (La Tronera)	Guanajuato	11	Jerécuaro	20.1278	-100.4786	4
+38577	Zatemaye	Guanajuato	11	Jerécuaro	20.1102	-100.5576	4
+36923	Zapote de Cestau	Guanajuato	11	Pénjamo	20.4836	-101.676	4
+36937	Zapote de Barajas	Guanajuato	11	Pénjamo	20.3754	-101.6996	4
+36948	Zambrano	Guanajuato	11	Pénjamo	20.3102	-101.6383	4
+36732	Zacamixtle	Guanajuato	11	Salamanca	20.5636	-101.1434	1
+36855	Zapote de Covarrubias	Guanajuato	11	Salamanca	20.723	-101.1797	4
+36884	Zapote de Palomas	Guanajuato	11	Salamanca	20.5844	-101.115	4
+36885	Zapote de Vázquez (El Buche)	Guanajuato	11	Salamanca	20.5325	-101.15	4
+36885	Zavala	Guanajuato	11	Salamanca	20.5128	-101.1744	4
+36887	Zapote de García	Guanajuato	11	Salamanca	20.5034	-101.1105	3
+36887	Zapote de Negrete	Guanajuato	11	Salamanca	20.5142	-101.1267	4
+37873	Zacatequillas	Guanajuato	11	San Diego de la Unión	21.4497	-100.8744	4
+37600	Zapotes	Guanajuato	11	San Felipe	21.471	-101.2108	4
+37913	Zamarripa (San José de Zamarripa)	Guanajuato	11	San Luis de la Paz	21.385	-100.4262	4
+38255	Zeferino Lerma González	Guanajuato	11	Santa Cruz de Juventino Rosas	20.5675	-101.0128	4
+38424	Zapote de San Vicente	Guanajuato	11	Valle de Santiago	20.4408	-101.2336	4
+38453	Zapotillo de Mogotes	Guanajuato	11	Valle de Santiago	20.3785	-101.248	4
+38467	Zambranos	Guanajuato	11	Valle de Santiago	20.3153	-101.4022	4
+38954	Zapotitos	Guanajuato	11	Yuriria	20.1605	-101.1332	3
+38958	Zepeda	Guanajuato	11	Yuriria	20.1832	-101.2257	3
+41133	Zompazolco	Guerrero	12	Ahuacuotzingo	17.8186	-98.9272	4
+41134	Zacayautla	Guerrero	12	Ahuacuotzingo	17.685	-98.9051	4
+41135	Zapotitlán	Guerrero	12	Ahuacuotzingo	17.7011	-98.8436	4
+41135	Zonteconcuilco	Guerrero	12	Ahuacuotzingo	17.711	-98.8271	4
+41135	Zacualpa	Guerrero	12	Ahuacuotzingo	17.6927	-98.8175	4
+41136	Zacatepec	Guerrero	12	Ahuacuotzingo	17.7523	-98.9514	3
+41137	Zacapezingo	Guerrero	12	Ahuacuotzingo	17.6904	-98.9232	4
+41146	Zumatzin	Guerrero	12	Ahuacuotzingo	17.7442	-98.948	3
+41147	Zompie	Guerrero	12	Ahuacuotzingo	17.7401	-99.0176	3
+41150	Zoyatla	Guerrero	12	Ahuacuotzingo	17.7701	-98.9477	3
+41670	Zoyatlán de Juárez	Guerrero	12	Alcozauca de Guerrero	17.3829	-98.3633	3
+40551	Zacapostepec	Guerrero	12	Apaxtla	18.0189	-99.9621	4
+40511	Zopilotepec	Guerrero	12	Arcelia	18.223	-100.1678	4
+41570	Zilacayotitlán	Guerrero	12	Atlamajalcingo del Monte	17.2949	-98.5498	4
+41446	Zoyapexco	Guerrero	12	Atlixtac	17.6011	-99.0219	4
+41463	Zoquitlán	Guerrero	12	Atlixtac	17.3419	-98.9492	4
+40936	Zacualpan	Guerrero	12	Atoyac de Álvarez	17.089	-100.3259	4
+39205	Zempazulco	Guerrero	12	Ayutla de los Libres	16.8471	-99.118	4
+41905	Zapotitlán de La Fuente (El Zapote)	Guerrero	12	Azoyú	16.7283	-98.6225	4
+41915	Zapotitán	Guerrero	12	Azoyú	16.6835	-98.5724	3
+40342	Zacapalco	Guerrero	12	Buenavista de Cuéllar	18.5367	-99.4445	4
+40863	Zapotillos	Guerrero	12	Coahuayutla de José María Izazaga	18.3092	-101.6266	4
+40874	Zoyatán	Guerrero	12	Coahuayutla de José María Izazaga	18.1885	-101.5953	4
+41060	Zicapa	Guerrero	12	Copalillo	17.9226	-99.0408	4
+40973	Zumpango	Guerrero	12	Coyuca de Benítez	17.1425	-100.0589	1
+40714	Zetina	Guerrero	12	Coyuca de Catalán	18.1206	-100.9315	4
+40723	Zihuaquio	Guerrero	12	Coyuca de Catalán	18.0615	-101.2266	4
+40634	Zirandanganguio	Guerrero	12	Cutzamala de Pinzón	18.4739	-100.5459	4
+40650	Zacapuato	Guerrero	12	Cutzamala de Pinzón	18.6687	-100.6065	4
+40658	Zirapitiro	Guerrero	12	Cutzamala de Pinzón	18.5951	-100.5826	4
+40659	Zacango	Guerrero	12	Cutzamala de Pinzón	18.5956	-100.6742	4
+41105	Zoyatal	Guerrero	12	Chilapa de Álvarez	17.6074	-99.1826	4
+41107	Zizicazapa	Guerrero	12	Chilapa de Álvarez	17.5156	-99.1525	4
+41109	Zacazonapa	Guerrero	12	Chilapa de Álvarez	17.4503	-99.1333	4
+41114	Zinzintitlán	Guerrero	12	Chilapa de Álvarez	17.5378	-99.1525	4
+41114	Zoquitipa	Guerrero	12	Chilapa de Álvarez	17.5378	-99.1833	4
+41115	Zizicazapa	Guerrero	12	Chilapa de Álvarez	17.5156	-99.1525	4
+41116	Zacapexco	Guerrero	12	Chilapa de Álvarez	17.4628	-99.0792	4
+39016	Zona Industrial	Guerrero	12	Chilpancingo de los Bravo	17.5229	-99.5225	3
+39126	Zoyatepec	Guerrero	12	Chilpancingo de los Bravo	17.3298	-99.5561	4
+39130	Zopilostoc	Guerrero	12	General Heliodoro Castillo	17.74	-99.9922	4
+39142	Zompantle	Guerrero	12	General Heliodoro Castillo	17.7611	-100.0139	4
+40137	Zoyacuautla	Guerrero	12	Huitzuco de los Figueroa	18.227	-99.3531	3
+40110	Zacacoyuca	Guerrero	12	Iguala de la Independencia	18.2503	-99.5276	4
+40431	Zozoquitla	Guerrero	12	Ixcateopan de Cuauhtémoc	18.5365	-99.7847	4
+40883	Zona Hotelera I	Guerrero	12	Zihuatanejo de Azueta	17.7022	-101.6194	3
+40884	Zona Hotelera II	Guerrero	12	Zihuatanejo de Azueta	17.6556	-101.5969	3
+40889	Zihuatanejo (Ixtapa-Zihuatanejo)	Guerrero	12	Zihuatanejo de Azueta	17.6893	-101.5188	1
+40890	Zihuatanejo Centro	Guerrero	12	Zihuatanejo de Azueta	17.5766	-101.4392	4
+40894	Zona Industrial	Guerrero	12	Zihuatanejo de Azueta	17.7975	-101.4638	3
+41180	Zotoltitlán	Guerrero	12	Mártir de Cuilapan	17.7143	-99.2918	4
+41655	Zitlaltepec	Guerrero	12	Metlatónoc	17.1167	-98.5667	4
+39237	Zacaxtlahuacan	Guerrero	12	Mochitlán	17.3052	-99.3708	4
+39240	Zintlanapa	Guerrero	12	Mochitlán	17.2375	-99.317	4
+41006	Zacango	Guerrero	12	Olinalá	17.7975	-98.7769	4
+41007	Zacachautipa (Chautipa)	Guerrero	12	Olinalá	17.7839	-98.7822	3
+41014	Zumpango	Guerrero	12	Olinalá	17.9352	-98.683	4
+41015	Zontecomatlán	Guerrero	12	Olinalá	17.8462	-98.6695	3
+41020	Zacamolica	Guerrero	12	Olinalá	17.974	-98.7342	4
+41020	Zolocintla	Guerrero	12	Olinalá	17.9255	-98.7658	3
+41024	Zompepelco	Guerrero	12	Olinalá	17.8631	-98.8264	4
+41024	Zompepelco Uno (Rancho Viejo)	Guerrero	12	Olinalá	17.8652	-98.8173	4
+41025	Zolapa	Guerrero	12	Olinalá	17.8877	-98.8183	4
+41026	Zacualpa	Guerrero	12	Olinalá	17.8969	-98.9456	4
+41700	Zapote Prieto	Guerrero	12	Ometepec	16.6706	-98.4043	3
+41710	Zacualpan	Guerrero	12	Ometepec	16.7449	-98.2876	4
+40477	Zacatlán Grande	Guerrero	12	Pedro Ascencio Alquisiras	18.5159	-99.8553	4
+40854	Zona Roja	Guerrero	12	Petatlán	17.5277	-101.148	1
+39252	Zoyapezco	Guerrero	12	Quechultenango	17.4468	-99.1817	4
+39264	Zalpizaco	Guerrero	12	Quechultenango	17.3625	-99.0927	4
+39265	Zinacantla	Guerrero	12	Quechultenango	17.3651	-99.1375	4
+41637	Zentixtlahuaca	Guerrero	12	San Luis Acatlán	16.7878	-98.69	4
+40250	Zacatillo	Guerrero	12	Taxco de Alarcón	18.5025	-99.5932	3
+40273	Zacazontla	Guerrero	12	Taxco de Alarcón	18.5399	-99.6154	4
+40301	Zacatecolotla	Guerrero	12	Taxco de Alarcón	18.5892	-99.5657	4
+40312	Zapoapa	Guerrero	12	Taxco de Alarcón	18.4357	-99.663	4
+40402	Zacatlancillo	Guerrero	12	Teloloapan	18.41	-99.9774	4
+40407	Zopiloac	Guerrero	12	Teloloapan	18.5164	-100.0032	3
+40420	Zacatlán de Guerrero	Guerrero	12	Teloloapan	18.3117	-99.9008	4
+39179	Zacatzonapa	Guerrero	12	Tixtla de Guerrero	17.5021	-99.3432	4
+39190	Zoquiapa	Guerrero	12	Tixtla de Guerrero	17.5447	-99.2769	4
+41300	Zona Militar	Guerrero	12	Tlapa de Comonfort	17.5622	-98.6155	3
+41322	Zacualpan	Guerrero	12	Tlapa de Comonfort	17.6734	-98.6031	4
+40600	Zaragoza	Guerrero	12	Tlapehuala	18.2803	-100.4533	3
+40810	Zacatula	Guerrero	12	La Unión de Isidoro Montes de Oca	18.0098	-102.1795	4
+40820	Zurcua	Guerrero	12	La Unión de Isidoro Montes de Oca	17.983	-101.9262	3
+41381	Zacatipa	Guerrero	12	Xalpatláhuac	17.4669	-98.5923	4
+41260	Zoyatitlánapa	Guerrero	12	Xochihuehuetlán	17.828	-98.4504	4
+41400	Zapotitlán Tablas Centro	Guerrero	12	Zapotitlán Tablas	17.3622	-98.8161	1
+40760	Zirándaro	Guerrero	12	Zirándaro	18.4762	-100.9791	4
+40772	Ziritzicuaro	Guerrero	12	Zirándaro	18.4913	-101.4146	4
+41160	Zitlala	Guerrero	12	Zitlala	17.6905	-99.1864	4
+40180	Zumpango del Río Centro	Guerrero	12	Eduardo Neri	17.6543	-99.5292	1
+40187	Zompanzi	Guerrero	12	Eduardo Neri	17.6543	-99.5292	1
+41423	Zontecomapa	Guerrero	12	Acatepec	17.3203	-98.8452	4
+41934	Zoyatlán	Guerrero	12	Marquelia	16.7092	-98.7335	4
+41124	Zelocotitlán	Guerrero	12	José Joaquín de Herrera	17.4426	-98.9959	4
+43543	Zupitlán (Los Pocitos)	Hidalgo	13	Acatlán	20.1464	-98.393	4
+43721	Zacacuautla	Hidalgo	13	Acaxochitlán	20.215	-98.2289	4
+43725	Zacatenco	Hidalgo	13	Acaxochitlán	20.2454	-98.1768	3
+43725	Zentlalpan	Hidalgo	13	Acaxochitlán	20.2454	-98.1768	3
+43726	Zotictla	Hidalgo	13	Acaxochitlán	20.2276	-98.1625	4
+42390	Zozea	Hidalgo	13	Alfajayucan	20.4376	-99.3574	4
+43922	Zotoluca (Veloz)	Hidalgo	13	Apan	19.6376	-98.4908	3
+43923	Zacatepec	Hidalgo	13	Apan	19.6747	-98.4048	4
+42988	Zacamulpa	Hidalgo	13	Atotonilco de Tula	20.0058	-99.2569	4
+42910	Zimapantongo	Hidalgo	13	Chapantongo	20.2393	-99.4554	4
+42282	Zimapanito	Hidalgo	13	Chapulhuacán	21.1297	-98.907	4
+42291	Zacate Grande	Hidalgo	13	Chapulhuacán	21.115	-99.0032	4
+42755	Zacualoya	Hidalgo	13	Chilcuautla	20.3581	-99.2314	4
+43050	Zacatipa	Hidalgo	13	Huautla	20.9518	-98.2577	4
+43076	Zoquicualoya	Hidalgo	13	Huazalingo	20.9918	-98.4667	4
+43427	Zicatlán	Hidalgo	13	Huehuetla	20.4725	-98.0333	4
+43000	Zona Militar 84 Batallón	Hidalgo	13	Huejutla de Reyes	21.1297	-98.514	3
+43004	Zohuala	Hidalgo	13	Huejutla de Reyes	21.2317	-98.485	4
+43014	Zapotitla	Hidalgo	13	Huejutla de Reyes	21.1317	-98.4453	4
+43014	Zocuiteco Benito Juárez	Hidalgo	13	Huejutla de Reyes	21.1209	-98.4475	3
+43018	Zapotitla	Hidalgo	13	Huejutla de Reyes	21.1317	-98.4453	4
+43019	Zacapetlayo	Hidalgo	13	Huejutla de Reyes	21.1278	-98.5536	4
+43019	Zacayahual	Hidalgo	13	Huejutla de Reyes	21.1273	-98.4516	4
+42412	Zequetejé	Hidalgo	13	Huichapan	20.3791	-99.6131	4
+42424	Zothé	Hidalgo	13	Huichapan	20.3696	-99.7158	4
+42436	Zethé	Hidalgo	13	Huichapan	20.4442	-99.6521	4
+42438	Zamorano	Hidalgo	13	Huichapan	20.4364	-99.6175	4
+43195	Zoquilquiza	Hidalgo	13	Juárez Hidalgo	20.8338	-98.8369	1
+43144	Zihuatego (Ohuesco)	Hidalgo	13	Lolotla	20.9254	-98.728	4
+43403	Zacatepec	Hidalgo	13	Metepec	20.2578	-98.3429	3
+43392	Zahuastipán	Hidalgo	13	San Agustín Metzquititlán	20.6075	-98.5631	4
+43353	Zotoltepec	Hidalgo	13	Metztitlán	20.6047	-98.7052	4
+43353	Zoquiteno	Hidalgo	13	Metztitlán	20.6149	-98.6931	4
+43356	Zotola	Hidalgo	13	Metztitlán	20.5594	-98.8311	4
+43361	Zoquizoquipan	Hidalgo	13	Metztitlán	20.6472	-98.7132	4
+42273	Zipatla	Hidalgo	13	La Misión	21.0374	-99.0909	4
+43105	Zacatempa	Hidalgo	13	Molango de Escamilla	20.8643	-98.7764	3
+43108	Zacuala (Huixquilico)	Hidalgo	13	Molango de Escamilla	20.8513	-98.7624	4
+42368	Zoyatal	Hidalgo	13	Nicolás Flores	20.8635	-99.1889	3
+43021	Zapoica	Hidalgo	13	San Felipe Orizatlán	21.1542	-98.6272	3
+43033	Zapote Arriba	Hidalgo	13	San Felipe Orizatlán	21.2031	-98.5414	4
+43033	Zapotitla	Hidalgo	13	San Felipe Orizatlán	21.1764	-98.5631	4
+43033	Zapote Abajo	Hidalgo	13	San Felipe Orizatlán	21.1884	-98.5676	3
+43036	Zacapilol	Hidalgo	13	San Felipe Orizatlán	21.2418	-98.6008	4
+43037	Zacayahual	Hidalgo	13	San Felipe Orizatlán	21.1759	-98.6092	4
+42084	Zona Plateada	Hidalgo	13	Pachuca de Soto	20.1002	-98.7818	3
+42233	Zapotal de Moras	Hidalgo	13	Pisaflores	21.2947	-98.9606	4
+42734	Zenthé	Hidalgo	13	Progreso de Obregón	20.3143	-99.1783	3
+42622	Zaragoza	Hidalgo	13	Santiago de Anaya	20.3594	-98.9508	4
+43988	Zarate	Hidalgo	13	Tepeapulco	19.8161	-98.4408	4
+43998	Zona Industrial	Hidalgo	13	Tepeapulco	19.8675	-98.4279	3
+43123	Zacatlamaya	Hidalgo	13	Tepehuacán de Guerrero	20.9792	-98.7742	4
+43127	Zacatal (San Maíz)	Hidalgo	13	Tepehuacán de Guerrero	21.0541	-98.887	3
+43139	Zacualtipanito	Hidalgo	13	Tepehuacán de Guerrero	21.1541	-98.8	4
+42768	Zanja Colorada	Hidalgo	13	Tezontepec de Aldama	20.1553	-99.2375	4
+43279	Zacatipán	Hidalgo	13	Tianguistengo	20.8377	-98.5108	4
+43279	Zacatempa	Hidalgo	13	Tianguistengo	20.86	-98.5014	4
+43294	Zacuala	Hidalgo	13	Tianguistengo	20.7808	-98.539	4
+43175	Zaragoza	Hidalgo	13	Tlahuiltepa	20.9052	-98.9124	4
+43645	Zapotlan de Allende	Hidalgo	13	Tulancingo de Bravo	20.075	-98.3314	4
+43688	Zapotlan de Allende	Hidalgo	13	Tulancingo de Bravo	20.075	-98.3314	4
+43710	Zototlán	Hidalgo	13	Tulancingo de Bravo	20.1409	-98.3549	4
+43092	Zacatlán	Hidalgo	13	Xochiatipan	20.8579	-98.2881	3
+43257	Zapocoatlán	Hidalgo	13	Xochicoatlán	20.8225	-98.6772	4
+43264	Zoteco	Hidalgo	13	Xochicoatlán	20.7712	-98.6323	3
+43084	Zacayahual	Hidalgo	13	Yahualica	20.902	-98.3688	4
+43085	Zapotitla	Hidalgo	13	Yahualica	20.8843	-98.3836	4
+43086	Zoquitipán	Hidalgo	13	Yahualica	20.909	-98.4324	4
+43200	Zacualtipán Centro	Hidalgo	13	Zacualtipán de Ángeles	20.6332	-98.6601	3
+43203	Zaragoza	Hidalgo	13	Zacualtipán de Ángeles	20.6508	-98.5868	3
+42190	Zapotlán de Juárez Centro	Hidalgo	13	Zapotlán de Juárez	20.1605	-98.8261	3
+43838	Zempoala Centro	Hidalgo	13	Zempoala	19.9049	-98.6664	1
+43854	Zontecomate	Hidalgo	13	Zempoala	19.9665	-98.5915	4
+47914	Zalamea	Jalisco	14	La Barca	20.3137	-102.5097	4
+44259	Zoológico	Jalisco	14	Guadalajara	20.6355	-103.3499	1
+44940	Zona Industrial	Jalisco	14	Guadalajara	20.6347	-103.4344	1
+44949	Zona Industrial 2a. Sección	Jalisco	14	Guadalajara	20.6347	-103.4344	1
+44970	Zona Industrial 1a. Sección	Jalisco	14	Guadalajara	20.6347	-103.4344	1
+44970	Zona Industrial 3a. Sección	Jalisco	14	Guadalajara	20.6347	-103.4344	1
+45810	Zapotitan de Hidalgo	Jalisco	14	Jocotepec	20.3264	-103.4784	4
+45883	Zapotlanejo	Jalisco	14	Juanacatlán	20.4567	-103.1677	4
+47515	Zitácuaro	Jalisco	14	Lagos de Moreno	21.4142	-101.8606	4
+49994	Zipoco	Jalisco	14	Santa María del Oro	19.4593	-102.7211	4
+46920	Zacatongo	Jalisco	14	Mascota	20.8086	-104.5857	4
+46945	Zapotán	Jalisco	14	Mascota	20.5075	-105.0174	4
+48333	Zona Hotelera Norte	Jalisco	14	Puerto Vallarta	20.8245	-105.1004	3
+48390	Zona Hotelera Sur	Jalisco	14	Puerto Vallarta	20.5869	-105.2415	3
+48845	Zapotán	Jalisco	14	Villa Purificación	19.7606	-104.9186	4
+45405	Zalatitan	Jalisco	14	Tonalá	20.6525	-103.2566	4
+48778	Zenzontla	Jalisco	14	Tuxcacuesco	19.6592	-104.0781	4
+46110	Zacatequillas	Jalisco	14	Villa Guerrero	22.0147	-103.6517	4
+45750	Zacoalco de Torres Centro	Jalisco	14	Zacoalco de Torres	20.2615	-103.587	1
+45755	Zamoranas	Jalisco	14	Zacoalco de Torres	20.1628	-103.6383	4
+45757	Zacoalco (Capilla del Cerrito)	Jalisco	14	Zacoalco de Torres	20.2253	-103.5853	4
+45100	Zapopan Centro	Jalisco	14	Zapopan	20.7788	-103.4463	1
+45118	Zotogrande	Jalisco	14	Zapopan	20.6847	-103.2189	3
+45130	Zapopan Industrial Norte	Jalisco	14	Zapopan	20.8406	-103.4397	3
+45170	Zoquipan	Jalisco	14	Zapopan	20.7949	-103.4942	4
+49600	Zapotiltic Centro	Jalisco	14	Zapotiltic	19.6024	-103.3216	1
+49606	Zapotiltic	Jalisco	14	Zapotiltic	19.6275	-103.4175	4
+49770	Zapotitlán de Vadillo	Jalisco	14	Zapotitlán de Vadillo	19.5493	-103.8111	4
+45980	Zapotlan Del Rey	Jalisco	14	Zapotlán del Rey	20.4664	-102.9261	4
+45430	Zapotlanejo	Jalisco	14	Zapotlanejo	20.6225	-103.0677	4
+50383	Zethe	México	15	Aculco	20.0246	-99.8676	4
+51544	Zacatones	México	15	Amatepec	18.659	-100.1025	4
+56304	Zapotlan	México	15	Atenco	19.5467	-98.9031	4
+52968	Zona Industrial 2 (México Nuevo)	México	15	Atizapán de Zaragoza	19.5605	-99.2511	1
+52968	Zona Industrial 1 (Prof. Cristóbal Higuera)	México	15	Atizapán de Zaragoza	19.5605	-99.2511	1
+55952	Zacatepec	México	15	Axapusco	19.7632	-98.7213	1
+52210	Zaragoza de Guadalupe	México	15	Calimaya	19.1467	-99.6436	1
+55700	Zacuautitla	México	15	Coacalco de Berriozábal	19.6251	-99.0951	3
+51720	Zacatones	México	15	Coatepec Harinas	18.9658	-99.785	4
+56343	Zona Comunal San Agustín	México	15	Chimalhuacán	19.3918	-98.9644	3
+55066	Zopilocalco	México	15	Ecatepec de Morelos	19.6096	-99.002	3
+52766	Zacamulpa	México	15	Huixquilucan	19.3557	-99.3315	4
+56530	Zoquiapan	México	15	Ixtapaluca	19.3177	-98.8497	4
+50736	Zacualpan	México	15	Jocotitlán	19.7453	-99.8419	4
+52050	Zacamulpa Tlalmimilolpan	México	15	Lerma	19.3893	-99.4461	4
+52050	Zacamulpa Huitzizilapan (San Isidro)	México	15	Lerma	19.3998	-99.4582	3
+52496	Zempoala	México	15	Ocuilan	18.977	-99.3615	3
+55927	ZR	México	15	Otumba	19.6475	-98.8065	4
+51149	Zuluapan	México	15	Otzoloapan	19.1423	-100.3148	4
+50694	Zaragoza Fresno Nichí	México	15	San Felipe del Progreso	19.6197	-100.0332	3
+51412	Zacatepec	México	15	Tejupilco	18.8876	-100.1291	4
+51422	Zapote del Ancón	México	15	Tejupilco	18.8668	-100.1059	4
+50866	Zanja Vieja	México	15	Temoaya	19.4962	-99.5793	4
+54786	Zimapan	México	15	Teoloyucan	19.7616	-99.1946	4
+56110	Zaragoza-San Pablo	México	15	Texcoco	19.5193	-98.8813	3
+50050	Zopilocalco Norte	México	15	Toluca	19.2831	-99.8353	3
+50050	Zopilocalco Sur	México	15	Toluca	19.2831	-99.8353	3
+50122	Zona Militar	México	15	Toluca	19.2668	-99.6752	1
+51777	Zangillas	México	15	Villa Guerrero	19.0122	-99.6796	3
+51783	Zacango	México	15	Villa Guerrero	18.9561	-99.6981	4
+51160	Zacazonapan	México	15	Zacazonapan	19.0732	-100.2552	4
+51800	Zacualpan	México	15	Zacualpan	18.7189	-99.776	4
+51815	Zotzocola	México	15	Zacualpan	18.7303	-99.7856	4
+51827	Zacualpilla	México	15	Zacualpan	18.7595	-99.7408	4
+51355	Zamarrero	México	15	Zinacantepec	19.3034	-99.7076	4
+51355	Zimbron	México	15	Zinacantepec	19.3111	-99.7246	3
+51355	Zimbrones	México	15	Zinacantepec	19.2154	-99.7977	4
+51980	Zumpahuacan	México	15	Zumpahuacán	18.8372	-99.5808	4
+58465	Ziparapio el Alto (Ziparapio)	Michoacán de Ocampo	16	Acuitzio	19.4335	-101.3078	3
+60620	Zaragoza	Michoacán de Ocampo	16	Apatzingán	18.9381	-102.4232	1
+60695	Zona Industrial	Michoacán de Ocampo	16	Apatzingán	19.106	-102.3528	1
+61404	Zarzamora	Michoacán de Ocampo	16	Aporo	19.6411	-100.4039	4
+60884	Zilapa	Michoacán de Ocampo	16	Aquila	18.4119	-103.3261	4
+60890	Zapote de Tizupan	Michoacán de Ocampo	16	Aquila	18.2023	-103.0816	3
+61836	Zatzio (Tzatzio)	Michoacán de Ocampo	16	Ario	19.2213	-101.6033	4
+60930	Zapote Norte	Michoacán de Ocampo	16	Arteaga	18.4744	-102.2889	4
+60936	Zalate	Michoacán de Ocampo	16	Arteaga	18.4602	-102.1581	4
+60530	Zimanca	Michoacán de Ocampo	16	Buenavista	19.1403	-102.5506	4
+60534	Zirapetiro	Michoacán de Ocampo	16	Buenavista	19.1824	-102.4762	3
+61923	Ziranangástico (Sirandangástico)	Michoacán de Ocampo	16	Carácuaro	19.0561	-101.0563	3
+60806	Zapotán	Michoacán de Ocampo	16	Coahuayana	18.7104	-103.5992	4
+61051	Zaragoza (Puerto de Medina)	Michoacán de Ocampo	16	Contepec	19.8739	-100.1178	4
+61311	Zurumbeneo	Michoacán de Ocampo	16	Charo	19.6998	-101.0111	4
+59797	Zopoco	Michoacán de Ocampo	16	Chilchota	19.8134	-102.1011	4
+60827	Zapote de Fernández	Michoacán de Ocampo	16	Chinicuila	18.9075	-103.45	4
+61637	Zinciro	Michoacán de Ocampo	16	Erongarícuaro	19.6699	-101.7394	4
+61856	Zapote de Jorullo (El Zapote)	Michoacán de Ocampo	16	La Huacana	18.9143	-101.7168	4
+61857	Zapoturo	Michoacán de Ocampo	16	La Huacana	18.8516	-101.6471	4
+61860	Zicuirán	Michoacán de Ocampo	16	La Huacana	18.8779	-101.9687	4
+61878	Zapote de las Cuatas (El Zapote)	Michoacán de Ocampo	16	La Huacana	18.7985	-102.0996	3
+61940	Zaragoza	Michoacán de Ocampo	16	Huetamo	18.6539	-101.105	3
+61947	Zacanguirete	Michoacán de Ocampo	16	Huetamo	18.7975	-100.8819	4
+61958	Zapote de los Díaz	Michoacán de Ocampo	16	Huetamo	18.7536	-100.9989	4
+61963	Zirúcuaro	Michoacán de Ocampo	16	Huetamo	18.5597	-101.2917	4
+61970	Zacualpan	Michoacán de Ocampo	16	Huetamo	18.5403	-100.8667	4
+61971	Zicuirán	Michoacán de Ocampo	16	Huetamo	18.4993	-100.9527	4
+58977	Zacapendo	Michoacán de Ocampo	16	Indaparapeo	19.8142	-101.0031	4
+58782	Zipimeo	Michoacán de Ocampo	16	Jiménez	19.9251	-101.766	4
+58793	Zimbánguaro	Michoacán de Ocampo	16	Jiménez	19.9472	-101.5886	3
+61577	Zicata Chico (Zicata Chico de Morelos)	Michoacán de Ocampo	16	Juárez	19.3141	-100.3944	4
+61578	Zicata de Morelos (Zicata Grande de Morelos)	Michoacán de Ocampo	16	Juárez	19.33	-100.39	4
+58488	Ziparapio el Bajo	Michoacán de Ocampo	16	Madero	19.4028	-101.298	3
+58493	Zapote	Michoacán de Ocampo	16	Madero	19.3284	-101.0783	3
+58496	Zapote Bandolo	Michoacán de Ocampo	16	Madero	19.2364	-101.0758	4
+60953	Zona Industrial	Michoacán de Ocampo	16	Lázaro Cárdenas	17.9702	-102.2333	1
+58321	Zajo Grande	Michoacán de Ocampo	16	Morelia	19.7441	-101.4395	4
+58321	Zajo Chico	Michoacán de Ocampo	16	Morelia	19.7775	-101.4414	3
+58358	Zimpanio Sur	Michoacán de Ocampo	16	Morelia	19.6014	-101.1869	4
+58803	Zárate	Michoacán de Ocampo	16	Morelos	20.0244	-101.3639	4
+58806	Ziracuaréndiro	Michoacán de Ocampo	16	Morelos	19.9625	-101.5217	4
+60492	Zacándaro	Michoacán de Ocampo	16	Nuevo Parangaricutiro	19.3634	-102.1893	4
+60496	Zorumutal	Michoacán de Ocampo	16	Nuevo Parangaricutiro	19.34	-102.23	4
+60496	Ziricuti (Los Pajaritos)	Michoacán de Ocampo	16	Nuevo Parangaricutiro	19.3522	-102.2292	4
+61608	Zitunero	Michoacán de Ocampo	16	Pátzcuaro	19.486	-101.6119	3
+61615	Zurumútaro (Tzurumútaro)	Michoacán de Ocampo	16	Pátzcuaro	19.5472	-101.5869	4
+59473	Zerecuato	Michoacán de Ocampo	16	Penjamillo	20.1642	-101.9328	4
+59490	Ziquítaro	Michoacán de Ocampo	16	Penjamillo	20.0621	-101.8903	4
+59400	Zaragoza	Michoacán de Ocampo	16	La Piedad	20.3436	-101.9631	4
+60432	Zacán	Michoacán de Ocampo	16	Los Reyes	19.566	-102.2876	4
+61810	Zirahuén	Michoacán de Ocampo	16	Salvador Escalante	19.4533	-101.7317	4
+61812	Zinamba	Michoacán de Ocampo	16	Salvador Escalante	19.3305	-101.7169	4
+60467	Zoromútaro (Puerto de Zoromútaro)	Michoacán de Ocampo	16	Tancítaro	19.2358	-102.3843	4
+60485	Zirimbo	Michoacán de Ocampo	16	Tancítaro	19.3018	-102.3188	4
+60486	Zirimondiro	Michoacán de Ocampo	16	Tancítaro	19.3527	-102.3443	4
+60553	Zoquitita	Michoacán de Ocampo	16	Tepalcatepec	19.0719	-102.9608	4
+61393	Zirúcuaro	Michoacán de Ocampo	16	Tiquicheo de Nicolás Romero	19.0974	-100.8539	4
+61062	Zapateros	Michoacán de Ocampo	16	Tlalpujahua	19.7928	-100.1847	4
+60907	Zacasillas	Michoacán de Ocampo	16	Tumbiscatío	18.3914	-102.7594	4
+61684	Zicuapo	Michoacán de Ocampo	16	Turicato	18.9506	-101.4772	4
+61687	Zihuatzio	Michoacán de Ocampo	16	Turicato	19.1697	-101.5928	4
+61690	Zárate	Michoacán de Ocampo	16	Turicato	18.9213	-101.4385	4
+60157	Zapatista	Michoacán de Ocampo	16	Uruapan	19.4151	-102.0864	1
+60190	Zumpimito	Michoacán de Ocampo	16	Uruapan	19.3731	-102.0547	4
+60213	Zirapondiro	Michoacán de Ocampo	16	Uruapan	19.5003	-102.1087	1
+60235	Zumpimito (La Planta)	Michoacán de Ocampo	16	Uruapan	19.3469	-102.0857	3
+58600	Zacapu Centro	Michoacán de Ocampo	16	Zacapu	19.8122	-101.7906	1
+59600	Zamora de Hidalgo Centro	Michoacán de Ocampo	16	Zamora	20.0378	-102.3081	1
+59460	Zináparo	Michoacán de Ocampo	16	Zináparo	20.1725	-101.9977	4
+59466	Zipaquío	Michoacán de Ocampo	16	Zináparo	20.2195	-102.0654	4
+58930	Zinapécuaro de Figueroa Centro	Michoacán de Ocampo	16	Zinapécuaro	19.8467	-100.7978	1
+58948	Ziróndaro	Michoacán de Ocampo	16	Zinapécuaro	19.7604	-100.7506	4
+61700	Ziracuaretiro	Michoacán de Ocampo	16	Ziracuaretiro	19.4337	-101.9234	4
+61703	Ziraspén	Michoacán de Ocampo	16	Ziracuaretiro	19.4236	-101.9336	4
+61703	Zirimícuaro	Michoacán de Ocampo	16	Ziracuaretiro	19.4079	-101.9584	4
+61500	Zitacuaro Centro	Michoacán de Ocampo	16	Zitácuaro	19.5486	-100.4562	1
+61525	Zitácuaro [Parque Industrial]	Michoacán de Ocampo	16	Zitácuaro	19.45	-100.2897	4
+61528	Zirahuato de los Bernal	Michoacán de Ocampo	16	Zitácuaro	19.5212	-100.4066	4
+58545	Zapote de Parras	Michoacán de Ocampo	16	José Sixto Verduzco	20.2394	-101.6419	4
+62653	Zoquital	Morelos	17	Amacuzac	18.5297	-99.3578	4
+62713	Zona Sur Anenecuilco	Morelos	17	Ayala	18.7657	-98.9938	3
+62143	Zona Militar	Morelos	17	Cuernavaca	18.9626	-99.2425	4
+62380	Zodiaco	Morelos	17	Cuernavaca	18.9273	-99.1861	4
+62565	Zaragoza	Morelos	17	Jiutepec	18.8852	-99.1664	3
+62933	Zull Ayot	Morelos	17	Jonacatepec	18.6929	-98.8025	3
+62855	Zacamilpa	Morelos	17	Ocuituco	18.8886	-98.7628	3
+62927	Zacapalco	Morelos	17	Tepalcingo	18.6392	-98.9594	4
+62803	Zacapechpa (Zacapezuca)	Morelos	17	Tetela del Volcán	18.8994	-98.7133	4
+62835	Zacatepec	Morelos	17	Totolapan	19.0004	-98.918	3
+62790	Zempoala	Morelos	17	Xochitepec	18.7619	-99.2353	3
+62823	Zacahuacatla	Morelos	17	Yecapixtla	18.9122	-98.8139	4
+62823	Zahuatlán	Morelos	17	Yecapixtla	18.8801	-98.8461	4
+62890	Zacualpan de Amilpas	Morelos	17	Zacualpan	18.7839	-98.7658	4
+63429	Zavala	Nayarit	18	Acaponeta	22.4233	-105.2878	4
+63900	Zoatlán (San Francisco de Zoatlán)	Nayarit	18	Ahuacatlán	21.0432	-104.4611	3
+63710	Zacualpan	Nayarit	18	Compostela	21.2472	-105.1657	4
+63717	Zapotán	Nayarit	18	Compostela	21.0894	-104.8625	4
+63485	Zapotillos	Nayarit	18	Huajicori	22.7885	-105.2443	3
+63533	Zapopan	Nayarit	18	Del Nayar	22.2292	-104.3978	4
+63536	Zoquipan	Nayarit	18	Del Nayar	22.0537	-104.5266	3
+63538	Zapotán	Nayarit	18	Del Nayar	21.7194	-104.6028	4
+63543	Zeferinos	Nayarit	18	Del Nayar	22.3703	-104.9575	4
+63547	Zoquipilla	Nayarit	18	Del Nayar	22.2181	-104.5503	4
+63637	Zomatlán del Caimanero	Nayarit	18	Rosamorada	22.0837	-105.2319	3
+63744	Zona Portuaria	Nayarit	18	San Blas	21.5127	-105.179	1
+63779	Zacatal	Nayarit	18	San Blas	21.4473	-105.1609	1
+63833	Zapotanito	Nayarit	18	Santa María del Oro	21.3053	-104.609	4
+63037	Zapopan	Nayarit	18	Tepic	21.6216	-104.8404	3
+63174	Zitacua	Nayarit	18	Tepic	21.5208	-104.7746	1
+63526	Zapote de Picachos	Nayarit	18	Tepic	21.7963	-104.7125	4
+66216	Zona Clouhtier	Nuevo León	19	San Pedro Garza García	25.6572	-100.4027	1
+66217	Zona Industrial	Nuevo León	19	San Pedro Garza García	25.6446	-100.3748	1
+66219	Zona Revolución	Nuevo León	19	San Pedro Garza García	25.6572	-100.4027	1
+66224	Zona Fuentes del Valle	Nuevo León	19	San Pedro Garza García	25.8236	-100.4087	1
+66224	Zona Santa Bárbara Poniente	Nuevo León	19	San Pedro Garza García	25.8236	-100.4087	1
+66224	Zona los Sabinos	Nuevo León	19	San Pedro Garza García	25.8236	-100.4087	1
+66225	Zona del Valle	Nuevo León	19	San Pedro Garza García	25.8236	-100.4087	1
+66228	Zona de Los Callejones	Nuevo León	19	San Pedro Garza García	25.8236	-100.4087	1
+66230	Zona la Cima	Nuevo León	19	San Pedro Garza García	25.6572	-100.4027	3
+66230	Zona Rosario	Nuevo León	19	San Pedro Garza García	25.6572	-100.4027	3
+66230	Zona Hacienda San Francisco	Nuevo León	19	San Pedro Garza García	25.6572	-100.4027	3
+66230	Zona Palo Blanco	Nuevo León	19	San Pedro Garza García	25.6572	-100.4027	3
+66233	Zona Valle Poniente	Nuevo León	19	San Pedro Garza García	25.6572	-100.4027	1
+66238	Zona Mirador Vazconcelos	Nuevo León	19	San Pedro Garza García	25.6572	-100.4027	1
+66238	Zona los Sauces	Nuevo León	19	San Pedro Garza García	25.6572	-100.4027	1
+66240	Zona Mirasierra	Nuevo León	19	San Pedro Garza García	25.6837	-100.3766	1
+66240	Zona Valle del Mezquite	Nuevo León	19	San Pedro Garza García	25.6837	-100.3766	1
+66240	Zona La Ventana	Nuevo León	19	San Pedro Garza García	25.6837	-100.3766	1
+66250	Zona Privada Río Tamazunchale	Nuevo León	19	San Pedro Garza García	25.783	-100.3094	3
+66250	Zona Jerónimo Siller	Nuevo León	19	San Pedro Garza García	25.783	-100.3094	3
+66257	Zona Fátima	Nuevo León	19	San Pedro Garza García	25.783	-100.3094	1
+66259	Zona la Alianza	Nuevo León	19	San Pedro Garza García	25.783	-100.3094	1
+66259	Zona Antigua Exhacienda Carrizalejo	Nuevo León	19	San Pedro Garza García	25.783	-100.3094	1
+66259	Zona Carrizalejo	Nuevo León	19	San Pedro Garza García	25.783	-100.3094	1
+66260	Zona San Agustín	Nuevo León	19	San Pedro Garza García	25.6571	-100.348	1
+66263	Zona Campestre	Nuevo León	19	San Pedro Garza García	25.6571	-100.348	1
+66263	Zona Santa Engracia	Nuevo León	19	San Pedro Garza García	25.6571	-100.348	1
+66265	Zona la Diana	Nuevo León	19	San Pedro Garza García	25.6571	-100.348	1
+66266	Zona Loma Larga Oriente	Nuevo León	19	San Pedro Garza García	25.6571	-100.348	1
+66266	Zona Valle Oriente Norte	Nuevo León	19	San Pedro Garza García	25.6571	-100.348	1
+66266	Zona Loma Blanca Poniente	Nuevo León	19	San Pedro Garza García	25.6571	-100.348	1
+66268	Zona Valle Santa Engracia	Nuevo León	19	San Pedro Garza García	25.6571	-100.348	1
+66270	Zona Tampiquito	Nuevo León	19	San Pedro Garza García	25.6837	-100.3766	1
+66270	Zona Lomas de San Agustín	Nuevo León	19	San Pedro Garza García	25.6837	-100.3766	1
+66273	Zona Montebello	Nuevo León	19	San Pedro Garza García	25.6837	-100.3766	1
+66274	Zona Antigua Exhacienda San Agustín	Nuevo León	19	San Pedro Garza García	25.6837	-100.3766	1
+66276	Zona Lomas del Campestre	Nuevo León	19	San Pedro Garza García	25.6837	-100.3766	1
+66276	Zona Hacienda San Agustín	Nuevo León	19	San Pedro Garza García	25.6837	-100.3766	1
+66278	Zona Valle Oriente Sur	Nuevo León	19	San Pedro Garza García	25.6837	-100.3766	1
+66278	Zona San Agustín Campestre	Nuevo León	19	San Pedro Garza García	25.6837	-100.3766	1
+66280	Zona Bosques de la Sierra	Nuevo León	19	San Pedro Garza García	25.6353	-100.3928	3
+66285	Zona Bosques del Valle	Nuevo León	19	San Pedro Garza García	25.6353	-100.3928	1
+66285	Zona Colinas Sierra Madre	Nuevo León	19	San Pedro Garza García	25.6353	-100.3928	1
+66285	Zona Valle San Ángel	Nuevo León	19	San Pedro Garza García	25.6353	-100.3928	1
+66286	Zona el Santuario	Nuevo León	19	San Pedro Garza García	25.6353	-100.3928	1
+66287	Zona Pedregal del Valle	Nuevo León	19	San Pedro Garza García	25.6353	-100.3928	1
+66295	Zona Alpino	Nuevo León	19	San Pedro Garza García	25.6281	-100.3744	1
+66297	Zona Loma Blanca	Nuevo León	19	San Pedro Garza García	25.6311	-100.3928	3
+66297	Zona Residencia Chipinque	Nuevo León	19	San Pedro Garza García	25.6311	-100.3928	3
+66083	Zona Industrial	Nuevo León	19	General Escobedo	25.822	-100.3556	1
+67117	Zozayita	Nuevo León	19	Guadalupe	25.8528	-100.0289	3
+67180	Zertuche 2do. Sector	Nuevo León	19	Guadalupe	25.693	-100.1992	1
+67184	Zertuche 1er. Sector	Nuevo León	19	Guadalupe	25.7323	-100.2236	3
+67277	Zirandaro	Nuevo León	19	Juárez	25.6414	-100.1306	4
+67780	Zaragoza	Nuevo León	19	Linares	24.8518	-99.5292	3
+67512	Zambrano	Nuevo León	19	Montemorelos	25.1263	-99.8084	1
+67530	Zaragoza	Nuevo León	19	Montemorelos	25.1263	-99.8084	1
+67563	Zaragoza	Nuevo León	19	Montemorelos	25.1263	-99.8084	1
+64390	Zapata	Nuevo León	19	Monterrey	25.7408	-100.3971	1
+66655	Zacatecas	Nuevo León	19	Pesquería	25.8116	-100.1144	4
+65600	Zaragoza	Nuevo León	19	Hidalgo	25.9994	-100.4532	1
+66358	Zimix Sección Leones	Nuevo León	19	Santa Catarina	25.7854	-100.3803	3
+66358	Zimix Amp	Nuevo León	19	Santa Catarina	25.7854	-100.3803	3
+66358	Zimex	Nuevo León	19	Santa Catarina	25.7854	-100.3803	3
+66358	Zimix Sur	Nuevo León	19	Santa Catarina	25.7854	-100.3803	3
+66358	Zimix Norte	Nuevo León	19	Santa Catarina	25.7854	-100.3803	3
+68424	Zona Urbana Ejidal	Oaxaca	20	Acatlán de Pérez Figueroa	18.5325	-96.5892	4
+70110	Zona Residencial Militar	Oaxaca	20	Ciudad Ixtepec	16.5658	-95.1006	3
+71403	Zavaleta	Oaxaca	20	Cuilápam de Guerrero	16.99	-96.7669	4
+71106	Zaragoza	Oaxaca	20	Chalcatongo de Hidalgo	17.0161	-97.5733	4
+68502	Zongolica	Oaxaca	20	Huautla de Jiménez	18.19	-96.8264	4
+70000	Zapandu 2a Etapa	Oaxaca	20	Heroica Ciudad de Juchitán de Zaragoza	16.411	-95.0488	1
+70000	Zapandu 1a Etapa	Oaxaca	20	Heroica Ciudad de Juchitán de Zaragoza	16.411	-95.0488	1
+70050	Zona Industrial	Oaxaca	20	Heroica Ciudad de Juchitán de Zaragoza	16.411	-95.0488	1
+68402	Zacatixpan	Oaxaca	20	Loma Bonita	18.1288	-95.9326	3
+70963	Zaragoza	Oaxaca	20	Pluma Hidalgo	15.9156	-96.4275	4
+71000	Zimatlan de Lázaro Cárdenas	Oaxaca	20	Putla Villa de Guerrero	17.0136	-97.8988	3
+71175	Zocotiú	Oaxaca	20	San Andrés Cabecera Nueva	16.9156	-97.6975	4
+71175	Zapotal (Santos Reyes Aldama)	Oaxaca	20	San Andrés Cabecera Nueva	16.8661	-97.7224	3
+68288	Zoogocho	Oaxaca	20	San Andrés Huayápam	17.1275	-96.6673	3
+68285	Zimateco	Oaxaca	20	San Jacinto Amilpas	17.0654	-96.718	3
+68205	Zoquiápan Boca de los Ríos	Oaxaca	20	San Juan Bautista Atatlahuca	17.5581	-96.8501	4
+68443	Zacate Colorado	Oaxaca	20	San Juan Bautista Tuxtepec	18.1049	-96.1947	3
+70215	Zamora	Oaxaca	20	San Juan Cotzocón	17.4426	-95.3712	3
+70331	Zarzal	Oaxaca	20	San Juan Guichicovi	17.0142	-95.0374	4
+71414	Zacamatle	Oaxaca	20	Villa Sola de Vega	16.3897	-96.905	4
+71424	Zeta	Oaxaca	20	Villa Sola de Vega	16.4981	-97.0648	4
+71715	Zapote Blanco	Oaxaca	20	San Pedro Atoyac	16.5418	-97.9669	4
+70773	Zaachila	Oaxaca	20	San Pedro Huamelula	15.9742	-95.7823	3
+69743	Zaragoza Alacranes	Oaxaca	20	San Sebastián Tecomaxtlahuaca	17.2819	-98.1117	4
+71193	Zaragoza	Oaxaca	20	Santa Cruz Itundujia	16.6692	-97.7932	4
+71245	Zona Militar 28	Oaxaca	20	Santa Lucía del Camino	17.0531	-96.7697	1
+70934	Zona Militar	Oaxaca	20	Santa María Colotepec	15.8741	-96.9955	3
+70934	Zicatela	Oaxaca	20	Santa María Colotepec	15.8741	-96.9955	3
+70989	Zona Hotelera Tangolunda	Oaxaca	20	Santa María Huatulco	15.7921	-96.2215	1
+71092	Zocoteaca de León	Oaxaca	20	Santa María Ipalapa	16.6382	-98.0028	4
+71116	Zaragoza	Oaxaca	20	Santa María Yucuhiti	17.0351	-97.8033	3
+69710	Zochiquilazala	Oaxaca	20	Santiago Juxtlahuaca	17.2673	-98.1854	4
+71603	Zapote Bajo	Oaxaca	20	Santiago Pinotepa Nacional	16.3328	-98.0495	3
+71603	Zapote Alto	Oaxaca	20	Santiago Pinotepa Nacional	16.3328	-98.0495	3
+71382	Zamazul	Oaxaca	20	Santiago Textitlán	16.6908	-97.2517	4
+69943	Zaragoza	Oaxaca	20	Santiago Tilantongo	17.2608	-97.3156	4
+68960	Zapotitancillo	Oaxaca	20	Santiago Yaveo	17.6464	-95.2622	4
+71310	Zaachila	Oaxaca	20	Villa de Zaachila	16.9593	-96.7549	3
+71376	Zicuandi	Oaxaca	20	San Mateo Yucutindoo	16.7314	-97.5439	4
+71378	Zapotitlan del Río	Oaxaca	20	San Mateo Yucutindoo	16.876	-97.2384	4
+69120	Zapotitlan Lagunas	Oaxaca	20	Zapotitlán Lagunas	17.7562	-98.3896	4
+69060	Zapotitlan Palmas	Oaxaca	20	Zapotitlán Palmas	17.8896	-97.8185	4
+71200	Zimatlan de Alvarez Centro	Oaxaca	20	Zimatlán de Álvarez	16.8682	-96.789	3
+73596	Zanzontla	Puebla	21	Acateno	20.0548	-97.2723	3
+73596	Zonquimixtla	Puebla	21	Acateno	20.0659	-97.2612	4
+73597	Zanja Mala	Puebla	21	Acateno	20.1043	-97.2584	4
+75917	Zacatlamanic	Puebla	21	Ajalpan	18.4345	-97.0431	4
+74653	Zaragoza	Puebla	21	Coatzingo	18.5869	-98.1775	4
+75225	Zacatla	Puebla	21	Cuautinchán	18.9565	-97.9991	4
+75235	Zapotetla	Puebla	21	Cuautinchán	18.9597	-98.0931	3
+72706	Zayolan II	Puebla	21	Cuautlancingo	19.0886	-98.29	3
+72706	Zayolan	Puebla	21	Cuautlancingo	19.0886	-98.29	3
+73563	Zacatipan	Puebla	21	Cuetzalan del Progreso	20.0388	-97.4358	4
+73989	Zautiotla (San Pedro)	Puebla	21	Cuyoaco	19.5227	-97.5948	3
+73320	Zempoala	Puebla	21	Chiconcuautla	20.0867	-97.9985	4
+73327	Zacatepec	Puebla	21	Chiconcuautla	20.0603	-98.0075	4
+75920	Zacacoapan	Puebla	21	Eloxochitlán	18.5038	-96.9247	4
+73178	Zacamila	Puebla	21	Huauchinango	20.1889	-98.0639	4
+73438	Zitlala	Puebla	21	Hueytlalpan	20.035	-97.6681	4
+73455	Zoyotla	Puebla	21	Huitzilan de Serdán	19.9278	-97.6939	4
+73736	Zaragoza	Puebla	21	Ixtacamaxtitlán	19.5661	-97.8069	4
+73263	Zataxcáhuatl	Puebla	21	Jopala	20.1495	-97.6677	3
+75695	Zamarrilla de Álvaro Obregón	Puebla	21	Juan N. Méndez	18.5089	-97.7183	4
+75065	Zotoltepec	Puebla	21	Lafragua	19.2811	-97.2937	3
+73405	Zun Reforma	Puebla	21	Olintla	20.1019	-97.695	4
+73110	Zoyatla de Guerrero	Puebla	21	Pahuatlán	20.3014	-98.1292	4
+72023	Zona Cementos Atoyac	Puebla	21	Puebla	19.0899	-98.2265	1
+72045	Zona CAPU	Puebla	21	Puebla	19.0765	-98.2242	1
+72090	Zona Esmeralda	Puebla	21	Puebla	19.0506	-98.2164	4
+72176	Zona Residencial Anexa Estrellas del Sur	Puebla	21	Puebla	19.031	-98.2331	3
+72176	Zavaleta (Zavaleta)	Puebla	21	Puebla	19.031	-98.2331	3
+72176	Zavaleta (Momoxpan)	Puebla	21	Puebla	19.031	-98.2331	3
+72230	Zona Industrial Anexo a la Loma	Puebla	21	Puebla	19.0737	-98.1897	3
+72810	Zona de Profesores	Puebla	21	San Andrés Cholula	19.0569	-98.2921	4
+72764	Zerezotla	Puebla	21	San Pedro Cholula	19.0452	-98.3327	3
+74964	Zona de Protección	Puebla	21	San Pedro Yeloixtlahuaca	18.016	-98.063	4
+74136	Zopilocalco	Puebla	21	San Salvador el Verde	19.328	-98.4714	4
+75941	Zacatilihuic	Puebla	21	San Sebastián Tlacotepec	18.3796	-96.8288	1
+75945	Zacatepec de Bravo	Puebla	21	San Sebastián Tlacotepec	18.2581	-96.8525	4
+75750	Zona Alta	Puebla	21	Tehuacán	18.4663	-97.4106	4
+74803	Zaragoza de la Luz	Puebla	21	Tehuitzingo	18.3532	-98.3039	3
+75204	Zahuatlán de Morelos (San José)	Puebla	21	Tepeaca	18.9833	-97.8675	4
+74692	Zacatepec	Puebla	21	Tepexi de Rodríguez	18.546	-98.0328	4
+73993	Zapata	Puebla	21	Tepeyahualco	19.454	-97.3783	4
+73646	Zoyatitla	Puebla	21	Tetela de Ocampo	19.8234	-97.8183	4
+73654	Zontecomapan	Puebla	21	Tetela de Ocampo	19.8564	-97.7386	4
+73659	Zitalcuautla	Puebla	21	Tetela de Ocampo	19.7397	-97.7996	4
+73935	Zitalapan	Puebla	21	Teteles de Avila Castillo	19.8541	-97.449	1
+74560	Zolonquiapa	Puebla	21	Tilapa	18.5761	-98.5272	4
+73285	Zintlapal	Puebla	21	Tlapacoya	20.1417	-97.8475	4
+73289	Zoquiapa	Puebla	21	Tlapacoya	20.0994	-97.8533	4
+73902	Zapotitán	Puebla	21	Tlatlauquitepec	20.0189	-97.4278	4
+73904	Zocuila	Puebla	21	Tlatlauquitepec	19.8568	-97.4915	3
+74335	Zacatempa	Puebla	21	Tochimilco	18.8872	-98.6092	4
+74796	Zaragoza	Puebla	21	Tulcingo	18.0517	-98.3731	4
+75305	Zacanoxtla	Puebla	21	Tzicatlacoyan	18.8701	-98.0478	3
+73036	Zanatepec	Puebla	21	Venustiano Carranza	20.5167	-97.7645	4
+73667	Zapotán de Xahuanteno	Puebla	21	Xochiapulco	19.8245	-97.6521	4
+73674	Zompanteco	Puebla	21	Xochiapulco	19.806	-97.6656	4
+73460	Zoatecpan	Puebla	21	Xochitlán de Vicente Suárez	19.9344	-97.6203	4
+74680	Zacapala	Puebla	21	Zacapala	18.5942	-98.0658	4
+73680	Zacapexpan	Puebla	21	Zacapoaxtla	19.8803	-97.5961	4
+73680	Zacapoaxtla Centro	Puebla	21	Zacapoaxtla	19.8714	-97.5926	3
+73310	Zacatlán Centro	Puebla	21	Zacatlán	19.9326	-97.9663	3
+73317	Zoquitla	Puebla	21	Zacatlán	19.8865	-97.9129	4
+75870	Zapotitlan Salinas	Puebla	21	Zapotitlán	18.3296	-97.474	4
+73440	Zapotitlán de Méndez	Puebla	21	Zapotitlán de Méndez	20.0021	-97.7138	4
+73700	Zaragoza	Puebla	21	Zaragoza	19.771	-97.5551	4
+73740	Zautla	Puebla	21	Zautla	19.7148	-97.6715	4
+73242	Zihuateutla	Puebla	21	Zihuateutla	20.2507	-97.8877	4
+75960	Zentlapalt	Puebla	21	Zinacatepec	18.3341	-97.2476	3
+73380	Zongozotla	Puebla	21	Zongozotla	19.9793	-97.7275	4
+73385	Zotik	Puebla	21	Zongozotla	19.9845	-97.7313	4
+73540	Zoquiapan	Puebla	21	Zoquiapan	20.009	-97.5961	4
+75930	Zoquitlan	Puebla	21	Zoquitlán	18.3352	-97.0174	4
+76405	Zona oeste de Arroyo Seco	Querétaro	22	Arroyo Seco	21.5349	-99.6661	1
+76516	Zituní	Querétaro	22	Cadereyta de Montes	20.7132	-99.8297	4
+76279	Zamorano	Querétaro	22	Colón	20.8082	-100.118	4
+76357	Zoyapilca	Querétaro	22	Jalpan de Serra	21.33	-99.2774	4
+76246	Zen House II	Querétaro	22	El Marqués	20.5731	-100.2899	3
+76246	Zen House Habitat	Querétaro	22	El Marqués	20.5731	-100.2899	3
+76246	Zona este Milenio III	Querétaro	22	El Marqués	20.5731	-100.2899	3
+76269	Zibatá	Querétaro	22	El Marqués	20.6419	-100.3358	3
+76087	Zapata Vive	Querétaro	22	Querétaro	20.6352	-100.4522	3
+76136	Zona Militar	Querétaro	22	Querétaro	20.6165	-100.4346	1
+76223	Zona Este de Montenegro	Querétaro	22	Querétaro	20.7827	-100.4361	3
+76224	Zona Periferica San Miguelito	Querétaro	22	Querétaro	20.7509	-100.5066	3
+76574	Zarza y Somerial	Querétaro	22	San Joaquín	21.0325	-99.4075	4
+76773	Zona Sur Tequisquiapan	Querétaro	22	Tequisquiapan	20.4924	-99.8897	3
+76786	Zona Noroeste de la Fuente	Querétaro	22	Tequisquiapan	20.5526	-100.0359	3
+76627	Zapote de los Uribe (El Zapote)	Querétaro	22	Tolimán	20.9433	-99.9808	4
+77613	Zona Hotelera Norte	Quintana Roo	23	Cozumel	20.4934	-86.9461	1
+77670	Zona Industrial	Quintana Roo	23	Cozumel	20.4844	-86.9553	3
+77675	Zona Hotelera Sur	Quintana Roo	23	Cozumel	20.4844	-86.9553	1
+77079	Zona de Granjas	Quintana Roo	23	Othón P. Blanco	18.5084	-88.2813	4
+77500	Zona Hotelera	Quintana Roo	23	Benito Juárez	20.9908	-86.9392	1
+77896	Zafarrancho	Quintana Roo	23	José María Morelos	19.5126	-88.8897	4
+77360	Zaragoza	Quintana Roo	23	Lázaro Cárdenas	20.8817	-87.525	4
+77720	Zazil Ha	Quintana Roo	23	Solidaridad	20.6386	-87.0674	4
+77727	Zona Industrial	Quintana Roo	23	Solidaridad	20.6519	-87.0657	1
+77913	Zamora	Quintana Roo	23	Bacalar	19.0806	-88.7925	4
+77923	Zak-Chakán	Quintana Roo	23	Bacalar	18.9559	-88.1494	4
+77937	Zapata	Quintana Roo	23	Bacalar	18.7031	-88.3867	4
+79775	Zanja Prieta (Los Támez)	San Luis Potosí	24	Aquismón	21.7831	-99.0314	4
+78535	Zamarripa	San Luis Potosí	24	Cedral	23.9463	-100.5832	4
+79350	Zamachihue	San Luis Potosí	24	Ciudad del Maíz	22.5099	-99.6562	4
+79802	Zojualo	San Luis Potosí	24	Tancanhuitz	21.5592	-98.9092	4
+79247	Zocohuite	San Luis Potosí	24	Ciudad Valles	22.0127	-99.136	4
+79860	Zocote	San Luis Potosí	24	Coxcatlán	21.5426	-98.9106	4
+79110	Zostepec	San Luis Potosí	24	Ebano	22.1922	-98.5633	3
+79162	Zona Industrial	San Luis Potosí	24	Ebano	22.1527	-98.5297	1
+79190	Zona Cuartel	San Luis Potosí	24	Ebano	22.1527	-98.5297	1
+79646	Zapotito	San Luis Potosí	24	Rioverde	21.7753	-100.1753	4
+78230	Zacatecas	San Luis Potosí	24	San Luis Potosí	22.1613	-100.9873	4
+78395	Zona Industrial	San Luis Potosí	24	San Luis Potosí	22.118	-100.9241	3
+78400	Zamorilla	San Luis Potosí	24	San Luis Potosí	22.5618	-100.9829	4
+79560	Zona Centro	San Luis Potosí	24	Santa María del Río	21.768	-100.5541	3
+78647	Zancarrón	San Luis Potosí	24	Santo Domingo	23.3724	-102.2195	4
+78649	Zaragoza (Pozo Salado)	San Luis Potosí	24	Santo Domingo	23.0972	-101.7842	4
+78439	Zamorita	San Luis Potosí	24	Soledad de Graciano Sánchez	22.2159	-100.8932	3
+78439	Zamora	San Luis Potosí	24	Soledad de Graciano Sánchez	22.2083	-100.9392	4
+78439	Zona de Riego Valle de San Francisco	San Luis Potosí	24	Soledad de Graciano Sánchez	22.2411	-100.8644	4
+79960	Zacatipan	San Luis Potosí	24	Tamazunchale	21.2399	-98.8189	3
+79981	Zacatipan	San Luis Potosí	24	Tamazunchale	21.2428	-98.7176	1
+79994	Zoquitipa	San Luis Potosí	24	Tamazunchale	21.2147	-98.7689	4
+79995	Zapotitla	San Luis Potosí	24	Tamazunchale	21.1898	-98.7872	3
+78503	Zaragoza	San Luis Potosí	24	Vanegas	24.0754	-101.1395	3
+78850	Zaragoza de Solís	San Luis Potosí	24	Villa de Guadalupe	23.2493	-100.829	4
+78965	Zapioris	San Luis Potosí	24	Villa Hidalgo	22.4355	-100.6245	1
+78967	Zapotillo	San Luis Potosí	24	Villa Hidalgo	22.4306	-100.6997	4
+79933	Zacayuhual	San Luis Potosí	24	Axtla de Terrazas	21.4592	-98.8644	4
+79936	Zojualo (Chalco)	San Luis Potosí	24	Axtla de Terrazas	21.3786	-98.8235	3
+79924	Zacatipa	San Luis Potosí	24	Xilitla	21.3642	-99.0552	4
+79540	Zaragoza Centro	San Luis Potosí	24	Zaragoza	22.0349	-100.7305	4
+79977	Zacayo	San Luis Potosí	24	Matlapa	21.3181	-98.9131	4
+81240	Zaky Muez	Sinaloa	25	Ahome	25.7513	-108.9144	3
+81255	Zona Industrial	Sinaloa	25	Ahome	25.7849	-108.8868	4
+81271	Zafiro	Sinaloa	25	Ahome	25.8376	-109.1568	3
+81307	Zapotillo 1	Sinaloa	25	Ahome	25.9009	-109.156	3
+80570	Zoquitita	Sinaloa	25	Badiraguato	25.2985	-107.2449	4
+82604	Zavala	Sinaloa	25	Concordia	23.3513	-106.1149	4
+82616	Zaragoza	Sinaloa	25	Concordia	23.5543	-105.9957	4
+80014	Zona Dorada II	Sinaloa	25	Culiacán	24.3073	-107.1177	3
+80014	Zona Dorada	Sinaloa	25	Culiacán	24.3073	-107.1177	3
+80314	Zalate de Los Ibarra	Sinaloa	25	Culiacán	25.19	-107.35	4
+81736	Zapote de Madriles	Sinaloa	25	Choix	26.7669	-108.1452	4
+82720	Zoquititan	Sinaloa	25	Elota	24.1903	-106.6945	4
+81854	Zozorique	Sinaloa	25	El Fuerte	26.3465	-108.7395	4
+82110	Zona Dorada	Sinaloa	25	Mazatlán	23.2537	-106.4518	3
+82120	Zafiro	Sinaloa	25	Mazatlán	23.2534	-106.4291	3
+80964	Zapotillo	Sinaloa	25	Mocorito	25.0899	-107.8397	4
+81400	Zona Centro	Sinaloa	25	Salvador Alvarado	25.4659	-108.1109	1
+81489	Zona Industrial	Sinaloa	25	Salvador Alvarado	25.4185	-108.0762	1
+80349	Zona Centro Villa Ángel Flores (La Palma)	Sinaloa	25	Navolato	24.738	-107.6009	3
+84269	Zona Industrial	Sonora	26	Agua Prieta	31.3184	-109.5276	1
+85770	Zacatemato	Sonora	26	Alamos	27.5478	-108.8361	4
+85013	Zona Norte Comercial	Sonora	26	Cajeme	27.4244	-109.9225	1
+85040	Zona Norte	Sonora	26	Cajeme	27.4244	-109.9225	1
+85200	Zona Urbana	Sonora	26	Cajeme	27.3888	-109.987	3
+85200	Zona Ejidal	Sonora	26	Cajeme	27.3888	-109.987	3
+85203	Zona de Tolerancia	Sonora	26	Cajeme	27.4953	-109.9516	3
+85203	Zona de Granjas (Granjas Mica)	Sonora	26	Cajeme	27.5233	-109.8633	4
+85204	Zona Urbana Ejidal	Sonora	26	Cajeme	27.3706	-109.8938	3
+85208	Zaz (Cocoraque)	Sonora	26	Cajeme	27.3895	-109.881	3
+85218	Zulema	Sonora	26	Cajeme	27.5923	-109.9362	3
+84623	Zona Roja	Sonora	26	Cananea	30.9793	-110.2987	3
+83395	Zanjón	Sonora	26	Carbó	29.5908	-110.9347	4
+85530	Zaragoza (Santa Amelia)	Sonora	26	Empalme	28.0253	-110.6483	3
+85488	Zona Naval Militar	Sonora	26	Guaymas	27.8861	-110.9008	1
+83145	Zona Militar Cuartel XV	Sonora	26	Hermosillo	28.9972	-111.1629	3
+83300	Zamora	Sonora	26	Hermosillo	29.2612	-110.8865	4
+85241	Zamicarit	Sonora	26	Huatabampo	26.8624	-109.7064	3
+85247	Zábila	Sonora	26	Huatabampo	26.7626	-109.666	3
+85250	Zenaida (Los Angelitos) [Restaurante]	Sonora	26	Huatabampo	26.6446	-109.2796	3
+84160	Zona Industrial	Sonora	26	Magdalena	30.6602	-110.9872	3
+84173	Zona de Tolerancia	Sonora	26	Magdalena	30.6568	-110.8858	3
+85225	Zapochopo	Sonora	26	Navojoa	27.0781	-109.4027	3
+85226	Zapomora	Sonora	26	Navojoa	27.0195	-109.4866	3
+85230	Zona de Tolerancia	Sonora	26	Navojoa	27.1276	-109.3848	3
+85890	Zona Urbana Ejidal	Sonora	26	Navojoa	27.0627	-109.4276	3
+84066	Zona Industrial	Sonora	26	Nogales	31.3116	-110.9101	1
+84094	Zona Fiscal	Sonora	26	Nogales	31.077	-111.0248	3
+85515	Zona Urbana	Sonora	26	San Ignacio Río Muerto	27.4166	-110.2458	3
+86955	Zacatecas	Tabasco	27	Balancán	17.9306	-91.2349	4
+86963	Zaragoza	Tabasco	27	Balancán	17.7211	-91.2828	4
+86470	Zapotal	Tabasco	27	Cárdenas	18.0694	-93.4074	4
+86490	Zapotal 1ra. Sección	Tabasco	27	Cárdenas	18.1702	-93.6468	4
+86493	Zapotal 2da. Sección	Tabasco	27	Cárdenas	18.1702	-93.6468	3
+86493	Zapotal 3ra. Sección	Tabasco	27	Cárdenas	18.1702	-93.6468	4
+86640	Zapotal 2a Secc	Tabasco	27	Comalcalco	18.3141	-93.338	3
+86640	Zapotal 3a Secc	Tabasco	27	Comalcalco	18.3141	-93.338	3
+86414	Zapotal 4ta Sección (Zapotalito)	Tabasco	27	Huimanguillo	18.0094	-93.7064	4
+86414	Zapotal 5ta. Sección	Tabasco	27	Huimanguillo	18.0178	-93.7514	4
+86414	Zapotal 1ra. Sección (San Miguel)	Tabasco	27	Huimanguillo	17.9919	-93.7036	4
+86415	Zapotal 3ra Sección (El Corchal)	Tabasco	27	Huimanguillo	18.0483	-93.7336	4
+86416	Zanapa 1a Secc	Tabasco	27	Huimanguillo	18.0187	-93.8167	1
+86423	Zanapa 2a Secc	Tabasco	27	Huimanguillo	17.7772	-93.7605	3
+86797	Zapotal 1a Sec A	Tabasco	27	Jonuta	17.9718	-92.1349	3
+86797	Zapotal 1a Secc B	Tabasco	27	Jonuta	17.9718	-92.1349	3
+86700	Zopo	Tabasco	27	Macuspana	17.6553	-92.595	3
+86708	Zaragoza	Tabasco	27	Macuspana	17.7672	-92.5843	3
+86748	Zopo Sur	Tabasco	27	Macuspana	17.6101	-92.4035	4
+86892	Zuno y Patastal	Tabasco	27	Tacotalpa	17.425	-92.7505	1
+89846	Zeferino Terán	Tamaulipas	28	El Mante	22.7458	-99.0161	3
+87316	Zona Industrial	Tamaulipas	28	Matamoros	25.8441	-97.5804	1
+87454	Zafiro	Tamaulipas	28	Matamoros	25.7945	-97.8497	3
+88060	Zaragoza	Tamaulipas	28	Nuevo Laredo	27.4758	-99.6738	1
+88195	Zona de Tolerancia	Tamaulipas	28	Nuevo Laredo	27.5338	-99.5642	1
+88788	Zona de Agentes Aduanales Adscritos	Tamaulipas	28	Reynosa	25.9931	-98.349	3
+88839	Zacatecana 1	Tamaulipas	28	Río Bravo	25.5464	-98.0758	1
+88960	Zona Industrial	Tamaulipas	28	Río Bravo	25.8736	-98.0827	1
+89138	Zapotal	Tamaulipas	28	Tampico	22.2786	-97.9013	1
+87503	Zapata	Tamaulipas	28	Valle Hermoso	25.6833	-97.7833	3
+87070	Zozaya	Tamaulipas	28	Victoria	23.7218	-99.1618	4
+90413	Zumpango	Tlaxcala	29	Atlangatepec	19.5577	-98.2241	4
+90370	Zaragoza	Tlaxcala	29	Apizaco	19.4233	-98.1273	4
+90226	Zoquiapan	Tlaxcala	29	Calpulalpan	19.5806	-98.4787	4
+90660	Zacamolpa	Tlaxcala	29	Cuaxomulco	19.3486	-98.0658	4
+90877	Zacatecoma	Tlaxcala	29	Mazatecochco de José María Morelos	19.1961	-98.1839	1
+90670	Zencalco	Tlaxcala	29	Contla de Juan Cuamatzi	19.3362	-98.1791	3
+90723	Zanja Real	Tlaxcala	29	Natívitas	19.2391	-98.3693	4
+90140	Zona Militar	Tlaxcala	29	Panotla	19.3519	-98.2769	3
+90896	Zoquiapan	Tlaxcala	29	San Pablo del Monte	19.1561	-98.1404	1
+90734	Zavaleta	Tlaxcala	29	Tetlatlahuca	19.2617	-98.288	3
+90110	Zapotla	Tlaxcala	29	Tlaxcala	19.3011	-98.2628	3
+90164	Zaragoza	Tlaxcala	29	Totolac	19.3186	-98.2639	4
+90490	Zauhtla	Tlaxcala	29	Tzompantepec	19.3639	-98.1135	3
+90736	Zavaleta	Tlaxcala	29	San Damián Texóloc	19.2429	-98.2906	1
+96039	Zapotal	Veracruz de Ignacio de la Llave	30	Acayucan	17.9517	-94.9071	4
+95458	Zacapexco	Veracruz de Ignacio de la Llave	30	Amatitlán	18.3886	-95.6328	4
+92419	Zaragoza	Veracruz de Ignacio de la Llave	30	Naranjos Amatlán	21.2798	-97.7205	4
+94950	Zacatipan	Veracruz de Ignacio de la Llave	30	Amatlán de los Reyes	18.8483	-96.9053	4
+95848	Zanja Grande de Abajo	Veracruz de Ignacio de la Llave	30	Angel R. Cabada	18.5383	-95.4381	4
+94968	Zapotecas	Veracruz de Ignacio de la Llave	30	Atoyac	18.9397	-96.8064	4
+93685	Zapotitlán	Veracruz de Ignacio de la Llave	30	Atzalan	19.829	-97.151	4
+93696	Zapotal	Veracruz de Ignacio de la Llave	30	Atzalan	19.9658	-97.1747	4
+93698	Zapote Redondo	Veracruz de Ignacio de la Llave	30	Atzalan	19.9717	-97.1069	4
+91260	Zoquitla	Veracruz de Ignacio de la Llave	30	Ayahualulco	19.3898	-97.184	3
+95877	Zapoapan de Cabañas	Veracruz de Ignacio de la Llave	30	Catemaco	18.334	-95.0973	4
+92259	Zapupal	Veracruz de Ignacio de la Llave	30	Citlaltépetl	21.3675	-97.8959	1
+91516	Zona Dorada	Veracruz de Ignacio de la Llave	30	Coatepec	19.5017	-96.9436	1
+91601	Zimpizahua	Veracruz de Ignacio de la Llave	30	Coatepec	19.4336	-96.9478	4
+91608	Zoncuantla	Veracruz de Ignacio de la Llave	30	Coatepec	19.4989	-96.944	4
+94140	Zacatla	Veracruz de Ignacio de la Llave	30	Coscomatepec	19.0053	-97.1344	4
+96345	Zacatal Victoria	Veracruz de Ignacio de la Llave	30	Cosoleacaque	18.0319	-94.5892	4
+93075	Zacate Limón	Veracruz de Ignacio de la Llave	30	Coxquihui	20.2253	-97.5242	4
+92724	Zonámatl	Veracruz de Ignacio de la Llave	30	Chicontepec	20.9868	-98.0412	4
+92220	Zocohuite	Veracruz de Ignacio de la Llave	30	Chontla	21.5147	-97.9858	4
+94472	Zacatal	Veracruz de Ignacio de la Llave	30	Fortín	18.9059	-97.0017	4
+96947	Zona Dos los Juanes	Veracruz de Ignacio de la Llave	30	Hidalgotitlán	17.5597	-94.5156	3
+92605	Zonzonapa	Veracruz de Ignacio de la Llave	30	Huayacocotla	20.6892	-98.4401	4
+92610	Zilacatipan (Tenaxcalzingo)	Veracruz de Ignacio de la Llave	30	Huayacocotla	20.4653	-98.4514	1
+95853	Zacatal	Veracruz de Ignacio de la Llave	30	Hueyapan de Ocampo	18.2244	-95.205	4
+95863	Zanja del Perico	Veracruz de Ignacio de la Llave	30	Hueyapan de Ocampo	18.2617	-95.1632	3
+95863	Zapoapan de Amapan	Veracruz de Ignacio de la Llave	30	Hueyapan de Ocampo	18.2378	-95.1845	4
+95246	Zacate Colorado 1ro El Moral	Veracruz de Ignacio de la Llave	30	Ignacio de la Llave	18.6616	-96.0147	3
+95246	Zacate Colorado 2da Fraternidad	Veracruz de Ignacio de la Llave	30	Ignacio de la Llave	18.6616	-96.0147	3
+95247	Zanja del Barro	Veracruz de Ignacio de la Llave	30	Ignacio de la Llave	18.7178	-96.0289	4
+92683	Zolontla	Veracruz de Ignacio de la Llave	30	Ixhuatlán de Madero	20.6914	-98.0594	4
+92690	Zapote Bravo	Veracruz de Ignacio de la Llave	30	Ixhuatlán de Madero	20.662	-97.9991	4
+92697	Zimatla	Veracruz de Ignacio de la Llave	30	Ixhuatlán de Madero	20.6406	-98.0303	4
+94454	Zacatla	Veracruz de Ignacio de la Llave	30	Ixtaczoquitlán	18.7847	-97.0292	4
+94456	Zoquitlán Viejo	Veracruz de Ignacio de la Llave	30	Ixtaczoquitlán	18.8336	-97.0517	4
+94464	Zapoapan	Veracruz de Ignacio de la Llave	30	Ixtaczoquitlán	18.8402	-96.993	4
+91098	Zippor	Veracruz de Ignacio de la Llave	30	Xalapa	19.4961	-96.8864	3
+96305	Zoila Martínez	Veracruz de Ignacio de la Llave	30	Jáltipan	17.9293	-94.7236	3
+96903	Zamorana	Veracruz de Ignacio de la Llave	30	Minatitlán	17.8276	-94.5879	4
+96907	Zaragoza	Veracruz de Ignacio de la Llave	30	Minatitlán	17.7312	-94.4119	3
+93846	Zacatal	Veracruz de Ignacio de la Llave	30	Misantla	19.9626	-96.8855	3
+95513	Zacatizpan	Veracruz de Ignacio de la Llave	30	Otatitlán	18.1488	-96.0653	1
+93997	Zurita	Veracruz de Ignacio de la Llave	30	Pánuco	22.114	-98.2564	1
+92130	Zacatianguis	Veracruz de Ignacio de la Llave	30	Platón Sánchez	21.3181	-98.4451	4
+92147	Zamora	Veracruz de Ignacio de la Llave	30	Platón Sánchez	21.2947	-98.3758	3
+95600	Zorrillo	Veracruz de Ignacio de la Llave	30	Playa Vicente	17.8506	-95.716	3
+95064	Zoquiapa	Veracruz de Ignacio de la Llave	30	Los Reyes	18.674	-97.0434	4
+95485	Zamora Caleton	Veracruz de Ignacio de la Llave	30	Saltabarranca	18.581	-95.4836	4
+95812	Zacatal	Veracruz de Ignacio de la Llave	30	San Andrés Tuxtla	18.4673	-95.2222	3
+96137	Zacatal	Veracruz de Ignacio de la Llave	30	San Juan Evangelista	17.9258	-95.2233	4
+95838	Zacatal (San José Buena Vista)	Veracruz de Ignacio de la Llave	30	Santiago Tuxtla	18.3731	-95.4133	4
+96178	Zacatal	Veracruz de Ignacio de la Llave	30	Soconusco	17.9856	-94.829	4
+94777	Zacatepec	Veracruz de Ignacio de la Llave	30	Soledad Atzompa	18.6906	-97.17	4
+92550	Zacamixtle	Veracruz de Ignacio de la Llave	30	Tancoco	21.2476	-97.7215	4
+92752	Zapotal Solís (San José Solís)	Veracruz de Ignacio de la Llave	30	Álamo Temapache	21.1644	-97.6714	4
+92075	Zapotalito	Veracruz de Ignacio de la Llave	30	Tempoal	21.5359	-98.3082	4
+92078	Zapotal San Lorenzo	Veracruz de Ignacio de la Llave	30	Tempoal	21.5688	-98.3816	4
+96194	Zacatal	Veracruz de Ignacio de la Llave	30	Texistepec	17.8122	-94.8506	4
+92917	Zacate Colorado	Veracruz de Ignacio de la Llave	30	Tihuatlán	20.4974	-97.5242	4
+92927	Zapotal Santa Cruz	Veracruz de Ignacio de la Llave	30	Tihuatlán	20.85	-97.4833	4
+93655	Zaragoza	Veracruz de Ignacio de la Llave	30	Tlapacoyan	20.097	-97.1187	4
+91360	Zacatal	Veracruz de Ignacio de la Llave	30	Tonayán	19.7235	-96.9214	3
+94050	Zapotitla	Veracruz de Ignacio de la Llave	30	Totutla	19.2337	-96.9448	4
+92770	Zapotal Zaragoza	Veracruz de Ignacio de la Llave	30	Tuxpan	20.8533	-97.4912	4
+92776	Zapote Domingo	Veracruz de Ignacio de la Llave	30	Tuxpan	20.7656	-97.4389	4
+92785	Zapotalillo	Veracruz de Ignacio de la Llave	30	Tuxpan	21.0137	-97.5029	4
+92860	Zapote Gordo	Veracruz de Ignacio de la Llave	30	Tuxpan	20.9518	-97.4176	4
+92650	Zacualpan	Veracruz de Ignacio de la Llave	30	Zacualpan	20.4333	-98.3483	4
+96320	Zaragoza	Veracruz de Ignacio de la Llave	30	Zaragoza	17.9578	-94.6423	4
+94222	Zentla	Veracruz de Ignacio de la Llave	30	Zentla	19.0983	-96.8118	4
+95000	Zongolica	Veracruz de Ignacio de la Llave	30	Zongolica	18.6667	-96.9971	4
+95017	Zomajapa	Veracruz de Ignacio de la Llave	30	Zongolica	18.6645	-96.9209	4
+95020	Zapatecatl	Veracruz de Ignacio de la Llave	30	Zongolica	18.6886	-96.9192	3
+92630	Zontecomatlan de Lopez y Fuentes	Veracruz de Ignacio de la Llave	30	Zontecomatlán de López y Fuentes	20.7624	-98.3432	4
+93000	Zozocolco de Hidalgo	Veracruz de Ignacio de la Llave	30	Zozocolco de Hidalgo	20.1405	-97.5757	4
+93010	Zozocolco de Guerrero	Veracruz de Ignacio de la Llave	30	Zozocolco de Hidalgo	20.0925	-97.5814	3
+95337	Zaragoza	Veracruz de Ignacio de la Llave	30	Carlos A. Carrillo	18.3271	-95.7189	1
+95957	Zapoapan	Veracruz de Ignacio de la Llave	30	Tatahuicapan de Juárez	18.4289	-94.7744	4
+93626	Zanjas de Arena	Veracruz de Ignacio de la Llave	30	San Rafael	20.2058	-97.0169	4
+97220	Zona Dorada	Yucatán	31	Mérida	20.8753	-89.5953	1
+97229	Zona Dorada II	Yucatán	31	Mérida	20.8753	-89.5953	1
+97298	Zazil - Ha II	Yucatán	31	Mérida	20.8896	-89.6521	1
+97298	Zacilha	Yucatán	31	Mérida	20.8896	-89.6521	1
+97697	Zavala	Yucatán	31	Sotuta	20.6095	-89.1153	4
+97702	Zoológico	Yucatán	31	Tizimín	21.2833	-88.0112	3
+97924	Z.A. Yaxuna	Yucatán	31	Yaxcabá	20.4829	-88.6765	3
+98519	Zacatecas (Gral. Leobardo C. Ruiz)	Zacatecas	32	Calera	23.0098	-102.6511	1
+98631	Zoquite	Zacatecas	32	Guadalupe	22.7853	-102.4225	4
+98659	Zacatecana	Zacatecas	32	Guadalupe	22.7305	-102.4746	4
+99320	Zaragoza	Zacatecas	32	Jerez	22.6839	-102.9806	4
+98000	Zacatecas Centro	Zacatecas	32	Zacatecas	22.7385	-102.5982	1
+98057	Zacatlán	Zacatecas	32	Zacatecas	22.7726	-102.6091	4
